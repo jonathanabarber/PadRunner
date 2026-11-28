@@ -757,7 +757,11 @@ const GoogleMapView = (() => {
   function view() {
     const proj = ov.getProjection && ov.getProjection(); if (!proj) return null;
     const d = $('#map'), W = d.clientWidth, H = d.clientHeight, ctr = map.getCenter(); if (!ctr || !W) return null;
-    const z = map.getZoom(), sc = 2 ** z, cp = proj.fromLatLngToDivPixel(ctr), [wx, wy] = world(ctr.lat(), ctr.lng());
+    // Scale comes from the live projection, not getZoom(): during a pinch Google reports the target zoom early,
+    // which made dots drift until the animation ended.
+    const cp = proj.fromLatLngToDivPixel(ctr), ep = proj.fromLatLngToDivPixel(new g.LatLng(ctr.lat(), ctr.lng() + 1));
+    let sc = (ep.x - cp.x) / (256 / 360); if (!(sc > 0)) sc = 2 ** map.getZoom();
+    const z = Math.log2(sc), [wx, wy] = world(ctr.lat(), ctr.lng());
     return {W, H, z, sc, left: cp.x - W / 2 - M, top: cp.y - H / 2 - M, ox: wx * sc - (W / 2 + M), oy: wy * sc - (H / 2 + M)};
   }
   function paint() {
@@ -766,7 +770,7 @@ const GoogleMapView = (() => {
     if (cv.width !== Math.round(cw * dpr) || cv.height !== Math.round(ch * dpr)) { cv.width = Math.round(cw * dpr); cv.height = Math.round(ch * dpr); cv.style.width = cw + 'px'; cv.style.height = ch + 'px'; }
     cv.style.left = v.left + 'px'; cv.style.top = v.top + 'px';
     cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, cw, ch);
-    const z = v.z, r0 = z >= 18 ? 6.5 : z >= 15 ? 6 : z >= 12 ? 5.5 : z >= 10 ? 4.5 : z >= 8 ? 3.5 : 2.6;
+    const z = v.z, r0 = z >= 18 ? 6.5 : z >= 15 ? 6 : z >= 12 ? 5.5 : z >= 10 ? 4.5 : z >= 8 ? 3.5 : z >= 6 ? 2.6 : 2;
     // lateral of the selected well (optional, dashed)
     const lw = S.showLateral && selectedId && byId.get(selectedId);
     if (lw && lw.horiz && lw.blat != null && hasGPS(lw)) {
@@ -786,7 +790,7 @@ const GoogleMapView = (() => {
       const col = colorOf(p.w); let path = batches.get(col); if (!path) batches.set(col, path = new Path2D());
       path.moveTo(x + r0, y); path.arc(x, y, r0, 0, 6.2832);
     }
-    cx.lineWidth = z >= 10 ? 1.5 : 1; cx.strokeStyle = '#0d1b2a';
+    cx.lineWidth = z >= 10 ? 1.5 : z >= 8 ? 1 : 0.6; cx.strokeStyle = z >= 8 ? '#0d1b2a' : 'rgba(13,27,42,.55)';
     batches.forEach((path, col) => { cx.fillStyle = col; cx.fill(path); cx.stroke(path); });
     for (const [w, x, y] of special) {
       const sel = w.sid === selectedId; cx.beginPath(); cx.arc(x, y, sel ? r0 + 5 : r0 + 2, 0, 7); cx.fillStyle = colorOf(w); cx.fill();

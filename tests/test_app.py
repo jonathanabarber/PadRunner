@@ -26,10 +26,12 @@ FAKE_GMAPS = r"""
  Data.Point = class{ constructor(ll){ this.ll=ll; } };
  class Map{ constructor(el,o){ ev(this); this.z=o.zoom; this.data=new Data(); window.__fake.map=this; el.style.background='#3b4a3a'; }
    getZoom(){return this.z;} setZoom(z){this.z=z; this._fire('zoom_changed'); this._fire('bounds_changed');} panTo(c){this.c=c; this._fire('bounds_changed');} setMapTypeId(t){this.t=t;}
-   getCenter(){ const c=this.c||{lat:31.95,lng:-102.1}; return {lat:()=>c.lat, lng:()=>c.lng}; } }
+   getCenter(){ const c=this.c||{lat:31.95,lng:-102.1}; return new google.maps.LatLng(c.lat,c.lng); } }
  class OverlayView{ setMap(m){ this.m=m; this._pane=document.createElement('div'); m._el=m._el; document.getElementById('map').appendChild(this._pane); this.onAdd(); window.__fake.ov=this; setTimeout(()=>this.draw(),0); }
-   getPanes(){ return {overlayLayer:this._pane}; } getProjection(){ return {fromLatLngToDivPixel:()=>({x:0,y:0})}; } }
- window.google={maps:{Map,Data,OverlayView,Point:class{constructor(x,y){}},SymbolPath:{CIRCLE:0}}};
+   getPanes(){ return {overlayLayer:this._pane}; } getProjection(){ const m=this.m; return {fromLatLngToDivPixel:(ll)=>{ const la=ll.lat(), lo=ll.lng(), sn=Math.sin(la*Math.PI/180), sc=256*2**m.z;
+     return {x:(lo+180)/360*sc, y:(0.5-Math.log((1+sn)/(1-sn))/(4*Math.PI))*sc}; }}; } }
+ class LatLng{ constructor(a,b){ this.a=a; this.b=b; } lat(){return this.a;} lng(){return this.b;} }
+ window.google={maps:{Map,Data,OverlayView,LatLng,Point:class{constructor(x,y){}},SymbolPath:{CIRCLE:0}}};
  const cb = new URL(document.currentScript.src).searchParams.get('callback'); window[cb]();
 })();
 """
