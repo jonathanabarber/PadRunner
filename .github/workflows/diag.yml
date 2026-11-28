@@ -4,11 +4,15 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - name: Fetch RRC share page
+      - name: Variants
         run: |
-          curl -sS -L -c jar.txt -b jar.txt -A "Mozilla/5.0" --max-time 60 -D hdr.txt -o page.html https://mft.rrc.texas.gov/link/5f07cc72-2e79-4df8-ade1-9aeb792e03fc
-          echo "=== headers"; cat hdr.txt
-          echo "=== size"; wc -c page.html
+          U=https://mft.rrc.texas.gov/link/5f07cc72-2e79-4df8-ade1-9aeb792e03fc
+          for ua in "" "Mozilla/5.0" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"; do
+            if [ -z "$ua" ]; then a=(); else a=(-A "$ua"); fi
+            code=$(curl -sS "${a[@]}" -o /dev/null -w "%{http_code} %{redirect_url}" --max-time 30 "$U"); echo "UA[$ua] -> $code"
+          done
+          curl -sS -c jar.txt -b jar.txt -D hdr.txt -o page.html --max-time 60 "$U"; echo "== default UA headers"; cat hdr.txt; wc -c page.html
           echo "=== forms/inputs/links"
-          grep -oiE '<form[^>]*>|<input[^>]*>|<a [^>]*>[^<]{0,80}|onclick="[^"]{0,200}"|PrimeFaces\.[a-zA-Z]+\([^)]{0,200}|data-ri="[^"]*"|\.(zip|dat|txt|gz)[^"<]{0,40}' page.html | head -80
+          grep -oiE '<form[^>]*>|<input[^>]*>|<a [^>]*>[^<]{0,80}|onclick="[^"]{0,240}"|PrimeFaces\.[a-zA-Z]+\([^)]{0,200}|data-ri="[^"]*"|\.(zip|dat|txt|gz)[^"<]{0,40}' page.html | head -80
           echo "=== text"; sed -e 's/<[^>]*>/ /g' page.html | tr -s ' \n' | grep -iE 'daf|zip|dat|download|file' | head -30
+          echo "=== head of html"; head -c 3000 page.html
