@@ -2,52 +2,93 @@ name: Daily RRC permit update
 
 on:
   schedule:
-    # GitHub schedules run on UTC. Both runs are safe: nothing is committed if the RRC file hasn't changed.
-    - cron: "17 6 * * *"     # ~12:17 AM Central (CST) / 1:17 AM (CDT): the midnight update
-    - cron: "17 11 * * *"    # ~5:17 AM CST / 6:17 AM CDT: catch-up in case the RRC posted late
-  workflow_dispatch: {}       # "Run workflow" button for a manual update
+    # GitHub runs on UTC. Hourly tries from ~12:15 AM to ~6:15 AM Central; the RRC firewall
+    # blocks many cloud servers, so different runners get several chances. Once today's
+    # file is in, later tries stop right away.
+    - cron: "17 6-12 * * *"
+  push:
+    paths: ["incoming/**"]          # backup: upload the RRC file to incoming/ from your phone
+  workflow_dispatch: {}
 
 permissions:
   contents: write
 
+concurrency: { group: rrc-update, cancel-in-progress: false }
+
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+        with: { python-version: "3.12" }
+
+      - name: Decide what to do
+        id: plan
+        run: |
+          today=$(TZ=America/Chicago date +%F)
+          last=$(cat data/last_rrc.txt 2>/dev/null || echo none)
+          up=$(ls incoming 2>/dev/null | grep -vi readme | head -1 || true)
+          if [ -n "$up" ]; then echo "mode=upload" >> $GITHUB_OUTPUT
+          elif [ "$last" = "$today" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "mode=skip" >> $GITHUB_OUTPUT
+          else echo "mode=download" >> $GITHUB_OUTPUT; fi
+          echo "today=$today" >> $GITHUB_OUTPUT
+          echo "last update: $last, today: $today, upload: ${up:-none}"
+
       - name: Install browser for the RRC download page
+        if: steps.plan.outputs.mode == 'download'
         run: |
           pip install playwright
           python -m playwright install --with-deps chromium
+
       - name: Download today's RRC drilling permit file
-        run: python ingest/rrc_download.py --out downloads | tee downloads.txt
-      - name: Parse and update the well list
+        id: dl
+        if: steps.plan.outputs.mode == 'download'
+        continue-on-error: true
+        run: python ingest/rrc_download.py --out downloads > downloads.txt
+
+      - name: Use the uploaded file
+        if: steps.plan.outputs.mode == 'upload'
         run: |
-          args=""
-          while read -r f; do args="$args --input $f"; done < downloads.txt
+          mkdir -p downloads
+          for f in incoming/*; do case "$f" in *README*) ;; *) mv "$f" downloads/ && echo "downloads/$(basename "$f")" >> downloads.txt;; esac; done
+          git rm -q --cached -r incoming --ignore-unmatch; git add incoming/README.md
+
+      - name: Parse and update the well list
+        id: parse
+        if: steps.plan.outputs.mode == 'upload' || steps.dl.outcome == 'success'
+        run: |
+          args=""; while read -r f; do [ -n "$f" ] && args="$args --input $f"; done < downloads.txt
           python ingest/rrc_ingest.py $args
+          echo "${{ steps.plan.outputs.today }}" > data/last_rrc.txt
+
       - name: Add orphan wells (RRC monthly list)
+        if: steps.parse.outcome == 'success'
         continue-on-error: true
         run: |
           pip install openpyxl
           python ingest/rrc_orphans.py
+
       - name: Fill missing coordinates from the RRC well map
+        if: steps.parse.outcome == 'success'
         continue-on-error: true
         run: python ingest/rrc_locations.py
+
       - name: Save changes
+        if: steps.parse.outcome == 'success'
         run: |
           git config user.name "padrunner-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/permits.json docs/data
-          git diff --cached --quiet || git commit -m "RRC permits $(date -u +%F)"
+          git add -A data docs/data incoming
+          git diff --cached --quiet || git commit -m "RRC permits ${{ steps.plan.outputs.today }}"
           git push
+
+      - name: Note when the RRC couldn't be reached
+        if: steps.plan.outputs.mode == 'download' && steps.dl.outcome != 'success'
+        run: echo "::warning::RRC didn't answer this runner; the next hourly try will use a different one."
+
       - name: Keep debug files if the download failed
-        if: failure()
+        if: steps.plan.outputs.mode == 'download' && steps.dl.outcome != 'success'
         uses: actions/upload-artifact@v4
-        with:
-          name: rrc-debug
-          path: downloads/
+        with: { name: rrc-debug, path: downloads/, if-no-files-found: ignore }

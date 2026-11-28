@@ -13,25 +13,37 @@ import argparse
 import os
 import re
 import sys
-import urllib.request
 
 # "Drilling Permit Master and Trailer - Daily File (Includes Latitudes and Longitudes)"
 DAILY_LINK = "https://mft.rrc.texas.gov/link/5f07cc72-2e79-4df8-ade1-9aeb792e03fc"
 FILE_RE = re.compile(r"\.(zip|dat|txt|gz|asc)\s*$", re.I)
 
 
+def reachable(url, tries=3, wait=45):
+    """The RRC firewall often refuses cloud servers. Probe with curl (which got
+    through when Python's TLS did not) and back off between tries."""
+    import subprocess, time
+    for i in range(tries):
+        r = subprocess.run(["curl", "-sS", "--http1.1", "-o", "/dev/null", "-w", "%{http_code}",
+                            "--max-time", "40", url], capture_output=True, text=True)
+        code = r.stdout.strip()
+        print(f"probe {i + 1}: {code or 'no answer'} {r.stderr.strip()[:120]}", file=sys.stderr)
+        if code and code[0] in "23":
+            return True
+        time.sleep(wait)
+    return False
+
+
 def try_direct(url, out_dir):
     """If the link ever serves the file directly, skip the browser."""
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        ctype = r.headers.get("Content-Type", "")
-        if "html" in ctype:
-            return None
-        name = (r.headers.get_filename() or "rrc_daily.bin")
-        path = os.path.join(out_dir, os.path.basename(name))
-        with open(path, "wb") as fh:
-            fh.write(r.read())
-        return [path]
+    import subprocess
+    path = os.path.join(out_dir, "rrc_direct.bin")
+    r = subprocess.run(["curl", "-sS", "--http1.1", "-L", "-o", path, "-w", "%{content_type}",
+                        "--max-time", "300", url], capture_output=True, text=True)
+    if r.returncode != 0 or "html" in r.stdout or not os.path.getsize(path):
+        os.path.exists(path) and os.remove(path)
+        return None
+    return [path]
 
 
 def browser_download(url, out_dir):
@@ -75,6 +87,9 @@ def main():
     ap.add_argument("--url", default=DAILY_LINK)
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
+    if not reachable(a.url):
+        print("RRC file server is not answering this server right now.", file=sys.stderr)
+        return 3
     files = None
     try:
         files = try_direct(a.url, a.out)
