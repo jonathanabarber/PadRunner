@@ -13,8 +13,8 @@ const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', or
 const KEY = 'nwf.v1';
 const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', history: [], drives: [], profile: {}, showLateral: false,
   rateOverride: null, autoArrive: true, driveAuto: 'ask', driveAskAfter: 0,
-  filters: {days: 0, type: 'all', horiz: false, op: '', county: ''}}, load());
-if (!('type' in S.filters)) { S.filters.type = 'all'; S.filters.days = 0; delete S.filters.spud; }   // older saves
+  filters: {days: 0, hide: {}, horiz: false, op: '', county: ''}}, load());
+if (!S.filters.hide) { S.filters.hide = {}; delete S.filters.type; delete S.filters.spud; }   // older saves
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
@@ -90,14 +90,14 @@ const wellById = id => byId.get(id) || S.saved[id]?.snap || S.history.find(h => 
 
 function passesFilters(w) {
   const f = S.filters;
-  if (f.type !== 'all' && kindOf(w) !== f.type) return false;
+  if (f.hide[kindOf(w)]) return false;
   if (f.days > 0 && ageDays(w.issued || w.first_seen) > f.days) return false;
   if (f.horiz && !w.horiz) return false;
   if (f.op && !(w.operator || '').toLowerCase().includes(f.op.toLowerCase())) return false;
   if (f.county && w.county !== f.county) return false;
   return true;
 }
-const filtersActive = () => { const f = S.filters; return f.days !== 0 || f.type !== 'all' || f.horiz || f.op || f.county; };
+const filtersActive = () => { const f = S.filters; return f.days !== 0 || Object.values(f.hide).some(Boolean) || f.horiz || f.op || f.county; };
 
 // ------------------------------------------------------------ visit history
 const snapOf = w => ({sid: w.sid, id: w.id, api: w.api, lease: w.lease, well_no: w.well_no, operator: w.operator, county: w.county, type: w.type, lat: w.lat, lon: w.lon});
@@ -866,9 +866,16 @@ function wire() {
   document.addEventListener('click', e => { if (!e.target.closest('.top') && !e.target.closest('#results')) $('#results').classList.add('hidden'); });
   $('#filterBtn').onclick = () => { syncFilterInputs(); filtersChanged(); openSheet('#filters'); };
   $('#filterDone').onclick = () => closeSheets();
-  $('#filterReset').onclick = () => { S.filters = {days: 0, type: 'all', horiz: false, op: '', county: ''}; syncFilterInputs(); filtersChanged(); };
+  $('#filterReset').onclick = () => { S.filters = {days: 0, hide: {}, horiz: false, op: '', county: ''}; syncFilterInputs(); filtersChanged(); };
   paintDays = segBind('#fDays', () => S.filters.days, v => { S.filters.days = +v; filtersChanged(); });
-  paintType = segBind('#fType', () => S.filters.type, v => { S.filters.type = v; filtersChanged(); });
+  paintType = () => {
+    $$('#fType button').forEach(b => b.classList.toggle('on', !S.filters.hide[b.dataset.v]));
+    $$('#legend button').forEach(b => b.classList.toggle('off', !!S.filters.hide[b.dataset.k]));
+  };
+  const toggleKind = k => { S.filters.hide[k] = !S.filters.hide[k]; paintType(); filtersChanged(); };
+  $('#fType').onclick = e => { const b = e.target.closest('button'); if (b) toggleKind(b.dataset.v); };
+  $('#legend').onclick = e => { const b = e.target.closest('button'); if (b) { toggleKind(b.dataset.k); toast((S.filters.hide[b.dataset.k] ? 'Hiding ' : 'Showing ') + KIND_LABEL[b.dataset.k].toLowerCase()); } };
+  paintType();
   $('#fHoriz').onchange = e => { S.filters.horiz = e.target.checked; filtersChanged(); };
   $('#fOp').oninput = e => { S.filters.op = e.target.value.trim(); filtersChanged(); };
   $('#fCounty').onchange = e => { S.filters.county = e.target.value; filtersChanged(); };

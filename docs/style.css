@@ -214,3 +214,6 @@ body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 #driveSum .hero .herorow b{font-size:clamp(28px,8.5vw,40px)}
 #driveSum .hero small{display:block;font-size:12px}
 #driveSum .herorow>div{background:none;border:0;border-radius:0;padding:0}#driveSum .herorow>div+div{border-left:1px solid rgba(79,195,247,.35);padding-left:14px}
+.legend button{background:none;border:0;color:inherit;font:inherit;padding:4px 2px;display:inline-flex;align-items:center;cursor:pointer}
+.legend button.off{opacity:.35;text-decoration:line-through}
+.legend{pointer-events:auto}
