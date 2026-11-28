@@ -16,6 +16,7 @@ const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', histo
   filters: {days: 0, hide: {}, horiz: false, op: '', county: ''}}, load());
 if (!S.filters.hide) { S.filters.hide = {}; delete S.filters.type; delete S.filters.spud; }   // older saves
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
+S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 let wells = [], byId = new Map(), generated = null;
@@ -623,7 +624,7 @@ const satURL = (lat, lon) => `https://www.google.com/maps/@?api=1&map_action=map
 function selectWell(id, fly) {
   const w = wellById(id); if (!w) return;
   selectedId = id; showView('map');
-  if (fly && hasGPS(w)) { if (S.showLateral && w.horiz && w.blat != null) MapView.fit(w.lat, w.lon, w.blat, w.blon); else MapView.focus(w.lat, w.lon, 14, true); }
+  if (fly && hasGPS(w)) MapView.focus(w.lat, w.lon, 14, true);
   MapView.refresh();
   const saved = !!S.saved[id], note = S.notes[id], d = distTo(w), k = kindOf(w), vis = visitsOf(id);
   let lateral = '';
@@ -659,15 +660,12 @@ function selectWell(id, fly) {
     ${note ? `<div class="note">${esc(note)}</div>` : ''}
     <div class="row">
       <button class="btn" id="bNote">${note ? 'Edit note' : '✎ Add note'}</button>
-      ${w.horiz && w.blat != null && hasGPS(w) ? `<button class="btn${S.showLateral ? ' on' : ''}" id="bLat">${S.showLateral ? 'Hide wellbore' : 'Show wellbore'}</button>` : ''}
       <button class="btn" id="bShare">Share</button>
-      ${hasGPS(w) ? `<a class="btn" href="${satURL(w.lat, w.lon)}" target="_blank" rel="noopener">Satellite</a>` : ''}
     </div>`;
   const nav = $('#bNav'); if (nav) nav.addEventListener('click', e => onNavigate(id, nav.href, e));
   if (hasGPS(w)) bindArrive(w);
   $('#bSave').onclick = () => { if (S.saved[id]) delete S.saved[id]; else S.saved[id] = {at: Date.now(), snap: snapOf(w)}; save(); renderSaved(); selectWell(id); toast(S.saved[id] ? 'Saved' : 'Removed from saved'); };
   $('#bShare').onclick = () => share(`${title(w)} (${w.operator})`, `API ${w.api || '—'}${hasGPS(w) ? `\n${fmtLL(w.lat, w.lon)}\nhttps://www.google.com/maps/search/?api=1&query=${w.lat},${w.lon}` : ''}`);
-  const bl = $('#bLat'); if (bl) bl.onclick = () => { S.showLateral = !S.showLateral; save(); if (S.showLateral) MapView.fit(w.lat, w.lon, w.blat, w.blon); MapView.refresh(); selectWell(id); };
   $('#bNote').onclick = () => openDialog({title: 'Note for ' + title(w), name: null, note: note || '', del: !!note,
     onSave: (_, n) => { if (n.trim()) S.notes[id] = n.trim(); else delete S.notes[id]; save(); selectWell(id); },
     onDelete: () => { delete S.notes[id]; save(); selectWell(id); }});
