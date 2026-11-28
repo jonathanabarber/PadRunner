@@ -67,7 +67,10 @@ main{flex:1;position:relative;overflow:hidden}
 /* sheets */
 .sheet{position:fixed;z-index:25;left:0;right:0;bottom:calc(var(--tabh) + var(--safe-b));max-height:min(60vh, calc(100vh - var(--tabh) - 90px));overflow:auto;background:var(--panel);border-radius:20px 20px 0 0;border-top:1px solid var(--line);padding:6px 16px 18px;transform:translateY(calc(100% + var(--tabh) + 40px));transition:transform .22s ease;box-shadow:0 -10px 30px rgba(0,0,0,.5)}
 .sheet.open{transform:none}
-.grab{width:44px;height:5px;border-radius:3px;background:#3a424d;margin:4px auto 10px}
+.grab{display:block;width:100%;height:26px;margin:-6px 0 4px;padding:0;border:0;background:transparent;position:relative;cursor:pointer}
+.grab::after{content:'';position:absolute;left:50%;top:10px;width:52px;height:5px;margin-left:-26px;border-radius:3px;background:#fff;opacity:.9}
+.sheet.open.peek{transform:translateY(calc(100% - 96px));overflow:hidden}
+.sheet.peek .grab::after{width:60px;margin-left:-30px}
 .sheethead{display:flex;justify-content:space-between;align-items:center}
 .sheethead h2{margin:0}
 .wtitle{font-size:21px;font-weight:700;margin:0 0 2px}

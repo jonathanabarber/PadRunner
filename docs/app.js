@@ -630,7 +630,9 @@ function padMates(w) {
 }
 function pickWell(id) {
   const w = wellById(id); if (!w) return;
-  const mates = padMates(w);
+  // Only list the pad when the dots overlap on screen at this zoom. Zoomed in far enough to tell them apart = open the one tapped.
+  const ppm = MapView.pxPerMile ? MapView.pxPerMile() : 0;
+  const mates = padMates(w).filter(x => x === w || !ppm || miles(w.lat, w.lon, x.lat, x.lon) * ppm < 14);
   if (mates.length < 2) return selectWell(id);
   selectedId = null; MapView.refresh();
   $('#sheetBody').innerHTML = `<p class="wtitle">${mates.length} wells on this pad</p>
@@ -669,7 +671,18 @@ async function share(t, text) {
 function bindCopy() { $$('#sheetBody [data-copy]').forEach(b => b.onclick = () => b.dataset.copy && copy(b.dataset.copy)); }
 
 // ------------------------------------------------------------ sheets, dialogs, views
-function openSheet(sel) { closeSheets(sel); $(sel).classList.add('open'); $(sel).setAttribute('aria-hidden', 'false'); }
+function openSheet(sel) { closeSheets(sel); $(sel).classList.remove('peek'); $(sel).scrollTop = 0; $(sel).classList.add('open'); $(sel).setAttribute('aria-hidden', 'false'); }
+// Card can be tucked down to a small tab (tap the handle or swipe down on it), and pulled back up the same way.
+function sheetPeek(el, on) { el.classList.toggle('peek', on); if (on) el.scrollTop = 0; }
+[$('#sheet')].forEach(el => {
+  const g = el.querySelector('.grab'); if (!g) return;
+  g.addEventListener('click', () => sheetPeek(el, !el.classList.contains('peek')));
+  let y0 = null;
+  el.addEventListener('touchstart', e => { y0 = (el.scrollTop <= 0 || el.classList.contains('peek')) ? e.touches[0].clientY : null; }, {passive: true});
+  el.addEventListener('touchend', e => { if (y0 == null) return; const dy = e.changedTouches[0].clientY - y0; y0 = null;
+    if (dy > 50) { if (!el.classList.contains('peek')) sheetPeek(el, true); else closeSheets(); } else if (dy < -40 && el.classList.contains('peek')) sheetPeek(el, false); }, {passive: true});
+  el.addEventListener('click', e => { if (el.classList.contains('peek') && !e.target.closest('.grab')) { e.preventDefault(); e.stopPropagation(); sheetPeek(el, false); } }, true);
+});
 function closeSheets(except) {
   $$('.sheet').forEach(s => { if ('#' + s.id !== except) { s.classList.remove('open'); s.setAttribute('aria-hidden', 'true'); } });
   if (except !== '#sheet' && selectedId) { selectedId = null; MapView.refresh(); history.replaceState(null, '', location.pathname); }
@@ -916,7 +929,8 @@ const GoogleMapView = (() => {
   }
   function nextType() { if (!ready) return; ti = (ti + 1) % types.length; map.setMapTypeId(types[ti]); toast({hybrid: 'Satellite + roads', satellite: 'Satellite only', roadmap: 'Road map'}[types[ti]]); }
   function resize() { schedule(); }
-  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize, _hit: hit, _count: () => pts.length};
+  function pxPerMile() { const v = view(); if (!v) return 0; const la = map.getCenter().lat(); return v.sc * 256 / (24901 * Math.cos(la * Math.PI / 180)); }
+  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize, pxPerMile, _hit: hit, _count: () => pts.length};
 })();
 
 
@@ -1021,7 +1035,8 @@ const CanvasMapView = (() => {
       c = unpx(mx, my + (H / 2 - (top + avail / 2))); draw();
     },
     nextType: () => toast('Satellite view needs a Google Maps key (see README)'), resize: draw,
-    zoomBy: d => zoomAt(z + d, W / 2, H / 2), _state: () => ({c, z}), towns: TOWNS
+    zoomBy: d => zoomAt(z + d, W / 2, H / 2), _state: () => ({c, z}), towns: TOWNS,
+    pxPerMile: () => T * 2 ** z / (24901 * Math.cos(c.lat * Math.PI / 180))
   };
 })();
 const hasKey = !!CFG.googleMapsApiKey && !CFG.googleMapsApiKey.startsWith('PASTE');
@@ -1091,6 +1106,7 @@ function wire() {
   };
   // swipe-down / tap grab to close sheets
   $$('.sheet').forEach(sh => {
+    if (sh.id === 'sheet') return;   // well card tucks down instead (see sheetPeek)
     let y0 = null;
     sh.querySelector('.grab').onclick = () => closeSheets();
     sh.addEventListener('touchstart', e => { y0 = sh.scrollTop <= 0 ? e.touches[0].clientY : null; }, {passive: true});
@@ -1110,5 +1126,5 @@ if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__nwf = {S, logTrip, resumePending, openLeaveBy, routeTime, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, pickWell, sheetPeek, closeSheets, logTrip, resumePending, openLeaveBy, routeTime, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();
