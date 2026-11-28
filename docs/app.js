@@ -86,7 +86,7 @@ async function loadData(manual) {
     toast('Could not load well data' + (navigator.onLine ? '' : ' (offline)'));
   }
 }
-const wellById = id => byId.get(id) || S.saved[id]?.snap || S.history.find(h => h.sid === id)?.snap;
+const wellById = id => byId.get(id) || wells.find(w => w.sid === id) || S.saved[id]?.snap || S.history.find(h => h.sid === id)?.snap;
 
 function passesFilters(w) {
   const f = S.filters;
@@ -526,6 +526,23 @@ function selectWell(id, fly) {
   openSheet('#sheet');
   history.replaceState(null, '', '#w=' + encodeURIComponent(id));
 }
+// Pads hold several wells a few feet apart: tapping the stack lists them.
+function padMates(w) {
+  if (!hasGPS(w)) return [w];
+  return wells.filter(x => hasGPS(x) && Math.abs(x.lat - w.lat) < 0.0006 && passesFilters(x) && miles(w.lat, w.lon, x.lat, x.lon) < 0.025)
+    .sort((a, b) => title(a).localeCompare(title(b), undefined, {numeric: true}));
+}
+function pickWell(id) {
+  const w = wellById(id); if (!w) return;
+  const mates = padMates(w);
+  if (mates.length < 2) return selectWell(id);
+  selectedId = null; MapView.refresh();
+  $('#sheetBody').innerHTML = `<p class="wtitle">${mates.length} wells on this pad</p>
+    <p class="wsub">${esc(w.operator || '')} · ${esc(w.county || '')} Co. · tap the one you want</p>
+    <div class="list">${mates.map(m => itemHTML(m, m.api ? esc(m.api.slice(3)) : '')).join('')}</div>`;
+  bindItems($('#sheetBody'));
+  openSheet('#sheet');
+}
 function selectPin(pid, fly) {
   const p = S.pins.find(x => x.id === pid); if (!p) return;
   selectedId = null; showView('map');
@@ -687,7 +704,7 @@ const GoogleMapView = (() => {
     map = new g.Map($('#map'), {center: c, zoom: CFG.startZoom || 9, mapTypeId: 'hybrid', disableDefaultUI: true,
       gestureHandling: 'greedy', clickableIcons: false, tilt: 0});
     map.data.setStyle(styleWell);
-    map.data.addListener('click', e => selectWell(e.feature.getId()));
+    map.data.addListener('click', e => pickWell(e.feature.getId()));
     lat = new g.Data({map}); lat.setStyle(styleLat);
     pinsLayer = new g.Data({map});
     pinsLayer.setStyle(() => ({icon: {path: 'M12 22s-7-7.2-7-12.5a7 7 0 1114 0C19 14.8 12 22 12 22z', fillColor: COLORS.pin, fillOpacity: 1, strokeColor: '#fff', strokeWeight: 2, scale: 1.4, anchor: new g.Point(12, 22)}, zIndex: 900}));
@@ -798,7 +815,7 @@ const CanvasMapView = (() => {
       cx.font = '600 12px system-ui'; const tw = cx.measureText(lab).width, lx = b[0] + 10, ly = b[1] + 4;
       cx.fillStyle = 'rgba(13,27,42,.9)'; cx.fillRect(lx - 6, ly - 14, tw + 12, 20); cx.fillStyle = '#fff'; cx.fillText(lab, lx, ly);
     }
-    const r0 = z >= 12 ? 7 : z >= 10 ? 5.5 : z >= 7 ? 4.5 : 3.6;
+    const r0 = z >= 18 ? 6 : z >= 12 ? 7 : z >= 10 ? 5.5 : z >= 7 ? 4.5 : 3.6;
     vis.slice().sort((a, b) => (a.sid === selectedId) - (b.sid === selectedId) || !!S.saved[a.sid] - !!S.saved[b.sid]).forEach(w => {
       const [x, y] = scr(w.lat, w.lon); if (x < -10 || y < -10 || x > W + 10 || y > H + 10) return;
       const sel = w.sid === selectedId, sv = S.saved[w.sid];
@@ -819,7 +836,7 @@ const CanvasMapView = (() => {
     wells.forEach(w => { if (!hasGPS(w) || !(w.sid === selectedId || S.saved[w.sid] || passesFilters(w))) return; const [x, y] = scr(w.lat, w.lon); const d = (x - sx) ** 2 + (y - sy) ** 2; if (d < bd) { bd = d; best = {well: w.sid}; } });
     return best;
   }
-  function zoomAt(nz, sx, sy) { nz = Math.max(5, Math.min(17, nz)); const before = fromScr(sx, sy); z = nz; const after = fromScr(sx, sy); c = {lat: c.lat + before.lat - after.lat, lon: c.lon + before.lon - after.lon}; draw(); }
+  function zoomAt(nz, sx, sy) { nz = Math.max(5, Math.min(21, nz)); const before = fromScr(sx, sy); z = nz; const after = fromScr(sx, sy); c = {lat: c.lat + before.lat - after.lat, lon: c.lon + before.lon - after.lon}; draw(); }
   function gestures() {
     const P = new Map(); let start = null, lp = 0, moved = false, pinch = null;
     const pos = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
@@ -832,7 +849,7 @@ const CanvasMapView = (() => {
       if (P.size === 1 && start && !pinch) { const p = pos(e), dx = p[0] - start.p[0], dy = p[1] - start.p[1]; if (Math.hypot(dx, dy) > 8) { moved = true; clearTimeout(lp); }
         if (moved) { const [x0, y0] = px(start.c.lat, start.c.lon); c = unpx(x0 - dx, y0 - dy); draw(); } } });
     const up = e => { P.delete(e.pointerId); clearTimeout(lp);
-      if (!P.size) { if (!moved && start) { const h = hit(...start.p); if (h?.well) selectWell(h.well); else if (h?.pin) selectPin(h.pin); else closeSheets(); } start = null; pinch = null; } };
+      if (!P.size) { if (!moved && start) { const h = hit(...start.p); if (h?.well) pickWell(h.well); else if (h?.pin) selectPin(h.pin); else closeSheets(); } start = null; pinch = null; } };
     cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', e => { P.delete(e.pointerId); clearTimeout(lp); start = null; pinch = null; });
     cv.addEventListener('wheel', e => { e.preventDefault(); zoomAt(z - Math.sign(e.deltaY) * 0.5, ...pos(e)); }, {passive: false});
     cv.addEventListener('dblclick', e => zoomAt(z + 1, ...pos(e)));
@@ -937,5 +954,5 @@ if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__nwf = {S, logTrip, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, logTrip, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();

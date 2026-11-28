@@ -88,6 +88,18 @@ def run():
                 page.wait_for_timeout(300)
                 check(page.is_visible("#sheet.open") and page.evaluate("location.hash") == "#w=" + sid, "[nokey] tapping a dot on built-in map opens card")
                 page.click(".grab >> nth=0"); page.wait_for_timeout(300)
+                # pad picker: 6 wells ~6 m apart
+                page.evaluate("""(()=>{const N=window.__nwf, W=N.wells, b=W[3];
+                  for(let i=1;i<=6;i++) W.push(Object.assign({},b,{sid:'PAD'+i,id:'PAD'+i,lease:'FELDMAN-DAMERON '+'CDEFGH'[i-1],well_no:(i+2)+'H',lon:-101.98+i*0.00006,lat:31.975}));
+                  N.MapView.setWells(W); N.pickWell('PAD3');})()""")
+                page.wait_for_timeout(300)
+                check("6 wells on this pad" in page.inner_text("#sheetBody") and page.locator("#sheetBody .item").count() == 6, "[nokey] tapping a pad lists its 6 wells")
+                page.screenshot(path=f"{SHOTS}/pad.png")
+                page.click("#sheetBody .item >> nth=4"); page.wait_for_timeout(300)
+                check("FELDMAN-DAMERON G" in page.inner_text("#sheetBody"), "[nokey] picking from the pad list opens that well")
+                for _ in range(8): page.click("#zinBtn")
+                check(page.evaluate("window.__nwf.MapView._state().z") > 17, "[nokey] can zoom past 17")
+                page.click(".grab >> nth=0"); page.wait_for_timeout(300)
                 # well types
                 kinds = page.evaluate("[...new Set(window.__nwf.wells.map(w=>window.__nwf.kindOf(w)))]")
                 check("well" in kinds, f"[nokey] well kinds present {kinds}")
