@@ -689,7 +689,11 @@ function locate(center) {
 
 // ------------------------------------------------------------ map (Google Maps)
 const GoogleMapView = (() => {
-  let map, g, lat, pinsLayer, meLayer, ready = false, pending = null, types = ['hybrid', 'satellite', 'roadmap'], ti = 0;
+  // Wells are painted on ONE canvas over the satellite (fast with 20k+ wells); Google only draws pins + "me".
+  let map, g, pinsLayer, meLayer, ov, cv, cx, ready = false, pending = null, types = ['hybrid', 'satellite', 'roadmap'], ti = 0, raf = 0;
+  let pts = [];   // [{w, x, y}] world coords at zoom 0 (256px), only wells passing filters
+  const M = 200;  // extra canvas margin so dragging doesn't show blank edges
+  const world = (la, lo) => { const sn = Math.sin(la * Math.PI / 180); return [(lo + 180) / 360 * 256, (0.5 - Math.log((1 + sn) / (1 - sn)) / (4 * Math.PI)) * 256]; };
   function load() {
     const key = CFG.googleMapsApiKey;
     window.__nwfMapsReady = init;
@@ -702,51 +706,92 @@ const GoogleMapView = (() => {
     g = window.google.maps;
     const c = CFG.startCenter || {lat: 31.95, lng: -102.1};
     map = new g.Map($('#map'), {center: c, zoom: CFG.startZoom || 9, mapTypeId: 'hybrid', disableDefaultUI: true,
-      gestureHandling: 'greedy', clickableIcons: false, tilt: 0});
-    map.data.setStyle(styleWell);
-    map.data.addListener('click', e => pickWell(e.feature.getId()));
-    lat = new g.Data({map}); lat.setStyle(styleLat);
+      gestureHandling: 'greedy', clickableIcons: false, tilt: 0, maxZoom: 21});
+    cv = document.createElement('canvas'); cv.style.cssText = 'position:absolute;pointer-events:none'; cx = cv.getContext('2d');
+    ov = new g.OverlayView();
+    ov.onAdd = () => ov.getPanes().overlayLayer.appendChild(cv);
+    ov.draw = paint; ov.onRemove = () => cv.remove();
+    ov.setMap(map);
     pinsLayer = new g.Data({map});
     pinsLayer.setStyle(() => ({icon: {path: 'M12 22s-7-7.2-7-12.5a7 7 0 1114 0C19 14.8 12 22 12 22z', fillColor: COLORS.pin, fillOpacity: 1, strokeColor: '#fff', strokeWeight: 2, scale: 1.4, anchor: new g.Point(12, 22)}, zIndex: 900}));
     pinsLayer.addListener('click', e => selectPin(e.feature.getId()));
     meLayer = new g.Data({map});
     meLayer.setStyle(() => ({icon: {path: g.SymbolPath.CIRCLE, scale: 8, fillColor: '#4fc3f7', fillOpacity: 1, strokeColor: '#fff', strokeWeight: 3}, zIndex: 1000, clickable: false}));
     map.addListener('contextmenu', e => newPin(e.latLng.lat(), e.latLng.lng()));   // long-press on phones
-    map.addListener('click', () => closeSheets());
-    let lastBand = null;
-    map.addListener('zoom_changed', () => { const b = map.getZoom() >= 12; if (b !== lastBand) { lastBand = b; lat.setStyle(styleLat); } });
+    map.addListener('click', e => { const id = e && e.latLng ? hit(e.latLng.lat(), e.latLng.lng()) : null; id ? pickWell(id) : closeSheets(); });
+    map.addListener('bounds_changed', schedule);
     ready = true;
     if (wells.length) setWells(wells);
     setPins(S.pins);
     if (myPos) setMe(myPos);
     if (pending) { focus(...pending); pending = null; }
   }
-  function styleWell(f) {
-    const w = byId.get(f.getId());
-    if (!w) return {visible: false};
-    const sel = f.getId() === selectedId, saved = !!S.saved[w.sid];
-    if (!sel && !saved && !passesFilters(w)) return {visible: false};
-    return {icon: {path: g.SymbolPath.CIRCLE, scale: sel ? 10 : saved ? 7.5 : 6, fillColor: colorOf(w), fillOpacity: 1,
-      strokeColor: sel ? COLORS.sel : saved ? COLORS.gold : '#0d1b2a', strokeWeight: sel ? 4 : saved ? 3 : 1.5},
-      zIndex: sel ? 800 : saved ? 700 : kindOf(w) === 'orphan' ? 550 : kindOf(w) === 'swd' ? 500 : 400, title: title(w)};
+  function schedule() { cancelAnimationFrame(raf); raf = requestAnimationFrame(paint); }
+  function rebuild() {
+    pts = [];
+    for (const w of wells) {
+      if (!hasGPS(w)) continue;
+      if (!(w.sid === selectedId || S.saved[w.sid] || passesFilters(w))) continue;
+      const [x, y] = world(w.lat, w.lon); pts.push({w, x, y});
+    }
+    const rank = w => w.sid === selectedId ? 4 : S.saved[w.sid] ? 3 : kindOf(w) === 'orphan' ? 2 : kindOf(w) === 'swd' ? 1 : 0;
+    pts.sort((a, b) => rank(a.w) - rank(b.w));   // important dots drawn last (on top)
+    schedule();
   }
-  function styleLat(f) {
-    const w = byId.get(f.getId());
-    const on = w && S.showLateral && w.sid === selectedId;
-    return {visible: !!on, strokeColor: w ? (w.sid === selectedId ? COLORS.sel : colorOf(w)) : '#fff', strokeWeight: 3, strokeOpacity: .95, clickable: false};
+  // view geometry: canvas top-left in div pixels, and world->canvas transform
+  function view() {
+    const proj = ov.getProjection && ov.getProjection(); if (!proj) return null;
+    const d = $('#map'), W = d.clientWidth, H = d.clientHeight, ctr = map.getCenter(); if (!ctr || !W) return null;
+    const z = map.getZoom(), sc = 2 ** z, cp = proj.fromLatLngToDivPixel(ctr), [wx, wy] = world(ctr.lat(), ctr.lng());
+    return {W, H, z, sc, left: cp.x - W / 2 - M, top: cp.y - H / 2 - M, ox: wx * sc - (W / 2 + M), oy: wy * sc - (H / 2 + M)};
   }
-  function setWells(list) {
-    if (!ready) return;
-    map.data.forEach(f => map.data.remove(f)); lat.forEach(f => lat.remove(f));
-    map.data.addGeoJson({type: 'FeatureCollection', features: list.filter(hasGPS).map(w => ({type: 'Feature', id: w.sid, properties: {}, geometry: {type: 'Point', coordinates: [w.lon, w.lat]}}))});
-    lat.addGeoJson({type: 'FeatureCollection', features: list.filter(w => hasGPS(w) && w.horiz && w.blat != null).map(w => ({type: 'Feature', id: w.sid, properties: {}, geometry: {type: 'LineString', coordinates: [[w.lon, w.lat], [w.blon, w.blat]]}}))});
+  function paint() {
+    const v = view(); if (!v) return;
+    const dpr = devicePixelRatio || 1, cw = v.W + 2 * M, ch = v.H + 2 * M;
+    if (cv.width !== Math.round(cw * dpr) || cv.height !== Math.round(ch * dpr)) { cv.width = Math.round(cw * dpr); cv.height = Math.round(ch * dpr); cv.style.width = cw + 'px'; cv.style.height = ch + 'px'; }
+    cv.style.left = v.left + 'px'; cv.style.top = v.top + 'px';
+    cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, cw, ch);
+    const z = v.z, r0 = z >= 18 ? 6.5 : z >= 15 ? 6 : z >= 12 ? 5.5 : z >= 10 ? 4.5 : z >= 8 ? 3.5 : 2.6;
+    // lateral of the selected well (optional, dashed)
+    const lw = S.showLateral && selectedId && byId.get(selectedId);
+    if (lw && lw.horiz && lw.blat != null && hasGPS(lw)) {
+      const [ax, ay] = world(lw.lat, lw.lon), [bx, by] = world(lw.blat, lw.blon);
+      const a = [ax * v.sc - v.ox, ay * v.sc - v.oy], b = [bx * v.sc - v.ox, by * v.sc - v.oy];
+      cx.setLineDash([8, 6]); cx.lineWidth = 3; cx.strokeStyle = COLORS.sel; cx.beginPath(); cx.moveTo(...a); cx.lineTo(...b); cx.stroke(); cx.setLineDash([]);
+      cx.beginPath(); cx.arc(b[0], b[1], 5, 0, 7); cx.fillStyle = COLORS.sel; cx.fill();
+      const lab = lateralLabel(lw); cx.font = '600 12px system-ui'; const tw = cx.measureText(lab).width, lx = b[0] + 10, ly = b[1] + 4;
+      cx.fillStyle = 'rgba(13,27,42,.9)'; cx.fillRect(lx - 6, ly - 14, tw + 12, 20); cx.fillStyle = '#fff'; cx.fillText(lab, lx, ly);
+    }
+    // plain dots batched by colour (one path per colour = fast); selected/saved drawn individually on top
+    const batches = new Map(), special = [];
+    for (const p of pts) {
+      const x = p.x * v.sc - v.ox, y = p.y * v.sc - v.oy;
+      if (x < -10 || y < -10 || x > cw + 10 || y > ch + 10) continue;
+      if (p.w.sid === selectedId || S.saved[p.w.sid]) { special.push([p.w, x, y]); continue; }
+      const col = colorOf(p.w); let path = batches.get(col); if (!path) batches.set(col, path = new Path2D());
+      path.moveTo(x + r0, y); path.arc(x, y, r0, 0, 6.2832);
+    }
+    cx.lineWidth = z >= 10 ? 1.5 : 1; cx.strokeStyle = '#0d1b2a';
+    batches.forEach((path, col) => { cx.fillStyle = col; cx.fill(path); cx.stroke(path); });
+    for (const [w, x, y] of special) {
+      const sel = w.sid === selectedId; cx.beginPath(); cx.arc(x, y, sel ? r0 + 5 : r0 + 2, 0, 7); cx.fillStyle = colorOf(w); cx.fill();
+      cx.lineWidth = sel ? 4 : 3; cx.strokeStyle = sel ? COLORS.sel : COLORS.gold; cx.stroke();
+    }
   }
+  function hit(la, lo) {   // nearest visible well within ~20px of a tap
+    const v = view(); if (!v) return null;
+    const [tx, ty] = world(la, lo), sx = tx * v.sc - v.ox, sy = ty * v.sc - v.oy;
+    let best = null, bd = 20 * 20;
+    for (const p of pts) { const d = (p.x * v.sc - v.ox - sx) ** 2 + (p.y * v.sc - v.oy - sy) ** 2; if (d < bd) { bd = d; best = p.w.sid; } }
+    return best;
+  }
+  function setWells() { if (ready) rebuild(); }
   function setPins(pins) {
     if (!ready) return; pinsLayer.forEach(f => pinsLayer.remove(f));
     pins.forEach(p => pinsLayer.add({id: p.id, geometry: new g.Data.Point({lat: p.lat, lng: p.lon})}));
   }
   function setMe(p) { if (!ready) return; meLayer.forEach(f => meLayer.remove(f)); meLayer.add({id: 'me', geometry: new g.Data.Point({lat: p.lat, lng: p.lon})}); }
-  function refresh() { if (ready) { map.data.setStyle(styleWell); lat.setStyle(styleLat); } }
+  function refresh() { if (ready) rebuild(); }
   function focus(la, lo, z, mark) {
     if (!ready) { pending = [la, lo, z, mark]; return; }
     if (z && map.getZoom() < z) map.setZoom(z);
@@ -759,8 +804,8 @@ const GoogleMapView = (() => {
     map.fitBounds(bnd, {top: 140, left: 60, right: 90, bottom: Math.round(Math.min(innerHeight * 0.6, h - 200) + 24)});
   }
   function nextType() { if (!ready) return; ti = (ti + 1) % types.length; map.setMapTypeId(types[ti]); toast({hybrid: 'Satellite + roads', satellite: 'Satellite only', roadmap: 'Road map'}[types[ti]]); }
-  function resize() { /* Google Maps handles container resizes itself */ }
-  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize};
+  function resize() { schedule(); }
+  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize, _hit: hit, _count: () => pts.length};
 })();
 
 

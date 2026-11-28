@@ -25,8 +25,11 @@ FAKE_GMAPS = r"""
    remove(x){ this.f=this.f.filter(y=>y!==x); } forEach(fn){ this.f.slice().forEach(fn); } }
  Data.Point = class{ constructor(ll){ this.ll=ll; } };
  class Map{ constructor(el,o){ ev(this); this.z=o.zoom; this.data=new Data(); window.__fake.map=this; el.style.background='#3b4a3a'; }
-   getZoom(){return this.z;} setZoom(z){this.z=z; this._fire('zoom_changed');} panTo(c){this.c=c;} setMapTypeId(t){this.t=t;} }
- window.google={maps:{Map,Data,Point:class{constructor(x,y){}},SymbolPath:{CIRCLE:0}}};
+   getZoom(){return this.z;} setZoom(z){this.z=z; this._fire('zoom_changed'); this._fire('bounds_changed');} panTo(c){this.c=c; this._fire('bounds_changed');} setMapTypeId(t){this.t=t;}
+   getCenter(){ const c=this.c||{lat:31.95,lng:-102.1}; return {lat:()=>c.lat, lng:()=>c.lng}; } }
+ class OverlayView{ setMap(m){ this.m=m; this._pane=document.createElement('div'); m._el=m._el; document.getElementById('map').appendChild(this._pane); this.onAdd(); window.__fake.ov=this; setTimeout(()=>this.draw(),0); }
+   getPanes(){ return {overlayLayer:this._pane}; } getProjection(){ return {fromLatLngToDivPixel:()=>({x:0,y:0})}; } }
+ window.google={maps:{Map,Data,OverlayView,Point:class{constructor(x,y){}},SymbolPath:{CIRCLE:0}}};
  const cb = new URL(document.currentScript.src).searchParams.get('callback'); window[cb]();
 })();
 """
@@ -70,6 +73,9 @@ def run():
             page.on("console", lambda m: m.type == "error" and "ERR_TUNNEL" not in m.text and console.append(m.text))
             page.on("pageerror", lambda e: console.append(str(e)))
             page.route("**/data/wells.json", lambda r: r.fulfill(path=SAMPLE, content_type="application/json"))
+            if mode == "nokey":
+                page.route("**/config.js", lambda r: r.fulfill(content_type="text/javascript",
+                           body="window.NWF_CONFIG={googleMapsApiKey:'',startCenter:{lat:31.95,lng:-102.1},startZoom:9};"))
             if mode == "fakemap":
                 page.route("**/config.js", lambda r: r.fulfill(content_type="text/javascript",
                            body="window.NWF_CONFIG={googleMapsApiKey:'TEST',startCenter:{lat:31.95,lng:-102.1},startZoom:9};"))
@@ -230,12 +236,14 @@ def run():
                 page.click("#zoutBtn"); page.click("#zoutBtn"); page.wait_for_timeout(200)
                 page.screenshot(path=f"{SHOTS}/canvas_map.png")
             else:
-                f = page.evaluate("window.__fake.features")
-                check(f >= 80, f"[fakemap] {f} map features added (wells + laterals)")
-                check(page.evaluate("window.__fake.styled") > 0, "[fakemap] style function ran without error")
-                # click a well on the map
-                sid = page.evaluate("window.__nwf.wells[0].sid")
-                page.evaluate(f"__fake.map.data._fire('click', {{feature: {{getId: () => '{sid}'}}}})")
+                f = page.evaluate("window.__nwf.MapView._count()")
+                check(f >= 40, f"[fakemap] {f} wells painted on the canvas overlay")
+                # tap right on a well: canvas hit test should find it
+                w0 = page.evaluate("(() => { const w = window.__nwf.wells.find(x => x.lat); return [w.sid, w.lat, w.lon]; })()")
+                page.evaluate(f"__fake.map.panTo({{lat: {w0[1]}, lng: {w0[2]}}})"); page.evaluate("__fake.map.setZoom(16)")
+                got = page.evaluate(f"window.__nwf.MapView._hit({w0[1]}, {w0[2]})")
+                check(got is not None, f"[fakemap] tap hit-test finds a well ({got})")
+                page.evaluate(f"__fake.map._fire('click', {{latLng: {{lat: () => {w0[1]}, lng: () => {w0[2]}}}}})")
                 page.wait_for_timeout(300)
                 check(page.is_visible("#sheet.open"), "[fakemap] tapping a dot opens the card")
                 page.evaluate("__fake.map._fire('contextmenu', {latLng: {lat: () => 31.9, lng: () => -102.2}})")
