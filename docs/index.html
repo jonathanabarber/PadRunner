@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=9">
 <script src="config.js"></script>
 </head>
 <body>
@@ -96,6 +96,12 @@
           <label class="btn">Import<input id="importFile" type="file" accept="application/json" hidden></label></div>
         </div>
         <div class="card">
+          <h3>Leave-from spots</h3>
+          <p class="muted">Home, man camp, the yard… Pick one under “Leaving from” on any well to see when to head out.</p>
+          <div id="placeList"></div>
+          <button id="addPlace" class="btn">＋ Add a spot</button>
+        </div>
+        <div class="card">
           <h3>Profile</h3>
           <p class="muted">Shown on your drive log and exports.</p>
           <label class="flabel" for="p_name">Name</label><input id="p_name" class="text" autocomplete="name" placeholder="Jonathan Barber">
@@ -170,6 +176,6 @@
   <div id="viewer" class="viewer hidden"><img id="viewerImg" alt="Fuel receipt"><button class="iconbtn round" id="viewerClose" aria-label="Close">✕</button></div>
   <div id="toast" class="toast"></div>
 </div>
-<script src="app.js"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>

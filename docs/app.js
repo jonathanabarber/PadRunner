@@ -12,7 +12,7 @@ const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', or
 // ------------------------------------------------------------ saved state (this phone only)
 const KEY = 'nwf.v1';
 const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', history: [], drives: [], profile: {}, showLateral: false,
-  rateOverride: null, autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveFrom: 'here',
+  rateOverride: null, autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveFrom: 'here', arriveBy: '06:00',
   filters: {days: 0, hide: {}, horiz: false, op: '', county: ''}}, load());
 if (!S.filters.hide) { S.filters.hide = {}; delete S.filters.type; delete S.filters.spud; }   // older saves
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
@@ -305,55 +305,91 @@ function calURL(leave, arrive, w) {
     details: `Arrive by ${hm(arrive)} · ${w.operator || ''}\nAPI ${w.api || '—'}\nNavigate: https://www.google.com/maps/dir/?api=1&destination=${w.lat},${w.lon}`, location: `${w.lat},${w.lon}`});
   return 'https://calendar.google.com/calendar/render?' + q;
 }
-function openLeaveBy(id) {
-  const w = wellById(id); if (!w || !hasGPS(w)) return;
-  const now = new Date(), def = new Date(now); def.setHours(6, 0, 0, 0); if (def <= now) def.setDate(def.getDate() + 1);
-  let day = def.getDate() === now.getDate() ? 0 : 1, timeStr = '06:00', from = S.leaveFrom, seq = 0, res = null;
-  if (from !== 'here' && !S.places.some(p => p.id === from)) from = 'here';
-  const fromOpts = () => `<option value="here"${from === 'here' ? ' selected' : ''}>My current location</option>` +
-    S.places.map(p => `<option value="${p.id}"${from === p.id ? ' selected' : ''}>${esc(p.name)}</option>`).join('');
-  openForm({title: 'Arrive by', save: 'Done', html: `
-    <p class="muted" style="margin-top:-4px">${esc(title(w))}</p>
-    <div class="row lb"><div class="seg" id="lbDay"><button data-v="0">Today</button><button data-v="1">Tomorrow</button></div>
-      <input id="lbTime" class="text" type="time" value="${timeStr}" style="max-width:140px"></div>
-    <label class="flabel" for="lbFrom">Leaving from</label>
-    <div class="row"><select id="lbFrom" class="text grow">${fromOpts()}</select><button class="btn" id="lbAddPlace" title="Save my location">＋ Save spot</button></div>
-    <div class="leaveout" id="lbOut"><p class="muted">Getting drive time…</p></div>`,
-    onOpen: body => {
-      const paintSeg = (sel, v) => body.querySelectorAll(sel + ' button').forEach(b => b.classList.toggle('on', b.dataset.v === String(v)));
-      const calc = async () => {
-        paintSeg('#lbDay', day);
-        const [h, m] = (body.querySelector('#lbTime').value || '06:00').split(':').map(Number);
-        const arrive = new Date(); arrive.setHours(h, m, 0, 0); arrive.setDate(arrive.getDate() + day);
-        const out = body.querySelector('#lbOut'), my = ++seq;
-        const o = from === 'here' ? await getOrigin() : S.places.find(p => p.id === from);
-        if (my !== seq) return;
-        if (!o) { out.innerHTML = '<p class="muted">Turn on location, or save a starting spot (＋ Save spot) to work this out.</p>'; return; }
-        if (!res || res.key !== `${from}|${o.lat.toFixed(3)},${o.lon.toFixed(3)}`) {
-          out.innerHTML = '<p class="muted">Getting drive time…</p>';
-          const r = await routeTime(o, w, arrive.getTime() - 2 * HOUR); if (my !== seq) return;
-          res = {...r, key: `${from}|${o.lat.toFixed(3)},${o.lon.toFixed(3)}`};
-        }
-        const leave = arrive.getTime() - res.min * 60000, late = leave < Date.now();
-        const dayWord = t => { const d = new Date(t), t0 = new Date(); t0.setHours(0, 0, 0, 0); const n = Math.round((new Date(d).setHours(0, 0, 0, 0) - t0) / DAY); return n === 0 ? 'today' : n === 1 ? 'tomorrow' : d.toLocaleDateString([], {weekday: 'short', month: 'numeric', day: 'numeric'}); };
-        const soon = leave - Date.now() < 24 * HOUR;
-        out.innerHTML = `<div class="leavebig${late ? ' late' : ''}"><small>${late ? 'You should have left at' : 'Leave by'}</small><b>${hm(leave)}</b><small>${dayWord(leave)}</small></div>
-          <p class="muted center">${durTxt(res.min)} drive · ${res.mi} mi${res.src === 'google' ? '' : ' (estimated)'}<br>Arrive ${hm(arrive)} ${dayWord(arrive)}</p>
-          ${late ? '' : `${isAndroid && soon ? `<a class="btn primary wide" id="lbAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}">⏰ Set alarm for ${hm(leave)}</a>` : ''}
-          <a class="btn wide${isAndroid && soon ? '' : ' primary'}" id="lbCal" href="${calURL(leave, arrive.getTime(), w)}" target="_blank" rel="noopener">📅 Add to calendar</a>`}`;
-      };
-      body.querySelector('#lbDay').onclick = e => { const b = e.target.closest('button'); if (b) { day = +b.dataset.v; calc(); } };
-      body.querySelector('#lbTime').onchange = calc;
-      body.querySelector('#lbFrom').onchange = e => { from = e.target.value; S.leaveFrom = from; save(); calc(); };
-      body.querySelector('#lbAddPlace').onclick = async () => {
-        const o = await getOrigin(); if (!o) return toast("Couldn't get your location");
-        const name = (prompt('Name this spot (e.g. Man camp, Home)', S.places.length ? '' : 'Man camp') || '').trim(); if (!name) return;
-        const p = {id: 'pl' + Date.now().toString(36), name, lat: o.lat, lon: o.lon}; S.places.push(p); from = S.leaveFrom = p.id; save();
-        body.querySelector('#lbFrom').innerHTML = fromOpts(); toast(`Saved “${name}”`); calc();
-      };
-      calc();
-    },
-    onSave: () => true});
+// ---- Arrive by / Leave by on the well card
+const routeCache = new Map();
+function placeOpts(sel) {
+  return `<option value="here"${sel === 'here' ? ' selected' : ''}>My location</option>` +
+    S.places.map(p => `<option value="${p.id}"${sel === p.id ? ' selected' : ''}>${esc(p.name)}</option>`).join('') +
+    '<option value="__add">＋ Add a spot…</option>';
+}
+function nextArrival(hhmm) {   // next time the clock hits hh:mm (today, or tomorrow if it's already past)
+  const [h, m] = (hhmm || '06:00').split(':').map(Number), a = new Date(); a.setHours(h, m, 0, 0);
+  if (a.getTime() <= Date.now()) a.setDate(a.getDate() + 1);
+  return a.getTime();
+}
+function dayWord(t) { const t0 = new Date(); t0.setHours(0, 0, 0, 0); const n = Math.round((new Date(t).setHours(0, 0, 0, 0) - t0) / DAY); return n === 0 ? 'today' : n === 1 ? 'tomorrow' : new Date(t).toLocaleDateString([], {weekday: 'short'}); }
+let arrSeq = 0;
+async function calcArrive(w) {
+  const box = $('#arrBox'); if (!box) return;
+  const my = ++arrSeq, out = $('#arrOut');
+  if (S.leaveFrom !== 'here' && !S.places.some(p => p.id === S.leaveFrom)) S.leaveFrom = 'here';
+  const arrive = nextArrival(S.arriveBy);
+  const o = S.leaveFrom === 'here' ? await getOrigin() : S.places.find(p => p.id === S.leaveFrom);
+  if (my !== arrSeq) return;
+  if (!o) { out.innerHTML = '<span class="muted">Turn on location or pick a saved spot</span>'; return; }
+  const key = `${o.lat.toFixed(3)},${o.lon.toFixed(3)}|${w.sid}|${new Date(arrive).getHours()}`;
+  let r = routeCache.get(key);
+  if (!r) {
+    const mi = miles(o.lat, o.lon, w.lat, w.lon) * 1.3; paintLeave(w, arrive, {min: Math.ceil(mi / 50 * 60), mi: +mi.toFixed(1), src: 'est'}, true);
+    r = await routeTime(o, w, arrive - 2 * HOUR); if (my !== arrSeq) return;
+    if (r.src === 'google') routeCache.set(key, r);
+  }
+  paintLeave(w, arrive, r, false);
+}
+function paintLeave(w, arrive, r, loading) {
+  const out = $('#arrOut'); if (!out) return;
+  const leave = arrive - r.min * 60000, late = leave < Date.now(), soon = leave - Date.now() < 24 * HOUR;
+  out.innerHTML = `<div class="lv${late ? ' late' : ''}"><small>${late ? 'Should have left' : 'Leave by'}</small><b>${hm(leave)}</b><small>${dayWord(leave)}</small></div>
+    <div class="lvinfo"><b>${loading ? '~' : ''}${durTxt(r.min)}</b> drive<br><span class="muted">${r.mi} mi${r.src === 'google' || loading ? '' : ' · est.'}</span></div>
+    <div class="lvbtns">${!late && isAndroid && soon ? `<a class="btn sm" id="arrAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}" title="Set alarm">⏰</a>` : ''}
+      ${late ? '' : `<a class="btn sm" id="arrCal" href="${calURL(leave, arrive, w)}" target="_blank" rel="noopener" title="Add to calendar">📅</a>`}</div>`;
+}
+function bindArrive(w) {
+  const t = $('#arrTime'), f = $('#arrFrom'); if (!t) return;
+  t.onchange = () => { if (t.value) { S.arriveBy = t.value; save(); calcArrive(w); } };
+  f.onchange = async () => {
+    if (f.value === '__add') { f.value = S.leaveFrom; const p = await addPlaceFlow(); if (p) { S.leaveFrom = p.id; save(); } f.innerHTML = placeOpts(S.leaveFrom); }
+    else { S.leaveFrom = f.value; save(); }
+    calcArrive(w);
+  };
+  calcArrive(w);
+}
+// ---- saved leave-from spots (Home, Man camp…)
+async function geocode(q) {
+  const m = q.match(/^\s*(-?\d{1,2}\.\d+)\s*[, ]\s*(-?\d{2,3}\.\d+)\s*$/);
+  if (m) return {lat: +m[1], lon: Math.abs(+m[2]) > 90 && +m[2] > 0 ? -m[2] : +m[2]};
+  if (!(hasKey && window.google && google.maps && google.maps.Geocoder)) return null;
+  try { const r = await new google.maps.Geocoder().geocode({address: q, region: 'us'}); const l = r.results[0].geometry.location; return {lat: l.lat(), lon: l.lng(), label: r.results[0].formatted_address}; }
+  catch (e) { console.warn('geocode', e); return null; }
+}
+function addPlaceFlow() {
+  return new Promise(res => {
+    let done = false; const fin = v => { if (!done) { done = true; res(v); } };
+    openForm({title: 'Add a leave-from spot', save: 'Save', html: `
+      <label class="flabel" for="plName">Name</label><input id="plName" class="text" placeholder="Man camp, Home, Yard…">
+      <label class="flabel" for="plAddr">Address or coordinates</label><input id="plAddr" class="text" placeholder="123 Main St, Midland TX — or 31.99, -102.08">
+      <button class="btn wide" id="plHere" style="margin-top:10px">📍 Use where I am right now</button><p class="muted" id="plMsg"></p>`,
+      onOpen: body => { body.querySelector('#plHere').onclick = async () => { const o = await getOrigin(); if (!o) return toast("Couldn't get your location");
+        body.querySelector('#plAddr').value = `${o.lat.toFixed(6)}, ${o.lon.toFixed(6)}`; body.querySelector('#plMsg').textContent = 'Using your current location'; }; },
+      onSave: body => {
+        const name = body.querySelector('#plName').value.trim() || 'My spot', q = body.querySelector('#plAddr').value.trim(), msg = body.querySelector('#plMsg');
+        if (!q) { msg.textContent = 'Type an address, or tap “Use where I am right now”.'; return false; }
+        msg.textContent = 'Looking up…';
+        geocode(q).then(g => {
+          if (!g) { msg.textContent = "Couldn't find that address. Try adding the town and TX, or use where you are right now."; return; }
+          const p = {id: 'pl' + Date.now().toString(36), name, lat: g.lat, lon: g.lon, addr: g.label || q};
+          S.places.push(p); save(); renderPlaces(); $('#form').classList.add('hidden'); toast(`Saved “${name}”`); fin(p);
+        });
+        return false;   // close only after the lookup works
+      }});
+    $('#formCancel').addEventListener('click', () => fin(null), {once: true});
+  });
+}
+function renderPlaces() {
+  const el = $('#placeList'); if (!el) return;
+  el.innerHTML = S.places.length ? S.places.map(p => `<div class="placerow"><span><b>${esc(p.name)}</b><br><small class="muted">${esc(p.addr || fmtLL(p.lat, p.lon))}</small></span>
+    <button class="btn sm" data-delplace="${p.id}" aria-label="Delete">✕</button></div>`).join('') : '<p class="muted">None yet. Add your home or man camp to plan drives from there.</p>';
+  el.querySelectorAll('[data-delplace]').forEach(b => b.onclick = () => { S.places = S.places.filter(p => p.id !== b.dataset.delplace); if (S.leaveFrom === b.dataset.delplace) S.leaveFrom = 'here'; save(); renderPlaces(); });
 }
 async function logTrip(id, round) {
   const w = wellById(id); if (!w) return;
@@ -583,9 +619,12 @@ function selectWell(id, fly) {
     ${vis.length ? `<p class="visits">Visited ${vis.length}× · last ${dayLabel(vis[0].at).toLowerCase()}</p>` : ''}
     <div class="big">
       ${hasGPS(w) ? `<a class="btn primary nav" id="bNav" href="${navURL(w.lat, w.lon)}" target="_blank" rel="noopener">➤ Navigate</a>` : '<button class="btn nav" disabled>No GPS yet</button>'}
-      <button class="btn" id="bHere" title="Log that I'm on location">✓ Here</button>
       <button class="btn" id="bSave">${saved ? '★' : '☆'}</button>
     </div>
+    ${hasGPS(w) ? `<div class="arrive" id="arrBox">
+      <div class="arrin"><label><small>Arrive by</small><input id="arrTime" type="time" value="${S.arriveBy || '06:00'}"></label>
+        <label><small>Leaving from</small><select id="arrFrom">${placeOpts(S.leaveFrom)}</select></label></div>
+      <div class="arrout" id="arrOut"><span class="muted">Figuring drive time…</span></div></div>` : ''}
     <div class="grid">
       <div><span>API</span><b class="copy" data-copy="${esc(w.api || '')}">${esc(w.api || '—')}</b></div>
       <div><span>Well type</span><b>${esc(KIND_LABEL[k])}${w.type && KIND_LABEL[k] !== w.type ? ` <small class="muted">${esc(w.type)}</small>` : ''}${w.horiz ? ' · Horiz.' : ''}</b></div>
@@ -605,14 +644,12 @@ function selectWell(id, fly) {
     <div class="row">
       <button class="btn" id="bNote">${note ? 'Edit note' : '✎ Add note'}</button>
       ${w.horiz && w.blat != null && hasGPS(w) ? `<button class="btn${S.showLateral ? ' on' : ''}" id="bLat">${S.showLateral ? 'Hide wellbore' : 'Show wellbore'}</button>` : ''}
-      ${hasGPS(w) ? '<button class="btn" id="bLeave">⏰ Arrive by</button>' : ''}
       <button class="btn" id="bShare">Share</button>
       ${hasGPS(w) ? `<a class="btn" href="${satURL(w.lat, w.lon)}" target="_blank" rel="noopener">Satellite</a>` : ''}
     </div>`;
   const nav = $('#bNav'); if (nav) nav.addEventListener('click', e => onNavigate(id, nav.href, e));
-  $('#bHere').onclick = () => { logVisit(id, 'here'); selectWell(id); };
+  if (hasGPS(w)) bindArrive(w);
   $('#bSave').onclick = () => { if (S.saved[id]) delete S.saved[id]; else S.saved[id] = {at: Date.now(), snap: snapOf(w)}; save(); renderSaved(); selectWell(id); toast(S.saved[id] ? 'Saved' : 'Removed from saved'); };
-  const blv = $('#bLeave'); if (blv) blv.onclick = () => openLeaveBy(id);
   $('#bShare').onclick = () => share(`${title(w)} (${w.operator})`, `API ${w.api || '—'}${hasGPS(w) ? `\n${fmtLL(w.lat, w.lon)}\nhttps://www.google.com/maps/search/?api=1&query=${w.lat},${w.lon}` : ''}`);
   const bl = $('#bLat'); if (bl) bl.onclick = () => { S.showLateral = !S.showLateral; save(); if (S.showLateral) MapView.fit(w.lat, w.lon, w.blat, w.blon); MapView.refresh(); selectWell(id); };
   $('#bNote').onclick = () => openDialog({title: 'Note for ' + title(w), name: null, note: note || '', del: !!note,
@@ -673,6 +710,8 @@ function bindCopy() { $$('#sheetBody [data-copy]').forEach(b => b.onclick = () =
 // ------------------------------------------------------------ sheets, dialogs, views
 function openSheet(sel) { closeSheets(sel); $(sel).classList.remove('peek'); $(sel).scrollTop = 0; $(sel).classList.add('open'); $(sel).setAttribute('aria-hidden', 'false'); }
 // Card can be tucked down to a small tab (tap the handle or swipe down on it), and pulled back up the same way.
+// Tapping empty map keeps the selected well: the card just tucks down. Only picking another well (or swiping the tab away) clears it.
+function mapTapEmpty() { const sh = $('#sheet'); if (selectedId && sh.classList.contains('open')) sheetPeek(sh, true); else closeSheets(); }
 function sheetPeek(el, on) { el.classList.toggle('peek', on); if (on) el.scrollTop = 0; }
 [$('#sheet')].forEach(el => {
   const g = el.querySelector('.grab'); if (!g) return;
@@ -838,7 +877,7 @@ const GoogleMapView = (() => {
     meLayer = new g.Data({map});
     meLayer.setStyle(() => ({icon: {path: g.SymbolPath.CIRCLE, scale: 8, fillColor: '#4fc3f7', fillOpacity: 1, strokeColor: '#fff', strokeWeight: 3}, zIndex: 1000, clickable: false}));
     map.addListener('contextmenu', e => newPin(e.latLng.lat(), e.latLng.lng()));   // long-press on phones
-    map.addListener('click', e => { const id = e && e.latLng ? hit(e.latLng.lat(), e.latLng.lng()) : null; id ? pickWell(id) : closeSheets(); });
+    map.addListener('click', e => { const id = e && e.latLng ? hit(e.latLng.lat(), e.latLng.lng()) : null; id ? pickWell(id) : mapTapEmpty(); });
     map.addListener('bounds_changed', schedule);
     ready = true;
     if (wells.length) setWells(wells);
@@ -1019,7 +1058,7 @@ const CanvasMapView = (() => {
       if (P.size === 1 && start && !pinch) { const p = pos(e), dx = p[0] - start.p[0], dy = p[1] - start.p[1]; if (Math.hypot(dx, dy) > 8) { moved = true; clearTimeout(lp); }
         if (moved) { const [x0, y0] = px(start.c.lat, start.c.lon); c = unpx(x0 - dx, y0 - dy); draw(); } } });
     const up = e => { P.delete(e.pointerId); clearTimeout(lp);
-      if (!P.size) { if (!moved && start) { const h = hit(...start.p); if (h?.well) pickWell(h.well); else if (h?.pin) selectPin(h.pin); else closeSheets(); } start = null; pinch = null; } };
+      if (!P.size) { if (!moved && start) { const h = hit(...start.p); if (h?.well) pickWell(h.well); else if (h?.pin) selectPin(h.pin); else mapTapEmpty(); } start = null; pinch = null; } };
     cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', e => { P.delete(e.pointerId); clearTimeout(lp); start = null; pinch = null; });
     cv.addEventListener('wheel', e => { e.preventDefault(); zoomAt(z - Math.sign(e.deltaY) * 0.5, ...pos(e)); }, {passive: false});
     cv.addEventListener('dblclick', e => zoomAt(z + 1, ...pos(e)));
@@ -1080,6 +1119,7 @@ function wire() {
   $('#rateOverride').value = S.rateOverride || '';
   $('#rateOverride').oninput = e => { const v = parseFloat(e.target.value); S.rateOverride = v > 0 ? v : null; save(); renderDrives(); };
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
+  renderPlaces(); $('#addPlace').onclick = () => addPlaceFlow();
   $('#autoArrive').checked = S.autoArrive !== false; $('#autoArrive').onchange = e => { S.autoArrive = e.target.checked; save(); };
   $('#clearHist').onclick = () => openForm({title: 'Clear visit history?', html: `<p class="muted">Removes all ${S.history.length} visits from this phone. Drive logs and saved wells stay.</p>`, save: 'Clear',
     onSave: () => { S.history = []; save(); renderHistory(); toast('History cleared'); }});
@@ -1126,5 +1166,5 @@ if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__nwf = {S, pickWell, sheetPeek, closeSheets, logTrip, resumePending, openLeaveBy, routeTime, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();
