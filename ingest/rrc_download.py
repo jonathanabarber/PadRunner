@@ -46,33 +46,43 @@ def try_direct(url, out_dir):
     return [path]
 
 
+SKIP_RE = re.compile(r"test|readme|layout|manual", re.I)
+MIN_BYTES = 20_000
+
+
 def browser_download(url, out_dir):
+    """Open the RRC share page, list every file, download the real data file(s).
+    Share folders can also hold small test/readme files; those are skipped."""
     from playwright.sync_api import sync_playwright
     saved = []
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(accept_downloads=True)
         page.goto(url, wait_until="networkidle", timeout=120_000)
-        links = [a for a in page.locator("a").all() if FILE_RE.search(a.inner_text() or "")]
-        if not links:
-            # Some GoAnywhere shares: tick "select all", then press Download.
+        links = [(a.inner_text().strip(), a) for a in page.locator("a").all()
+                 if FILE_RE.search(a.inner_text() or "")]
+        print("files on page: " + ", ".join(t for t, _ in links), file=sys.stderr)
+        cands = [(t, a) for t, a in links if not SKIP_RE.search(t)] or links
+        if not cands:
             boxes = page.locator("input[type=checkbox]")
             if boxes.count():
                 boxes.first.check()
-            links = [page.get_by_role("button", name=re.compile("download", re.I)).first,
-                     page.get_by_role("link", name=re.compile("download", re.I)).first]
-        for link in links:
+            cands = [("download", page.get_by_role("button", name=re.compile("download", re.I)).first)]
+        for name, link in cands:
             try:
-                with page.expect_download(timeout=300_000) as dl:
+                with page.expect_download(timeout=900_000) as dl:
                     link.click()
                 d = dl.value
                 path = os.path.join(out_dir, d.suggested_filename)
                 d.save_as(path)
-                saved.append(path)
+                size = os.path.getsize(path)
+                print(f"downloaded {d.suggested_filename}: {size:,} bytes", file=sys.stderr)
+                if size >= MIN_BYTES:
+                    saved.append(path)
+                else:
+                    os.remove(path)
             except Exception as e:  # try the next candidate
-                print(f"skip: {e}", file=sys.stderr)
-            if saved:
-                break
+                print(f"skip {name}: {e}", file=sys.stderr)
         if not saved:
             page.screenshot(path=os.path.join(out_dir, "rrc_page.png"), full_page=True)
             with open(os.path.join(out_dir, "rrc_page.html"), "w") as fh:
