@@ -1,0 +1,53 @@
+name: Daily RRC permit update
+
+on:
+  schedule:
+    # GitHub schedules run on UTC. Both runs are safe: nothing is committed if the RRC file hasn't changed.
+    - cron: "17 6 * * *"     # ~12:17 AM Central (CST) / 1:17 AM (CDT): the midnight update
+    - cron: "17 11 * * *"    # ~5:17 AM CST / 6:17 AM CDT: catch-up in case the RRC posted late
+  workflow_dispatch: {}       # "Run workflow" button for a manual update
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install browser for the RRC download page
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Download today's RRC drilling permit file
+        run: python ingest/rrc_download.py --out downloads | tee downloads.txt
+      - name: Parse and update the well list
+        run: |
+          args=""
+          while read -r f; do args="$args --input $f"; done < downloads.txt
+          python ingest/rrc_ingest.py $args
+      - name: Add orphan wells (RRC monthly list)
+        continue-on-error: true
+        run: |
+          pip install openpyxl
+          python ingest/rrc_orphans.py
+      - name: Fill missing coordinates from the RRC well map
+        continue-on-error: true
+        run: python ingest/rrc_locations.py
+      - name: Save changes
+        run: |
+          git config user.name "padrunner-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/permits.json docs/data
+          git diff --cached --quiet || git commit -m "RRC permits $(date -u +%F)"
+          git push
+      - name: Keep debug files if the download failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rrc-debug
+          path: downloads/

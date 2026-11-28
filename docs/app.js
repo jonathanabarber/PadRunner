@@ -1,0 +1,934 @@
+/* PadRunner: Texas wells on a map, visit history and a tax drive log.
+   Plain JavaScript, no build step. Data: data/wells.json (made daily by ingest/rrc_ingest.py). */
+(() => {
+'use strict';
+const CFG = window.NWF_CONFIG || {};
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const DAY = 864e5, HOUR = 36e5;
+const COLORS = {well: '#ffffff', swd: '#66bb6a', ws: '#4fc3f7', orphan: '#ef5350', oth: '#90a4ae', gold: '#fbc02d', pin: '#ba68c8', sel: '#ff9800'};
+const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', orphan: 'Orphan well', oth: 'Other'};
+
+// ------------------------------------------------------------ saved state (this phone only)
+const KEY = 'nwf.v1';
+const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', history: [], drives: [], profile: {}, showLateral: false,
+  rateOverride: null, autoArrive: true, driveAuto: 'ask', driveAskAfter: 0,
+  filters: {days: 0, type: 'all', horiz: false, op: '', county: ''}}, load());
+if (!('type' in S.filters)) { S.filters.type = 'all'; S.filters.days = 0; delete S.filters.spud; }   // older saves
+function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
+
+let wells = [], byId = new Map(), generated = null;
+let myPos = null, selectedId = null, histRange = 30, savedTab = 'wells';
+
+// ------------------------------------------------------------ utils
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const today = () => new Date(new Date().toDateString());
+const parseD = s => s ? new Date(s + 'T00:00:00') : null;
+const ageDays = s => s ? Math.floor((today() - parseD(s)) / DAY) : Infinity;
+const isoDay = ms => { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+function fmtD(s) { if (!s) return '—'; const d = parseD(s); return d.toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: d.getFullYear() !== new Date().getFullYear() ? 'numeric' : undefined}); }
+const fmtT = ms => new Date(ms).toLocaleTimeString(undefined, {hour: 'numeric', minute: '2-digit'});
+function dayLabel(ms) { const a = Math.round((today() - new Date(new Date(ms).toDateString())) / DAY); return a === 0 ? 'Today' : a === 1 ? 'Yesterday' : new Date(ms).toLocaleDateString(undefined, {weekday: 'short', month: 'short', day: 'numeric', year: new Date(ms).getFullYear() !== new Date().getFullYear() ? 'numeric' : undefined}); }
+function rel(s) { const a = ageDays(s); if (!isFinite(a)) return ''; if (a <= 0) return 'today'; if (a === 1) return 'yesterday'; if (a < 60) return a + 'd ago'; return Math.round(a / 30) + 'mo ago'; }
+function miles(a, b, c, d) { const R = 3958.8, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); }
+const hasGPS = w => w.lat != null && w.lon != null;
+const distTo = w => myPos && hasGPS(w) ? miles(myPos.lat, myPos.lon, w.lat, w.lon) : null;
+const fmtMi = m => m == null ? '' : m < 10 ? m.toFixed(1) + ' mi' : Math.round(m) + ' mi';
+const fmtLL = (a, b) => `${a.toFixed(6)}, ${b.toFixed(6)}`;
+const money = v => '$' + v.toLocaleString(undefined, {minimumFractionDigits: 0, maximumFractionDigits: 0});
+function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 2400); }
+async function copy(t, label) { try { await navigator.clipboard.writeText(t); toast((label || 'Copied') + ' ✓'); } catch { toast('Copy not allowed here'); } }
+const title = w => `${w.lease || 'Unnamed lease'}${w.well_no ? ' #' + w.well_no : ''}`;
+function kindOf(w) {
+  if (w.orphan) return 'orphan';
+  const t = (w.type || '').toLowerCase(), name = `${w.lease || ''} ${w.well_no || ''}`.toUpperCase();
+  if (/\bSWD\b|DISPOSAL/.test(name) || t === 'injection') return 'swd';
+  if (t === 'water supply') return 'ws';
+  if (t === 'cathodic' || t === 'service' || t === 'storage') return 'oth';
+  return 'well';
+}
+const colorOf = w => COLORS[kindOf(w)];
+function lateralLabel(w) {
+  const ft = miles(w.lat, w.lon, w.blat, w.blon) * 5280;
+  const len = ft >= 5280 ? (ft / 5280).toFixed(1) + ' mi' : Math.round(ft).toLocaleString() + ' ft';
+  return `${w.td ? 'TD ' + w.td.toLocaleString() + ' ft · ' : ''}lateral ~${len}`;
+}
+function bearing(a, b, c, d) { const r = Math.PI / 180, y = Math.sin((d - b) * r) * Math.cos(c * r), x = Math.cos(a * r) * Math.sin(c * r) - Math.sin(a * r) * Math.cos(c * r) * Math.cos((d - b) * r); return (Math.atan2(y, x) / r + 360) % 360; }
+const CARD = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
+function placeName(lat, lon) {
+  let bw = null, bd = 0.5;
+  for (const w of wells) if (hasGPS(w)) { const d = miles(lat, lon, w.lat, w.lon); if (d < bd) { bd = d; bw = w; } }
+  if (bw) return title(bw);
+  let bt = null; bd = 1e9;
+  for (const t of CanvasMapView.towns) { const d = miles(lat, lon, t[1], t[2]); if (d < bd) { bd = d; bt = t; } }
+  if (!bt) return fmtLL(lat, lon);
+  if (bd < 2) return bt[0];
+  return `${Math.round(bd)} mi ${CARD[Math.round(bearing(bt[1], bt[2], lat, lon) / 45) % 8]} of ${bt[0]}`;
+}
+
+// ------------------------------------------------------------ data
+async function loadData(manual) {
+  try {
+    const r = await fetch('data/wells.json', {cache: 'no-cache'});
+    if (!r.ok) throw new Error(r.status);
+    const d = await r.json();
+    generated = d.generated;
+    wells = d.rows.map(row => { const w = {}; d.fields.forEach((f, i) => w[f] = row[i]); w.sid = String(w.status_no || w.id); return w; });
+    byId = new Map(wells.map(w => [w.sid, w]));
+    fillFilterOptions();
+    renderAll();
+    MapView.setWells(wells);
+    if (manual) toast(`${wells.length.toLocaleString()} wells loaded`);
+    openFromHash();
+  } catch (e) {
+    console.error(e);
+    toast('Could not load well data' + (navigator.onLine ? '' : ' (offline)'));
+  }
+}
+const wellById = id => byId.get(id) || S.saved[id]?.snap || S.history.find(h => h.sid === id)?.snap;
+
+function passesFilters(w) {
+  const f = S.filters;
+  if (f.type !== 'all' && kindOf(w) !== f.type) return false;
+  if (f.days > 0 && ageDays(w.issued || w.first_seen) > f.days) return false;
+  if (f.horiz && !w.horiz) return false;
+  if (f.op && !(w.operator || '').toLowerCase().includes(f.op.toLowerCase())) return false;
+  if (f.county && w.county !== f.county) return false;
+  return true;
+}
+const filtersActive = () => { const f = S.filters; return f.days !== 0 || f.type !== 'all' || f.horiz || f.op || f.county; };
+
+// ------------------------------------------------------------ visit history
+const snapOf = w => ({sid: w.sid, id: w.id, api: w.api, lease: w.lease, well_no: w.well_no, operator: w.operator, county: w.county, type: w.type, lat: w.lat, lon: w.lon});
+function logVisit(sid, kind) {
+  const w = wellById(sid); if (!w) return;
+  const now = Date.now(), recent = S.history.find(h => h.sid === sid && now - h.at < 12 * HOUR);
+  if (recent) {
+    if (kind !== 'nav' && recent.kind !== 'here') { recent.kind = 'here'; recent.arrived = now; save(); renderHistory(); toast('On location: ' + title(w)); }
+    return;
+  }
+  S.history.unshift({id: 'h' + now.toString(36), sid, at: now, kind: kind === 'nav' ? 'nav' : 'here', snap: snapOf(w)});
+  if (S.history.length > 3000) S.history.length = 3000;
+  save(); renderHistory();
+  if (kind !== 'nav') toast('Logged visit: ' + title(w));
+}
+const visitsOf = sid => S.history.filter(h => h.sid === sid);
+
+// ------------------------------------------------------------ rendering
+function itemHTML(w, right) {
+  const k = kindOf(w);
+  const tags = (k === 'swd' ? '<span class="tag swd">SWD</span>' : '') + (k === 'orphan' ? '<span class="tag orphan">ORPHAN</span>' : '') + (hasGPS(w) ? '' : '<span class="tag nogps">NO GPS YET</span>');
+  const d = distTo(w);
+  return `<button class="item" data-id="${esc(w.sid)}"><span class="sw" style="background:${colorOf(w)}"></span>
+    <span class="main"><div class="t">${esc(title(w))}${tags}</div>
+    <div class="s">${esc(w.operator || '')} · ${esc(w.county || '')} Co.</div></span>
+    <span class="r">${right ?? fmtD(w.issued)}${d != null ? '<br>' + fmtMi(d) : ''}</span></button>`;
+}
+function bindItems(root) { root.querySelectorAll('.item[data-id]').forEach(b => b.onclick = () => selectWell(b.dataset.id, true)); }
+
+function renderHistory() {
+  const el = $('#histList'); if (!el) return;
+  const cut = histRange ? Date.now() - histRange * DAY : 0;
+  const list = S.history.filter(h => h.at >= cut);
+  if (!list.length) { el.innerHTML = `<div class="empty">${S.history.length ? 'No visits in this range.' : 'No visits yet. Wells you navigate to or check in at show up here.'}</div>`; return; }
+  let html = '', last = '';
+  for (const h of list) {
+    const lab = dayLabel(h.at);
+    if (lab !== last) { html += `<div class="daysep">${esc(lab)}</div>`; last = lab; }
+    const w = byId.get(h.sid) || h.snap;
+    html += `<div class="item" style="padding-right:4px"><button class="main item" data-id="${esc(h.sid)}" style="padding:0;border:0">
+      <span class="sw" style="background:${colorOf(w)}"></span><span class="main"><div class="t">${esc(title(w))}</div>
+      <div class="s">${esc(w.operator || '')} · ${esc(w.county || '')} Co.</div></span>
+      <span class="r">${fmtT(h.at)}<br><span class="kind ${h.kind === 'here' ? 'on' : ''}">${h.kind === 'here' ? 'On location' : 'Navigated'}</span></span></button>
+      <button class="del" data-del="${h.id}" aria-label="Remove">×</button></div>`;
+  }
+  el.innerHTML = html;
+  bindItems(el);
+  el.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { S.history = S.history.filter(h => h.id !== b.dataset.del); save(); renderHistory(); });
+}
+function renderSaved() {
+  const list = Object.keys(S.saved).map(id => byId.get(id) || S.saved[id].snap).filter(Boolean)
+    .sort((a, b) => (S.saved[b.sid]?.at || 0) - (S.saved[a.sid]?.at || 0));
+  const el = $('#savedList');
+  el.innerHTML = list.length ? list.map(w => itemHTML(w)).join('') : '<div class="empty">Tap ☆ Save on a well to keep it here.</div>';
+  bindItems(el);
+}
+function renderPins() {
+  const el = $('#pinList');
+  el.innerHTML = S.pins.length ? S.pins.slice().reverse().map(p => {
+    const d = myPos ? fmtMi(miles(myPos.lat, myPos.lon, p.lat, p.lon)) : '';
+    return `<button class="item" data-pin="${p.id}"><span class="sw" style="background:${COLORS.pin}"></span>
+      <span class="main"><div class="t">${esc(p.name || 'Pin')}</div><div class="s">${esc(p.note || fmtLL(p.lat, p.lon))}</div></span>
+      <span class="r">${new Date(p.at).toLocaleDateString(undefined, {month: 'short', day: 'numeric'})}<br>${d}</span></button>`;
+  }).join('') : '<div class="empty">No pins yet.</div>';
+  el.querySelectorAll('[data-pin]').forEach(b => b.onclick = () => selectPin(b.dataset.pin, true));
+}
+function renderSavedTab() {
+  $('#savedList').classList.toggle('hidden', savedTab !== 'wells');
+  $('#pinList').classList.toggle('hidden', savedTab !== 'pins');
+  $('#pinHint').classList.toggle('hidden', savedTab !== 'pins');
+}
+function renderMeta() {
+  if (!generated) return;
+  const g = new Date(generated), hrs = Math.round((Date.now() - g) / HOUR);
+  const txt = hrs < 1 ? 'just now' : hrs < 48 ? hrs + ' h ago' : Math.round(hrs / 24) + ' days ago';
+  $('#updated').textContent = `RRC data · updated ${txt}`;
+  $('#dataInfo').textContent = `${wells.length.toLocaleString()} wells, ${wells.filter(hasGPS).length.toLocaleString()} with GPS. Updated ${g.toLocaleString()}.`;
+}
+function renderAll() { renderHistory(); renderDrives(); renderSaved(); renderPins(); renderSavedTab(); renderMeta(); $('#filterDot').classList.toggle('hidden', !filtersActive()); }
+
+// ------------------------------------------------------------ fuel receipt photos (IndexedDB on this phone)
+const Photos = (() => {
+  const mem = new Map(); let dbp = null;
+  function db() {
+    if (!dbp) dbp = new Promise(res => {
+      try { const r = indexedDB.open('nwf-photos', 1); r.onupgradeneeded = () => r.result.createObjectStore('p');
+        r.onsuccess = () => res(r.result); r.onerror = () => res(null); } catch { res(null); }
+    });
+    return dbp;
+  }
+  const tx = async (mode, fn) => { const d = await db(); if (!d) return null;
+    return new Promise(res => { try { const t = d.transaction('p', mode); const q = fn(t.objectStore('p')); t.oncomplete = () => res(q && q.result); t.onerror = () => res(null); } catch { res(null); } }); };
+  return {
+    async put(id, blob) { mem.set(id, blob); await tx('readwrite', st => st.put(blob, id)); },
+    async get(id) { return mem.get(id) || await tx('readonly', st => st.get(id)); },
+    async del(id) { mem.delete(id); await tx('readwrite', st => st.delete(id)); }
+  };
+})();
+async function shrinkPhoto(file) {           // phone photos are 3-8 MB; keep receipts readable at ~150-300 KB
+  try {
+    const url = URL.createObjectURL(file), img = new Image();
+    await new Promise((ok, bad) => { img.onload = ok; img.onerror = bad; img.src = url; });
+    const k = Math.min(1, 1600 / Math.max(img.width, img.height)), c = document.createElement('canvas');
+    c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+    return await new Promise(res => c.toBlob(b => res(b || file), 'image/jpeg', 0.72));
+  } catch { return file; }
+}
+async function showPhoto(id) {
+  const b = await Photos.get(id); if (!b) return toast('Photo not found on this phone');
+  $('#viewerImg').src = URL.createObjectURL(b); $('#viewer').classList.remove('hidden');
+}
+// Receipt list editor. list: [{id, amount, gallons, at}]; onChange() is called after every edit.
+const CAM = '<svg viewBox="0 0 24 24" class="ico" style="width:18px;height:18px"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
+async function addPhoto(file) {
+  const id = 'r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+  await Photos.put(id, await shrinkPhoto(file));
+  return {id, amount: null, gallons: null, at: Date.now()};
+}
+function receiptEditor(root, list, onChange) {
+  const changed = () => { if (onChange) onChange(); };
+  const draw = () => {
+    root.innerHTML = list.map((r, i) => `<div class="rc"><img data-i="${i}" alt="Fuel receipt">
+      <input class="text" data-amt="${i}" type="number" inputmode="decimal" step="0.01" placeholder="$ total" value="${r.amount ?? ''}">
+      <input class="text" data-gal="${i}" type="number" inputmode="decimal" step="0.001" placeholder="gal" value="${r.gallons ?? ''}" style="max-width:100px">
+      <button type="button" class="del" data-rm="${i}" aria-label="Remove receipt">×</button></div>`).join('') +
+      `<label class="btn rcadd">${CAM} Add fuel receipt<input type="file" accept="image/*" capture="environment" hidden></label>`;
+    root.querySelectorAll('img[data-i]').forEach(async im => { const b = await Photos.get(list[+im.dataset.i].id); if (b) im.src = URL.createObjectURL(b); im.onclick = () => showPhoto(list[+im.dataset.i].id); });
+    root.querySelectorAll('[data-amt]').forEach(x => x.onchange = () => { list[+x.dataset.amt].amount = parseFloat(x.value) || null; changed(); });
+    root.querySelectorAll('[data-gal]').forEach(x => x.onchange = () => { list[+x.dataset.gal].gallons = parseFloat(x.value) || null; changed(); });
+    root.querySelectorAll('[data-rm]').forEach(x => x.onclick = () => { const [r] = list.splice(+x.dataset.rm, 1); if (r) Photos.del(r.id); draw(); changed(); });
+    root.querySelector('input[type=file]').onchange = async e => {
+      const f = e.target.files[0]; if (!f) return;
+      list.push(await addPhoto(f)); draw(); changed();
+      const last = root.querySelector(`[data-amt="${list.length - 1}"]`); if (last) last.focus();
+    };
+  };
+  draw();
+}
+const fuelTotal = d => (d.receipts || []).reduce((t, r) => t + (r.amount || 0), 0);
+
+// ------------------------------------------------------------ drive log (taxes)
+// IRS business standard mileage rates ($/mile) by start date. 2026 changed mid-year (IR-2025-128, IR-2026-29).
+const IRS_RATES = [['2026-07-01', 0.76], ['2026-01-01', 0.725], ['2025-01-01', 0.70], ['2024-01-01', 0.67], ['2023-01-01', 0.655]];
+function rateFor(ms) {
+  if (S.rateOverride > 0) return S.rateOverride / 100;
+  const d = isoDay(ms); for (const [from, r] of IRS_RATES) if (d >= from) return r;
+  return IRS_RATES[IRS_RATES.length - 1][1];
+}
+// Log entry: {id, date, sid, well, operator, api, county, from, toMiles, backMiles, round, purpose, note, receipts, src}
+const tripMiles = e => (e.toMiles || 0) + (e.backMiles || 0);
+const tripValue = e => e.purpose === 'work' ? tripMiles(e) * rateFor(e.date) : 0;
+S.drives = (S.drives || []).filter(d => !d.ret).map(d => d.date ? d : {   // entries from the earlier GPS-tracking version
+  id: d.id, date: d.start, sid: null, well: d.to || '', operator: '', api: '', county: '', from: d.from || '', toMiles: d.miles, backMiles: 0,
+  round: false, purpose: d.purpose || 'work', note: d.note || '', receipts: d.receipts || [], src: d.manual ? 'manual' : 'gps'});
+delete S.activeDrive; delete S.keepAwake;
+let paintAuto = null;
+const openLogs = new Set(), openMonths = new Set();
+
+function getOrigin() {
+  if (myPos && Date.now() - (myPos.t || 0) < 2 * 60000) return Promise.resolve(myPos);
+  return new Promise(res => {
+    if (!navigator.geolocation) return res(null);
+    navigator.geolocation.getCurrentPosition(p => { myPos = {lat: p.coords.latitude, lon: p.coords.longitude, acc: p.coords.accuracy, t: Date.now()}; MapView.setMe(myPos); res(myPos); },
+      () => res(null), {enableHighAccuracy: true, timeout: 10000, maximumAge: 120000});
+  });
+}
+// Driving distance: Google's route when the Maps key is set, otherwise straight line x 1.3 (typical for county + lease roads).
+async function routeMiles(o, w) {
+  if (hasKey && window.google && google.maps && google.maps.DirectionsService) {
+    try {
+      const r = await new google.maps.DirectionsService().route({origin: {lat: o.lat, lng: o.lon}, destination: {lat: w.lat, lng: w.lon}, travelMode: 'DRIVING'});
+      return {mi: +(r.routes[0].legs[0].distance.value / 1609.344).toFixed(1), src: 'google'};
+    } catch (e) { console.warn('directions', e); }
+  }
+  return {mi: +(miles(o.lat, o.lon, w.lat, w.lon) * 1.3).toFixed(1), src: 'est'};
+}
+async function logTrip(id, round) {
+  const w = wellById(id); if (!w) return;
+  if (S.drives.some(e => e.sid === id && Date.now() - e.date < 3 * HOUR)) return toast('Already in your drive log');
+  const e = {id: 'd' + Date.now().toString(36), date: Date.now(), sid: id, well: title(w), operator: w.operator || '', api: w.api || '', county: w.county || '',
+    from: '', toMiles: null, backMiles: null, round, purpose: 'work', note: '', receipts: [], src: 'pending'};
+  S.drives.unshift(e); save(); renderDrives();
+  toast(round ? 'Round trip added to your drive log' : 'Drive added to your drive log');
+  const o = await getOrigin();
+  if (!o || !hasGPS(w)) { e.src = 'manual'; save(); renderDrives(); toast("Couldn't get your location. Enter the miles under Drives"); return; }
+  e.from = placeName(o.lat, o.lon);
+  const r = await routeMiles(o, w);
+  e.toMiles = r.mi; e.backMiles = round ? r.mi : 0; e.src = r.src;
+  save(); renderDrives();
+}
+// Navigate tapped: log per the saved choice, or ask once.
+function onNavigate(id, url, e) {
+  logVisit(id, 'nav');
+  if (S.driveAuto === 'always' || S.driveAuto === 'round') { logTrip(id, S.driveAuto === 'round'); return; }
+  if (S.driveAuto === 'off' || Date.now() < (S.driveAskAfter || 0)) return;
+  e.preventDefault();
+  const yes = $('#askYes'), rnd = $('#askRound'), no = $('#askNo'), close = () => $('#ask').classList.add('hidden');
+  yes.href = rnd.href = no.href = url;                       // every answer still opens navigation
+  yes.onclick = () => { S.driveAuto = 'always'; save(); if (paintAuto) paintAuto(); logTrip(id, false); close(); };
+  rnd.onclick = () => { S.driveAuto = 'round'; save(); if (paintAuto) paintAuto(); logTrip(id, true); close(); };
+  no.onclick = () => { S.driveAskAfter = Date.now() + 7 * DAY; save(); close(); };
+  $('#ask').onclick = ev => { if (ev.target.id === 'ask') close(); };
+  $('#ask').classList.remove('hidden');
+}
+
+const mKey = ms => isoDay(ms).slice(0, 7);
+const mLabel = k => new Date(k + '-15T12:00').toLocaleDateString(undefined, {month: 'long', year: 'numeric'});
+function logCard(e) {
+  const open = openLogs.has(e.id), d = new Date(e.date), P = S.profile || {};
+  const mi = v => v == null ? '<span class="need">—</span>' : v.toFixed(1);
+  const srcNote = e.src === 'pending' ? 'getting route…' : e.src === 'est' ? 'estimated' : e.src === 'google' ? 'Google route' : '';
+  const ft = fuelTotal(e);
+  return `<div class="log${open ? ' open' : ''}" data-log="${e.id}">
+    <button class="lhead" data-tog="${e.id}" aria-expanded="${open}">
+      <span class="ldate"><b>${d.getMonth() + 1}/${d.getDate()}</b><small>${d.toLocaleDateString(undefined, {weekday: 'short'})}</small></span>
+      <span class="lmain"><span class="t">${esc(e.well || 'Drive')}</span>
+        <span class="s">${e.toMiles == null && e.src !== 'pending' ? '<span class="tag needmi">Enter miles</span> ' : ''}To wellsite <b>${mi(e.toMiles)}</b> · Return <b>${e.backMiles ? mi(e.backMiles) : e.round ? mi(null) : '0.0'}</b>${e.purpose === 'personal' ? ' · <span class="ptag personal">Personal</span>' : ''}</span></span>
+      <span class="ltot"><b>${tripMiles(e).toFixed(1)}</b><small>mi</small></span>
+      <svg viewBox="0 0 24 24" class="ico chev"><path d="M6 9l6 6 6-6"/></svg>
+    </button>
+    <div class="lact"><label class="btn small">${CAM} Add fuel receipt<input type="file" accept="image/*" capture="environment" hidden data-rcadd="${e.id}"></label>
+      ${ft ? `<span class="fueltag">Fuel $${ft.toFixed(2)}</span>` : ''}${e.receipts && e.receipts.length && !ft ? `<span class="fueltag">${e.receipts.length} receipt${e.receipts.length > 1 ? 's' : ''}</span>` : ''}
+</div>
+    ${open ? `<div class="lbody">
+      <div class="grid">
+        ${e.operator ? `<div><span>Operator</span><b>${esc(e.operator)}</b></div>` : ''}
+        ${e.api ? `<div><span>API</span><b>${esc(e.api)}</b></div>` : ''}
+        ${e.county ? `<div><span>County</span><b>${esc(e.county)}</b></div>` : ''}
+        <div><span>From</span><b>${esc(e.from || '—')}</b></div>
+        ${P.name ? `<div><span>Driver</span><b>${esc(P.name)}</b></div>` : ''}
+        ${P.company ? `<div><span>Company</span><b>${esc(P.company)}</b></div>` : ''}
+        ${P.vehicle ? `<div><span>Vehicle</span><b>${esc(P.vehicle)}</b></div>` : ''}
+        <div><span>${S.rateOverride > 0 ? 'Your rate' : 'IRS rate'}</span><b>${(rateFor(e.date) * 100).toFixed(1)}¢/mi</b></div>
+      </div>
+      <div class="row"><label class="grow">To wellsite (mi)<input class="text" type="number" inputmode="decimal" step="0.1" min="0" data-f="toMiles" value="${e.toMiles ?? ''}"></label>
+        <label class="grow">Return (mi)<input class="text" type="number" inputmode="decimal" step="0.1" min="0" data-f="backMiles" value="${e.backMiles ?? ''}"></label></div>
+      ${srcNote ? `<p class="muted" style="margin:2px 0 0;font-size:12px">Miles: ${srcNote}. Edit if your odometer says otherwise.</p>` : ''}
+      <div class="row"><label class="grow">Date<input class="text" type="date" data-f="date" value="${isoDay(e.date)}"></label>
+        <label class="grow">Purpose<select class="text" data-f="purpose"><option value="work"${e.purpose === 'work' ? ' selected' : ''}>Work</option><option value="personal"${e.purpose === 'personal' ? ' selected' : ''}>Personal</option></select></label></div>
+      <label>Wellsite / destination<input class="text" data-f="well" value="${esc(e.well)}"></label>
+      <label>Notes / business purpose<input class="text" data-f="note" value="${esc(e.note)}" placeholder="e.g. Cleanout, ticket #"></label>
+      <label>Fuel receipts</label><div class="rcpts" data-rc="${e.id}"></div>
+      <div class="row end"><button class="btn danger" data-delog="${e.id}">Delete entry</button></div>
+    </div>` : ''}
+  </div>`;
+}
+function renderDrives() {
+  const el = $('#driveList'); if (!el) return;
+  const now = Date.now(), cur = mKey(now), y = new Date().getFullYear();
+  const work = S.drives.filter(d => d.purpose === 'work');
+  const inYear = work.filter(d => new Date(d.date).getFullYear() === y), inMonth = work.filter(d => mKey(d.date) === cur);
+  const sum = a => a.reduce((t, d) => t + tripMiles(d), 0), val = a => a.reduce((t, d) => t + tripValue(d), 0);
+  const fuelY = inYear.reduce((t, d) => t + fuelTotal(d), 0), nRc = inYear.reduce((t, d) => t + (d.receipts || []).length, 0);
+  const rateTxt = `${(rateFor(now) * 100).toFixed(1)}¢/mi ${S.rateOverride > 0 ? 'your rate' : 'IRS rate'}`;
+  $('#driveSum').innerHTML = `<div class="hero"><span>${y} mileage / fuel</span>
+      <div class="herorow"><div><b>${money(val(inYear))}</b><small>Mileage · ${rateTxt}</small></div>
+      <div><b>${money(fuelY)}</b><small>Fuel · ${nRc} receipt${nRc === 1 ? '' : 's'}</small></div></div></div>
+    <div><span>This month</span><b>${Math.round(sum(inMonth)).toLocaleString()}</b> <small>mi</small></div>
+    <div><span>${y} work</span><b>${Math.round(sum(inYear)).toLocaleString()}</b> <small>mi</small></div>`;
+  if (!S.drives.length) { el.innerHTML = '<div class="empty">No drives yet. When you tap Navigate on a well, the trip is logged here. Missed one? Tap <b>+ Missed drive</b>.</div>'; return; }
+  const sorted = S.drives.slice().sort((a, b) => b.date - a.date);
+  const thisMonth = sorted.filter(e => mKey(e.date) === cur);
+  const months = [...new Set(sorted.filter(e => mKey(e.date) !== cur).map(e => mKey(e.date)))];
+  let html = thisMonth.length ? `<div class="daysep">${esc(mLabel(cur))}</div>` + thisMonth.map(logCard).join('') : `<div class="daysep">${esc(mLabel(cur))}</div><div class="empty" style="padding:16px">No drives yet this month.</div>`;
+  for (const k of months) {
+    const list = sorted.filter(e => mKey(e.date) === k), w = list.filter(e => e.purpose === 'work'), open = openMonths.has(k);
+    const fuel = list.reduce((t, e) => t + fuelTotal(e), 0);
+    html += `<div class="month${open ? ' open' : ''}"><button class="mhead" data-month="${k}" aria-expanded="${open}">
+      <span class="lmain"><span class="t">${esc(mLabel(k))}</span><span class="s">${list.length} trip${list.length > 1 ? 's' : ''}${fuel ? ` · fuel $${fuel.toFixed(2)}` : ''}</span></span>
+      <span class="mtot"><b>${Math.round(sum(w)).toLocaleString()} mi</b><small>work</small></span>
+      <svg viewBox="0 0 24 24" class="ico chev"><path d="M6 9l6 6 6-6"/></svg></button>
+      ${open ? `<div class="mbody">${list.map(logCard).join('')}</div>` : ''}</div>`;
+  }
+  el.innerHTML = html;
+  el.querySelectorAll('[data-tog]').forEach(b => b.onclick = () => { const id = b.dataset.tog; openLogs.has(id) ? openLogs.delete(id) : openLogs.add(id); renderDrives(); });
+  el.querySelectorAll('[data-month]').forEach(b => b.onclick = () => { const k = b.dataset.month; openMonths.has(k) ? openMonths.delete(k) : openMonths.add(k); renderDrives(); });
+  el.querySelectorAll('[data-rcadd]').forEach(inp => inp.onchange = async () => {
+    const e = S.drives.find(x => x.id === inp.dataset.rcadd), f = inp.files[0]; if (!e || !f) return;
+    (e.receipts = e.receipts || []).push(await addPhoto(f)); save();
+    openLogs.add(e.id); openMonths.add(mKey(e.date)); renderDrives();
+    const box = el.querySelector(`[data-rc="${e.id}"] [data-amt="${e.receipts.length - 1}"]`); if (box) { box.focus(); box.scrollIntoView({block: 'center'}); }
+    toast('Receipt added, enter the total');
+  });
+  el.querySelectorAll('[data-rc]').forEach(box => { const e = S.drives.find(x => x.id === box.dataset.rc); if (e) receiptEditor(box, (e.receipts = e.receipts || []), () => { save(); renderDrivesSoft(); }); });
+  el.querySelectorAll('.lbody [data-f]').forEach(inp => inp.onchange = () => {
+    const e = S.drives.find(x => x.id === inp.closest('[data-log]').dataset.log); if (!e) return;
+    const f = inp.dataset.f, v = inp.value;
+    if (f === 'toMiles' || f === 'backMiles') { e[f] = v === '' ? null : Math.max(0, parseFloat(v) || 0); if (e.src !== 'manual') e.src = 'edited'; }
+    else if (f === 'date') { if (v) { const t = new Date(e.date); e.date = new Date(`${v}T${String(t.getHours()).padStart(2, '0')}:${String(t.getMinutes()).padStart(2, '0')}`).getTime(); openMonths.add(mKey(e.date)); } }
+    else e[f] = f === 'purpose' ? v : v.trim();
+    save(); renderDrives();
+  });
+  el.querySelectorAll('[data-delog]').forEach(b => b.onclick = () => {
+    const e = S.drives.find(x => x.id === b.dataset.delog); if (!e) return;
+    openForm({title: 'Delete this entry?', save: 'Delete', html: `<p class="muted">${esc(e.well || 'Drive')} · ${tripMiles(e).toFixed(1)} mi on ${new Date(e.date).toLocaleDateString()}${(e.receipts || []).length ? ' and its fuel receipts' : ''}.</p>`,
+      onSave: () => { (e.receipts || []).forEach(r => Photos.del(r.id)); S.drives = S.drives.filter(x => x !== e); save(); renderDrives(); toast('Entry deleted'); }});
+  });
+}
+// After a receipt amount changes: refresh totals/tags without rebuilding the open editor.
+function renderDrivesSoft() { clearTimeout(renderDrivesSoft.t); renderDrivesSoft.t = setTimeout(() => { if (!document.activeElement || !document.activeElement.closest('.rcpts')) renderDrives(); }, 400); }
+
+function missedDrive() {
+  const known = [...new Map([...S.history.map(h => h.snap), ...Object.values(S.saved).map(s => s.snap)].filter(Boolean).map(w => [title(w), w])).values()];
+  const rc = [];
+  openForm({title: 'Add missed drive', html: `
+    <div class="row"><label class="grow">Date<input id="mDate" class="text" type="date" value="${isoDay(Date.now())}"></label>
+      <label class="grow">Purpose<select id="mPurpose" class="text"><option value="work">Work</option><option value="personal">Personal</option></select></label></div>
+    <label>Wellsite / destination<input id="mWell" class="text" list="mWells" placeholder="Lease and well #, or a place"></label>
+    <datalist id="mWells">${known.map(w => `<option value="${esc(title(w))}">`).join('')}</datalist>
+    <label>From<input id="mFrom" class="text" placeholder="House, man camp, yard"></label>
+    <div class="row"><label class="grow">To wellsite (mi)<input id="mTo" class="text" type="number" inputmode="decimal" step="0.1" min="0"></label>
+      <label class="grow">Return (mi)<input id="mBack" class="text" type="number" inputmode="decimal" step="0.1" min="0" placeholder="0"></label></div>
+    <label class="check" style="margin-top:6px"><input type="checkbox" id="mRound" checked> Return = same as to wellsite</label>
+    <label>Notes<input id="mNote" class="text" placeholder="e.g. Cleanout, ticket #"></label>
+    <label>Fuel receipts</label><div class="rcpts" id="mRc"></div>`,
+    onOpen: body => {
+      receiptEditor(body.querySelector('#mRc'), rc);
+      const to = body.querySelector('#mTo'), back = body.querySelector('#mBack'), rd = body.querySelector('#mRound');
+      const sync = () => { if (rd.checked) back.value = to.value; back.disabled = rd.checked; };
+      to.oninput = sync; rd.onchange = sync; sync();
+    },
+    onSave: body => {
+      const to = parseFloat(body.querySelector('#mTo').value);
+      if (!(to >= 0)) { toast('Enter the miles to the wellsite'); return false; }
+      const round = body.querySelector('#mRound').checked, back = round ? to : (parseFloat(body.querySelector('#mBack').value) || 0);
+      const name = body.querySelector('#mWell').value.trim(), w = known.find(k => title(k) === name);
+      S.drives.unshift({id: 'd' + Date.now().toString(36), date: new Date(body.querySelector('#mDate').value + 'T12:00').getTime(), sid: w ? w.sid : null,
+        well: name, operator: w ? w.operator || '' : '', api: w ? w.api || '' : '', county: w ? w.county || '' : '', from: body.querySelector('#mFrom').value.trim(),
+        toMiles: to, backMiles: back, round, purpose: body.querySelector('#mPurpose').value, note: body.querySelector('#mNote').value.trim(), receipts: rc, src: 'manual'});
+      save(); renderDrives(); toast(`Added ${(to + back).toFixed(1)} mi`);
+    }});
+}
+function drivesCSV() {
+  const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`, P = S.profile || {};
+  const rows = [['Date', 'Wellsite', 'Operator', 'API', 'County', 'From', 'To wellsite (mi)', 'Return (mi)', 'Total (mi)', 'Purpose', 'Rate ($/mi)', 'Value ($)', 'Fuel ($)', 'Fuel (gal)', 'Receipts', 'Notes', 'Driver', 'Company', 'Vehicle'].join(',')];
+  S.drives.slice().sort((a, b) => a.date - b.date).forEach(d => {
+    const gal = (d.receipts || []).reduce((t, x) => t + (x.gallons || 0), 0);
+    rows.push([isoDay(d.date), q(d.well), q(d.operator), q(d.api), q(d.county), q(d.from), (d.toMiles || 0).toFixed(1), (d.backMiles || 0).toFixed(1), tripMiles(d).toFixed(1),
+      d.purpose, rateFor(d.date).toFixed(3), tripValue(d).toFixed(2), fuelTotal(d) ? fuelTotal(d).toFixed(2) : '', gal ? gal.toFixed(3) : '', (d.receipts || []).length || '', q(d.note),
+      q(P.name), q(P.company), q(P.vehicle)].join(','));
+  });
+  return rows.join('\n');
+}
+function exportDrives() {
+  const csv = drivesCSV(), nPhotos = S.drives.reduce((t, d) => t + (d.receipts || []).length, 0);
+  openForm({title: 'Export drive log', save: 'Copy', html: `<p class="muted">CSV for your tax preparer or a spreadsheet. ${S.drives.length} entries.</p>
+    <textarea class="text" rows="8" readonly style="font-size:12px">${esc(csv)}</textarea>
+    <button class="btn wide" id="csvDl">Download .csv</button>
+    <button class="btn wide" id="rcDl" style="margin-top:8px">Download fuel receipt photos (${nPhotos})</button>
+    <p class="muted" style="font-size:12px">Tax note: the IRS standard mileage rate already covers fuel. Receipts are for your records, reimbursement, or if you deduct actual expenses instead. Ask your tax preparer which method you use.</p>`,
+    onOpen: body => {
+      body.querySelector('#csvDl').onclick = () => {
+        try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type: 'text/csv'})); a.download = `drive-log-${isoDay(Date.now())}.csv`; a.click(); } catch { toast('Download not allowed here, use Copy'); }
+      };
+      body.querySelector('#rcDl').onclick = async () => {
+        let n = 0;
+        for (const d of S.drives) for (const r of (d.receipts || [])) {
+          const b = await Photos.get(r.id); if (!b) continue;
+          try { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `fuel-${isoDay(r.at || d.date)}${r.amount ? '-$' + r.amount.toFixed(2) : ''}-${r.id}.jpg`; a.click(); n++; await new Promise(z => setTimeout(z, 250)); } catch {}
+        }
+        toast(n ? `${n} photos downloaded` : 'No receipt photos to download');
+      };
+    },
+    onSave: () => { copy(csv, 'Drive log copied'); }});
+}
+
+// ------------------------------------------------------------ well / pin detail sheet
+function navURL(lat, lon) {
+  const ll = `${lat},${lon}`;
+  if (S.navApp === 'waze') return `https://waze.com/ul?ll=${ll}&navigate=yes`;
+  if (S.navApp === 'apple') return `https://maps.apple.com/?daddr=${ll}&dirflg=d`;
+  return `https://www.google.com/maps/dir/?api=1&destination=${ll}&travelmode=driving&dir_action=navigate`;
+}
+const satURL = (lat, lon) => `https://www.google.com/maps/@?api=1&map_action=map&center=${lat},${lon}&zoom=18&basemap=satellite`;
+
+function selectWell(id, fly) {
+  const w = wellById(id); if (!w) return;
+  selectedId = id; showView('map');
+  if (fly && hasGPS(w)) { if (S.showLateral && w.horiz && w.blat != null) MapView.fit(w.lat, w.lon, w.blat, w.blon); else MapView.focus(w.lat, w.lon, 14, true); }
+  MapView.refresh();
+  const saved = !!S.saved[id], note = S.notes[id], d = distTo(w), k = kindOf(w), vis = visitsOf(id);
+  let lateral = '';
+  if (w.horiz && w.blat != null) { const ft = miles(w.lat, w.lon, w.blat, w.blon) * 5280; lateral = ` · lateral ~${ft >= 5280 ? (ft / 5280).toFixed(1) + ' mi' : Math.round(ft).toLocaleString() + ' ft'}`; }
+  $('#sheetBody').innerHTML = `
+    <p class="wtitle"><span class="sw" style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${colorOf(w)};border:2px solid #0d1b2a;box-shadow:0 0 0 1px #8fa7bd;margin-right:8px;vertical-align:1px"></span>${esc(title(w))}</p>
+    <p class="wsub">${esc(w.operator || '')}${d != null ? ' · ' + fmtMi(d) + ' away' : ''}</p>
+    ${k === 'orphan' ? '<p class="orphannote">Orphan well: operator has been delinquent with the RRC for 12+ months. May be unmaintained; use caution on location.</p>' : ''}
+    ${vis.length ? `<p class="visits">Visited ${vis.length}× · last ${dayLabel(vis[0].at).toLowerCase()}</p>` : ''}
+    <div class="big">
+      ${hasGPS(w) ? `<a class="btn primary nav" id="bNav" href="${navURL(w.lat, w.lon)}" target="_blank" rel="noopener">➤ Navigate</a>` : '<button class="btn nav" disabled>No GPS yet</button>'}
+      <button class="btn" id="bHere" title="Log that I'm on location">✓ Here</button>
+      <button class="btn" id="bSave">${saved ? '★' : '☆'}</button>
+    </div>
+    <div class="grid">
+      <div><span>API</span><b class="copy" data-copy="${esc(w.api || '')}">${esc(w.api || '—')}</b></div>
+      <div><span>Well type</span><b>${esc(KIND_LABEL[k])}${w.type && KIND_LABEL[k] !== w.type ? ` <small class="muted">${esc(w.type)}</small>` : ''}${w.horiz ? ' · Horiz.' : ''}</b></div>
+      <div><span>County</span><b>${esc(w.county || '—')}</b></div>
+      <div><span>RRC district</span><b>${esc(w.district || '—')}</b></div>
+      ${w.town ? `<div class="full"><span>Location</span><b>${esc(w.town)}</b></div>` : ''}
+      ${w.survey ? `<div class="full"><span>Survey</span><b>${esc(w.survey)}</b></div>` : ''}
+      ${hasGPS(w) ? `<div class="full"><span>Surface (GPS)</span><b class="copy" data-copy="${fmtLL(w.lat, w.lon)}">${fmtLL(w.lat, w.lon)}</b></div>`
+        : `<div class="full nogpsnote">The RRC hasn't published coordinates for this permit yet. The daily update keeps checking the RRC well map and adds it as soon as it appears. Meanwhile use the survey above, or look up the API in the <a href="https://gis.rrc.texas.gov/GISViewer/" target="_blank" rel="noopener">RRC GIS Viewer</a>.</div>`}
+      ${w.blat != null ? `<div class="full"><span>Bottom hole${lateral}</span><b class="copy" data-copy="${fmtLL(w.blat, w.blon)}">${fmtLL(w.blat, w.blon)}</b></div>` : ''}
+      <div><span>Permit #</span><b>${esc(w.id ?? '—')}</b></div>
+      <div><span>Permit issued</span><b>${fmtD(w.issued)}</b></div>
+      <div><span>Spud</span><b>${w.spud ? fmtD(w.spud) : '—'}</b></div>
+      <div><span>Total depth</span><b>${w.td ? w.td.toLocaleString() + ' ft' : '—'}</b></div>
+    </div>
+    ${note ? `<div class="note">${esc(note)}</div>` : ''}
+    <div class="row">
+      <button class="btn" id="bNote">${note ? 'Edit note' : '✎ Add note'}</button>
+      ${w.horiz && w.blat != null && hasGPS(w) ? `<button class="btn${S.showLateral ? ' on' : ''}" id="bLat">${S.showLateral ? 'Hide wellbore' : 'Show wellbore'}</button>` : ''}
+      <button class="btn" id="bShare">Share</button>
+      ${hasGPS(w) ? `<a class="btn" href="${satURL(w.lat, w.lon)}" target="_blank" rel="noopener">Satellite</a>` : ''}
+    </div>`;
+  const nav = $('#bNav'); if (nav) nav.addEventListener('click', e => onNavigate(id, nav.href, e));
+  $('#bHere').onclick = () => { logVisit(id, 'here'); selectWell(id); };
+  $('#bSave').onclick = () => { if (S.saved[id]) delete S.saved[id]; else S.saved[id] = {at: Date.now(), snap: snapOf(w)}; save(); renderSaved(); selectWell(id); toast(S.saved[id] ? 'Saved' : 'Removed from saved'); };
+  $('#bShare').onclick = () => share(`${title(w)} (${w.operator})`, `API ${w.api || '—'}${hasGPS(w) ? `\n${fmtLL(w.lat, w.lon)}\nhttps://www.google.com/maps/search/?api=1&query=${w.lat},${w.lon}` : ''}`);
+  const bl = $('#bLat'); if (bl) bl.onclick = () => { S.showLateral = !S.showLateral; save(); if (S.showLateral) MapView.fit(w.lat, w.lon, w.blat, w.blon); MapView.refresh(); selectWell(id); };
+  $('#bNote').onclick = () => openDialog({title: 'Note for ' + title(w), name: null, note: note || '', del: !!note,
+    onSave: (_, n) => { if (n.trim()) S.notes[id] = n.trim(); else delete S.notes[id]; save(); selectWell(id); },
+    onDelete: () => { delete S.notes[id]; save(); selectWell(id); }});
+  bindCopy();
+  openSheet('#sheet');
+  history.replaceState(null, '', '#w=' + encodeURIComponent(id));
+}
+function selectPin(pid, fly) {
+  const p = S.pins.find(x => x.id === pid); if (!p) return;
+  selectedId = null; showView('map');
+  if (fly) MapView.focus(p.lat, p.lon, 16, true);
+  const d = myPos ? fmtMi(miles(myPos.lat, myPos.lon, p.lat, p.lon)) : '';
+  $('#sheetBody').innerHTML = `
+    <p class="wtitle">${esc(p.name || 'Pin')}</p><p class="wsub">${d ? d + ' away · ' : ''}dropped ${new Date(p.at).toLocaleDateString()}</p>
+    <div class="big"><a class="btn primary nav" href="${navURL(p.lat, p.lon)}" target="_blank" rel="noopener">➤ Navigate</a>
+      <button class="btn" id="pEdit">Edit</button><button class="btn" id="pShare">Share</button></div>
+    ${p.note ? `<div class="note">${esc(p.note)}</div>` : ''}
+    <div class="grid"><div class="full"><span>GPS</span><b class="copy" data-copy="${fmtLL(p.lat, p.lon)}">${fmtLL(p.lat, p.lon)}</b></div></div>`;
+  $('#pEdit').onclick = () => openDialog({title: 'Edit pin', name: p.name, note: p.note, del: true,
+    onSave: (n, t) => { p.name = n; p.note = t; save(); renderPins(); MapView.setPins(S.pins); selectPin(pid); },
+    onDelete: () => { S.pins = S.pins.filter(x => x !== p); save(); renderPins(); MapView.setPins(S.pins); closeSheets(); }});
+  $('#pShare').onclick = () => share(p.name || 'Pin', `${p.note ? p.note + '\n' : ''}${fmtLL(p.lat, p.lon)}\nhttps://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`);
+  bindCopy(); openSheet('#sheet');
+}
+function newPin(lat, lon) {
+  openDialog({title: 'New pin', name: '', note: '', onSave: (n, t) => {
+    const p = {id: 'p' + Date.now().toString(36), name: n || 'Pin', note: t, lat: +lat.toFixed(6), lon: +lon.toFixed(6), at: Date.now()};
+    S.pins.push(p); save(); renderPins(); MapView.setPins(S.pins); selectPin(p.id); toast('Pin saved');
+  }});
+}
+async function share(t, text) {
+  if (navigator.share) { try { await navigator.share({title: t, text}); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  copy(t + '\n' + text, 'Copied');
+}
+function bindCopy() { $$('#sheetBody [data-copy]').forEach(b => b.onclick = () => b.dataset.copy && copy(b.dataset.copy)); }
+
+// ------------------------------------------------------------ sheets, dialogs, views
+function openSheet(sel) { closeSheets(sel); $(sel).classList.add('open'); $(sel).setAttribute('aria-hidden', 'false'); }
+function closeSheets(except) {
+  $$('.sheet').forEach(s => { if ('#' + s.id !== except) { s.classList.remove('open'); s.setAttribute('aria-hidden', 'true'); } });
+  if (except !== '#sheet' && selectedId) { selectedId = null; MapView.refresh(); history.replaceState(null, '', location.pathname); }
+}
+function openDialog({title: t, name, note, del, onSave, onDelete}) {
+  $('#dlgTitle').textContent = t;
+  $('#dlgName').classList.toggle('hidden', name === null);
+  $('#dlgName').value = name || ''; $('#dlgNote').value = note || '';
+  $('#dlgDelete').classList.toggle('hidden', !del);
+  $('#dialog').classList.remove('hidden');
+  const close = () => $('#dialog').classList.add('hidden');
+  $('#dlgSave').onclick = () => { close(); onSave($('#dlgName').value.trim(), $('#dlgNote').value); };
+  $('#dlgCancel').onclick = close;
+  $('#dlgDelete').onclick = () => { close(); onDelete && onDelete(); };
+  setTimeout(() => (name === null ? $('#dlgNote') : $('#dlgName')).focus(), 50);
+}
+function openForm({title: t, html, onOpen, onSave, onDelete, del, save: saveLabel}) {
+  const body = $('#formBody');
+  $('#formTitle').textContent = t; body.innerHTML = html;
+  $('#formSave').textContent = saveLabel || 'Save';
+  $('#formDelete').textContent = del || 'Delete';
+  $('#formDelete').classList.toggle('hidden', !(del && onDelete));
+  $('#form').classList.remove('hidden');
+  const close = () => $('#form').classList.add('hidden');
+  if (onOpen) onOpen(body);
+  $('#formSave').onclick = () => { if (onSave(body) !== false) close(); };
+  $('#formCancel').onclick = close;
+  $('#formDelete').onclick = () => { close(); onDelete && onDelete(); };
+}
+function showView(v) {
+  $$('.view').forEach(s => s.classList.toggle('active', s.id === 'view-' + v));
+  $$('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.view === v));
+  if (v !== 'map') closeSheets();
+  if (v === 'map') MapView.resize();
+  if (v === 'drives') renderDrives();
+  if (v === 'history') renderHistory();
+}
+
+// ------------------------------------------------------------ search
+function search(q) {
+  q = q.trim(); const out = $('#results');
+  if (!q) { out.classList.add('hidden'); return; }
+  const m = q.match(/^\s*(-?\d{1,2}\.\d+)\s*[, ]\s*(-?\d{2,3}\.\d+)\s*$/);
+  let html = '';
+  if (m) {
+    const lat = +m[1], lon = Math.abs(+m[2]) > 90 && +m[2] > 0 ? -m[2] : +m[2];
+    html += `<button class="item" id="goLL"><span class="sw" style="background:${COLORS.pin}"></span><span class="main"><div class="t">Go to ${fmtLL(lat, lon)}</div><div class="s">Tap to center map · long-press map to pin</div></span></button>`;
+    setTimeout(() => { const b = $('#goLL'); if (b) b.onclick = () => { out.classList.add('hidden'); showView('map'); MapView.focus(lat, lon, 16); }; });
+  }
+  const digits = q.replace(/[\s-]/g, '');
+  let hits;
+  if (/^\d{4,}$/.test(digits)) {
+    const d = digits.startsWith('42') && digits.length >= 10 ? digits.slice(2) : digits;
+    hits = wells.filter(w => (w.api || '').replace(/-/g, '').slice(2).includes(d) || String(w.id) === digits || String(w.status_no).replace(/^0+/, '') === digits.replace(/^0+/, ''));
+  } else {
+    const toks = q.toLowerCase().split(/\s+/);
+    hits = wells.filter(w => { const h = `${w.lease} ${w.well_no} ${w.operator} ${w.county} ${w.town} ${w.survey} ${kindOf(w) === 'swd' ? 'swd disposal' : ''} ${w.orphan ? 'orphan' : ''}`.toLowerCase(); return toks.every(t => h.includes(t)); });
+    const ql = q.toLowerCase();
+    hits.sort((a, b) => ((b.lease || '').toLowerCase().startsWith(ql) - (a.lease || '').toLowerCase().startsWith(ql)) || (distTo(a) ?? 1e9) - (distTo(b) ?? 1e9));
+  }
+  html += hits.slice(0, 60).map(w => itemHTML(w)).join('');
+  if (!m && !hits.length) html = '<div class="empty">No matching wells.</div>';
+  else if (hits.length > 60) html += `<div class="empty">${hits.length - 60} more · keep typing to narrow it down</div>`;
+  out.innerHTML = html; out.classList.remove('hidden');
+  bindItems(out); out.querySelectorAll('.item[data-id]').forEach(b => b.addEventListener('click', () => { out.classList.add('hidden'); $('#q').blur(); }));
+}
+
+// ------------------------------------------------------------ filters UI
+function segBind(sel, get, set) {
+  const el = $(sel);
+  const paint = () => el.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.v === String(get())));
+  el.onclick = e => { const b = e.target.closest('button'); if (!b) return; set(b.dataset.v); paint(); };
+  paint(); return paint;
+}
+let paintDays, paintType;
+function fillFilterOptions() {
+  const counties = [...new Set(wells.map(w => w.county).filter(Boolean))].sort();
+  $('#fCounty').innerHTML = '<option value="">All counties</option>' + counties.map(c => `<option${c === S.filters.county ? ' selected' : ''}>${esc(c)}</option>`).join('');
+  const ops = {}; wells.forEach(w => { if (w.operator) ops[w.operator] = (ops[w.operator] || 0) + 1; });
+  $('#opList').innerHTML = Object.entries(ops).sort((a, b) => b[1] - a[1]).slice(0, 200).map(([o]) => `<option value="${esc(o)}">`).join('');
+}
+function filtersChanged() {
+  save(); MapView.refresh();
+  $('#fCount').textContent = wells.filter(w => hasGPS(w) && passesFilters(w)).length.toLocaleString();
+  $('#filterDot').classList.toggle('hidden', !filtersActive());
+}
+function syncFilterInputs() { $('#fHoriz').checked = S.filters.horiz; $('#fOp').value = S.filters.op; $('#fCounty').value = S.filters.county; paintDays(); paintType(); }
+
+// ------------------------------------------------------------ location (one shared GPS watch)
+let watchId = null, centerNext = false;
+function onPosition(p) {
+  const c = p.coords;
+  myPos = {lat: c.latitude, lon: c.longitude, acc: c.accuracy, t: Date.now()};
+  MapView.setMe(myPos);
+  if (centerNext) { centerNext = false; MapView.focus(myPos.lat, myPos.lon, 13); }
+  if (S.autoArrive && (c.accuracy || 0) < 80 && (c.speed == null || c.speed < 4)) {
+    let best = null, bd = 0.12;                           // ~200 m from the wellhead, stopped or crawling
+    for (const w of wells) if (hasGPS(w) && Math.abs(w.lat - myPos.lat) < 0.01) { const d = miles(myPos.lat, myPos.lon, w.lat, w.lon); if (d < bd) { bd = d; best = w; } }
+    if (best) logVisit(best.sid, 'auto');
+  }
+}
+function startWatch() {
+  if (!navigator.geolocation || watchId != null) return;
+  watchId = navigator.geolocation.watchPosition(onPosition,
+    e => { toast(e.code === 1 ? 'Allow location access to use this' : 'Could not get your location'); if (e.code === 1) { navigator.geolocation.clearWatch(watchId); watchId = null; } },
+    {enableHighAccuracy: true, maximumAge: 5000, timeout: 30000});
+}
+function locate(center) {
+  if (!navigator.geolocation) return toast('Location not available');
+  if (center && myPos) MapView.focus(myPos.lat, myPos.lon, 13); else centerNext = !!center;
+  startWatch();
+}
+
+// ------------------------------------------------------------ map (Google Maps)
+const GoogleMapView = (() => {
+  let map, g, lat, pinsLayer, meLayer, ready = false, pending = null, types = ['hybrid', 'satellite', 'roadmap'], ti = 0;
+  function load() {
+    const key = CFG.googleMapsApiKey;
+    window.__nwfMapsReady = init;
+    const s = document.createElement('script');
+    s.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(key)}&v=weekly&callback=__nwfMapsReady`;
+    s.async = true; s.onerror = () => { $('#nomap').classList.remove('hidden'); toast('Google Maps failed to load'); };
+    document.head.appendChild(s);
+  }
+  function init() {
+    g = window.google.maps;
+    const c = CFG.startCenter || {lat: 31.95, lng: -102.1};
+    map = new g.Map($('#map'), {center: c, zoom: CFG.startZoom || 9, mapTypeId: 'hybrid', disableDefaultUI: true,
+      gestureHandling: 'greedy', clickableIcons: false, tilt: 0});
+    map.data.setStyle(styleWell);
+    map.data.addListener('click', e => selectWell(e.feature.getId()));
+    lat = new g.Data({map}); lat.setStyle(styleLat);
+    pinsLayer = new g.Data({map});
+    pinsLayer.setStyle(() => ({icon: {path: 'M12 22s-7-7.2-7-12.5a7 7 0 1114 0C19 14.8 12 22 12 22z', fillColor: COLORS.pin, fillOpacity: 1, strokeColor: '#fff', strokeWeight: 2, scale: 1.4, anchor: new g.Point(12, 22)}, zIndex: 900}));
+    pinsLayer.addListener('click', e => selectPin(e.feature.getId()));
+    meLayer = new g.Data({map});
+    meLayer.setStyle(() => ({icon: {path: g.SymbolPath.CIRCLE, scale: 8, fillColor: '#4fc3f7', fillOpacity: 1, strokeColor: '#fff', strokeWeight: 3}, zIndex: 1000, clickable: false}));
+    map.addListener('contextmenu', e => newPin(e.latLng.lat(), e.latLng.lng()));   // long-press on phones
+    map.addListener('click', () => closeSheets());
+    let lastBand = null;
+    map.addListener('zoom_changed', () => { const b = map.getZoom() >= 12; if (b !== lastBand) { lastBand = b; lat.setStyle(styleLat); } });
+    ready = true;
+    if (wells.length) setWells(wells);
+    setPins(S.pins);
+    if (myPos) setMe(myPos);
+    if (pending) { focus(...pending); pending = null; }
+  }
+  function styleWell(f) {
+    const w = byId.get(f.getId());
+    if (!w) return {visible: false};
+    const sel = f.getId() === selectedId, saved = !!S.saved[w.sid];
+    if (!sel && !saved && !passesFilters(w)) return {visible: false};
+    return {icon: {path: g.SymbolPath.CIRCLE, scale: sel ? 10 : saved ? 7.5 : 6, fillColor: colorOf(w), fillOpacity: 1,
+      strokeColor: sel ? COLORS.sel : saved ? COLORS.gold : '#0d1b2a', strokeWeight: sel ? 4 : saved ? 3 : 1.5},
+      zIndex: sel ? 800 : saved ? 700 : kindOf(w) === 'orphan' ? 550 : kindOf(w) === 'swd' ? 500 : 400, title: title(w)};
+  }
+  function styleLat(f) {
+    const w = byId.get(f.getId());
+    const on = w && S.showLateral && w.sid === selectedId;
+    return {visible: !!on, strokeColor: w ? (w.sid === selectedId ? COLORS.sel : colorOf(w)) : '#fff', strokeWeight: 3, strokeOpacity: .95, clickable: false};
+  }
+  function setWells(list) {
+    if (!ready) return;
+    map.data.forEach(f => map.data.remove(f)); lat.forEach(f => lat.remove(f));
+    map.data.addGeoJson({type: 'FeatureCollection', features: list.filter(hasGPS).map(w => ({type: 'Feature', id: w.sid, properties: {}, geometry: {type: 'Point', coordinates: [w.lon, w.lat]}}))});
+    lat.addGeoJson({type: 'FeatureCollection', features: list.filter(w => hasGPS(w) && w.horiz && w.blat != null).map(w => ({type: 'Feature', id: w.sid, properties: {}, geometry: {type: 'LineString', coordinates: [[w.lon, w.lat], [w.blon, w.blat]]}}))});
+  }
+  function setPins(pins) {
+    if (!ready) return; pinsLayer.forEach(f => pinsLayer.remove(f));
+    pins.forEach(p => pinsLayer.add({id: p.id, geometry: new g.Data.Point({lat: p.lat, lng: p.lon})}));
+  }
+  function setMe(p) { if (!ready) return; meLayer.forEach(f => meLayer.remove(f)); meLayer.add({id: 'me', geometry: new g.Data.Point({lat: p.lat, lng: p.lon})}); }
+  function refresh() { if (ready) { map.data.setStyle(styleWell); lat.setStyle(styleLat); } }
+  function focus(la, lo, z, mark) {
+    if (!ready) { pending = [la, lo, z, mark]; return; }
+    if (z && map.getZoom() < z) map.setZoom(z);
+    map.panTo({lat: la, lng: lo});
+    if (mark === true && map.panBy) map.panBy(0, Math.round($('#map').clientHeight * 0.3));
+  }
+  function fit(a, b, c2, d) {
+    if (!ready) return; const h = $('#map').clientHeight;
+    const bnd = new g.LatLngBounds(); bnd.extend({lat: a, lng: b}); bnd.extend({lat: c2, lng: d});
+    map.fitBounds(bnd, {top: 140, left: 60, right: 90, bottom: Math.round(Math.min(innerHeight * 0.6, h - 200) + 24)});
+  }
+  function nextType() { if (!ready) return; ti = (ti + 1) % types.length; map.setMapTypeId(types[ti]); toast({hybrid: 'Satellite + roads', satellite: 'Satellite only', roadmap: 'Road map'}[types[ti]]); }
+  function resize() { /* Google Maps handles container resizes itself */ }
+  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize};
+})();
+
+
+// ------------------------------------------------------------ built-in map (no Google key): wells on a plain grid
+const CanvasMapView = (() => {
+  const TOWNS = [['Midland', 31.997, -102.078], ['Odessa', 31.846, -102.368], ['Big Spring', 32.250, -101.479], ['Stanton', 32.129, -101.788],
+    ['Andrews', 32.319, -102.546], ['Pecos', 31.423, -103.493], ['Monahans', 31.594, -102.893], ['Kermit', 31.858, -103.093], ['Mentone', 31.705, -103.599],
+    ['Crane', 31.397, -102.350], ['Rankin', 31.223, -101.938], ['Big Lake', 31.192, -101.460], ['Garden City', 31.864, -101.481], ['Lamesa', 32.738, -101.951],
+    ['Seminole', 32.719, -102.645], ['Fort Stockton', 30.894, -102.879], ['Orla', 31.827, -103.912], ['San Angelo', 31.464, -100.437],
+    ['Lubbock', 33.578, -101.855], ['Amarillo', 35.222, -101.831], ['Pampa', 35.536, -100.960], ['Abilene', 32.449, -99.733], ['Wichita Falls', 33.914, -98.493],
+    ['Fort Worth', 32.755, -97.331], ['Dallas', 32.777, -96.797], ['Decatur', 33.234, -97.586], ['Tyler', 32.351, -95.301], ['Longview', 32.501, -94.740],
+    ['Carthage', 32.157, -94.337], ['Austin', 30.267, -97.743], ['Houston', 29.760, -95.370], ['San Antonio', 29.424, -98.494], ['Victoria', 28.805, -97.003],
+    ['Corpus Christi', 27.801, -97.396], ['Laredo', 27.506, -99.507], ['Cotulla', 28.437, -99.235], ['Carrizo Springs', 28.522, -99.861], ['Pleasanton', 28.967, -98.479],
+    ['Karnes City', 28.885, -97.901], ['Kenedy', 28.819, -97.849], ['Del Rio', 29.362, -100.897], ['El Paso', 31.762, -106.485], ['Pearsall', 28.892, -99.095]];
+  const MAJOR = new Set(['Midland', 'Lubbock', 'Amarillo', 'Fort Worth', 'Austin', 'Houston', 'San Antonio', 'Corpus Christi', 'Laredo', 'El Paso', 'Tyler', 'Abilene', 'San Angelo', 'Pecos', 'Karnes City']);
+  // Approximate Texas outline (reference only)
+  const TX = [[36.5,-103.04],[36.5,-100.0],[34.56,-100.0],[34.37,-99.6],[34.2,-98.6],[33.84,-97.95],[33.88,-97.4],[33.72,-96.6],[33.88,-96.0],[33.6,-95.5],[33.88,-95.0],[33.6,-94.5],[33.55,-94.04],[33.0,-94.04],[32.0,-94.04],[31.5,-93.6],[31.0,-93.55],[30.5,-93.7],[30.05,-93.72],[29.68,-93.84],[29.5,-94.5],[29.2,-95.0],[28.8,-95.6],[28.4,-96.4],[28.0,-97.0],[27.6,-97.25],[26.9,-97.4],[26.4,-97.3],[26.0,-97.15],[25.95,-97.5],[26.1,-98.2],[26.4,-98.9],[27.0,-99.45],[27.5,-99.5],[28.2,-100.3],[28.7,-100.5],[29.4,-101.0],[29.8,-101.4],[29.77,-102.3],[29.2,-102.85],[29.0,-103.15],[29.2,-103.7],[29.5,-104.2],[30.0,-104.6],[30.6,-104.95],[31.0,-105.5],[31.4,-106.2],[31.78,-106.53],[32.0,-106.62],[32.0,-103.06]];
+  let cv, cx, W = 0, H = 0, dpr = 1, c = {lat: 31.95, lon: -102.1}, z = 9, pins = [], me = null, raf = 0;
+  const T = 256;
+  const px = (la, lo) => { const s = T * 2 ** z, sn = Math.sin(la * Math.PI / 180); return [(lo + 180) / 360 * s, (0.5 - Math.log((1 + sn) / (1 - sn)) / (4 * Math.PI)) * s]; };
+  const unpx = (x, y) => { const s = T * 2 ** z, n = Math.PI - 2 * Math.PI * y / s; return {lon: x / s * 360 - 180, lat: 180 / Math.PI * Math.atan(Math.sinh(n))}; };
+  function scr(la, lo) { const [x, y] = px(la, lo), [cx0, cy0] = px(c.lat, c.lon); return [x - cx0 + W / 2, y - cy0 + H / 2]; }
+  function fromScr(sx, sy) { const [cx0, cy0] = px(c.lat, c.lon); return unpx(cx0 + sx - W / 2, cy0 + sy - H / 2); }
+  function load() {
+    const host = $('#map'); cv = document.createElement('canvas'); cv.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;touch-action:none';
+    host.appendChild(cv); cx = cv.getContext('2d');
+    const st = CFG.startCenter; if (st) c = {lat: st.lat, lon: st.lng}; z = CFG.startZoom || 9;
+    new ResizeObserver(() => { const r = host.getBoundingClientRect(); dpr = devicePixelRatio || 1; W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; draw(); }).observe(host);
+    gestures();
+  }
+  function draw() { cancelAnimationFrame(raf); raf = requestAnimationFrame(paint); }
+  function paint() {
+    if (!W) return;
+    cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.fillStyle = '#1b3149'; cx.fillRect(0, 0, W, H);
+    cx.beginPath(); TX.forEach(([la, lo], i) => { const [x, y] = scr(la, lo); i ? cx.lineTo(x, y) : cx.moveTo(x, y); }); cx.closePath();
+    cx.fillStyle = '#244263'; cx.fill(); cx.strokeStyle = 'rgba(79,195,247,.5)'; cx.lineWidth = 1.5; cx.stroke();
+    const tl = fromScr(0, 0), br = fromScr(W, H), step = z >= 11 ? 0.05 : z >= 9 ? 0.25 : 1;
+    cx.strokeStyle = 'rgba(143,167,189,.08)'; cx.lineWidth = 1; cx.beginPath();
+    for (let lo = Math.ceil(tl.lon / step) * step; lo < br.lon; lo += step) { const x = scr(0, lo)[0]; cx.moveTo(x, 0); cx.lineTo(x, H); }
+    for (let la = Math.ceil(br.lat / step) * step; la < tl.lat; la += step) { const y = scr(la, 0)[1]; cx.moveTo(0, y); cx.lineTo(W, y); }
+    cx.stroke();
+    cx.font = '600 13px system-ui'; cx.textAlign = 'left';
+    TOWNS.forEach(([n, la, lo]) => { if (z < 7.5 && !MAJOR.has(n)) return; const [x, y] = scr(la, lo); if (x < -80 || y < -20 || x > W + 20 || y > H + 20) return;
+      cx.fillStyle = '#8fa7bd'; cx.fillRect(x - 2.5, y - 2.5, 5, 5); cx.fillStyle = 'rgba(200,215,228,.8)'; cx.fillText(n, x + 7, y + 4); });
+    const vis = wells.filter(w => hasGPS(w) && (w.sid === selectedId || S.saved[w.sid] || passesFilters(w)));
+    const lw = S.showLateral && selectedId && byId.get(selectedId);
+    if (lw && lw.horiz && lw.blat != null && hasGPS(lw)) {
+      const a = scr(lw.lat, lw.lon), b = scr(lw.blat, lw.blon);
+      cx.setLineDash([8, 6]); cx.lineWidth = 3; cx.strokeStyle = COLORS.sel; cx.beginPath(); cx.moveTo(...a); cx.lineTo(...b); cx.stroke(); cx.setLineDash([]);
+      cx.beginPath(); cx.arc(b[0], b[1], 5, 0, 7); cx.fillStyle = COLORS.sel; cx.fill();
+      const lab = lateralLabel(lw);
+      cx.font = '600 12px system-ui'; const tw = cx.measureText(lab).width, lx = b[0] + 10, ly = b[1] + 4;
+      cx.fillStyle = 'rgba(13,27,42,.9)'; cx.fillRect(lx - 6, ly - 14, tw + 12, 20); cx.fillStyle = '#fff'; cx.fillText(lab, lx, ly);
+    }
+    const r0 = z >= 12 ? 7 : z >= 10 ? 5.5 : z >= 7 ? 4.5 : 3.6;
+    vis.slice().sort((a, b) => (a.sid === selectedId) - (b.sid === selectedId) || !!S.saved[a.sid] - !!S.saved[b.sid]).forEach(w => {
+      const [x, y] = scr(w.lat, w.lon); if (x < -10 || y < -10 || x > W + 10 || y > H + 10) return;
+      const sel = w.sid === selectedId, sv = S.saved[w.sid];
+      cx.beginPath(); cx.arc(x, y, sel ? r0 + 5 : sv ? r0 + 2 : r0, 0, 7); cx.fillStyle = colorOf(w); cx.fill();
+      cx.lineWidth = sel ? 4 : sv ? 3 : 1.2; cx.strokeStyle = sel ? COLORS.sel : sv ? COLORS.gold : '#0d1b2a'; cx.stroke(); });
+    pins.forEach(p => { const [x, y] = scr(p.lat, p.lon); cx.fillStyle = COLORS.pin; cx.strokeStyle = '#fff'; cx.lineWidth = 2;
+      cx.beginPath(); cx.moveTo(x, y); cx.bezierCurveTo(x - 12, y - 16, x - 9, y - 30, x, y - 30); cx.bezierCurveTo(x + 9, y - 30, x + 12, y - 16, x, y); cx.fill(); cx.stroke();
+      cx.fillStyle = '#fff'; cx.beginPath(); cx.arc(x, y - 20, 3.5, 0, 7); cx.fill(); });
+    if (me) { const [x, y] = scr(me.lat, me.lon); cx.beginPath(); cx.arc(x, y, 8, 0, 7); cx.fillStyle = '#4fc3f7'; cx.fill(); cx.lineWidth = 3; cx.strokeStyle = '#fff'; cx.stroke(); }
+    // scale bar
+    const mpp = 156543.03 * Math.cos(c.lat * Math.PI / 180) / 2 ** z, mi = [0.25, 0.5, 1, 2, 5, 10, 20, 50].find(m => m * 1609 / mpp > 70) || 50, len = mi * 1609 / mpp;
+    cx.fillStyle = 'rgba(15,18,22,.8)'; cx.fillRect(10, H - 74, len + 16, 24); cx.strokeStyle = '#fff'; cx.lineWidth = 2;
+    cx.beginPath(); cx.moveTo(18, H - 58); cx.lineTo(18 + len, H - 58); cx.stroke(); cx.fillStyle = '#fff'; cx.font = '11px system-ui'; cx.fillText(mi + ' mi', 20, H - 62);
+  }
+  function hit(sx, sy) {
+    let best = null, bd = 18 * 18;
+    pins.forEach(p => { const [x, y] = scr(p.lat, p.lon); const d = (x - sx) ** 2 + (y - 20 - sy) ** 2; if (d < bd) { bd = d; best = {pin: p.id}; } });
+    wells.forEach(w => { if (!hasGPS(w) || !(w.sid === selectedId || S.saved[w.sid] || passesFilters(w))) return; const [x, y] = scr(w.lat, w.lon); const d = (x - sx) ** 2 + (y - sy) ** 2; if (d < bd) { bd = d; best = {well: w.sid}; } });
+    return best;
+  }
+  function zoomAt(nz, sx, sy) { nz = Math.max(5, Math.min(17, nz)); const before = fromScr(sx, sy); z = nz; const after = fromScr(sx, sy); c = {lat: c.lat + before.lat - after.lat, lon: c.lon + before.lon - after.lon}; draw(); }
+  function gestures() {
+    const P = new Map(); let start = null, lp = 0, moved = false, pinch = null;
+    const pos = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); P.set(e.pointerId, pos(e));
+      if (P.size === 1) { start = {p: pos(e), c: {...c}, t: Date.now()}; moved = false; clearTimeout(lp);
+        lp = setTimeout(() => { if (!moved && P.size === 1) { moved = true; const ll = fromScr(...start.p); newPin(ll.lat, ll.lon); } }, 650); }
+      if (P.size === 2) { clearTimeout(lp); moved = true; const [a, b] = [...P.values()]; pinch = {d: Math.hypot(a[0] - b[0], a[1] - b[1]), z, m: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]}; } });
+    cv.addEventListener('pointermove', e => { if (!P.has(e.pointerId)) return; P.set(e.pointerId, pos(e));
+      if (P.size === 2 && pinch) { const [a, b] = [...P.values()]; zoomAt(pinch.z + Math.log2(Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch.d), ...pinch.m); return; }
+      if (P.size === 1 && start && !pinch) { const p = pos(e), dx = p[0] - start.p[0], dy = p[1] - start.p[1]; if (Math.hypot(dx, dy) > 8) { moved = true; clearTimeout(lp); }
+        if (moved) { const [x0, y0] = px(start.c.lat, start.c.lon); c = unpx(x0 - dx, y0 - dy); draw(); } } });
+    const up = e => { P.delete(e.pointerId); clearTimeout(lp);
+      if (!P.size) { if (!moved && start) { const h = hit(...start.p); if (h?.well) selectWell(h.well); else if (h?.pin) selectPin(h.pin); else closeSheets(); } start = null; pinch = null; } };
+    cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', e => { P.delete(e.pointerId); clearTimeout(lp); start = null; pinch = null; });
+    cv.addEventListener('wheel', e => { e.preventDefault(); zoomAt(z - Math.sign(e.deltaY) * 0.5, ...pos(e)); }, {passive: false});
+    cv.addEventListener('dblclick', e => zoomAt(z + 1, ...pos(e)));
+    cv.addEventListener('contextmenu', e => e.preventDefault());
+  }
+  return {
+    load, setWells: draw, setPins: p => { pins = p; draw(); }, setMe: p => { me = p; draw(); }, refresh: draw,
+    focus: (la, lo, nz, card) => { if (nz && z < nz) z = nz; c = {lat: la, lon: lo}; if (card && H) { const [x, y] = px(la, lo); c = unpx(x, y + H * 0.3); } draw(); },
+    fit: (a, b, c2, d) => {             // fit two points into the area above the card
+      const top = 130, bottom = H - Math.min(innerHeight * 0.6, H - 200) - 24, avail = Math.max(90, bottom - top), wpx = W - 150;
+      for (z = 17; z > 5; z -= 0.25) { const [x1, y1] = px(a, b), [x2, y2] = px(c2, d); if (Math.abs(y2 - y1) <= avail && Math.abs(x2 - x1) <= wpx) break; }
+      const [x1, y1] = px(a, b), [x2, y2] = px(c2, d), mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+      c = unpx(mx, my + (H / 2 - (top + avail / 2))); draw();
+    },
+    nextType: () => toast('Satellite view needs a Google Maps key (see README)'), resize: draw,
+    zoomBy: d => zoomAt(z + d, W / 2, H / 2), _state: () => ({c, z}), towns: TOWNS
+  };
+})();
+const hasKey = !!CFG.googleMapsApiKey && !CFG.googleMapsApiKey.startsWith('PASTE');
+const MapView = hasKey ? GoogleMapView : CanvasMapView;
+
+// ------------------------------------------------------------ deep links
+function openFromHash() { const m = location.hash.match(/^#w=(.+)$/); if (m && wellById(decodeURIComponent(m[1]))) selectWell(decodeURIComponent(m[1]), true); }
+
+// ------------------------------------------------------------ wiring
+function wire() {
+  $$('.tabs button').forEach(b => b.onclick = () => showView(b.dataset.view));
+  $('#q').addEventListener('input', e => { $('#qclear').classList.toggle('hidden', !e.target.value); search(e.target.value); });
+  $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { const f = $('#results .item'); if (f) f.click(); } });
+  $('#qclear').onclick = () => { $('#q').value = ''; $('#qclear').classList.add('hidden'); search(''); };
+  document.addEventListener('click', e => { if (!e.target.closest('.top') && !e.target.closest('#results')) $('#results').classList.add('hidden'); });
+  $('#filterBtn').onclick = () => { syncFilterInputs(); filtersChanged(); openSheet('#filters'); };
+  $('#filterDone').onclick = () => closeSheets();
+  $('#filterReset').onclick = () => { S.filters = {days: 0, type: 'all', horiz: false, op: '', county: ''}; syncFilterInputs(); filtersChanged(); };
+  paintDays = segBind('#fDays', () => S.filters.days, v => { S.filters.days = +v; filtersChanged(); });
+  paintType = segBind('#fType', () => S.filters.type, v => { S.filters.type = v; filtersChanged(); });
+  $('#fHoriz').onchange = e => { S.filters.horiz = e.target.checked; filtersChanged(); };
+  $('#fOp').oninput = e => { S.filters.op = e.target.value.trim(); filtersChanged(); };
+  $('#fCounty').onchange = e => { S.filters.county = e.target.value; filtersChanged(); };
+  segBind('#navApp', () => S.navApp, v => { S.navApp = v; save(); });
+  segBind('#savedSeg', () => savedTab, v => { savedTab = v; renderSavedTab(); });
+  $('#histChips').onclick = e => { const b = e.target.closest('button'); if (!b) return; histRange = +b.dataset.r; $$('#histChips button').forEach(x => x.classList.toggle('on', x === b)); renderHistory(); };
+  $('#locBtn').onclick = () => locate(true);
+  $('#layerBtn').onclick = () => MapView.nextType();
+  $('#viewerClose').onclick = () => $('#viewer').classList.add('hidden');
+  $('#viewer').onclick = e => { if (e.target.id === 'viewer') $('#viewer').classList.add('hidden'); };
+  paintAuto = segBind('#driveAuto', () => S.driveAuto, v => { S.driveAuto = v; if (v === 'ask') S.driveAskAfter = 0; save(); });
+  $('#dAdd').onclick = missedDrive;
+  $('#dExport').onclick = exportDrives;
+  $('#rateOverride').value = S.rateOverride || '';
+  $('#rateOverride').oninput = e => { const v = parseFloat(e.target.value); S.rateOverride = v > 0 ? v : null; save(); renderDrives(); };
+  ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
+  $('#autoArrive').checked = S.autoArrive !== false; $('#autoArrive').onchange = e => { S.autoArrive = e.target.checked; save(); };
+  $('#clearHist').onclick = () => openForm({title: 'Clear visit history?', html: `<p class="muted">Removes all ${S.history.length} visits from this phone. Drive logs and saved wells stay.</p>`, save: 'Clear',
+    onSave: () => { S.history = []; save(); renderHistory(); toast('History cleared'); }});
+  $('#pinHereBtn').onclick = () => {
+    if (!navigator.geolocation) return toast('Location not available');
+    toast('Getting your location…');
+    navigator.geolocation.getCurrentPosition(p => { onPosition(p); newPin(myPos.lat, myPos.lon); },
+      () => toast('Could not get your location'), {enableHighAccuracy: true, timeout: 15000});
+  };
+  $('#refreshBtn').onclick = () => loadData(true);
+  $('#exportBtn').onclick = () => {
+    const data = JSON.stringify({app: 'padrunner', v: 2, saved: S.saved, notes: S.notes, pins: S.pins, history: S.history, drives: S.drives}, null, 1);
+    try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], {type: 'application/json'})); a.download = `padrunner-backup-${isoDay(Date.now())}.json`; a.click(); } catch { copy(data, 'Backup copied'); }
+  };
+  $('#importFile').onchange = async e => {
+    try {
+      const d = JSON.parse(await e.target.files[0].text());
+      Object.assign(S.saved, d.saved || {}); Object.assign(S.notes, d.notes || {});
+      const merge = (arr, add) => { const ids = new Set(arr.map(x => x.id)); (add || []).forEach(x => ids.has(x.id) || arr.push(x)); };
+      merge(S.pins, d.pins); merge(S.history, d.history); merge(S.drives, d.drives);
+      S.history.sort((a, b) => b.at - a.at);
+      save(); renderAll(); MapView.setPins(S.pins); MapView.refresh(); toast('Backup imported');
+    } catch { toast('That file is not a PadRunner backup'); }
+  };
+  // swipe-down / tap grab to close sheets
+  $$('.sheet').forEach(sh => {
+    let y0 = null;
+    sh.querySelector('.grab').onclick = () => closeSheets();
+    sh.addEventListener('touchstart', e => { y0 = sh.scrollTop <= 0 ? e.touches[0].clientY : null; }, {passive: true});
+    sh.addEventListener('touchend', e => { if (y0 != null && e.changedTouches[0].clientY - y0 > 80) closeSheets(); y0 = null; });
+  });
+  window.addEventListener('hashchange', openFromHash);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) return;
+    if (generated && Date.now() - new Date(generated) > 20 * HOUR) loadData();
+  });
+}
+
+wire();
+if (!hasKey) { $('#zinBtn').classList.remove('hidden'); $('#zoutBtn').classList.remove('hidden');
+  $('#zinBtn').onclick = () => MapView.zoomBy(1); $('#zoutBtn').onclick = () => MapView.zoomBy(-1); }
+if (CFG.demo) $('#demoTag').classList.remove('hidden');
+MapView.load();
+loadData();
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+window.__nwf = {S, logTrip, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+})();

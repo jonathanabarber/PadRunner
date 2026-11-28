@@ -1,0 +1,243 @@
+"""Headless browser test of the phone app with a fake Google Maps API.
+Run:  python tests/test_app.py   (serves docs/ on localhost:8765)"""
+import functools
+import http.server
+import json
+import os
+import sys
+import threading
+
+from playwright.sync_api import sync_playwright
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SHOTS = os.path.join(ROOT, "tests", "shots")
+os.makedirs(SHOTS, exist_ok=True)
+
+FAKE_GMAPS = r"""
+(() => {
+ const L = {}; window.__fake = {listeners: L, styled: 0, features: 0};
+ function ev(o){ o._l = {}; o.addListener = (n,f)=>{ (o._l[n]=o._l[n]||[]).push(f); return {remove(){}}; }; o._fire=(n,e)=>(o._l[n]||[]).forEach(f=>f(e)); }
+ class Feature{ constructor(id,geom){ this._id=id; this._g=geom; } getId(){return this._id;} getGeometry(){return this._g;} }
+ class Data{ constructor(o){ ev(this); this.f=[]; this.s=null; }
+   setStyle(fn){ this.s=fn; if (typeof fn==='function') this.f.forEach(x=>{ fn(x); window.__fake.styled++; }); }
+   addGeoJson(fc){ fc.features.forEach(x=>this.f.push(new Feature(x.id,x.geometry))); window.__fake.features+=fc.features.length; if(this.s) this.setStyle(this.s); }
+   add(o){ const x=new Feature(o.id,o.geometry); this.f.push(x); return x; }
+   remove(x){ this.f=this.f.filter(y=>y!==x); } forEach(fn){ this.f.slice().forEach(fn); } }
+ Data.Point = class{ constructor(ll){ this.ll=ll; } };
+ class Map{ constructor(el,o){ ev(this); this.z=o.zoom; this.data=new Data(); window.__fake.map=this; el.style.background='#3b4a3a'; }
+   getZoom(){return this.z;} setZoom(z){this.z=z; this._fire('zoom_changed');} panTo(c){this.c=c;} setMapTypeId(t){this.t=t;} }
+ window.google={maps:{Map,Data,Point:class{constructor(x,y){}},SymbolPath:{CIRCLE:0}}};
+ const cb = new URL(document.currentScript.src).searchParams.get('callback'); window[cb]();
+})();
+"""
+
+
+def serve():
+    h = functools.partial(http.server.SimpleHTTPRequestHandler, directory=os.path.join(ROOT, "docs"))
+    h.log_message = lambda *a: None
+    s = http.server.ThreadingHTTPServer(("127.0.0.1", 8765), h)
+    threading.Thread(target=s.serve_forever, daemon=True).start()
+    return s
+
+
+SAMPLE = "/tmp/nwf_sample/out/wells.json"
+
+
+def make_sample():
+    import shutil, subprocess
+    shutil.rmtree("/tmp/nwf_sample", ignore_errors=True)
+    subprocess.run([sys.executable, "tests/make_sample.py", "/tmp/nwf_sample.dat"], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, "ingest/rrc_ingest.py", "--input", "/tmp/nwf_sample.dat",
+                    "--store", "/tmp/nwf_sample/permits.json", "--out", "/tmp/nwf_sample/out"], cwd=ROOT, check=True)
+
+
+def run():
+    make_sample()
+    srv = serve()
+    errors, ok = [], []
+
+    def check(cond, msg):
+        (ok if cond else errors).append(msg)
+        print(("PASS " if cond else "FAIL ") + msg)
+
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path="/usr/bin/google-chrome")
+        for mode in ("nokey", "fakemap"):
+            ctx = b.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2,
+                                geolocation={"latitude": 31.99, "longitude": -102.08}, permissions=["geolocation"])
+            page = ctx.new_page()
+            console = []
+            page.on("console", lambda m: m.type == "error" and "ERR_TUNNEL" not in m.text and console.append(m.text))
+            page.on("pageerror", lambda e: console.append(str(e)))
+            page.route("**/data/wells.json", lambda r: r.fulfill(path=SAMPLE, content_type="application/json"))
+            if mode == "fakemap":
+                page.route("**/config.js", lambda r: r.fulfill(content_type="text/javascript",
+                           body="window.NWF_CONFIG={googleMapsApiKey:'TEST',startCenter:{lat:31.95,lng:-102.1},startZoom:9};"))
+                page.route("https://maps.googleapis.com/**", lambda r: r.fulfill(content_type="text/javascript", body=FAKE_GMAPS))
+            page.goto("http://127.0.0.1:8765/index.html")
+            page.wait_for_function("window.__nwf && window.__nwf.wells.length > 0")
+            n = page.evaluate("window.__nwf.wells.length")
+            check(n == 80, f"[{mode}] loaded {n} wells")
+            if mode == "nokey":
+                check(page.locator("#map canvas").count() == 1, "[nokey] built-in map drawn")
+                sid = page.evaluate("window.__nwf.wells[3].sid")
+                page.evaluate("(()=>{const w=window.__nwf.wells[3]; window.__nwf.MapView.focus(w.lat,w.lon,12);})()")
+                page.wait_for_timeout(200)
+                box = page.locator("#map").bounding_box()
+                page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+                page.wait_for_timeout(300)
+                check(page.is_visible("#sheet.open") and page.evaluate("location.hash") == "#w=" + sid, "[nokey] tapping a dot on built-in map opens card")
+                page.click(".grab >> nth=0"); page.wait_for_timeout(300)
+                # well types
+                kinds = page.evaluate("[...new Set(window.__nwf.wells.map(w=>window.__nwf.kindOf(w)))]")
+                check("well" in kinds, f"[nokey] well kinds present {kinds}")
+                check(page.evaluate("window.__nwf.kindOf({lease:'SMITH SWD',well_no:'1',type:'Oil'})") == "swd", "[nokey] 'SWD' in lease name -> green SWD")
+                check(page.evaluate("window.__nwf.kindOf({lease:'OLD',type:'Orphan',orphan:1})") == "orphan", "[nokey] orphan wells -> red")
+                # search
+                page.fill("#q", "crosstimber")
+                check(page.locator("#results .item").count() > 0, "[nokey] text search finds lease")
+                page.fill("#q", "42-227-40039")
+                check(page.locator("#results .item").count() == 1, "[nokey] API search exact match")
+                page.fill("#q", "31.98, -102.01")
+                check(page.is_visible("#goLL"), "[nokey] lat,long search offers go-to")
+                page.fill("#q", "crosstimber 6")
+                page.click("#results .item[data-id]")
+                page.wait_for_timeout(300)
+                check(page.is_visible("#sheet.open"), "[nokey] tapping result opens well card")
+                href = page.get_attribute("#bNav", "href")
+                check(href.startswith("https://www.google.com/maps/dir/?api=1&destination=32."), "[nokey] navigate link ok")
+                # navigate click logs history (block the external page)
+                page.route("https://www.google.com/**", lambda r: r.abort())
+                page.click("#bNav"); page.wait_for_timeout(300)
+                check(page.is_visible("#ask:not(.hidden)"), "[nokey] first Navigate asks 'Log this drive for taxes?'")
+                page.screenshot(path=f"{SHOTS}/ask.png")
+                page.click("#askNo"); page.wait_for_timeout(300)
+                for pg in page.context.pages[1:]: pg.close()
+                after = page.evaluate("window.__nwf.S.driveAskAfter - Date.now()")
+                check(6.9 * 864e5 < after <= 7 * 864e5 and page.evaluate("window.__nwf.S.activeDrive") is None, "[nokey] 'Not now' snoozes 7 days, no drive")
+                page.click("#bNav"); page.wait_for_timeout(300)
+                for pg in page.context.pages[1:]: pg.close()
+                check(not page.is_visible("#ask:not(.hidden)"), "[nokey] no prompt again during the snooze")
+                check(page.evaluate("window.__nwf.S.history.length") == 1 and page.evaluate("window.__nwf.S.history[0].kind") == "nav", "[nokey] Navigate logs a history entry")
+                page.click("#bHere"); page.wait_for_timeout(200)
+                check(page.evaluate("window.__nwf.S.history.length") == 1 and page.evaluate("window.__nwf.S.history[0].kind") == "here", "[nokey] I'm here upgrades same visit")
+                check("Visited 1" in page.inner_text("#sheetBody"), "[nokey] card shows visit count")
+                check(page.evaluate("window.__nwf.S.showLateral") is False, "[nokey] wellbore hidden by default")
+                page.click("#bLat"); page.wait_for_timeout(200)
+                check(page.evaluate("window.__nwf.S.showLateral") is True and "Hide wellbore" in page.inner_text("#bLat"), "[nokey] Show wellbore toggles on (selected well only)")
+                page.screenshot(path=f"{SHOTS}/wellbore.png")
+                page.click("#bLat"); page.wait_for_timeout(100)
+                page.screenshot(path=f"{SHOTS}/well_card.png")
+                page.click("#bSave")
+                page.click("#bNote"); page.fill("#dlgNote", "Gate code 1234, 2nd cattle guard left"); page.click("#dlgSave")
+                check("Gate code" in page.inner_text("#sheetBody"), "[nokey] note saved on card")
+                page.click(".tabs button[data-view=history]"); page.wait_for_timeout(200)
+                check(page.locator("#histList .item[data-id]").count() >= 1 and "On location" in page.inner_text("#histList"), "[nokey] History tab lists visit")
+                page.screenshot(path=f"{SHOTS}/history.png")
+                # auto-arrival near another well
+                w2 = page.evaluate("(()=>{const w=window.__nwf.wells.find(x=>x.lat&&!x.lease.startsWith('CROSSTIMBER'));return {sid:w.sid,lat:w.lat,lon:w.lon}})()")
+                page.evaluate(f"window.__nwf.onPosition({{coords:{{latitude:{w2['lat']}+0.0005,longitude:{w2['lon']},accuracy:10,speed:0}},timestamp:Date.now()}})")
+                check(page.evaluate("window.__nwf.S.history.length") == 2, "[nokey] arriving near a well logs a visit automatically")
+                # drive log: Navigate -> "Round trip" -> logged at once with route miles
+                page.evaluate("window.__nwf.S.driveAskAfter = 0")
+                dest = page.evaluate("(()=>{const w=window.__nwf.wells.find(x=>x.lat&&x.lat>31.95&&x.lat<32.4&&x.lon>-102.6&&x.lon<-101.4)||window.__nwf.wells.find(x=>x.lat);return {sid:w.sid,lat:w.lat,lon:w.lon}})()")
+                page.context.set_geolocation({"latitude": dest["lat"] - 0.145, "longitude": dest["lon"]})
+                page.evaluate(f"window.__nwf.onPosition({{coords:{{latitude:{dest['lat']}-0.145,longitude:{dest['lon']},accuracy:10,speed:15}},timestamp:Date.now()}})")
+                page.evaluate(f"window.__nwf.selectWell('{dest['sid']}', true)"); page.wait_for_timeout(300)
+                page.click("#bNav"); page.wait_for_selector("#ask:not(.hidden)")
+                check(page.is_visible("#askRound") and page.is_visible("#askYes") and page.is_visible("#askNo"), "[nokey] prompt offers round trip / one way / not now")
+                page.click("#askRound"); page.wait_for_timeout(800)
+                for pg in page.context.pages[1:]: pg.close()
+                e = page.evaluate("window.__nwf.S.drives[0]")
+                check(page.evaluate("window.__nwf.S.driveAuto") == "round" and e["round"], "[nokey] 'Round trip' remembered")
+                check(e["toMiles"] and 12 < e["toMiles"] < 14 and e["backMiles"] == e["toMiles"] and e["src"] == "est",
+                      f"[nokey] logged at once: {e['from']} -> {e['well']}, to {e['toMiles']} / back {e['backMiles']} mi ({e['src']})")
+                page.evaluate(f"window.__nwf.selectWell('{dest['sid']}', true)"); page.wait_for_timeout(200)
+                page.click("#bNav"); page.wait_for_timeout(500)
+                for pg in page.context.pages[1:]: pg.close()
+                check(page.evaluate("window.__nwf.S.drives.length") == 1, "[nokey] second Navigate to same well isn't double-logged")
+                page.click(".tabs button[data-view=drives]"); page.wait_for_timeout(200)
+                check(page.locator("#driveList .log").count() == 1 and "Return" in page.inner_text("#driveList .log"), "[nokey] log row shows to-wellsite and return miles")
+                page.set_input_files("#driveList [data-rcadd]", os.path.join(ROOT, "tests", "receipt.jpg")); page.wait_for_timeout(800)
+                check(page.locator("#driveList .log.open .rc").count() == 1, "[nokey] Add fuel receipt opens camera/file and expands the entry")
+                page.fill("#driveList [data-amt='0']", "93.73"); page.fill("#driveList [data-gal='0']", "28.412"); page.keyboard.press("Tab"); page.wait_for_timeout(700)
+                rc = page.evaluate("window.__nwf.S.drives[0].receipts")
+                blob_ok = page.evaluate(f"window.__nwf.Photos.get('{rc[0]['id']}').then(b => !!b && b.size > 1000 && b.size < 600000)")
+                check(rc[0]["amount"] == 93.73 and rc[0]["gallons"] == 28.412 and blob_ok, "[nokey] receipt photo + amount + gallons saved")
+                tm = page.locator("#driveList .lbody [data-f=toMiles]"); tm.fill("12.5"); tm.press("Tab"); page.wait_for_timeout(300)
+                e = page.evaluate("window.__nwf.S.drives[0]")
+                check(e["toMiles"] == 12.5 and e["backMiles"] > 12 and e["src"] == "edited", "[nokey] miles editable")
+                page.screenshot(path=f"{SHOTS}/log_open.png")
+                page.evaluate("""(()=>{const N=window.__nwf; N.S.drives.push({id:'nomi',date:Date.now()-3600e3,well:'NO MILES 1H',from:'',toMiles:null,backMiles:null,round:true,purpose:'work',note:'',receipts:[],src:'manual'}); N.renderDrives();})()""")
+                check(page.locator("#driveList .tag.needmi").count() == 1, "[nokey] entry without miles shows red 'Enter miles'")
+                page.evaluate("(()=>{const N=window.__nwf; N.S.drives=N.S.drives.filter(d=>d.id!=='nomi'); N.renderDrives();})()")
+                page.click("#dAdd"); page.wait_for_selector("#form:not(.hidden)")
+                page.fill("#mWell", "Yard"); page.fill("#mTo", "42.5"); page.click("#formSave"); page.wait_for_timeout(200)
+                m = page.evaluate("window.__nwf.S.drives[0]")
+                check(m["toMiles"] == 42.5 and m["backMiles"] == 42.5, "[nokey] missed drive added (return = same)")
+                page.evaluate("""(()=>{const N=window.__nwf; const d=new Date(); d.setDate(1); d.setMonth(d.getMonth()-1); d.setDate(14);
+                  N.S.drives.push({id:'old1',date:d.getTime(),well:'OLD WELL 1H',from:'Man camp',toMiles:20,backMiles:20,round:true,purpose:'work',note:'',receipts:[],src:'manual'}); N.renderDrives();})()""")
+                check(page.locator("#driveList .month").count() == 1 and page.locator("#driveList .month .log").count() == 0, "[nokey] last month collapsed under its own header")
+                page.click("#driveList .mhead"); page.wait_for_timeout(200)
+                check(page.locator("#driveList .month .log").count() == 1 and "40 mi" in page.inner_text("#driveList .mhead"), "[nokey] month expands, shows total miles")
+                hero = page.inner_text("#driveSum .hero b")
+                check(hero.startswith("$") and int(hero[1:].replace(",", "")) > 50 and "IRS rate" in page.inner_text("#driveSum") and "Fuel" in page.inner_text("#driveSum"), f"[nokey] running total {hero} + fuel")
+                page.screenshot(path=f"{SHOTS}/drives.png")
+                page.evaluate("window.__nwf.S.rateOverride = 100; window.__nwf.renderDrives()")
+                t = page.inner_text("#driveSum")
+                check("your rate" in t and "IRS rate" not in t, "[nokey] custom rate is labeled 'your rate', not IRS")
+                page.screenshot(path=f"{SHOTS}/hero_custom.png")
+                page.evaluate("window.__nwf.S.rateOverride = null; window.__nwf.renderDrives()")
+                csv = page.evaluate("window.__nwf.drivesCSV()")
+                check(csv.count("\n") == 3 and "42.5" in csv and "93.73" in csv and "28.412" in csv, "[nokey] CSV has all entries + fuel")
+                page.click(".tabs button[data-view=settings]"); page.fill("#p_company", "Barber Field Services LLC"); page.keyboard.press("Tab")
+                page.click(".tabs button[data-view=drives]"); page.wait_for_timeout(200)
+                if page.locator("#driveList .log.open").count() == 0: page.click("#driveList .log .lhead >> nth=0"); page.wait_for_timeout(200)
+                check("Barber Field Services LLC" in page.inner_text("#driveList"), "[nokey] profile company shows in expanded log")
+                page.reload(); page.wait_for_function("window.__nwf.wells.length > 0")
+                st = page.evaluate("JSON.parse(localStorage.getItem('nwf.v1'))")
+                check(len(st["saved"]) == 1 and len(st["drives"]) == 3 and len(st["history"]) >= 2, "[nokey] saved, drives, history survive reload")
+                # pins under Saved
+                page.click(".tabs button[data-view=map]")
+                page.click("#pinHereBtn"); page.wait_for_selector("#dialog:not(.hidden)")
+                page.fill("#dlgName", "Turn off FM 1213"); page.click("#dlgSave"); page.wait_for_timeout(300)
+                page.click(".tabs button[data-view=saved]"); page.click("#savedSeg button[data-v=pins]")
+                check(page.locator("#pinList .item").count() == 1, "[nokey] pin listed under Saved > My pins")
+                # filters by type
+                page.click(".tabs button[data-view=map]")
+                page.click("#filterBtn"); page.wait_for_timeout(250)
+                call = int(page.inner_text("#fCount").replace(",", ""))
+                page.click("#fType button[data-v='swd']")
+                cswd = int(page.inner_text("#fCount").replace(",", ""))
+                check(cswd < call, f"[nokey] type filter all={call} swd={cswd}")
+                page.screenshot(path=f"{SHOTS}/filters.png")
+                page.click("#fType button[data-v='all']"); page.click("#filterDone")
+                page.click("#zoutBtn"); page.click("#zoutBtn"); page.wait_for_timeout(200)
+                page.screenshot(path=f"{SHOTS}/canvas_map.png")
+            else:
+                f = page.evaluate("window.__fake.features")
+                check(f >= 80, f"[fakemap] {f} map features added (wells + laterals)")
+                check(page.evaluate("window.__fake.styled") > 0, "[fakemap] style function ran without error")
+                # click a well on the map
+                sid = page.evaluate("window.__nwf.wells[0].sid")
+                page.evaluate(f"__fake.map.data._fire('click', {{feature: {{getId: () => '{sid}'}}}})")
+                page.wait_for_timeout(300)
+                check(page.is_visible("#sheet.open"), "[fakemap] tapping a dot opens the card")
+                page.evaluate("__fake.map._fire('contextmenu', {latLng: {lat: () => 31.9, lng: () => -102.2}})")
+                check(page.is_visible("#dialog:not(.hidden)"), "[fakemap] long-press opens new-pin dialog")
+                page.click("#dlgSave"); page.wait_for_timeout(200)
+                page.click("#layerBtn")
+                check(page.evaluate("__fake.map.t") == "satellite", "[fakemap] layer button switches map type")
+                page.evaluate("__fake.map.setZoom(14)")
+                page.click(".tabs button[data-view=map]")
+                page.screenshot(path=f"{SHOTS}/map_fake.png")
+            check(not console, f"[{mode}] no JS errors {console[:3]}")
+            ctx.close()
+        b.close()
+    srv.shutdown()
+    print(f"\n{len(ok)} passed, {len(errors)} failed")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(run())
