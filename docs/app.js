@@ -152,7 +152,7 @@ function renderSaved() {
   const list = Object.keys(S.saved).map(id => byId.get(id) || S.saved[id].snap).filter(Boolean)
     .sort((a, b) => (S.saved[b.sid]?.at || 0) - (S.saved[a.sid]?.at || 0));
   const el = $('#savedList');
-  el.innerHTML = list.length ? list.map(w => itemHTML(w)).join('') : '<div class="empty">Tap ☆ Save on a well to keep it here.</div>';
+  el.innerHTML = list.length ? list.map(w => itemHTML(w)).join('') : '<div class="empty">Tap the star on a well to keep it here.</div>';
   bindItems(el);
 }
 function renderPins() {
@@ -292,6 +292,12 @@ async function routeTime(o, w, depart) {
 }
 // Alarm hand-off works on Android. Chrome's "Desktop site" hides Android from the user agent, so: any touch device that isn't iOS.
 const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const ICO = {
+  alarm: '<svg viewBox="0 0 24 24" class="ico"><circle cx="12" cy="13" r="7.5"/><path d="M12 9.5V13l2.5 1.8M4.5 4.5l2.5-2M19.5 4.5l-2.5-2M6.5 19.5L5 21M17.5 19.5L19 21"/></svg>',
+  cal: '<svg viewBox="0 0 24 24" class="ico"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13.5v4M10 15.5h4"/></svg>',
+  pin: '<svg viewBox="0 0 24 24" class="ico"><path d="M12 21s-6.5-6.3-6.5-11a6.5 6.5 0 1113 0C18.5 14.7 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/></svg>',
+  star: '<svg viewBox="0 0 24 24" class="ico"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.8 6.8 19.6l1-5.8-4.3-4.1 5.9-.8z"/></svg>'
+};
 const isAndroid = /Android/i.test(navigator.userAgent) || (!isIOS && navigator.maxTouchPoints > 0);
 const hm = t => new Date(t).toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'});
 const durTxt = m => m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`;
@@ -341,8 +347,8 @@ function paintLeave(w, arrive, r, loading) {
   const leave = arrive - r.min * 60000, late = leave < Date.now(), soon = leave - Date.now() < 24 * HOUR;
   out.innerHTML = `<div class="lv${late ? ' late' : ''}"><small>${late ? 'Should have left' : 'Leave by'}</small><b>${hm(leave)}</b><small>${dayWord(leave)}</small></div>
     <div class="lvinfo"><b>${loading ? '~' : ''}${durTxt(r.min)}</b> drive<br><span class="muted">${r.mi} mi${r.src === 'google' || loading ? '' : ' · est.'}</span></div>
-    <div class="lvbtns">${!late && isAndroid && soon ? `<a class="btn sm" id="arrAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}" title="Set alarm">⏰</a>` : ''}
-      ${late ? '' : `<a class="btn sm" id="arrCal" href="${calURL(leave, arrive, w)}" target="_blank" rel="noopener" title="Add to calendar">📅</a>`}</div>`;
+    <div class="lvbtns">${!late && isAndroid && soon ? `<a class="btn sm" id="arrAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}" title="Set alarm" aria-label="Set alarm">${ICO.alarm}</a>` : ''}
+      ${late ? '' : `<a class="btn sm" id="arrCal" href="${calURL(leave, arrive, w)}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${ICO.cal}</a>`}</div>`;
 }
 function bindArrive(w) {
   const t = $('#arrTime'), f = $('#arrFrom'); if (!t) return;
@@ -368,7 +374,7 @@ function addPlaceFlow() {
     openForm({title: 'Add a leave-from spot', save: 'Save', html: `
       <label class="flabel" for="plName">Name</label><input id="plName" class="text" placeholder="Man camp, Home, Yard…">
       <label class="flabel" for="plAddr">Address or coordinates</label><input id="plAddr" class="text" placeholder="123 Main St, Midland TX — or 31.99, -102.08">
-      <button class="btn wide" id="plHere" style="margin-top:10px">📍 Use where I am right now</button><p class="muted" id="plMsg"></p>`,
+      <button class="btn wide" id="plHere" style="margin-top:10px">${ICO.pin} Use where I am right now</button><p class="muted" id="plMsg"></p>`,
       onOpen: body => { body.querySelector('#plHere').onclick = async () => { const o = await getOrigin(); if (!o) return toast("Couldn't get your location");
         body.querySelector('#plAddr').value = `${o.lat.toFixed(6)}, ${o.lon.toFixed(6)}`; body.querySelector('#plMsg').textContent = 'Using your current location'; }; },
       onSave: body => {
@@ -619,7 +625,7 @@ function selectWell(id, fly) {
     ${vis.length ? `<p class="visits">Visited ${vis.length}× · last ${dayLabel(vis[0].at).toLowerCase()}</p>` : ''}
     <div class="big">
       ${hasGPS(w) ? `<a class="btn primary nav" id="bNav" href="${navURL(w.lat, w.lon)}" target="_blank" rel="noopener">➤ Navigate</a>` : '<button class="btn nav" disabled>No GPS yet</button>'}
-      <button class="btn" id="bSave">${saved ? '★' : '☆'}</button>
+      <button class="btn icoon${saved ? ' saved' : ''}" id="bSave" aria-label="${saved ? 'Saved' : 'Save'}">${ICO.star}</button>
     </div>
     ${hasGPS(w) ? `<div class="arrive" id="arrBox">
       <div class="arrin"><label><small>Arrive by</small><input id="arrTime" type="time" value="${S.arriveBy || '06:00'}"></label>
