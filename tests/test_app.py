@@ -261,10 +261,11 @@ def run():
             page.evaluate(f"window.__nwf.selectWell('{sid}', true)"); page.wait_for_timeout(300)
             page.click("#bLeave"); page.wait_for_selector(".leavebig", timeout=8000)
             page.click("#lbDay button[data-v='1']"); page.fill("#lbTime", "06:00"); page.dispatch_event("#lbTime", "change")
-            page.click("#lbBuf button[data-v='15']"); page.wait_for_timeout(500)
+            page.wait_for_timeout(500)
             big = page.inner_text(".leavebig")
             check("Leave by" in big and "AM" in big, f"[{mode}] Arrive by shows a Leave-by time ({big.split(chr(10))[1] if chr(10) in big else big})")
             check("calendar.google.com" in (page.get_attribute("#lbCal", "href") or ""), f"[{mode}] Add to calendar link built")
+            check(page.locator("#lbBuf").count() == 0, f"[{mode}] no buffer picker (drivers pick their own alarm)")
             page.screenshot(path=f"{SHOTS}/leaveby_{mode}.png")
             page.click("#formSave")
             # search follows the type toggles, with a "show hidden" escape

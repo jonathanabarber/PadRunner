@@ -12,7 +12,7 @@ const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', or
 // ------------------------------------------------------------ saved state (this phone only)
 const KEY = 'nwf.v1';
 const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', history: [], drives: [], profile: {}, showLateral: false,
-  rateOverride: null, autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveBuffer: 10, leaveFrom: 'here',
+  rateOverride: null, autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveFrom: 'here',
   filters: {days: 0, hide: {}, horiz: false, op: '', county: ''}}, load());
 if (!S.filters.hide) { S.filters.hide = {}; delete S.filters.type; delete S.filters.spud; }   // older saves
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
@@ -290,7 +290,9 @@ async function routeTime(o, w, depart) {
   const mi = miles(o.lat, o.lon, w.lat, w.lon) * 1.3;
   return {min: Math.ceil(mi / 50 * 60), mi: +mi.toFixed(1), src: 'est'};
 }
-const isAndroid = /Android/i.test(navigator.userAgent);
+// Alarm hand-off works on Android. Chrome's "Desktop site" hides Android from the user agent, so: any touch device that isn't iOS.
+const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const isAndroid = /Android/i.test(navigator.userAgent) || (!isIOS && navigator.maxTouchPoints > 0);
 const hm = t => new Date(t).toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'});
 const durTxt = m => m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`;
 function alarmURL(t, msg) {   // Android: opens the Clock app with the alarm filled in
@@ -316,13 +318,11 @@ function openLeaveBy(id) {
       <input id="lbTime" class="text" type="time" value="${timeStr}" style="max-width:140px"></div>
     <label class="flabel" for="lbFrom">Leaving from</label>
     <div class="row"><select id="lbFrom" class="text grow">${fromOpts()}</select><button class="btn" id="lbAddPlace" title="Save my location">＋ Save spot</button></div>
-    <label class="flabel">Buffer for lease roads / gate</label>
-    <div class="seg" id="lbBuf">${[0, 10, 15, 20, 30].map(b => `<button data-v="${b}">${b} min</button>`).join('')}</div>
     <div class="leaveout" id="lbOut"><p class="muted">Getting drive time…</p></div>`,
     onOpen: body => {
       const paintSeg = (sel, v) => body.querySelectorAll(sel + ' button').forEach(b => b.classList.toggle('on', b.dataset.v === String(v)));
       const calc = async () => {
-        paintSeg('#lbDay', day); paintSeg('#lbBuf', S.leaveBuffer);
+        paintSeg('#lbDay', day);
         const [h, m] = (body.querySelector('#lbTime').value || '06:00').split(':').map(Number);
         const arrive = new Date(); arrive.setHours(h, m, 0, 0); arrive.setDate(arrive.getDate() + day);
         const out = body.querySelector('#lbOut'), my = ++seq;
@@ -334,16 +334,15 @@ function openLeaveBy(id) {
           const r = await routeTime(o, w, arrive.getTime() - 2 * HOUR); if (my !== seq) return;
           res = {...r, key: `${from}|${o.lat.toFixed(3)},${o.lon.toFixed(3)}`};
         }
-        const leave = arrive.getTime() - (res.min + (+S.leaveBuffer || 0)) * 60000, late = leave < Date.now();
+        const leave = arrive.getTime() - res.min * 60000, late = leave < Date.now();
         const dayWord = t => { const d = new Date(t), t0 = new Date(); t0.setHours(0, 0, 0, 0); const n = Math.round((new Date(d).setHours(0, 0, 0, 0) - t0) / DAY); return n === 0 ? 'today' : n === 1 ? 'tomorrow' : d.toLocaleDateString([], {weekday: 'short', month: 'numeric', day: 'numeric'}); };
         const soon = leave - Date.now() < 24 * HOUR;
         out.innerHTML = `<div class="leavebig${late ? ' late' : ''}"><small>${late ? 'You should have left at' : 'Leave by'}</small><b>${hm(leave)}</b><small>${dayWord(leave)}</small></div>
-          <p class="muted center">${durTxt(res.min)} drive · ${res.mi} mi${res.src === 'google' ? '' : ' (estimated)'}${+S.leaveBuffer ? ` + ${S.leaveBuffer} min buffer` : ''}<br>Arrive ${hm(arrive)} ${dayWord(arrive)}</p>
+          <p class="muted center">${durTxt(res.min)} drive · ${res.mi} mi${res.src === 'google' ? '' : ' (estimated)'}<br>Arrive ${hm(arrive)} ${dayWord(arrive)}</p>
           ${late ? '' : `${isAndroid && soon ? `<a class="btn primary wide" id="lbAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}">⏰ Set alarm for ${hm(leave)}</a>` : ''}
           <a class="btn wide${isAndroid && soon ? '' : ' primary'}" id="lbCal" href="${calURL(leave, arrive.getTime(), w)}" target="_blank" rel="noopener">📅 Add to calendar</a>`}`;
       };
       body.querySelector('#lbDay').onclick = e => { const b = e.target.closest('button'); if (b) { day = +b.dataset.v; calc(); } };
-      body.querySelector('#lbBuf').onclick = e => { const b = e.target.closest('button'); if (b) { S.leaveBuffer = +b.dataset.v; save(); calc(); } };
       body.querySelector('#lbTime').onchange = calc;
       body.querySelector('#lbFrom').onchange = e => { from = e.target.value; S.leaveFrom = from; save(); calc(); };
       body.querySelector('#lbAddPlace').onclick = async () => {
