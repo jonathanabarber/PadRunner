@@ -53,6 +53,7 @@ jobs:
         run: |
           mkdir -p downloads
           for f in incoming/*; do case "$f" in *README*) ;; *) mv "$f" downloads/ && echo "downloads/$(basename "$f")" >> downloads.txt;; esac; done
+          ls -la downloads
           git rm -q --cached -r incoming --ignore-unmatch; git add incoming/README.md
 
       - name: Parse and update the well list
@@ -60,7 +61,7 @@ jobs:
         if: steps.plan.outputs.mode == 'upload' || steps.dl.outcome == 'success'
         run: |
           args=""; while read -r f; do [ -n "$f" ] && args="$args --input $f"; done < downloads.txt
-          python ingest/rrc_ingest.py $args
+          python ingest/rrc_ingest.py $args --since-days 1095
           echo "${{ steps.plan.outputs.today }}" > data/last_rrc.txt
 
       - name: Add orphan wells (RRC monthly list)
