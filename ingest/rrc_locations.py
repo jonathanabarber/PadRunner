@@ -149,7 +149,7 @@ def main():
     ap.add_argument("--out", default="docs/data")
     ap.add_argument("--zips", nargs="*", help="already-downloaded county well-layer zips")
     ap.add_argument("--dl", default="downloads/wells")
-    ap.add_argument("--keep-days", type=int, default=730)
+    ap.add_argument("--keep-days", type=int, default=1095)
     a = ap.parse_args()
     with open(a.store) as fh:
         store = json.load(fh)

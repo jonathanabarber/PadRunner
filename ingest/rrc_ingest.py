@@ -274,8 +274,10 @@ def main(argv=None):
     ap.add_argument("--input", action="append", required=True, help="RRC daily file (.zip or text)")
     ap.add_argument("--store", default="data/permits.json")
     ap.add_argument("--out", default="docs/data")
-    ap.add_argument("--keep-days", type=int, default=730,
+    ap.add_argument("--keep-days", type=int, default=1095,
                     help="drop permits issued (and spudded) longer ago than this; permits last 2 years")
+    ap.add_argument("--since-days", type=int, default=0,
+                    help="only load permits issued/amended/spudded within this many days")
     a = ap.parse_args(argv)
 
     store = {}
@@ -283,6 +285,13 @@ def main(argv=None):
         with open(a.store) as fh:
             store = json.load(fh)
     permits = parse(a.input)
+    if a.since_days:   # big backfill files: keep only recent permits (store stays small)
+        cut = (TODAY - dt.timedelta(days=a.since_days)).isoformat()
+        def ref(p):
+            return max(filter(None, [p.get("issued"), p.get("amended"), p.get("spud"), p.get("received")]), default="")
+        before = len(permits)
+        permits = [p for p in permits if ref(p) >= cut and not p.get("cancelled") and not p.get("withdrawn")]
+        print(f"kept {len(permits)} of {before} permits dated after {cut}")
     with_coords = sum(1 for p in permits if p.get("lat") is not None)
     added, updated = merge(store, permits, TODAY.isoformat())
     os.makedirs(os.path.dirname(a.store) or ".", exist_ok=True)

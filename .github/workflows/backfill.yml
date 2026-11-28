@@ -1,0 +1,54 @@
+name: Backfill permit history (RRC end-of-month file)
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "40 7 2 * *"      # 2nd of each month ~1:40 AM Central: reload the latest month-end file
+
+permissions:
+  contents: write
+
+concurrency: { group: rrc-update, cancel-in-progress: false }
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install browser
+        run: |
+          pip install playwright openpyxl
+          python -m playwright install --with-deps chromium
+      - name: Download the month-end permit file (with lat/long)
+        id: dl
+        run: |
+          for i in 1 2 3; do
+            python ingest/rrc_download.py --out downloads --url https://mft.rrc.texas.gov/link/f5dfea9c-bb39-4a5e-a44e-fb522e088cba > downloads.txt && break
+            echo "try $i failed, waiting"; sleep 300
+          done
+          test -s downloads.txt
+          ls -la downloads
+      - name: Load the last 3 years of permits
+        run: |
+          args=""; while read -r f; do [ -n "$f" ] && args="$args --input $f"; done < downloads.txt
+          python ingest/rrc_ingest.py $args --since-days 1095
+      - name: Orphan wells
+        continue-on-error: true
+        run: python ingest/rrc_orphans.py
+      - name: Fill missing coordinates from the RRC well map
+        continue-on-error: true
+        run: python ingest/rrc_locations.py
+      - name: Save
+        run: |
+          git config user.name "padrunner-bot"; git config user.email "actions@users.noreply.github.com"
+          ls -la data docs/data
+          git add -A data docs/data
+          git diff --cached --quiet || git commit -m "Backfill: RRC month-end permit file"
+          git pull --rebase -q && git push
+      - name: Keep debug files if the download failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with: { name: backfill-debug, path: downloads/, if-no-files-found: ignore }

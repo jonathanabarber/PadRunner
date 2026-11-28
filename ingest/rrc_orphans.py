@@ -125,7 +125,7 @@ def main():
     ap.add_argument("--file")
     ap.add_argument("--store", default="data/permits.json")
     ap.add_argument("--out", default="docs/data")
-    ap.add_argument("--keep-days", type=int, default=730)
+    ap.add_argument("--keep-days", type=int, default=1095)
     a = ap.parse_args()
     if a.file:
         raw = open(a.file, "rb").read()
