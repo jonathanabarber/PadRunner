@@ -267,26 +267,36 @@ function getOrigin() {
   });
 }
 // Driving distance: Google's route when the Maps key is set, otherwise straight line x 1.3 (typical for county + lease roads).
-async function routeMiles(o, w) {
-  if (hasKey && window.google && google.maps && google.maps.DirectionsService) {
-    try {
-      const r = await new google.maps.DirectionsService().route({origin: {lat: o.lat, lng: o.lon}, destination: {lat: w.lat, lng: w.lon}, travelMode: 'DRIVING'});
-      return {mi: +(r.routes[0].legs[0].distance.value / 1609.344).toFixed(1), src: 'google'};
-    } catch (e) { console.warn('directions', e); }
-  }
-  return {mi: +(miles(o.lat, o.lon, w.lat, w.lon) * 1.3).toFixed(1), src: 'est'};
-}
-// Drive time for "Leave by": Google (traffic-aware when a departure time is given), else ~1.3x straight line at 50 mph.
-async function routeTime(o, w, depart) {
-  if (hasKey && window.google && google.maps && google.maps.DirectionsService) {
+// Google Routes API (the newer service enabled on the key). Falls back to the old Directions service, then a straight-line estimate.
+async function googleRoute(o, w, depart) {
+  if (!hasKey) return null;
+  try {
+    const body = {origin: {location: {latLng: {latitude: o.lat, longitude: o.lon}}}, destination: {location: {latLng: {latitude: w.lat, longitude: w.lon}}},
+      travelMode: 'DRIVE', routingPreference: depart && depart > Date.now() + 60000 ? 'TRAFFIC_AWARE' : 'TRAFFIC_UNAWARE'};
+    if (body.routingPreference === 'TRAFFIC_AWARE') body.departureTime = new Date(depart).toISOString();
+    const r = await fetch('https://routes.googleapis.com/directions/v2:computeRoutes', {method: 'POST',
+      headers: {'Content-Type': 'application/json', 'X-Goog-Api-Key': CFG.googleMapsApiKey, 'X-Goog-FieldMask': 'routes.duration,routes.distanceMeters'}, body: JSON.stringify(body)});
+    const j = await r.json(); const rt = j.routes && j.routes[0];
+    if (!r.ok || !rt) { console.warn('routes', r.status, j.error && j.error.message); throw 0; }
+    return {min: Math.max(1, Math.ceil(parseInt(rt.duration) / 60)), mi: +((rt.distanceMeters || 0) / 1609.344).toFixed(1), src: 'google'};
+  } catch {}
+  if (window.google && google.maps && google.maps.DirectionsService) {
     try {
       const req = {origin: {lat: o.lat, lng: o.lon}, destination: {lat: w.lat, lng: w.lon}, travelMode: 'DRIVING'};
       if (depart && depart > Date.now()) req.drivingOptions = {departureTime: new Date(depart), trafficModel: 'pessimistic'};
       const leg = (await new google.maps.DirectionsService().route(req)).routes[0].legs[0];
-      const sec = (leg.duration_in_traffic || leg.duration).value;
-      return {min: Math.ceil(sec / 60), mi: +(leg.distance.value / 1609.344).toFixed(1), src: 'google'};
+      return {min: Math.ceil((leg.duration_in_traffic || leg.duration).value / 60), mi: +(leg.distance.value / 1609.344).toFixed(1), src: 'google'};
     } catch (e) { console.warn('directions', e); }
   }
+  return null;
+}
+async function routeMiles(o, w) {
+  const g = await googleRoute(o, w);
+  return g ? {mi: g.mi, src: 'google'} : {mi: +(miles(o.lat, o.lon, w.lat, w.lon) * 1.3).toFixed(1), src: 'est'};
+}
+// Drive time for "Leave by": Google (traffic-aware when a departure time is given), else ~1.3x straight line at 50 mph.
+async function routeTime(o, w, depart) {
+  const g = await googleRoute(o, w, depart); if (g) return g;
   const mi = miles(o.lat, o.lon, w.lat, w.lon) * 1.3;
   return {min: Math.ceil(mi / 50 * 60), mi: +mi.toFixed(1), src: 'est'};
 }

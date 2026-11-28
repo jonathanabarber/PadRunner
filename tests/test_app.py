@@ -82,6 +82,14 @@ def run():
                 page.route("**/config.js", lambda r: r.fulfill(content_type="text/javascript",
                            body="window.NWF_CONFIG={googleMapsApiKey:'TEST',startCenter:{lat:31.95,lng:-102.1},startZoom:9};"))
                 page.route("https://maps.googleapis.com/**", lambda r: r.fulfill(content_type="text/javascript", body=FAKE_GMAPS))
+                routes_calls = []
+                def fake_routes(r):
+                    routes_calls.append(r.request.headers.get("x-goog-fieldmask"))
+                    o = json.loads(r.request.post_data)["origin"]["location"]["latLng"]
+                    far = abs(o["latitude"] - 31.99) > 0.05
+                    r.fulfill(content_type="application/json", headers={"Access-Control-Allow-Origin": "*"},
+                              body='{"routes":[{"duration":"%ds","distanceMeters":%d}]}' % ((5400, 121000) if far else (1534, 32508)))
+                page.route("https://routes.googleapis.com/**", fake_routes)
             page.goto("http://127.0.0.1:8765/index.html")
             page.wait_for_function("window.__nwf && window.__nwf.wells.length > 0")
             n = page.evaluate("window.__nwf.wells.length")
@@ -280,6 +288,9 @@ def run():
             after = page.inner_text("#arrOut .lvinfo")
             check(page.evaluate("window.__nwf.S.leaveFrom") == "plcamp" and before != after, f"[{mode}] leaving from Man camp changes drive time ({' '.join(before.split())} -> {' '.join(after.split())})")
             page.screenshot(path=f"{SHOTS}/arrive_{mode}.png")
+            if mode == "fakemap":
+                info = page.inner_text("#arrOut .lvinfo")
+                check("1 h 30 min" in info and "75.2 mi" in info and "est" not in info and routes_calls, f"[fakemap] drive time comes from Google Routes ({' '.join(info.split())})")
             g = page.evaluate("window.__nwf.geocode('31.99, -102.08')")
             check(g and abs(g["lat"] - 31.99) < 1e-6, f"[{mode}] spot from pasted coordinates")
             page.evaluate("window.__nwf.mapTapEmpty()"); page.wait_for_timeout(300)
