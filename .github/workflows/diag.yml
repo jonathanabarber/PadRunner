@@ -4,15 +4,11 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - name: Where is this runner
-        run: curl -s https://ipinfo.io/json || true
-      - name: RRC main site
-        run: curl -sS -o /dev/null -w "www.rrc.texas.gov -> %{http_code}\n" --max-time 30 https://www.rrc.texas.gov/ || true
-      - name: RRC file server (default)
-        run: curl -sS -v -o /tmp/mft.html -w "mft -> %{http_code}\n" --max-time 30 https://mft.rrc.texas.gov/link/5f07cc72-2e79-4df8-ade1-9aeb792e03fc 2>&1 | tail -25 || true
-      - name: RRC file server (TLS 1.2, browser UA)
-        run: curl -sS -o /dev/null -w "mft tls1.2 -> %{http_code}\n" --tlsv1.2 --tls-max 1.2 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120" --max-time 30 https://mft.rrc.texas.gov/ || true
-      - name: RRC orphan page + GIS
+      - name: Fetch RRC share page
         run: |
-          curl -sS -o /dev/null -w "orphan page -> %{http_code}\n" --max-time 30 https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/well-information/orphan-wells-12-months/ || true
-          curl -sS -o /dev/null -w "gis.rrc -> %{http_code}\n" --max-time 30 https://gis.rrc.texas.gov/server/rest/services?f=json || true
+          curl -sS -L -c jar.txt -b jar.txt -A "Mozilla/5.0" --max-time 60 -D hdr.txt -o page.html https://mft.rrc.texas.gov/link/5f07cc72-2e79-4df8-ade1-9aeb792e03fc
+          echo "=== headers"; cat hdr.txt
+          echo "=== size"; wc -c page.html
+          echo "=== forms/inputs/links"
+          grep -oiE '<form[^>]*>|<input[^>]*>|<a [^>]*>[^<]{0,80}|onclick="[^"]{0,200}"|PrimeFaces\.[a-zA-Z]+\([^)]{0,200}|data-ri="[^"]*"|\.(zip|dat|txt|gz)[^"<]{0,40}' page.html | head -80
+          echo "=== text"; sed -e 's/<[^>]*>/ /g' page.html | tr -s ' \n' | grep -iE 'daf|zip|dat|download|file' | head -30
