@@ -12,7 +12,7 @@ const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', or
 // ------------------------------------------------------------ saved state (this phone only)
 const KEY = 'nwf.v1';
 const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', history: [], drives: [], profile: {}, showLateral: false,
-  rateOverride: null, autoArrive: true, driveAuto: 'ask', driveAskAfter: 0,
+  rateOverride: null, autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveBuffer: 10, leaveFrom: 'here',
   filters: {days: 0, hide: {}, horiz: false, op: '', county: ''}}, load());
 if (!S.filters.hide) { S.filters.hide = {}; delete S.filters.type; delete S.filters.spud; }   // older saves
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
@@ -276,6 +276,86 @@ async function routeMiles(o, w) {
   }
   return {mi: +(miles(o.lat, o.lon, w.lat, w.lon) * 1.3).toFixed(1), src: 'est'};
 }
+// Drive time for "Leave by": Google (traffic-aware when a departure time is given), else ~1.3x straight line at 50 mph.
+async function routeTime(o, w, depart) {
+  if (hasKey && window.google && google.maps && google.maps.DirectionsService) {
+    try {
+      const req = {origin: {lat: o.lat, lng: o.lon}, destination: {lat: w.lat, lng: w.lon}, travelMode: 'DRIVING'};
+      if (depart && depart > Date.now()) req.drivingOptions = {departureTime: new Date(depart), trafficModel: 'pessimistic'};
+      const leg = (await new google.maps.DirectionsService().route(req)).routes[0].legs[0];
+      const sec = (leg.duration_in_traffic || leg.duration).value;
+      return {min: Math.ceil(sec / 60), mi: +(leg.distance.value / 1609.344).toFixed(1), src: 'google'};
+    } catch (e) { console.warn('directions', e); }
+  }
+  const mi = miles(o.lat, o.lon, w.lat, w.lon) * 1.3;
+  return {min: Math.ceil(mi / 50 * 60), mi: +mi.toFixed(1), src: 'est'};
+}
+const isAndroid = /Android/i.test(navigator.userAgent);
+const hm = t => new Date(t).toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'});
+const durTxt = m => m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`;
+function alarmURL(t, msg) {   // Android: opens the Clock app with the alarm filled in
+  const d = new Date(t);
+  return `intent:#Intent;action=android.intent.action.SET_ALARM;i.android.intent.extra.alarm.HOUR=${d.getHours()};i.android.intent.extra.alarm.MINUTES=${d.getMinutes()};S.android.intent.extra.alarm.MESSAGE=${encodeURIComponent(msg)};B.android.intent.extra.alarm.SKIP_UI=false;end`;
+}
+function calURL(leave, arrive, w) {
+  const f = t => new Date(t).toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+  const q = new URLSearchParams({action: 'TEMPLATE', text: `Leave for ${title(w)}`, dates: `${f(leave)}/${f(arrive)}`,
+    details: `Arrive by ${hm(arrive)} · ${w.operator || ''}\nAPI ${w.api || '—'}\nNavigate: https://www.google.com/maps/dir/?api=1&destination=${w.lat},${w.lon}`, location: `${w.lat},${w.lon}`});
+  return 'https://calendar.google.com/calendar/render?' + q;
+}
+function openLeaveBy(id) {
+  const w = wellById(id); if (!w || !hasGPS(w)) return;
+  const now = new Date(), def = new Date(now); def.setHours(6, 0, 0, 0); if (def <= now) def.setDate(def.getDate() + 1);
+  let day = def.getDate() === now.getDate() ? 0 : 1, timeStr = '06:00', from = S.leaveFrom, seq = 0, res = null;
+  if (from !== 'here' && !S.places.some(p => p.id === from)) from = 'here';
+  const fromOpts = () => `<option value="here"${from === 'here' ? ' selected' : ''}>My current location</option>` +
+    S.places.map(p => `<option value="${p.id}"${from === p.id ? ' selected' : ''}>${esc(p.name)}</option>`).join('');
+  openForm({title: 'Arrive by', save: 'Done', html: `
+    <p class="muted" style="margin-top:-4px">${esc(title(w))}</p>
+    <div class="row lb"><div class="seg" id="lbDay"><button data-v="0">Today</button><button data-v="1">Tomorrow</button></div>
+      <input id="lbTime" class="text" type="time" value="${timeStr}" style="max-width:140px"></div>
+    <label class="flabel" for="lbFrom">Leaving from</label>
+    <div class="row"><select id="lbFrom" class="text grow">${fromOpts()}</select><button class="btn" id="lbAddPlace" title="Save my location">＋ Save spot</button></div>
+    <label class="flabel">Buffer for lease roads / gate</label>
+    <div class="seg" id="lbBuf">${[0, 10, 15, 20, 30].map(b => `<button data-v="${b}">${b} min</button>`).join('')}</div>
+    <div class="leaveout" id="lbOut"><p class="muted">Getting drive time…</p></div>`,
+    onOpen: body => {
+      const paintSeg = (sel, v) => body.querySelectorAll(sel + ' button').forEach(b => b.classList.toggle('on', b.dataset.v === String(v)));
+      const calc = async () => {
+        paintSeg('#lbDay', day); paintSeg('#lbBuf', S.leaveBuffer);
+        const [h, m] = (body.querySelector('#lbTime').value || '06:00').split(':').map(Number);
+        const arrive = new Date(); arrive.setHours(h, m, 0, 0); arrive.setDate(arrive.getDate() + day);
+        const out = body.querySelector('#lbOut'), my = ++seq;
+        const o = from === 'here' ? await getOrigin() : S.places.find(p => p.id === from);
+        if (my !== seq) return;
+        if (!o) { out.innerHTML = '<p class="muted">Turn on location, or save a starting spot (＋ Save spot) to work this out.</p>'; return; }
+        if (!res || res.key !== `${from}|${o.lat.toFixed(3)},${o.lon.toFixed(3)}`) {
+          out.innerHTML = '<p class="muted">Getting drive time…</p>';
+          const r = await routeTime(o, w, arrive.getTime() - 2 * HOUR); if (my !== seq) return;
+          res = {...r, key: `${from}|${o.lat.toFixed(3)},${o.lon.toFixed(3)}`};
+        }
+        const leave = arrive.getTime() - (res.min + (+S.leaveBuffer || 0)) * 60000, late = leave < Date.now();
+        const dayWord = t => { const d = new Date(t), t0 = new Date(); t0.setHours(0, 0, 0, 0); const n = Math.round((new Date(d).setHours(0, 0, 0, 0) - t0) / DAY); return n === 0 ? 'today' : n === 1 ? 'tomorrow' : d.toLocaleDateString([], {weekday: 'short', month: 'numeric', day: 'numeric'}); };
+        const soon = leave - Date.now() < 24 * HOUR;
+        out.innerHTML = `<div class="leavebig${late ? ' late' : ''}"><small>${late ? 'You should have left at' : 'Leave by'}</small><b>${hm(leave)}</b><small>${dayWord(leave)}</small></div>
+          <p class="muted center">${durTxt(res.min)} drive · ${res.mi} mi${res.src === 'google' ? '' : ' (estimated)'}${+S.leaveBuffer ? ` + ${S.leaveBuffer} min buffer` : ''}<br>Arrive ${hm(arrive)} ${dayWord(arrive)}</p>
+          ${late ? '' : `${isAndroid && soon ? `<a class="btn primary wide" id="lbAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}">⏰ Set alarm for ${hm(leave)}</a>` : ''}
+          <a class="btn wide${isAndroid && soon ? '' : ' primary'}" id="lbCal" href="${calURL(leave, arrive.getTime(), w)}" target="_blank" rel="noopener">📅 Add to calendar</a>`}`;
+      };
+      body.querySelector('#lbDay').onclick = e => { const b = e.target.closest('button'); if (b) { day = +b.dataset.v; calc(); } };
+      body.querySelector('#lbBuf').onclick = e => { const b = e.target.closest('button'); if (b) { S.leaveBuffer = +b.dataset.v; save(); calc(); } };
+      body.querySelector('#lbTime').onchange = calc;
+      body.querySelector('#lbFrom').onchange = e => { from = e.target.value; S.leaveFrom = from; save(); calc(); };
+      body.querySelector('#lbAddPlace').onclick = async () => {
+        const o = await getOrigin(); if (!o) return toast("Couldn't get your location");
+        const name = (prompt('Name this spot (e.g. Man camp, Home)', S.places.length ? '' : 'Man camp') || '').trim(); if (!name) return;
+        const p = {id: 'pl' + Date.now().toString(36), name, lat: o.lat, lon: o.lon}; S.places.push(p); from = S.leaveFrom = p.id; save();
+        body.querySelector('#lbFrom').innerHTML = fromOpts(); toast(`Saved “${name}”`); calc();
+      };
+      calc();
+    },
+    onSave: () => true});
+}
 async function logTrip(id, round) {
   const w = wellById(id); if (!w) return;
   if (S.drives.some(e => e.sid === id && Date.now() - e.date < 3 * HOUR)) return toast('Already in your drive log');
@@ -526,12 +606,14 @@ function selectWell(id, fly) {
     <div class="row">
       <button class="btn" id="bNote">${note ? 'Edit note' : '✎ Add note'}</button>
       ${w.horiz && w.blat != null && hasGPS(w) ? `<button class="btn${S.showLateral ? ' on' : ''}" id="bLat">${S.showLateral ? 'Hide wellbore' : 'Show wellbore'}</button>` : ''}
+      ${hasGPS(w) ? '<button class="btn" id="bLeave">⏰ Arrive by</button>' : ''}
       <button class="btn" id="bShare">Share</button>
       ${hasGPS(w) ? `<a class="btn" href="${satURL(w.lat, w.lon)}" target="_blank" rel="noopener">Satellite</a>` : ''}
     </div>`;
   const nav = $('#bNav'); if (nav) nav.addEventListener('click', e => onNavigate(id, nav.href, e));
   $('#bHere').onclick = () => { logVisit(id, 'here'); selectWell(id); };
   $('#bSave').onclick = () => { if (S.saved[id]) delete S.saved[id]; else S.saved[id] = {at: Date.now(), snap: snapOf(w)}; save(); renderSaved(); selectWell(id); toast(S.saved[id] ? 'Saved' : 'Removed from saved'); };
+  const blv = $('#bLeave'); if (blv) blv.onclick = () => openLeaveBy(id);
   $('#bShare').onclick = () => share(`${title(w)} (${w.operator})`, `API ${w.api || '—'}${hasGPS(w) ? `\n${fmtLL(w.lat, w.lon)}\nhttps://www.google.com/maps/search/?api=1&query=${w.lat},${w.lon}` : ''}`);
   const bl = $('#bLat'); if (bl) bl.onclick = () => { S.showLateral = !S.showLateral; save(); if (S.showLateral) MapView.fit(w.lat, w.lon, w.blat, w.blon); MapView.refresh(); selectWell(id); };
   $('#bNote').onclick = () => openDialog({title: 'Note for ' + title(w), name: null, note: note || '', del: !!note,
@@ -1029,5 +1111,5 @@ if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__nwf = {S, logTrip, resumePending, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, logTrip, resumePending, openLeaveBy, routeTime, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();

@@ -220,3 +220,9 @@ body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 
 #q::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}
 .item.showhid .s b{color:var(--accent,#4fc3f7)}
+.leavebig{margin:14px 0 6px;padding:14px;border-radius:14px;background:rgba(79,195,247,.12);border:1px solid rgba(79,195,247,.35);text-align:center}
+.leavebig b{display:block;font-size:40px;line-height:1.1;color:var(--accent);letter-spacing:-.5px}
+.leavebig small{display:block;color:var(--muted,#8fa7bd);font-size:13px}
+.leavebig.late{background:rgba(239,83,80,.12);border-color:rgba(239,83,80,.4)} .leavebig.late b{color:#ef5350}
+.leaveout .btn.wide{display:block;text-align:center;margin-top:8px}
+.center{text-align:center} .row.lb{align-items:center;gap:10px}

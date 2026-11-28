@@ -256,6 +256,17 @@ def run():
                 page.evaluate("__fake.map.setZoom(14)")
                 page.click(".tabs button[data-view=map]")
                 page.screenshot(path=f"{SHOTS}/map_fake.png")
+            # Arrive by -> Leave by
+            sid = page.evaluate("window.__nwf.wells.find(w=>w.lat).sid")
+            page.evaluate(f"window.__nwf.selectWell('{sid}', true)"); page.wait_for_timeout(300)
+            page.click("#bLeave"); page.wait_for_selector(".leavebig", timeout=8000)
+            page.click("#lbDay button[data-v='1']"); page.fill("#lbTime", "06:00"); page.dispatch_event("#lbTime", "change")
+            page.click("#lbBuf button[data-v='15']"); page.wait_for_timeout(500)
+            big = page.inner_text(".leavebig")
+            check("Leave by" in big and "AM" in big, f"[{mode}] Arrive by shows a Leave-by time ({big.split(chr(10))[1] if chr(10) in big else big})")
+            check("calendar.google.com" in (page.get_attribute("#lbCal", "href") or ""), f"[{mode}] Add to calendar link built")
+            page.screenshot(path=f"{SHOTS}/leaveby_{mode}.png")
+            page.click("#formSave")
             # search follows the type toggles, with a "show hidden" escape
             lease = page.evaluate("window.__nwf.wells.find(w=>window.__nwf.kindOf(w)==='well').lease")
             page.evaluate("window.__nwf.S.filters.hide.well=true")
