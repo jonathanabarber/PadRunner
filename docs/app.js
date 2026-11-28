@@ -356,7 +356,7 @@ function paintLeave(w, arrive, r, loading) {
   const out = $('#arrOut'); if (!out) return;
   const leave = arrive - r.min * 60000, late = leave < Date.now(), soon = leave - Date.now() < 24 * HOUR;
   out.innerHTML = `<div class="lv${late ? ' late' : ''}"><small>${late ? 'Should have left' : 'Leave by'}</small><b>${hm(leave)}</b><small>${dayWord(leave)}</small></div>
-    <div class="lvinfo"><b>${loading ? '~' : ''}${durTxt(r.min)}</b> drive<br><span class="muted">${r.mi} mi${r.src === 'google' || loading ? '' : ' · est.'}</span></div>
+    <div class="lvinfo"><span class="nw"><b>${loading ? '~' : ''}${durTxt(r.min)}</b> drive</span><br><span class="muted">${r.mi} mi${r.src === 'google' || loading ? '' : ' · est.'}</span></div>
     <div class="lvbtns">${!late && isAndroid && soon ? `<a class="btn sm" id="arrAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}" title="Set alarm" aria-label="Set alarm">${ICO.alarm}</a>` : ''}
       ${late ? '' : `<a class="btn sm" id="arrCal" href="${calURL(leave, arrive, w)}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${ICO.cal}</a>`}</div>`;
 }

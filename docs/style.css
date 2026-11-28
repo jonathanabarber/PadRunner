@@ -242,3 +242,4 @@ body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .btn.icoon .ico{width:26px;height:26px}
 .btn.icoon.saved{color:var(--gold)} .btn.icoon.saved .ico{fill:var(--gold)}
 #plHere{display:flex;align-items:center;justify-content:center;gap:8px} #plHere .ico{color:var(--accent)}
+.nw{white-space:nowrap}
