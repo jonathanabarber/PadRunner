@@ -124,7 +124,7 @@ function itemHTML(w, right) {
   return `<button class="item" data-id="${esc(w.sid)}"><span class="sw" style="background:${colorOf(w)}"></span>
     <span class="main"><div class="t">${esc(title(w))}${tags}</div>
     <div class="s">${esc(w.operator || '')} · ${esc(w.county || '')} Co.</div></span>
-    <span class="r">${right ?? fmtD(w.issued)}${d != null ? '<br>' + fmtMi(d) : ''}</span></button>`;
+    <span class="r">${right ?? (w.issued ? fmtD(w.issued) : w.api ? 'API ' + esc(w.api.replace(/^42-/, '')) : '')}${d != null ? '<br>' + fmtMi(d) : ''}</span></button>`;
 }
 function bindItems(root) { root.querySelectorAll('.item[data-id]').forEach(b => b.onclick = () => selectWell(b.dataset.id, true)); }
 
@@ -628,7 +628,9 @@ function showView(v) {
 }
 
 // ------------------------------------------------------------ search
+let searchAll = false, lastQ = '';
 function search(q) {
+  if (q.trim() !== lastQ) { lastQ = q.trim(); searchAll = false; }
   q = q.trim(); const out = $('#results');
   if (!q) { out.classList.add('hidden'); return; }
   const m = q.match(/^\s*(-?\d{1,2}\.\d+)\s*[, ]\s*(-?\d{2,3}\.\d+)\s*$/);
@@ -649,10 +651,19 @@ function search(q) {
     const ql = q.toLowerCase();
     hits.sort((a, b) => ((b.lease || '').toLowerCase().startsWith(ql) - (a.lease || '').toLowerCase().startsWith(ql)) || (distTo(a) ?? 1e9) - (distTo(b) ?? 1e9));
   }
+  // Respect the map's type toggles (Orphan/SWD/Water/Well off = left out), unless the search names that type.
+  // Area/county/date filters are NOT applied: search always covers the whole state.
+  const named = {orphan: /orphan/i, swd: /swd|disposal/i, ws: /water/i}, hid = {};
+  if (!searchAll) hits = hits.filter(w => { const k = kindOf(w); if (!S.filters.hide[k] || named[k]?.test(q)) return true; hid[k] = (hid[k] || 0) + 1; return false; });
+  const nHid = Object.values(hid).reduce((a, b) => a + b, 0);
+  const KN = {well: 'Well', swd: 'SWD', orphan: 'Orphan', ws: 'Water', oth: 'Other'};
   html += hits.slice(0, 60).map(w => itemHTML(w)).join('');
-  if (!m && !hits.length) html = '<div class="empty">No matching wells.</div>';
+  if (!m && !hits.length && !nHid) html = '<div class="empty">No matching wells.</div>';
+  else if (!hits.length && nHid) html += '<div class="empty">No matches with your current filters.</div>';
   else if (hits.length > 60) html += `<div class="empty">${hits.length - 60} more · keep typing to narrow it down</div>`;
+  if (nHid) html += `<button class="item showhid" id="showHid"><span class="main"><div class="s">${nHid.toLocaleString()} hidden by your filters (${Object.keys(hid).map(k => KN[k]).join(', ')}) · <b>Show them</b></div></span></button>`;
   out.innerHTML = html; out.classList.remove('hidden');
+  const sh = $('#showHid'); if (sh) sh.onclick = ev => { ev.stopPropagation(); searchAll = true; search(lastQ); };
   bindItems(out); out.querySelectorAll('.item[data-id]').forEach(b => b.addEventListener('click', () => { out.classList.add('hidden'); $('#q').blur(); }));
 }
 

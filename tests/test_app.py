@@ -256,6 +256,14 @@ def run():
                 page.evaluate("__fake.map.setZoom(14)")
                 page.click(".tabs button[data-view=map]")
                 page.screenshot(path=f"{SHOTS}/map_fake.png")
+            # search follows the type toggles, with a "show hidden" escape
+            lease = page.evaluate("window.__nwf.wells.find(w=>window.__nwf.kindOf(w)==='well').lease")
+            page.evaluate("window.__nwf.S.filters.hide.well=true")
+            page.evaluate(f"window.__nwf.search({json.dumps(lease)})")
+            check(page.is_visible("#showHid"), f"[{mode}] search hides toggled-off types and offers 'Show them'")
+            page.click("#showHid")
+            check(page.locator("#results .item[data-id]").count() > 0, f"[{mode}] 'Show them' brings hidden results back")
+            page.evaluate("window.__nwf.S.filters.hide.well=false; document.querySelector('#results').classList.add('hidden')")
             # a drive the phone paused at "getting route..." gets finished later
             page.evaluate("""(()=>{const w=window.__nwf.wells.find(x=>x.lat); window.__nwf.S.drives.unshift({id:'dpend',date:Date.now()-3600e3,sid:w.sid,well:'x',
               toMiles:null,backMiles:null,round:true,purpose:'work',receipts:[],src:'pending',o:{lat:31.99,lon:-102.08}}); window.__nwf.resumePending();})()""")
