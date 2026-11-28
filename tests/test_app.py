@@ -254,6 +254,12 @@ def run():
                 page.evaluate("__fake.map.setZoom(14)")
                 page.click(".tabs button[data-view=map]")
                 page.screenshot(path=f"{SHOTS}/map_fake.png")
+            # a drive the phone paused at "getting route..." gets finished later
+            page.evaluate("""(()=>{const w=window.__nwf.wells.find(x=>x.lat); window.__nwf.S.drives.unshift({id:'dpend',date:Date.now()-3600e3,sid:w.sid,well:'x',
+              toMiles:null,backMiles:null,round:true,purpose:'work',receipts:[],src:'pending',o:{lat:31.99,lon:-102.08}}); window.__nwf.resumePending();})()""")
+            page.wait_for_timeout(1500)
+            d = page.evaluate("window.__nwf.S.drives.find(e=>e.id==='dpend')")
+            check(d["src"] != "pending" and d["toMiles"] and d["backMiles"] == d["toMiles"], f"[{mode}] paused drive finishes its miles ({d['src']}, {d['toMiles']})")
             check(not console, f"[{mode}] no JS errors {console[:3]}")
             ctx.close()
         b.close()

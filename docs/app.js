@@ -79,6 +79,7 @@ async function loadData(manual) {
     fillFilterOptions();
     renderAll();
     MapView.setWells(wells);
+    resumePending();
     if (manual) toast(`${wells.length.toLocaleString()} wells loaded`);
     openFromHash();
   } catch (e) {
@@ -284,11 +285,25 @@ async function logTrip(id, round) {
   toast(round ? 'Round trip added to your drive log' : 'Drive added to your drive log');
   const o = await getOrigin();
   if (!o || !hasGPS(w)) { e.src = 'manual'; save(); renderDrives(); toast("Couldn't get your location. Enter the miles under Drives"); return; }
-  e.from = placeName(o.lat, o.lon);
-  const r = await routeMiles(o, w);
-  e.toMiles = r.mi; e.backMiles = round ? r.mi : 0; e.src = r.src;
+  e.from = placeName(o.lat, o.lon); e.o = {lat: o.lat, lon: o.lon}; save();   // start spot saved before the phone may pause us
+  await finishMiles(e);
+}
+const finishing = new Set();
+async function finishMiles(e) {
+  const w = wellById(e.sid); if (!w || !e.o || finishing.has(e.id)) return;
+  finishing.add(e.id); const r = await routeMiles(e.o, w); finishing.delete(e.id);
+  if (e.src !== 'pending') return;                    // user typed miles meanwhile
+  e.toMiles = r.mi; e.backMiles = e.round ? r.mi : 0; e.src = r.src;
   save(); renderDrives();
 }
+// Drives left at "getting route…" (phone paused the app while Google Maps opened): finish them now.
+function resumePending() {
+  (S.drives || []).filter(e => e.src === 'pending').forEach(e => {
+    if (e.o) finishMiles(e);
+    else if (Date.now() - e.date > 10 * 60 * 1000) { e.src = 'manual'; save(); renderDrives(); }
+  });
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden && wells.length) resumePending(); });
 // Navigate tapped: log per the saved choice, or ask once.
 function onNavigate(id, url, e) {
   logVisit(id, 'nav');
@@ -999,5 +1014,5 @@ if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__nwf = {S, logTrip, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, logTrip, resumePending, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();
