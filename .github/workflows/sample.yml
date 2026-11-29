@@ -1,0 +1,21 @@
+name: sample county well data
+on:
+  workflow_dispatch:
+    inputs:
+      counties: { description: "county codes", default: "329,431" }
+permissions: { contents: write }
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python ingest/rrc_allwells_download.py --out sample --counties "${{ inputs.counties }}"
+      - run: |
+          git config user.name padrunner-bot; git config user.email bot@padrunner.invalid
+          git checkout -B sample
+          git add -f sample
+          git commit -m "county samples" && git push -f origin sample
