@@ -270,3 +270,4 @@ body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .updated{bottom:calc(var(--legh) + 30px)}
 .legend{justify-content:flex-start}.legend>:first-child{margin-left:auto}.legend>:last-child{margin-right:auto}
 .toast{bottom:calc(var(--tabh) + var(--legh) + 20px + var(--safe-b))}
+.lv b{white-space:nowrap}.lv{flex:0 0 auto}.lvinfo{min-width:0}
