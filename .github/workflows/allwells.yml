@@ -1,0 +1,30 @@
+name: all Texas wells (monthly)
+on:
+  schedule: [{ cron: "37 8 6 * *" }]     # 6th of each month
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: data-commit, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Download every county from the RRC
+        run: |
+          for i in 1 2 3; do python ingest/rrc_allwells_download.py --out allwells_raw && break; echo "retry $i"; sleep 120; done
+          ls allwells_raw | wc -l
+      - name: Build county files + search index
+        run: |
+          rm -rf docs/data/c docs/data/s docs/data/ov.json
+          python ingest/build_allwells.py --raw allwells_raw --out docs/data
+          du -sh docs/data/c docs/data/s
+      - name: Commit
+        run: |
+          git config user.name padrunner-bot; git config user.email bot@padrunner.invalid
+          git add -A docs/data/c docs/data/s docs/data/ov.json
+          git commit -m "All Texas wells: monthly rebuild" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done
