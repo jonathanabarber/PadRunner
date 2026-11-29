@@ -1202,8 +1202,9 @@ const GoogleMapView = (() => {
     if (v.z < AW_ZOOM) drawOverview(cx, v.sc, v.ox, v.oy, cw, ch);
     // plain dots batched by colour (one path per colour = fast); selected/saved drawn individually on top
     let nVis = 0;
-    for (const p of pts) { const x = p.x * v.sc - v.ox, y = p.y * v.sc - v.oy; if (x >= 0 && y >= 0 && x <= cw && y <= ch) nVis++; }
-    const rD = z < 13.5 && nVis > 700 ? Math.min(r0, nVis > 6000 ? 2.2 : 3) : r0;      // dot radius (smaller when busy)
+    for (const p of pts) { const x = p.x * v.sc - v.ox, y = p.y * v.sc - v.oy; if (x >= M && y >= M && x <= cw - M && y <= ch - M) nVis++; }   // on screen only
+    const busy = z < 13.5 && nVis > 1200;
+    const rD = busy ? Math.min(r0, nVis > 6000 ? 2.2 : 3) : r0;      // dot radius (smaller when busy)
     const batches = new Map(), special = [];
     for (const p of pts) {
       const x = p.x * v.sc - v.ox, y = p.y * v.sc - v.oy;
@@ -1214,7 +1215,7 @@ const GoogleMapView = (() => {
     }
     // Busy view (lots of dots, zoomed out): small see-through dots with no outline, so Google's roads and
     // town names underneath stay readable. Full outlined dots come back as you zoom in / the area thins out.
-    const haze = z < 13.5 && nVis > 700;
+    const haze = busy;
     if (haze) {
       cx.globalAlpha = nVis > 6000 ? 0.42 : 0.55;
       batches.forEach((path, col) => { cx.fillStyle = col; cx.fill(path); });
