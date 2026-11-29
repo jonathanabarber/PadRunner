@@ -295,7 +295,7 @@ function renderMeta() {
   if (!generated) return;
   const g = new Date(generated), hrs = Math.round((Date.now() - g) / HOUR);
   const txt = hrs < 1 ? 'just now' : hrs < 48 ? hrs + ' h ago' : Math.round(hrs / 24) + ' days ago';
-  $('#updated').textContent = `RRC data · updated ${txt}`;
+  $('#updated').textContent = `Well data · updated ${txt}`;
   $('#dataInfo').textContent = `${wells.length.toLocaleString()} wells, ${wells.filter(hasGPS).length.toLocaleString()} with GPS. Updated ${g.toLocaleString()}.`;
 }
 function renderAll() { renderHistory(); renderDrives(); renderSaved(); renderPins(); renderSavedTab(); renderMeta(); $('#filterDot').classList.toggle('hidden', !filtersActive()); }
