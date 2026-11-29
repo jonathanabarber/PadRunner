@@ -22,7 +22,7 @@ import csv, os, datetime as dt
 COLUMNS = ["state", "api", "name", "lease", "well_no", "operator", "county_code", "county", "field", "lat", "lon",
            "bh_lat", "bh_lon", "type", "status", "kind", "permit_no", "permit_date", "spud_date", "completion_date",
            "plug_date", "td", "horizontal", "source", "recent"]
-STATE_CODE = {"TX": "42", "ND": "33"}
+STATE_CODE = {"TX": "42", "ND": "33", "OK": "35"}
 TYPES = ["oil", "gas", "oil_gas", "injection", "swd", "water_supply", "cathodic", "storage", "service", "test", "other", "unknown"]
 STATUSES = ["permit", "drilling", "active", "shut_in", "inactive", "temp_abandoned", "plugged", "dry", "confidential", "unknown"]
 
@@ -58,3 +58,13 @@ def write(rows, path):
 def read(path):
     with open(path, newline="") as f:
         yield from csv.DictReader(f)
+
+def write_split(rows, folder):
+    """Big states: one CSV per county (data/standard/<STATE>_<source>/<county>.csv) - stays under GitHub's
+    file size limit and keeps nightly changes small."""
+    import shutil, collections
+    shutil.rmtree(folder, ignore_errors=True); os.makedirs(folder)
+    by = collections.defaultdict(list)
+    for r in rows: by[r["county_code"]].append(r)
+    for cc, lst in by.items(): write(lst, os.path.join(folder, f"{cc}.csv"))
+    return len(rows)

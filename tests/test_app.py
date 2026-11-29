@@ -364,6 +364,15 @@ def run():
                 t2 = page.inner_text("#sheetBody").lower()
                 check("ndic file" in t2 and "1156" in t2 and "mckenzie" in t2, f"[{mode}] ND well card: file #, county, status")
                 page.screenshot(path=f"{SHOTS}/ndwell_{mode}.png")
+                # Oklahoma
+                page.fill("#q", "35-051-00003"); page.wait_for_timeout(1500)
+                check(page.evaluate("window.__nwf.AW.loaded.has('OK051')"), f"[{mode}] OK API loads Grady Co. file")
+                page.fill("#q", ""); page.evaluate("document.querySelector('#results').classList.add('hidden')")
+                page.evaluate("window.__nwf.selectWell('A3505100003', true)"); page.wait_for_timeout(400)
+                t3 = page.inner_text("#sheetBody").lower()
+                check("grady, ok" in t3 and "drilling" in t3, f"[{mode}] OK well card: county + Drilling status")
+                page.evaluate("window.__nwf.closeSheets(); window.__nwf.MapView.focus(35.9, -96.4, 11)"); page.wait_for_timeout(600)
+                check(page.inner_text("#updated").startswith("OK Corp"), f"[{mode}] Oklahoma view shows OCC freshness")
                 # freshness bubble follows the state on screen
                 page.evaluate("window.__nwf.closeSheets(); window.__nwf.MapView.focus(31.99, -102.08, 11)"); page.wait_for_timeout(600)
                 check(page.inner_text("#updated").startswith("TX RRC"), f"[{mode}] Texas view shows TX RRC freshness ({page.inner_text('#updated')})")

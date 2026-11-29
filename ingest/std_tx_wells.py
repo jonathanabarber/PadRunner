@@ -2,7 +2,7 @@
 import os, re, sys, argparse
 sys.path.insert(0, os.path.dirname(__file__))
 from build_allwells import read_county          # county reader (shapefiles + api dbf join)
-from std import write, kind_of, recent
+from std import write_split, kind_of, recent
 from tx_counties import COUNTIES
 
 # RRC well-layer symbol -> standard type / status
@@ -15,7 +15,7 @@ def ymd(v):
     return f"{v // 100:04d}-{v % 100:02d}" if v else ""
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--raw", default="allwells_raw"); ap.add_argument("--out", default="data/standard/TX_wells.csv")
+    ap = argparse.ArgumentParser(); ap.add_argument("--raw", default="allwells_raw"); ap.add_argument("--out", default="data/standard/TX_wells")
     a = ap.parse_args()
     import collections; stats = collections.Counter(); rows = []
     for cc in sorted({m.group(1) for f in os.listdir(a.raw) for m in [re.match(r"well(\d{3})\.zip$", f)] if m}):
@@ -30,7 +30,7 @@ def main():
                 bh_lat=w["blat"] or "", bh_lon=w["blon"] or "", type=t, status=st, kind=kind_of(t, st, False, w["lease"]),
                 completion_date=ymd(w["comp"]), plug_date=ymd(w["plug"]), td=w["td"] or "", horizontal=w["horiz"],
                 source="RRC well layers + Statewide API data", recent=recent(ymd(w["comp"]))))
-    print(f"TX wells: {write(rows, a.out)} rows -> {a.out}", file=sys.stderr)
+    print(f"TX wells: {write_split(rows, a.out)} rows -> {a.out}", file=sys.stderr)
 
 if __name__ == "__main__":
     main()

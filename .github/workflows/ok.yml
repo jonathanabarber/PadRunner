@@ -1,0 +1,30 @@
+name: Oklahoma wells (nightly)
+on:
+  schedule: [{ cron: "17 11 * * *" }]     # ~5:17 AM Central
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
+jobs:
+  ok:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download OCC RBDMS wells (free, nightly)
+        run: |
+          mkdir -p ok_raw
+          curl -sSfLR --retry 4 --retry-delay 30 -A "Mozilla/5.0 PadRunner" -o ok_raw/rbdms-wells.csv https://www.oklahoma.gov/content/dam/ok/en/occ/documents/og/ogdatafiles/rbdms-wells.csv
+          ls -la ok_raw
+      - name: Standard well table + app files
+        run: |
+          python ingest/std_ok.py ok_raw/rbdms-wells.csv
+          python ingest/build_app.py
+      - name: Save changes
+        run: |
+          git config user.name padrunner-bot; git config user.email actions@users.noreply.github.com
+          git add -A data/standard docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Oklahoma wells $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done

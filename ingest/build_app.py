@@ -20,8 +20,9 @@ def f5(v):
     except (TypeError, ValueError): return 0
 
 def merged(std_dir):
-    recs = {}
-    files = sorted(glob.glob(os.path.join(std_dir, "*.csv")), key=lambda p: SRC_RANK.get(os.path.basename(p)[:-4], 0))
+    recs, tally = {}, collections.Counter()
+    src = lambda p: os.path.relpath(p, std_dir).split(os.sep)[0].replace(".csv", "")
+    files = sorted(glob.glob(os.path.join(std_dir, "*.csv")) + glob.glob(os.path.join(std_dir, "*", "*.csv")), key=lambda p: (SRC_RANK.get(src(p), 0), p))
     for path in files:
         n = 0
         for r in read(path):
@@ -33,7 +34,8 @@ def merged(std_dir):
             if r["kind"] == "orphan": cur["kind"] = "orphan"
             if cur["status"] in ("permit", "unknown") and r["status"] not in ("", "unknown"): cur["status"] = r["status"]
             if r.get("recent") == "1": cur["recent"] = "1"
-        print(f"read {n:>8} rows  {os.path.basename(path)}", file=sys.stderr)
+        tally[src(path)] += n
+    for k, n in tally.items(): print(f"read {n:>8} rows  {k}", file=sys.stderr)
     return recs
 
 def main():
