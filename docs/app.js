@@ -12,7 +12,7 @@ const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', or
 // ------------------------------------------------------------ saved state (this phone only)
 const KEY = 'nwf.v1';
 const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', history: [], drives: [], profile: {}, showLateral: false,
-  rateOverride: null, autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveFrom: 'here', arriveBy: '06:00',
+  rateOverride: null, reportRange: 'month', autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveFrom: 'here', arriveBy: '06:00',
   filters: {days: 0, hide: {}, horiz: false, op: '', county: ''}}, load());
 if (!S.filters.hide) { S.filters.hide = {}; delete S.filters.type; delete S.filters.spud; }   // older saves
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
@@ -304,6 +304,9 @@ async function routeTime(o, w, depart) {
 // Alarm hand-off works on Android. Chrome's "Desktop site" hides Android from the user agent, so: any touch device that isn't iOS.
 const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
 const ICO = {
+  doc: '<svg viewBox="0 0 24 24" class="ico"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5M9 12h6M9 15.5h6M9 9h2.5"/></svg>',
+  sheet: '<svg viewBox="0 0 24 24" class="ico"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17M3.5 14.5h17M9.5 4v16"/></svg>',
+  cam2: '<svg viewBox="0 0 24 24" class="ico"><path d="M3.5 8h4l1.7-2.5h5.6L16.5 8h4v11h-17z"/><circle cx="12" cy="13.3" r="3.4"/></svg>',
   alarm: '<svg viewBox="0 0 24 24" class="ico"><circle cx="12" cy="13" r="7.5"/><path d="M12 9.5V13l2.5 1.8M4.5 4.5l2.5-2M19.5 4.5l-2.5-2M6.5 19.5L5 21M17.5 19.5L19 21"/></svg>',
   cal: '<svg viewBox="0 0 24 24" class="ico"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13.5v4M10 15.5h4"/></svg>',
   pin: '<svg viewBox="0 0 24 24" class="ico"><path d="M12 21s-6.5-6.3-6.5-11a6.5 6.5 0 1113 0C18.5 14.7 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/></svg>',
@@ -578,10 +581,10 @@ function missedDrive() {
       save(); renderDrives(); toast(`Added ${(to + back).toFixed(1)} mi`);
     }});
 }
-function drivesCSV() {
+function drivesCSV(list = S.drives) {
   const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`, P = S.profile || {};
   const rows = [['Date', 'Wellsite', 'Operator', 'API', 'County', 'From', 'To wellsite (mi)', 'Return (mi)', 'Total (mi)', 'Purpose', 'Rate ($/mi)', 'Value ($)', 'Fuel ($)', 'Fuel (gal)', 'Receipts', 'Notes', 'Driver', 'Company', 'Vehicle'].join(',')];
-  S.drives.slice().sort((a, b) => a.date - b.date).forEach(d => {
+  list.slice().sort((a, b) => a.date - b.date).forEach(d => {
     const gal = (d.receipts || []).reduce((t, x) => t + (x.gallons || 0), 0);
     rows.push([isoDay(d.date), q(d.well), q(d.operator), q(d.api), q(d.county), q(d.from), (d.toMiles || 0).toFixed(1), (d.backMiles || 0).toFixed(1), tripMiles(d).toFixed(1),
       d.purpose, rateFor(d.date).toFixed(3), tripValue(d).toFixed(2), fuelTotal(d) ? fuelTotal(d).toFixed(2) : '', gal ? gal.toFixed(3) : '', (d.receipts || []).length || '', q(d.note),
@@ -589,27 +592,105 @@ function drivesCSV() {
   });
   return rows.join('\n');
 }
+// ---- Report: pick dates, see totals, export CSV / printable PDF with receipts
+function rangeFor(kind) {
+  const d0 = new Date(); d0.setHours(0, 0, 0, 0);
+  const day = n => { const d = new Date(d0); d.setDate(d.getDate() + n); return d; };
+  const wk = d0.getDay();   // weeks run Sunday–Saturday
+  switch (kind) {
+    case 'week': return [day(-wk), d0];
+    case 'lastweek': return [day(-wk - 7), day(-wk - 1)];
+    case 'month': return [new Date(d0.getFullYear(), d0.getMonth(), 1), d0];
+    case 'lastmonth': return [new Date(d0.getFullYear(), d0.getMonth() - 1, 1), new Date(d0.getFullYear(), d0.getMonth(), 0)];
+    case 'year': return [new Date(d0.getFullYear(), 0, 1), d0];
+    case 'lastyear': return [new Date(d0.getFullYear() - 1, 0, 1), new Date(d0.getFullYear() - 1, 11, 31)];
+  }
+  return null;
+}
+function drivesIn(from, to) {   // from/to = 'YYYY-MM-DD', inclusive
+  return S.drives.filter(d => { const k = isoDay(d.date); return k >= from && k <= to; }).sort((a, b) => a.date - b.date);
+}
+function rangeTotals(list) {
+  const w = list.filter(d => d.purpose === 'work'), rc = list.flatMap(d => d.receipts || []);
+  return {trips: list.length, work: w.reduce((t, d) => t + tripMiles(d), 0), other: list.filter(d => d.purpose !== 'work').reduce((t, d) => t + tripMiles(d), 0),
+    value: w.reduce((t, d) => t + tripValue(d), 0), fuel: rc.reduce((t, r) => t + (r.amount || 0), 0), gal: rc.reduce((t, r) => t + (r.gallons || 0), 0), nRc: rc.length};
+}
+const fmtDay = k => new Date(k + 'T12:00').toLocaleDateString([], {month: 'short', day: 'numeric', year: 'numeric'});
 function exportDrives() {
-  const csv = drivesCSV(), nPhotos = S.drives.reduce((t, d) => t + (d.receipts || []).length, 0);
-  openForm({title: 'Export drive log', save: 'Copy', html: `<p class="muted">CSV for your tax preparer or a spreadsheet. ${S.drives.length} entries.</p>
-    <textarea class="text" rows="8" readonly style="font-size:12px">${esc(csv)}</textarea>
-    <button class="btn wide" id="csvDl">Download .csv</button>
-    <button class="btn wide" id="rcDl" style="margin-top:8px">Download fuel receipt photos (${nPhotos})</button>
-    <p class="muted" style="font-size:12px">Tax note: the IRS standard mileage rate already covers fuel. Receipts are for your records, reimbursement, or if you deduct actual expenses instead. Ask your tax preparer which method you use.</p>`,
+  const KINDS = [['week', 'This week'], ['lastweek', 'Last week'], ['month', 'This month'], ['lastmonth', 'Last month'], ['year', 'This year'], ['lastyear', 'Last year']];
+  let kind = S.reportRange || 'month', [f0, t0] = (rangeFor(kind) || rangeFor('month')).map(isoDay);
+  if (kind === 'custom' && S.reportFrom) { f0 = S.reportFrom; t0 = S.reportTo || isoDay(Date.now()); }
+  openForm({title: 'Drive report', save: 'Done', html: `
+    <div class="chips" id="rpKinds">${KINDS.map(([k, l]) => `<button type="button" data-k="${k}">${l}</button>`).join('')}</div>
+    <div class="rprange"><label><small>From</small><input id="rpFrom" type="date" value="${f0}"></label><label><small>To</small><input id="rpTo" type="date" value="${t0}"></label></div>
+    <div id="rpSum" class="rpsum"></div>
+    <button class="btn primary wide" id="rpPdf">${ICO.doc} Report with receipts (PDF / print)</button>
+    <button class="btn wide" id="rpCsv" style="margin-top:8px">${ICO.sheet} Spreadsheet (.csv)</button>
+    <button class="btn wide" id="rpPhotos" style="margin-top:8px">${ICO.cam2} Receipt photos only</button>`,
     onOpen: body => {
-      body.querySelector('#csvDl').onclick = () => {
-        try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type: 'text/csv'})); a.download = `drive-log-${isoDay(Date.now())}.csv`; a.click(); } catch { toast('Download not allowed here, use Copy'); }
+      const from = body.querySelector('#rpFrom'), to = body.querySelector('#rpTo');
+      const cur = () => { let a = from.value, b = to.value; if (a > b) [a, b] = [b, a]; return [a, b, drivesIn(a, b)]; };
+      const paint = () => {
+        body.querySelectorAll('#rpKinds button').forEach(x => x.classList.toggle('on', x.dataset.k === kind));
+        const [a, b, list] = cur(), T = rangeTotals(list);
+        body.querySelector('#rpSum').innerHTML = `<div class="rpbig"><b>${Math.round(T.work).toLocaleString()}</b><small>work miles</small></div>
+          <div class="rpgrid"><div><b>${T.trips}</b><small>trip${T.trips === 1 ? '' : 's'}</small></div><div><b>${money(T.value)}</b><small>mileage value</small></div>
+          <div><b>$${T.fuel.toFixed(2)}</b><small>fuel · ${T.nRc} receipt${T.nRc === 1 ? '' : 's'}</small></div>${T.other ? `<div><b>${Math.round(T.other)}</b><small>other miles</small></div>` : ''}</div>
+          <p class="muted center" style="margin:6px 0 0">${fmtDay(a)} – ${fmtDay(b)}</p>`;
+        ['#rpPdf', '#rpCsv', '#rpPhotos'].forEach(id => body.querySelector(id).disabled = !list.length);
+        body.querySelector('#rpPhotos').disabled = !T.nRc;
       };
-      body.querySelector('#rcDl').onclick = async () => {
-        let n = 0;
-        for (const d of S.drives) for (const r of (d.receipts || [])) {
-          const b = await Photos.get(r.id); if (!b) continue;
-          try { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `fuel-${isoDay(r.at || d.date)}${r.amount ? '-$' + r.amount.toFixed(2) : ''}-${r.id}.jpg`; a.click(); n++; await new Promise(z => setTimeout(z, 250)); } catch {}
+      body.querySelector('#rpKinds').onclick = e => { const x = e.target.closest('button'); if (!x) return; kind = x.dataset.k; const [a, b] = rangeFor(kind).map(isoDay); from.value = a; to.value = b; S.reportRange = kind; save(); paint(); };
+      from.onchange = to.onchange = () => { kind = 'custom'; S.reportRange = 'custom'; S.reportFrom = from.value; S.reportTo = to.value; save(); paint(); };
+      const fname = ext => { const [a, b] = cur(); return `PadRunner-drives-${a}_to_${b}.${ext}`; };
+      body.querySelector('#rpCsv').onclick = () => { const [, , list] = cur(); shareOrDownload(new Blob([drivesCSV(list)], {type: 'text/csv'}), fname('csv')); };
+      body.querySelector('#rpPdf').onclick = () => { const [a, b, list] = cur(); printReport(a, b, list); };
+      body.querySelector('#rpPhotos').onclick = async () => {
+        const [, , list] = cur(); let n = 0;
+        for (const d of list) for (const r of (d.receipts || [])) {
+          const bl = await Photos.get(r.id); if (!bl) continue;
+          try { const x = document.createElement('a'); x.href = URL.createObjectURL(bl); x.download = `fuel-${isoDay(r.at || d.date)}${r.amount ? '-$' + r.amount.toFixed(2) : ''}-${r.id}.jpg`; x.click(); n++; await new Promise(z => setTimeout(z, 250)); } catch {}
         }
-        toast(n ? `${n} photos downloaded` : 'No receipt photos to download');
+        toast(n ? `${n} photos downloaded` : 'No receipt photos in these dates');
       };
+      paint();
     },
-    onSave: () => { copy(csv, 'Drive log copied'); }});
+    onSave: () => true});
+}
+async function shareOrDownload(blob, name) {
+  try { const file = new File([blob], name, {type: blob.type}); if (navigator.canShare && navigator.canShare({files: [file]})) { await navigator.share({files: [file], title: name}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+  try { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); toast('Saved to Downloads'); } catch { toast('Download not allowed here'); }
+}
+const blobURL64 = b => new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.onerror = () => r(''); fr.readAsDataURL(b); });
+async function printReport(from, to, list) {
+  const w = window.open('', '_blank'); if (!w) return toast('Allow pop-ups to open the report');
+  w.document.write('<p style="font:16px system-ui;padding:20px">Building report…</p>');
+  const P = S.profile || {}, T = rangeTotals(list), e = esc, rc = [];
+  for (const d of list) for (const r of (d.receipts || [])) { const b = await Photos.get(r.id); rc.push({d, r, src: b ? await blobURL64(b) : ''}); }
+  const rows = list.map(d => `<tr><td>${new Date(d.date).toLocaleDateString()}</td><td>${e(d.well || '')}<div class="s">${e(d.operator || '')}${d.api ? ' · API ' + e(d.api) : ''}</div></td>
+    <td>${e(d.from || '')}</td><td class="n">${(d.toMiles || 0).toFixed(1)}</td><td class="n">${(d.backMiles || 0).toFixed(1)}</td><td class="n"><b>${tripMiles(d).toFixed(1)}</b></td>
+    <td>${d.purpose === 'work' ? 'Work' : e(d.purpose || '')}</td><td class="n">${fuelTotal(d) ? '$' + fuelTotal(d).toFixed(2) : ''}</td></tr>`).join('');
+  const rate = list.length ? rateFor(list[list.length - 1].date) : rateFor(Date.now());
+  const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drive report ${from} to ${to}</title>
+<style>body{font:13px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;margin:24px;max-width:900px}
+h1{font-size:22px;margin:0 0 2px}.sub{color:#555;margin-bottom:16px}.kpis{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.kpis div{border:1px solid #ccd;border-radius:8px;padding:8px 12px;min-width:120px}.kpis b{display:block;font-size:20px}.kpis small{color:#555}
+table{width:100%;border-collapse:collapse;margin-bottom:18px}th,td{border-bottom:1px solid #dde;padding:6px 6px;text-align:left;vertical-align:top}th{background:#f1f4f8;font-size:12px}
+td.n,th.n{text-align:right;white-space:nowrap}.s{color:#666;font-size:11px}tfoot td{font-weight:700;border-top:2px solid #999}
+.rc{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.rc figure{margin:0;border:1px solid #dde;border-radius:8px;padding:6px;break-inside:avoid}
+.rc img{width:100%;max-height:340px;object-fit:contain;background:#fafafa}.rc figcaption{font-size:12px;margin-top:4px}
+.bar{position:sticky;top:0;background:#fff;padding:8px 0 12px;display:flex;gap:8px}.bar button{font:600 15px system-ui;padding:10px 16px;border-radius:8px;border:0;background:#1b3149;color:#fff}
+@media print{.bar{display:none}body{margin:12mm}}</style></head><body>
+<div class="bar"><button onclick="print()">Save as PDF / Print</button><button onclick="close()" style="background:#889">Close</button></div>
+<h1>Mileage &amp; fuel report</h1><div class="sub">${fmtDay(from)} – ${fmtDay(to)}${P.name ? ' · ' + e(P.name) : ''}${P.company ? ' · ' + e(P.company) : ''}${P.vehicle ? ' · ' + e(P.vehicle) : ''}</div>
+<div class="kpis"><div><b>${T.work.toFixed(1)}</b><small>work miles</small></div><div><b>${T.trips}</b><small>trips</small></div>
+<div><b>$${T.value.toFixed(2)}</b><small>mileage at ${(rate * 100).toFixed(1)}¢/mi${S.rateOverride > 0 ? ' (your rate)' : ' (IRS)'}</small></div>
+<div><b>$${T.fuel.toFixed(2)}</b><small>fuel · ${T.nRc} receipt${T.nRc === 1 ? '' : 's'}${T.gal ? ' · ' + T.gal.toFixed(1) + ' gal' : ''}</small></div></div>
+<table><thead><tr><th>Date</th><th>Wellsite</th><th>From</th><th class="n">To (mi)</th><th class="n">Return (mi)</th><th class="n">Total</th><th>Purpose</th><th class="n">Fuel</th></tr></thead>
+<tbody>${rows}</tbody><tfoot><tr><td colspan="5">Total</td><td class="n">${(T.work + T.other).toFixed(1)}</td><td></td><td class="n">${T.fuel ? '$' + T.fuel.toFixed(2) : ''}</td></tr></tfoot></table>
+${rc.length ? `<h2 style="font-size:16px">Fuel receipts</h2><div class="rc">${rc.map(x => `<figure>${x.src ? `<img src="${x.src}">` : ''}<figcaption><b>${x.r.amount ? '$' + x.r.amount.toFixed(2) : '—'}</b>${x.r.gallons ? ' · ' + x.r.gallons + ' gal' : ''} · ${new Date(x.r.at || x.d.date).toLocaleDateString()}<br><span class="s">${e(x.d.well || '')}</span></figcaption></figure>`).join('')}</div>` : ''}
+<p class="s" style="margin-top:20px">Generated by PadRunner on ${new Date().toLocaleString()}.</p></body></html>`;
+  w.document.open(); w.document.write(html); w.document.close();
 }
 
 // ------------------------------------------------------------ well / pin detail sheet
@@ -1180,5 +1261,5 @@ if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__nwf = {S, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();

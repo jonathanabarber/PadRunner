@@ -293,6 +293,26 @@ def run():
             check(page.evaluate("document.querySelector('#sheet').classList.contains('peek') && document.querySelector('#sheet').classList.contains('open')") and page.evaluate("window.__nwf.selectedId") == sid,
                   f"[{mode}] tapping empty map tucks the card and keeps the well selected")
             page.evaluate("window.__nwf.S.leaveFrom='here'; window.__nwf.closeSheets()")
+            # Drive report: date range, totals, CSV + printable report
+            page.evaluate("""(()=>{const N=window.__nwf, D=s=>new Date(s+'T09:00').getTime(); N.S._bk=N.S.drives; N.S.drives=[
+              {id:'r1',date:D('2026-10-05'),well:'OCT WELL',purpose:'work',toMiles:10,backMiles:10,round:true,receipts:[{id:'x1',amount:50,gallons:15}],src:'google'},
+              {id:'r2',date:D('2026-10-20'),well:'OCT WELL 2',purpose:'work',toMiles:5,backMiles:0,receipts:[],src:'google'},
+              {id:'r3',date:D('2026-11-02'),well:'NOV WELL',purpose:'work',toMiles:30,backMiles:30,receipts:[],src:'google'}];})()""")
+            t = page.evaluate("window.__nwf.rangeTotals(window.__nwf.drivesIn('2026-10-01','2026-10-31'))")
+            check(t["trips"] == 2 and abs(t["work"] - 25) < 1e-6 and t["fuel"] == 50 and t["nRc"] == 1, f"[{mode}] October range totals: {t['trips']} trips, {t['work']} mi, ${t['fuel']} fuel")
+            page.evaluate("window.__nwf.exportDrives()"); page.wait_for_selector("#rpSum .rpbig")
+            page.fill("#rpFrom", "2026-10-01"); page.dispatch_event("#rpFrom", "change"); page.fill("#rpTo", "2026-10-31"); page.dispatch_event("#rpTo", "change")
+            check("25" in page.inner_text("#rpSum .rpbig") and "$50.00" in page.inner_text("#rpSum"), f"[{mode}] report dialog shows totals for picked dates")
+            page.screenshot(path=f"{SHOTS}/report_{mode}.png")
+            with page.context.expect_page() as pop:
+                page.click("#rpPdf")
+            rp = pop.value; rp.wait_for_function("document.title.startsWith('Drive report')", timeout=8000)
+            body = rp.inner_text("body")
+            check("OCT WELL 2" in body and "NOV WELL" not in body and "Fuel receipts" in body, f"[{mode}] printable report lists only the picked dates + receipts")
+            rp.screenshot(path=f"{SHOTS}/report_pdf_{mode}.png", full_page=True); rp.close()
+            csv = page.evaluate("window.__nwf.drivesCSV ? '' : ''")
+            page.click("#formSave")
+            page.evaluate("(()=>{const N=window.__nwf; N.S.drives=N.S._bk; delete N.S._bk;})()")
             # search follows the type toggles, with a "show hidden" escape
             lease = page.evaluate("window.__nwf.wells.find(w=>window.__nwf.kindOf(w)==='well').lease")
             page.evaluate("window.__nwf.S.filters.hide.well=true")
