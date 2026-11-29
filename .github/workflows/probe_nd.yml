@@ -9,8 +9,8 @@ jobs:
       - run: |
           mkdir -p probe_nd
           for f in OGD_Wells OGD_PermitStatusBeforeSpud OGD_Rigs; do
-            curl -sSL --retry 3 -A "Mozilla/5.0" -o probe_nd/$f.zip "https://gis.dmr.nd.gov/downloads/oilgas/shapefiles/$f.zip" || true
-            curl -sSL -o /dev/null -w "$f %{http_code} %{size_download}\n" "https://gis.dmr.nd.gov/downloads/oilgas/shapefiles/$f.zip" || true
+            curl -sSL --retry 3 -A "Mozilla/5.0" -o probe_nd/$f.zip "https://gis.dmr.nd.gov/downloads/oilgas/shapefile/$f.zip" || true
+            curl -sSL -o /dev/null -w "$f %{http_code} %{size_download}\n" "https://gis.dmr.nd.gov/downloads/oilgas/shapefile/$f.zip" || true
           done
           curl -sSL -A "Mozilla/5.0" https://gis.dmr.nd.gov/gisdownload.asp | grep -io 'href="[^"]*\.zip"' | head -40 > probe_nd/links.txt || true
           cat probe_nd/links.txt
