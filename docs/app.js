@@ -155,7 +155,7 @@ function awLoad(key) {
   AW.pending.set(key, pr); return pr;
 }
 let awTimer = 0, awMoveT = 0;
-function onMapMoved() { clearTimeout(awMoveT); awMoveT = setTimeout(() => { awUpdate(); renderMeta(); }, 250); }
+function onMapMoved() { renderMeta(); clearTimeout(awMoveT); awMoveT = setTimeout(awUpdate, 250); }
 // zoomed-out overview: one faint dot per ~2.5 mi cell that has active wells (precomputed world coords)
 let ovPts = null;
 function ovWorld() {
@@ -1458,5 +1458,5 @@ if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__nwf = {S, AW, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, AW, viewStates, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();
