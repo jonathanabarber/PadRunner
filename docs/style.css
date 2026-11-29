@@ -258,3 +258,15 @@ body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 #rpCsv .ico,#rpPhotos .ico{color:var(--accent)} .btn:disabled{opacity:.45}
 .center{text-align:center}
 #sheet.peek .wsub,#sheet.peek .wtitle~*{visibility:hidden}
+/* Legend = full-width footer under the map (Google's logo/terms sit on the map edge just above, as their terms require) */
+:root{--legh:46px}
+#map{bottom:var(--legh)}
+#nomap{bottom:var(--legh)}
+.legend{left:0;right:0;bottom:0;height:var(--legh);border-radius:0;padding:0 12px;gap:6px;justify-content:center;align-items:center;
+  background:#162a40;border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none;white-space:nowrap;font-size:14px;color:var(--text)}
+.legend::-webkit-scrollbar{display:none}
+.legend button{padding:8px 10px;border-radius:999px;flex:0 0 auto}
+.legend i{width:12px;height:12px;margin-right:6px}
+.updated{bottom:calc(var(--legh) + 30px)}
+.legend{justify-content:flex-start}.legend>:first-child{margin-left:auto}.legend>:last-child{margin-right:auto}
+.toast{bottom:calc(var(--tabh) + var(--legh) + 20px + var(--safe-b))}
