@@ -15,7 +15,10 @@ jobs:
       - run: pip install playwright && python -m playwright install --with-deps chromium
       - name: Restore partial downloads
         uses: actions/cache/restore@v4
-        with: { path: allwells_raw, key: allwells-${{ github.run_id }}, restore-keys: "allwells-" }
+        with:
+          path: allwells_raw
+          key: allwells-${{ github.run_id }}
+          restore-keys: allwells-
       - name: Download every county from the RRC
         run: |
           mkdir -p allwells_raw
@@ -26,7 +29,9 @@ jobs:
       - name: Save partial downloads
         if: always()
         uses: actions/cache/save@v4
-        with: { path: allwells_raw, key: allwells-${{ github.run_id }} }
+        with:
+          path: allwells_raw
+          key: allwells-${{ github.run_id }}
       - name: Build county files + search index
         run: |
           n=$(ls allwells_raw | grep -c '^well') ; a=$(ls allwells_raw | grep -c '^api')
