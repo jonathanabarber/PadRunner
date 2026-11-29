@@ -6,8 +6,9 @@ from playwright.sync_api import sync_playwright
 
 SHARES = {
     "well_layers": "https://mft.rrc.texas.gov/link/d551fb20-442e-4b67-84fa-ac3f23ecabb4",
-    "api_data": "https://mft.rrc.texas.gov/link/701db9a3-aeeb-4e47-bdc5-6e2e0ce4c8a5",
-    "full_wellbore": "https://mft.rrc.texas.gov/link/b070ce28-5c58-4fe0-9a87-4de2ba2fdd9a",
+    "api_dbf": "https://mft.rrc.texas.gov/link/1eb94d66-461d-4114-93f7-b4bc04a70674",
+    "api_ascii": "https://mft.rrc.texas.gov/link/701db9a3-32b5-488d-812b-cd6ff7d0fe85",
+    "wellbore_query": "https://mft.rrc.texas.gov/link/650649b7-e019-4d77-a8e0-d118d6455381",
 }
 OUT = "probe"; os.makedirs(OUT, exist_ok=True)
 rep = open(os.path.join(OUT, "report.txt"), "w")
