@@ -79,6 +79,11 @@ def main():
             for p in {t[:2] for t in WORD.findall(nm.upper())}:
                 search[p].append([nm, key, n, round(la, 4), round(lo, 4), op, live])
     with open(os.path.join(a.out, "c", "index.json"), "w") as f: json.dump(index, f, separators=(",", ":"))
+    sources = {}
+    for m in sorted(glob.glob(os.path.join(a.std, "*.meta.json"))):
+        d = json.load(open(m)); cur = sources.get(d["state"])
+        if not cur or d["updated"] > cur["updated"]: sources[d["state"]] = {"name": d["name"], "updated": d["updated"]}
+    with open(os.path.join(a.out, "sources.json"), "w") as f: json.dump(sources, f)
     with open(os.path.join(a.out, "ov.json"), "w") as f:
         json.dump({"cell": 0.04, "g": sorted([i, j, n] for (i, j), n in ov.items())}, f, separators=(",", ":"))
     for p, lst in search.items():

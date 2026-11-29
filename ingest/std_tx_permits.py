@@ -22,6 +22,9 @@ def main(store="data/permits.json", out="data/standard/TX_permits.csv"):
             permit_no=p.get("permit_no") or p.get("status_no"), permit_date=iso(p.get("issued")), spud_date=iso(p.get("spud")),
             td=p.get("td"), horizontal=1 if p.get("horizontal") else 0, source="RRC drilling permits",
             recent=0 if p.get("orphan") else recent(iso(p.get("issued")), iso(p.get("amended")), iso(p.get("spud")))))
+    try: gen = json.load(open("docs/data/meta.json"))["generated"]
+    except Exception: gen = None
+    if gen: json.dump({"state": "TX", "name": "TX RRC", "updated": gen}, open(out[:-4] + ".meta.json", "w"))
     print(f"TX permits: {write(rows, out)} rows -> {out}", file=sys.stderr)
 
 if __name__ == "__main__":

@@ -127,6 +127,8 @@ const TYPE_TXT = {oil: 'Oil', gas: 'Gas', oil_gas: 'Oil & gas', injection: 'Inje
 async function awInit() {
   try { const r = await fetch('data/c/index.json', {cache: 'no-cache'}); if (r.ok) AW.idx = await r.json(); } catch {}
   try { const r = await fetch('data/ov.json', {cache: 'no-cache'}); if (r.ok) { AW.ov = await r.json(); ovPts = null; MapView.refresh(); } } catch {}
+  try { const r = await fetch('data/sources.json', {cache: 'no-cache'}); if (r.ok) AW.sources = await r.json(); } catch {}
+  renderMeta();
   awUpdate();
 }
 const AK = {w: 'well', s: 'swd', v: 'ws', o: 'oth', p: 'plug', x: 'orphan'};
@@ -153,7 +155,7 @@ function awLoad(key) {
   AW.pending.set(key, pr); return pr;
 }
 let awTimer = 0, awMoveT = 0;
-function onMapMoved() { clearTimeout(awMoveT); awMoveT = setTimeout(awUpdate, 250); }
+function onMapMoved() { clearTimeout(awMoveT); awMoveT = setTimeout(() => { awUpdate(); renderMeta(); }, 250); }
 // zoomed-out overview: one faint dot per ~2.5 mi cell that has active wells (precomputed world coords)
 let ovPts = null;
 function ovWorld() {
@@ -291,12 +293,24 @@ function renderSavedTab() {
   $('#pinList').classList.toggle('hidden', savedTab !== 'pins');
   $('#pinHint').classList.toggle('hidden', savedTab !== 'pins');
 }
+// "updated" bubble: shows how fresh the data is for the ONE state you're looking at (its own agency's file).
+// Hidden when the view spans several states.
+const agoTxt = t => { const hrs = Math.round((Date.now() - new Date(t)) / HOUR); return hrs < 1 ? 'just now' : hrs < 48 ? hrs + ' h ago' : Math.round(hrs / 24) + ' days ago'; };
+function viewStates() {
+  if (!AW.idx || !MapView.bounds) return null;
+  const v = MapView.bounds(); if (!v) return null;
+  const st = new Set();
+  for (const b of Object.values(AW.idx)) if (b[0] < v.n && b[2] > v.s && b[1] < v.e && b[3] > v.w) st.add(b[7]);
+  return [...st];
+}
 function renderMeta() {
-  if (!generated) return;
-  const g = new Date(generated), hrs = Math.round((Date.now() - g) / HOUR);
-  const txt = hrs < 1 ? 'just now' : hrs < 48 ? hrs + ' h ago' : Math.round(hrs / 24) + ' days ago';
-  $('#updated').textContent = `Well data · updated ${txt}`;
-  $('#dataInfo').textContent = `${wells.length.toLocaleString()} wells, ${wells.filter(hasGPS).length.toLocaleString()} with GPS. Updated ${g.toLocaleString()}.`;
+  const el = $('#updated'), vs = viewStates();
+  let src = null;
+  if (!vs) src = generated ? {name: 'TX RRC', updated: generated} : null;           // before the county index loads
+  else if (vs.length === 1) src = vs[0] === 'TX' && generated ? {name: 'TX RRC', updated: generated} : AW.sources && AW.sources[vs[0]];
+  el.classList.toggle('hidden', !src);
+  if (src) el.textContent = `${src.name} · updated ${agoTxt(src.updated)}`;
+  if (generated) $('#dataInfo').textContent = `${permitWells.length.toLocaleString()} recent Texas permits` + (AW.sources ? ' · ' + Object.entries(AW.sources).map(([k, v]) => `${v.name} updated ${new Date(v.updated).toLocaleString()}`).join(' · ') : '') + '.';
 }
 function renderAll() { renderHistory(); renderDrives(); renderSaved(); renderPins(); renderSavedTab(); renderMeta(); $('#filterDot').classList.toggle('hidden', !filtersActive()); }
 

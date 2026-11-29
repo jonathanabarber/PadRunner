@@ -364,7 +364,14 @@ def run():
                 t2 = page.inner_text("#sheetBody").lower()
                 check("ndic file" in t2 and "1156" in t2 and "mckenzie" in t2, f"[{mode}] ND well card: file #, county, status")
                 page.screenshot(path=f"{SHOTS}/ndwell_{mode}.png")
+                # freshness bubble follows the state on screen
+                page.evaluate("window.__nwf.closeSheets(); window.__nwf.MapView.focus(31.99, -102.08, 11)"); page.wait_for_timeout(600)
+                check(page.inner_text("#updated").startswith("TX RRC"), f"[{mode}] Texas view shows TX RRC freshness ({page.inner_text('#updated')})")
+                page.evaluate("window.__nwf.MapView.focus(47.9, -103.2, 11)"); page.wait_for_timeout(600)
+                check(page.inner_text("#updated").startswith("ND Oil"), f"[{mode}] North Dakota view shows ND agency freshness ({page.inner_text('#updated')})")
                 page.evaluate("window.__nwf.closeSheets(); window.__nwf.MapView.focus(31.6, -101.8, 0); window.__nwf.MapView.zoomBy(-9)"); page.wait_for_timeout(500)
+                page.evaluate("window.__nwf.MapView.focus(40, -100, 0); window.__nwf.MapView.zoomBy(-14)"); page.wait_for_timeout(600)
+                check(not page.is_visible("#updated"), f"[{mode}] bubble hidden when several states are on screen")
                 page.screenshot(path=f"{SHOTS}/overview_{mode}.png")
             # search follows the type toggles, with a "show hidden" escape
             lease = page.evaluate("window.__nwf.wells.find(w=>window.__nwf.kindOf(w)==='well').lease")

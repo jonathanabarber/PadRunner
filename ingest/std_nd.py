@@ -26,6 +26,7 @@ def main(zip_path="nd_raw/OGD_Wells.zip", out="data/standard/ND_wells.csv"):
     with tempfile.TemporaryDirectory() as td:
         with zipfile.ZipFile(zip_path) as z: z.extractall(td)
         shp = glob.glob(td + "/**/OGD_Wells.shp", recursive=True)[0]
+        info = [i for i in zipfile.ZipFile(zip_path).infolist() if i.filename.endswith("OGD_Wells.dbf")][0]
         names, pts = read_points(shp)
     rows, skipped = [], 0
     for x, y, r in pts:
@@ -48,6 +49,10 @@ def main(zip_path="nd_raw/OGD_Wells.zip", out="data/standard/ND_wells.csv"):
             td=td_ if td_.isdigit() and td_ != "0" else "", horizontal=1 if name.upper().rstrip().endswith("H") else 0,
             source="ND DMR Oil & Gas Division (OGD_Wells)",
             recent=1 if st in ("permit", "drilling", "confidential") else recent(spud)))
+    import json, datetime as dt
+    from zoneinfo import ZoneInfo
+    t = dt.datetime(*info.date_time, tzinfo=ZoneInfo("America/Chicago")).astimezone(dt.timezone.utc)   # ND server time (Central)
+    json.dump({"state": "ND", "name": "ND Oil & Gas Div.", "updated": t.isoformat(timespec="minutes")}, open(out[:-4] + ".meta.json", "w"))
     print(f"ND wells: {write(rows, out)} rows -> {out} ({skipped} skipped: cancelled/expired/no GPS)", file=sys.stderr)
 
 if __name__ == "__main__":
