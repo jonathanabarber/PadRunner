@@ -13,12 +13,25 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Restore partial downloads
+        uses: actions/cache/restore@v4
+        with: { path: allwells_raw, key: allwells-${{ github.run_id }}, restore-keys: "allwells-" }
       - name: Download every county from the RRC
         run: |
-          for i in 1 2 3; do python ingest/rrc_allwells_download.py --out allwells_raw && break; echo "retry $i"; sleep 120; done
-          ls allwells_raw | wc -l
+          mkdir -p allwells_raw
+          # keep only this month's files (the cache may hold last month's)
+          find allwells_raw -type f -mtime +20 -delete || true
+          for i in 1 2 3 4 5 6; do python ingest/rrc_allwells_download.py --out allwells_raw && break; echo "RRC refused, retry $i in 5 min"; sleep 300; done
+          echo "files: $(ls allwells_raw | wc -l)"
+      - name: Save partial downloads
+        if: always()
+        uses: actions/cache/save@v4
+        with: { path: allwells_raw, key: allwells-${{ github.run_id }} }
       - name: Build county files + search index
         run: |
+          n=$(ls allwells_raw | grep -c '^well') ; a=$(ls allwells_raw | grep -c '^api')
+          echo "well files $n, api files $a"
+          if [ "$n" -lt 240 ] || [ "$a" -lt 240 ]; then echo "::error::Only $n/$a county files - RRC blocked us. Re-run later."; exit 1; fi
           rm -rf docs/data/c docs/data/s docs/data/ov.json
           python ingest/build_allwells.py --raw allwells_raw --out docs/data
           du -sh docs/data/c docs/data/s
