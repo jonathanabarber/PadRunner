@@ -175,7 +175,7 @@ function awUpdate() {
   for (const [cc, b] of Object.entries(AW.idx)) if (b[0] - pad < v.n && b[2] + pad > v.s && b[1] - pad < v.e && b[3] + pad > v.w) want.push(cc);
   if (want.length > 14) return;     // still too wide; wait for a closer zoom
   want.forEach(cc => { AW.used = AW.used.filter(x => x !== cc); AW.used.push(cc); awLoad(cc); });
-  while (AW.used.length > 18) { const old = AW.used.shift(); if (!want.includes(old)) { AW.loaded.delete(old); awMerge(); } }
+  while (AW.used.length > 12) { const old = AW.used.shift(); if (!want.includes(old)) { AW.loaded.delete(old); awMerge(); } }
 }
 // Search every Texas lease by name (index split by the first two letters of each word)
 async function awSearchIdx(prefix) {
@@ -1135,10 +1135,11 @@ const GoogleMapView = (() => {
     for (const w of wells) {
       if (!hasGPS(w)) continue;
       if (!(w.sid === selectedId || S.saved[w.sid] || passesFilters(w))) continue;
-      const [x, y] = world(w.lat, w.lon); pts.push({w, x, y});
+      if (w._x === undefined) { const [x, y] = world(w.lat, w.lon); w._x = x; w._y = y; }   // world coords cached on the well
+      const k = kindOf(w), r = w.sid === selectedId ? 5 : S.saved[w.sid] ? 4 : k === 'orphan' ? 3 : k === 'swd' ? 2 : k === 'plug' ? 0 : 1;
+      pts.push({w, x: w._x, y: w._y, r, c: COLORS[k]});
     }
-    const rank = w => w.sid === selectedId ? 4 : S.saved[w.sid] ? 3 : kindOf(w) === 'orphan' ? 2 : kindOf(w) === 'swd' ? 1 : 0;
-    pts.sort((a, b) => rank(a.w) - rank(b.w));   // important dots drawn last (on top)
+    pts.sort((a, b) => a.r - b.r);   // important dots drawn last (on top); plugged at the bottom
     schedule();
   }
   // view geometry: canvas top-left in div pixels, and world->canvas transform
@@ -1176,7 +1177,7 @@ const GoogleMapView = (() => {
       const x = p.x * v.sc - v.ox, y = p.y * v.sc - v.oy;
       if (x < -10 || y < -10 || x > cw + 10 || y > ch + 10) continue;
       if (p.w.sid === selectedId || S.saved[p.w.sid]) { special.push([p.w, x, y]); continue; }
-      const col = colorOf(p.w); let path = batches.get(col); if (!path) batches.set(col, path = new Path2D());
+      const col = p.c; let path = batches.get(col); if (!path) batches.set(col, path = new Path2D());
       path.moveTo(x + r0, y); path.arc(x, y, r0, 0, 6.2832);
     }
     cx.lineWidth = z >= 10 ? 1.5 : z >= 8 ? 1 : 0.6; cx.strokeStyle = z >= 8 ? '#0d1b2a' : 'rgba(13,27,42,.55)';

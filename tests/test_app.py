@@ -26,7 +26,8 @@ FAKE_GMAPS = r"""
  Data.Point = class{ constructor(ll){ this.ll=ll; } };
  class Map{ constructor(el,o){ ev(this); this.z=o.zoom; this.data=new Data(); window.__fake.map=this; el.style.background='#3b4a3a'; }
    getZoom(){return this.z;} setZoom(z){this.z=z; this._fire('zoom_changed'); this._fire('bounds_changed');} panTo(c){this.c=c; this._fire('bounds_changed');} setMapTypeId(t){this.t=t;}
-   getCenter(){ const c=this.c||{lat:31.95,lng:-102.1}; return new google.maps.LatLng(c.lat,c.lng); } }
+   getCenter(){ const c=this.c||{lat:31.95,lng:-102.1}; return new google.maps.LatLng(c.lat,c.lng); }
+   getBounds(){ const c=this.c||{lat:31.95,lng:-102.1}, h=360/2**this.z*390/256/2, v=h*844/390*0.85; return {getNorthEast:()=>new google.maps.LatLng(c.lat+v,c.lng+h), getSouthWest:()=>new google.maps.LatLng(c.lat-v,c.lng-h)}; } }
  class OverlayView{ setMap(m){ this.m=m; this._pane=document.createElement('div'); m._el=m._el; document.getElementById('map').appendChild(this._pane); this.onAdd(); window.__fake.ov=this; setTimeout(()=>this.draw(),0); }
    getPanes(){ return {overlayLayer:this._pane}; } getProjection(){ const m=this.m; return {fromLatLngToDivPixel:(ll)=>{ const la=ll.lat(), lo=ll.lng(), sn=Math.sin(la*Math.PI/180), sc=256*2**m.z;
      return {x:(lo+180)/360*sc, y:(0.5-Math.log((1+sn)/(1-sn))/(4*Math.PI))*sc}; }}; } }
@@ -75,6 +76,12 @@ def run():
             page.on("console", lambda m: m.type == "error" and "ERR_TUNNEL" not in m.text and "404" not in m.text and console.append(m.text))
             page.on("pageerror", lambda e: console.append(str(e)))
             page.route("**/data/wells.json", lambda r: r.fulfill(path=SAMPLE, content_type="application/json"))
+            AWF = os.environ.get("AW_FIXTURE", "/tmp/aw/out")     # built by ingest/build_allwells.py from sample counties
+            def aw_route(r):
+                rel = r.request.url.split("/data/", 1)[1].split("?")[0]
+                f = os.path.join(AWF, rel)
+                r.fulfill(path=f, content_type="application/json") if os.path.exists(f) else r.fulfill(status=404, body="")
+            for pat in ("**/data/c/**", "**/data/s/**", "**/data/ov.json"): page.route(pat, aw_route)
             page.route("**/data/c/index.json", lambda r: r.fulfill(status=404, body=""))   # older-wells layer off until its own test section
             if mode == "nokey":
                 page.route("**/config.js", lambda r: r.fulfill(content_type="text/javascript",
@@ -327,7 +334,7 @@ def run():
             check(page.evaluate("window.__nwf.S.filters.hide.oth") is True and "off" in (page.get_attribute("#legend button[data-k='oth']", "class") or ""), f"[{mode}] 'Other' wells hidden by default")
             # All Texas wells: county file loads when zoomed in, plugged hidden, statewide lease search, API lookup
             if mode == "nokey":
-                page.unroute("**/data/c/index.json"); page.evaluate("window.__nwf.awInit()"); page.wait_for_timeout(300)
+                page.unroute("**/data/c/index.json"); page.route("**/data/c/index.json", aw_route); page.evaluate("window.__nwf.awInit()"); page.wait_for_timeout(300)
                 page.evaluate("window.__nwf.closeSheets(); window.__nwf.MapView.focus(31.99, -102.08, 12)"); page.wait_for_timeout(1500)
                 n329 = page.evaluate("window.__nwf.AW.loaded.has('329') ? window.__nwf.AW.loaded.get('329').length : 0")
                 check(n329 > 5000, f"[{mode}] zoomed into Midland Co. loads its older wells ({n329})")
