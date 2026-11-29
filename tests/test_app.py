@@ -72,9 +72,10 @@ def run():
                                 geolocation={"latitude": 31.99, "longitude": -102.08}, permissions=["geolocation"])
             page = ctx.new_page()
             console = []
-            page.on("console", lambda m: m.type == "error" and "ERR_TUNNEL" not in m.text and console.append(m.text))
+            page.on("console", lambda m: m.type == "error" and "ERR_TUNNEL" not in m.text and "404" not in m.text and console.append(m.text))
             page.on("pageerror", lambda e: console.append(str(e)))
             page.route("**/data/wells.json", lambda r: r.fulfill(path=SAMPLE, content_type="application/json"))
+            page.route("**/data/c/index.json", lambda r: r.fulfill(status=404, body=""))   # older-wells layer off until its own test section
             if mode == "nokey":
                 page.route("**/config.js", lambda r: r.fulfill(content_type="text/javascript",
                            body="window.NWF_CONFIG={googleMapsApiKey:'',startCenter:{lat:31.95,lng:-102.1},startZoom:9};"))
@@ -324,6 +325,30 @@ def run():
             page.click("#formSave")
             page.evaluate("(()=>{const N=window.__nwf; N.S.drives=N.S._bk; delete N.S._bk;})()")
             check(page.evaluate("window.__nwf.S.filters.hide.oth") is True and "off" in (page.get_attribute("#legend button[data-k='oth']", "class") or ""), f"[{mode}] 'Other' wells hidden by default")
+            # All Texas wells: county file loads when zoomed in, plugged hidden, statewide lease search, API lookup
+            if mode == "nokey":
+                page.unroute("**/data/c/index.json"); page.evaluate("window.__nwf.awInit()"); page.wait_for_timeout(300)
+                page.evaluate("window.__nwf.closeSheets(); window.__nwf.MapView.focus(31.99, -102.08, 12)"); page.wait_for_timeout(1500)
+                n329 = page.evaluate("window.__nwf.AW.loaded.has('329') ? window.__nwf.AW.loaded.get('329').length : 0")
+                check(n329 > 5000, f"[{mode}] zoomed into Midland Co. loads its older wells ({n329})")
+                check(page.evaluate("window.__nwf.S.filters.hide.plug") is True, f"[{mode}] plugged wells hidden by default")
+                page.fill("#q", "hutt"); page.wait_for_selector(".awres .item.lease", timeout=6000)
+                check("all texas leases" in page.inner_text("#results").lower(), f"[{mode}] search lists matching leases statewide")
+                page.click(".awres .item.lease >> nth=0"); page.wait_for_timeout(800)
+                check(page.evaluate("document.querySelector('#sheet').classList.contains('open')"), f"[{mode}] tapping a lease opens it")
+                page.screenshot(path=f"{SHOTS}/lease_{mode}.png")
+                page.evaluate("window.__nwf.AW.loaded.delete('431')")
+                page.fill("#q", "42-431-30001"); page.wait_for_timeout(1500)
+                found = page.evaluate("window.__nwf.AW.loaded.has('431')")
+                check(found, f"[{mode}] typing an API for an unloaded county loads that county")
+                page.fill("#q", ""); page.evaluate("document.querySelector('#results').classList.add('hidden')")
+                old = page.evaluate("(()=>{const w=window.__nwf.wells.find(w=>w.src==='all'&&w.ak==='well'&&w.field); return w&&w.sid})()")
+                page.evaluate(f"window.__nwf.selectWell('{old}', true)"); page.wait_for_timeout(300)
+                txt = page.inner_text("#sheetBody")
+                check("field" in txt.lower() and "status" in txt.lower() and "active" in txt.lower(), f"[{mode}] older well card shows field + status")
+                page.screenshot(path=f"{SHOTS}/oldwell_{mode}.png")
+                page.evaluate("window.__nwf.closeSheets(); window.__nwf.MapView.focus(31.6, -101.8, 0); window.__nwf.MapView.zoomBy(-9)"); page.wait_for_timeout(500)
+                page.screenshot(path=f"{SHOTS}/overview_{mode}.png")
             # search follows the type toggles, with a "show hidden" escape
             lease = page.evaluate("window.__nwf.wells.find(w=>window.__nwf.kindOf(w)==='well').lease")
             page.evaluate("window.__nwf.S.filters.hide.well=true")

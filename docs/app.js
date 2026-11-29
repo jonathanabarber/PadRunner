@@ -6,21 +6,22 @@ const CFG = window.NWF_CONFIG || {};
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const DAY = 864e5, HOUR = 36e5;
-const COLORS = {well: '#ffffff', swd: '#66bb6a', ws: '#4fc3f7', orphan: '#ef5350', oth: '#90a4ae', gold: '#fbc02d', pin: '#ba68c8', sel: '#ff9800'};
-const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', orphan: 'Orphan well', oth: 'Other'};
+const COLORS = {well: '#ffffff', swd: '#66bb6a', ws: '#4fc3f7', orphan: '#ef5350', oth: '#90a4ae', plug: '#6b7785', gold: '#fbc02d', pin: '#ba68c8', sel: '#ff9800'};
+const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', orphan: 'Orphan well', oth: 'Other', plug: 'Plugged / dry hole'};
 
 // ------------------------------------------------------------ saved state (this phone only)
 const KEY = 'nwf.v1';
 const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', history: [], drives: [], profile: {}, showLateral: false,
   rateOverride: null, reportRange: 'month', autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveFrom: 'here', arriveBy: '06:00',
-  filters: {days: 0, hide: {oth: true}, horiz: false, op: '', county: ''}}, load());
+  filters: {days: 0, hide: {oth: true, plug: true}, horiz: false, op: '', county: ''}}, load());
 if (!S.filters.hide) { S.filters.hide = {}; delete S.filters.type; delete S.filters.spud; }   // older saves
-if (!S.othDefault) { S.filters.hide.oth = true; S.othDefault = 1; }   // "Other" (cathodic etc.) starts hidden
+if (!S.othDefault) { S.filters.hide.oth = true; S.othDefault = 1; }
+if (!S.plugDefault) { S.filters.hide.plug = true; S.plugDefault = 1; }   // plugged / dry holes start hidden   // "Other" (cathodic etc.) starts hidden
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
 S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
-let wells = [], byId = new Map(), generated = null;
+let wells = [], permitWells = [], byId = new Map(), generated = null;
 let myPos = null, selectedId = null, histRange = 30, savedTab = 'wells';
 
 // ------------------------------------------------------------ utils
@@ -41,9 +42,10 @@ const fmtLL = (a, b) => `${a.toFixed(6)}, ${b.toFixed(6)}`;
 const money = v => '$' + v.toLocaleString(undefined, {minimumFractionDigits: 0, maximumFractionDigits: 0});
 function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 2400); }
 async function copy(t, label) { try { await navigator.clipboard.writeText(t); toast((label || 'Copied') + ' ✓'); } catch { toast('Copy not allowed here'); } }
-const title = w => `${w.lease || 'Unnamed lease'}${w.well_no ? ' #' + w.well_no : ''}`;
+const title = w => w.lease ? `${w.lease}${w.well_no ? ' #' + w.well_no : ''}` : w.api ? `API ${w.api}${w.well_no ? ' · #' + w.well_no : ''}` : 'Unnamed lease';
 function kindOf(w) {
   if (w.orphan) return 'orphan';
+  if (w.ak) { if (w.ak === 'well' && /\bSWD\b|DISPOSAL/.test(`${w.lease || ''} ${w.well_no || ''}`.toUpperCase())) return 'swd'; return w.ak; }
   const t = (w.type || '').toLowerCase(), name = `${w.lease || ''} ${w.well_no || ''}`.toUpperCase();
   if (/\bSWD\b|DISPOSAL/.test(name) || t === 'injection') return 'swd';
   if (t === 'water supply') return 'ws';
@@ -76,13 +78,17 @@ async function loadData(manual) {
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
     generated = d.generated;
-    wells = d.rows.map(row => { const w = {}; d.fields.forEach((f, i) => w[f] = row[i]); w.sid = String(w.status_no || w.id); return w; });
+    permitWells = d.rows.map(row => { const w = {}; d.fields.forEach((f, i) => w[f] = row[i]); w.sid = String(w.status_no || w.id); return w; });
+    AW.permitApis = new Set(permitWells.map(w => api8(w.api)).filter(Boolean));
+    AW.loaded.forEach((ws, cc) => AW.loaded.set(cc, ws.filter(w => !AW.permitApis.has(api8(w.api)))));
+    wells = permitWells.concat(...AW.loaded.values());
     byId = new Map(wells.map(w => [w.sid, w]));
+    if (!AW.idx) awInit();
     fillFilterOptions();
     renderAll();
     MapView.setWells(wells);
     resumePending();
-    if (manual) toast(`${wells.length.toLocaleString()} wells loaded`);
+    if (manual) toast(`${permitWells.length.toLocaleString()} recent permits loaded`);
     openFromHash();
   } catch (e) {
     console.error(e);
@@ -94,7 +100,7 @@ const wellById = id => byId.get(id) || wells.find(w => w.sid === id) || S.saved[
 function passesFilters(w) {
   const f = S.filters;
   if (f.hide[kindOf(w)]) return false;
-  if (f.days > 0 && ageDays(w.issued || w.first_seen) > f.days) return false;
+  if (f.days > 0 && (w.src === 'all' || ageDays(w.issued || w.first_seen) > f.days)) return false;
   if (f.horiz && !w.horiz) return false;
   if (f.op && !(w.operator || '').toLowerCase().includes(f.op.toLowerCase())) return false;
   if (f.county && w.county !== f.county) return false;
@@ -102,8 +108,107 @@ function passesFilters(w) {
 }
 const filtersActive = () => { const f = S.filters; return f.days !== 0 || Object.values(f.hide).some(Boolean) || f.horiz || f.op || f.county; };
 
+
+// ------------------------------------------------------------ all Texas wells (older wells, loaded by area)
+// docs/data/c/###.json per county (built monthly from RRC well layers + Statewide API data).
+// Recent permits (wells.json) stay fully loaded; older wells come in by county as the map moves there.
+const fmtYM = v => { const y = Math.floor(v / 100), m = v % 100; return m ? new Date(y, m - 1, 1).toLocaleDateString([], {month: 'short', year: 'numeric'}) : String(y); };
+const CNAME = {'001':'Anderson','003':'Andrews','005':'Angelina','007':'Aransas','009':'Archer','011':'Armstrong','013':'Atascosa','015':'Austin','017':'Bailey','019':'Bandera','021':'Bastrop','023':'Baylor','025':'Bee','027':'Bell','029':'Bexar','031':'Blanco','033':'Borden','035':'Bosque','037':'Bowie','039':'Brazoria','041':'Brazos','043':'Brewster','045':'Briscoe','047':'Brooks','049':'Brown','051':'Burleson','053':'Burnet','055':'Caldwell','057':'Calhoun','059':'Callahan','061':'Cameron','063':'Camp','065':'Carson','067':'Cass','069':'Castro','071':'Chambers','073':'Cherokee','075':'Childress','077':'Clay','079':'Cochran','081':'Coke','083':'Coleman','085':'Collin','087':'Collingsworth','089':'Colorado','091':'Comal','093':'Comanche','095':'Concho','097':'Cooke','099':'Coryell','101':'Cottle','103':'Crane','105':'Crockett','107':'Crosby','109':'Culberson','111':'Dallam','113':'Dallas','115':'Dawson','117':'Deaf Smith','119':'Delta','121':'Denton','123':'DeWitt','125':'Dickens','127':'Dimmit','129':'Donley','131':'Duval','133':'Eastland','135':'Ector','137':'Edwards','139':'Ellis','141':'El Paso','143':'Erath','145':'Falls','147':'Fannin','149':'Fayette','151':'Fisher','153':'Floyd','155':'Foard','157':'Fort Bend','159':'Franklin','161':'Freestone','163':'Frio','165':'Gaines','167':'Galveston','169':'Garza','171':'Gillespie','173':'Glasscock','175':'Goliad','177':'Gonzales','179':'Gray','181':'Grayson','183':'Gregg','185':'Grimes','187':'Guadalupe','189':'Hale','191':'Hall','193':'Hamilton','195':'Hansford','197':'Hardeman','199':'Hardin','201':'Harris','203':'Harrison','205':'Hartley','207':'Haskell','209':'Hays','211':'Hemphill','213':'Henderson','215':'Hidalgo','217':'Hill','219':'Hockley','221':'Hood','223':'Hopkins','225':'Houston','227':'Howard','229':'Hudspeth','231':'Hunt','233':'Hutchinson','235':'Irion','237':'Jack','239':'Jackson','241':'Jasper','243':'Jeff Davis','245':'Jefferson','247':'Jim Hogg','249':'Jim Wells','251':'Johnson','253':'Jones','255':'Karnes','257':'Kaufman','259':'Kendall','261':'Kenedy','263':'Kent','265':'Kerr','267':'Kimble','269':'King','271':'Kinney','273':'Kleberg','275':'Knox','277':'Lamar','279':'Lamb','281':'Lampasas','283':'La Salle','285':'Lavaca','287':'Lee','289':'Leon','291':'Liberty','293':'Limestone','295':'Lipscomb','297':'Live Oak','299':'Llano','301':'Loving','303':'Lubbock','305':'Lynn','307':'McCulloch','309':'McLennan','311':'McMullen','313':'Madison','315':'Marion','317':'Martin','319':'Mason','321':'Matagorda','323':'Maverick','325':'Medina','327':'Menard','329':'Midland','331':'Milam','333':'Mills','335':'Mitchell','337':'Montague','339':'Montgomery','341':'Moore','343':'Morris','345':'Motley','347':'Nacogdoches','349':'Navarro','351':'Newton','353':'Nolan','355':'Nueces','357':'Ochiltree','359':'Oldham','361':'Orange','363':'Palo Pinto','365':'Panola','367':'Parker','369':'Parmer','371':'Pecos','373':'Polk','375':'Potter','377':'Presidio','379':'Rains','381':'Randall','383':'Reagan','385':'Real','387':'Red River','389':'Reeves','391':'Refugio','393':'Roberts','395':'Robertson','397':'Rockwall','399':'Runnels','401':'Rusk','403':'Sabine','405':'San Augustine','407':'San Jacinto','409':'San Patricio','411':'San Saba','413':'Schleicher','415':'Scurry','417':'Shackelford','419':'Shelby','421':'Sherman','423':'Smith','425':'Somervell','427':'Starr','429':'Stephens','431':'Sterling','433':'Stonewall','435':'Sutton','437':'Swisher','439':'Tarrant','441':'Taylor','443':'Terrell','445':'Terry','447':'Throckmorton','449':'Titus','451':'Tom Green','453':'Travis','455':'Trinity','457':'Tyler','459':'Upshur','461':'Upton','463':'Uvalde','465':'Val Verde','467':'Van Zandt','469':'Victoria','471':'Walker','473':'Waller','475':'Ward','477':'Washington','479':'Webb','481':'Wharton','483':'Wheeler','485':'Wichita','487':'Wilbarger','489':'Willacy','491':'Williamson','493':'Wilson','495':'Winkler','497':'Wise','499':'Wood','501':'Yoakum','503':'Young','505':'Zapata','507':'Zavala'};
+const AW = {idx: null, ov: null, loaded: new Map(), pending: new Map(), permitApis: new Set(), sIdx: new Map(), used: []};
+const AW_ZOOM = 10;                 // load county files at this zoom and closer; overview dots when further out
+const api8 = a => (a || '').replace(/\D/g, '').replace(/^42/, '').slice(0, 8);
+async function awInit() {
+  try { const r = await fetch('data/c/index.json', {cache: 'no-cache'}); if (r.ok) AW.idx = await r.json(); } catch {}
+  try { const r = await fetch('data/ov.json', {cache: 'no-cache'}); if (r.ok) { AW.ov = await r.json(); MapView.refresh(); } } catch {}
+  awUpdate();
+}
+const AK = {w: 'well', s: 'swd', p: 'plug', o: 'oth'};
+function awDecode(d) {
+  const cc = d.c, out = [];
+  for (const r of d.r) {
+    const a8 = cc + r[0]; if (AW.permitApis.has(a8)) continue;      // the permit layer already has this well (newer, richer)
+    out.push({sid: 'A' + a8, api: `42-${cc}-${r[0]}`, lease: d.L[r[4]] || '', well_no: r[5], operator: d.O[r[6]], field: d.F[r[7]],
+      county: CNAME[cc] || cc, td: r[8] || null, plugged: r[9], completed: r[10], horiz: r[11], lat: r[1] / 1e5, lon: r[2] / 1e5,
+      blat: r[12] ? r[12] / 1e5 : null, blon: r[13] ? r[13] / 1e5 : null, ak: AK[r[3]] || 'oth', src: 'all'});
+  }
+  return out;
+}
+function awLoad(cc) {
+  if (AW.loaded.has(cc)) return Promise.resolve(AW.loaded.get(cc));
+  if (AW.pending.has(cc)) return AW.pending.get(cc);
+  const pr = fetch(`data/c/${cc}.json`).then(r => r.ok ? r.json() : null).then(d => {
+    AW.pending.delete(cc); if (!d) return [];
+    const ws = awDecode(d); AW.loaded.set(cc, ws); awMerge(); return ws;
+  }).catch(() => { AW.pending.delete(cc); return []; });
+  AW.pending.set(cc, pr); return pr;
+}
+let awTimer = 0, awMoveT = 0;
+function onMapMoved() { clearTimeout(awMoveT); awMoveT = setTimeout(awUpdate, 250); }
+// zoomed-out overview: one faint dot per ~2.5 mi cell that has active wells (precomputed world coords)
+let ovPts = null;
+function ovWorld() {
+  if (ovPts || !AW.ov) return ovPts; const c = AW.ov.cell, g = AW.ov.g; ovPts = new Float32Array(g.length * 3);
+  g.forEach(([i, j, n], k) => { const la = i * c, lo = j * c, sn = Math.sin(la * Math.PI / 180); ovPts[k * 3] = (lo + 180) / 360 * 256; ovPts[k * 3 + 1] = (0.5 - Math.log((1 + sn) / (1 - sn)) / (4 * Math.PI)) * 256; ovPts[k * 3 + 2] = n; });
+  return ovPts;
+}
+function drawOverview(cx, sc, ox, oy, cw, ch) {
+  const P = ovWorld(); if (!P || S.filters.hide.well) return;
+  const r = sc > 1500 ? 1.6 : 1.1, paths = [new Path2D(), new Path2D(), new Path2D()];
+  for (let k = 0; k < P.length; k += 3) {
+    const x = P[k] * sc - ox, y = P[k + 1] * sc - oy; if (x < -4 || y < -4 || x > cw + 4 || y > ch + 4) continue;
+    const b = P[k + 2] > 40 ? 2 : P[k + 2] > 8 ? 1 : 0; paths[b].moveTo(x + r, y); paths[b].arc(x, y, r, 0, 6.2832);
+  }
+  ['rgba(255,255,255,.22)', 'rgba(255,255,255,.38)', 'rgba(255,255,255,.55)'].forEach((f, i) => { cx.fillStyle = f; cx.fill(paths[i]); });
+}
+function awMerge() {   // permits + loaded counties -> one list the map, search and cards use
+  clearTimeout(awTimer);
+  awTimer = setTimeout(() => {
+    wells = permitWells.concat(...AW.loaded.values());
+    byId = new Map(wells.map(w => [w.sid, w]));
+    MapView.setWells(wells);
+  }, 60);
+}
+function awUpdate() {
+  if (!AW.idx || !MapView.bounds) return;
+  const v = MapView.bounds(); if (!v || v.z < AW_ZOOM) return;
+  const pad = 0.15, want = [];
+  for (const [cc, b] of Object.entries(AW.idx)) if (b[0] - pad < v.n && b[2] + pad > v.s && b[1] - pad < v.e && b[3] + pad > v.w) want.push(cc);
+  if (want.length > 14) return;     // still too wide; wait for a closer zoom
+  want.forEach(cc => { AW.used = AW.used.filter(x => x !== cc); AW.used.push(cc); awLoad(cc); });
+  while (AW.used.length > 18) { const old = AW.used.shift(); if (!want.includes(old)) { AW.loaded.delete(old); awMerge(); } }
+}
+// Search every Texas lease by name (index split by the first two letters of each word)
+async function awSearchIdx(prefix) {
+  if (AW.sIdx.has(prefix)) return AW.sIdx.get(prefix);
+  const pr = fetch(`data/s/${encodeURIComponent(prefix)}.json`).then(r => r.ok ? r.json() : []).catch(() => []);
+  AW.sIdx.set(prefix, pr); return pr;
+}
+async function awSearch(q) {
+  const toks = q.toUpperCase().match(/[A-Z0-9]+/g) || []; const main = toks.filter(t => t.length >= 2).sort((a, b) => b.length - a.length)[0];
+  if (!main) return [];
+  const list = await awSearchIdx(main.slice(0, 2));
+  const words = n => n.toUpperCase().match(/[A-Z0-9]+/g) || [];
+  return list.filter(e => { const ws = words(e[0]); return toks.every(t => ws.some(x => x.startsWith(t))); });
+}
+async function openLease(name, cc) {
+  const ws = (await awLoad(cc)).filter(w => w.lease === name);
+  const pw = permitWells.filter(w => w.lease === name && api8(w.api).startsWith(cc));
+  const all = pw.concat(ws).filter(w => !S.filters.hide[kindOf(w)] || true);
+  if (!all.length) return toast('No wells found for that lease');
+  if (all.length === 1) return selectWell(all[0].sid, true);
+  showWellList(`${name}`, `${all.length} wells · ${CNAME[cc] || cc} Co. · tap the one you want`, all, true);
+}
+async function findApi(q) {   // 42-329-12345, 329-12345, 32912345
+  const m = q.replace(/\s/g, '').match(/^(?:42-?)?(\d{3})-?(\d{5})$/); if (!m) return false;
+  const a8 = m[1] + m[2], hit = wells.find(w => api8(w.api) === a8);
+  if (hit) { selectWell(hit.sid, true); return true; }
+  const ws = await awLoad(m[1]); const w = ws.find(x => api8(x.api) === a8);
+  if (w) { selectWell(w.sid, true); return true; }
+  return false;
+}
+
 // ------------------------------------------------------------ visit history
-const snapOf = w => ({sid: w.sid, id: w.id, api: w.api, lease: w.lease, well_no: w.well_no, operator: w.operator, county: w.county, type: w.type, lat: w.lat, lon: w.lon});
+const snapOf = w => ({sid: w.sid, id: w.id, api: w.api, lease: w.lease, well_no: w.well_no, operator: w.operator, county: w.county, type: w.type, lat: w.lat, lon: w.lon, src: w.src, ak: w.ak, field: w.field, td: w.td, completed: w.completed, plugged: w.plugged});
 function logVisit(sid, kind) {
   const w = wellById(sid); if (!w) return;
   const now = Date.now(), recent = S.history.find(h => h.sid === sid && now - h.at < 12 * HOUR);
@@ -704,6 +809,7 @@ function navURL(lat, lon) {
 const satURL = (lat, lon) => `https://www.google.com/maps/@?api=1&map_action=map&center=${lat},${lon}&zoom=18&basemap=satellite`;
 
 function selectWell(id, fly) {
+  if (/^A\d{8}$/.test(id) && !byId.has(id) && AW.idx && !AW.loaded.has(id.slice(1, 4))) { awLoad(id.slice(1, 4)).then(() => setTimeout(() => selectWell(id, fly), 80)); }
   const w = wellById(id); if (!w) return;
   selectedId = id; showView('map');
   if (fly && hasGPS(w)) MapView.focus(w.lat, w.lon, 14, !cardTucked());
@@ -728,16 +834,22 @@ function selectWell(id, fly) {
       <div><span>API</span><b class="copy" data-copy="${esc(w.api || '')}">${esc(w.api || '—')}</b></div>
       <div><span>Well type</span><b>${esc(KIND_LABEL[k])}${w.type && KIND_LABEL[k] !== w.type ? ` <small class="muted">${esc(w.type)}</small>` : ''}${w.horiz ? ' · Horiz.' : ''}</b></div>
       <div><span>County</span><b>${esc(w.county || '—')}</b></div>
-      <div><span>RRC district</span><b>${esc(w.district || '—')}</b></div>
+      ${w.src === 'all' ? '' : `<div><span>RRC district</span><b>${esc(w.district || '—')}</b></div>`}
       ${w.town ? `<div class="full"><span>Location</span><b>${esc(w.town)}</b></div>` : ''}
       ${w.survey ? `<div class="full"><span>Survey</span><b>${esc(w.survey)}</b></div>` : ''}
       ${hasGPS(w) ? `<div class="full"><span>Surface (GPS)</span><b class="copy" data-copy="${fmtLL(w.lat, w.lon)}">${fmtLL(w.lat, w.lon)}</b></div>`
         : `<div class="full nogpsnote">The RRC hasn't published coordinates for this permit yet. The daily update keeps checking the RRC well map and adds it as soon as it appears. Meanwhile use the survey above, or look up the API in the <a href="https://gis.rrc.texas.gov/GISViewer/" target="_blank" rel="noopener">RRC GIS Viewer</a>.</div>`}
       ${w.blat != null ? `<div class="full"><span>Bottom hole${lateral}</span><b class="copy" data-copy="${fmtLL(w.blat, w.blon)}">${fmtLL(w.blat, w.blon)}</b></div>` : ''}
+      ${w.src === 'all' ? `
+      <div class="full"><span>Field</span><b>${esc(w.field || '—')}</b></div>
+      <div><span>Status</span><b>${k === 'plug' ? 'Plugged' + (w.plugged ? ' ' + fmtYM(w.plugged) : '') : k === 'swd' ? 'Injection / disposal' : k === 'oth' ? 'Other / service' : 'Active'}</b></div>
+      <div><span>Completed</span><b>${w.completed ? fmtYM(w.completed) : '—'}</b></div>
+      <div><span>Well #</span><b>${esc(w.well_no || '—')}</b></div>
+      <div><span>Total depth</span><b>${w.td ? w.td.toLocaleString() + ' ft' : '—'}</b></div>` : `
       <div><span>Permit #</span><b>${esc(w.id ?? '—')}</b></div>
       <div><span>Permit issued</span><b>${fmtD(w.issued)}</b></div>
       <div><span>Spud</span><b>${w.spud ? fmtD(w.spud) : '—'}</b></div>
-      <div><span>Total depth</span><b>${w.td ? w.td.toLocaleString() + ' ft' : '—'}</b></div>
+      <div><span>Total depth</span><b>${w.td ? w.td.toLocaleString() + ' ft' : '—'}</b></div>`}
     </div>
     ${note ? `<div class="note">${esc(note)}</div>` : ''}
     <div class="row">
@@ -767,12 +879,17 @@ function pickWell(id) {
   const ppm = MapView.pxPerMile ? MapView.pxPerMile() : 0;
   const mates = padMates(w).filter(x => x === w || !ppm || miles(w.lat, w.lon, x.lat, x.lon) * ppm < 14);
   if (mates.length < 2) return selectWell(id);
-  selectedId = null; MapView.refresh();
-  $('#sheetBody').innerHTML = `<p class="wtitle">${mates.length} wells on this pad</p>
-    <p class="wsub">${esc(w.operator || '')} · ${esc(w.county || '')} Co. · tap the one you want</p>
-    <div class="list">${mates.map(m => itemHTML(m, m.api ? esc(m.api.slice(3)) : '')).join('')}</div>`;
-  bindItems($('#sheetBody'));
+  showWellList(`${mates.length} wells on this pad`, `${w.operator || ''} · ${w.county || ''} Co. · tap the one you want`, mates);
+}
+function showWellList(head, sub, list, fly) {
+  selectedId = null; MapView.refresh(); showView('map');
+  list = list.slice().sort((a, b) => (kindOf(a) === 'plug') - (kindOf(b) === 'plug') || String(a.well_no).localeCompare(String(b.well_no), undefined, {numeric: true}));
+  $('#sheetBody').innerHTML = `<p class="wtitle">${esc(head)}</p><p class="wsub">${esc(sub)}</p>
+    <div class="list">${list.map(m => itemHTML(m, m.api ? esc(m.api.slice(3)) : '')).join('')}</div>`;
+  bindItems($('#sheetBody'), fly);
   openSheet('#sheet');
+  if (fly) { const g = list.filter(hasGPS); if (g.length) { const la = g.map(x => x.lat), lo = g.map(x => x.lon);
+    if (g.length > 1) MapView.fit(Math.min(...la), Math.min(...lo), Math.max(...la), Math.max(...lo)); else MapView.focus(la[0], lo[0], 14, true); } }
 }
 function selectPin(pid, fly) {
   const p = S.pins.find(x => x.id === pid); if (!p) return;
@@ -881,16 +998,16 @@ function search(q) {
     hits = wells.filter(w => (w.api || '').replace(/-/g, '').slice(2).includes(d) || String(w.id) === digits || String(w.status_no).replace(/^0+/, '') === digits.replace(/^0+/, ''));
   } else {
     const toks = q.toLowerCase().split(/\s+/);
-    hits = wells.filter(w => { const h = `${w.lease} ${w.well_no} ${w.operator} ${w.county} ${w.town} ${w.survey} ${kindOf(w) === 'swd' ? 'swd disposal' : ''} ${w.orphan ? 'orphan' : ''}`.toLowerCase(); return toks.every(t => h.includes(t)); });
+    hits = (AW.idx ? permitWells : wells).filter(w => { /* older wells are listed grouped by lease, below */ const h = `${w.lease} ${w.well_no} ${w.operator} ${w.county} ${w.town} ${w.survey} ${kindOf(w) === 'swd' ? 'swd disposal' : ''} ${w.orphan ? 'orphan' : ''}`.toLowerCase(); return toks.every(t => h.includes(t)); });
     const ql = q.toLowerCase();
     hits.sort((a, b) => ((b.lease || '').toLowerCase().startsWith(ql) - (a.lease || '').toLowerCase().startsWith(ql)) || (distTo(a) ?? 1e9) - (distTo(b) ?? 1e9));
   }
   // Respect the map's type toggles (Orphan/SWD/Water/Well off = left out), unless the search names that type.
   // Area/county/date filters are NOT applied: search always covers the whole state.
-  const named = {orphan: /orphan/i, swd: /swd|disposal/i, ws: /water/i, oth: /cathodic|other/i}, hid = {};
+  const named = {orphan: /orphan/i, swd: /swd|disposal/i, ws: /water/i, oth: /cathodic|other/i, plug: /plug/i}, hid = {};
   if (!searchAll) hits = hits.filter(w => { const k = kindOf(w); if (!S.filters.hide[k] || named[k]?.test(q)) return true; hid[k] = (hid[k] || 0) + 1; return false; });
   const nHid = Object.values(hid).reduce((a, b) => a + b, 0);
-  const KN = {well: 'Well', swd: 'SWD', orphan: 'Orphan', ws: 'Water', oth: 'Other'};
+  const KN = {well: 'Well', swd: 'SWD', orphan: 'Orphan', ws: 'Water', oth: 'Other', plug: 'Plugged'};
   html += hits.slice(0, 60).map(w => itemHTML(w)).join('');
   if (!m && !hits.length && !nHid) html = '<div class="empty">No matching wells.</div>';
   else if (!hits.length && nHid) html += '<div class="empty">No matches with your current filters.</div>';
@@ -899,6 +1016,31 @@ function search(q) {
   out.innerHTML = html; out.classList.remove('hidden');
   const sh = $('#showHid'); if (sh) sh.onclick = ev => { ev.stopPropagation(); searchAll = true; search(lastQ); };
   bindItems(out); out.querySelectorAll('.item[data-id]').forEach(b => b.addEventListener('click', () => { out.classList.add('hidden'); $('#q').blur(); }));
+  // Full API typed but that county isn't loaded yet: load it, then search again
+  const am = q.replace(/\s/g, '').match(/^(?:42-?)?(\d{3})-?(\d{5})$/);
+  if (am && !hits.length && AW.idx && !AW.loaded.has(am[1])) { const keep = q; awLoad(am[1]).then(() => { if (lastQ === keep) search(keep); }); }
+  // Every Texas lease (older wells), from the statewide index
+  if (!/^\d/.test(q) && q.replace(/[^A-Za-z0-9]/g, '').length >= 2 && AW.idx) {
+    const keep = q;
+    awSearch(q).then(list => {
+      if (lastQ !== keep) return;
+      const shown = new Set();
+      let hidPlug = 0;
+      let L = list.filter(e => !shown.has(`${e[0]}|${e[1]}`)).filter(e => { if (e[6] === 0 && S.filters.hide.plug && !searchAll && !/plug/i.test(keep)) { hidPlug++; return false; } return true; });
+      const dist = e => myPos ? miles(myPos.lat, myPos.lon, e[3], e[4]) : 0;
+      L.sort((a, b) => (dist(a) - dist(b)) || (b[6] - a[6]));
+      const box = document.createElement('div'); box.className = 'awres';
+      if (L.length) box.innerHTML = `<div class="sechead">All Texas leases</div>` + L.slice(0, 30).map(e => `<button class="item lease" data-lease="${esc(e[0])}" data-cc="${e[1]}"><span class="sw" style="background:${e[6] ? '#fff' : COLORS.plug}"></span>
+        <span class="main"><div class="t">${esc(e[0])}</div><div class="s">${esc(e[5] || '')} · ${esc(CNAME[e[1]] || e[1])} Co.</div></span>
+        <span class="r">${e[2]} well${e[2] === 1 ? '' : 's'}${e[6] !== e[2] ? `<br><small>${e[6]} active</small>` : ''}${myPos ? '<br>' + fmtMi(dist(e)) : ''}</span></button>`).join('')
+        + (L.length > 30 ? `<div class="empty">${L.length - 30} more leases · keep typing</div>` : '');
+      if (hidPlug && !L.length) box.innerHTML = `<div class="empty">${hidPlug} fully plugged lease${hidPlug === 1 ? '' : 's'} hidden · turn on Plugged to see</div>`;
+      if (!box.innerHTML) return;
+      const emp = out.querySelector('.empty'); if (emp && /No matching|No matches/.test(emp.textContent)) emp.remove();
+      out.appendChild(box);
+      box.querySelectorAll('.item.lease').forEach(b => b.onclick = () => { out.classList.add('hidden'); $('#q').blur(); openLease(b.dataset.lease, b.dataset.cc); });
+    });
+  }
 }
 
 // ------------------------------------------------------------ filters UI
@@ -980,6 +1122,7 @@ const GoogleMapView = (() => {
     map.addListener('contextmenu', e => newPin(e.latLng.lat(), e.latLng.lng()));   // long-press on phones
     map.addListener('click', e => { const id = e && e.latLng ? hit(e.latLng.lat(), e.latLng.lng()) : null; id ? pickWell(id) : mapTapEmpty(); });
     map.addListener('bounds_changed', schedule);
+    map.addListener('idle', onMapMoved);
     ready = true;
     if (wells.length) setWells(wells);
     setPins(S.pins);
@@ -1026,6 +1169,7 @@ const GoogleMapView = (() => {
       const lab = lateralLabel(lw); cx.font = '600 12px system-ui'; const tw = cx.measureText(lab).width, lx = b[0] + 10, ly = b[1] + 4;
       cx.fillStyle = 'rgba(13,27,42,.9)'; cx.fillRect(lx - 6, ly - 14, tw + 12, 20); cx.fillStyle = '#fff'; cx.fillText(lab, lx, ly);
     }
+    if (v.z < AW_ZOOM) drawOverview(cx, v.sc, v.ox, v.oy, cw, ch);
     // plain dots batched by colour (one path per colour = fast); selected/saved drawn individually on top
     const batches = new Map(), special = [];
     for (const p of pts) {
@@ -1070,7 +1214,8 @@ const GoogleMapView = (() => {
   function nextType() { if (!ready) return; ti = (ti + 1) % types.length; map.setMapTypeId(types[ti]); toast({hybrid: 'Satellite + roads', satellite: 'Satellite only', roadmap: 'Road map'}[types[ti]]); }
   function resize() { schedule(); }
   function pxPerMile() { const v = view(); if (!v) return 0; const la = map.getCenter().lat(); return v.sc * 256 / (24901 * Math.cos(la * Math.PI / 180)); }
-  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize, pxPerMile, _hit: hit, _count: () => pts.length};
+  function bounds() { const b = map && map.getBounds && map.getBounds(); if (!b) return null; const ne = b.getNorthEast(), sw = b.getSouthWest(); return {n: ne.lat(), e: ne.lng(), s: sw.lat(), w: sw.lng(), z: map.getZoom()}; }
+  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize, pxPerMile, bounds, _hit: hit, _count: () => pts.length};
 })();
 
 
@@ -1101,7 +1246,7 @@ const CanvasMapView = (() => {
     new ResizeObserver(() => { const r = host.getBoundingClientRect(); dpr = devicePixelRatio || 1; W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; draw(); }).observe(host);
     gestures();
   }
-  function draw() { cancelAnimationFrame(raf); raf = requestAnimationFrame(paint); }
+  function draw() { cancelAnimationFrame(raf); raf = requestAnimationFrame(paint); onMapMoved(); }
   function paint() {
     if (!W) return;
     cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.fillStyle = '#1b3149'; cx.fillRect(0, 0, W, H);
@@ -1115,6 +1260,7 @@ const CanvasMapView = (() => {
     cx.font = '600 13px system-ui'; cx.textAlign = 'left';
     TOWNS.forEach(([n, la, lo]) => { if (z < 7.5 && !MAJOR.has(n)) return; const [x, y] = scr(la, lo); if (x < -80 || y < -20 || x > W + 20 || y > H + 20) return;
       cx.fillStyle = '#8fa7bd'; cx.fillRect(x - 2.5, y - 2.5, 5, 5); cx.fillStyle = 'rgba(200,215,228,.8)'; cx.fillText(n, x + 7, y + 4); });
+    if (z < AW_ZOOM) { const [cx0, cy0] = px(c.lat, c.lon); drawOverview(cx, 2 ** z, cx0 - W / 2, cy0 - H / 2, W, H); }
     const vis = wells.filter(w => hasGPS(w) && (w.sid === selectedId || S.saved[w.sid] || passesFilters(w)));
     const lw = S.showLateral && selectedId && byId.get(selectedId);
     if (lw && lw.horiz && lw.blat != null && hasGPS(lw)) {
@@ -1176,6 +1322,7 @@ const CanvasMapView = (() => {
     },
     nextType: () => toast('Satellite view needs a Google Maps key (see README)'), resize: draw,
     zoomBy: d => zoomAt(z + d, W / 2, H / 2), _state: () => ({c, z}), towns: TOWNS,
+    bounds: () => { if (!W) return null; const tl = fromScr(0, 0), br = fromScr(W, H); return {n: tl.lat, w: tl.lon, s: br.lat, e: br.lon, z}; },
     pxPerMile: () => T * 2 ** z / (24901 * Math.cos(c.lat * Math.PI / 180))
   };
 })();
@@ -1183,18 +1330,20 @@ const hasKey = !!CFG.googleMapsApiKey && !CFG.googleMapsApiKey.startsWith('PASTE
 const MapView = hasKey ? GoogleMapView : CanvasMapView;
 
 // ------------------------------------------------------------ deep links
-function openFromHash() { const m = location.hash.match(/^#w=(.+)$/); if (m && wellById(decodeURIComponent(m[1]))) selectWell(decodeURIComponent(m[1]), true); }
+function openFromHash() { const m = location.hash.match(/^#w=(.+)$/); if (!m) return; const id = decodeURIComponent(m[1]);
+  if (/^A\d{8}$/.test(id) && !byId.has(id)) { awLoad(id.slice(1, 4)).then(() => { if (byId.has(id) || wellById(id)) selectWell(id, true); }); return; }
+  if (wellById(id)) selectWell(id, true); }
 
 // ------------------------------------------------------------ wiring
 function wire() {
   $$('.tabs button').forEach(b => b.onclick = () => showView(b.dataset.view));
-  $('#q').addEventListener('input', e => { $('#qclear').classList.toggle('hidden', !e.target.value); search(e.target.value); });
+  let qT = 0; $('#q').addEventListener('input', e => { $('#qclear').classList.toggle('hidden', !e.target.value); clearTimeout(qT); const v = e.target.value; if (wells.length > 60000) qT = setTimeout(() => search(v), 150); else search(v); });
   $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { const f = $('#results .item'); if (f) f.click(); } });
   $('#qclear').onclick = () => { $('#q').value = ''; $('#qclear').classList.add('hidden'); search(''); };
   document.addEventListener('click', e => { if (!e.target.closest('.top') && !e.target.closest('#results')) $('#results').classList.add('hidden'); });
   $('#filterBtn').onclick = () => { syncFilterInputs(); filtersChanged(); openSheet('#filters'); };
   $('#filterDone').onclick = () => closeSheets();
-  $('#filterReset').onclick = () => { S.filters = {days: 0, hide: {oth: true}, horiz: false, op: '', county: ''}; syncFilterInputs(); filtersChanged(); };
+  $('#filterReset').onclick = () => { S.filters = {days: 0, hide: {oth: true, plug: true}, horiz: false, op: '', county: ''}; syncFilterInputs(); filtersChanged(); };
   paintDays = segBind('#fDays', () => S.filters.days, v => { S.filters.days = +v; filtersChanged(); });
   paintType = () => {
     $$('#fType button').forEach(b => b.classList.toggle('on', !S.filters.hide[b.dataset.v]));
@@ -1267,5 +1416,5 @@ if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__nwf = {S, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, AW, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();

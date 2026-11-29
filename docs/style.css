@@ -271,3 +271,7 @@ body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .legend{justify-content:flex-start}.legend>:first-child{margin-left:auto}.legend>:last-child{margin-right:auto}
 .toast{bottom:calc(var(--tabh) + var(--legh) + 20px + var(--safe-b))}
 .lv b{white-space:nowrap}.lv{flex:0 0 auto}.lvinfo{min-width:0}
+.c-plug{background:#6b7785}
+.sechead{padding:10px 14px 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.legend{font-size:13px;padding:0 6px;gap:2px}.legend button{padding:8px 6px}.legend i{width:11px;height:11px;margin-right:5px}
+.legend{font-size:12.5px;padding:0 4px;gap:0}.legend button{padding:8px 5px}.legend i{width:10px;height:10px;margin-right:4px}
