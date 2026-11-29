@@ -3,7 +3,7 @@ on:
   schedule: [{ cron: "41 6-11 * * *" }]   # nightly tries (~1-6 AM Central); skips once this month's data is in
   workflow_dispatch: {}
 permissions: { contents: write }
-concurrency: { group: data-commit, cancel-in-progress: false }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -46,14 +46,14 @@ jobs:
           n=$(ls allwells_raw | grep -c '^well') ; a=$(ls allwells_raw | grep -c '^api')
           echo "well files $n, api files $a"
           if [ "$n" -lt 240 ] || [ "$a" -lt 240 ]; then echo "::error::Only $n/$a county files - RRC blocked us. Re-run later."; exit 1; fi
-          rm -rf docs/data/c docs/data/s docs/data/ov.json
-          python ingest/build_allwells.py --raw allwells_raw --out docs/data
+          python ingest/std_tx_wells.py --raw allwells_raw
+          python ingest/build_app.py
           date -u +%Y-%m > docs/data/allwells_month.txt
           du -sh docs/data/c docs/data/s
       - name: Commit
         if: steps.plan.outputs.skip == '0'
         run: |
           git config user.name padrunner-bot; git config user.email bot@padrunner.invalid
-          git add -A docs/data/c docs/data/s docs/data/ov.json docs/data/allwells_month.txt
+          git add -A data/standard docs/data
           git commit -m "All Texas wells: monthly rebuild" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done

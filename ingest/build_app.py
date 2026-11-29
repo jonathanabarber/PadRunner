@@ -1,0 +1,91 @@
+"""Standard well tables (data/standard/*.csv) -> app files in docs/data/:
+  c/<ST><CCC>.json   every well in one county, compact rows (the app loads counties on screen)
+  c/index.json       county boxes, counts, names
+  s/<XX>.json        search index: names by the first two letters of each word
+  ov.json            zoomed-out overview dots (active wells per ~2.5 mi cell)
+Same output format for every state, so adding a state = writing one converter into the standard table."""
+import os, re, sys, json, glob, shutil, argparse, collections
+sys.path.insert(0, os.path.dirname(__file__))
+from std import read, STATUSES, TYPES
+
+KCH = {"well": "w", "swd": "s", "ws": "v", "oth": "o", "plug": "p", "orphan": "x"}
+SRC_RANK = {"TX_wells": 0, "TX_permits": 1}            # first = base record, later ones fill blanks
+WORD = re.compile(r"[A-Z][A-Z0-9]+")     # words that start with a letter (names, not section numbers)
+
+def ym(d):
+    d = (d or "").replace("-", "")
+    return int(d[:6]) if len(d) >= 6 and d[:6].isdigit() else 0
+def f5(v):
+    try: return round(float(v) * 1e5)
+    except (TypeError, ValueError): return 0
+
+def merged(std_dir):
+    recs = {}
+    files = sorted(glob.glob(os.path.join(std_dir, "*.csv")), key=lambda p: SRC_RANK.get(os.path.basename(p)[:-4], 0))
+    for path in files:
+        n = 0
+        for r in read(path):
+            n += 1
+            cur = recs.get(r["api"])
+            if cur is None: recs[r["api"]] = r; continue
+            for k, v in r.items():
+                if v and not cur.get(k): cur[k] = v
+            if r["kind"] == "orphan": cur["kind"] = "orphan"
+            if cur["status"] in ("permit", "unknown") and r["status"] not in ("", "unknown"): cur["status"] = r["status"]
+            if r.get("recent") == "1": cur["recent"] = "1"
+        print(f"read {n:>8} rows  {os.path.basename(path)}", file=sys.stderr)
+    return recs
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--std", default="data/standard"); ap.add_argument("--out", default="docs/data")
+    a = ap.parse_args()
+    recs = merged(a.std)
+    by_cty = collections.defaultdict(list)
+    for r in recs.values():
+        if not (r["lat"] and r["lon"]): continue
+        by_cty[(r["state"], r["county_code"])].append(r)
+    for d in ("c", "s"): shutil.rmtree(os.path.join(a.out, d), ignore_errors=True); os.makedirs(os.path.join(a.out, d))
+    index, ov, search = {}, collections.Counter(), collections.defaultdict(list)
+    kinds = collections.Counter()
+    for (st, cc), rows in sorted(by_cty.items()):
+        key = st + cc
+        L, O, F = {}, {}, {}
+        ix = lambda d, v: d.setdefault(v or "", len(d))
+        out, leases = [], {}
+        rows.sort(key=lambda r: (r["lease"], r["well_no"], r["api"]))
+        for r in rows:
+            k = r["kind"] or "well"; kinds[(st, k)] += 1
+            la, lo = float(r["lat"]), float(r["lon"])
+            bla, blo = f5(r["bh_lat"]), f5(r["bh_lon"])
+            if (bla, blo) == (f5(la), f5(lo)): bla = blo = 0
+            out.append([r["api"][7:], f5(la), f5(lo), KCH.get(k, "w"), ix(L, r["lease"] or r["name"]), r["well_no"], ix(O, r["operator"]),
+                        ix(F, r["field"]), int(r["td"]) if (r["td"] or "").isdigit() else 0, ym(r["plug_date"]), ym(r["completion_date"]),
+                        1 if r["horizontal"] == "1" else 0, bla, blo, ym(r["spud_date"]),
+                        STATUSES.index(r["status"]) if r["status"] in STATUSES else len(STATUSES) - 1,
+                        TYPES.index(r["type"]) if r["type"] in TYPES else len(TYPES) - 1, ym(r["permit_date"]), r["permit_no"] if r["state"] != "TX" else ""])
+            if k not in ("plug",): ov[(round(la / 0.04), round(lo / 0.04))] += 1
+            nm = r["lease"] or r["name"]
+            if nm:
+                g = leases.setdefault(nm, [0, la, lo, r["operator"], 0]); g[0] += 1
+                if k != "plug": g[4] += 1
+        cname = rows[0]["county"]
+        with open(os.path.join(a.out, "c", key + ".json"), "w") as f:
+            json.dump({"v": 2, "st": st, "c": cc, "sc": rows[0]["api"][:2], "n": cname, "L": list(L), "O": list(O), "F": list(F),
+                       "S": STATUSES, "T": TYPES, "r": out}, f, separators=(",", ":"))
+        las = [x[1] / 1e5 for x in out]; los = [x[2] / 1e5 for x in out]
+        index[key] = [round(min(las), 4), round(min(los), 4), round(max(las), 4), round(max(los), 4), len(out),
+                      sum(1 for x in out if x[3] != "p"), cname, st]
+        for nm, (n, la, lo, op, live) in leases.items():
+            for p in {t[:2] for t in WORD.findall(nm.upper())}:
+                search[p].append([nm, key, n, round(la, 4), round(lo, 4), op, live])
+    with open(os.path.join(a.out, "c", "index.json"), "w") as f: json.dump(index, f, separators=(",", ":"))
+    with open(os.path.join(a.out, "ov.json"), "w") as f:
+        json.dump({"cell": 0.04, "g": sorted([i, j, n] for (i, j), n in ov.items())}, f, separators=(",", ":"))
+    for p, lst in search.items():
+        lst.sort(key=lambda e: (-e[6], e[0]))
+        with open(os.path.join(a.out, "s", p + ".json"), "w") as f: json.dump(lst, f, separators=(",", ":"))
+    print(f"{len(index)} counties, {sum(v[4] for v in index.values())} wells, {len(search)} search files", file=sys.stderr)
+    print("kinds:", dict(sorted(kinds.items())), file=sys.stderr)
+
+if __name__ == "__main__":
+    main()

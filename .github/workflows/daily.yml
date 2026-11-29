@@ -13,7 +13,7 @@ on:
 permissions:
   contents: write
 
-concurrency: { group: rrc-update, cancel-in-progress: false }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
 
 jobs:
   update:
@@ -76,6 +76,12 @@ jobs:
         continue-on-error: true
         run: python ingest/rrc_locations.py
 
+      - name: Standard well table + app files
+        if: steps.parse.outcome == 'success'
+        run: |
+          python ingest/std_tx_permits.py
+          python ingest/build_app.py
+
       - name: Save changes
         if: steps.parse.outcome == 'success'
         run: |
@@ -83,7 +89,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A data docs/data incoming
           git diff --cached --quiet || git commit -m "RRC permits ${{ steps.plan.outputs.today }}"
-          git push
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done
 
       - name: Note when the RRC couldn't be reached
         if: steps.plan.outputs.mode == 'download' && steps.dl.outcome != 'success'

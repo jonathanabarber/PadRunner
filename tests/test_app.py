@@ -76,7 +76,7 @@ def run():
             page.on("console", lambda m: m.type == "error" and "ERR_TUNNEL" not in m.text and "404" not in m.text and console.append(m.text))
             page.on("pageerror", lambda e: console.append(str(e)))
             page.route("**/data/wells.json", lambda r: r.fulfill(path=SAMPLE, content_type="application/json"))
-            AWF = os.environ.get("AW_FIXTURE", "/tmp/aw/out")     # built by ingest/build_allwells.py from sample counties
+            AWF = os.environ.get("AW_FIXTURE", "/tmp/appdata")     # built by ingest/build_allwells.py from sample counties
             def aw_route(r):
                 rel = r.request.url.split("/data/", 1)[1].split("?")[0]
                 f = os.path.join(AWF, rel)
@@ -336,7 +336,7 @@ def run():
             if mode == "nokey":
                 page.unroute("**/data/c/index.json"); page.route("**/data/c/index.json", aw_route); page.evaluate("window.__nwf.awInit()"); page.wait_for_timeout(300)
                 page.evaluate("window.__nwf.closeSheets(); window.__nwf.MapView.focus(31.99, -102.08, 12)"); page.wait_for_timeout(1500)
-                n329 = page.evaluate("window.__nwf.AW.loaded.has('329') ? window.__nwf.AW.loaded.get('329').length : 0")
+                n329 = page.evaluate("window.__nwf.AW.loaded.has('TX329') ? window.__nwf.AW.loaded.get('TX329').length : 0")
                 check(n329 > 5000, f"[{mode}] zoomed into Midland Co. loads its older wells ({n329})")
                 check(page.evaluate("window.__nwf.S.filters.hide.plug") is True, f"[{mode}] plugged wells hidden by default")
                 page.fill("#q", "hutt"); page.wait_for_selector(".awres .item.lease", timeout=6000)
@@ -344,9 +344,9 @@ def run():
                 page.click(".awres .item.lease >> nth=0"); page.wait_for_timeout(800)
                 check(page.evaluate("document.querySelector('#sheet').classList.contains('open')"), f"[{mode}] tapping a lease opens it")
                 page.screenshot(path=f"{SHOTS}/lease_{mode}.png")
-                page.evaluate("window.__nwf.AW.loaded.delete('431')")
+                page.evaluate("window.__nwf.AW.loaded.delete('TX431')")
                 page.fill("#q", "42-431-30001"); page.wait_for_timeout(1500)
-                found = page.evaluate("window.__nwf.AW.loaded.has('431')")
+                found = page.evaluate("window.__nwf.AW.loaded.has('TX431')")
                 check(found, f"[{mode}] typing an API for an unloaded county loads that county")
                 page.fill("#q", ""); page.evaluate("document.querySelector('#results').classList.add('hidden')")
                 old = page.evaluate("(()=>{const w=window.__nwf.wells.find(w=>w.src==='all'&&w.ak==='well'&&w.field); return w&&w.sid})()")
@@ -354,6 +354,16 @@ def run():
                 txt = page.inner_text("#sheetBody")
                 check("field" in txt.lower() and "status" in txt.lower() and "active" in txt.lower(), f"[{mode}] older well card shows field + status")
                 page.screenshot(path=f"{SHOTS}/oldwell_{mode}.png")
+                # North Dakota wells from the same standard table
+                page.fill("#q", "bullsnake"); page.wait_for_selector(".awres .item.lease", timeout=6000)
+                check(", ND" in page.inner_text(".awres"), f"[{mode}] search finds North Dakota wells")
+                page.fill("#q", "33-053-00128"); page.wait_for_timeout(1500)
+                check(page.evaluate("window.__nwf.AW.loaded.has('ND053')"), f"[{mode}] ND API loads McKenzie Co. file")
+                page.fill("#q", ""); page.evaluate("document.querySelector('#results').classList.add('hidden')")
+                page.evaluate("window.__nwf.selectWell('A3305300128', true)"); page.wait_for_timeout(400)
+                t2 = page.inner_text("#sheetBody").lower()
+                check("ndic file" in t2 and "1156" in t2 and "mckenzie" in t2, f"[{mode}] ND well card: file #, county, status")
+                page.screenshot(path=f"{SHOTS}/ndwell_{mode}.png")
                 page.evaluate("window.__nwf.closeSheets(); window.__nwf.MapView.focus(31.6, -101.8, 0); window.__nwf.MapView.zoomBy(-9)"); page.wait_for_timeout(500)
                 page.screenshot(path=f"{SHOTS}/overview_{mode}.png")
             # search follows the type toggles, with a "show hidden" escape

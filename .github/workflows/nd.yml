@@ -1,0 +1,30 @@
+name: North Dakota wells (nightly)
+on:
+  schedule: [{ cron: "23 10 * * *" }]     # ~4:23 AM Central, after ND rebuilds its files (~3:30 AM)
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
+jobs:
+  nd:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download ND DMR wells (free, nightly)
+        run: |
+          mkdir -p nd_raw
+          curl -sSfL --retry 4 --retry-delay 30 -A "Mozilla/5.0 PadRunner" -o nd_raw/OGD_Wells.zip https://gis.dmr.nd.gov/downloads/oilgas/shapefile/OGD_Wells.zip
+          ls -la nd_raw
+      - name: Standard well table + app files
+        run: |
+          python ingest/std_nd.py nd_raw/OGD_Wells.zip
+          python ingest/build_app.py
+      - name: Save changes
+        run: |
+          git config user.name padrunner-bot; git config user.email actions@users.noreply.github.com
+          git add -A data/standard docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "North Dakota wells $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done

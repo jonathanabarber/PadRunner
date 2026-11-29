@@ -79,8 +79,8 @@ async function loadData(manual) {
     const d = await r.json();
     generated = d.generated;
     permitWells = d.rows.map(row => { const w = {}; d.fields.forEach((f, i) => w[f] = row[i]); w.sid = String(w.status_no || w.id); return w; });
-    AW.permitApis = new Set(permitWells.map(w => api8(w.api)).filter(Boolean));
-    AW.loaded.forEach((ws, cc) => AW.loaded.set(cc, ws.filter(w => !AW.permitApis.has(api8(w.api)))));
+    AW.permitApis = new Set(permitWells.map(w => apiKey(w.api)).filter(Boolean));
+    AW.loaded.forEach((ws, key) => AW.loaded.set(key, ws.filter(w => !AW.permitApis.has(apiKey(w.api)))));
     wells = permitWells.concat(...AW.loaded.values());
     byId = new Map(wells.map(w => [w.sid, w]));
     if (!AW.idx) awInit();
@@ -116,31 +116,41 @@ const fmtYM = v => { const y = Math.floor(v / 100), m = v % 100; return m ? new 
 const CNAME = {'001':'Anderson','003':'Andrews','005':'Angelina','007':'Aransas','009':'Archer','011':'Armstrong','013':'Atascosa','015':'Austin','017':'Bailey','019':'Bandera','021':'Bastrop','023':'Baylor','025':'Bee','027':'Bell','029':'Bexar','031':'Blanco','033':'Borden','035':'Bosque','037':'Bowie','039':'Brazoria','041':'Brazos','043':'Brewster','045':'Briscoe','047':'Brooks','049':'Brown','051':'Burleson','053':'Burnet','055':'Caldwell','057':'Calhoun','059':'Callahan','061':'Cameron','063':'Camp','065':'Carson','067':'Cass','069':'Castro','071':'Chambers','073':'Cherokee','075':'Childress','077':'Clay','079':'Cochran','081':'Coke','083':'Coleman','085':'Collin','087':'Collingsworth','089':'Colorado','091':'Comal','093':'Comanche','095':'Concho','097':'Cooke','099':'Coryell','101':'Cottle','103':'Crane','105':'Crockett','107':'Crosby','109':'Culberson','111':'Dallam','113':'Dallas','115':'Dawson','117':'Deaf Smith','119':'Delta','121':'Denton','123':'DeWitt','125':'Dickens','127':'Dimmit','129':'Donley','131':'Duval','133':'Eastland','135':'Ector','137':'Edwards','139':'Ellis','141':'El Paso','143':'Erath','145':'Falls','147':'Fannin','149':'Fayette','151':'Fisher','153':'Floyd','155':'Foard','157':'Fort Bend','159':'Franklin','161':'Freestone','163':'Frio','165':'Gaines','167':'Galveston','169':'Garza','171':'Gillespie','173':'Glasscock','175':'Goliad','177':'Gonzales','179':'Gray','181':'Grayson','183':'Gregg','185':'Grimes','187':'Guadalupe','189':'Hale','191':'Hall','193':'Hamilton','195':'Hansford','197':'Hardeman','199':'Hardin','201':'Harris','203':'Harrison','205':'Hartley','207':'Haskell','209':'Hays','211':'Hemphill','213':'Henderson','215':'Hidalgo','217':'Hill','219':'Hockley','221':'Hood','223':'Hopkins','225':'Houston','227':'Howard','229':'Hudspeth','231':'Hunt','233':'Hutchinson','235':'Irion','237':'Jack','239':'Jackson','241':'Jasper','243':'Jeff Davis','245':'Jefferson','247':'Jim Hogg','249':'Jim Wells','251':'Johnson','253':'Jones','255':'Karnes','257':'Kaufman','259':'Kendall','261':'Kenedy','263':'Kent','265':'Kerr','267':'Kimble','269':'King','271':'Kinney','273':'Kleberg','275':'Knox','277':'Lamar','279':'Lamb','281':'Lampasas','283':'La Salle','285':'Lavaca','287':'Lee','289':'Leon','291':'Liberty','293':'Limestone','295':'Lipscomb','297':'Live Oak','299':'Llano','301':'Loving','303':'Lubbock','305':'Lynn','307':'McCulloch','309':'McLennan','311':'McMullen','313':'Madison','315':'Marion','317':'Martin','319':'Mason','321':'Matagorda','323':'Maverick','325':'Medina','327':'Menard','329':'Midland','331':'Milam','333':'Mills','335':'Mitchell','337':'Montague','339':'Montgomery','341':'Moore','343':'Morris','345':'Motley','347':'Nacogdoches','349':'Navarro','351':'Newton','353':'Nolan','355':'Nueces','357':'Ochiltree','359':'Oldham','361':'Orange','363':'Palo Pinto','365':'Panola','367':'Parker','369':'Parmer','371':'Pecos','373':'Polk','375':'Potter','377':'Presidio','379':'Rains','381':'Randall','383':'Reagan','385':'Real','387':'Red River','389':'Reeves','391':'Refugio','393':'Roberts','395':'Robertson','397':'Rockwall','399':'Runnels','401':'Rusk','403':'Sabine','405':'San Augustine','407':'San Jacinto','409':'San Patricio','411':'San Saba','413':'Schleicher','415':'Scurry','417':'Shackelford','419':'Shelby','421':'Sherman','423':'Smith','425':'Somervell','427':'Starr','429':'Stephens','431':'Sterling','433':'Stonewall','435':'Sutton','437':'Swisher','439':'Tarrant','441':'Taylor','443':'Terrell','445':'Terry','447':'Throckmorton','449':'Titus','451':'Tom Green','453':'Travis','455':'Trinity','457':'Tyler','459':'Upshur','461':'Upton','463':'Uvalde','465':'Val Verde','467':'Van Zandt','469':'Victoria','471':'Walker','473':'Waller','475':'Ward','477':'Washington','479':'Webb','481':'Wharton','483':'Wheeler','485':'Wichita','487':'Wilbarger','489':'Willacy','491':'Williamson','493':'Wilson','495':'Winkler','497':'Wise','499':'Wood','501':'Yoakum','503':'Young','505':'Zapata','507':'Zavala'};
 const AW = {idx: null, ov: null, loaded: new Map(), pending: new Map(), permitApis: new Set(), sIdx: new Map(), used: []};
 const AW_ZOOM = 10;                 // load county files at this zoom and closer; overview dots when further out
-const api8 = a => (a || '').replace(/\D/g, '').replace(/^42/, '').slice(0, 8);
+const ST_OF = {'42': 'TX', '33': 'ND'}, SC_OF = {TX: '42', ND: '33'};
+const apiKey = a => { const d = (a || '').replace(/\D/g, ''); return d.length >= 10 ? d.slice(0, 10) : d.length === 8 ? '42' + d : d; };   // SS CCC UUUUU
+const api8 = a => apiKey(a).slice(2);
+const cKey = k10 => (ST_OF[k10.slice(0, 2)] || 'TX') + k10.slice(2, 5);     // '4232948193' -> 'TX329'
+const STATUS_TXT = {permit: 'Permitted (not drilled yet)', drilling: 'Drilling / being completed', active: 'Active', shut_in: 'Shut-in', inactive: 'Inactive',
+  temp_abandoned: 'Temporarily abandoned', plugged: 'Plugged', dry: 'Dry hole', confidential: 'Confidential (new well)', unknown: ''};
+const TYPE_TXT = {oil: 'Oil', gas: 'Gas', oil_gas: 'Oil & gas', injection: 'Injection', swd: 'Salt water disposal', water_supply: 'Water supply', cathodic: 'Cathodic',
+  storage: 'Storage', service: 'Service', test: 'Test well', other: 'Other', unknown: ''};
 async function awInit() {
   try { const r = await fetch('data/c/index.json', {cache: 'no-cache'}); if (r.ok) AW.idx = await r.json(); } catch {}
-  try { const r = await fetch('data/ov.json', {cache: 'no-cache'}); if (r.ok) { AW.ov = await r.json(); MapView.refresh(); } } catch {}
+  try { const r = await fetch('data/ov.json', {cache: 'no-cache'}); if (r.ok) { AW.ov = await r.json(); ovPts = null; MapView.refresh(); } } catch {}
   awUpdate();
 }
-const AK = {w: 'well', s: 'swd', p: 'plug', o: 'oth'};
+const AK = {w: 'well', s: 'swd', v: 'ws', o: 'oth', p: 'plug', x: 'orphan'};
+const ymNum = v => v ? String(Math.floor(v / 100)) + '-' + String(v % 100).padStart(2, '0') : '';
 function awDecode(d) {
-  const cc = d.c, out = [];
+  const sc = d.sc || '42', st = d.st || 'TX', cc = d.c, out = [];
   for (const r of d.r) {
-    const a8 = cc + r[0]; if (AW.permitApis.has(a8)) continue;      // the permit layer already has this well (newer, richer)
-    out.push({sid: 'A' + a8, api: `42-${cc}-${r[0]}`, lease: d.L[r[4]] || '', well_no: r[5], operator: d.O[r[6]], field: d.F[r[7]],
-      county: CNAME[cc] || cc, td: r[8] || null, plugged: r[9], completed: r[10], horiz: r[11], lat: r[1] / 1e5, lon: r[2] / 1e5,
-      blat: r[12] ? r[12] / 1e5 : null, blon: r[13] ? r[13] / 1e5 : null, ak: AK[r[3]] || 'oth', src: 'all'});
+    const k10 = sc + cc + r[0]; if (AW.permitApis.has(k10)) continue;      // the permit layer already has this well (newer, richer)
+    out.push({sid: 'A' + k10, api: `${sc}-${cc}-${r[0]}`, lease: d.L[r[4]] || '', well_no: r[5], operator: d.O[r[6]], field: d.F[r[7]],
+      county: d.n || CNAME[cc] || cc, state: st, td: r[8] || null, plugged: r[9], completed: r[10], horiz: r[11], lat: r[1] / 1e5, lon: r[2] / 1e5,
+      blat: r[12] ? r[12] / 1e5 : null, blon: r[13] ? r[13] / 1e5 : null, spudYM: r[14] || 0, status: d.S ? d.S[r[15]] : '', wtype: d.T ? d.T[r[16]] : '',
+      permitYM: r[17] || 0, fileNo: r[18] || '', ak: AK[r[3]] || 'oth', src: 'all'});
   }
   return out;
 }
-function awLoad(cc) {
-  if (AW.loaded.has(cc)) return Promise.resolve(AW.loaded.get(cc));
-  if (AW.pending.has(cc)) return AW.pending.get(cc);
-  const pr = fetch(`data/c/${cc}.json`).then(r => r.ok ? r.json() : null).then(d => {
-    AW.pending.delete(cc); if (!d) return [];
-    const ws = awDecode(d); AW.loaded.set(cc, ws); awMerge(); return ws;
-  }).catch(() => { AW.pending.delete(cc); return []; });
-  AW.pending.set(cc, pr); return pr;
+function awLoad(key) {
+  if (/^\d{3}$/.test(key)) key = 'TX' + key;
+  if (AW.loaded.has(key)) return Promise.resolve(AW.loaded.get(key));
+  if (AW.pending.has(key)) return AW.pending.get(key);
+  const pr = fetch(`data/c/${key}.json`).then(r => r.ok ? r.json() : null).then(d => {
+    AW.pending.delete(key); if (!d) return [];
+    const ws = awDecode(d); AW.loaded.set(key, ws); awMerge(); return ws;
+  }).catch(() => { AW.pending.delete(key); return []; });
+  AW.pending.set(key, pr); return pr;
 }
 let awTimer = 0, awMoveT = 0;
 function onMapMoved() { clearTimeout(awMoveT); awMoveT = setTimeout(awUpdate, 250); }
@@ -172,7 +182,7 @@ function awUpdate() {
   if (!AW.idx || !MapView.bounds) return;
   const v = MapView.bounds(); if (!v || v.z < AW_ZOOM) return;
   const pad = 0.15, want = [];
-  for (const [cc, b] of Object.entries(AW.idx)) if (b[0] - pad < v.n && b[2] + pad > v.s && b[1] - pad < v.e && b[3] + pad > v.w) want.push(cc);
+  for (const [key, b] of Object.entries(AW.idx)) if (b[0] - pad < v.n && b[2] + pad > v.s && b[1] - pad < v.e && b[3] + pad > v.w) want.push(key);
   if (want.length > 14) return;     // still too wide; wait for a closer zoom
   want.forEach(cc => { AW.used = AW.used.filter(x => x !== cc); AW.used.push(cc); awLoad(cc); });
   while (AW.used.length > 12) { const old = AW.used.shift(); if (!want.includes(old)) { AW.loaded.delete(old); awMerge(); } }
@@ -184,31 +194,35 @@ async function awSearchIdx(prefix) {
   AW.sIdx.set(prefix, pr); return pr;
 }
 async function awSearch(q) {
-  const toks = q.toUpperCase().match(/[A-Z0-9]+/g) || []; const main = toks.filter(t => t.length >= 2).sort((a, b) => b.length - a.length)[0];
+  const toks = q.toUpperCase().match(/[A-Z0-9]+/g) || []; const main = toks.filter(t => t.length >= 2 && /^[A-Z]/.test(t)).sort((a, b) => b.length - a.length)[0];
   if (!main) return [];
   const list = await awSearchIdx(main.slice(0, 2));
   const words = n => n.toUpperCase().match(/[A-Z0-9]+/g) || [];
   return list.filter(e => { const ws = words(e[0]); return toks.every(t => ws.some(x => x.startsWith(t))); });
 }
-async function openLease(name, cc) {
-  const ws = (await awLoad(cc)).filter(w => w.lease === name);
-  const pw = permitWells.filter(w => w.lease === name && api8(w.api).startsWith(cc));
-  const all = pw.concat(ws).filter(w => !S.filters.hide[kindOf(w)] || true);
-  if (!all.length) return toast('No wells found for that lease');
+async function openLease(name, key) {
+  const ws = (await awLoad(key)).filter(w => w.lease === name);
+  const sc = SC_OF[key.slice(0, 2)] || '42', cc = key.slice(2);
+  const pw = permitWells.filter(w => w.lease === name && apiKey(w.api).startsWith(sc + cc));
+  const all = pw.concat(ws);
+  if (!all.length) return toast('No wells found for that name');
   if (all.length === 1) return selectWell(all[0].sid, true);
-  showWellList(`${name}`, `${all.length} wells · ${CNAME[cc] || cc} Co. · tap the one you want`, all, true);
+  const b = AW.idx && AW.idx[key];
+  showWellList(`${name}`, `${all.length} wells · ${b ? b[6] : cc} Co.${key.startsWith('TX') ? '' : ', ' + key.slice(0, 2)} · tap the one you want`, all, true);
 }
-async function findApi(q) {   // 42-329-12345, 329-12345, 32912345
-  const m = q.replace(/\s/g, '').match(/^(?:42-?)?(\d{3})-?(\d{5})$/); if (!m) return false;
-  const a8 = m[1] + m[2], hit = wells.find(w => api8(w.api) === a8);
+const API_RE = /^(?:(42|33)-?)?(\d{3})-?(\d{5})(?:-?\d{2,4})?$/;     // 42-329-12345, 33-053-10741, 329-12345, 3305310741
+function apiQuery(q) { const m = q.replace(/\s/g, '').match(API_RE); return m ? {k10: (m[1] || '42') + m[2] + m[3], key: (ST_OF[m[1]] || 'TX') + m[2]} : null; }
+async function findApi(q) {
+  const a = apiQuery(q); if (!a) return false;
+  const hit = wells.find(w => apiKey(w.api) === a.k10);
   if (hit) { selectWell(hit.sid, true); return true; }
-  const ws = await awLoad(m[1]); const w = ws.find(x => api8(x.api) === a8);
+  const w = (await awLoad(a.key)).find(x => apiKey(x.api) === a.k10);
   if (w) { selectWell(w.sid, true); return true; }
   return false;
 }
 
 // ------------------------------------------------------------ visit history
-const snapOf = w => ({sid: w.sid, id: w.id, api: w.api, lease: w.lease, well_no: w.well_no, operator: w.operator, county: w.county, type: w.type, lat: w.lat, lon: w.lon, src: w.src, ak: w.ak, field: w.field, td: w.td, completed: w.completed, plugged: w.plugged});
+const snapOf = w => ({state: w.state, status: w.status, wtype: w.wtype, spudYM: w.spudYM, sid: w.sid, id: w.id, api: w.api, lease: w.lease, well_no: w.well_no, operator: w.operator, county: w.county, type: w.type, lat: w.lat, lon: w.lon, src: w.src, ak: w.ak, field: w.field, td: w.td, completed: w.completed, plugged: w.plugged});
 function logVisit(sid, kind) {
   const w = wellById(sid); if (!w) return;
   const now = Date.now(), recent = S.history.find(h => h.sid === sid && now - h.at < 12 * HOUR);
@@ -230,7 +244,7 @@ function itemHTML(w, right) {
   const d = distTo(w);
   return `<button class="item" data-id="${esc(w.sid)}"><span class="sw" style="background:${colorOf(w)}"></span>
     <span class="main"><div class="t">${esc(title(w))}${tags}</div>
-    <div class="s">${esc(w.operator || '')} · ${esc(w.county || '')} Co.</div></span>
+    <div class="s">${esc(w.operator || '')} · ${esc(w.county || '')} Co.${w.state && w.state !== 'TX' ? ', ' + esc(w.state) : ''}</div></span>
     <span class="r">${right ?? (w.issued ? fmtD(w.issued) : w.api ? 'API ' + esc(w.api.replace(/^42-/, '')) : '')}${d != null ? '<br>' + fmtMi(d) : ''}</span></button>`;
 }
 function bindItems(root) { root.querySelectorAll('.item[data-id]').forEach(b => b.onclick = () => selectWell(b.dataset.id, true)); }
@@ -247,7 +261,7 @@ function renderHistory() {
     const w = byId.get(h.sid) || h.snap;
     html += `<div class="item" style="padding-right:4px"><button class="main item" data-id="${esc(h.sid)}" style="padding:0;border:0">
       <span class="sw" style="background:${colorOf(w)}"></span><span class="main"><div class="t">${esc(title(w))}</div>
-      <div class="s">${esc(w.operator || '')} · ${esc(w.county || '')} Co.</div></span>
+      <div class="s">${esc(w.operator || '')} · ${esc(w.county || '')} Co.${w.state && w.state !== 'TX' ? ', ' + esc(w.state) : ''}</div></span>
       <span class="r">${fmtT(h.at)}<br><span class="kind ${h.kind === 'here' ? 'on' : ''}">${h.kind === 'here' ? 'On location' : 'Navigated'}</span></span></button>
       <button class="del" data-del="${h.id}" aria-label="Remove">×</button></div>`;
   }
@@ -809,7 +823,7 @@ function navURL(lat, lon) {
 const satURL = (lat, lon) => `https://www.google.com/maps/@?api=1&map_action=map&center=${lat},${lon}&zoom=18&basemap=satellite`;
 
 function selectWell(id, fly) {
-  if (/^A\d{8}$/.test(id) && !byId.has(id) && AW.idx && !AW.loaded.has(id.slice(1, 4))) { awLoad(id.slice(1, 4)).then(() => setTimeout(() => selectWell(id, fly), 80)); }
+  if (/^A\d{10}$/.test(id) && !byId.has(id) && AW.idx && !AW.loaded.has(cKey(id.slice(1)))) { awLoad(cKey(id.slice(1))).then(() => setTimeout(() => selectWell(id, fly), 80)); }
   const w = wellById(id); if (!w) return;
   selectedId = id; showView('map');
   if (fly && hasGPS(w)) MapView.focus(w.lat, w.lon, 14, !cardTucked());
@@ -832,8 +846,8 @@ function selectWell(id, fly) {
       <div class="arrout" id="arrOut"><span class="muted">Figuring drive time…</span></div></div>` : ''}
     <div class="grid">
       <div><span>API</span><b class="copy" data-copy="${esc(w.api || '')}">${esc(w.api || '—')}</b></div>
-      <div><span>Well type</span><b>${esc(KIND_LABEL[k])}${w.type && KIND_LABEL[k] !== w.type ? ` <small class="muted">${esc(w.type)}</small>` : ''}${w.horiz ? ' · Horiz.' : ''}</b></div>
-      <div><span>County</span><b>${esc(w.county || '—')}</b></div>
+      <div><span>Well type</span><b>${esc(KIND_LABEL[k])}${w.type && KIND_LABEL[k] !== w.type ? ` <small class="muted">${esc(w.type)}</small>` : ''}${w.wtype && TYPE_TXT[w.wtype] && TYPE_TXT[w.wtype] !== KIND_LABEL[k] ? ` <small class="muted">${esc(TYPE_TXT[w.wtype])}</small>` : ''}${w.horiz ? ' · Horiz.' : ''}</b></div>
+      <div><span>County</span><b>${esc(w.county || '—')}${w.state && w.state !== 'TX' ? ', ' + esc(w.state) : ''}</b></div>
       ${w.src === 'all' ? '' : `<div><span>RRC district</span><b>${esc(w.district || '—')}</b></div>`}
       ${w.town ? `<div class="full"><span>Location</span><b>${esc(w.town)}</b></div>` : ''}
       ${w.survey ? `<div class="full"><span>Survey</span><b>${esc(w.survey)}</b></div>` : ''}
@@ -842,9 +856,9 @@ function selectWell(id, fly) {
       ${w.blat != null ? `<div class="full"><span>Bottom hole${lateral}</span><b class="copy" data-copy="${fmtLL(w.blat, w.blon)}">${fmtLL(w.blat, w.blon)}</b></div>` : ''}
       ${w.src === 'all' ? `
       <div class="full"><span>Field</span><b>${esc(w.field || '—')}</b></div>
-      <div><span>Status</span><b>${k === 'plug' ? 'Plugged' + (w.plugged ? ' ' + fmtYM(w.plugged) : '') : k === 'swd' ? 'Injection / disposal' : k === 'oth' ? 'Other / service' : 'Active'}</b></div>
-      <div><span>Completed</span><b>${w.completed ? fmtYM(w.completed) : '—'}</b></div>
-      <div><span>Well #</span><b>${esc(w.well_no || '—')}</b></div>
+      <div><span>Status</span><b>${(STATUS_TXT[w.status] || (k === 'plug' ? 'Plugged' : k === 'swd' ? 'Injection / disposal' : k === 'oth' ? 'Other / service' : 'Active')) + (w.plugged && (w.status === 'plugged' || k === 'plug') ? ' ' + fmtYM(w.plugged) : '')}</b></div>
+      <div><span>${w.completed ? 'Completed' : 'Spud'}</span><b>${w.completed ? fmtYM(w.completed) : w.spudYM ? fmtYM(w.spudYM) : '—'}</b></div>
+      ${w.state === 'ND' ? `<div><span>NDIC file #</span><b class="copy" data-copy="${esc(w.fileNo || '')}">${esc(w.fileNo || '—')}</b></div>` : `<div><span>Well #</span><b>${esc(w.well_no || '—')}</b></div>`}
       <div><span>Total depth</span><b>${w.td ? w.td.toLocaleString() + ' ft' : '—'}</b></div>` : `
       <div><span>Permit #</span><b>${esc(w.id ?? '—')}</b></div>
       <div><span>Permit issued</span><b>${fmtD(w.issued)}</b></div>
@@ -995,7 +1009,7 @@ function search(q) {
   let hits;
   if (/^\d{4,}$/.test(digits)) {
     const d = digits.startsWith('42') && digits.length >= 10 ? digits.slice(2) : digits;
-    hits = wells.filter(w => (w.api || '').replace(/-/g, '').slice(2).includes(d) || String(w.id) === digits || String(w.status_no).replace(/^0+/, '') === digits.replace(/^0+/, ''));
+    hits = wells.filter(w => (w.api || '').replace(/-/g, '').slice(2).includes(d) || (w.api || '').replace(/-/g, '').startsWith(digits) || String(w.id) === digits || String(w.status_no).replace(/^0+/, '') === digits.replace(/^0+/, ''));
   } else {
     const toks = q.toLowerCase().split(/\s+/);
     hits = (AW.idx ? permitWells : wells).filter(w => { /* older wells are listed grouped by lease, below */ const h = `${w.lease} ${w.well_no} ${w.operator} ${w.county} ${w.town} ${w.survey} ${kindOf(w) === 'swd' ? 'swd disposal' : ''} ${w.orphan ? 'orphan' : ''}`.toLowerCase(); return toks.every(t => h.includes(t)); });
@@ -1017,28 +1031,29 @@ function search(q) {
   const sh = $('#showHid'); if (sh) sh.onclick = ev => { ev.stopPropagation(); searchAll = true; search(lastQ); };
   bindItems(out); out.querySelectorAll('.item[data-id]').forEach(b => b.addEventListener('click', () => { out.classList.add('hidden'); $('#q').blur(); }));
   // Full API typed but that county isn't loaded yet: load it, then search again
-  const am = q.replace(/\s/g, '').match(/^(?:42-?)?(\d{3})-?(\d{5})$/);
-  if (am && !hits.length && AW.idx && !AW.loaded.has(am[1])) { const keep = q; awLoad(am[1]).then(() => { if (lastQ === keep) search(keep); }); }
+  const aq = apiQuery(q);
+  if (aq && !hits.length && AW.idx && AW.idx[aq.key] && !AW.loaded.has(aq.key)) { const keep = q; awLoad(aq.key).then(() => { if (lastQ === keep) search(keep); }); }
   // Every Texas lease (older wells), from the statewide index
   if (!/^\d/.test(q) && q.replace(/[^A-Za-z0-9]/g, '').length >= 2 && AW.idx) {
     const keep = q;
     awSearch(q).then(list => {
       if (lastQ !== keep) return;
       const shown = new Set();
+      const cn = k => { const b = AW.idx[k]; return b ? `${b[6]} Co.${b[7] && b[7] !== 'TX' ? ', ' + b[7] : ''}` : k; };
       let hidPlug = 0;
       let L = list.filter(e => !shown.has(`${e[0]}|${e[1]}`)).filter(e => { if (e[6] === 0 && S.filters.hide.plug && !searchAll && !/plug/i.test(keep)) { hidPlug++; return false; } return true; });
       const dist = e => myPos ? miles(myPos.lat, myPos.lon, e[3], e[4]) : 0;
       L.sort((a, b) => (dist(a) - dist(b)) || (b[6] - a[6]));
       const box = document.createElement('div'); box.className = 'awres';
-      if (L.length) box.innerHTML = `<div class="sechead">All Texas leases</div>` + L.slice(0, 30).map(e => `<button class="item lease" data-lease="${esc(e[0])}" data-cc="${e[1]}"><span class="sw" style="background:${e[6] ? '#fff' : COLORS.plug}"></span>
-        <span class="main"><div class="t">${esc(e[0])}</div><div class="s">${esc(e[5] || '')} · ${esc(CNAME[e[1]] || e[1])} Co.</div></span>
+      if (L.length) box.innerHTML = `<div class="sechead">All Texas leases</div>` + L.slice(0, 30).map(e => `<button class="item lease" data-lease="${esc(e[0])}" data-key="${e[1]}"><span class="sw" style="background:${e[6] ? '#fff' : COLORS.plug}"></span>
+        <span class="main"><div class="t">${esc(e[0])}</div><div class="s">${esc(e[5] || '')} · ${esc(cn(e[1]))}</div></span>
         <span class="r">${e[2]} well${e[2] === 1 ? '' : 's'}${e[6] !== e[2] ? `<br><small>${e[6]} active</small>` : ''}${myPos ? '<br>' + fmtMi(dist(e)) : ''}</span></button>`).join('')
         + (L.length > 30 ? `<div class="empty">${L.length - 30} more leases · keep typing</div>` : '');
       if (hidPlug && !L.length) box.innerHTML = `<div class="empty">${hidPlug} fully plugged lease${hidPlug === 1 ? '' : 's'} hidden · turn on Plugged to see</div>`;
       if (!box.innerHTML) return;
       const emp = out.querySelector('.empty'); if (emp && /No matching|No matches/.test(emp.textContent)) emp.remove();
       out.appendChild(box);
-      box.querySelectorAll('.item.lease').forEach(b => b.onclick = () => { out.classList.add('hidden'); $('#q').blur(); openLease(b.dataset.lease, b.dataset.cc); });
+      box.querySelectorAll('.item.lease').forEach(b => b.onclick = () => { out.classList.add('hidden'); $('#q').blur(); openLease(b.dataset.lease, b.dataset.key); });
     });
   }
 }
@@ -1332,7 +1347,7 @@ const MapView = hasKey ? GoogleMapView : CanvasMapView;
 
 // ------------------------------------------------------------ deep links
 function openFromHash() { const m = location.hash.match(/^#w=(.+)$/); if (!m) return; const id = decodeURIComponent(m[1]);
-  if (/^A\d{8}$/.test(id) && !byId.has(id)) { awLoad(id.slice(1, 4)).then(() => { if (byId.has(id) || wellById(id)) selectWell(id, true); }); return; }
+  if (/^A\d{10}$/.test(id) && !byId.has(id)) { awLoad(cKey(id.slice(1))).then(() => { if (byId.has(id) || wellById(id)) selectWell(id, true); }); return; }
   if (wellById(id)) selectWell(id, true); }
 
 // ------------------------------------------------------------ wiring
