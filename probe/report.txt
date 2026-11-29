@@ -1,0 +1,133 @@
+
+=== well_layers https://mft.rrc.texas.gov/link/d551fb20-442e-4b67-84fa-ac3f23ecabb4
+ 254 rows
+   
+   
+   
+    |  | Name | Last Modified | Size
+    |  | well001.zip | 11/29/26 9:29:28 AM | 611.59 KB
+    |  | well003.zip | 11/29/26 9:29:29 AM | 3.44 MB
+    |  | well005.zip | 11/29/26 9:29:29 AM | 99.56 KB
+    |  | well007.zip | 11/29/26 9:29:29 AM | 206.71 KB
+    |  | well009.zip | 11/29/26 9:29:30 AM | 4.19 MB
+    |  | well011.zip | 11/29/26 9:29:30 AM | 12.64 KB
+    |  | well013.zip | 11/29/26 9:29:30 AM | 1.13 MB
+    |  | well015.zip | 11/29/26 9:29:31 AM | 225.17 KB
+    |  | well017.zip | 11/29/26 9:29:31 AM | 13.03 KB
+    |  | well019.zip | 11/29/26 9:29:31 AM | 17.97 KB
+    |  | well021.zip | 11/29/26 9:29:32 AM | 293.09 KB
+   ... [' |  | well495.zip | 11/29/26 9:30:57 AM | 1.47 MB', ' |  | well497.zip | 11/29/26 9:30:57 AM | 1.37 MB', ' |  | well499.zip | 11/29/26 9:30:58 AM | 569.01 KB']
+ 250 file links; first: ['well001.zip', 'well003.zip', 'well005.zip', 'well007.zip', 'well009.zip', 'well011.zip', 'well013.zip', 'well015.zip']
+ downloading well329.zip
+ file well_layers__well329.zip 3234752 bytes
+   zip: well329b.cpg 5
+   zip: well329b.dbf 3102428
+   zip: well329b.prj 168
+   zip: well329b.sbn 226804
+   zip: well329b.sbx 27532
+   zip: well329b.shp 583004
+   zip: well329b.shp.xml 10480
+   zip: well329b.shx 166644
+   zip: well329l.cpg 5
+   zip: well329l.dbf 585646
+   zip: well329l.prj 168
+   zip: well329l.sbn 98956
+   zip: well329l.sbx 4524
+   zip: well329l.shp 858716
+   zip: well329l.shp.xml 8149
+   zip: well329l.shx 78156
+   zip: well329s.cpg 5
+   zip: well329s.dbf 2204950
+   zip: well329s.prj 168
+   zip: well329s.sbn 224260
+   zip: well329s.sbx 26668
+   zip: well329s.shp 577012
+   zip: well329s.shp.xml 8835
+   zip: well329s.shx 164932
+  DBF well329b.dbf records=20818 fields=[('BOTTOM_ID', 'N', 10), ('SURFACE_ID', 'N', 10), ('SYMNUM', 'N', 5), ('APINUM', 'C', 12), ('RELIAB', 'C', 2), ('API10', 'C', 10), ('API', 'C', 8), ('LONG27', 'N', 19), ('LAT27', 'N', 19), ('LONG83', 'N', 19), ('LAT83', 'N', 19), ('OUT_FIPS', 'C', 1), ('CWELLNUM', 'C', 6), ('RADIOACT', 'C', 1), ('WELLID', 'C', 5), ('STCODE', 'C', 2)]
+    {"BOTTOM_ID": "1367963", "SURFACE_ID": "1367963", "SYMNUM": "4", "APINUM": "4232943003H1", "RELIAB": "40", "API10": "32943003H1", "API": "32943003", "LONG27": "-102.00725186", "LAT27": "31.75979791", "LONG83": "-102.00767228", "LAT83": "31.75993409", "OUT_FIPS": "N", "CWELLNUM": "0328SH", "RADIOACT": "N", "WELLID": "43003", "STCODE": "H1"}
+    {"BOTTOM_ID": "1367965", "SURFACE_ID": "1367965", "SYMNUM": "4", "APINUM": "4232943004H1", "RELIAB": "40", "API10": "32943004H1", "API": "32943004", "LONG27": "-102.01217423", "LAT27": "31.75839489", "LONG83": "-102.01259478", "LAT83": "31.75853109", "OUT_FIPS": "N", "CWELLNUM": "0316AH", "RADIOACT": "N", "WELLID": "43004", "STCODE": "H1"}
+    {"BOTTOM_ID": "1369797", "SURFACE_ID": "1369797", "SYMNUM": "4", "APINUM": "4232943055H1", "RELIAB": "40", "API10": "32943055H1", "API": "32943055", "LONG27": "-102.00748854", "LAT27": "31.75977953", "LONG83": "-102.00790897", "LAT83": "31.75991571", "OUT_FIPS": "N", "CWELLNUM": "0318AH", "RADIOACT": "N", "WELLID": "43055", "STCODE": "H1"}
+    {"BOTTOM_ID": "1369873", "SURFACE_ID": "1369873", "SYMNUM": "4", "APINUM": "4232943068H1", "RELIAB": "40", "API10": "32943068H1", "API": "32943068", "LONG27": "-102.01228124", "LAT27": "31.75843190", "LONG83": "-102.01270178", "LAT83": "31.75856810", "OUT_FIPS": "N", "CWELLNUM": "0346SH", "RADIOACT": "N", "WELLID": "43068", "STCODE": "H1"}
+    {"BOTTOM_ID": "1396698", "SURFACE_ID": "1396698", "SYMNUM": "2", "APINUM": "4232944419", "RELIAB": "55", "API10": "32944419", "API": "32944419", "LONG27": "-102.17456867", "LAT27": "31.84231267", "LONG83": "-102.17498507", "LAT83": "31.84244026", "OUT_FIPS": "N", "CWELLNUM": "1", "RADIOACT": "N", "WELLID": "44419", "STCODE": ""}
+    {"BOTTOM_ID": "1373045", "SURFACE_ID": "1373045", "SYMNUM": "4", "APINUM": "4232943187H1", "RELIAB": "40", "API10": "32943187H1", "API": "32943187", "LONG27": "-102.02625971", "LAT27": "31.72515435", "LONG83": "-102.02668058", "LAT83": "31.72529147", "OUT_FIPS": "N", "CWELLNUM": "1613AH", "RADIOACT": "N", "WELLID": "43187", "STCODE": "H1"}
+  DBF well329l.dbf records=9757 fields=[('BOTTOM_ID', 'N', 10), ('SURFACE_ID', 'N', 10), ('API10', 'C', 10), ('API', 'C', 8), ('STCODE', 'C', 2), ('SHAPE_LEN', 'F', 19)]
+    {"BOTTOM_ID": "1333251", "SURFACE_ID": "1333251", "API10": "32941671H1", "API": "32941671", "STCODE": "H1", "SHAPE_LEN": "9.98936573816e+03"}
+    {"BOTTOM_ID": "1374988", "SURFACE_ID": "1374988", "API10": "32943265H1", "API": "32943265", "STCODE": "H1", "SHAPE_LEN": "9.44620622002e+03"}
+    {"BOTTOM_ID": "1374990", "SURFACE_ID": "1374990", "API10": "32943266H1", "API": "32943266", "STCODE": "H1", "SHAPE_LEN": "9.44676263822e+03"}
+    {"BOTTOM_ID": "1378860", "SURFACE_ID": "1378860", "API10": "32943476H1", "API": "32943476", "STCODE": "H1", "SHAPE_LEN": "8.13983201260e+03"}
+    {"BOTTOM_ID": "1401753", "SURFACE_ID": "1401753", "API10": "32944704H1", "API": "32944704", "STCODE": "H1", "SHAPE_LEN": "1.02334931015e+04"}
+    {"BOTTOM_ID": "1399497", "SURFACE_ID": "1399497", "API10": "32944560H1", "API": "32944560", "STCODE": "H1", "SHAPE_LEN": "9.96251303516e+03"}
+  DBF well329s.dbf records=20604 fields=[('SURFACE_ID', 'N', 10), ('SYMNUM', 'N', 5), ('API', 'C', 8), ('RELIAB', 'C', 2), ('LONG27', 'N', 19), ('LAT27', 'N', 19), ('LONG83', 'N', 19), ('LAT83', 'N', 19), ('WELLID', 'C', 5)]
+    {"SURFACE_ID": "1347511", "SYMNUM": "86", "API": "32942206", "RELIAB": "55", "LONG27": "-102.17485848", "LAT27": "31.70641887", "LONG83": "-102.17527436", "LAT83": "31.70655079", "WELLID": "42206"}
+    {"SURFACE_ID": "1347514", "SYMNUM": "86", "API": "32942207", "RELIAB": "55", "LONG27": "-102.17209807", "LAT27": "31.70709194", "LONG83": "-102.17251387", "LAT83": "31.70722384", "WELLID": "42207"}
+    {"SURFACE_ID": "1132112", "SYMNUM": "7", "API": "32935435", "RELIAB": "40", "LONG27": "-102.08800790", "LAT27": "32.06461586", "LONG83": "-102.08844337", "LAT83": "32.06476193", "WELLID": "35435"}
+    {"SURFACE_ID": "1201194", "SYMNUM": "7", "API": "32936407", "RELIAB": "50", "LONG27": "-102.22191744", "LAT27": "31.99786470", "LONG83": "-102.22235639", "LAT83": "31.99801211", "WELLID": "36407"}
+    {"SURFACE_ID": "1347549", "SYMNUM": "86", "API": "32942219", "RELIAB": "55", "LONG27": "-102.17053987", "LAT27": "31.70747166", "LONG83": "-102.17095564", "LAT83": "31.70760355", "WELLID": "42219"}
+    {"SURFACE_ID": "1347564", "SYMNUM": "86", "API": "32942224", "RELIAB": "55", "LONG27": "-102.17044705", "LAT27": "31.70749441", "LONG83": "-102.17086281", "LAT83": "31.70762631", "WELLID": "42224"}
+
+=== api_dbf https://mft.rrc.texas.gov/link/1eb94d66-461d-4114-93f7-b4bc04a70674
+ 254 rows
+   
+   
+   
+    |  | Name | Last Modified | Size
+    |  | api001.dbf | 11/29/26 9:23:19 AM | 1.12 MB
+    |  | api003.dbf | 11/29/26 9:23:19 AM | 9.67 MB
+    |  | api005.dbf | 11/29/26 9:23:20 AM | 129.97 KB
+    |  | api007.dbf | 11/29/26 9:23:20 AM | 423.64 KB
+    |  | api009.dbf | 11/29/26 9:23:21 AM | 5.39 MB
+    |  | api011.dbf | 11/29/26 9:23:21 AM | 4.81 KB
+    |  | api013.dbf | 11/29/26 9:23:21 AM | 2.24 MB
+    |  | api015.dbf | 11/29/26 9:23:22 AM | 588.88 KB
+    |  | api017.dbf | 11/29/26 9:23:22 AM | 6.22 KB
+    |  | api019.dbf | 11/29/26 9:23:23 AM | 7.63 KB
+    |  | api021.dbf | 11/29/26 9:23:23 AM | 471.69 KB
+   ... [' |  | api495.dbf | 11/29/26 9:24:50 AM | 3.61 MB', ' |  | api497.dbf | 11/29/26 9:24:50 AM | 3.32 MB', ' |  | api499.dbf | 11/29/26 9:24:50 AM | 1.45 MB']
+ 250 file links; first: ['api001.dbf', 'api003.dbf', 'api005.dbf', 'api007.dbf', 'api009.dbf', 'api011.dbf', 'api013.dbf', 'api015.dbf']
+ downloading api329.dbf
+ file api_dbf__api329.dbf 6061810 bytes
+   head: b'\x03~\x0b\x1a\xa7b\x00\x00a\x02\xf0\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00ABSTRACT\x00\x00\x00C\x00\x00\x00\x00\x06\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00APINUM\x00\x00\x00\x00\x00C\x00\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00BLOCK\x00\x00\x00\x00\x00\x00C\x00\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00COMPLETION\x00C\x00\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00FIELD_NAME\x00C\x00\x00\x00\x00 \x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00LEASE_NAME\x00C\x00\x00\x00\x00 \x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00GAS_RRCID\x00\x00C\x00\x00\x00\x00\x06\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00OIL_GAS_CO\x00C\x00\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00ON_OFF_SCH\x00C\x00\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00OPERATOR\x00\x00\x00C\x00\x00\x00\x00 \x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00PERMIT_NUM\x00C\x00\x00\x00\x00\x06\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00PLUG_DATE\x00\x00C\x00\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00REFER_TO_A\x00C\x00\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00SECTION\x00\x00\x00\x00C\x00\x00\x00\x00\x08\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00SURVEY\x00\x00\x00\x00\x00C\x00\x00\x00\x007\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00TOTAL_DEPT\x00C\x00\x00\x00\x00\x05\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00WELLID\x00\x00\x00\x00\x00C\x00\x00\x00\x00\x06\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00QUADNUM\x00\x00\x00\x00C\x00\x00\x00\x00\x07\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\r       3290028637        19560814SPRABERRY (TREND AREA)          SPRABERRY DRIVER UNIT           15400 OYPIONEER NATURAL RES. USA, INC.  000000198910270000000046      T&P RR                                                 7960  301  3101324       3290028838        0       SPRABERRY (TREND AREA)          MIDKIFF UNIT                    15254 OYPIONEER NATURAL RES. USA, INC.  000000197412100000000028      T & P RR SURVEY T-S-S                                  8315 7103W 3101323 364   3290029541,T3S    19970102DORA ROBERTS (CONSOLIDATED)     TXL L                           293157GNCONTINENTAL RESOURCES, INC.     4286460       0000000023      T&P RR CO.                                             13036   2  3102442 364   3290029541,T3S    19940903VIREY (PENNSYLVANIAN)           TXL L                           34277 OYOXY USA INC.                    4286460       0000000023      T&P '
+
+=== api_ascii https://mft.rrc.texas.gov/link/701db9a3-32b5-488d-812b-cd6ff7d0fe85
+ 254 rows
+   
+   
+   
+    |  | Name | Last Modified | Size
+    |  | 2020-09-02 | 12/14/20 2:40:16 PM | 
+    |  | 2020-09-05 | 12/14/20 2:43:40 PM | 
+    |  | 2020-09-09 | 12/14/20 2:47:12 PM | 
+    |  | 2020-09-12 | 12/14/20 2:59:21 PM | 
+    |  | 2020-09-16 | 12/14/20 3:04:33 PM | 
+    |  | 2020-09-19 | 12/14/20 3:09:19 PM | 
+    |  | 2020-09-23 | 12/14/20 3:13:02 PM | 
+    |  | 2020-09-26 | 12/14/20 3:16:35 PM | 
+    |  | 2020-09-30 | 12/14/20 3:20:08 PM | 
+    |  | 2020-10-03 | 12/14/20 3:23:41 PM | 
+    |  | 2020-10-07 | 12/14/20 3:27:32 PM | 
+   ... [' |  | 2024-04-13 | 4/15/24 5:06:04 AM | ', ' |  | 2024-04-17 | 4/19/24 5:08:17 AM | ', ' |  | 2024-04-20 | 4/22/24 5:04:20 AM | ']
+ 0 file links; first: []
+
+=== wellbore_query https://mft.rrc.texas.gov/link/650649b7-e019-4d77-a8e0-d118d6455381
+ 80 rows
+   
+   
+   
+    |  | Name | Last Modified | Size
+    |  | OG_WELLBORE_EWA_Report.csv | 12/2/20 6:46:12 AM | 456.91 MB
+    |  | OG_WELLBORE_EWA_Report_2020-09-02.csv | 11/18/20 3:39:04 PM | 456.22 MB
+    |  | OG_WELLBORE_EWA_Report_2020-10-02.csv | 11/18/20 3:39:11 PM | 456.56 MB
+    |  | OG_WELLBORE_EWA_Report_2020-11-03.csv | 11/18/20 3:39:18 PM | 456.73 MB
+    |  | OG_WELLBORE_EWA_Report_2020-12-02.csv | 12/3/20 6:46:04 AM | 456.91 MB
+    |  | OG_WELLBORE_EWA_Report_2021-01-05.csv | 1/5/21 6:47:47 AM | 457.01 MB
+    |  | OG_WELLBORE_EWA_Report_2021-02-02.csv | 2/3/21 6:48:25 AM | 457.24 MB
+    |  | OG_WELLBORE_EWA_Report_2021-03-02.csv | 3/2/21 6:49:49 AM | 457.32 MB
+    |  | OG_WELLBORE_EWA_Report_2021-04-02.csv | 4/5/21 7:52:20 AM | 457.53 MB
+    |  | OG_WELLBORE_EWA_Report_2021-05-04.csv | 5/4/21 7:52:33 AM | 457.75 MB
+    |  | OG_WELLBORE_EWA_Report_2021-06-02.csv | 6/2/21 7:53:36 AM | 457.93 MB
+   ... [' |  | OG_WELLBORE_EWA_Report_2026-09-02.csv | 9/2/26 10:14:50 AM | 474.01 MB', ' |  | OG_WELLBORE_EWA_Report_2026-10-02.csv | 10/2/26 10:15:58 AM | 474.11 MB', ' |  | OG_WELLBORE_EWA_Report_2026-11-03.csv | 11/3/26 9:19:18 AM | 474.29 MB']
+ 76 file links; first: ['OG_WELLBORE_EWA_Report.csv', 'OG_WELLBORE_EWA_Report_2020-09-02.csv', 'OG_WELLBORE_EWA_Report_2020-10-02.csv', 'OG_WELLBORE_EWA_Report_2020-11-03.csv', 'OG_WELLBORE_EWA_Report_2020-12-02.csv', 'OG_WELLBORE_EWA_Report_2021-01-05.csv', 'OG_WELLBORE_EWA_Report_2021-02-02.csv', 'OG_WELLBORE_EWA_Report_2021-03-02.csv']
+ downloading OG_WELLBORE_EWA_Report.csv
+ file wellbore_query__OG_WELLBORE_EWA_Report.csv 479101960 bytes
+   head: b'"06","001","00100001","ANDERSON","O","7-11 RANCH -B-","16481001","CAYUGA","04411","   1\t","","SUPREME ENERGY COMPANY  INC.","830589","Land Well","","4023","199801","Y","SHUT IN","199801","","7-11 RANCH -B-","SUPREME ENERGY COMPANY  INC.","","7-11 RANCH -B-","830589","Y","4644117776","19840112","19631205","19631027","","EWA Wellbore Ld","01-DEC-20 03.11.10.000000 AM","EWA Wellbore Ld","01-DEC-20 03.11.10.000000 AM","1","2","2021","A","22","11","A","","","","","","","","","","","","","","","","0"\n"06","001","00100043","ANDERSON","G","WILLIAMS  A. C.","16481426","CAYUGA (TRINITY)","015896","\t 1  ","","BASA RESOURCES  INC.","053974","Land Well","","7506","","","PRODUCING","0","","WILLIAMS  A. C.","BASA RESOURCES  INC.","","WILLIAMS  A. C.","053974","Y","4644117777","19840112","","19630101","","EWA Wellbore Ld","01-DEC-20 03.11.10.000000 AM","EWA Wellbore Ld","01-DEC-20 03.11.10.000000 AM","1","3","2021","A","0","0","","","","","","","","","","","","","","","","","0"\n"06","001","00100045","ANDERSON","O","WRIGHT  C. D.","16481001","CAYUGA","00155","   2  ","","ENR OPERATING  LLC","253075","Land Well","","4089","201910","Y","NO PRODUCTION","201910","","WRIGHT  C. D.","ENR OPERATING  LLC","","WRIGHT  C. D.","253075","Y","4644117778","19950515","19941011","19351114","","EWA Wellbore Ld","01-DEC-20 03.11.10.000000 AM","EWA Wellbore Ld","01-DEC-20 03.11.10.000000 AM","2","5","2021","A","1","2","A","","","","","","","","","","","","","","","C","0"\n"06","001","00100046","ANDERSON","O","WA'
