@@ -5,7 +5,7 @@ on:
     # GitHub runs on UTC. Hourly tries from ~12:15 AM to ~6:15 AM Central; the RRC firewall
     # blocks many cloud servers, so different runners get several chances. Once today's
     # file is in, later tries stop right away.
-    - cron: "17 6-12 * * *"
+    - cron: "23 6-12 * * *"
   push:
     paths: ["incoming/**"]          # backup: upload the RRC file to incoming/ from your phone
   workflow_dispatch: {}
