@@ -1,6 +1,6 @@
 name: all Texas wells (monthly)
 on:
-  schedule: [{ cron: "37 8 6 * *" }]     # 6th of each month
+  schedule: [{ cron: "41 6-11 * * *" }]   # nightly tries (~1-6 AM Central); skips once this month's data is in
   workflow_dispatch: {}
 permissions: { contents: write }
 concurrency: { group: data-commit, cancel-in-progress: false }
@@ -10,39 +10,50 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Already built this month?
+        id: plan
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(cat docs/data/allwells_month.txt 2>/dev/null)" = "$(date -u +%Y-%m)" ]; then echo "skip=1" >> $GITHUB_OUTPUT; else echo "skip=0" >> $GITHUB_OUTPUT; fi
+      - if: steps.plan.outputs.skip == '0'
+        uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - if: steps.plan.outputs.skip == '0'
+        run: pip install playwright && python -m playwright install --with-deps chromium
       - name: Restore partial downloads
+        if: steps.plan.outputs.skip == '0'
         uses: actions/cache/restore@v4
         with:
           path: allwells_raw
           key: allwells-${{ github.run_id }}
           restore-keys: allwells-
       - name: Download every county from the RRC
+        if: steps.plan.outputs.skip == '0'
         run: |
           mkdir -p allwells_raw
           # keep only this month's files (the cache may hold last month's)
           find allwells_raw -type f -mtime +20 -delete || true
-          for i in 1 2 3 4 5 6; do python ingest/rrc_allwells_download.py --out allwells_raw && break; echo "RRC refused, retry $i in 5 min"; sleep 300; done
+          for i in 1 2 3; do python ingest/rrc_allwells_download.py --out allwells_raw && break; echo "RRC refused, retry $i in 5 min"; sleep 300; done
           echo "files: $(ls allwells_raw | wc -l)"
       - name: Save partial downloads
-        if: always()
+        if: always() && steps.plan.outputs.skip == '0'
         uses: actions/cache/save@v4
         with:
           path: allwells_raw
           key: allwells-${{ github.run_id }}
       - name: Build county files + search index
+        if: steps.plan.outputs.skip == '0'
         run: |
           n=$(ls allwells_raw | grep -c '^well') ; a=$(ls allwells_raw | grep -c '^api')
           echo "well files $n, api files $a"
           if [ "$n" -lt 240 ] || [ "$a" -lt 240 ]; then echo "::error::Only $n/$a county files - RRC blocked us. Re-run later."; exit 1; fi
           rm -rf docs/data/c docs/data/s docs/data/ov.json
           python ingest/build_allwells.py --raw allwells_raw --out docs/data
+          date -u +%Y-%m > docs/data/allwells_month.txt
           du -sh docs/data/c docs/data/s
       - name: Commit
+        if: steps.plan.outputs.skip == '0'
         run: |
           git config user.name padrunner-bot; git config user.email bot@padrunner.invalid
-          git add -A docs/data/c docs/data/s docs/data/ov.json
+          git add -A docs/data/c docs/data/s docs/data/ov.json docs/data/allwells_month.txt
           git commit -m "All Texas wells: monthly rebuild" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done
