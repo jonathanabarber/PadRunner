@@ -1,6 +1,6 @@
 // Offline support: app shell cached; well data network-first with cached fallback.
-const V = 'nwf-v14';
-const SHELL = ['./', 'index.html', 'style.css?v=14', 'app.js?v=14', 'config.js', 'icon.svg', 'manifest.webmanifest'];
+const V = 'nwf-v15';
+const SHELL = ['./', 'index.html', 'style.css?v=15', 'app.js?v=15', 'config.js', 'icon.svg', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k))))); self.clients.claim(); });
 self.addEventListener('fetch', e => {

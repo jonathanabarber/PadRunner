@@ -705,7 +705,7 @@ const satURL = (lat, lon) => `https://www.google.com/maps/@?api=1&map_action=map
 function selectWell(id, fly) {
   const w = wellById(id); if (!w) return;
   selectedId = id; showView('map');
-  if (fly && hasGPS(w)) MapView.focus(w.lat, w.lon, 14, true);
+  if (fly && hasGPS(w)) MapView.focus(w.lat, w.lon, 14, !cardTucked());
   MapView.refresh();
   const saved = !!S.saved[id], note = S.notes[id], d = distTo(w), k = kindOf(w), vis = visitsOf(id);
   let lateral = '';
@@ -751,7 +751,7 @@ function selectWell(id, fly) {
     onSave: (_, n) => { if (n.trim()) S.notes[id] = n.trim(); else delete S.notes[id]; save(); selectWell(id); },
     onDelete: () => { delete S.notes[id]; save(); selectWell(id); }});
   bindCopy();
-  openSheet('#sheet');
+  openSheet('#sheet', true);
   history.replaceState(null, '', '#w=' + encodeURIComponent(id));
 }
 // Pads hold several wells a few feet apart: tapping the stack lists them.
@@ -788,7 +788,7 @@ function selectPin(pid, fly) {
     onSave: (n, t) => { p.name = n; p.note = t; save(); renderPins(); MapView.setPins(S.pins); selectPin(pid); },
     onDelete: () => { S.pins = S.pins.filter(x => x !== p); save(); renderPins(); MapView.setPins(S.pins); closeSheets(); }});
   $('#pShare').onclick = () => share(p.name || 'Pin', `${p.note ? p.note + '\n' : ''}${fmtLL(p.lat, p.lon)}\nhttps://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`);
-  bindCopy(); openSheet('#sheet');
+  bindCopy(); openSheet('#sheet', true);
 }
 function newPin(lat, lon) {
   openDialog({title: 'New pin', name: '', note: '', onSave: (n, t) => {
@@ -803,7 +803,12 @@ async function share(t, text) {
 function bindCopy() { $$('#sheetBody [data-copy]').forEach(b => b.onclick = () => b.dataset.copy && copy(b.dataset.copy)); }
 
 // ------------------------------------------------------------ sheets, dialogs, views
-function openSheet(sel) { closeSheets(sel); $(sel).classList.remove('peek'); $(sel).scrollTop = 0; $(sel).classList.add('open'); $(sel).setAttribute('aria-hidden', 'false'); }
+// keepPeek: if the card is already tucked down, leave it tucked (user is clicking through wells). Open stays open.
+function openSheet(sel, keepPeek) {
+  const el = $(sel), wasPeek = el.classList.contains('open') && el.classList.contains('peek');
+  closeSheets(sel); el.classList.toggle('peek', !!(keepPeek && wasPeek)); el.scrollTop = 0; el.classList.add('open'); el.setAttribute('aria-hidden', 'false');
+}
+const cardTucked = () => { const el = $('#sheet'); return el.classList.contains('open') && el.classList.contains('peek'); };
 // Card can be tucked down to a small tab (tap the handle or swipe down on it), and pulled back up the same way.
 // Tapping empty map keeps the selected well: the card just tucks down. Only picking another well (or swiping the tab away) clears it.
 function mapTapEmpty() { const sh = $('#sheet'); if (selectedId && sh.classList.contains('open')) sheetPeek(sh, true); else closeSheets(); }

@@ -125,6 +125,16 @@ def run():
                 page.screenshot(path=f"{SHOTS}/peek.png")
                 page.click("#sheet .wtitle"); page.wait_for_timeout(300)
                 check(not page.evaluate("document.querySelector('#sheet').classList.contains('peek')"), "[nokey] tapping the tucked card brings it back")
+                ids = page.evaluate("window.__nwf.wells.filter(w=>w.lat).slice(0,2).map(w=>w.sid)")
+                peek = "document.querySelector('#sheet').classList.contains('peek')"
+                page.evaluate(f"window.__nwf.selectWell('{ids[0]}')"); page.click("#sheet .grab"); page.wait_for_timeout(250)
+                page.evaluate(f"window.__nwf.selectWell('{ids[1]}')"); page.wait_for_timeout(250)
+                check(page.evaluate(peek) and page.evaluate("window.__nwf.selectedId") == ids[1], "[nokey] tucked card stays tucked when picking another well")
+                page.screenshot(path=f"{SHOTS}/peek2.png")
+                page.click("#sheet .grab"); page.wait_for_timeout(250)
+                page.evaluate(f"window.__nwf.selectWell('{ids[0]}')"); page.wait_for_timeout(250)
+                check(not page.evaluate(peek), "[nokey] open card stays open when picking another well")
+                page.screenshot(path=f"{SHOTS}/open2.png")
                 page.evaluate("window.__nwf.closeSheets()"); page.wait_for_timeout(300)
                 # well types
                 kinds = page.evaluate("[...new Set(window.__nwf.wells.map(w=>window.__nwf.kindOf(w)))]")
