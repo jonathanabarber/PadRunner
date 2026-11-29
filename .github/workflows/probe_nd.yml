@@ -1,0 +1,23 @@
+name: probe North Dakota data
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p probe_nd
+          for f in OGD_Wells OGD_PermitStatusBeforeSpud OGD_Rigs; do
+            curl -sSL --retry 3 -A "Mozilla/5.0" -o probe_nd/$f.zip "https://gis.dmr.nd.gov/downloads/oilgas/shapefiles/$f.zip" || true
+            curl -sSL -o /dev/null -w "$f %{http_code} %{size_download}\n" "https://gis.dmr.nd.gov/downloads/oilgas/shapefiles/$f.zip" || true
+          done
+          curl -sSL -A "Mozilla/5.0" https://gis.dmr.nd.gov/gisdownload.asp | grep -io 'href="[^"]*\.zip"' | head -40 > probe_nd/links.txt || true
+          cat probe_nd/links.txt
+          ls -la probe_nd
+      - run: python ingest/probe_nd.py || true
+      - run: |
+          git config user.name padrunner-bot; git config user.email bot@padrunner.invalid
+          git checkout -B probe-nd
+          git add -f probe_nd/report.txt probe_nd/links.txt
+          git commit -m "ND probe" && git push -f origin probe-nd
