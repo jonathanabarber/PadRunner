@@ -1,0 +1,23 @@
+name: probe Oklahoma data
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p probe_ok; B=https://www.oklahoma.gov/content/dam/ok/en/occ/documents/og
+          for f in ogdatafiles/rbdms-wells.csv ogdatafiles/ITD-wells-formations-base.xlsx ogdatafiles/ITD-wells-formations-daily.xlsx ogdatafiles/completions-wells-formations-daily.xlsx; do
+            curl -sSL --retry 3 -A "Mozilla/5.0" -o probe_ok/$(basename $f) -w "$f %{http_code} %{size_download}\n" "$B/$f" || true
+          done
+          curl -sSI -A "Mozilla/5.0" "$B/ogdatafiles/rbdms-wells.csv" | grep -i "last-modified\|content-length" || true
+          ls -la probe_ok
+      - run: pip install openpyxl && python ingest/probe_ok.py || true
+      - run: |
+          gzip -k probe_ok/rbdms-wells.csv || true
+          git config user.name padrunner-bot; git config user.email bot@padrunner.invalid
+          git checkout -B probe-ok
+          git add -f probe_ok/report.txt
+          [ -f probe_ok/rbdms-wells.csv.gz ] && [ $(stat -c%s probe_ok/rbdms-wells.csv.gz) -lt 90000000 ] && git add -f probe_ok/rbdms-wells.csv.gz
+          git commit -m "OK probe" && git push -f origin probe-ok
