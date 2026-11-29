@@ -1,0 +1,60 @@
+rules_version = '2';
+// PadRunner Teams security rules. Paste into Firebase console -> Firestore Database -> Rules -> Publish.
+// Who can do what:
+//   anyone signed in   : read/write their own users/{uid} doc; look up ONE invite by its code (to join)
+//   company members    : read their company, its members and its jobs
+//   admin              : rename company, change roles, remove members, make invites, manage jobs
+//   dispatcher         : make invites (driver only), create/edit/cancel jobs
+//   driver             : update their own member doc (shift, location) and the STATUS of jobs assigned to them
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function mem(cid) { return /databases/$(database)/documents/companies/$(cid)/members/$(request.auth.uid); }
+    function isMember(cid) { return signedIn() && exists(mem(cid)); }
+    function roleIn(cid) { return get(mem(cid)).data.role; }
+    function isAdmin(cid) { return isMember(cid) && roleIn(cid) == 'admin'; }
+    function isBoss(cid) { return isMember(cid) && roleIn(cid) in ['admin', 'dispatcher']; }
+
+    match /users/{uid} {
+      allow read, write: if signedIn() && request.auth.uid == uid;
+    }
+
+    match /invites/{code} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if isBoss(request.resource.data.companyId)
+                    && request.resource.data.role in ['driver', 'dispatcher', 'admin']
+                    && (roleIn(request.resource.data.companyId) == 'admin' || request.resource.data.role == 'driver');
+      allow delete: if isBoss(resource.data.companyId);
+    }
+
+    match /companies/{cid} {
+      allow read: if isMember(cid);
+      allow create: if signedIn() && request.resource.data.ownerUid == request.auth.uid;
+      allow update: if isAdmin(cid) && request.resource.data.ownerUid == resource.data.ownerUid;
+
+      match /members/{uid} {
+        allow read: if isMember(cid);
+        // owner creating their admin seat, or anyone joining with a valid invite for this company and its role
+        allow create: if signedIn() && request.auth.uid == uid && (
+            (get(/databases/$(database)/documents/companies/$(cid)).data.ownerUid == request.auth.uid
+               && request.resource.data.role == 'admin')
+            || (exists(/databases/$(database)/documents/invites/$(request.resource.data.invite))
+               && get(/databases/$(database)/documents/invites/$(request.resource.data.invite)).data.companyId == cid
+               && get(/databases/$(database)/documents/invites/$(request.resource.data.invite)).data.role == request.resource.data.role));
+        allow update: if (signedIn() && request.auth.uid == uid && request.resource.data.role == resource.data.role)
+                      || isAdmin(cid);
+        allow delete: if (signedIn() && request.auth.uid == uid) || isAdmin(cid);
+      }
+
+      match /jobs/{jid} {
+        allow read: if isMember(cid);
+        allow create, delete: if isBoss(cid);
+        allow update: if isBoss(cid)
+                      || (isMember(cid) && resource.data.assignee == request.auth.uid
+                          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'updatedAt', 'times'])
+                          && request.resource.data.status in ['enroute', 'onsite', 'done']);
+      }
+    }
+  }
+}

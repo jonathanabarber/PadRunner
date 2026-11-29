@@ -95,7 +95,8 @@ async function loadData(manual) {
     toast('Could not load well data' + (navigator.onLine ? '' : ' (offline)'));
   }
 }
-const wellById = id => byId.get(id) || wells.find(w => w.sid === id) || S.saved[id]?.snap || S.history.find(h => h.sid === id)?.snap;
+const wellById = id => byId.get(id) || wells.find(w => w.sid === id) || S.saved[id]?.snap || S.history.find(h => h.sid === id)?.snap
+  || (window.Team && Team.state.jobs.find(j => j.well && j.well.sid === id)?.well);
 
 function passesFilters(w) {
   const f = S.filters;
@@ -226,6 +227,7 @@ async function findApi(q) {
 // ------------------------------------------------------------ visit history
 const snapOf = w => ({state: w.state, status: w.status, wtype: w.wtype, spudYM: w.spudYM, sid: w.sid, id: w.id, api: w.api, lease: w.lease, well_no: w.well_no, operator: w.operator, county: w.county, type: w.type, lat: w.lat, lon: w.lon, src: w.src, ak: w.ak, field: w.field, td: w.td, completed: w.completed, plugged: w.plugged});
 function logVisit(sid, kind) {
+  if (kind !== 'nav' && window.onArriveWell) onArriveWell(sid);   // Teams: job -> on location
   const w = wellById(sid); if (!w) return;
   const now = Date.now(), recent = S.history.find(h => h.sid === sid && now - h.at < 12 * HOUR);
   if (recent) {
@@ -292,6 +294,7 @@ function renderSavedTab() {
   $('#savedList').classList.toggle('hidden', savedTab !== 'wells');
   $('#pinList').classList.toggle('hidden', savedTab !== 'pins');
   $('#pinHint').classList.toggle('hidden', savedTab !== 'pins');
+  const jl = $('#jobList'); if (jl) jl.classList.toggle('hidden', savedTab !== 'jobs');
 }
 // "updated" bubble: shows how fresh the data is for the ONE state you're looking at (its own agency's file).
 // Hidden when the view spans several states.
@@ -576,6 +579,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && we
 // Navigate tapped: log per the saved choice, or ask once.
 function onNavigate(id, url, e) {
   logVisit(id, 'nav');
+  if (window.onNavigateWell) onNavigateWell(id);   // Teams: job -> en route
   if (S.driveAuto === 'always' || S.driveAuto === 'round') { logTrip(id, S.driveAuto === 'round'); return; }
   if (S.driveAuto === 'off' || Date.now() < (S.driveAskAfter || 0)) return;
   e.preventDefault();
@@ -892,6 +896,7 @@ function selectWell(id, fly) {
     onSave: (_, n) => { if (n.trim()) S.notes[id] = n.trim(); else delete S.notes[id]; save(); selectWell(id); },
     onDelete: () => { delete S.notes[id]; save(); selectWell(id); }});
   bindCopy();
+  if (window.onWellCard) onWellCard(w, id);   // Teams: job banner / Send to crew
   openSheet('#sheet', true);
   history.replaceState(null, '', '#w=' + encodeURIComponent(id));
 }
@@ -1459,5 +1464,6 @@ if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+window.PR = {$, $$, esc, S, save, openForm, toast, selectWell, wellById, title, hasGPS, showView, MapView, share};   // helpers for team-ui.js
 window.__nwf = {S, AW, viewStates, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();

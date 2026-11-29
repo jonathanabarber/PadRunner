@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PadRunner Dispatch</title>
+<meta name="theme-color" content="#1b3149">
+<link rel="icon" href="icon.svg">
+<style>
+:root{--bg:#1b3149;--panel:#223a55;--panel2:#2a4664;--line:#355778;--text:#eef4fa;--muted:#9fb6cc;--accent:#4fc3f7;--gold:#fbc02d}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);background:#162a40}
+header h1{font-size:18px;margin:0}header .grow{flex:1}.muted{color:var(--muted)}
+.btn{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--accent);color:#0d1b2a;border-color:var(--accent);font-weight:600}
+main{display:grid;grid-template-columns:minmax(320px,420px) 1fr;height:calc(100% - 55px)}
+aside{overflow:auto;border-right:1px solid var(--line);padding:12px}
+#map{height:100%;background:#1b3149}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:14px 0 6px}
+.crew,.job{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);margin-bottom:6px;cursor:pointer}
+.crew:hover,.job:hover{border-color:var(--accent)}
+.dot{width:12px;height:12px;border-radius:50%;margin-top:4px;flex:0 0 auto;background:#5f6b76}.dot.driving{background:#4fc3f7}.dot.onsite{background:#66bb6a}
+.grow{flex:1;min-width:0}.t{font-weight:600}.s{font-size:13px;color:var(--muted)}
+.chip{font-size:11px;padding:2px 8px;border-radius:999px;background:#2b4562}.chip.assigned{background:#6b5410}.chip.enroute{background:#1e5a7a}.chip.onsite{background:#2e6b34}.chip.done{background:#444d57}
+.jobact{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}.jobact select,.jobact button{font:inherit;font-size:13px;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
+.empty{color:var(--muted);padding:8px 2px}
+.signin{max-width:360px;margin:60px auto;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.signin input{width:100%;margin:6px 0 10px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+@media (max-width:800px){main{grid-template-columns:1fr;grid-template-rows:45% 55%}aside{order:2;border-right:0;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header><h1>PadRunner Dispatch</h1><span id="co" class="muted"></span><span class="grow"></span>
+  <span id="clock" class="muted"></span><a class="btn" href="./">Open app</a><button class="btn" id="out" hidden>Sign out</button></header>
+<div id="gate"></div>
+<main id="main" hidden>
+  <aside>
+    <h2>Crew on shift</h2><div id="crew"></div>
+    <h2>Today &amp; upcoming jobs</h2><div id="jobs"></div>
+    <p class="muted" style="font-size:13px">To send a job: open the app, tap any well, then <b>Send to crew</b>.</p>
+  </aside>
+  <div id="map"></div>
+</main>
+<script src="config.js"></script>
+<script>
+(async () => {
+  const $ = s => document.querySelector(s), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const CFG = window.NWF_CONFIG || {};
+  if (!CFG.firebase || !CFG.firebase.apiKey) { $('#gate').innerHTML = '<div class="signin">Teams isn\'t set up yet (no Firebase config).</div>'; return; }
+  const T = (await import('./team.js')).default;
+  const JST = {assigned: 'Assigned', enroute: 'En route', onsite: 'On location', done: 'Done', cancelled: 'Cancelled'};
+  const ago = t => { if (!t) return ''; const m = Math.round((Date.now() - t) / 60000); return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : Math.round(m / 60) + ' h ago'; };
+  const hm12 = t => { if (!t) return ''; const [h, m] = t.split(':').map(Number); return new Date(2000, 0, 1, h, m).toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'}); };
+  const day = d => d === T.today() ? 'Today' : d === T.today(1) ? 'Tomorrow' : new Date(d + 'T12:00').toLocaleDateString([], {weekday: 'short', month: 'short', day: 'numeric'});
+  setInterval(() => $('#clock').textContent = new Date().toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'}), 10000);
+  $('#out').onclick = () => T.signOut();
+
+  // ---- Google map (same key as the app); falls back to a list-only board without it
+  let map = null, marks = new Map(); const g = () => window.google && google.maps;
+  if (CFG.googleMapsApiKey) await new Promise(res => { window.__dmap = res; const s = document.createElement('script');
+    s.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(CFG.googleMapsApiKey)}&v=weekly&callback=__dmap`; s.onerror = res; document.head.appendChild(s); });
+  function mapInit() {
+    if (map || !g()) return;
+    map = new google.maps.Map($('#map'), {center: CFG.startCenter || {lat: 31.9, lng: -102.1}, zoom: 7, mapTypeId: 'hybrid', streetViewControl: false, fullscreenControl: false});
+  }
+  let fitted = false;
+  function drawMap(st) {
+    if (!map) return;
+    const want = new Map(), bounds = new google.maps.LatLngBounds();
+    st.members.filter(m => m.onShift && m.loc).forEach(m => {
+      want.set('m' + m.id, {pos: {lat: m.loc.lat, lng: m.loc.lon}, color: m.status === 'onsite' ? '#66bb6a' : '#4fc3f7', label: m.name.split(' ')[0], z: 10, scale: 9, title: `${m.name} · ${ago(m.loc.at)}`});
+    });
+    st.jobs.filter(j => !['done', 'cancelled'].includes(j.status) && j.well && j.well.lat).forEach(j => {
+      want.set('j' + j.id, {pos: {lat: j.well.lat, lng: j.well.lon}, color: {assigned: '#fbc02d', enroute: '#4fc3f7', onsite: '#66bb6a'}[j.status] || '#fff', label: '', z: 5, scale: 6, title: `${j.well.name} → ${j.assigneeName} (${JST[j.status]})`, sq: true});
+    });
+    for (const [k, mk] of marks) if (!want.has(k)) { mk.setMap(null); marks.delete(k); }
+    for (const [k, v] of want) {
+      const icon = {path: v.sq ? 'M -1,-1 1,-1 1,1 -1,1 z' : google.maps.SymbolPath.CIRCLE, scale: v.scale, fillColor: v.color, fillOpacity: 1, strokeColor: '#0d1b2a', strokeWeight: 2};
+      let mk = marks.get(k);
+      if (!mk) { mk = new google.maps.Marker({map, position: v.pos, icon, zIndex: v.z, title: v.title, label: v.label ? {text: v.label, color: '#fff', fontSize: '12px', fontWeight: '600', className: 'mklabel'} : null}); marks.set(k, mk); }
+      else { mk.setPosition(v.pos); mk.setIcon(icon); mk.setTitle(v.title); }
+      bounds.extend(v.pos);
+    }
+    if (!fitted && want.size) { map.fitBounds(bounds, 60); if (want.size === 1) map.setZoom(13); fitted = true; }
+  }
+  const focus = (lat, lon) => { if (map) { map.panTo({lat, lng: lon}); if (map.getZoom() < 13) map.setZoom(14); } };
+
+  function render(st) {
+    $('#out').hidden = !st.user;
+    if (!st.ready) { $('#gate').innerHTML = '<div class="signin">Loading…</div>'; return; }
+    if (!st.user) {
+      $('#main').hidden = true;
+      $('#gate').innerHTML = `<div class="signin"><h2 style="color:var(--text);font-size:18px;text-transform:none;letter-spacing:0">Sign in to dispatch</h2>
+        <input id="em" type="email" placeholder="Email" autocomplete="email"><input id="pw" type="password" placeholder="Password" autocomplete="current-password">
+        <button class="btn primary" id="go" style="width:100%">Sign in</button><p class="muted" id="msg"></p></div>`;
+      $('#go').onclick = () => T.signIn($('#em').value.trim(), $('#pw').value).catch(() => $('#msg').textContent = 'Wrong email or password.');
+      return;
+    }
+    if (!st.member || !T.isBoss()) { $('#main').hidden = true; $('#gate').innerHTML = `<div class="signin">${st.member ? 'The dispatch board is for admins and dispatchers.' : 'Join or create a company in the app first (More → PadRunner Teams).'}</div>`; return; }
+    $('#gate').innerHTML = ''; $('#main').hidden = false; $('#co').textContent = st.company.name; mapInit();
+    const on = st.members.filter(m => m.onShift).sort((a, b) => a.name.localeCompare(b.name));
+    $('#crew').innerHTML = on.length ? on.map(m => { const j = st.jobs.find(x => x.id === m.jobId);
+      return `<div class="crew" data-lat="${m.loc ? m.loc.lat : ''}" data-lon="${m.loc ? m.loc.lon : ''}"><span class="dot ${m.status}"></span><div class="grow"><div class="t">${esc(m.name)}</div>
+        <div class="s">${m.status === 'onsite' ? 'On location' : 'Driving'}${j ? ' · ' + esc(j.well.name) : ''}${m.loc ? ' · seen ' + ago(m.loc.at) : ' · no GPS yet'}</div></div></div>`; }).join('')
+      : '<div class="empty">Nobody is on shift.</div>';
+    const crewOpts = st.members.slice().sort((a, b) => a.name.localeCompare(b.name));
+    const jobs = st.jobs.filter(j => j.status !== 'cancelled' && (j.status !== 'done' || Date.now() - (j.updatedAt || 0) < 12 * 3600e3));   // finished jobs stay up 12 h
+    let last = '';
+    $('#jobs').innerHTML = jobs.length ? jobs.map(j => { const head = j.date !== last ? `<div class="s" style="margin:8px 0 4px">${day(j.date)}</div>` : ''; last = j.date;
+      return head + `<div class="job" data-lat="${j.well.lat}" data-lon="${j.well.lon}"><div class="grow"><div class="t">${esc(j.well.name)}</div>
+        <div class="s">${esc(j.well.operator || '')} · ${esc(j.well.county || '')} Co.${j.arriveBy ? ' · arrive by ' + hm12(j.arriveBy) : ''}</div>
+        ${j.notes ? `<div class="s"><i>${esc(j.notes)}</i></div>` : ''}
+        <div class="jobact"><span class="chip ${j.status}">${JST[j.status]}</span>
+          <select data-re="${j.id}">${crewOpts.map(m => `<option value="${m.id}"${m.id === j.assignee ? ' selected' : ''}>${esc(m.name)}</option>`).join('')}</select>
+          ${j.status !== 'done' ? `<button data-done="${j.id}">Done</button><button data-cancel="${j.id}">Cancel</button>` : ''}</div></div></div>`; }).join('')
+      : '<div class="empty">No jobs. Send one from any well in the app.</div>';
+    document.querySelectorAll('[data-lat]').forEach(el => el.onclick = e => { if (e.target.closest('select,button')) return; if (el.dataset.lat) focus(+el.dataset.lat, +el.dataset.lon); });
+    document.querySelectorAll('[data-re]').forEach(s => s.onchange = () => { const m = st.members.find(x => x.id === s.value);
+      T.setJob(s.dataset.re, {assignee: s.value, assigneeName: m ? m.name : '', status: 'assigned', times: {}}); });
+    document.querySelectorAll('[data-done]').forEach(b => b.onclick = () => T.setJob(b.dataset.done, {status: 'done'}));
+    document.querySelectorAll('[data-cancel]').forEach(b => b.onclick = () => { if (confirm('Cancel this job?')) T.setJob(b.dataset.cancel, {status: 'cancelled'}); });
+    drawMap(st);
+  }
+  T.on(render);
+  window.__dispatch = {T};
+})();
+</script>
+</body>
+</html>

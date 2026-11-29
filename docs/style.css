@@ -275,3 +275,17 @@ body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .sechead{padding:10px 14px 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 .legend{font-size:13px;padding:0 6px;gap:2px}.legend button{padding:8px 6px}.legend i{width:11px;height:11px;margin-right:5px}
 .legend{font-size:12.5px;padding:0 4px;gap:0}.legend button{padding:8px 5px}.legend i{width:10px;height:10px;margin-right:4px}
+/* ---- PadRunner Teams ---- */
+.tmco{display:flex;align-items:center;gap:8px;margin:4px 0 10px}.chip{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--accent)}
+.switchrow{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);margin-bottom:10px}
+.switchrow span{flex:1}.switchrow input{width:46px;height:26px;accent-color:var(--accent)}
+.tmh{margin:14px 0 6px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.tmcrew{display:flex;flex-direction:column;gap:6px}.tmmem{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;color:var(--text);font:inherit}
+.dot{width:11px;height:11px;border-radius:50%;flex:0 0 auto;background:#5f6b76}.dot.driving{background:#4fc3f7}.dot.onsite{background:#66bb6a}.dot.off{background:#5f6b76}
+.invcode{font:700 34px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-align:center;color:var(--accent);margin:14px 0}
+.jobban{margin:8px 0 10px;padding:10px 12px;border-radius:12px;background:rgba(79,195,247,.10);border:1px solid rgba(79,195,247,.45)}
+.jobban p{margin:6px 0 0}.jobban .row{margin-top:8px}
+.jchip{font-size:11px;padding:2px 7px;border-radius:999px;background:#2b4562;color:#cfe3f4}.jchip.enroute{background:#1e5a7a}.jchip.onsite{background:#2e6b34}.jchip.done{background:#444d57}
+.sw.jobst.assigned{background:#fbc02d}.sw.jobst.enroute{background:#4fc3f7}.sw.jobst.onsite{background:#66bb6a}.sw.jobst.done{background:#6b7785}
+.item .note1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:60vw;font-style:italic}
+textarea.text{width:100%;font:inherit;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:9px 10px;resize:vertical}

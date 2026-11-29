@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
-<link rel="stylesheet" href="style.css?v=27">
+<link rel="stylesheet" href="style.css?v=28">
 <script src="config.js"></script>
 </head>
 <body>
@@ -73,16 +73,18 @@
 
     <section id="view-saved" class="view">
       <div class="viewhead"><h1>Saved</h1>
-        <div class="seg" id="savedSeg"><button data-v="wells" class="on">Wells</button><button data-v="pins">My pins</button></div>
+        <div class="seg" id="savedSeg"><button data-v="wells" class="on">Wells</button><button data-v="pins">My pins</button><button data-v="jobs" id="jobsSegBtn" class="hidden">Jobs</button></div>
         <p class="hint" id="pinHint">Drop pins for turn-offs, gates, cattle guards and pad entrances: long-press the map, or use the pin button to drop one where you're standing.</p>
       </div>
       <div id="savedList" class="list"></div>
       <div id="pinList" class="list hidden"></div>
+      <div id="jobList" class="list hidden"></div>
     </section>
 
     <section id="view-settings" class="view">
       <div class="viewhead"><h1>Settings</h1></div>
       <div class="list padded">
+        <div class="card hidden" id="teamCard"></div>
         <div class="card">
           <h3>Data</h3>
           <p id="dataInfo" class="muted"></p>
@@ -176,6 +178,7 @@
   <div id="viewer" class="viewer hidden"><img id="viewerImg" alt="Fuel receipt"><button class="iconbtn round" id="viewerClose" aria-label="Close">✕</button></div>
   <div id="toast" class="toast"></div>
 </div>
-<script src="app.js?v=27"></script>
+<script src="app.js?v=28"></script>
+  <script src="team-ui.js?v=28"></script>
 </body>
 </html>
