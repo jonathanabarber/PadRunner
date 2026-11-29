@@ -323,6 +323,7 @@ def run():
             csv = page.evaluate("window.__nwf.drivesCSV ? '' : ''")
             page.click("#formSave")
             page.evaluate("(()=>{const N=window.__nwf; N.S.drives=N.S._bk; delete N.S._bk;})()")
+            check(page.evaluate("window.__nwf.S.filters.hide.oth") is True and "off" in (page.get_attribute("#legend button[data-k='oth']", "class") or ""), f"[{mode}] 'Other' wells hidden by default")
             # search follows the type toggles, with a "show hidden" escape
             lease = page.evaluate("window.__nwf.wells.find(w=>window.__nwf.kindOf(w)==='well').lease")
             page.evaluate("window.__nwf.S.filters.hide.well=true")

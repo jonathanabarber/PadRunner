@@ -13,8 +13,9 @@ const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', or
 const KEY = 'nwf.v1';
 const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', history: [], drives: [], profile: {}, showLateral: false,
   rateOverride: null, reportRange: 'month', autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveFrom: 'here', arriveBy: '06:00',
-  filters: {days: 0, hide: {}, horiz: false, op: '', county: ''}}, load());
+  filters: {days: 0, hide: {oth: true}, horiz: false, op: '', county: ''}}, load());
 if (!S.filters.hide) { S.filters.hide = {}; delete S.filters.type; delete S.filters.spud; }   // older saves
+if (!S.othDefault) { S.filters.hide.oth = true; S.othDefault = 1; }   // "Other" (cathodic etc.) starts hidden
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
 S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
@@ -886,7 +887,7 @@ function search(q) {
   }
   // Respect the map's type toggles (Orphan/SWD/Water/Well off = left out), unless the search names that type.
   // Area/county/date filters are NOT applied: search always covers the whole state.
-  const named = {orphan: /orphan/i, swd: /swd|disposal/i, ws: /water/i}, hid = {};
+  const named = {orphan: /orphan/i, swd: /swd|disposal/i, ws: /water/i, oth: /cathodic|other/i}, hid = {};
   if (!searchAll) hits = hits.filter(w => { const k = kindOf(w); if (!S.filters.hide[k] || named[k]?.test(q)) return true; hid[k] = (hid[k] || 0) + 1; return false; });
   const nHid = Object.values(hid).reduce((a, b) => a + b, 0);
   const KN = {well: 'Well', swd: 'SWD', orphan: 'Orphan', ws: 'Water', oth: 'Other'};
@@ -1193,7 +1194,7 @@ function wire() {
   document.addEventListener('click', e => { if (!e.target.closest('.top') && !e.target.closest('#results')) $('#results').classList.add('hidden'); });
   $('#filterBtn').onclick = () => { syncFilterInputs(); filtersChanged(); openSheet('#filters'); };
   $('#filterDone').onclick = () => closeSheets();
-  $('#filterReset').onclick = () => { S.filters = {days: 0, hide: {}, horiz: false, op: '', county: ''}; syncFilterInputs(); filtersChanged(); };
+  $('#filterReset').onclick = () => { S.filters = {days: 0, hide: {oth: true}, horiz: false, op: '', county: ''}; syncFilterInputs(); filtersChanged(); };
   paintDays = segBind('#fDays', () => S.filters.days, v => { S.filters.days = +v; filtersChanged(); });
   paintType = () => {
     $$('#fType button').forEach(b => b.classList.toggle('on', !S.filters.hide[b.dataset.v]));

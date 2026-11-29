@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
-<link rel="stylesheet" href="style.css?v=17">
+<link rel="stylesheet" href="style.css?v=18">
 <script src="config.js"></script>
 </head>
 <body>
@@ -46,7 +46,7 @@
       </div>
       <div class="legend" id="legend">
         <button data-k="well"><i class="c-well"></i>Well</button><button data-k="swd"><i class="c-swd"></i>SWD</button>
-        <button data-k="orphan"><i class="c-orphan"></i>Orphan</button><button data-k="ws"><i class="c-ws"></i>Water</button>
+        <button data-k="orphan"><i class="c-orphan"></i>Orphan</button><button data-k="ws"><i class="c-ws"></i>Water</button><button data-k="oth"><i class="c-oth"></i>Other</button>
       </div>
             <div id="updated" class="updated"></div>
       <div id="demoTag" class="demotag hidden">Demo · made-up wells · plain map (satellite needs Google key)</div>
@@ -141,7 +141,7 @@
     <div class="grab"></div>
     <div class="sheethead"><h2>Filters</h2><button id="filterReset" class="link">Reset</button></div>
     <label class="flabel">Well type</label>
-    <div class="seg" id="fType"><button data-v="well">Wells</button><button data-v="swd">SWD / injection</button><button data-v="orphan">Orphan</button><button data-v="ws">Water</button></div>
+    <div class="seg" id="fType"><button data-v="well">Wells</button><button data-v="swd">SWD / injection</button><button data-v="orphan">Orphan</button><button data-v="ws">Water</button><button data-v="oth">Other</button></div>
     <p class="muted" style="font-size:12px;margin:6px 0 0">Tip: tap the legend on the map to show or hide a type.</p>
     <label class="flabel">Permit issued</label>
     <div class="seg" id="fDays"><button data-v="30">30 d</button><button data-v="90">90 d</button><button data-v="365">1 yr</button><button data-v="0" class="on">Any time</button></div>
@@ -176,6 +176,6 @@
   <div id="viewer" class="viewer hidden"><img id="viewerImg" alt="Fuel receipt"><button class="iconbtn round" id="viewerClose" aria-label="Close">✕</button></div>
   <div id="toast" class="toast"></div>
 </div>
-<script src="app.js?v=17"></script>
+<script src="app.js?v=18"></script>
 </body>
 </html>
