@@ -1201,16 +1201,28 @@ const GoogleMapView = (() => {
     }
     if (v.z < AW_ZOOM) drawOverview(cx, v.sc, v.ox, v.oy, cw, ch);
     // plain dots batched by colour (one path per colour = fast); selected/saved drawn individually on top
+    let nVis = 0;
+    for (const p of pts) { const x = p.x * v.sc - v.ox, y = p.y * v.sc - v.oy; if (x >= 0 && y >= 0 && x <= cw && y <= ch) nVis++; }
+    const rD = z < 13.5 && nVis > 700 ? Math.min(r0, nVis > 6000 ? 2.2 : 3) : r0;      // dot radius (smaller when busy)
     const batches = new Map(), special = [];
     for (const p of pts) {
       const x = p.x * v.sc - v.ox, y = p.y * v.sc - v.oy;
       if (x < -10 || y < -10 || x > cw + 10 || y > ch + 10) continue;
       if (p.w.sid === selectedId || S.saved[p.w.sid]) { special.push([p.w, x, y]); continue; }
       const col = p.c; let path = batches.get(col); if (!path) batches.set(col, path = new Path2D());
-      path.moveTo(x + r0, y); path.arc(x, y, r0, 0, 6.2832);
+      path.moveTo(x + rD, y); path.arc(x, y, rD, 0, 6.2832);
     }
-    cx.lineWidth = z >= 10 ? 1.5 : z >= 8 ? 1 : 0.6; cx.strokeStyle = z >= 8 ? '#0d1b2a' : 'rgba(13,27,42,.55)';
-    batches.forEach((path, col) => { cx.fillStyle = col; cx.fill(path); cx.stroke(path); });
+    // Busy view (lots of dots, zoomed out): small see-through dots with no outline, so Google's roads and
+    // town names underneath stay readable. Full outlined dots come back as you zoom in / the area thins out.
+    const haze = z < 13.5 && nVis > 700;
+    if (haze) {
+      cx.globalAlpha = nVis > 6000 ? 0.42 : 0.55;
+      batches.forEach((path, col) => { cx.fillStyle = col; cx.fill(path); });
+      cx.globalAlpha = 1;
+    } else {
+      cx.lineWidth = z >= 10 ? 1.5 : z >= 8 ? 1 : 0.6; cx.strokeStyle = z >= 8 ? '#0d1b2a' : 'rgba(13,27,42,.55)';
+      batches.forEach((path, col) => { cx.fillStyle = col; cx.fill(path); cx.stroke(path); });
+    }
     for (const [w, x, y] of special) {
       const sel = w.sid === selectedId; cx.beginPath(); cx.arc(x, y, sel ? r0 + 5 : r0 + 2, 0, 7); cx.fillStyle = colorOf(w); cx.fill();
       cx.lineWidth = sel ? 4 : 3; cx.strokeStyle = sel ? COLORS.sel : COLORS.gold; cx.stroke();
@@ -1245,7 +1257,7 @@ const GoogleMapView = (() => {
   function resize() { schedule(); }
   function pxPerMile() { const v = view(); if (!v) return 0; const la = map.getCenter().lat(); return v.sc * 256 / (24901 * Math.cos(la * Math.PI / 180)); }
   function bounds() { const b = map && map.getBounds && map.getBounds(); if (!b) return null; const ne = b.getNorthEast(), sw = b.getSouthWest(); return {n: ne.lat(), e: ne.lng(), s: sw.lat(), w: sw.lng(), z: map.getZoom()}; }
-  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize, pxPerMile, bounds, _hit: hit, _count: () => pts.length};
+  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize, pxPerMile, bounds, _hit: hit, _count: () => pts.length, _paint: paint};
 })();
 
 
