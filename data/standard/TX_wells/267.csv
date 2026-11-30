@@ -1,0 +1,316 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-267-00025,,,1,,267,Kimble,,30.36613,-100.01648,,,unknown,plugged,plug,,,,,1961-12,4455,0,RRC well layers + Statewide API data,0
+TX,42-267-00032,,,2,,267,Kimble,,30.50644,-100.07131,,,unknown,plugged,plug,,,,,1961-04,3800,0,RRC well layers + Statewide API data,0
+TX,42-267-00033,,,1,,267,Kimble,,30.34208,-100.04075,,,unknown,plugged,plug,,,,,1961-05,4400,0,RRC well layers + Statewide API data,0
+TX,42-267-00036,,,3,,267,Kimble,,30.55091,-99.95513,,,unknown,plugged,plug,,,,,1962-11,2900,0,RRC well layers + Statewide API data,0
+TX,42-267-00041,,,1,,267,Kimble,,30.49172,-99.91939,,,unknown,plugged,plug,,,,,1963-09,2532,0,RRC well layers + Statewide API data,0
+TX,42-267-00043,"MUDGE, FRED #1","MUDGE, FRED",1,"ASHBY, FREDDIE C.",267,Kimble,"BOLT, WEST (2000)",30.54057,-99.93821,,,gas,plugged,plug,,,,1960-01,1999-07,2866,0,RRC well layers + Statewide API data,0
+TX,42-267-00049,"CRAWFORD ""A"" #1","CRAWFORD ""A""",1,"MCDONALD, BRUCE",267,Kimble,CRAWFORD (STRAWN LIME),30.70707,-99.86302,,,oil_gas,plugged,plug,,,,1990-03,1996-02,7870,0,RRC well layers + Statewide API data,0
+TX,42-267-00053,KENNEDY #1,KENNEDY,1,"SOUTHWEST RESOURCES, INC.",267,Kimble,"BOLT, WEST (2000)",30.54364,-99.94185,,,oil_gas,active,well,,,,2006-07,,2138,0,RRC well layers + Statewide API data,0
+TX,42-267-00054,"MCKEE, STELLA #1","MCKEE, STELLA",1,"AIRHART, J. B. & WALKER, PAUL",267,Kimble,JUNCTION,30.446,-99.81433,,,gas,plugged,plug,,,,,1987-02,872,0,RRC well layers + Statewide API data,0
+TX,42-267-00058,JOHNSON #7,JOHNSON,7,ST. CLAIR ENERGY CORPORATION,267,Kimble,DOREEN (PENN.),30.3951,-99.82894,,,gas,plugged,plug,,,,1954-03,2002-02,1069,0,RRC well layers + Statewide API data,0
+TX,42-267-00065,TEXAS PARKS AND WILDLIFE DEPT. #1,TEXAS PARKS AND WILDLIFE DEPT.,1,TEXAS PARKS & WILDLIFE DEPT.,267,Kimble,SHORT JUNCTION (CANYON),30.43405,-99.79938,,,oil_gas,plugged,plug,,,,1947-07,2004-07,895,0,RRC well layers + Statewide API data,0
+TX,42-267-00075,,,2,,267,Kimble,,30.54334,-99.843,,,unknown,plugged,plug,,,,,1988-12,1842,0,RRC well layers + Statewide API data,0
+TX,42-267-00101,"FAULKNER, A. W., MRS. #1","FAULKNER, A. W., MRS.",1,"OKIE OPERATING COMPANY, LTD.",267,Kimble,KEN (CROSS CUT),30.48763,-100.11547,,,gas,plugged,plug,,,,1958-03,1996-07,2943,0,RRC well layers + Statewide API data,0
+TX,42-267-00109,,,1,,267,Kimble,,30.56095,-99.85948,,,unknown,plugged,plug,,,,,1961-12,1660,0,RRC well layers + Statewide API data,0
+TX,42-267-00110,MURR #2,MURR,2,ENOC PETROLEUM COMPANY,267,Kimble,"BOLT, NW. (STRAWN 2000)",30.58927,-99.90562,,,gas,plugged,plug,,,,1962-04,1997-05,2170,0,RRC well layers + Statewide API data,0
+TX,42-267-00112,,,1,,267,Kimble,,30.70973,-100.04282,,,unknown,plugged,plug,,,,,1962-09,3874,0,RRC well layers + Statewide API data,0
+TX,42-267-00116,"JETTON, L. D. FEE #2","JETTON, L. D. FEE",2,"JETTON, L. D.",267,Kimble,DOREEN SHALLOW (BUCK),30.44983,-99.78611,,,gas,plugged,plug,,,,1957-03,1986-07,777,0,RRC well layers + Statewide API data,0
+TX,42-267-00117,"JETTON, L. D., FEE #1","JETTON, L. D., FEE",1,"JETTON, L. D.",267,Kimble,JUNCTION,30.45786,-99.77947,,,gas,active,well,,,,1956-12,,415,0,RRC well layers + Statewide API data,0
+TX,42-267-00118,"BUCK, WALTER #3","BUCK, WALTER",3,JUNCTION NATURAL GAS CO.,267,Kimble,DOREEN SHALLOW (BUCK),30.44182,-99.80267,,,gas,plugged,plug,,,,,1979-09,827,0,RRC well layers + Statewide API data,0
+TX,42-267-00119,"BUCK, WALTER #2","BUCK, WALTER",2,JUNCTION NATURAL GAS CO.,267,Kimble,DOREEN SHALLOW (BUCK),30.44207,-99.81064,,,gas,plugged,plug,,,,,1979-09,829,0,RRC well layers + Statewide API data,0
+TX,42-267-00121,"KOTHMANN, AWBREY #2","KOTHMANN, AWBREY",2,"BROWN, J. R.",267,Kimble,,30.66666,-99.7301,,,gas,plugged,plug,,,,,,1620,0,RRC well layers + Statewide API data,0
+TX,42-267-00130,,,1,,267,Kimble,,30.47593,-99.77021,,,unknown,plugged,plug,,,,,1998-01,2100,0,RRC well layers + Statewide API data,0
+TX,42-267-00131,,,1,,267,Kimble,,30.44532,-99.67922,,,unknown,plugged,plug,,,,,1960-05,1021,0,RRC well layers + Statewide API data,0
+TX,42-267-00134,"KOTHMANN, AWBREY #1","KOTHMANN, AWBREY",1,"KOTHMANN, AWBREY",267,Kimble,KOTHMANN RANCH (STRAWN 1600),30.6678,-99.73037,,,gas,plugged,plug,,,,1975-08,2002-12,1659,0,RRC well layers + Statewide API data,0
+TX,42-267-00151,,,1,,267,Kimble,,30.4572,-99.8942,,,unknown,plugged,plug,,,,,1973-05,1720,0,RRC well layers + Statewide API data,0
+TX,42-267-10002,"STEVENSON, COKE R., JR. #1","STEVENSON, COKE R., JR.",1,MWJ PRODUCING COMPANY,267,Kimble,SHAJUMAR (CANYON),30.48057,-99.91938,,,gas,plugged,plug,,,,1963-05,1980-10,2779,0,RRC well layers + Statewide API data,0
+TX,42-267-10005,"TURNER, CARRIE L. #2","TURNER, CARRIE L.",2,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (PENN LIME),30.48663,-99.91917,,,gas,active,well,,,,1962-11,,2805,0,RRC well layers + Statewide API data,0
+TX,42-267-10006,,,1,,267,Kimble,,30.53127,-100.07015,,,unknown,plugged,plug,,,,,1964-12,1234,0,RRC well layers + Statewide API data,0
+TX,42-267-10008,,,1,,267,Kimble,,30.49358,-99.98867,,,unknown,plugged,plug,,,,,1963-06,2864,0,RRC well layers + Statewide API data,0
+TX,42-267-10009,,,1,,267,Kimble,,30.34895,-99.98753,,,unknown,plugged,plug,,,,,1963-10,5335,0,RRC well layers + Statewide API data,0
+TX,42-267-10010,,,2,,267,Kimble,,30.36624,-99.9028,,,unknown,plugged,plug,,,,,1964-10,5586,0,RRC well layers + Statewide API data,0
+TX,42-267-10013,,,1,,267,Kimble,,30.70295,-100.04365,,,unknown,plugged,plug,,,,,1965-01,3560,0,RRC well layers + Statewide API data,0
+TX,42-267-10022,"COWSERT, J. D. #1A","COWSERT, J. D.",1A,"TUCKER DRILLING COMPANY, INC.",267,Kimble,KIMBLE (STRAWN),30.68044,-100.11019,,,gas,plugged,plug,,,,1963-10,1975-02,4150,0,RRC well layers + Statewide API data,0
+TX,42-267-10201,"LIVINGSTON, J. M. MRS. #2","LIVINGSTON, J. M. MRS.",2,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.49557,-99.89198,,,gas,active,well,,,,1973-05,,2235,0,RRC well layers + Statewide API data,0
+TX,42-267-10203,"DUNBAR, LEONARD #1","DUNBAR, LEONARD",1,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.49131,-99.90753,,,gas,active,well,,,,1964-11,,2665,0,RRC well layers + Statewide API data,0
+TX,42-267-10204,"LIVINGSTON, J. M. MRS. #1","LIVINGSTON, J. M. MRS.",1,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.4984,-99.89372,,,gas,active,well,,,,1965-11,,2325,0,RRC well layers + Statewide API data,0
+TX,42-267-10205,,,1,,267,Kimble,,30.37866,-99.82777,,,unknown,plugged,plug,,,,,1966-03,1241,0,RRC well layers + Statewide API data,0
+TX,42-267-10206,,,2,,267,Kimble,,30.53104,-99.91518,,,unknown,plugged,plug,,,,,1966-03,1305,0,RRC well layers + Statewide API data,0
+TX,42-267-10207,,,2A,,267,Kimble,,30.52953,-99.91463,,,unknown,plugged,plug,,,,,1968-01,2150,0,RRC well layers + Statewide API data,0
+TX,42-267-10208,,,3,,267,Kimble,,30.5239,-99.91161,,,unknown,plugged,plug,,,,,1968-01,2200,0,RRC well layers + Statewide API data,0
+TX,42-267-20001,,,1,,267,Kimble,,30.69914,-100.06814,,,unknown,plugged,plug,,,,,1973-07,3500,0,RRC well layers + Statewide API data,0
+TX,42-267-30003,,,1,,267,Kimble,,30.69135,-100.02235,,,unknown,plugged,plug,,,,,1969-06,4415,0,RRC well layers + Statewide API data,0
+TX,42-267-30004,,,1,,267,Kimble,,30.67704,-100.10637,,,unknown,plugged,plug,,,,,1969-06,3600,0,RRC well layers + Statewide API data,0
+TX,42-267-30005,,,1,,267,Kimble,,30.32753,-99.99304,,,unknown,plugged,plug,,,,,1969-08,4290,0,RRC well layers + Statewide API data,0
+TX,42-267-30006,,,1,,267,Kimble,,30.70729,-100.02291,,,unknown,plugged,plug,,,,,1969-12,1000,0,RRC well layers + Statewide API data,0
+TX,42-267-30007,,,1 C,,267,Kimble,,30.67355,-100.11538,,,unknown,plugged,plug,,,,,1970-04,3719,0,RRC well layers + Statewide API data,0
+TX,42-267-30008,,,1,,267,Kimble,,30.41973,-100.0031,,,unknown,plugged,plug,,,,,1970-05,1976,0,RRC well layers + Statewide API data,0
+TX,42-267-30009,,,1,,267,Kimble,,30.48093,-100.1014,,,unknown,plugged,plug,,,,,1970-07,2780,0,RRC well layers + Statewide API data,0
+TX,42-267-30010,,,101,,267,Kimble,,30.32945,-99.49341,,,unknown,plugged,plug,,,,,1970-02,2641,0,RRC well layers + Statewide API data,0
+TX,42-267-30011,,,1,,267,Kimble,,30.67428,-100.05078,,,unknown,plugged,plug,,,,,1971-08,4753,0,RRC well layers + Statewide API data,0
+TX,42-267-30012,,,1,,267,Kimble,,30.48242,-100.08128,,,unknown,plugged,plug,,,,,1971-12,3150,0,RRC well layers + Statewide API data,0
+TX,42-267-30013,BANNOWSKY #1,BANNOWSKY,1,TEXAS OIL & GAS CORP.,267,Kimble,"BOLT, NW. (STRAWN 2000)",30.59436,-99.90503,,,gas,plugged,plug,,,,1972-04,1976-06,2200,0,RRC well layers + Statewide API data,0
+TX,42-267-30014,,,1,,267,Kimble,,30.58175,-100.00159,,,unknown,plugged,plug,,,,,1972-04,3462,0,RRC well layers + Statewide API data,0
+TX,42-267-30015,KENNEDY -A- #1,KENNEDY -A-,1,"COX, JOHN L.",267,Kimble,"BOLT, WEST (2000)",30.53232,-99.94062,,,gas,plugged,plug,,,,,1982-08,2200,0,RRC well layers + Statewide API data,0
+TX,42-267-30016,,,1,,267,Kimble,,30.59145,-99.90054,,,unknown,plugged,plug,,,,,1972-06,2500,0,RRC well layers + Statewide API data,0
+TX,42-267-30017,BAILEY #1,BAILEY,1,MARATHON OIL COMPANY,267,Kimble,BASS (CANYON),30.48616,-100.08801,,,gas,plugged,plug,,,,1980-08,1993-07,2800,0,RRC well layers + Statewide API data,0
+TX,42-267-30018,KENNEDY -A- #2,KENNEDY -A-,2,"COX, JOHN L.",267,Kimble,"BOLT, WEST (2000)",30.52625,-99.94345,,,gas,plugged,plug,,,,,1982-08,2200,0,RRC well layers + Statewide API data,0
+TX,42-267-30019,"KENNEDY, LOUISE #1","KENNEDY, LOUISE",1,"ONEILL, JOSEPH I., JR.",267,Kimble,"BOLT, WEST (2000)",30.53037,-99.95868,,,gas,plugged,plug,,,,,1979-04,1907,0,RRC well layers + Statewide API data,0
+TX,42-267-30020,KENNEDY #2,KENNEDY,2,"SOUTHWEST RESOURCES, INC.",267,Kimble,"BOLT, WEST (2000)",30.5363,-99.94176,,,gas,active,well,,,,2006-07,,2170,0,RRC well layers + Statewide API data,0
+TX,42-267-30021,,,1,,267,Kimble,,30.47025,-100.09095,,,unknown,plugged,plug,,,,,1972-10,2800,0,RRC well layers + Statewide API data,0
+TX,42-267-30022,,,1,,267,Kimble,,30.40255,-99.97404,,,unknown,plugged,plug,,,,,1972-10,2800,0,RRC well layers + Statewide API data,0
+TX,42-267-30023,,,1,,267,Kimble,,30.51834,-99.94452,,,unknown,plugged,plug,,,,,1972-10,2180,0,RRC well layers + Statewide API data,0
+TX,42-267-30024,,,1,,267,Kimble,,30.45394,-99.88177,,,unknown,plugged,plug,,,,,1972-11,2280,0,RRC well layers + Statewide API data,0
+TX,42-267-30025,"DUNBAR, LEONARD #2","DUNBAR, LEONARD",2,MEXTEX OPERATING COMPANY,267,Kimble,SHAJUMAR (CANYON),30.49435,-99.90387,,,gas,plugged,plug,,,,1973-06,2019-10,2007,0,RRC well layers + Statewide API data,0
+TX,42-267-30026,TAYLOR-DUNBAR #3,TAYLOR-DUNBAR,3,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.48754,-99.91265,,,gas,active,well,,,,1973-01,,2113,0,RRC well layers + Statewide API data,0
+TX,42-267-30027,"LIVINGSTON, J. M. MRS. #4","LIVINGSTON, J. M. MRS.",4,MEXTEX OPERATING COMPANY,267,Kimble,SHAJUMAR (CANYON),30.50361,-99.89179,,,gas,plugged,plug,,,,1973-05,2014-11,1770,0,RRC well layers + Statewide API data,0
+TX,42-267-30028,,,1,,267,Kimble,,30.58502,-99.90452,,,unknown,plugged,plug,,,,,1973-01,2460,0,RRC well layers + Statewide API data,0
+TX,42-267-30029,LOPEZ -A- #1,LOPEZ -A-,1,TEXAS OIL & GAS CORP.,267,Kimble,COWSERT (STRAWN),30.69605,-100.06345,,,gas,plugged,plug,,,,1973-03,1976-09,3500,0,RRC well layers + Statewide API data,0
+TX,42-267-30030,,,3,,267,Kimble,,30.49619,-99.89945,,,unknown,plugged,plug,,,,,1973-02,1960,0,RRC well layers + Statewide API data,0
+TX,42-267-30031,,,1,,267,Kimble,,30.51059,-99.81481,,,unknown,plugged,plug,,,,,1972-11,1900,0,RRC well layers + Statewide API data,0
+TX,42-267-30032,,,2,,267,Kimble,,30.53351,-99.96236,,,unknown,plugged,plug,,,,,1972-11,2249,0,RRC well layers + Statewide API data,0
+TX,42-267-30033,,,1,,267,Kimble,,30.55047,-99.84657,,,unknown,plugged,plug,,,,,1972-12,1700,0,RRC well layers + Statewide API data,0
+TX,42-267-30034,ALAMO #1,ALAMO,1,TEXAS OIL & GAS CORP.,267,Kimble,"BOLT, NE (STRAWN)",30.60372,-99.8046,,,gas,plugged,plug,,,,,1980-08,2100,0,RRC well layers + Statewide API data,0
+TX,42-267-30035,,,1,,267,Kimble,,30.41946,-99.95103,,,unknown,plugged,plug,,,,,1972-11,2710,0,RRC well layers + Statewide API data,0
+TX,42-267-30036,,,1,,267,Kimble,,30.60725,-99.83305,,,unknown,plugged,plug,,,,,1972-12,2300,0,RRC well layers + Statewide API data,0
+TX,42-267-30037,,,1,,267,Kimble,,30.70929,-99.85937,,,unknown,plugged,plug,,,,,1973-03,2600,0,RRC well layers + Statewide API data,0
+TX,42-267-30038,,,2,,267,Kimble,,30.59455,-99.80318,,,unknown,plugged,plug,,,,,1973-02,2100,0,RRC well layers + Statewide API data,0
+TX,42-267-30039,,,1,,267,Kimble,,30.48028,-99.93977,,,unknown,plugged,plug,,,,,1973-05,2180,0,RRC well layers + Statewide API data,0
+TX,42-267-30040,,,1,,267,Kimble,,30.5946,-99.91088,,,unknown,plugged,plug,,,,,1973-04,2200,0,RRC well layers + Statewide API data,0
+TX,42-267-30042,,,1,,267,Kimble,,30.52732,-99.79708,,,unknown,plugged,plug,,,,,1976-04,1700,0,RRC well layers + Statewide API data,0
+TX,42-267-30043,,,1,,267,Kimble,,30.69178,-100.06881,,,unknown,plugged,plug,,,,,1973-04,3550,0,RRC well layers + Statewide API data,0
+TX,42-267-30044,,,1,,267,Kimble,,30.52035,-100.08592,,,unknown,plugged,plug,,,,,1973-04,3269,0,RRC well layers + Statewide API data,0
+TX,42-267-30045,"KENNEDY, LOUISE #3","KENNEDY, LOUISE",3,"ONEILL, JOSEPH I., JR.",267,Kimble,"BOLT, WEST (2000)",30.53542,-99.95878,,,gas,plugged,plug,,,,1973-05,,2018,0,RRC well layers + Statewide API data,0
+TX,42-267-30046,RIECK #1,RIECK,1,"KAMLOK, INC.",267,Kimble,HENDRICK-KIMBLE (CANYON),30.38165,-100.10347,,,gas,plugged,plug,,,,,1984-04,4220,0,RRC well layers + Statewide API data,0
+TX,42-267-30047,LOPEZ -A- #2,LOPEZ -A-,2,TEXAS OIL & GAS CORP.,267,Kimble,COWSERT (STRAWN),30.7012,-100.06082,,,gas,plugged,plug,,,,1973-06,1976-07,3550,0,RRC well layers + Statewide API data,0
+TX,42-267-30048,PFLUGER #1,PFLUGER,1,TEXAS OIL & GAS CORP.,267,Kimble,"BOLT, NE (STRAWN)",30.6094,-99.80471,,,gas,plugged,plug,,,,,1980-08,2187,0,RRC well layers + Statewide API data,0
+TX,42-267-30049,,,1,,267,Kimble,,30.46799,-100.10931,,,unknown,plugged,plug,,,,,1974-05,3000,0,RRC well layers + Statewide API data,0
+TX,42-267-30050,,,1,,267,Kimble,,30.49264,-100.09648,,,unknown,plugged,plug,,,,,1973-05,2600,0,RRC well layers + Statewide API data,0
+TX,42-267-30052,,,2,,267,Kimble,,30.60872,-99.79952,,,unknown,plugged,plug,,,,,1973-06,2100,0,RRC well layers + Statewide API data,0
+TX,42-267-30053,,,3,,267,Kimble,,30.59671,-99.80732,,,unknown,plugged,plug,,,,,1974-11,2100,0,RRC well layers + Statewide API data,0
+TX,42-267-30054,,,1,,267,Kimble,,30.44589,-100.04031,,,unknown,plugged,plug,,,,,1973-07,2400,0,RRC well layers + Statewide API data,0
+TX,42-267-30055,,,1,,267,Kimble,,30.58281,-99.89541,,,unknown,plugged,plug,,,,,1973-07,2450,0,RRC well layers + Statewide API data,0
+TX,42-267-30056,"FRANCIS, J. Y. #1","FRANCIS, J. Y.",1,"ACIETEROS, LTD.",267,Kimble,"BOLT, WEST (2000)",30.53256,-99.93541,,,oil_gas,plugged,plug,,,,,1984-11,2200,0,RRC well layers + Statewide API data,0
+TX,42-267-30057,,,1,,267,Kimble,,30.53049,-99.99389,,,unknown,plugged,plug,,,,,1973-08,2660,0,RRC well layers + Statewide API data,0
+TX,42-267-30058,,,1,,267,Kimble,,30.34032,-100.03951,,,unknown,plugged,plug,,,,,1973-09,1860,0,RRC well layers + Statewide API data,0
+TX,42-267-30060,,,1,,267,Kimble,,30.562,-99.92722,,,unknown,plugged,plug,,,,,1973-10,2475,0,RRC well layers + Statewide API data,0
+TX,42-267-30061,,,1,,267,Kimble,,30.57584,-99.93727,,,unknown,plugged,plug,,,,,1973-11,2812,0,RRC well layers + Statewide API data,0
+TX,42-267-30062,,,1,,267,Kimble,,30.57967,-99.88713,,,unknown,plugged,plug,,,,,1973-09,2040,0,RRC well layers + Statewide API data,0
+TX,42-267-30063,,,1,,267,Kimble,,30.53104,-99.90534,,,unknown,plugged,plug,,,,,1974-11,2012,0,RRC well layers + Statewide API data,0
+TX,42-267-30064,,,1,,267,Kimble,,30.46126,-99.89892,,,unknown,plugged,plug,,,,,1974-02,1674,0,RRC well layers + Statewide API data,0
+TX,42-267-30065,JOHNSON #1,JOHNSON,1,ST. CLAIR ENERGY CORPORATION,267,Kimble,DOREEN (STRAWN 1200),30.40324,-99.82028,,,oil_gas,plugged,plug,,,,1973-12,2002-02,1530,0,RRC well layers + Statewide API data,0
+TX,42-267-30066,,,1,,267,Kimble,,30.55825,-99.88495,,,unknown,plugged,plug,,,,,1973-11,2006,0,RRC well layers + Statewide API data,0
+TX,42-267-30068,"STEVENSON, COKE R., JR. #2","STEVENSON, COKE R., JR.",2,MWJ PRODUCING COMPANY,267,Kimble,SHAJUMAR (CANYON),30.47353,-99.92284,,,gas,plugged,plug,,,,,1980-10,2055,0,RRC well layers + Statewide API data,0
+TX,42-267-30069,,,1,,267,Kimble,,30.58241,-99.91109,,,unknown,plugged,plug,,,,,1973-11,2450,0,RRC well layers + Statewide API data,0
+TX,42-267-30070,,,1,,267,Kimble,,30.56201,-99.94366,,,unknown,plugged,plug,,,,,1973-11,2521,0,RRC well layers + Statewide API data,0
+TX,42-267-30071,,,1,,267,Kimble,,30.34429,-99.98812,,,unknown,plugged,plug,,,,,1977-03,2405,0,RRC well layers + Statewide API data,0
+TX,42-267-30072,WEISENBURG #1,WEISENBURG,1,"NORWOOD, A. N., INC.",267,Kimble,THORN (CANYON SAND),30.40976,-99.94103,,,gas,plugged,plug,,,,,1975-07,2232,0,RRC well layers + Statewide API data,0
+TX,42-267-30073,,,1,,267,Kimble,,30.43173,-100.01976,,,unknown,plugged,plug,,,,,1974-05,2857,0,RRC well layers + Statewide API data,0
+TX,42-267-30074,,,1,,267,Kimble,,30.31954,-99.76448,,,unknown,plugged,plug,,,,,1974-08,3250,0,RRC well layers + Statewide API data,0
+TX,42-267-30075,,,1,,267,Kimble,,30.50279,-99.79036,,,unknown,plugged,plug,,,,,1974-02,1463,0,RRC well layers + Statewide API data,0
+TX,42-267-30076,,,5,,267,Kimble,,30.5009,-99.88433,,,unknown,plugged,plug,,,,,1974-03,1850,0,RRC well layers + Statewide API data,0
+TX,42-267-30077,,,2,,267,Kimble,,30.58082,-99.89184,,,unknown,plugged,plug,,,,,1974-07,2058,0,RRC well layers + Statewide API data,0
+TX,42-267-30079,JOHNSON #2,JOHNSON,2,"ST. CLAIR, D. W.",267,Kimble,DOREEN (ADAMS BRANCH),30.39827,-99.82921,,,gas,plugged,plug,,,,,1984-03,1208,0,RRC well layers + Statewide API data,0
+TX,42-267-30080,,,1,,267,Kimble,,30.55333,-99.93298,,,unknown,plugged,plug,,,,,1974-08,2343,0,RRC well layers + Statewide API data,0
+TX,42-267-30081,,,1,,267,Kimble,,30.40767,-99.93687,,,unknown,plugged,plug,,,,,1975-07,1827,0,RRC well layers + Statewide API data,0
+TX,42-267-30082,,,1,,267,Kimble,,30.41045,-99.93727,,,unknown,plugged,plug,,,,,1975-07,1793,0,RRC well layers + Statewide API data,0
+TX,42-267-30083,,,1,,267,Kimble,,30.56267,-99.7656,,,unknown,plugged,plug,,,,,1974-05,2200,0,RRC well layers + Statewide API data,0
+TX,42-267-30084,,,1,,267,Kimble,,30.45404,-99.87749,,,unknown,plugged,plug,,,,,1974-09,1550,0,RRC well layers + Statewide API data,0
+TX,42-267-30085,,,2,,267,Kimble,,30.40636,-99.94074,,,unknown,plugged,plug,,,,,1974-07,1832,0,RRC well layers + Statewide API data,0
+TX,42-267-30086,,,2,,267,Kimble,,30.52933,-99.89981,,,unknown,plugged,plug,,,,,1974-09,1820,0,RRC well layers + Statewide API data,0
+TX,42-267-30087,,,1,,267,Kimble,,30.30021,-99.94415,,,unknown,plugged,plug,,,,,1974-09,1375,0,RRC well layers + Statewide API data,0
+TX,42-267-30088,,,1,,267,Kimble,,30.36562,-99.96587,,,unknown,plugged,plug,,,,,1976-03,2304,0,RRC well layers + Statewide API data,0
+TX,42-267-30089,,,1,,267,Kimble,,30.35203,-100.11067,,,unknown,plugged,plug,,,,,1974-10,2075,0,RRC well layers + Statewide API data,0
+TX,42-267-30090,,,1,,267,Kimble,,30.53844,-100.08025,,,unknown,plugged,plug,,,,,1975-05,3050,0,RRC well layers + Statewide API data,0
+TX,42-267-30091,,,1,,267,Kimble,,30.42443,-99.93699,,,unknown,plugged,plug,,,,,1974-11,2200,0,RRC well layers + Statewide API data,0
+TX,42-267-30092,,,1,,267,Kimble,,30.53477,-99.89209,,,unknown,plugged,plug,,,,,1974-10,1939,0,RRC well layers + Statewide API data,0
+TX,42-267-30093,BRIGHTWELL #1,BRIGHTWELL,1,"BRIGHTWELL, CHARLES R.",267,Kimble,DOREEN (ADAMS BRANCH),30.35298,-99.88128,,,gas,plugged,plug,,,,1974-11,2001-12,1300,0,RRC well layers + Statewide API data,0
+TX,42-267-30094,,,2,,267,Kimble,,30.56213,-99.85485,,,unknown,plugged,plug,,,,,1974-11,1600,0,RRC well layers + Statewide API data,0
+TX,42-267-30095,,,3,,267,Kimble,,30.47061,-99.91764,,,unknown,plugged,plug,,,,,1974-12,2063,0,RRC well layers + Statewide API data,0
+TX,42-267-30096,,,1,,267,Kimble,,30.59452,-99.7873,,,unknown,plugged,plug,,,,,1974-11,2100,0,RRC well layers + Statewide API data,0
+TX,42-267-30097,PFLUGER #3,PFLUGER,3,TEXAS OIL & GAS CORP.,267,Kimble,"BOLT, NE (STRAWN)",30.61833,-99.80009,,,gas,plugged,plug,,,,,1980-08,2100,0,RRC well layers + Statewide API data,0
+TX,42-267-30098,JOHNSON #3,JOHNSON,3,"ST. CLAIR, D. W.",267,Kimble,DOREEN (ADAMS BRANCH),30.39856,-99.83415,,,gas,plugged,plug,,,,,1984-03,509,0,RRC well layers + Statewide API data,0
+TX,42-267-30099,BAILEY -B- #1,BAILEY -B-,1,TEXAS OIL & GAS CORP.,267,Kimble,BASS (STRAWN 2400),30.47959,-100.08788,,,gas,plugged,plug,,,,1974-12,1976-06,2800,0,RRC well layers + Statewide API data,0
+TX,42-267-30100,,,1,,267,Kimble,,30.45843,-99.80062,,,unknown,plugged,plug,,,,,1976-11,954,0,RRC well layers + Statewide API data,0
+TX,42-267-30101,,,1,,267,Kimble,,30.4585,-99.80497,,,unknown,plugged,plug,,,,,1976-11,845,0,RRC well layers + Statewide API data,0
+TX,42-267-30102,,,1,,267,Kimble,,30.46687,-99.79261,,,unknown,plugged,plug,,,,,1976-11,935,0,RRC well layers + Statewide API data,0
+TX,42-267-30103,RUST RANCH #1,RUST RANCH,1,NORTH CONCHO RECLAMATION,267,Kimble,RUST RANCH (2340),30.66633,-99.93804,,,oil,plugged,plug,,,,1975-05,2002-03,3356,0,RRC well layers + Statewide API data,0
+TX,42-267-30104,,,2,,267,Kimble,,30.35361,-99.87163,,,unknown,plugged,plug,,,,,1975-02,832,0,RRC well layers + Statewide API data,0
+TX,42-267-30105,,,1,,267,Kimble,,30.35903,-99.88329,,,unknown,plugged,plug,,,,,1975-02,770,0,RRC well layers + Statewide API data,0
+TX,42-267-30106,,,2,,267,Kimble,,30.34972,-99.89235,,,unknown,plugged,plug,,,,,1975-02,750,0,RRC well layers + Statewide API data,0
+TX,42-267-30107,,,1,,267,Kimble,,30.58964,-99.88776,,,unknown,plugged,plug,,,,,1975-05,2217,0,RRC well layers + Statewide API data,0
+TX,42-267-30108,,,1,,267,Kimble,,30.38476,-99.87721,,,unknown,plugged,plug,,,,,1975-10,1160,0,RRC well layers + Statewide API data,0
+TX,42-267-30109,,,1,,267,Kimble,,30.46601,-99.77455,,,unknown,plugged,plug,,,,,1975-04,1377,0,RRC well layers + Statewide API data,0
+TX,42-267-30110,"WENDT, JACK TRUSTEE #1","WENDT, JACK TRUSTEE",1,"GEDCO OIL & GAS, INC.",267,Kimble,DOREEN (PENN.),30.4555,-99.77378,,,gas,plugged,plug,,,,,1993-08,1504,0,RRC well layers + Statewide API data,0
+TX,42-267-30111,,,1,,267,Kimble,,30.43103,-99.77036,,,unknown,plugged,plug,,,,,1975-08,1490,0,RRC well layers + Statewide API data,0
+TX,42-267-30112,"RAGLAND, HELLINE & JON #1","RAGLAND, HELLINE & JON",1,GLENDA PETROLEUM CORP.,267,Kimble,DOREEN SHALLOW (BUCK),30.47488,-99.7742,,,gas,plugged,plug,,,,,1987-02,1320,0,RRC well layers + Statewide API data,0
+TX,42-267-30113,JOHNSON #4,JOHNSON,4,"ST. CLAIR, D. W.",267,Kimble,,30.40572,-99.82596,,,unknown,dry,plug,,,,,,763,0,RRC well layers + Statewide API data,0
+TX,42-267-30115,,,4,,267,Kimble,,30.47565,-99.92025,,,unknown,plugged,plug,,,,,1975-09,2100,0,RRC well layers + Statewide API data,0
+TX,42-267-30117,,,A 6,,267,Kimble,,30.48711,-99.89011,,,unknown,plugged,plug,,,,,1975-09,1750,0,RRC well layers + Statewide API data,0
+TX,42-267-30119,JOHNSON #5,JOHNSON,5,ST. CLAIR ENERGY CORPORATION,267,Kimble,DOREEN (ADAMS BRANCH),30.39339,-99.82809,,,gas,plugged,plug,,,,1975-09,2002-02,511,0,RRC well layers + Statewide API data,0
+TX,42-267-30121,,,1,,267,Kimble,,30.57907,-99.81993,,,unknown,plugged,plug,,,,,1976-02,2100,0,RRC well layers + Statewide API data,0
+TX,42-267-30122,NELSON #5701,NELSON,5701,SOUTHERN TRIANGLE OIL CO,267,Kimble,STILLWELL (CANYON),30.35942,-99.96319,,,gas,plugged,plug,,,,,,1750,0,RRC well layers + Statewide API data,0
+TX,42-267-30123,,,1,,267,Kimble,,30.3637,-99.95881,,,unknown,plugged,plug,,,,,1976-02,1800,0,RRC well layers + Statewide API data,0
+TX,42-267-30124,,,1,,267,Kimble,,30.34386,-99.9633,,,unknown,plugged,plug,,,,,1976-01,1800,0,RRC well layers + Statewide API data,0
+TX,42-267-30125,,,1,,267,Kimble,,30.35213,-99.95887,,,unknown,plugged,plug,,,,,1976-02,1800,0,RRC well layers + Statewide API data,0
+TX,42-267-30126,,,1,,267,Kimble,,30.63946,-99.79753,,,unknown,plugged,plug,,,,,1976-02,1620,0,RRC well layers + Statewide API data,0
+TX,42-267-30127,JOHNSON #6,JOHNSON,6,ST. CLAIR ENERGY CORPORATION,267,Kimble,DOREEN (STRAWN 1200),30.39536,-99.83396,,,unknown,plugged,plug,,,,,1984-02,541,0,RRC well layers + Statewide API data,0
+TX,42-267-30128,"KOTHMANN, AWBREY #4","KOTHMANN, AWBREY",4,"KOTHMANN, AWBREY",267,Kimble,KOTHMANN RANCH (STRAWN 1450),30.676,-99.71725,,,gas,plugged,plug,,,,1978-08,2011-04,2200,0,RRC well layers + Statewide API data,0
+TX,42-267-30129,"KOTHMANN, AWBREY #3","KOTHMANN, AWBREY",3,"BROWN, J. R.",267,Kimble,,30.67789,-99.72752,,,gas,plugged,plug,,,,,,3143,0,RRC well layers + Statewide API data,0
+TX,42-267-30130,,,2,,267,Kimble,,30.50118,-99.78417,,,unknown,plugged,plug,,,,,1979-09,1627,0,RRC well layers + Statewide API data,0
+TX,42-267-30131,,,1,,267,Kimble,,30.62971,-99.8248,,,unknown,plugged,plug,,,,,1976-12,2113,0,RRC well layers + Statewide API data,0
+TX,42-267-30132,,,1,,267,Kimble,,30.70036,-99.78077,,,unknown,plugged,plug,,,,,1977-01,1365,0,RRC well layers + Statewide API data,0
+TX,42-267-30133,,,1,,267,Kimble,,30.63203,-99.99293,,,unknown,plugged,plug,,,,,1977-05,3010,0,RRC well layers + Statewide API data,0
+TX,42-267-30134,,,1,,267,Kimble,,30.66185,-100.0135,,,unknown,plugged,plug,,,,,1977-06,3310,0,RRC well layers + Statewide API data,0
+TX,42-267-30136,,,1,,267,Kimble,,30.66366,-99.97242,,,unknown,plugged,plug,,,,,1977-05,2920,0,RRC well layers + Statewide API data,0
+TX,42-267-30138,"KOTHMANN, AWBREY #5","KOTHMANN, AWBREY",5,"KOTHMANN, AWBREY",267,Kimble,KOTHMANN RANCH (STRAWN 1450),30.6845,-99.71539,,,gas,plugged,plug,,,,1979-07,2002-12,3181,0,RRC well layers + Statewide API data,0
+TX,42-267-30139,,,1,,267,Kimble,,30.33293,-99.83299,,,unknown,plugged,plug,,,,,1977-04,3380,0,RRC well layers + Statewide API data,0
+TX,42-267-30140,,,1,,267,Kimble,,30.67856,-99.88584,,,unknown,plugged,plug,,,,,1977-06,2350,0,RRC well layers + Statewide API data,0
+TX,42-267-30142,,,3,,267,Kimble,,30.30884,-99.85871,,,unknown,plugged,plug,,,,,1977-07,1435,0,RRC well layers + Statewide API data,0
+TX,42-267-30143,,,2,,267,Kimble,,30.31973,-99.89367,,,unknown,plugged,plug,,,,,1977-07,1491,0,RRC well layers + Statewide API data,0
+TX,42-267-30144,STEVENSON #1,STEVENSON,1,"LLANO MANAGEMENT COMPANY, INC.",267,Kimble,WILDCAT,30.34364,-99.87705,,,gas,plugged,plug,,,,1977-07,1998-11,1402,0,RRC well layers + Statewide API data,0
+TX,42-267-30288,SMITH #1-55,SMITH,1-55,NRM PETROLEUM CORPORATION,267,Kimble,WILDCAT,30.69647,-99.95213,,,unknown,plugged,plug,,,,,1977-06,2994,0,RRC well layers + Statewide API data,0
+TX,42-267-30289,DUTTON BROS. #1-48,DUTTON BROS.,1-48,NRM PETROLEUM CORPORATION,267,Kimble,WILDCAT,30.66152,-100.00592,,,unknown,plugged,plug,,,,,1977-07,3225,0,RRC well layers + Statewide API data,0
+TX,42-267-30290,,,6,,267,Kimble,,30.47102,-99.92438,,,unknown,plugged,plug,,,,,1977-08,1845,0,RRC well layers + Statewide API data,0
+TX,42-267-30291,"FRANCIS, J. Y. ET AL #1","FRANCIS, J. Y. ET AL",1,"ACIETEROS, LTD.",267,Kimble,WILDCAT,30.52037,-99.92526,,,unknown,plugged,plug,,,,,1978-03,2303,0,RRC well layers + Statewide API data,0
+TX,42-267-30292,"LANGE, FRED M. ET AL #2","LANGE, FRED M. ET AL",2,"CHALMERS OPERATING CO., INC.",267,Kimble,WILDCAT,30.45322,-99.77322,,,unknown,plugged,plug,,,,1978-03,1986-04,1200,0,RRC well layers + Statewide API data,0
+TX,42-267-30293,"TAYLOR, W. M. #1","TAYLOR, W. M.",1,"CHALMERS, JOHN H.",267,Kimble,WILDCAT,30.56513,-99.96715,,,unknown,plugged,plug,,,,,1978-03,2635,0,RRC well layers + Statewide API data,0
+TX,42-267-30294,MURR RANCH #1,MURR RANCH,1,SERS OIL & GAS CO.,267,Kimble,WILDCAT,30.63709,-100.0444,,,unknown,plugged,plug,,,,,1980-02,3567,0,RRC well layers + Statewide API data,0
+TX,42-267-30296,SPILLER #1,SPILLER,1,COMINCO AMERICAN INC.,267,Kimble,WILDCAT,30.66962,-99.90412,,,unknown,plugged,plug,,,,,1978-05,2625,0,RRC well layers + Statewide API data,0
+TX,42-267-30297,SMITH #1,SMITH,1,"KAMLOK, INC.",267,Kimble,ROOSEVELT (STRAWN),30.52978,-100.06099,,,oil,plugged,plug,,,,1978-06,1986-12,3070,0,RRC well layers + Statewide API data,0
+TX,42-267-30298,COWSERT #1,COWSERT,1,COMINCO AMERICAN INC.,267,Kimble,WILDCAT,30.52116,-99.96872,,,unknown,plugged,plug,,,,,1978-04,2631,0,RRC well layers + Statewide API data,0
+TX,42-267-30299,"PRENTICE ""A"" #1","PRENTICE ""A""",1,"KAMLOK, INC.",267,Kimble,PRENTICE (STRAWN),30.44055,-99.98454,,,gas,plugged,plug,,,,1978-12,1986-12,3130,0,RRC well layers + Statewide API data,0
+TX,42-267-30300,"SIMON, CHARLES #1","SIMON, CHARLES",1,COMINCO AMERICAN INC.,267,Kimble,WILDCAT,30.55961,-100.00291,,,unknown,plugged,plug,,,,,1978-04,2957,0,RRC well layers + Statewide API data,0
+TX,42-267-30301,RIECK 'B' #1,RIECK 'B',1,COMINCO AMERICAN INC.,267,Kimble,WILDCAT,30.38638,-100.05807,,,unknown,plugged,plug,,,,,1978-04,4050,0,RRC well layers + Statewide API data,0
+TX,42-267-30303,"KOTHMANN, AWBREY #6","KOTHMANN, AWBREY",6,"KOTHMANN, AWBREY",267,Kimble,KOTHMANN RANCH (STRAWN 1450),30.68715,-99.72904,,,gas,plugged,plug,,,,1985-08,2002-12,2200,0,RRC well layers + Statewide API data,0
+TX,42-267-30304,JOHNSON #9,JOHNSON,9,"ST. CLAIR, D. W.",267,Kimble,DOREEN (STRAWN 1200),30.40237,-99.83418,,,gas,plugged,plug,,,,1978-09,1984-02,1095,0,RRC well layers + Statewide API data,0
+TX,42-267-30305,RIECK C #1,RIECK C,1,COMINCO AMERICAN INC.,267,Kimble,,30.39482,-100.08155,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30306,RICHARDSON #1,RICHARDSON,1,COMINCO AMERICAN INC.,267,Kimble,WILDCAT,30.53599,-99.97639,,,unknown,plugged,plug,,,,,1979-03,2650,0,RRC well layers + Statewide API data,0
+TX,42-267-30307,BRUNS #1,BRUNS,1,"KAMLOK, INC.",267,Kimble,ROOSEVELT (STRAWN),30.52642,-100.05372,,,unknown,plugged,plug,,,,,1979-04,3077,0,RRC well layers + Statewide API data,0
+TX,42-267-30308,"PRENTICE ""A"" #2","PRENTICE ""A""",2,"KAMLOK, INC.",267,Kimble,PRENTICE (STRAWN),30.44766,-99.97599,,,gas,plugged,plug,,,,1980-04,1986-12,2860,0,RRC well layers + Statewide API data,0
+TX,42-267-30309,"SIMON, GENE #1","SIMON, GENE",1,COMINCO AMERICAN INC.,267,Kimble,WILDCAT,30.54477,-100.01785,,,unknown,plugged,plug,,,,,1979-03,2825,0,RRC well layers + Statewide API data,0
+TX,42-267-30310,GARDNER #1,GARDNER,1,"KAMLOK, INC.",267,Kimble,WILDCAT,30.448,-99.99338,,,unknown,plugged,plug,,,,,1979-05,3049,0,RRC well layers + Statewide API data,0
+TX,42-267-30311,SMITH #2,SMITH,2,"KAMLOK, INC.",267,Kimble,ROOSEVELT (STRAWN),30.53173,-100.05912,,,oil,plugged,plug,,,,1979-07,1986-12,3177,0,RRC well layers + Statewide API data,0
+TX,42-267-30312,JOHNSON #10,JOHNSON,10,"ST. CLAIR, D. W.",267,Kimble,WILDCAT,30.40553,-99.81506,,,gas,plugged,plug,,,,,1979-07,2674,0,RRC well layers + Statewide API data,0
+TX,42-267-30313,"KOTHMANN, AWBREY #7","KOTHMANN, AWBREY",7,"BROWN, J. R.",267,Kimble,,30.68814,-99.73561,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30314,"PRENTICE ""A"" #3","PRENTICE ""A""",3,"KAMLOK, INC.",267,Kimble,PRENTICE (STRAWN),30.43316,-99.97621,,,unknown,plugged,plug,,,,,1979-10,2625,0,RRC well layers + Statewide API data,0
+TX,42-267-30315,"GROSENBACHER, MILDA ""A"" #1","GROSENBACHER, MILDA ""A""",1,"KAMLOK, INC.",267,Kimble,,30.53548,-100.05927,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30316,"GROSENBACHER, MILDA ""A"" #2","GROSENBACHER, MILDA ""A""",2,"KAMLOK, INC.",267,Kimble,,30.53804,-100.07221,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30317,"GROSENBACHER, MILDA ""B"" #1","GROSENBACHER, MILDA ""B""",1,"KAMLOK, INC.",267,Kimble,,30.53498,-100.05597,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30318,"PRENTICE ""B"" #1","PRENTICE ""B""",1,"KAMLOK, INC.",267,Kimble,PRENTICE (STRAWN),30.44138,-99.96848,,,gas,plugged,plug,,,,1980-04,1986-12,2625,0,RRC well layers + Statewide API data,0
+TX,42-267-30320,STEVENSON #6,STEVENSON,6,"LLANO MANAGEMENT COMPANY, INC.",267,Kimble,WILDCAT,30.34006,-99.86906,,,gas,plugged,plug,,,,1982-03,2001-10,1430,0,RRC well layers + Statewide API data,0
+TX,42-267-30322,STEVENSON #4,STEVENSON,4,GREAT WESTERN DRILLING COMPANY,267,Kimble,WILDCAT,30.34913,-99.87762,,,unknown,plugged,plug,,,,,1980-01,1420,0,RRC well layers + Statewide API data,0
+TX,42-267-30323,THIERS #1,THIERS,1,"THIERS, O. A. AND OLDHAM, LACY",267,Kimble,KEN (STRAWN 2700),30.48109,-100.11292,,,gas,plugged,plug,,,,1981-05,1986-07,2781,0,RRC well layers + Statewide API data,0
+TX,42-267-30324,WEISENBURG #1,WEISENBURG,1,FORTUNE PRODUCTION CO.,267,Kimble,,30.39039,-99.95716,,,gas,plugged,plug,,,,,,1696,0,RRC well layers + Statewide API data,0
+TX,42-267-30325,STEVENSON #5,STEVENSON,5,"LLANO MANAGEMENT COMPANY, INC.",267,Kimble,,30.33931,-99.87462,,,gas,plugged,plug,,,,,,1630,0,RRC well layers + Statewide API data,0
+TX,42-267-30326,STEVENSON #7,STEVENSON,7,"LLANO MANAGEMENT COMPANY, INC.",267,Kimble,,30.33075,-99.87352,,,unknown,dry,plug,,,,,,1630,0,RRC well layers + Statewide API data,0
+TX,42-267-30327,STEVENSON #8,STEVENSON,8,GREAT WESTERN DRILLING COMPANY,267,Kimble,WILDCAT,30.3324,-99.88442,,,unknown,plugged,plug,,,,,1981-05,1630,0,RRC well layers + Statewide API data,0
+TX,42-267-30328,STEVENSON #9,STEVENSON,9,"LLANO MANAGEMENT COMPANY, INC.",267,Kimble,,30.32287,-99.87746,,,unknown,dry,plug,,,,,,1631,0,RRC well layers + Statewide API data,0
+TX,42-267-30329,STEVENSON #10,STEVENSON,10,GREAT WESTERN DRILLING COMPANY,267,Kimble,WILDCAT,30.31594,-99.87442,,,unknown,plugged,plug,,,,,1981-05,3480,0,RRC well layers + Statewide API data,0
+TX,42-267-30330,STEVENSON #11,STEVENSON,11,"LLANO MANAGEMENT COMPANY, INC.",267,Kimble,,30.34782,-99.86318,,,unknown,dry,plug,,,,,,1640,0,RRC well layers + Statewide API data,0
+TX,42-267-30331,SIMON #1,SIMON,1,"OJB, INC.",267,Kimble,WILDCAT,30.49745,-100.08824,,,unknown,plugged,plug,,,,,1983-03,3053,0,RRC well layers + Statewide API data,0
+TX,42-267-30332,SIMON #3,SIMON,3,"ADCOCK, LEROY",267,Kimble,ROOSEVELT (STRAWN),30.4973,-100.08248,,,oil,plugged,plug,,,,1981-08,2001-12,2889,0,RRC well layers + Statewide API data,0
+TX,42-267-30333,CARDWELL #1,CARDWELL,1,"PITCOCK, INC.",267,Kimble,WILDCAT,30.63713,-99.72414,,,unknown,plugged,plug,,,,,1983-09,3940,0,RRC well layers + Statewide API data,0
+TX,42-267-30334,GROSENBACHER #1,GROSENBACHER,1,"PITCOCK, INC.",267,Kimble,WILDCAT,30.67959,-99.70593,,,unknown,plugged,plug,,,,,1981-08,3898,0,RRC well layers + Statewide API data,0
+TX,42-267-30335,GROSENBACHER #1A,GROSENBACHER,1A,"DAWSON OPERATING CO., INC.",267,Kimble,ROOSEVELT (STRAWN),30.53423,-100.05917,,,unknown,plugged,plug,,,,,1982-05,3000,0,RRC well layers + Statewide API data,0
+TX,42-267-30336,KIMBLE LAND COMPANY #1,KIMBLE LAND COMPANY,1,"PITCOCK, INC.",267,Kimble,WILDCAT,30.66031,-99.7291,,,unknown,plugged,plug,,,,,1983-09,2005,0,RRC well layers + Statewide API data,0
+TX,42-267-30337,"KENNEDY ""24"" #1","KENNEDY ""24""",1,BERRY EXPLORATION CORPORATION,267,Kimble,WILDCAT,30.53208,-99.9497,,,unknown,plugged,plug,,,,,1982-06,2060,0,RRC well layers + Statewide API data,0
+TX,42-267-30338,RIECK #1,RIECK,1,"DAWSON OPERATING CO., INC.",267,Kimble,HENDRICK-KIMBELL (CANYON),30.39083,-100.09972,,,unknown,plugged,plug,,,,,1982-05,2500,0,RRC well layers + Statewide API data,0
+TX,42-267-30339,"BROWN, J. R. #1","BROWN, J. R.",1,"BROWN, J. R.",267,Kimble,,30.67609,-99.51892,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30340,"NOGUESS, J. C. #1","NOGUESS, J. C.",1,"PITCOCK, INC.",267,Kimble,,30.70307,-99.73105,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30341,MOODY #1,MOODY,1,"PITCOCK, INC.",267,Kimble,WILDCAT,30.60392,-99.71955,,,unknown,plugged,plug,,,,,1983-03,2000,0,RRC well layers + Statewide API data,0
+TX,42-267-30342,CAMERON #1,CAMERON,1,"PITCOCK, INC.",267,Kimble,WILDCAT,30.32431,-99.32645,,,unknown,plugged,plug,,,,,1983-04,2005,0,RRC well layers + Statewide API data,0
+TX,42-267-30343,"NETHERY, MAURICE J., JR. #1","NETHERY, MAURICE J., JR.",1,GLENDA PETROLEUM CORP.,267,Kimble,WILDCAT,30.44625,-99.72698,,,unknown,plugged,plug,,,,,1993-12,4000,0,RRC well layers + Statewide API data,0
+TX,42-267-30344,E.L. WADDEL #1 #1,E.L. WADDEL #1,1,GLENDA PETROLEUM CORP,267,Kimble,WILDCAT,30.48303,-99.74937,,,unknown,plugged,plug,,,,,1993-12,3700,0,RRC well layers + Statewide API data,0
+TX,42-267-30345,"GOODALL, ROSS #1","GOODALL, ROSS",1,314 OPERATING,267,Kimble,MAYNARD CREEK (STRAWN),30.47775,-100.06595,,,oil,active,well,,,,1985-01,,4130,0,RRC well layers + Statewide API data,0
+TX,42-267-30346,NEAL #1,NEAL,1,"CARPUS OIL & GAS CO., INC.",267,Kimble,,30.46268,-99.67733,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30347,"GARDNER, BONNIE B. #1","GARDNER, BONNIE B.",1,MARSHALL R. YOUNG OIL CO.,267,Kimble,MAYNARD CREEK (STRAWN),30.47495,-100.06133,,,unknown,plugged,plug,,,,,1985-07,3375,0,RRC well layers + Statewide API data,0
+TX,42-267-30348,FOLEY-BLACKBURN #1,FOLEY-BLACKBURN,1,COTTON JOHN DRILLING CORP.,267,Kimble,WILDCAT,30.52967,-99.77263,,,unknown,plugged,plug,,,,,1985-07,1999,0,RRC well layers + Statewide API data,0
+TX,42-267-30349,"HOLLAND, RUFE #1","HOLLAND, RUFE",1,"YOUNG, MARSHALL R. OIL CO.",267,Kimble,MAYNARD CREEK (STRAWN),30.47533,-100.07572,,,unknown,plugged,plug,,,,,1985-11,3410,0,RRC well layers + Statewide API data,0
+TX,42-267-30350,"ALLISON, BERT #1","ALLISON, BERT",1,"YOUNG, MARSHALL R. OIL CO.",267,Kimble,MAYNARD CREEK (STRAWN) W.C.,30.4646,-100.06977,,,unknown,plugged,plug,,,,,1985-11,2323,0,RRC well layers + Statewide API data,0
+TX,42-267-30351,CAHILL #1,CAHILL,1,LIVELY ENERGY & DEVELOPMENT,267,Kimble,WILDCAT,30.55121,-99.85997,,,unknown,plugged,plug,,,,,1986-02,2000,0,RRC well layers + Statewide API data,0
+TX,42-267-30352,MICHNOFF #1,MICHNOFF,1,"GEDCO OIL & GAS, INC.",267,Kimble,WILDCAT,30.4518,-99.77524,,,unknown,plugged,plug,,,,,1986-03,1120,0,RRC well layers + Statewide API data,0
+TX,42-267-30353,"AKERS, MARGARET #1","AKERS, MARGARET",1,"MCCAMEY, ROBERT L.",267,Kimble,WILDCAT,30.60821,-100.08873,,,unknown,plugged,plug,,,,,1986-11,1830,0,RRC well layers + Statewide API data,0
+TX,42-267-30354,RANDOLPH #1,RANDOLPH,1,PETROMEK OIL CO.,267,Kimble,,30.46505,-99.92529,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30355,"COLLINS, M. #107","COLLINS, M.",107,LEEDE OIL & GAS INC.,267,Kimble,,30.70418,-99.86834,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30356,"MOLESWORTH, J. #109","MOLESWORTH, J.",109,LEEDE OIL & GAS INC.,267,Kimble,,30.56187,-99.91146,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30357,"COLLINS, MARION #1010","COLLINS, MARION",1010,LEEDE OIL & GAS INC.,267,Kimble,WILDCAT,30.70768,-99.86784,,,unknown,plugged,plug,,,,,1989-02,2452,0,RRC well layers + Statewide API data,0
+TX,42-267-30358,"BONES, BEAR #1","BONES, BEAR",1,DIVERSIFIED OPERATING CORP.,267,Kimble,WILDCAT,30.57615,-99.86268,,,unknown,plugged,plug,,,,,1990-04,1838,0,RRC well layers + Statewide API data,0
+TX,42-267-30359,BURT RANCH #1378,BURT RANCH,1378,MEDALLION OIL COMPANY,267,Kimble,WILDCAT,30.36342,-99.8416,,,unknown,plugged,plug,,,,,1993-10,4858,0,RRC well layers + Statewide API data,0
+TX,42-267-30360,VITTLES #1,VITTLES,1,DIVERSIFIED OPERATING CORP.,267,Kimble,,30.42557,-99.90163,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30361,GENTLEFOLK #1,GENTLEFOLK,1,DIVERSIFIED OPERATING CORP.,267,Kimble,WILDCAT,30.55316,-99.71344,,,unknown,plugged,plug,,,,,1990-04,1609,0,RRC well layers + Statewide API data,0
+TX,42-267-30362,BURT RANCH #2093,BURT RANCH,2093,MEDALLION OIL COMPANY,267,Kimble,DOREEN (STRAWN 1200),30.38097,-99.82823,,,oil,plugged,plug,,,,,1993-10,4530,0,RRC well layers + Statewide API data,0
+TX,42-267-30363,ALAMO FREIGHT LINES INC. #1,ALAMO FREIGHT LINES INC.,1,"GASPER RICE RESOURCES, LTD.",267,Kimble,WILDCAT,30.60762,-99.81362,,,oil,plugged,plug,,,,1990-07,2026-03,1396,0,RRC well layers + Statewide API data,0
+TX,42-267-30364,MUDGE #1,MUDGE,1,"ENCON SERVICES, INC.",267,Kimble,WILDCAT,30.51933,-99.89244,,,unknown,plugged,plug,,,,,1991-06,1510,0,RRC well layers + Statewide API data,0
+TX,42-267-30365,MUDGE #1A,MUDGE,1A,WESTWOOD ENERGY INC,267,Kimble,WILDCAT,30.576,-99.94204,,,unknown,plugged,plug,,,,,1991-06,2358,0,RRC well layers + Statewide API data,0
+TX,42-267-30366,RUST RANCH #2,RUST RANCH,2,H-M RESOURCE MANAGEMENT INC.,267,Kimble,WILDCAT,30.66514,-99.93296,,,unknown,plugged,plug,,,,,1991-07,2408,0,RRC well layers + Statewide API data,0
+TX,42-267-30367,WEISENBURG #2,WEISENBURG,2,REMUDA OPERATING COMPANY,267,Kimble,WILDCAT,30.38708,-99.95387,,,unknown,plugged,plug,,,,1991-10,1996-12,1800,0,RRC well layers + Statewide API data,0
+TX,42-267-30368,C.R. BRIGHTWELL #1,C.R. BRIGHTWELL,1,PER-MAC CORP.,267,Kimble,DOREEN (PENN),30.34183,-99.88454,,,unknown,plugged,plug,,,,,1997-07,1500,0,RRC well layers + Statewide API data,0
+TX,42-267-30369,"RANCH, BURT #3","RANCH, BURT",3,MEDALLION OIL COMPANY,267,Kimble,WILDCAT,30.37437,-99.83419,,,unknown,plugged,plug,,,,,1993-02,865,0,RRC well layers + Statewide API data,0
+TX,42-267-30370,C.R. BRIGHTWELL #1A,C.R. BRIGHTWELL,1A,MC2 ENERGY CO.,267,Kimble,DOREEN (PENN),30.34062,-99.88413,,,unknown,plugged,plug,,,,,1997-07,1500,0,RRC well layers + Statewide API data,0
+TX,42-267-30371,C.R. BRIGHTWELL #2,C.R. BRIGHTWELL,2,MC2 ENERGY CO.,267,Kimble,DOREEN (PENN),30.34774,-99.88164,,,unknown,plugged,plug,,,,,1997-07,1500,0,RRC well layers + Statewide API data,0
+TX,42-267-30372,"STEVENSON, COKE R. JR. #12","STEVENSON, COKE R. JR.",12,"LLANO MANAGEMENT COMPANY, INC.",267,Kimble,DOREEN (PENN.),30.34062,-99.8634,,,unknown,plugged,plug,,,,,1998-11,790,0,RRC well layers + Statewide API data,0
+TX,42-267-30373,BURT RANCH #4,BURT RANCH,4,MEDALLION OIL COMPANY,267,Kimble,DOREEN (PENN.),30.38102,-99.83338,,,gas,plugged,plug,,,,1993-02,1994-03,856,0,RRC well layers + Statewide API data,0
+TX,42-267-30374,PAT #1,PAT,1,RODMAN PETROLEUM CORPORATION,267,Kimble,"BOLT, NW (STRAWN 2000)",30.57671,-99.90101,,,unknown,plugged,plug,,,,,1994-06,2243,0,RRC well layers + Statewide API data,0
+TX,42-267-30375,"STEVENSON, COKE R. JR LEASE #13","STEVENSON, COKE R. JR LEASE",13,"LLANO MANAGEMENT COMPANY, INC.",267,Kimble,WILDCAT,30.335,-99.86807,,,unknown,plugged,plug,,,,,2001-10,900,0,RRC well layers + Statewide API data,0
+TX,42-267-30376,"BEIRSCHWALE, DAUNA #1","BEIRSCHWALE, DAUNA",1,"FITZGERALD, KIRBY OIL TRUST",267,Kimble,,30.47954,-99.43672,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30377,WEISENBURG #3,WEISENBURG,3,REMUDA OPERATING COMPANY,267,Kimble,THORN (CANYON SAND),30.39603,-99.95636,,,unknown,plugged,plug,,,,1995-07,1996-11,1774,0,RRC well layers + Statewide API data,0
+TX,42-267-30378,CEDAR SPRINGS #1,CEDAR SPRINGS,1,"GEOSURVEYS, INC.",267,Kimble,WILDCAT,30.47846,-99.42487,,,unknown,plugged,plug,,,,1997-06,1999-04,5716,0,RRC well layers + Statewide API data,0
+TX,42-267-30379,COWSERT #1,COWSERT,1,"LINDEMUTH & ASSOCIATES, INC.",267,Kimble,WILDCAT,30.49373,-99.97627,,,unknown,plugged,plug,,,,,1997-10,2000,0,RRC well layers + Statewide API data,0
+TX,42-267-30380,RUST RANCH #1,RUST RANCH,1,SABRE OIL & GAS CORPORATION,267,Kimble,WILDCAT,30.66957,-100.00585,,,unknown,plugged,plug,,,,,1998-10,3237,0,RRC well layers + Statewide API data,0
+TX,42-267-30381,COWSERT #2,COWSERT,2,"LINDENMUTH & ASSOCIATES, INC.",267,Kimble,WILDCAT,30.52279,-99.97643,,,unknown,plugged,plug,,,,,1999-01,2164,0,RRC well layers + Statewide API data,0
+TX,42-267-30382,BURT #1,BURT,1,BROADWAY OPERATIONG CO INC,267,Kimble,WILDCAT,30.36105,-99.81558,,,unknown,plugged,plug,,,,,2000-09,2920,0,RRC well layers + Statewide API data,0
+TX,42-267-30383,BURT #2,BURT,2,"EVANS, CHARLES W. III",267,Kimble,COMPADRES (STRAWN),30.37277,-99.83267,,,unknown,active,well,,,,2001-06,,2676,0,RRC well layers + Statewide API data,0
+TX,42-267-30384,E. D. MURR #1,E. D. MURR,1,"TECH RESOURCES, INC.",267,Kimble,WILDCAT,30.68546,-100.05634,,,unknown,plugged,plug,,,,,2002-08,5188,0,RRC well layers + Statewide API data,0
+TX,42-267-30385,MUDGE #1,MUDGE,1,"BRITNIC OIL & GAS, INC.",267,Kimble,SHAJUMAR (CANYON),30.52766,-99.89366,,,gas,plugged,plug,,,,2001-09,2003-10,1864,0,RRC well layers + Statewide API data,0
+TX,42-267-30386,MCGUIRE NO. 1 #1,MCGUIRE NO. 1,1,SWARTZ OIL COMPANY,267,Kimble,"BOLT, NW. (STRAWN 2000)",30.58639,-99.91459,,,unknown,plugged,plug,,,,,2002-05,2123,0,RRC well layers + Statewide API data,0
+TX,42-267-30387,MUDGE #2,MUDGE,2,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.52771,-99.88668,,,gas,active,well,,,,2001-09,,1488,0,RRC well layers + Statewide API data,0
+TX,42-267-30388,MOLESWORTH #1,MOLESWORTH,1,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.53589,-99.88503,,,gas,active,well,,,,2002-06,,1680,0,RRC well layers + Statewide API data,0
+TX,42-267-30389,MOLESWORTH #2,MOLESWORTH,2,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.53965,-99.88231,,,gas,active,well,,,,2002-11,,1615,0,RRC well layers + Statewide API data,0
+TX,42-267-30390,MOLESWORTH #3,MOLESWORTH,3,"O.G.P. OPERATING, INC.",267,Kimble,,30.54422,-99.87991,,,unknown,dry,plug,,,,,,1855,0,RRC well layers + Statewide API data,0
+TX,42-267-30391,KOTHMANN #1,KOTHMANN,1,J.W.S.,267,Kimble,KOTHMANN RANCH (STRAWN 1450),30.67643,-99.72149,,,gas,plugged,plug,,,,2003-06,2015-09,1604,0,RRC well layers + Statewide API data,0
+TX,42-267-30392,MOLESWORTH #4,MOLESWORTH,4,"BRITNIC OIL & GAS, INC.",267,Kimble,SHAJUMAR (CANYON),30.54724,-99.88287,,,unknown,plugged,plug,,,,,2003-09,1810,0,RRC well layers + Statewide API data,0
+TX,42-267-30393,MUDGE #3,MUDGE,3,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.52968,-99.87998,,,gas,active,well,,,,2003-08,,1610,0,RRC well layers + Statewide API data,0
+TX,42-267-30394,MOLESWORTH #5,MOLESWORTH,5,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.53361,-99.87686,,,gas,active,well,,,,2003-10,,1630,0,RRC well layers + Statewide API data,0
+TX,42-267-30395,MUDGE #5,MUDGE,5,"BRITNIC OIL & GAS, INC.",267,Kimble,SHAJUMAR (CANYON),30.5251,-99.87771,,,unknown,plugged,plug,,,,,2003-10,1608,0,RRC well layers + Statewide API data,0
+TX,42-267-30396,MUDGE #4,MUDGE,4,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.52875,-99.89036,,,gas,active,well,,,,2003-10,,1605,0,RRC well layers + Statewide API data,0
+TX,42-267-30397,ROHLFS #1,ROHLFS,1,"LINDENMUTH & ASSOCIATES, INC.",267,Kimble,WILDCAT,30.47378,-99.91036,,,unknown,plugged,plug,,,,,2003-11,1900,0,RRC well layers + Statewide API data,0
+TX,42-267-30398,"MCGUIRE ""8"" #1","MCGUIRE ""8""",1,"E.G.L. RESOURCES, INC.",267,Kimble,WILDCAT,30.57527,-99.91255,,,unknown,plugged,plug,,,,,2004-01,2482,0,RRC well layers + Statewide API data,0
+TX,42-267-30399,KOTHMANN #2,KOTHMANN,2,J.W.S.,267,Kimble,KOTHMANN RANCH (STRAWN 1450),30.6722,-99.72247,,,gas,plugged,plug,,,,2004-01,2015-09,1605,0,RRC well layers + Statewide API data,0
+TX,42-267-30400,"PFLUGER ""L"" #1","PFLUGER ""L""",1,J.W.S.,267,Kimble,"BOLT, NE (STRAWN)",30.62253,-99.79811,,,gas,plugged,plug,,,,2003-12,2015-08,2050,0,RRC well layers + Statewide API data,0
+TX,42-267-30401,KOTHMANN #3,KOTHMANN,3,J.W.S.,267,Kimble,KOTHMANN RANCH (STRAWN 1450),30.66746,-99.72457,,,gas,plugged,plug,,,,2004-08,2015-09,1580,0,RRC well layers + Statewide API data,0
+TX,42-267-30402,GRACE #1,GRACE,1,SHA-JAM OPERATING CORP.,267,Kimble,WILDCAT,30.41269,-100.05369,,,oil,plugged,plug,,,,2004-10,2007-10,3280,0,RRC well layers + Statewide API data,0
+TX,42-267-30403,"KOTHMANN ""A"" #1","KOTHMANN ""A""",1,"LECLAIR OPERATING CO., INC.",267,Kimble,KOTHMANN RANCH (STRAWN 1450),30.68334,-99.72008,,,unknown,plugged,plug,,,,,2004-06,1515,0,RRC well layers + Statewide API data,0
+TX,42-267-30404,BOLT #1,BOLT,1,LOS HIJOS DE SANCHEZ J LLC,267,Kimble,SHAJUMAR (CANYON),30.54873,-99.84835,,,gas,shut_in,well,,,,2004-07,,1525,0,RRC well layers + Statewide API data,0
+TX,42-267-30405,CONDRA #1,CONDRA,1,"BRITNIC OIL & GAS, INC.",267,Kimble,,30.54665,-99.85075,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30406,GRACE #2,GRACE,2,SHA-JAM OPERATING CORP.,267,Kimble,WILDCAT,30.41207,-100.05426,,,unknown,plugged,plug,,,,,2004-10,2468,0,RRC well layers + Statewide API data,0
+TX,42-267-30407,BOLT #2,BOLT,2,"BRITNIC OIL & GAS, INC.",267,Kimble,SHAJUMAR (CANYON),30.56224,-99.8494,,,unknown,plugged,plug,,,,,2004-08,1550,0,RRC well layers + Statewide API data,0
+TX,42-267-30408,MUDGE #6,MUDGE,6,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.52206,-99.88429,,,unknown,plugged,plug,,,,,2023-03,1650,0,RRC well layers + Statewide API data,0
+TX,42-267-30409,MOLESWORTH #3 A,MOLESWORTH,3 A,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.54411,-99.87992,,,gas,active,well,,,,2005-02,,1858,0,RRC well layers + Statewide API data,0
+TX,42-267-30410,MUDGE B #1,MUDGE B,1,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.51125,-99.87565,,,gas,plugged,plug,,,,2004-11,2023-03,1555,0,RRC well layers + Statewide API data,0
+TX,42-267-30411,MUDGE B #2,MUDGE B,2,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.50329,-99.87672,30.50329,-99.87673,gas,plugged,plug,,,,2004-11,2023-10,1625,0,RRC well layers + Statewide API data,0
+TX,42-267-30412,GRACE #3,GRACE,3,SHA-JAM OPERATING CORP.,267,Kimble,WILDCAT,30.40921,-100.05064,,,unknown,plugged,plug,,,,,2005-03,2586,0,RRC well layers + Statewide API data,0
+TX,42-267-30413,SMITH #2,SMITH,2,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,WILDCAT,30.52112,-99.87196,,,unknown,plugged,plug,,,,2005-03,2023-03,1498,0,RRC well layers + Statewide API data,0
+TX,42-267-30414,MUDGE B #3,MUDGE B,3,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,SHAJUMAR (CANYON),30.51044,-99.87474,,,gas,shut_in,well,,,,2005-04,,1470,0,RRC well layers + Statewide API data,0
+TX,42-267-30415,BURT #3,BURT,3,"LECLAIR OPERATING CO., INC.",267,Kimble,WILDCAT,30.37634,-99.83668,,,unknown,plugged,plug,,,,,2005-06,1350,0,RRC well layers + Statewide API data,0
+TX,42-267-30416,RIESS #1,RIESS,1,STAPCO OPERATING LLC,267,Kimble,THORN (CANYON SAND),30.38861,-99.94237,,,unknown,plugged,plug,,,,,2005-08,520,0,RRC well layers + Statewide API data,0
+TX,42-267-30417,MUDGE #1,MUDGE,1,STAPCO OPERATING LLC,267,Kimble,SHAJUMAR (CANYON),30.50335,-99.85944,,,unknown,plugged,plug,,,,,2005-09,2000,0,RRC well layers + Statewide API data,0
+TX,42-267-30418,"PFLUGER ""L"" #2","PFLUGER ""L""",2,J.W.S.,267,Kimble,"BOLT, NE (STRAWN)",30.62206,-99.79343,,,gas,plugged,plug,,,,2005-09,2015-08,1675,0,RRC well layers + Statewide API data,0
+TX,42-267-30419,KENNEDY #3,KENNEDY,3,"SOUTHWEST RESOURCES, INC.",267,Kimble,"BOLT, WEST (2000)",30.53016,-99.94581,,,gas,active,well,,,,2005-08,,1910,0,RRC well layers + Statewide API data,0
+TX,42-267-30420,KOTHMAN 90 #1,KOTHMAN 90,1,BRANCH PRODUCTIONS,267,Kimble,KOTHMAN RANCH (STRAWN 950),30.6824,-99.72701,,,unknown,plugged,plug,,,,,2005-10,1465,0,RRC well layers + Statewide API data,0
+TX,42-267-30421,RIESS #1R,RIESS,1R,STAPCO OPERATING LLC,267,Kimble,THORN (CANYON SAND),30.38861,-99.94234,,,unknown,plugged,plug,,,,,2005-12,3000,0,RRC well layers + Statewide API data,0
+TX,42-267-30422,"PFLUGER ""L"" #3","PFLUGER ""L""",3,"LECLAIR OPERATING CO., INC.",267,Kimble,WILDCAT,30.62515,-99.7923,,,unknown,plugged,plug,,,,,2005-10,1700,0,RRC well layers + Statewide API data,0
+TX,42-267-30423,MASON MARTINDALE GROUP #1,MASON MARTINDALE GROUP,1,"SIMPSON ENERGY, INC.",267,Kimble,WILDCAT,30.65522,-100.01304,,,unknown,plugged,plug,,,,,2006-03,3132,0,RRC well layers + Statewide API data,0
+TX,42-267-30424,KOTHMANN #4,KOTHMANN,4,J.W.S.,267,Kimble,KOTHMANN RANCH (STRAWN 1450),30.66986,-99.71952,,,gas,plugged,plug,,,,2006-04,2015-09,1570,0,RRC well layers + Statewide API data,0
+TX,42-267-30425,TRIMBLE-METZLER #1,TRIMBLE-METZLER,1,LOS HIJOS DE SANCHEZ J LLC,267,Kimble,COWSERT (STRAWN),30.6842,-100.10672,,,gas,active,well,,,,2005-12,,3575,0,RRC well layers + Statewide API data,0
+TX,42-267-30426,"PFLUGER ""L"" #4","PFLUGER ""L""",4,J.W.S.,267,Kimble,"BOLT, NE (STRAWN)",30.62487,-99.79541,,,gas,plugged,plug,,,,2006-04,2015-08,1770,0,RRC well layers + Statewide API data,0
+TX,42-267-30427,"PFLUGER ""L"" #5","PFLUGER ""L""",5,"LECLAIR OPERATING CO., INC.",267,Kimble,WILDCAT,30.62632,-99.79931,,,unknown,plugged,plug,,,,,2006-05,1805,0,RRC well layers + Statewide API data,0
+TX,42-267-30428,"KOTHMANN ""88"" #1","KOTHMANN ""88""",1,"DRILL-CO., INC.",267,Kimble,,30.68463,-99.71774,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-267-30429,MASON MARTINDALE GROUP LP #1R,MASON MARTINDALE GROUP LP,1R,"SIMPSON ENERGY, INC.",267,Kimble,WILDCAT,30.65164,-100.01,,,unknown,plugged,plug,,,,,2006-09,2010,0,RRC well layers + Statewide API data,0
+TX,42-267-30430,"PFLUGER ""L"" #6","PFLUGER ""L""",6,J.W.S.,267,Kimble,"BOLT, NE (STRAWN)",30.62836,-99.79577,,,gas,plugged,plug,,,,2007-02,2015-08,1735,0,RRC well layers + Statewide API data,0
+TX,42-267-30431,MASON MARTINDALE GROUP L.P. #2,MASON MARTINDALE GROUP L.P.,2,"SIMPSON ENERGY, INC.",267,Kimble,WILDCAT,30.65174,-100.01019,,,unknown,plugged,plug,,,,,2007-03,3250,0,RRC well layers + Statewide API data,0
+TX,42-267-30432,CSTA RANCH LP #1,CSTA RANCH LP,1,OSBORN HEIRS COMPANY,267,Kimble,WILDCAT,30.30478,-99.95305,,,unknown,plugged,plug,,,,,2007-09,3930,0,RRC well layers + Statewide API data,0
+TX,42-267-30433,SHAJUMAR HOPE #1,SHAJUMAR HOPE,1,SED ENERGY INC.,267,Kimble,WILDCAT,30.4925,-99.89437,,,unknown,plugged,plug,,,,2009-04,2010-04,1557,0,RRC well layers + Statewide API data,0
+TX,42-267-30434,LOZANO A UNIT #1,LOZANO A UNIT,1,CONCHO OILFIELD SERV & OPER CO.,267,Kimble,WILDCAT,30.51081,-99.80778,,,oil,plugged,plug,,,,2010-08,2021-02,1710,0,RRC well layers + Statewide API data,0
+TX,42-267-80008,,,S263,,267,Kimble,,30.52109,-99.87928,,,unknown,plugged,plug,,,,,2012-03,310,0,RRC well layers + Statewide API data,0

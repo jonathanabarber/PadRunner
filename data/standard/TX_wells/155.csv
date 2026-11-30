@@ -1,0 +1,767 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-155-00040,"MERL KINCAID ""A"" #1","MERL KINCAID ""A""",1,BURK ROYALTY CO.,155,Foard,FOARD COUNTY REGULAR,34.16146,-100.01127,,,unknown,plugged,plug,,,,,1985-09,8445,0,RRC well layers + Statewide API data,0
+TX,42-155-00085,RASBERRY /6100 CADDO/ UNIT #204W,RASBERRY /6100 CADDO/ UNIT,204W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.0461,-99.87494,,,injection,active,swd,,,,,,6067,0,RRC well layers + Statewide API data,0
+TX,42-155-00086,RASBERRY /6100 CADDO/ UNIT #205,RASBERRY /6100 CADDO/ UNIT,205,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04616,-99.87863,,,injection,active,swd,,,,2013-10,,87,0,RRC well layers + Statewide API data,0
+TX,42-155-00088,RASBERRY /6100 CADDO/ UNIT #207,RASBERRY /6100 CADDO/ UNIT,207,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.0492,-99.87602,,,oil,plugged,plug,,,,,1986-08,6110,0,RRC well layers + Statewide API data,0
+TX,42-155-00090,RASBERRY /6100 CADDO/ UNIT #209W,RASBERRY /6100 CADDO/ UNIT,209W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04294,-99.86878,,,oil,plugged,plug,,,,,1989-06,6176,0,RRC well layers + Statewide API data,0
+TX,42-155-00091,RASBERRY /6100 CADDO/ UNIT #210W,RASBERRY /6100 CADDO/ UNIT,210W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.0535,-99.88073,,,oil,plugged,plug,,,,,1988-09,6060,0,RRC well layers + Statewide API data,0
+TX,42-155-00098,RASBERRY /6100 CADDO/ UNIT #1404W,RASBERRY /6100 CADDO/ UNIT,1404W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03587,-99.90547,,,injection,active,swd,,,,1976-10,,6280,0,RRC well layers + Statewide API data,0
+TX,42-155-00099,RASBERRY /6100 CADDO/ UNIT #1405,RASBERRY /6100 CADDO/ UNIT,1405,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.0406,-99.91061,,,oil,plugged,plug,,,,,2008-03,6117,0,RRC well layers + Statewide API data,0
+TX,42-155-00109,RASBERRY /6100 CADDO/ UNIT #2001W,RASBERRY /6100 CADDO/ UNIT,2001W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02565,-99.88344,,,oil,active,well,,,,,,6148,0,RRC well layers + Statewide API data,0
+TX,42-155-00113,,,1,,155,Foard,,34.01603,-99.59242,,,unknown,plugged,plug,,,,,1960-07,2516,0,RRC well layers + Statewide API data,0
+TX,42-155-00114,RASBERRY /6100 CADDO/ UNIT #1203W,RASBERRY /6100 CADDO/ UNIT,1203W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04043,-99.89836,,,oil,plugged,plug,,,,,2000-09,6212,0,RRC well layers + Statewide API data,0
+TX,42-155-00116,RASBERRY /6100 CADDO/ UNIT #1305W,RASBERRY /6100 CADDO/ UNIT,1305W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03267,-99.89846,,,injection,active,swd,,,,,,6310,0,RRC well layers + Statewide API data,0
+TX,42-155-00126,RASBERRY /6100 CADDO/ UNIT #903,RASBERRY /6100 CADDO/ UNIT,903,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03989,-99.88917,,,oil,plugged,plug,,,,,,6142,0,RRC well layers + Statewide API data,0
+TX,42-155-00130,RASBERRY /6100 CADDO/ UNIT #1101W,RASBERRY /6100 CADDO/ UNIT,1101W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02929,-99.88902,,,injection,active,swd,,,,,,6132,0,RRC well layers + Statewide API data,0
+TX,42-155-00134,SANDIFER #1D,SANDIFER,1D,GINNINGS COMPANY,155,Foard,"CROWELL, EAST (STRAWN REEF)",33.99115,-99.64702,,,oil,plugged,plug,,,,1997-06,2004-06,5480,0,RRC well layers + Statewide API data,0
+TX,42-155-00136,RASBERRY /6100 CADDO/ UNIT #401,RASBERRY /6100 CADDO/ UNIT,401,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04331,-99.89801,,,oil,active,well,,,,1985-01,,6201,0,RRC well layers + Statewide API data,0
+TX,42-155-00139,RASBERRY /6100 CADDO/ UNIT #404,RASBERRY /6100 CADDO/ UNIT,404,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.043,-99.884,,,injection,active,swd,,,,1995-08,,6100,0,RRC well layers + Statewide API data,0
+TX,42-155-00140,RASBERRY /6100 CADDO/ UNIT #405,RASBERRY /6100 CADDO/ UNIT,405,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04589,-99.88774,,,injection,active,swd,,,,1958-02,,6110,0,RRC well layers + Statewide API data,0
+TX,42-155-00141,RASBERRY /6100 CADDO/ UNIT #406W,RASBERRY /6100 CADDO/ UNIT,406W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04627,-99.88373,,,injection,active,swd,,,,1992-05,,6080,0,RRC well layers + Statewide API data,0
+TX,42-155-00143,RASBERRY /6100 CADDO/ UNIT #408W,RASBERRY /6100 CADDO/ UNIT,408W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04586,-99.89774,,,injection,active,swd,,,,2011-12,,6255,0,RRC well layers + Statewide API data,0
+TX,42-155-00145,RASBERRY /6100 CADDO/ UNIT #302W,RASBERRY /6100 CADDO/ UNIT,302W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04967,-99.88767,,,oil,plugged,plug,,,,,1988-10,6085,0,RRC well layers + Statewide API data,0
+TX,42-155-00151,RASBERRY /6100 CADDO/ UNIT #1201,RASBERRY /6100 CADDO/ UNIT,1201,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03637,-99.89416,,,oil,shut_in,well,,,,1955-08,,6990,0,RRC well layers + Statewide API data,0
+TX,42-155-00152,RASBERRY /6100 CADDO/ UNIT #1302,RASBERRY /6100 CADDO/ UNIT,1302,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03259,-99.89356,34.03116,-99.8886,unknown,permit,well,,,,2014-01,,6175,1,RRC well layers + Statewide API data,0
+TX,42-155-00181,"CARROLL, MILBURN #1","CARROLL, MILBURN",1,"ROSS, DWIGHT M. DRLG. CO., INC.",155,Foard,"CROWELL, N. (CONGL. 2ND)",34.06956,-99.73346,,,oil,plugged,plug,,,,,,6143,0,RRC well layers + Statewide API data,0
+TX,42-155-00186,"MOODY, MABEL HUNTER #1","MOODY, MABEL HUNTER",1,"ROSS, DWIGHT M. DRLG. CO., INC.",155,Foard,"CROWELL, NORTH (DES MOINES)",34.05693,-99.72368,,,oil,plugged,plug,,,,,1983-12,5841,0,RRC well layers + Statewide API data,0
+TX,42-155-00188,"WELCH, JAMES A. #1","WELCH, JAMES A.",1,"WILLIAMS, A. OIL",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.06428,-99.72315,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-00197,"GARRETT, J. A. #1","GARRETT, J. A.",1,SHELL OIL COMPANY,155,Foard,"CROWELL, NORTH (DES MOINES)",34.05706,-99.73746,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-00198,"JOHNSON, G. E. #1","JOHNSON, G. E.",1,"SCHLACHTER, DAVID A.",155,Foard,"CROWELL, NORTH (DES MOINES)",34.05502,-99.74823,,,oil,plugged,plug,,,,,2019-07,5887,0,RRC well layers + Statewide API data,0
+TX,42-155-00199,"JOHNSON, G. E. #2","JOHNSON, G. E.",2,"SCHLACHTER, DAVID A.",155,Foard,"CROWELL, NORTH (DES MOINES)",34.05494,-99.74389,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-00204,WEHBA #1,WEHBA,1,KUEHNE OIL COMPANY,155,Foard,FOARD COUNTY REGULAR,34.05065,-99.75233,,,unknown,plugged,plug,,,,,1990-02,3150,0,RRC well layers + Statewide API data,0
+TX,42-155-00206,"JOHNSON, G. E. #3","JOHNSON, G. E.",3,"SCHLACHTER, DAVID A.",155,Foard,"CROWELL, NORTH (DES MOINES)",34.05528,-99.73784,,,oil,plugged,plug,,,,,,5910,0,RRC well layers + Statewide API data,0
+TX,42-155-00207,"BURSEY, TOM #2","BURSEY, TOM",2,"CANAN, THOMAS C.",155,Foard,"CROWELL, NORTH (DES MOINES)",34.05748,-99.7433,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-00208,"BURSEY, TOM #3","BURSEY, TOM",3,"CANAN, THOMAS C.",155,Foard,"CROWELL, NORTH (DES MOINES)",34.06163,-99.74293,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-00209,"CARROLL, MILBURN #1","CARROLL, MILBURN",1,"ROSS, CATHERINE MOORE",155,Foard,"CROWELL, NORTH (DES MOINES)",34.0573,-99.72641,,,oil,plugged,plug,,,,,1978-04,5950,0,RRC well layers + Statewide API data,0
+TX,42-155-00211,,,1,,155,Foard,,33.928,-99.8522,,,unknown,plugged,plug,,,,,1957-10,2793,0,RRC well layers + Statewide API data,0
+TX,42-155-00218,RASBERRY /6100 CADDO/ UNIT #503W,RASBERRY /6100 CADDO/ UNIT,503W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.0465,-99.9072,,,injection,active,swd,,,,,,6199,0,RRC well layers + Statewide API data,0
+TX,42-155-00220,RASBERRY /6100 CADDO/ UNIT #1802W,RASBERRY /6100 CADDO/ UNIT,1802W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02095,-99.87093,,,injection,active,swd,,,,,,6246,0,RRC well layers + Statewide API data,0
+TX,42-155-00229,"JOHNSON, L. K. #20","JOHNSON, L. K.",20,NWG OPERATING LLC,155,Foard,CHOATE (CANYON),33.95618,-99.9855,,,oil,plugged,plug,,,,,2001-08,4784,0,RRC well layers + Statewide API data,0
+TX,42-155-00232,RASBERRY /6100 CADDO/ UNIT #801W,RASBERRY /6100 CADDO/ UNIT,801W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03251,-99.88091,,,injection,active,swd,,,,,,6184,0,RRC well layers + Statewide API data,0
+TX,42-155-00236,RASBERRY /6100 CADDO/ UNIT #805,RASBERRY /6100 CADDO/ UNIT,805,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.0357,-99.87198,,,oil,active,well,,,,1985-01,,6273,0,RRC well layers + Statewide API data,0
+TX,42-155-00239,RASBERRY /6100 CADDO/ UNIT #808,RASBERRY /6100 CADDO/ UNIT,808,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02825,-99.87192,,,oil,plugged,plug,,,,,1985-01,6202,0,RRC well layers + Statewide API data,0
+TX,42-155-00252,RASBERRY /6100 CADDO/ UNIT #1601W,RASBERRY /6100 CADDO/ UNIT,1601W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02442,-99.86381,,,unknown,plugged,plug,,,,,1988-09,6148,0,RRC well layers + Statewide API data,0
+TX,42-155-00259,RASBERRY /6100 CADDO/ UNIT #214W,RASBERRY /6100 CADDO/ UNIT,214W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.05253,-99.86861,,,oil,plugged,plug,,,,,1988-10,6138,0,RRC well layers + Statewide API data,0
+TX,42-155-00266,"MOODY, MABLE HUNTER #2","MOODY, MABLE HUNTER",2,"ROSS, DWIGHT M. DRLG. CO., INC.",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.06257,-99.7235,,,oil,plugged,plug,,,,,1983-12,5808,0,RRC well layers + Statewide API data,0
+TX,42-155-00270,"BEVERLY, TOM #1","BEVERLY, TOM",1,"SCHLACHTER, DAVID A.",155,Foard,"CROWELL, NORTH (DES MOINES)",34.05517,-99.72662,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-00272,"CARROLL, MILBURN #2","CARROLL, MILBURN",2,"ROSS, CATHERINE MOORE",155,Foard,"CROWELL, NORTH (DES MOINES)",34.0626,-99.72582,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-00273,"MILBURN, CARROLL A #1","MILBURN, CARROLL A",1,"SOCONY MOBIL OIL COMPANY, INC.",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.06448,-99.72568,,,oil,plugged,plug,,,,,1964-01,5805,0,RRC well layers + Statewide API data,0
+TX,42-155-00274,RASBERRY /6100 CADDO/ UNIT #704W,RASBERRY /6100 CADDO/ UNIT,704W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03673,-99.86377,,,oil,plugged,plug,,,,,1988-10,6400,0,RRC well layers + Statewide API data,0
+TX,42-155-00275,"JOHNSON, L. K. #27","JOHNSON, L. K.",27,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95935,-99.99761,,,injection,active,swd,,,,1997-05,,5600,0,RRC well layers + Statewide API data,0
+TX,42-155-00276,"JOHNSON, L. K. #29","JOHNSON, L. K.",29,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.94827,-100.00998,,,oil,plugged,plug,,,,,1987-04,4013,0,RRC well layers + Statewide API data,0
+TX,42-155-00300,MAG-STEELE #1,MAG-STEELE,1,"P-R-O MANAGEMENT, INC.",155,Foard,,33.91153,-99.61101,,,oil_gas,active,well,,,,,,5682,0,RRC well layers + Statewide API data,0
+TX,42-155-00301,BURNETT-TRIANGLE #3,BURNETT-TRIANGLE,3,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.03926,-100.03656,,,oil,plugged,plug,,,,2021-09,2023-08,7000,0,RRC well layers + Statewide API data,0
+TX,42-155-00318,"JOHNSON, L. K. #22","JOHNSON, L. K.",22,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95169,-99.99718,,,oil,plugged,plug,,,,1983-07,1998-10,4500,0,RRC well layers + Statewide API data,0
+TX,42-155-00323,"JOHNSON, L. K. #37","JOHNSON, L. K.",37,NWG OPERATING LLC,155,Foard,"CHOATE, N. (CISCO -K-)",33.96632,-100.01164,,,oil,plugged,plug,,,,,2001-08,4193,0,RRC well layers + Statewide API data,0
+TX,42-155-00334,KUEHN #5,KUEHN,5,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01759,-99.54806,,,gas,active,well,,,,1987-09,,2106,0,RRC well layers + Statewide API data,0
+TX,42-155-00336,"GAMBLE, WAYNE #1","GAMBLE, WAYNE",1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00396,-99.54194,,,gas,active,well,,,,1986-08,,2070,0,RRC well layers + Statewide API data,0
+TX,42-155-00338,"MATTHEWS, J. F. #4","MATTHEWS, J. F.",4,BRECKENRIDGE SALVAGE&SUPPLY CO.,155,Foard,THALIA (CISCO),34.013,-99.54042,,,oil_gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-00347,"MATTHEWS, J. F. JR. #1","MATTHEWS, J. F. JR.",1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01718,-99.53896,,,gas,active,well,,,,1976-06,,1011,0,RRC well layers + Statewide API data,0
+TX,42-155-00378,"JOHNSON, L. K. #26","JOHNSON, L. K.",26,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95574,-100.0121,,,oil,plugged,plug,,,,,2011-04,3825,0,RRC well layers + Statewide API data,0
+TX,42-155-00380,"JOHNSON, L. K. #25","JOHNSON, L. K.",25,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.9555,-100.00397,,,oil,plugged,plug,,,,,2020-02,4500,0,RRC well layers + Statewide API data,0
+TX,42-155-00383,"JOHNSON, L. K. #2","JOHNSON, L. K.",2,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.94926,-99.9935,,,oil,plugged,plug,,,,,2005-05,4128,0,RRC well layers + Statewide API data,0
+TX,42-155-00386,BONNIE GAMBLE #1,BONNIE GAMBLE,1,CORVETTE OIL CORPORATION,155,Foard,THALIA (WICHITA FALLS),34.00979,-99.54058,,,gas,plugged,plug,,,,1951-12,1999-01,904,0,RRC well layers + Statewide API data,0
+TX,42-155-00387,"MATTHEWS, J. F. #7","MATTHEWS, J. F.",7,BRECKENRIDGE SALVAGE&SUPPLY CO.,155,Foard,THALIA (CISCO),34.0155,-99.53733,,,gas,plugged,plug,,,,,,1750,0,RRC well layers + Statewide API data,0
+TX,42-155-00388,,,6,,155,Foard,,34.01218,-99.53706,,,unknown,plugged,plug,,,,,1954-12,2059,0,RRC well layers + Statewide API data,0
+TX,42-155-00390,"TARVER, NETTIE #2","TARVER, NETTIE",2,CORVETTE OIL CORPORATION,155,Foard,FOARD COUNTY REGULAR,34.0082,-99.54086,,,oil,plugged,plug,,,,,1969-08,2006,0,RRC well layers + Statewide API data,0
+TX,42-155-00394,"TARVER, NETTIE #3","TARVER, NETTIE",3,CORVETTE OIL CORPORATION,155,Foard,FOARD COUNTY REGULAR,34.00647,-99.54018,,,oil,plugged,plug,,,,,1974-12,1497,0,RRC well layers + Statewide API data,0
+TX,42-155-00454,"JOHNSON, L. K. #33","JOHNSON, L. K.",33,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95931,-100.0076,,,oil,plugged,plug,,,,1997-05,2011-08,4032,0,RRC well layers + Statewide API data,0
+TX,42-155-00455,"JOHNSON, L. K. #42","JOHNSON, L. K.",42,NWG OPERATING LLC,155,Foard,"CHOATE, N. (CISCO -K-)",33.97169,-100.02757,,,oil,plugged,plug,,,,,2006-10,4050,0,RRC well layers + Statewide API data,0
+TX,42-155-00458,"JOHNSON, L. K. #39","JOHNSON, L. K.",39,NWG OPERATING LLC,155,Foard,"CHOATE, N. (CISCO -K-)",33.97046,-100.0188,,,oil,plugged,plug,,,,,2011-04,4291,0,RRC well layers + Statewide API data,0
+TX,42-155-00459,"JOHNSON, L. K. #38","JOHNSON, L. K.",38,NWG OPERATING LLC,155,Foard,"CHOATE, N. (CISCO -K-)",33.96874,-100.0147,,,oil,plugged,plug,,,,,2011-04,4291,0,RRC well layers + Statewide API data,0
+TX,42-155-00460,"JOHNSON, L. K. #32","JOHNSON, L. K.",32,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.96377,-100.00332,,,unknown,plugged,plug,,,,,2011-04,4110,0,RRC well layers + Statewide API data,0
+TX,42-155-00466,"CAMPBELL ""B"" #B1","CAMPBELL ""B""",B1,"STAHL PETRO., CO.",155,Foard,WILDCAT,33.99136,-99.64385,,,unknown,plugged,plug,,,,,1997-11,3400,0,RRC well layers + Statewide API data,0
+TX,42-155-00472,,,6,,155,Foard,,34.00649,-99.53807,,,unknown,plugged,plug,,,,,1956-04,1560,0,RRC well layers + Statewide API data,0
+TX,42-155-00475,,,9,,155,Foard,,34.00989,-99.53446,,,unknown,plugged,plug,,,,,1956-06,2050,0,RRC well layers + Statewide API data,0
+TX,42-155-00479,,,1,,155,Foard,,34.01904,-99.53895,,,oil,plugged,plug,,,,,1954-08,2545,0,RRC well layers + Statewide API data,0
+TX,42-155-00491,,,1,,155,Foard,,34.0152,-99.60216,,,unknown,plugged,plug,,,,,1941-07,2350,0,RRC well layers + Statewide API data,0
+TX,42-155-00497,,,2,,155,Foard,,34.01322,-99.54162,,,unknown,plugged,plug,,,,,1950-03,1974,0,RRC well layers + Statewide API data,0
+TX,42-155-20001,"MOORE, RACHEL #1364","MOORE, RACHEL",1364,"JOHNSON, WILLIAM D.",155,Foard,WILDCAT,34.06357,-99.66106,,,unknown,plugged,plug,,,,2002-04,2006-11,5860,0,RRC well layers + Statewide API data,0
+TX,42-155-20006,"JOHNSON, L. K. #47","JOHNSON, L. K.",47,KUEHNE OIL COMPANY,155,Foard,,33.97383,-100.03692,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-20008,RASBERRY /6100 CADDO/ UNIT #3S,RASBERRY /6100 CADDO/ UNIT,3S,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03985,-99.8979,,,injection,active,swd,,,,2012-05,,8122,0,RRC well layers + Statewide API data,0
+TX,42-155-30005,RASBERRY /6100 CADDO/ UNIT #1WS,RASBERRY /6100 CADDO/ UNIT,1WS,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04067,-99.87692,,,unknown,plugged,plug,,,,1970-04,1990-11,4100,0,RRC well layers + Statewide API data,0
+TX,42-155-30006,"JOHNSON, L. K. #50","JOHNSON, L. K.",50,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95497,-99.99765,,,oil,active,well,,,,2013-01,,4100,0,RRC well layers + Statewide API data,0
+TX,42-155-30007,"JOHNSON, L. K. #49 L","JOHNSON, L. K.",49 L,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95172,-100.00348,,,injection,active,swd,,,,1999-06,,4300,0,RRC well layers + Statewide API data,0
+TX,42-155-30009,"JOHNSON, L. K. #51","JOHNSON, L. K.",51,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95559,-100.00815,,,oil,plugged,plug,,,,1999-06,2012-08,4000,0,RRC well layers + Statewide API data,0
+TX,42-155-30018,RASBERRY /6100 CADDO/ UNIT #2WS,RASBERRY /6100 CADDO/ UNIT,2WS,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04696,-99.90629,,,unknown,plugged,plug,,,,,1986-10,4188,0,RRC well layers + Statewide API data,0
+TX,42-155-30023,"GAMBLE, LUCY #1","GAMBLE, LUCY",1,"RAMSEY, WALTER E.",155,Foard,"THALIA, W. (CANYON)",34.0161,-99.60317,,,oil,plugged,plug,,,,1972-03,1997-10,2310,0,RRC well layers + Statewide API data,0
+TX,42-155-30025,"GAMBLE, LUCY #2","GAMBLE, LUCY",2,"RAMSEY, WALTER E.",155,Foard,"THALIA, W. (CANYON)",34.01795,-99.60099,,,oil,plugged,plug,,,,1972-04,1997-10,2350,0,RRC well layers + Statewide API data,0
+TX,42-155-30026,"GAMBLE, LUCY #4","GAMBLE, LUCY",4,"RAMSEY, WALTER E.",155,Foard,"THALIA, W. (CANYON)",34.01609,-99.60099,,,oil,plugged,plug,,,,1972-04,1997-10,2373,0,RRC well layers + Statewide API data,0
+TX,42-155-30027,"GAMBLE, LUCY #3","GAMBLE, LUCY",3,"RAMSEY, WALTER E.",155,Foard,"THALIA, W. (CANYON)",34.01797,-99.60317,,,oil_gas,plugged,plug,,,,1972-05,1997-10,2336,0,RRC well layers + Statewide API data,0
+TX,42-155-30028,"GAMBLE, LUCY #5","GAMBLE, LUCY",5,"RAMSEY, WALTER E.",155,Foard,"THALIA, W. (CANYON)",34.01426,-99.59791,,,unknown,plugged,plug,,,,1972-05,1997-10,2240,0,RRC well layers + Statewide API data,0
+TX,42-155-30033,"MOORE, CLEMMIE #1","MOORE, CLEMMIE",1,"W.T. WAGGONER ESTATE, INC.",155,Foard,FOARD COUNTY REGULAR,34.05068,-99.5254,,,oil,plugged,plug,,,,2007-07,2023-06,4338,0,RRC well layers + Statewide API data,0
+TX,42-155-30042,"GAMBLE, S. V. #2","GAMBLE, S. V.",2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01236,-99.54657,,,gas,active,well,,,,2001-03,,2110,0,RRC well layers + Statewide API data,0
+TX,42-155-30052,"MATTHEWS, J. F., JR #2","MATTHEWS, J. F., JR",2,CORVETTE OIL CORPORATION,155,Foard,THALIA (WICHITA FALLS),34.02078,-99.53875,,,gas,plugged,plug,,,,1976-07,1998-04,10115,0,RRC well layers + Statewide API data,0
+TX,42-155-30054,"MATUS, J. JR. #2","MATUS, J. JR.",2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01929,-99.53328,,,gas,plugged,plug,,,,1976-06,2013-08,1019,0,RRC well layers + Statewide API data,0
+TX,42-155-30055,EKERN #1,EKERN,1,"MENASCO, J.",155,Foard,HANAGAN (DES MOINES),34.02199,-99.84134,,,oil,plugged,plug,,,,1976-08,2007-06,6325,0,RRC well layers + Statewide API data,0
+TX,42-155-30063,BOWEN -A- #3WD,BOWEN -A-,3WD,"CHISHOLM OPERATING, INC.",155,Foard,HANAGAN (DES MOINES),34.02204,-99.83772,,,unknown,plugged,plug,,,,,2010-09,615,0,RRC well layers + Statewide API data,0
+TX,42-155-30064,KUEHN-THOMPSON #1,KUEHN-THOMPSON,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00901,-99.55317,,,gas,active,well,,,,2000-03,,2150,0,RRC well layers + Statewide API data,0
+TX,42-155-30192,"THOMPSON, DAISY MAE #1","THOMPSON, DAISY MAE",1,BRIDWELL OIL CO.,155,Foard,,34.05781,-99.76549,,,unknown,plugged,plug,,,,,1977-12,,0,RRC well layers + Statewide API data,0
+TX,42-155-30193,"MOORE, CLEMMIE #1 A","MOORE, CLEMMIE",1 A,"W.T. WAGGONER ESTATE, INC.",155,Foard,FOARD COUNTY REGULAR,34.04986,-99.51868,,,oil,plugged,plug,,,,2013-07,2018-06,4371,0,RRC well layers + Statewide API data,0
+TX,42-155-30194,"JOHNSON, JAMES GLYNDON #1","JOHNSON, JAMES GLYNDON",1,SAFARI DRILLING COMPANY,155,Foard,,33.99731,-99.752,,,unknown,plugged,plug,,,,,1978-01,,0,RRC well layers + Statewide API data,0
+TX,42-155-30195,"STEELE, JESSIE LEE #1","STEELE, JESSIE LEE",1,"P-R-O MANAGEMENT, INC.",155,Foard,,33.91245,-99.61376,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30196,"JOHNSON, J. G. #1-469","JOHNSON, J. G.",1-469,SAFARI DRILLING COMPANY,155,Foard,,34.06799,-99.7474,,,unknown,plugged,plug,,,,,1978-05,,0,RRC well layers + Statewide API data,0
+TX,42-155-30197,"INGLE, C. ""A"" #1","INGLE, C. ""A""",1,ALPHA EXPLORATION CO.,155,Foard,,34.02724,-99.64234,,,oil,plugged,plug,,,,,,3668,0,RRC well layers + Statewide API data,0
+TX,42-155-30198,"GAMBLE, BONNIE #3","GAMBLE, BONNIE",3,CORVETTE OIL CORPORATION,155,Foard,THALIA (CISCO),34.01312,-99.54362,,,gas,plugged,plug,,,,1978-02,2002-06,2094,0,RRC well layers + Statewide API data,0
+TX,42-155-30199,"CREWS, G. G. #1","CREWS, G. G.",1,GUNN OIL COMPANY,155,Foard,,34.00675,-99.64349,,,unknown,plugged,plug,,,,,1978-08,,0,RRC well layers + Statewide API data,0
+TX,42-155-30201,"INGLE, C. -A- #2","INGLE, C. -A-",2,BRIDWELL OIL CO.,155,Foard,FOARD COUNTY REGULAR,34.02956,-99.64363,,,oil,active,well,,,,1994-03,,3032,0,RRC well layers + Statewide API data,0
+TX,42-155-30202,"FOX, VERA #1","FOX, VERA",1,TRANSIERRA EXPLORATION CORP.,155,Foard,,33.9168,-99.64244,,,unknown,plugged,plug,,,,,1978-10,,0,RRC well layers + Statewide API data,0
+TX,42-155-30203,"THOMPSON, GEORGE ET AL #1","THOMPSON, GEORGE ET AL",1,"MENASCO, J.",155,Foard,OLGA JO (6200),34.09583,-99.95134,,,oil,plugged,plug,,,,1982-04,1996-06,7449,0,RRC well layers + Statewide API data,0
+TX,42-155-30205,"JOHNSON, W. B. #1-32","JOHNSON, W. B.",1-32,INDIAN WELLS OIL COMPANY,155,Foard,,34.08013,-99.88687,,,unknown,plugged,plug,,,,,1978-11,,0,RRC well layers + Statewide API data,0
+TX,42-155-30207,"RAMSEY, WALTER #1","RAMSEY, WALTER",1,"ELLIS, KEN OIL CO.",155,Foard,,34.0252,-99.62722,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30208,KINCAID-SPEER #1,KINCAID-SPEER,1,SAFARI DRILLING COMPANY,155,Foard,,33.9581,-99.73486,,,unknown,plugged,plug,,,,,1979-02,,0,RRC well layers + Statewide API data,0
+TX,42-155-30209,DOWNING #1,DOWNING,1,BURNS PETROLEUM,155,Foard,,33.90769,-99.63575,,,gas,plugged,plug,,,,,1979-03,,0,RRC well layers + Statewide API data,0
+TX,42-155-30210,"GAMBLE, BONNIE #4","GAMBLE, BONNIE",4,CORVETTE OIL CORPORATION,155,Foard,THALIA (WICHITA FALLS),34.01121,-99.54189,,,gas,plugged,plug,,,,1979-04,2000-03,2094,0,RRC well layers + Statewide API data,0
+TX,42-155-30211,"INGLE, C. -A- #3","INGLE, C. -A-",3,BRIDWELL OIL CO.,155,Foard,FOARD COUNTY REGULAR,34.02902,-99.64044,,,oil,active,well,,,,1979-05,,3252,0,RRC well layers + Statewide API data,0
+TX,42-155-30212,"HAMMONDS, FRED #1","HAMMONDS, FRED",1,"ENR OPERATING, LLC",155,Foard,MAIN (CANYON),34.03808,-99.4782,,,oil,active,well,,,,1995-07,,3212,0,RRC well layers + Statewide API data,0
+TX,42-155-30213,"RAMSEY, W. E. #1","RAMSEY, W. E.",1,ALPHA EXPLORATION CO.,155,Foard,,34.00702,-99.58634,,,unknown,plugged,plug,,,,,1979-05,,0,RRC well layers + Statewide API data,0
+TX,42-155-30214,HARTIN #1A,HARTIN,1A,"TOWN SEND COMPANY, THE",155,Foard,WILDCAT,34.0132,-99.64414,,,unknown,plugged,plug,,,,,1994-08,,0,RRC well layers + Statewide API data,0
+TX,42-155-30216,"HALBURT, G. #1","HALBURT, G.",1,H-M OIL COMPANY,155,Foard,,33.90961,-99.93669,,,unknown,plugged,plug,,,,,1979-05,,0,RRC well layers + Statewide API data,0
+TX,42-155-30217,BARBER ESTATE #1,BARBER ESTATE,1,"MENASCO, J.",155,Foard,RASBERRY (CADDO 6100),34.06426,-99.8282,,,oil,plugged,plug,,,,1979-07,1994-04,6202,0,RRC well layers + Statewide API data,0
+TX,42-155-30218,"INGLE, C. ""A"" #4","INGLE, C. ""A""",4,ALPHA EXPLORATION CO.,155,Foard,,34.03125,-99.64205,,,unknown,plugged,plug,,,,,1979-08,,0,RRC well layers + Statewide API data,0
+TX,42-155-30219,"ORR, C. ""A"" #1","ORR, C. ""A""",1,ALPHA EXPLORATION CO.,155,Foard,,34.03123,-99.63611,,,unknown,plugged,plug,,,,,1979-08,,0,RRC well layers + Statewide API data,0
+TX,42-155-30220,STEELE #1,STEELE,1,BURNS PETROLEUM,155,Foard,,33.90388,-99.62834,,,unknown,plugged,plug,,,,,1979-09,,0,RRC well layers + Statewide API data,0
+TX,42-155-30221,BIRD-SANDIFER UNIT #1,BIRD-SANDIFER UNIT,1,"MID-CONTINENTAL EXPLORATION,INC.",155,Foard,,33.99595,-99.61762,,,unknown,dry,plug,,,,,,1413,0,RRC well layers + Statewide API data,0
+TX,42-155-30223,"JOHNSON, G. E. #4","JOHNSON, G. E.",4,"SCHLACHTER, DAVID A.",155,Foard,,34.05519,-99.7416,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30224,EKERN #1,EKERN,1,"MENASCO, J.",155,Foard,RASBERRY (CADDO 6100),34.05754,-99.83219,,,oil,plugged,plug,,,,1979-10,1994-04,6113,0,RRC well layers + Statewide API data,0
+TX,42-155-30225,"WARNER, E. H. #1","WARNER, E. H.",1,"WILLIAMS, A. OIL",155,Foard,OLGA JO (6200),34.09606,-99.94681,,,oil,active,well,,,,1980-02,,6547,0,RRC well layers + Statewide API data,0
+TX,42-155-30226,"EASLEY, FAY #1","EASLEY, FAY",1,"BAXTER, KELLY H.",155,Foard,OLGA JO (6200),34.09231,-99.94694,,,oil,plugged,plug,,,,1979-10,1987-11,6500,0,RRC well layers + Statewide API data,0
+TX,42-155-30227,BEVERLY #1,BEVERLY,1,"STROUBE, REIFF & LEWIS",155,Foard,,34.05455,-99.73091,,,unknown,plugged,plug,,,,,1980-11,,0,RRC well layers + Statewide API data,0
+TX,42-155-30228,"GARRETT, J. A. ET AL #1","GARRETT, J. A. ET AL",1,"OZARK EXPLORATION, INC.",155,Foard,"CROWELL, NORTH (DES MOINES)",34.05721,-99.73416,,,oil,plugged,plug,,,,1980-01,1982-05,6450,0,RRC well layers + Statewide API data,0
+TX,42-155-30229,"MARR, J.A. #1","MARR, J.A.",1,"MENASCO, J.",155,Foard,OLGA JO (6200),34.09222,-99.93772,,,oil,plugged,plug,,,,1987-06,2006-05,6605,0,RRC well layers + Statewide API data,0
+TX,42-155-30230,EKERN #1,EKERN,1,"EAGLE EXPLORATION CO., INC.",155,Foard,WILDCAT,34.1128,-99.83343,,,unknown,plugged,plug,,,,,1980-06,,0,RRC well layers + Statewide API data,0
+TX,42-155-30231,BARBER ESTATE #2,BARBER ESTATE,2,"CHILDERS, CHARLES M.",155,Foard,,34.06756,-99.81976,,,unknown,plugged,plug,,,,,1980-01,,0,RRC well layers + Statewide API data,0
+TX,42-155-30232,BARBER ESTATE #3,BARBER ESTATE,3,"MENASCO, J.",155,Foard,RASBERRY (CADDO 6100),34.06203,-99.82003,,,oil,plugged,plug,,,,1980-07,1997-08,5975,0,RRC well layers + Statewide API data,0
+TX,42-155-30234,EKERN #2,EKERN,2,"CHILDERS, CHARLES M.",155,Foard,,34.06759,-99.83198,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30235,EKERN #3,EKERN,3,"MENASCO, J.",155,Foard,RASBERRY (CADDO 6100),34.06138,-99.83191,,,oil,plugged,plug,,,,1980-08,2011-09,5980,0,RRC well layers + Statewide API data,0
+TX,42-155-30236,EKERN #4,EKERN,4,"CHILDERS, CHARLES M.",155,Foard,,34.06416,-99.84409,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30237,JOHNSON RANCH #1,JOHNSON RANCH,1,"PETRO-TECH, INC.",155,Foard,,34.05419,-99.83209,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30238,"MARR, JOHN A. #1","MARR, JOHN A.",1,"BARRETT, OLGA PETROLEUM PRODUCER",155,Foard,,34.08819,-99.93792,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30239,"MARR, JOHN A. #2","MARR, JOHN A.",2,"BARRETT, OLGA PETROLEUM PRODUCER",155,Foard,,34.09988,-99.93394,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30240,"WARNER, E. H. #3","WARNER, E. H.",3,"BARRETT, OLGA PETROLEUM PRODUCER",155,Foard,,34.09992,-99.94715,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30241,"EASLEY, FAY #2","EASLEY, FAY",2,"BAXTER, KELLY H.",155,Foard,OLGA JO (6200),34.09964,-99.94216,,,oil,plugged,plug,,,,1980-04,1987-11,6547,0,RRC well layers + Statewide API data,0
+TX,42-155-30242,"KAINER, EMIL #1","KAINER, EMIL",1,CORPENING ENTERPRISES,155,Foard,,34.08562,-99.95091,,,unknown,plugged,plug,,,,,1980-05,,0,RRC well layers + Statewide API data,0
+TX,42-155-30243,"INGLE, C. ""B"" #1","INGLE, C. ""B""",1,ALPHA EXPLORATION CO.,155,Foard,,34.02546,-99.64419,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-155-30244,"WARNER, E. H. #2","WARNER, E. H.",2,"BARRETT, OLGA PETROLEUM PRODUCER",155,Foard,,34.10014,-99.95092,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30245,KIMSEY #1,KIMSEY,1,GUNN OIL COMPANY,155,Foard,,33.94245,-99.58595,,,oil,plugged,plug,,,,,1980-07,,0,RRC well layers + Statewide API data,0
+TX,42-155-30246,JOKEL #1,JOKEL,1,NEBO OPERATING CO.,155,Foard,WILDCAT,34.03088,-99.54012,,,unknown,plugged,plug,,,,,1985-07,2828,0,RRC well layers + Statewide API data,0
+TX,42-155-30247,THOMPSON -A- #A 2,THOMPSON -A-,A 2,"MENASCO, J.",155,Foard,OLGA JO (6200),34.09655,-99.94214,,,oil,plugged,plug,,,,1980-08,1997-08,6529,0,RRC well layers + Statewide API data,0
+TX,42-155-30248,"INGLE ""B"" #1 #1","INGLE ""B"" #1",1,LARANCE ENGINEERING COMPANY,155,Foard,,34.02503,-99.63003,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-155-30249,CARROLL BROTHERS #1,CARROLL BROTHERS,1,"MOTE RESOURCES, INC.",155,Foard,,34.064,-99.90178,,,unknown,plugged,plug,,,,,1980-12,,0,RRC well layers + Statewide API data,0
+TX,42-155-30250,BROOKLINE TRUST CO. #1,BROOKLINE TRUST CO.,1,"MOTE RESOURCES, INC.",155,Foard,,34.09034,-99.9174,,,unknown,plugged,plug,,,,,1981-01,,0,RRC well layers + Statewide API data,0
+TX,42-155-30251,ORR #1,ORR,1,LARANCE ENGINEERING COMPANY,155,Foard,,34.02715,-99.63547,,,unknown,plugged,plug,,,,,1980-11,,0,RRC well layers + Statewide API data,0
+TX,42-155-30252,"MILLER, R. A. #1","MILLER, R. A.",1,GEBRON OIL & GAS CORP.,155,Foard,WILDCAT,34.03771,-99.52328,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
+TX,42-155-30253,"CREWS, S. -A- #2","CREWS, S. -A-",2,BRIDWELL OIL CO.,155,Foard,FOARD COUNTY REGULAR,34.02806,-99.64651,,,oil,plugged,plug,,,,2003-08,2014-10,2804,0,RRC well layers + Statewide API data,0
+TX,42-155-30254,"CREWS, S. -A- #3","CREWS, S. -A-",3,BRIDWELL OIL CO.,155,Foard,FOARD COUNTY REGULAR,34.02811,-99.6487,,,injection,active,swd,,,,1993-11,,2800,0,RRC well layers + Statewide API data,0
+TX,42-155-30255,"INGLE, C. -A- #5","INGLE, C. -A-",5,BRIDWELL OIL CO.,155,Foard,FOARD COUNTY REGULAR,34.0279,-99.64454,,,oil,active,well,,,,2004-02,,2800,0,RRC well layers + Statewide API data,0
+TX,42-155-30256,OWENS ESTATE #1,OWENS ESTATE,1,"AMV OPERATING, INC.",155,Foard,"CROWELL, S.W. (STRAWN REEF)",33.93297,-99.86889,,,oil,plugged,plug,,,,1981-06,1983-11,5355,0,RRC well layers + Statewide API data,0
+TX,42-155-30257,"AUTREY, J. C. #1","AUTREY, J. C.",1,"WILCHAR, DR. R. B.",155,Foard,,33.87421,-99.77906,,,unknown,plugged,plug,,,,,1981-07,,0,RRC well layers + Statewide API data,0
+TX,42-155-30258,CARROLL BROTHERS #1,CARROLL BROTHERS,1,"BARRETT, ARNOLD & OLGA PETR. CO.",155,Foard,,34.08126,-99.8994,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30259,"URIQUIZO, D. #1","URIQUIZO, D.",1,GUNN OIL COMPANY,155,Foard,WILDCAT,34.07717,-99.65995,,,unknown,plugged,plug,,,,,1981-03,6831,0,RRC well layers + Statewide API data,0
+TX,42-155-30260,"SHAMBURGER, E. S. JR. #1","SHAMBURGER, E. S. JR.",1,TAUBERT & STEED,155,Foard,,34.02198,-99.80981,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
+TX,42-155-30262,"MATUS, JOHN #1","MATUS, JOHN",1,"PAUTSKY, JIMMY",155,Foard,FOARD COUNTY REGULAR,34.00949,-99.53038,,,oil,plugged,plug,,,,1981-08,1989-06,2300,0,RRC well layers + Statewide API data,0
+TX,42-155-30263,KUEHN #1,KUEHN,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0163,-99.54229,,,oil_gas,active,well,,,,1999-11,,2416,0,RRC well layers + Statewide API data,0
+TX,42-155-30264,HAMMONDS #1,HAMMONDS,1,GUNN OIL COMPANY,155,Foard,,33.9993,-99.63114,,,unknown,plugged,plug,,,,,1981-06,,0,RRC well layers + Statewide API data,0
+TX,42-155-30265,"KINCAID-LEMONS ""71"" #A 1","KINCAID-LEMONS ""71""",A 1,"SCANDRILL, INC.",155,Foard,ROCKY WALL (CONGL.),33.83238,-99.76685,,,oil,plugged,plug,,,,1981-08,1985-05,6618,0,RRC well layers + Statewide API data,0
+TX,42-155-30266,GUNN UNIT #1,GUNN UNIT,1,"STALEY, JACK C.",155,Foard,,33.96968,-99.64718,,,unknown,plugged,plug,,,,,1981-07,,0,RRC well layers + Statewide API data,0
+TX,42-155-30268,RASBERRY/6100 CADDO UNIT #817,RASBERRY/6100 CADDO UNIT,817,EXXON CORP.,155,Foard,,34.02751,-99.87869,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30269,RASBERRY/CADDO 6100 UNIT #1406,RASBERRY/CADDO 6100 UNIT,1406,EXXON CORP.,155,Foard,,34.03855,-99.90345,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30270,RASBERRY 6100 CADDO UNIT #215,RASBERRY 6100 CADDO UNIT,215,EXXON CORP.,155,Foard,,34.04829,-99.87821,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30271,"KINCAID-LEMMONS ""A"" #1","KINCAID-LEMMONS ""A""",1,SCANDRILL CO.,155,Foard,,33.83326,-99.73602,,,unknown,plugged,plug,,,,,1981-07,,0,RRC well layers + Statewide API data,0
+TX,42-155-30272,"FASKE, H. A. #2","FASKE, H. A.",2,"BENTLEY, CHARLES H.",155,Foard,,34.07067,-99.64135,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30273,"KINCAID-LEMMONS ""71"" #2","KINCAID-LEMMONS ""71""",2,SCANDRILL CO.,155,Foard,,33.82893,-99.76722,,,unknown,plugged,plug,,,,,1981-08,,0,RRC well layers + Statewide API data,0
+TX,42-155-30274,"KINCAID-LEMMONS ""71"" #B-1","KINCAID-LEMMONS ""71""",B-1,SCANDRILL CO.,155,Foard,,33.82499,-99.76751,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-155-30276,,,1,,155,Foard,,33.9939,-99.81983,,,unknown,plugged,plug,,,,,1981-04,7099,0,RRC well layers + Statewide API data,0
+TX,42-155-30278,"MARR, J.A. #2","MARR, J.A.",2,CORPENING ENTERPRISES,155,Foard,,34.09616,-99.93375,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30279,"KINCAID-LEMONS ""74"" #A-1","KINCAID-LEMONS ""74""",A-1,SCANDRILL CO.,155,Foard,,33.83265,-99.77357,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30281,"KINCAID-LEMONS ""62"" #C 1","KINCAID-LEMONS ""62""",C 1,SCANDRILL CO.,155,Foard,,33.82952,-99.74532,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30282,"KINCAID-LEMONS ""62"" #B 1","KINCAID-LEMONS ""62""",B 1,"DRY FORK PRODUCTION CO., LLC",155,Foard,ROCKY WALL (CONGL.),33.83084,-99.74185,,,oil,plugged,plug,,,,1981-08,2003-04,5644,0,RRC well layers + Statewide API data,0
+TX,42-155-30283,MATTHEWS ESTATE #1,MATTHEWS ESTATE,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (TANNEHILL),34.01478,-99.54082,,,oil_gas,active,well,,,,1998-11,,2100,0,RRC well layers + Statewide API data,0
+TX,42-155-30284,SANDLIN #1,SANDLIN,1,"CHARTER ENERGY, INC.",155,Foard,,33.99961,-99.98378,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30285,EASLEY #1,EASLEY,1,"CHARTER ENERGY, INC.",155,Foard,,34.0132,-99.95442,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30286,EASLEY -A- #1,EASLEY -A-,1,"CHARTER ENERGY, INC.",155,Foard,,33.99878,-99.93704,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30287,THOMAS #1,THOMAS,1,"CHARTER ENERGY, INC.",155,Foard,,33.99978,-99.89777,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30288,"WELCH, M. M. #1","WELCH, M. M.",1,GUNN OIL COMPANY,155,Foard,,33.90881,-99.89197,,,unknown,plugged,plug,,,,,1981-10,,0,RRC well layers + Statewide API data,0
+TX,42-155-30289,BARKER #1,BARKER,1,WALTER EXPLORATION INC.,155,Foard,,33.91011,-99.82487,,,unknown,plugged,plug,,,,,1981-12,,0,RRC well layers + Statewide API data,0
+TX,42-155-30290,"KNOX, G.T. #1","KNOX, G.T.",1,GUNN OIL COMPANY,155,Foard,,33.92027,-99.71421,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
+TX,42-155-30291,"GAMBLE, S. V. #1","GAMBLE, S. V.",1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01423,-99.54292,,,oil_gas,active,well,,,,2002-11,,2161,0,RRC well layers + Statewide API data,0
+TX,42-155-30292,GAFFORD #1,GAFFORD,1,HENRY ENERGY CORPORATION,155,Foard,,33.98491,-99.976,,,unknown,plugged,plug,,,,,1982-03,,0,RRC well layers + Statewide API data,0
+TX,42-155-30293,"MCMICHAEL, J. #1","MCMICHAEL, J.",1,H.O.T. EXPLORATION CO.,155,Foard,WILDCAT,34.03638,-99.53737,,,unknown,plugged,plug,,,,,1986-08,2900,0,RRC well layers + Statewide API data,0
+TX,42-155-30295,FARABEE ESTATE #1,FARABEE ESTATE,1,CROUCH PETROLEUM COMPANY,155,Foard,,34.03648,-99.5943,,,unknown,plugged,plug,,,,,1982-01,,0,RRC well layers + Statewide API data,0
+TX,42-155-30296,GAMBLE #1,GAMBLE,1,CROUCH PETROLEUM COMPANY,155,Foard,,34.02687,-99.57708,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30297,KAJS #1,KAJS,1,CROUCH PETROLEUM COMPANY,155,Foard,,34.03154,-99.56403,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30298,"RAMSEY, W.E. -A- #1","RAMSEY, W.E. -A-",1,CROUCH PETROLEUM COMPANY,155,Foard,,34.02512,-99.61202,,,unknown,plugged,plug,,,,,1982-02,,0,RRC well layers + Statewide API data,0
+TX,42-155-30299,"CREWS, S. ""A"" #4","CREWS, S. ""A""",4,ALPHA EXPLORATION CO.,155,Foard,,34.0284,-99.65109,,,unknown,plugged,plug,,,,,1982-01,,0,RRC well layers + Statewide API data,0
+TX,42-155-30300,"EKERN, H.N. #1-34","EKERN, H.N.",1-34,HRUBETZ OIL COMPANY,155,Foard,,34.07448,-99.86899,,,unknown,plugged,plug,,,,,1982-04,,0,RRC well layers + Statewide API data,0
+TX,42-155-30301,"DUNN, T.B. #1","DUNN, T.B.",1,"BENTLEY, CHARLES H.",155,Foard,,34.07266,-99.63516,,,unknown,plugged,plug,,,,,1982-02,,0,RRC well layers + Statewide API data,0
+TX,42-155-30302,"WHITFIELD, JESSE #1","WHITFIELD, JESSE",1,CROUCH PETROLEUM COMPANY,155,Foard,,33.98044,-99.59658,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30303,RAMSEY #1,RAMSEY,1,CROUCH PETROLEUM COMPANY,155,Foard,WILDCAT,34.02456,-99.57689,,,unknown,plugged,plug,,,,,1997-10,3000,0,RRC well layers + Statewide API data,0
+TX,42-155-30304,MATTHEWS ESTATE #2,MATTHEWS ESTATE,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (TANNEHILL),34.01309,-99.54016,,,oil_gas,active,well,,,,2000-03,,2050,0,RRC well layers + Statewide API data,0
+TX,42-155-30306,"HUGHSTON, M. L. ESTATE #1","HUGHSTON, M. L. ESTATE",1,BURK ROYALTY COMPANY,155,Foard,,33.97948,-99.61844,,,unknown,plugged,plug,,,,,1982-05,,0,RRC well layers + Statewide API data,0
+TX,42-155-30307,"WAY, JIMMIE L. #2","WAY, JIMMIE L.",2,HALE OIL & GAS PROPERTIES,155,Foard,,33.83444,-99.82004,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30308,"WAY, JIMMIE L. #1","WAY, JIMMIE L.",1,"PAWNEE OIL AND GAS, INC.",155,Foard,,33.84587,-99.83505,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30309,ABSTON #1,ABSTON,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00853,-99.54734,,,gas,active,well,,,,1995-03,,2106,0,RRC well layers + Statewide API data,0
+TX,42-155-30310,BACHMAN-WOOLF-KUEHN #3,BACHMAN-WOOLF-KUEHN,3,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01235,-99.56507,,,gas,plugged,plug,,,,2000-08,2025-10,1215,0,RRC well layers + Statewide API data,0
+TX,42-155-30311,"COUFAL, JOE #1","COUFAL, JOE",1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (CISCO),34.02093,-99.5365,,,gas,active,well,,,,1982-07,,2150,0,RRC well layers + Statewide API data,0
+TX,42-155-30312,BACHMAN-WOOLF-KUEHN UNIT #2,BACHMAN-WOOLF-KUEHN UNIT,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01585,-99.56052,,,gas,active,well,,,,2000-05,,1980,0,RRC well layers + Statewide API data,0
+TX,42-155-30313,"WHEELER, MAGGIE ET AL #1","WHEELER, MAGGIE ET AL",1,CORVETTE OIL CORPORATION,155,Foard,,34.01222,-99.56863,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30314,"WOOLF, E. A. #1","WOOLF, E. A.",1,CORVETTE OIL CORPORATION,155,Foard,,34.0197,-99.56092,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30315,COOPER #11,COOPER,11,"MUIRFIELD EXPLORATION, LTD.",155,Foard,FOARD COUNTY REGULAR,34.00802,-99.53435,,,oil,active,well,,,,1982-06,,2153,0,RRC well layers + Statewide API data,0
+TX,42-155-30316,MORRIS #5,MORRIS,5,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (TANNEHILL),34.00641,-99.53325,,,oil_gas,active,well,,,,2003-08,,2061,0,RRC well layers + Statewide API data,0
+TX,42-155-30317,MORRIS #2,MORRIS,2,"MB EXPLORATION, LLC",155,Foard,"THALIA, N. (CANYON)",34.00527,-99.53743,,,oil,active,well,,,,1982-06,,2025,0,RRC well layers + Statewide API data,0
+TX,42-155-30319,MORRIS #4,MORRIS,4,"MB EXPLORATION, LLC",155,Foard,"THALIA, N. (CANYON)",34.00449,-99.53274,,,oil,plugged,plug,,,,1982-06,2002-09,2090,0,RRC well layers + Statewide API data,0
+TX,42-155-30320,MIDDLEBROOK #1-A,MIDDLEBROOK,1-A,"C&M OPERATING, INC.",155,Foard,,34.05929,-99.70465,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
+TX,42-155-30321,MORRIS COMPANY #1,MORRIS COMPANY,1,ROJO ENERGY,155,Foard,"THALIA, N. (CANYON)",34.02555,-99.54929,,,oil,plugged,plug,,,,1982-07,2018-11,2525,0,RRC well layers + Statewide API data,0
+TX,42-155-30322,AYERS #1,AYERS,1,GUNN OIL COMPANY,155,Foard,,33.99138,-99.5101,,,unknown,plugged,plug,,,,,1982-06,,0,RRC well layers + Statewide API data,0
+TX,42-155-30323,KUEHN #3,KUEHN,3,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01571,-99.54438,,,oil_gas,active,well,,,,2000-11,,2150,0,RRC well layers + Statewide API data,0
+TX,42-155-30325,"GAMBLE, S. V. #4","GAMBLE, S. V.",4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01209,-99.54207,,,oil_gas,active,well,,,,2000-11,,2123,0,RRC well layers + Statewide API data,0
+TX,42-155-30326,"WELCH, JACK #1","WELCH, JACK",1,"POFF, H. BRYAN",155,Foard,WILDCAT,33.88715,-99.77026,,,unknown,plugged,plug,,,,,1982-09,4100,0,RRC well layers + Statewide API data,0
+TX,42-155-30327,WELCH #1,WELCH,1,"AMV OPERATING, INC.",155,Foard,,33.93253,-99.8726,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
+TX,42-155-30331,GARRETT #1,GARRETT,1,"NEBO OPERATING COMPANY, INC.",155,Foard,,34.05891,-99.73894,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30332,MIDDLEBROOK #1,MIDDLEBROOK,1,"ROSS, DWIGHT M., JR.",155,Foard,,34.06924,-99.71283,,,unknown,plugged,plug,,,,,1982-12,,0,RRC well layers + Statewide API data,0
+TX,42-155-30333,"BROWN, E. W. #1","BROWN, E. W.",1,PETRO-LEWIS CORPORATION,155,Foard,,33.86769,-99.83148,,,unknown,plugged,plug,,,,,1982-12,,0,RRC well layers + Statewide API data,0
+TX,42-155-30334,WHEELER #1,WHEELER,1,"SODERSTROM, GLEN S.",155,Foard,,33.99389,-99.48864,,,unknown,plugged,plug,,,,,1982-12,,0,RRC well layers + Statewide API data,0
+TX,42-155-30336,SPECK #2,SPECK,2,"C&M OPERATING, INC.",155,Foard,,33.94799,-99.85103,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30337,"HARVILL, LEWIS E. #1","HARVILL, LEWIS E.",1,BRIDWELL OIL CO.,155,Foard,,34.06149,-99.67817,,,unknown,plugged,plug,,,,,1983-02,,0,RRC well layers + Statewide API data,0
+TX,42-155-30340,MOORE #1,MOORE,1,"LYRIC ENERGY, INC.",155,Foard,,34.03647,-99.53537,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30341,"JOHNSON, FAYE #1","JOHNSON, FAYE",1,BRIDWELL OIL CO.,155,Foard,"FOARD CITY, E. (CONGL.)",33.87816,-99.74872,,,oil,plugged,plug,,,,1983-03,2002-11,6389,0,RRC well layers + Statewide API data,0
+TX,42-155-30342,BALDWIN #1,BALDWIN,1,STAHL PETROLEUM CO.,155,Foard,THALIA (WICHITA FALLS),34.01617,-99.59651,,,gas,plugged,plug,,,,1987-07,1998-09,2555,0,RRC well layers + Statewide API data,0
+TX,42-155-30343,LUCY #1,LUCY,1,STAHL PETROLEUM CO.,155,Foard,THALIA (WICHITA FALLS),34.016,-99.60467,,,gas,plugged,plug,,,,1987-02,1998-08,2350,0,RRC well layers + Statewide API data,0
+TX,42-155-30344,"GAMBLE, S.V. #5","GAMBLE, S.V.",5,"MID-CONTINENTAL EXPLORATION,INC.",155,Foard,"THALIA, N. (CANYON)",34.01364,-99.54498,,,oil,plugged,plug,,,,1983-08,1997-05,2111,0,RRC well layers + Statewide API data,0
+TX,42-155-30345,HALSELL #1,HALSELL,1,SODERSTROM ENERGY CORPORATION,155,Foard,HALSELL (BEND CONGLOMERATE),33.89367,-99.68168,,,oil,plugged,plug,,,,1983-09,1986-07,5950,0,RRC well layers + Statewide API data,0
+TX,42-155-30347,"HALSELL, J.G. JR. #1","HALSELL, J.G. JR.",1,BRIDWELL OIL CO.,155,Foard,,33.86892,-99.69775,,,unknown,plugged,plug,,,,,1983-07,,0,RRC well layers + Statewide API data,0
+TX,42-155-30348,"SHAMBURGER, C.D. JR. ESTATE #1","SHAMBURGER, C.D. JR. ESTATE",1,DERRICK PETROLEUM INC.,155,Foard,,34.06564,-99.78383,,,unknown,plugged,plug,,,,,1983-12,,0,RRC well layers + Statewide API data,0
+TX,42-155-30349,KUEHN #4,KUEHN,4,"BLACKBRUSH O & G, INC.",155,Foard,THALIA (TANNEHILL),34.01515,-99.54646,,,gas,plugged,plug,,,,1999-01,2011-12,2206,0,RRC well layers + Statewide API data,0
+TX,42-155-30350,HOC BURGESS ET AL 1 #1,HOC BURGESS ET AL 1,1,HRUBETZ OIL COMPANY,155,Foard,,33.91044,-100.01296,,,unknown,plugged,plug,,,,,1983-07,,0,RRC well layers + Statewide API data,0
+TX,42-155-30351,"ROWLAND, MAYE #1","ROWLAND, MAYE",1,BRIDWELL OIL CO.,155,Foard,"FOARD CITY, E. (CONGL.)",33.87776,-99.75218,,,oil,plugged,plug,,,,1983-07,1989-12,5908,0,RRC well layers + Statewide API data,0
+TX,42-155-30352,"FERGESON, T.J. TRUST #1","FERGESON, T.J. TRUST",1,BRIDWELL OIL CO.,155,Foard,,33.88081,-99.74862,,,unknown,plugged,plug,,,,,1983-07,,0,RRC well layers + Statewide API data,0
+TX,42-155-30353,"EKERN ""A"" #1","EKERN ""A""",1,"RAMPART PETROLEUM, INCORPORATED",155,Foard,RASBERRY (CADDO 6100),34.06286,-99.83473,,,oil,plugged,plug,,,,1983-06,,6000,0,RRC well layers + Statewide API data,0
+TX,42-155-30354,SPECK #1A,SPECK,1A,"REEF PETROEUM, INC.",155,Foard,WILDCAT,33.93943,-99.86164,,,unknown,plugged,plug,,,,,1983-09,7300,0,RRC well layers + Statewide API data,0
+TX,42-155-30356,WISHON #1A,WISHON,1A,"REEF PETROLEUM, INC.",155,Foard,,33.94064,-99.86814,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30357,KAJS #1,KAJS,1,"MID-CONTINENTAL EXPLORATION,INC.",155,Foard,"THALIA, N. (CANYON)",34.02746,-99.54164,,,gas,plugged,plug,,,,1983-12,2001-05,1150,0,RRC well layers + Statewide API data,0
+TX,42-155-30358,"RAMSEY, WALTER E. #2","RAMSEY, WALTER E.",2,BRIDWELL OIL CO.,155,Foard,,33.8684,-99.71557,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30359,"JOHNSON, FAYE #2","JOHNSON, FAYE",2,BRIDWELL OIL CO.,155,Foard,,33.87651,-99.74533,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
+TX,42-155-30360,"HALSELL, J. G., JR. #2","HALSELL, J. G., JR.",2,BRIDWELL OIL CO.,155,Foard,,33.86559,-99.6904,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30362,"JOHNSON, FAYE #3","JOHNSON, FAYE",3,BRIDWELL OIL CO.,155,Foard,,33.87656,-99.74121,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30363,SMITH ENTERPRISES #2,SMITH ENTERPRISES,2,BRIDWELL OIL CO.,155,Foard,,33.87335,-99.74134,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30364,SMITH ENTERPRISES #1,SMITH ENTERPRISES,1,BRIDWELL OIL CO.,155,Foard,,33.87332,-99.74519,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30365,LUCY #2,LUCY,2,STAHL PETROLEUM CO.,155,Foard,"THALIA, N. (CANYON)",34.01982,-99.60672,,,oil_gas,plugged,plug,,,,1986-03,1998-08,2387,0,RRC well layers + Statewide API data,0
+TX,42-155-30366,MATTHEWS ESTATE #3,MATTHEWS ESTATE,3,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01198,-99.53971,,,oil_gas,active,well,,,,2000-04,,2726,0,RRC well layers + Statewide API data,0
+TX,42-155-30367,BERRY #1,BERRY,1,ARGONAUT ENERGY CORPORATION,155,Foard,FOARD COUNTY REGULAR,34.05457,-99.52795,,,oil,plugged,plug,,,,1984-03,1988-06,4500,0,RRC well layers + Statewide API data,0
+TX,42-155-30368,"FISH, H.H. #1","FISH, H.H.",1,RAILHEAD ENERGY COMPANY,155,Foard,WILDCAT,34.10016,-100.02086,,,unknown,plugged,plug,,,,,1984-01,4850,0,RRC well layers + Statewide API data,0
+TX,42-155-30369,J. R. RUSSELL UNIT #1,J. R. RUSSELL UNIT,1,"SODERSTROM, GLEN S.",155,Foard,WILDCAT,33.93673,-99.66813,,,unknown,plugged,plug,,,,,1985-03,5800,0,RRC well layers + Statewide API data,0
+TX,42-155-30370,BOMAN ESTATE #1,BOMAN ESTATE,1,"CHESTER R. UPHAM, JR.",155,Foard,WILDCAT,33.87657,-99.76072,,,unknown,plugged,plug,,,,,1983-12,6100,0,RRC well layers + Statewide API data,0
+TX,42-155-30371,EDDY-TAMPLEN UNIT #1,EDDY-TAMPLEN UNIT,1,"STALEY, JACK C.",155,Foard,HONK (BEND CONGL.),33.95964,-99.64899,,,unknown,plugged,plug,,,,,1984-01,5360,0,RRC well layers + Statewide API data,0
+TX,42-155-30373,PITTILLO #1,PITTILLO,1,"STALEY, JACK C.",155,Foard,,33.95623,-99.6583,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30374,"CARROLL ""A"" #1","CARROLL ""A""",1,FARMERS OIL & GAS EXPLORATION,155,Foard,WILDCAT,34.06579,-99.7386,,,unknown,plugged,plug,,,,,1984-03,6250,0,RRC well layers + Statewide API data,0
+TX,42-155-30375,FISH #1,FISH,1,SIX-ONE ENERGY CORPORATION,155,Foard,WILDCAT,34.20574,-100.01373,,,unknown,plugged,plug,,,,,1984-03,8370,0,RRC well layers + Statewide API data,0
+TX,42-155-30376,BROOKLINE TRUST #1,BROOKLINE TRUST,1,SODERSTROM ENERGY CORPORATION,155,Foard,BROOKLINE (CADDO),34.09403,-99.91867,,,oil,plugged,plug,,,,1985-03,1994-03,6420,0,RRC well layers + Statewide API data,0
+TX,42-155-30377,PITTILLO #1,PITTILLO,1,"EXCO RESOURCES, INC.",155,Foard,HONK (BEND CONGLOMERATE 5200),33.95668,-99.6592,,,oil,plugged,plug,,,,1984-04,2003-01,5275,0,RRC well layers + Statewide API data,0
+TX,42-155-30378,"COX, BOYCE #1","COX, BOYCE",1,"FOSTER, BARUCH CORP.",155,Foard,WILDCAT,33.89903,-99.86919,,,unknown,plugged,plug,,,,,1984-04,6250,0,RRC well layers + Statewide API data,0
+TX,42-155-30379,BROOKLINE TRUST #1,BROOKLINE TRUST,1,"EAGLE EXPLORATION CO., INC.",155,Foard,,34.09516,-99.85524,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30380,KATLACO-JOHNSON #1,KATLACO-JOHNSON,1,"KATLACO OPERATING CO., INC.",155,Foard,,34.06075,-99.7446,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30381,DURRETT #1,DURRETT,1,"MID-CONTINENTAL EXPLORATION,INC.",155,Foard,,34.00976,-99.52249,,,oil,plugged,plug,,,,,,2619,0,RRC well layers + Statewide API data,0
+TX,42-155-30382,"MATUS, J. ESTATES #1","MATUS, J. ESTATES",1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (CISCO),34.00827,-99.52873,,,gas,active,well,,,,1984-05,,2108,0,RRC well layers + Statewide API data,0
+TX,42-155-30383,"MATUS, JOHN ESTATE #2","MATUS, JOHN ESTATE",2,"BLACKBRUSH O & G, INC.",155,Foard,THALIA (TANNEHILL),34.0087,-99.52494,,,oil_gas,plugged,plug,,,,2004-08,2012-01,2047,0,RRC well layers + Statewide API data,0
+TX,42-155-30384,DURRETT #2,DURRETT,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01039,-99.51867,,,oil_gas,active,well,,,,1985-04,,2575,0,RRC well layers + Statewide API data,0
+TX,42-155-30385,MORRIS #3,MORRIS,3,"BLACKBRUSH O & G, INC.",155,Foard,"THALIA, N. (CANYON)",34.007,-99.52419,,,oil_gas,active,well,,,,2008-03,,2636,0,RRC well layers + Statewide API data,0
+TX,42-155-30387,EKERN #1,EKERN,1,"TEMPLETON COMPANY, THE",155,Foard,RASBERRY (CADDO 6100),34.05206,-99.86265,,,oil,plugged,plug,,,,1984-09,1985-08,6300,0,RRC well layers + Statewide API data,0
+TX,42-155-30388,HALSELL #2,HALSELL,2,SODERSTROM ENERGY CORP.,155,Foard,HALSELL (BEND CONGLOMERATE),33.89654,-99.68215,,,unknown,plugged,plug,,,,,1986-07,5500,0,RRC well layers + Statewide API data,0
+TX,42-155-30389,DURRETT #3,DURRETT,3,"MID-CONTINENTAL EXPLORATION,INC.",155,Foard,FOARD COUNTY REGULAR,34.01241,-99.52425,,,oil,plugged,plug,,,,1992-08,2022-03,2526,0,RRC well layers + Statewide API data,0
+TX,42-155-30390,E-T UNIT #1,E-T UNIT,1,"S.B. STREET OPERATING, INC.",155,Foard,HONK (BEND CONGLOMERATE 5200),33.95958,-99.65623,,,oil,active,well,,,,1984-08,,5420,0,RRC well layers + Statewide API data,0
+TX,42-155-30391,VECERA #1,VECERA,1,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.06911,-99.70376,,,oil,plugged,plug,,,,,2010-08,7000,0,RRC well layers + Statewide API data,0
+TX,42-155-30393,SHAMBURGER #1,SHAMBURGER,1,"MENASCO, J.",155,Foard,"RASBERRY, N.E. (CADDO 6100)",34.0729,-99.80854,,,oil,plugged,plug,,,,1985-02,1999-11,7100,0,RRC well layers + Statewide API data,0
+TX,42-155-30394,"JOHNSON, L. K. #55","JOHNSON, L. K.",55,NWG OPERATING LLC,155,Foard,JOHNSON (GUNSIGHT),33.94932,-100.02972,,,oil,plugged,plug,,,,1985-07,2015-06,4300,0,RRC well layers + Statewide API data,0
+TX,42-155-30395,HORD #1,HORD,1,"NEBO OPERATING COMPANY, INC.",155,Foard,WILDCAT,34.05423,-99.7476,,,unknown,plugged,plug,,,,,1985-02,4902,0,RRC well layers + Statewide API data,0
+TX,42-155-30396,VECERA #2,VECERA,2,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.0655,-99.70355,,,unknown,plugged,plug,,,,1985-09,1989-07,4240,0,RRC well layers + Statewide API data,0
+TX,42-155-30398,MACHAC #1,MACHAC,1,"BENNETT RESOURCES, INC.",155,Foard,,34.07129,-99.70733,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30399,KEITH WELLS-VECERA #2,KEITH WELLS-VECERA,2,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.07124,-99.70222,,,oil,plugged,plug,,,,1984-11,1994-03,4081,0,RRC well layers + Statewide API data,0
+TX,42-155-30400,MORRIS #4,MORRIS,4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0081,-99.52011,,,gas,active,well,,,,2003-05,,2450,0,RRC well layers + Statewide API data,0
+TX,42-155-30401,DURRETT #4,DURRETT,4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01391,-99.52007,,,oil_gas,active,well,,,,2000-03,,2375,0,RRC well layers + Statewide API data,0
+TX,42-155-30402,KEITH WELLS - VECERA #1,KEITH WELLS - VECERA,1,BENNETT RESOURCES,155,Foard,WILDCAT,34.07154,-99.7043,,,unknown,plugged,plug,,,,,1984-10,4330,0,RRC well layers + Statewide API data,0
+TX,42-155-30403,GRESHAM #1,GRESHAM,1,"ENSERCH EXPLORATION, INC.",155,Foard,WILDCAT,34.04581,-99.6392,,,unknown,plugged,plug,,,,,1984-11,6996,0,RRC well layers + Statewide API data,0
+TX,42-155-30404,"VECERA ""B"" #2","VECERA ""B""",2,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.06957,-99.70031,,,oil,plugged,plug,,,,1984-11,2017-10,4110,0,RRC well layers + Statewide API data,0
+TX,42-155-30405,"WARNER, E.H. #2","WARNER, E.H.",2,MINEREX ENERGY CORPORATION,155,Foard,OLGA JO (6200),34.09209,-99.95072,,,unknown,plugged,plug,,,,,1985-02,6606,0,RRC well layers + Statewide API data,0
+TX,42-155-30406,"JOHNSON, L K #54","JOHNSON, L K",54,TEXACO INC.,155,Foard,"CHOATE, N. (CISCO K.)",33.96711,-100.01819,,,unknown,plugged,plug,,,,,1985-01,4000,0,RRC well layers + Statewide API data,0
+TX,42-155-30407,MACHAC #2,MACHAC,2,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.07356,-99.71245,,,oil,plugged,plug,,,,1984-12,2024-11,4934,0,RRC well layers + Statewide API data,0
+TX,42-155-30408,"MATUS, JOHN #8","MATUS, JOHN",8,TRES EXPLORATION,155,Foard,FOARD COUNTY REGULAR,34.01188,-99.53071,,,unknown,plugged,plug,,,,,2004-05,2101,0,RRC well layers + Statewide API data,0
+TX,42-155-30409,MIDDLEBROOK #1,MIDDLEBROOK,1,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.07171,-99.68312,,,oil,plugged,plug,,,,1985-01,1994-03,4300,0,RRC well layers + Statewide API data,0
+TX,42-155-30410,SELF #1,SELF,1,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.07304,-99.66995,,,oil,plugged,plug,,,,1985-02,1994-03,7044,0,RRC well layers + Statewide API data,0
+TX,42-155-30411,KEITH WELLS-VECERA 3 #3,KEITH WELLS-VECERA 3,3,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.07129,-99.69982,,,oil,plugged,plug,,,,1985-02,1991-10,4150,0,RRC well layers + Statewide API data,0
+TX,42-155-30412,"MATHEWS, J. F. #1","MATHEWS, J. F.",1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01673,-99.52345,,,oil_gas,active,well,,,,1996-05,,2354,0,RRC well layers + Statewide API data,0
+TX,42-155-30414,"KINCAID, ROBERT #1","KINCAID, ROBERT",1,SUN EXPL. & PROD. CO.-ABILENE,155,Foard,BARRETT-SUN-PYRO (BSP),34.14316,-100.0115,,,oil,plugged,plug,,,,1985-04,1986-12,8200,0,RRC well layers + Statewide API data,0
+TX,42-155-30415,"THOMAS, LESLIE #1","THOMAS, LESLIE",1,"BENNETT RESOURCES, INC.",155,Foard,WILDCAT,34.08003,-99.70448,,,unknown,plugged,plug,,,,,1985-02,5569,0,RRC well layers + Statewide API data,0
+TX,42-155-30416,ZACEK #1,ZACEK,1,BURK ROYALTY CO.,155,Foard,FOARD COUNTY REGULAR,34.01459,-99.51572,,,unknown,plugged,plug,,,,,1985-02,2345,0,RRC well layers + Statewide API data,0
+TX,42-155-30417,BURSEY #1,BURSEY,1,BURK ROYALTY CO.,155,Foard,FOARD COUNTY REGULAR,34.00965,-99.51364,,,unknown,plugged,plug,,,,,1985-02,2416,0,RRC well layers + Statewide API data,0
+TX,42-155-30418,RAMSEY #1,RAMSEY,1,ROIL MINERALS & LAND CO.,155,Foard,"CROWELL, EAST (STRAWN REEF)",33.99399,-99.64486,,,unknown,plugged,plug,,,,,1985-03,4401,0,RRC well layers + Statewide API data,0
+TX,42-155-30422,STEELE #1,STEELE,1,"MB EXPLORATION, LLC",155,Foard,THALIA (CISCO),33.9194,-99.60331,,,gas,plugged,plug,,,,1986-04,2004-05,5700,0,RRC well layers + Statewide API data,0
+TX,42-155-30423,"MIDDLEBROOK, S.B. SR. #1","MIDDLEBROOK, S.B. SR.",1,TEXAS REPUBLIC ENERGY CORP.,155,Foard,WILDCAT,34.06831,-99.70749,,,unknown,plugged,plug,,,,,1985-06,4240,0,RRC well layers + Statewide API data,0
+TX,42-155-30424,BRADFORD #1,BRADFORD,1,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.07132,-99.66566,,,oil,plugged,plug,,,,1985-03,1991-10,4200,0,RRC well layers + Statewide API data,0
+TX,42-155-30425,MAXWALD #1,MAXWALD,1,"BENNETT RESOURCES, INC.",155,Foard,WILDCAT,34.07608,-99.67682,,,unknown,plugged,plug,,,,,1985-03,4200,0,RRC well layers + Statewide API data,0
+TX,42-155-30426,KAINER #1,KAINER,1,BURK ROYALTY COMPANY,155,Foard,OLGA JO (6200),34.08497,-99.94292,,,oil,plugged,plug,,,,1985-06,1992-11,6600,0,RRC well layers + Statewide API data,0
+TX,42-155-30427,MIDDLEBROOK #2,MIDDLEBROOK,2,"BENNETT RESOURCES, INC.",155,Foard,CANYON REEF (MARGARET),34.07331,-99.68308,,,unknown,plugged,plug,,,,,1985-05,4201,0,RRC well layers + Statewide API data,0
+TX,42-155-30429,"BRUNE, DAVID & ELEANOR #1","BRUNE, DAVID & ELEANOR",1,ESPER OIL CORP.,155,Foard,,33.86503,-99.83682,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30430,WERLEY #1,WERLEY,1,AMOT OPERATING COMPANY,155,Foard,MARGARET (CANYON REEF),34.07412,-99.72104,,,oil,plugged,plug,,,,1985-04,1993-03,4502,0,RRC well layers + Statewide API data,0
+TX,42-155-30431,,,1,"EN GEO, INC.",155,Foard,,33.94446,-99.71247,,,oil,plugged,plug,,,,1985-09,2021-06,6000,0,RRC well layers + Statewide API data,0
+TX,42-155-30432,VECERA #4 #4,VECERA #4,4,"WELLS, KEITH",155,Foard,MARGARET (CANYON REEF),34.0714,-99.68897,,,oil,plugged,plug,,,,1985-08,1987-11,4195,0,RRC well layers + Statewide API data,0
+TX,42-155-30433,BICE #1,BICE,1,"JOHNSON, WILLIAM D.",155,Foard,FOARD COUNTY REGULAR,34.03844,-99.52057,,,unknown,plugged,plug,,,,1995-04,2006-11,4524,0,RRC well layers + Statewide API data,0
+TX,42-155-30434,KINCAID #5201,KINCAID,5201,PYRO ENERGY CORP.,155,Foard,WILDCAT,34.15077,-100.01171,,,unknown,plugged,plug,,,,,1985-06,7625,0,RRC well layers + Statewide API data,0
+TX,42-155-30435,ADAMS #1,ADAMS,1,"WELLS, KEITH",155,Foard,MARGARET (CANYON REEF),34.07917,-99.71222,,,oil,plugged,plug,,,,1985-05,1987-11,4208,0,RRC well layers + Statewide API data,0
+TX,42-155-30436,"KINCAID, R.M. #1","KINCAID, R.M.",1,SUN EXPL. & PROD. CO ABILENE,155,Foard,WILDCAT,34.16514,-100.01559,,,unknown,plugged,plug,,,,,1985-05,7642,0,RRC well layers + Statewide API data,0
+TX,42-155-30437,"KINCAID, R.M. #2","KINCAID, R.M.",2,SUN EXPL. & PROD. CO-ABILENE,155,Foard,WILDCAT,34.2011,-100.00235,,,unknown,plugged,plug,,,,,1985-05,7549,0,RRC well layers + Statewide API data,0
+TX,42-155-30438,"KINCAID, R.M. #4","KINCAID, R.M.",4,SUN EXPL. PROD. CO -,155,Foard,WILDCAT,34.17659,-99.97646,,,unknown,plugged,plug,,,,,1985-07,8280,0,RRC well layers + Statewide API data,0
+TX,42-155-30439,"SCOTT, GEORGEANN #1","SCOTT, GEORGEANN",1,BENNETT RESOURCES,155,Foard,WILDCAT,34.08557,-99.70108,,,unknown,plugged,plug,,,,,1985-05,4500,0,RRC well layers + Statewide API data,0
+TX,42-155-30440,"KINCAID, R. M. #5","KINCAID, R. M.",5,SUN EXPL. & PROD. CO.-ABILENE,155,Foard,,34.1708,-99.97415,,,unknown,dry,plug,,,,,,4000,0,RRC well layers + Statewide API data,0
+TX,42-155-30441,"KINCAID, R. M. #6","KINCAID, R. M.",6,SUN EXPL. & PROD. CO.-ABILENE,155,Foard,,34.18281,-100.0115,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30442,SAULS #1,SAULS,1,BASS ENTERPRISES PRODUCTION CO.,155,Foard,WILDCAT,33.94916,-99.68615,,,unknown,plugged,plug,,,,,1985-06,5550,0,RRC well layers + Statewide API data,0
+TX,42-155-30443,"KINCAID, R. M. #7","KINCAID, R. M.",7,SUN EXPL. & PROD. CO.-ABILENE,155,Foard,,34.12867,-100.02447,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30444,CREWS #1,CREWS,1,PERKINS-PROTHRO CO,155,Foard,WILDCAT,34.00169,-99.63861,,,unknown,plugged,plug,,,,,1985-07,4425,0,RRC well layers + Statewide API data,0
+TX,42-155-30445,"KINCAID, R. M. #3","KINCAID, R. M.",3,SUN EXPL. & PROD. CO.-ABILENE,155,Foard,,34.16514,-100.00685,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30447,KINCAID. #1,KINCAID.,1,BURK ROYALTY CO.,155,Foard,BARRETT-SUN-PYRO (BSP),34.147,-100.01265,,,unknown,plugged,plug,,,,,1985-08,7650,0,RRC well layers + Statewide API data,0
+TX,42-155-30448,MIDDLEBROOK 401 #1,MIDDLEBROOK 401,1,MCMAHON-BULLINGTON DRILLING CO.,155,Foard,MARGARET (CANYON REEF),34.06689,-99.69507,,,unknown,plugged,plug,,,,,1985-06,4300,0,RRC well layers + Statewide API data,0
+TX,42-155-30449,THOMAS #4,THOMAS,4,"RRR EXPLORATION, INC.",155,Foard,WILDCAT,34.07933,-99.70249,,,unknown,plugged,plug,,,,,1985-06,4350,0,RRC well layers + Statewide API data,0
+TX,42-155-30450,URQUIZO #1,URQUIZO,1,R.R.R. EXPL. INC.,155,Foard,WILDCAT (ABOVE 5000'),34.06342,-99.6591,,,unknown,plugged,plug,,,,,1985-07,4250,0,RRC well layers + Statewide API data,0
+TX,42-155-30451,GAMBLE #6,GAMBLE,6,MID-CONTINENTAL EXPL. INC.,155,Foard,"THALIA, N. (CANYON)",34.00931,-99.54102,,,unknown,plugged,plug,,,,,1985-08,2050,0,RRC well layers + Statewide API data,0
+TX,42-155-30452,BARBER ET AL #1,BARBER ET AL,1,CHANOCO CORP.,155,Foard,RASBERRY (CADDO 6100),34.06324,-99.82271,,,unknown,plugged,plug,,,,,1985-08,6050,0,RRC well layers + Statewide API data,0
+TX,42-155-30453,"FERGUSON, T.J. TRUST #2","FERGUSON, T.J. TRUST",2,BRIDWELL OIL CO.,155,Foard,"FOARD CITY, E. (CONGL.)",33.88741,-99.73603,,,unknown,plugged,plug,,,,,1985-08,6300,0,RRC well layers + Statewide API data,0
+TX,42-155-30454,"VECERA ""B"" #3","VECERA ""B""",3,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.06634,-99.69896,,,oil,plugged,plug,,,,1985-08,1987-07,4120,0,RRC well layers + Statewide API data,0
+TX,42-155-30455,GLENNA #1,GLENNA,1,"WALLACE, W.S.",155,Foard,WILDCAT,34.07805,-99.94241,,,unknown,plugged,plug,,,,,1985-09,7500,0,RRC well layers + Statewide API data,0
+TX,42-155-30456,SHAMBURGER #1WD,SHAMBURGER,1WD,"MENASCO, J.",155,Foard,"RASBERRY, N.E. (CADDO 6100)",34.07314,-99.81213,,,oil,plugged,plug,,,,1987-07,1999-12,7032,0,RRC well layers + Statewide API data,0
+TX,42-155-30457,"WELCH, JAMES A. #1","WELCH, JAMES A.",1,"ROSS, DWIGHT M. DRLG. CO., INC.",155,Foard,,34.06921,-99.72015,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30458,"JOHNSON, L. K. #56","JOHNSON, L. K.",56,NWG OPERATING LLC,155,Foard,"CHOATE, W. (CISCO -K-)",33.94932,-100.0342,,,oil,active,well,,,,1985-11,,4126,0,RRC well layers + Statewide API data,0
+TX,42-155-30459,"CARROLL, M. #1","CARROLL, M.",1,"MENASCO, J.",155,Foard,"CROWELL, N. (CONGL. 2ND)",34.06764,-99.7377,,,oil,plugged,plug,,,,1985-12,1997-06,6816,0,RRC well layers + Statewide API data,0
+TX,42-155-30460,SHAMBERGER #1,SHAMBERGER,1,CHANOCO CORP.,155,Foard,WILDCAT,34.04769,-99.80807,,,unknown,plugged,plug,,,,,1985-11,7406,0,RRC well layers + Statewide API data,0
+TX,42-155-30461,"JOHNSON, FAYE A #3","JOHNSON, FAYE A",3,BRIDWELL OIL CO.,155,Foard,"FOARD CITY, E (CONGL)- W/C",33.87877,-99.74345,,,unknown,plugged,plug,,,,,1986-01,5950,0,RRC well layers + Statewide API data,0
+TX,42-155-30462,BOND-WESLEY #1,BOND-WESLEY,1,"WILLIAMSON, HARRY W. OPER.",155,Foard,WILDCAT,34.0721,-99.60075,,,unknown,plugged,plug,,,,,1985-12,4066,0,RRC well layers + Statewide API data,0
+TX,42-155-30463,"JUDD, ESTER A. #1","JUDD, ESTER A.",1,"WILLIAMSON, HARRY W. INC.",155,Foard,WILDCAT,34.06786,-99.61473,,,unknown,plugged,plug,,,,,1986-03,7000,0,RRC well layers + Statewide API data,0
+TX,42-155-30464,COOPER #1,COOPER,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00794,-99.53856,,,gas,active,well,,,,1986-05,,965,0,RRC well layers + Statewide API data,0
+TX,42-155-30465,"VECERA, FRED #1","VECERA, FRED",1,"WELLS, KEITH",155,Foard,MARGARET (CANYON REEF),34.07156,-99.6917,,,unknown,plugged,plug,,,,,1986-04,4100,0,RRC well layers + Statewide API data,0
+TX,42-155-30467,EWING-SPEER #1A,EWING-SPEER,1A,"WICHITA STAR PETROLEUM, INC.",155,Foard,"CROWELL, EAST (CANYON REEF)",33.98194,-99.64803,,,oil,plugged,plug,,,,,1987-11,5553,0,RRC well layers + Statewide API data,0
+TX,42-155-30468,BOND-PARKER #1,BOND-PARKER,1,"WILLIAMSON, HARRY INC",155,Foard,WILDCAT,34.07549,-99.60606,,,unknown,plugged,plug,,,,,1986-06,7212,0,RRC well layers + Statewide API data,0
+TX,42-155-30469,SELF #2,SELF,2,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.07146,-99.66826,,,oil,plugged,plug,,,,1986-11,1994-03,4390,0,RRC well layers + Statewide API data,0
+TX,42-155-30470,URQUIZO #1,URQUIZO,1,PERKINS-PROTHRO COMPANY,155,Foard,WILDCAT,34.06845,-99.66088,,,unknown,plugged,plug,,,,,1986-09,4141,0,RRC well layers + Statewide API data,0
+TX,42-155-30471,"MATUS, JOHN ESTATE #2","MATUS, JOHN ESTATE",2,CORVETTE OIL CORPORATION,155,Foard,THALIA-CISCO,34.01252,-99.53238,,,unknown,plugged,plug,,,,,1986-12,1924,0,RRC well layers + Statewide API data,0
+TX,42-155-30472,BURNETT-TRIANGLE #1,BURNETT-TRIANGLE,1,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.04243,-100.0453,,,oil,plugged,plug,,,,1987-01,1997-08,4800,0,RRC well layers + Statewide API data,0
+TX,42-155-30473,KARCHER #1,KARCHER,1,"SODERSTROM, GLEN S.",155,Foard,FOARD COUNTY REGULAR,34.05049,-99.53214,,,unknown,plugged,plug,,,,,1987-02,4700,0,RRC well layers + Statewide API data,0
+TX,42-155-30474,"SHAMBURGER, M. UNIT #1","SHAMBURGER, M. UNIT",1,KADANE CORPORATION,155,Foard,SUGARLOAF MT. (CADDO),34.05326,-99.80346,,,oil,plugged,plug,,,,1987-05,1998-10,6705,0,RRC well layers + Statewide API data,0
+TX,42-155-30475,EKERN B #2,EKERN B,2,"MENASCO, J.",155,Foard,RASBERRY (CADDO 6100),34.06453,-99.83419,,,oil,plugged,plug,,,,1987-06,1994-04,6012,0,RRC well layers + Statewide API data,0
+TX,42-155-30476,BURNETT-TRIANGLE #2,BURNETT-TRIANGLE,2,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.03791,-100.0349,,,oil,active,well,,,,1987-06,,5000,0,RRC well layers + Statewide API data,0
+TX,42-155-30477,"GOFF, DAVIS UNIT #1","GOFF, DAVIS UNIT",1,FORTSON OIL COMPANY,155,Foard,WILDCAT,34.07709,-99.73051,,,unknown,plugged,plug,,,,,1987-07,7232,0,RRC well layers + Statewide API data,0
+TX,42-155-30478,"SHAMBURGER, M. UNIT 2 #2","SHAMBURGER, M. UNIT 2",2,KADANE CORPORATION,155,Foard,SUGARLOAF MT. (CADDO),34.05344,-99.80756,,,oil,plugged,plug,,,,1994-04,1998-10,6025,0,RRC well layers + Statewide API data,0
+TX,42-155-30479,PAIGE #1,PAIGE,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00716,-99.54014,,,gas,active,well,,,,2000-08,,2050,0,RRC well layers + Statewide API data,0
+TX,42-155-30480,BURNETT-TRIANGLE #4,BURNETT-TRIANGLE,4,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.0343,-100.03741,,,oil,plugged,plug,,,,1992-02,2013-03,5000,0,RRC well layers + Statewide API data,0
+TX,42-155-30481,HUDGENS UNIT #1,HUDGENS UNIT,1,WES-TEX DRILLING COMPANY,155,Foard,WILDCAT,34.06224,-99.68752,,,unknown,plugged,plug,,,,,1987-09,5900,0,RRC well layers + Statewide API data,0
+TX,42-155-30482,"MATUS, J. ESTATES #3","MATUS, J. ESTATES",3,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (CISCO),34.00774,-99.53083,,,gas,active,well,,,,1987-11,,1960,0,RRC well layers + Statewide API data,0
+TX,42-155-30483,"WINDFOHR, A. B. #1","WINDFOHR, A. B.",1,"HIGHMARK ENERGY OPERATING, LLC",155,Foard,ABW (STRAWN 5200),34.04832,-99.96812,,,oil,plugged,plug,,,,1988-10,1998-02,6726,0,RRC well layers + Statewide API data,0
+TX,42-155-30484,BURGESS #1,BURGESS,1,SOJOURNER DRILLING CORPORATION,155,Foard,WILDCAT,33.89149,-100.01867,,,unknown,plugged,plug,,,,,1987-12,6790,0,RRC well layers + Statewide API data,0
+TX,42-155-30485,"BELL, ESTELLE #1","BELL, ESTELLE",1,"FOREE, R.L.",155,Foard,WILDCAT,33.93995,-99.61629,,,unknown,plugged,plug,,,,,1988-01,3513,0,RRC well layers + Statewide API data,0
+TX,42-155-30486,BURNETT-TRIANGLE #5,BURNETT-TRIANGLE,5,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.03131,-100.03793,,,oil,plugged,plug,,,,1996-01,2013-03,4800,0,RRC well layers + Statewide API data,0
+TX,42-155-30487,CARRIE #1,CARRIE,1,GRUY PETROLEUM MANAGEMENT CO.,155,Foard,,34.01033,-99.57719,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30488,"HALSELL, J. G. #1","HALSELL, J. G.",1,SOJOURNER DRILLING CORPORATION,155,Foard,WILDCAT,33.82285,-99.71953,,,unknown,plugged,plug,,,,,1988-05,6012,0,RRC well layers + Statewide API data,0
+TX,42-155-30489,"WINDFOHR, A. B. #2","WINDFOHR, A. B.",2,"HIGHMARK ENERGY OPERATING, LLC",155,Foard,ABW (STRAWN 5200),34.05061,-99.97546,,,oil,plugged,plug,,,,1988-05,1998-02,6050,0,RRC well layers + Statewide API data,0
+TX,42-155-30490,"WINDFOHR, A. B. #3","WINDFOHR, A. B.",3,"HIGHMARK ENERGY OPERATING, LLC",155,Foard,ABW (STRAWN 5200),34.05073,-99.97102,,,oil,active,well,,,,1988-05,,5897,0,RRC well layers + Statewide API data,0
+TX,42-155-30491,BOND UNIT #1,BOND UNIT,1,E P OPERATING COMPANY,155,Foard,WILDCAT,33.99863,-99.7265,,,unknown,plugged,plug,,,,,1988-07,7420,0,RRC well layers + Statewide API data,0
+TX,42-155-30492,BURNETT-TRIANGLE #6,BURNETT-TRIANGLE,6,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.04092,-100.03423,,,oil,active,well,,,,1988-06,,4950,0,RRC well layers + Statewide API data,0
+TX,42-155-30493,BURNETT-TRIANGLE #7,BURNETT-TRIANGLE,7,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.04326,-100.03381,,,oil,active,well,,,,1988-09,,5000,0,RRC well layers + Statewide API data,0
+TX,42-155-30494,MAE #1,MAE,1,"EXECUTIVE PROPERTIES, INC.",155,Foard,,34.02035,-99.54613,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30495,BURNETT-TRIANGLE #11,BURNETT-TRIANGLE,11,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.04815,-100.03241,,,injection,active,swd,,,,2022-11,,5000,0,RRC well layers + Statewide API data,0
+TX,42-155-30496,BILDSTEIN-BARRERA UNIT #1,BILDSTEIN-BARRERA UNIT,1,PERKINS-PROTHRO COMPANY,155,Foard,WILDCAT,34.06768,-99.63602,,,unknown,plugged,plug,,,,,1988-12,4200,0,RRC well layers + Statewide API data,0
+TX,42-155-30497,JUGG - BOND UNIT #2,JUGG - BOND UNIT,2,"WILLIAMSON, HARRY W. INC.",155,Foard,WILDCAT,34.07564,-99.61156,,,unknown,plugged,plug,,,,,1988-12,6950,0,RRC well layers + Statewide API data,0
+TX,42-155-30498,HAZEL #1,HAZEL,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01933,-99.54968,,,gas,active,well,,,,1999-02,,1600,0,RRC well layers + Statewide API data,0
+TX,42-155-30499,BURNETT-TRIANGLE #8,BURNETT-TRIANGLE,8,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.05039,-100.03103,,,oil,active,well,,,,1989-01,,6100,0,RRC well layers + Statewide API data,0
+TX,42-155-30500,BACHMAN-WOOLF-KUEHN UNIT #1,BACHMAN-WOOLF-KUEHN UNIT,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01451,-99.563,,,gas,active,well,,,,1989-02,,1027,0,RRC well layers + Statewide API data,0
+TX,42-155-30501,BURNETT-TRIANGLE #10,BURNETT-TRIANGLE,10,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.04089,-100.02928,,,unknown,plugged,plug,,,,1989-05,2004-03,5850,0,RRC well layers + Statewide API data,0
+TX,42-155-30502,BURNETT-TRIANGLE #9,BURNETT-TRIANGLE,9,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.04604,-100.03517,,,oil,active,well,,,,1989-05,,4950,0,RRC well layers + Statewide API data,0
+TX,42-155-30503,"WINDFOHR, A. B. #4","WINDFOHR, A. B.",4,"BURNETT OIL CO., INC.",155,Foard,ABW (STRAWN 5200),34.0542,-99.97286,,,unknown,plugged,plug,,,,,1989-10,5900,0,RRC well layers + Statewide API data,0
+TX,42-155-30504,"WINDFOHR, A.B. #5","WINDFOHR, A.B.",5,"BURNETT OIL CO.,INC.",155,Foard,ABW(STRAWN 5200),34.05079,-99.96684,,,unknown,plugged,plug,,,,,1990-08,440,0,RRC well layers + Statewide API data,0
+TX,42-155-30505,CAMPBELL #1,CAMPBELL,1,"DRY FORK PRODUCTION CO., LLC",155,Foard,ROCKY WALL (CONGL.),33.8331,-99.74508,,,oil,plugged,plug,,,,1989-12,2009-02,5850,0,RRC well layers + Statewide API data,0
+TX,42-155-30506,BURNETT-TRIANGLE #12,BURNETT-TRIANGLE,12,GUNN OIL COMPANY,155,Foard,WILDCAT,34.0442,-100.04781,,,unknown,plugged,plug,,,,,1989-12,4910,0,RRC well layers + Statewide API data,0
+TX,42-155-30507,BURNETT-TRIANGLE #G 1,BURNETT-TRIANGLE,G 1,GUNN OIL COMPANY,155,Foard,WILDCAT,34.07135,-100.02111,,,unknown,plugged,plug,,,,,1989-12,5000,0,RRC well layers + Statewide API data,0
+TX,42-155-30508,CAMPBELL 61 #1,CAMPBELL 61,1,"DRY FORK PRODUCTION CO., LLC",155,Foard,ROCKY WALL (CONGL.),33.83562,-99.74574,,,oil,plugged,plug,,,,1990-04,2003-11,5841,0,RRC well layers + Statewide API data,0
+TX,42-155-30509,"MATUS, JOHN JR. #1","MATUS, JOHN JR.",1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01616,-99.5347,,,gas,active,well,,,,1990-06,,966,0,RRC well layers + Statewide API data,0
+TX,42-155-30510,BURNETT-TRIANGLE #13,BURNETT-TRIANGLE,13,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.05718,-100.02066,,,oil,active,well,,,,1997-10,,5740,0,RRC well layers + Statewide API data,0
+TX,42-155-30511,CAMPBELL #2,CAMPBELL,2,"H-M RESOURCE MANAGEMENT, INC.",155,Foard,,33.8331,-99.7489,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30512,"JOHNSON, L.K. #58","JOHNSON, L.K.",58,NWG OPERATING LLC,155,Foard,JOHNSON,33.96189,-100.02604,,,oil,plugged,plug,,,,1990-05,2024-11,3710,0,RRC well layers + Statewide API data,0
+TX,42-155-30513,"JOHNSON, L. K. #59","JOHNSON, L. K.",59,KUEHNE OIL COMPANY,155,Foard,,33.95147,-100.03022,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30514,"JOHNSON, L. K. #60","JOHNSON, L. K.",60,NWG OPERATING LLC,155,Foard,GAFFORD (MEGARGEL SAND),33.96471,-100.02451,,,oil,plugged,plug,,,,1990-05,2013-04,4250,0,RRC well layers + Statewide API data,0
+TX,42-155-30515,"JOHNSON, L.K. #62","JOHNSON, L.K.",62,NWG OPERATING LLC,155,Foard,JOHNSON,33.96396,-100.02547,,,oil,active,well,,,,1990-09,,3840,0,RRC well layers + Statewide API data,0
+TX,42-155-30516,"JOHNSON, L. K. #61","JOHNSON, L. K.",61,NWG OPERATING LLC,155,Foard,GAFFORD (MEGARGEL SAND),33.96442,-100.03262,,,gas,active,well,,,,1990-11,,3750,0,RRC well layers + Statewide API data,0
+TX,42-155-30517,SHAMBURGER #1,SHAMBURGER,1,ALPINE PETROLEUM,155,Foard,,34.02984,-99.80297,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30518,COUFAL J W A #1,COUFAL J W A,1,GUNN OIL COMPANY,155,Foard,WILDCAT,34.01407,-99.50947,,,unknown,plugged,plug,,,,,1991-04,3600,0,RRC well layers + Statewide API data,0
+TX,42-155-30519,"MATUS, JOHN JR. #2","MATUS, JOHN JR.",2,"BLACKBRUSH O & G, LLC",155,Foard,FOARD COUNTY REGULAR (GAS),34.01542,-99.52822,,,gas,active,well,,,,1992-02,,2802,0,RRC well layers + Statewide API data,0
+TX,42-155-30520,"MATUS, JOHN ESTATE #1","MATUS, JOHN ESTATE",1,"SUNFLOWER OIL, INC.",155,Foard,FOARD COUNTY REGULAR,34.01128,-99.52596,,,oil,plugged,plug,,,,1992-10,2010-11,2390,0,RRC well layers + Statewide API data,0
+TX,42-155-30521,BURNETT-TRIANGLE #14,BURNETT-TRIANGLE,14,GUNN OIL COMPANY,155,Foard,WILDCAT,34.05067,-100.04399,,,unknown,plugged,plug,,,,,1990-09,5850,0,RRC well layers + Statewide API data,0
+TX,42-155-30522,ALLEN #1,ALLEN,1,GUNN OIL COMPANY,155,Foard,WILDCAT,34.01996,-99.58181,,,unknown,plugged,plug,,,,,1990-09,3390,0,RRC well layers + Statewide API data,0
+TX,42-155-30523,BROOKLINE TRUST #1,BROOKLINE TRUST,1,PRIME OPERATING COMPANY,155,Foard,WILDCAT,34.08853,-99.8919,,,unknown,plugged,plug,,,,,1990-10,6493,0,RRC well layers + Statewide API data,0
+TX,42-155-30524,"JOHNSON, L. K. #63","JOHNSON, L. K.",63,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.94772,-99.99714,,,oil,plugged,plug,,,,1990-10,2019-10,4800,0,RRC well layers + Statewide API data,0
+TX,42-155-30525,"JOHNSON, L. K. #65","JOHNSON, L. K.",65,NWG OPERATING LLC,155,Foard,JOHNSON (GUNSIGHT),33.96757,-100.02834,,,oil,active,well,,,,1991-11,,3915,0,RRC well layers + Statewide API data,0
+TX,42-155-30526,"JOHNSON, L. K. #64","JOHNSON, L. K.",64,NWG OPERATING LLC,155,Foard,"CHOATE, W. (CISCO -K-)",33.96312,-100.02969,,,oil_gas,plugged,plug,,,,1996-01,2013-04,3862,0,RRC well layers + Statewide API data,0
+TX,42-155-30527,BURNETT-TRIANGLE #15,BURNETT-TRIANGLE,15,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.0577,-100.02384,,,oil,active,well,,,,1990-12,,4850,0,RRC well layers + Statewide API data,0
+TX,42-155-30528,L K JOHNSON #68,L K JOHNSON,68,KUEHNE OIL COMPANY,155,Foard,CHOATE,33.95827,-100.00939,,,unknown,plugged,plug,,,,,1990-12,4300,0,RRC well layers + Statewide API data,0
+TX,42-155-30529,"JOHNSON, L. K. #67","JOHNSON, L. K.",67,KUEHNE OIL COMPANY,155,Foard,,33.95263,-100.00183,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30530,WRIGHT #1,WRIGHT,1,MASADA OIL & GAS,155,Foard,MARGARET (CANYON REEF),34.06428,-99.68719,,,unknown,plugged,plug,,,,,1991-12,4200,0,RRC well layers + Statewide API data,0
+TX,42-155-30531,"JOHNSON, L.K. #69","JOHNSON, L.K.",69,NWG OPERATING LLC,155,Foard,JOHNSON,33.965,-100.04024,,,oil,plugged,plug,,,,1991-02,2015-07,4598,0,RRC well layers + Statewide API data,0
+TX,42-155-30532,"INGLE ""C"" #1 #1","INGLE ""C"" #1",1,LARANCE ENGINEERING CO.,155,Foard,FOARD COUNTY REGULAR,34.02688,-99.63888,,,unknown,plugged,plug,,,,,1991-02,3012,0,RRC well layers + Statewide API data,0
+TX,42-155-30533,"JOHNSON, L.K. #71","JOHNSON, L.K.",71,NWG OPERATING LLC,155,Foard,JOHNSON,33.95774,-100.01077,,,oil,plugged,plug,,,,1991-07,2020-02,4150,0,RRC well layers + Statewide API data,0
+TX,42-155-30534,"JOHNSON, L.K. #70","JOHNSON, L.K.",70,NWG OPERATING LLC,155,Foard,JOHNSON,33.96327,-100.03888,,,oil,plugged,plug,,,,1991-03,2012-08,4280,0,RRC well layers + Statewide API data,0
+TX,42-155-30535,TEAGUE-SHAMBURGER UNIT NO.1 #1,TEAGUE-SHAMBURGER UNIT NO.1,1,"SWANSON, TOM",155,Foard,FOARD COUNTY REGULAR,34.07142,-99.77645,,,oil,plugged,plug,,,,1991-04,2001-03,6973,0,RRC well layers + Statewide API data,0
+TX,42-155-30536,BROOKLINE #1,BROOKLINE,1,WESTERN RESERVES CORPORATION,155,Foard,WILDCAT,34.08363,-100.00197,,,unknown,plugged,plug,,,,,1991-03,5685,0,RRC well layers + Statewide API data,0
+TX,42-155-30537,BURNETT-TRIANGLE #16,BURNETT-TRIANGLE,16,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.05116,-100.02243,,,oil,plugged,plug,,,,1991-05,2015-10,4907,0,RRC well layers + Statewide API data,0
+TX,42-155-30538,"JOHNSON, L. K. #72","JOHNSON, L. K.",72,KUEHNE OIL COMPANY,155,Foard,JOHNSON,33.95844,-100.01106,,,unknown,plugged,plug,,,,,1991-05,4100,0,RRC well layers + Statewide API data,0
+TX,42-155-30539,THACHER HEIRS #1,THACHER HEIRS,1,"H-M RESOURCES MANAGEMENT, INC.",155,Foard,WILDCAT,33.89936,-99.60987,,,unknown,plugged,plug,,,,,1991-08,3890,0,RRC well layers + Statewide API data,0
+TX,42-155-30540,HALSELL #1,HALSELL,1,GUNN OIL COMPANY,155,Foard,WILDCAT,33.92808,-99.58334,,,unknown,plugged,plug,,,,,1991-07,5800,0,RRC well layers + Statewide API data,0
+TX,42-155-30541,"STEELE, ROY C. #1","STEELE, ROY C.",1,"EXECUTIVE PROPERTIES, INC.",155,Foard,,33.90692,-99.60566,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30542,BURNETT-TRIANGLE #17,BURNETT-TRIANGLE,17,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.03531,-100.04621,,,oil,plugged,plug,,,,1991-09,2013-12,4950,0,RRC well layers + Statewide API data,0
+TX,42-155-30543,"JOHNSON, L. K. #73","JOHNSON, L. K.",73,"MJM OIL & GAS, INC.",155,Foard,,33.9666,-100.04416,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30544,CAMPBELL UNIT #1,CAMPBELL UNIT,1,"BERRY, GUS",155,Foard,WILDCAT,33.99005,-99.63682,,,unknown,plugged,plug,,,,,1991-11,5400,0,RRC well layers + Statewide API data,0
+TX,42-155-30545,BURNETT-TRIANGLE #18,BURNETT-TRIANGLE,18,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.03354,-100.0391,,,oil,active,well,,,,1991-12,,4950,0,RRC well layers + Statewide API data,0
+TX,42-155-30546,WRIGHT-THOMAS UNIT #1,WRIGHT-THOMAS UNIT,1,"BERRY, GUS",155,Foard,MARGARET (CANYON REEF),34.06657,-99.68625,,,unknown,plugged,plug,,,,,1992-07,4049,0,RRC well layers + Statewide API data,0
+TX,42-155-30547,FERGUSON #1,FERGUSON,1,"THOMPSON, RICHARD W. INC.",155,Foard,WILDCAT,33.86853,-99.74877,,,unknown,plugged,plug,,,,,1992-02,5932,0,RRC well layers + Statewide API data,0
+TX,42-155-30548,GRAY #1,GRAY,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00989,-99.56221,,,oil,active,well,,,,1992-03,,1025,0,RRC well layers + Statewide API data,0
+TX,42-155-30549,BURNETT-TRIANGLE #19,BURNETT-TRIANGLE,19,NOR EAST INVESTMENT CORPORATION,155,Foard,TRIANGLES HEADQUARTERS,34.03622,-100.03663,,,oil,plugged,plug,,,,1992-06,1997-08,4900,0,RRC well layers + Statewide API data,0
+TX,42-155-30550,COGDELL #1,COGDELL,1,GUNN OIL COMPANY,155,Foard,WILDCAT,34.06545,-99.76478,,,unknown,plugged,plug,,,,,1992-05,5900,0,RRC well layers + Statewide API data,0
+TX,42-155-30551,PITTILLO #2,PITTILLO,2,MINERAL DEVELOPMENT INC.,155,Foard,WILDCAT,33.95393,-99.66183,,,unknown,plugged,plug,,,,,1992-11,5400,0,RRC well layers + Statewide API data,0
+TX,42-155-30552,LUCKY BURGESS #1,LUCKY BURGESS,1,STALEY OIL COMPANY,155,Foard,WILDCAT,33.88291,-99.99372,,,unknown,plugged,plug,,,,,1993-04,6355,0,RRC well layers + Statewide API data,0
+TX,42-155-30553,"MATUS, JOHN ESTATE #5","MATUS, JOHN ESTATE",5,"SUNFLOWER OIL, INC.",155,Foard,FOARD COUNTY REGULAR,34.01283,-99.52667,,,oil,plugged,plug,,,,2003-10,2010-12,2644,0,RRC well layers + Statewide API data,0
+TX,42-155-30554,MY BJ #1,MY BJ,1,BRIDWELL OIL CO.,155,Foard,WILDCAT,33.88115,-99.74196,,,unknown,plugged,plug,,,,,1993-02,5900,0,RRC well layers + Statewide API data,0
+TX,42-155-30555,BURNETT-TRIANGLE #20,BURNETT-TRIANGLE,20,GUNN OIL COMPANY,155,Foard,WILDCAT,34.05665,-100.03505,,,unknown,plugged,plug,,,,,1993-02,4944,0,RRC well layers + Statewide API data,0
+TX,42-155-30556,ENERTEX - GARMS #1,ENERTEX - GARMS,1,"TRIO OPERATING COMPANY, INC.",155,Foard,WILDCAT,34.13706,-99.99768,,,unknown,plugged,plug,,,,,1993-03,7373,0,RRC well layers + Statewide API data,0
+TX,42-155-30557,"MATUS, JOHN ESTATE #6","MATUS, JOHN ESTATE",6,"SUNFLOWER OIL, INC.",155,Foard,FOARD COUNTY REGULAR,34.01196,-99.52859,,,oil,plugged,plug,,,,2000-01,2010-11,2240,0,RRC well layers + Statewide API data,0
+TX,42-155-30558,JOHN MATUS ESTATE #7,JOHN MATUS ESTATE,7,GUNN OIL COMPANY,155,Foard,WILDCAT,34.00805,-99.53103,,,unknown,plugged,plug,,,,,1993-02,2120,0,RRC well layers + Statewide API data,0
+TX,42-155-30559,DURRETT #6,DURRETT,6,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01327,-99.52211,,,gas,active,well,,,,1999-01,,2174,0,RRC well layers + Statewide API data,0
+TX,42-155-30560,JOG #1,JOG,1,RYDER SCOTT OIL COMPANY,155,Foard,BARRETT-SUN-PYRO (BSP),34.1434,-100.00753,,,oil,plugged,plug,,,,1993-10,2001-03,7282,0,RRC well layers + Statewide API data,0
+TX,42-155-30561,"JOHNSON, L. K. #75","JOHNSON, L. K.",75,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95903,-100.00296,,,injection,active,swd,,,,1999-06,,4100,0,RRC well layers + Statewide API data,0
+TX,42-155-30562,"JOHNSON, L.K. #74","JOHNSON, L.K.",74,NWG OPERATING LLC,155,Foard,JOHNSON,33.96398,-100.03663,,,oil,plugged,plug,,,,,2012-08,4520,0,RRC well layers + Statewide API data,0
+TX,42-155-30563,BOWIE HEIRS #1,BOWIE HEIRS,1,"POLK PETROLEUM, INC.",155,Foard,WILDCAT,33.94959,-99.96505,,,unknown,plugged,plug,,,,,1993-10,6005,0,RRC well layers + Statewide API data,0
+TX,42-155-30564,"JOHNSON, L. K. #77","JOHNSON, L. K.",77,"MJM OIL & GAS, INC.",155,Foard,WILDCAT,33.96194,-99.98319,,,unknown,plugged,plug,,,,,1993-11,5503,0,RRC well layers + Statewide API data,0
+TX,42-155-30565,"JOHNSON, L. K. #73","JOHNSON, L. K.",73,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95372,-100.00227,,,oil,plugged,plug,,,,1994-01,2021-01,4150,0,RRC well layers + Statewide API data,0
+TX,42-155-30566,"JOHNSON, L. K. #76","JOHNSON, L. K.",76,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95369,-100.00587,,,oil,active,well,,,,1994-01,,4150,0,RRC well layers + Statewide API data,0
+TX,42-155-30567,BURGESS #2,BURGESS,2,STALEY OIL COMPANY,155,Foard,WILDCAT,33.87212,-100.00276,,,unknown,plugged,plug,,,,,1994-01,6100,0,RRC well layers + Statewide API data,0
+TX,42-155-30568,JOG 'A' #2,JOG 'A',2,RYDER SCOTT OIL COMPANY,155,Foard,BARRETT-SUN-PYRO (BSP),34.14292,-100.00311,,,oil,plugged,plug,,,,1994-03,2002-03,7335,0,RRC well layers + Statewide API data,0
+TX,42-155-30569,JOHNSON #1,JOHNSON,1,"PETRO-TEX, INC.",155,Foard,WILDCAT,34.02243,-99.82145,,,unknown,plugged,plug,,,,,1994-03,7450,0,RRC well layers + Statewide API data,0
+TX,42-155-30570,"JOHNSON, L. K. #85","JOHNSON, L. K.",85,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95178,-99.99869,,,injection,active,swd,,,,1997-05,,4180,0,RRC well layers + Statewide API data,0
+TX,42-155-30571,"JOHNSON, L. K. #86","JOHNSON, L. K.",86,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.94998,-100.00345,,,oil,active,well,,,,1994-06,,4250,0,RRC well layers + Statewide API data,0
+TX,42-155-30572,"JOHNSON, L. K. #82","JOHNSON, L. K.",82,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95781,-100.00403,,,oil,active,well,,,,1994-05,,4100,0,RRC well layers + Statewide API data,0
+TX,42-155-30573,"JOHNSON, FAYE #4","JOHNSON, FAYE",4,BRIDWELL OIL COMPANY,155,Foard,WILDCAT,33.87798,-99.74063,,,unknown,plugged,plug,,,,,1994-07,5830,0,RRC well layers + Statewide API data,0
+TX,42-155-30574,"JOHNSON, L. K. #83","JOHNSON, L. K.",83,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95727,-99.99934,,,oil,active,well,,,,1994-06,,4100,0,RRC well layers + Statewide API data,0
+TX,42-155-30575,JOHNSON #1,JOHNSON,1,NWG OPERATING LLC,155,Foard,"NEW BOOTS (GUNSIGHT SAND, UP.)",33.97271,-100.04483,,,oil_gas,active,well,,,,1995-05,,3801,0,RRC well layers + Statewide API data,0
+TX,42-155-30576,"JOHNSON, L. K. #87","JOHNSON, L. K.",87,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.96361,-100.01114,,,oil,active,well,,,,1994-07,,4054,0,RRC well layers + Statewide API data,0
+TX,42-155-30577,ALLEN #1,ALLEN,1,RYDER SCOTT OIL COMPANY,155,Foard,WILDCAT,34.14663,-100.00316,,,unknown,plugged,plug,,,,,1994-07,7321,0,RRC well layers + Statewide API data,0
+TX,42-155-30578,BURGESS #3,BURGESS,3,STALEY OIL COMPANY,155,Foard,WILDCAT,33.90674,-100.00118,,,unknown,plugged,plug,,,,,1994-08,6717,0,RRC well layers + Statewide API data,0
+TX,42-155-30579,"JOHNSON, L. K. #88","JOHNSON, L. K.",88,NWG OPERATING LLC,155,Foard,"CHOATE, N. (CISCO -K-)",33.96631,-100.015,,,oil,plugged,plug,,,,1994-12,2013-04,3945,0,RRC well layers + Statewide API data,0
+TX,42-155-30580,"JOHNSON, L. K. #89","JOHNSON, L. K.",89,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.96105,-100.00439,,,oil,active,well,,,,1995-01,,4300,0,RRC well layers + Statewide API data,0
+TX,42-155-30581,WHATLEY #90,WHATLEY,90,"FERGUS OIL & GAS, LLC",155,Foard,UNIDENTIFIED,33.96144,-99.9999,,,unknown,plugged,plug,,,,,2021-11,6202,0,RRC well layers + Statewide API data,0
+TX,42-155-30582,"JOHNSON, L. K. #91","JOHNSON, L. K.",91,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.96189,-100.00848,,,oil,active,well,,,,1995-01,,3981,0,RRC well layers + Statewide API data,0
+TX,42-155-30583,SMITH ENTERPRISES #1,SMITH ENTERPRISES,1,BRIDWELL OIL COMPANY,155,Foard,WILDCAT,33.87795,-99.73755,,,unknown,plugged,plug,,,,,1995-05,5860,0,RRC well layers + Statewide API data,0
+TX,42-155-30584,BOWIE HEIRS #2,BOWIE HEIRS,2,"POLK PETROLEUM;, INC.",155,Foard,WILDCAT,33.94171,-99.95015,,,unknown,plugged,plug,,,,,1995-11,3395,0,RRC well layers + Statewide API data,0
+TX,42-155-30585,BOWIE HEIRS #3,BOWIE HEIRS,3,"POLK PETROLEUM, INC.",155,Foard,WILDCAT,33.9394,-99.95605,,,unknown,plugged,plug,,,,,1996-02,6100,0,RRC well layers + Statewide API data,0
+TX,42-155-30586,JOHNSON-HAMMONDS EAST #1,JOHNSON-HAMMONDS EAST,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01653,-99.56446,,,gas,active,well,,,,2000-09,,1560,0,RRC well layers + Statewide API data,0
+TX,42-155-30588,JOHNSON-HAMMONDS #2,JOHNSON-HAMMONDS,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01488,-99.57023,,,gas,plugged,plug,,,,1996-08,2025-10,1040,0,RRC well layers + Statewide API data,0
+TX,42-155-30589,MULE CREEK #1,MULE CREEK,1,GINNINGS COMPANY,155,Foard,"CROWELL, EAST (CANYON REEF)",33.99015,-99.64653,,,oil,plugged,plug,,,,2003-10,2008-01,4775,0,RRC well layers + Statewide API data,0
+TX,42-155-30590,"JOHNSON, L. K. #110","JOHNSON, L. K.",110,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95178,-100.00705,,,oil,plugged,plug,,,,1997-05,2019-04,4200,0,RRC well layers + Statewide API data,0
+TX,42-155-30591,POTTS #1,POTTS,1,POLK PETROLEUM INC.,155,Foard,WILDCAT,33.93054,-99.9342,,,unknown,plugged,plug,,,,,1997-11,5438,0,RRC well layers + Statewide API data,0
+TX,42-155-30592,HALSELL #1,HALSELL,1,SMITH PIPE OF ABILENE,155,Foard,HALSELL (BEND CONGLOMERATE),33.86557,-99.68522,,,oil,plugged,plug,,,,1998-04,2007-10,6148,0,RRC well layers + Statewide API data,0
+TX,42-155-30593,"BICE ""A"" #1","BICE ""A""",1,JOHNSON WILLIAM D.,155,Foard,WILDCAT,34.03685,-99.52299,,,unknown,plugged,plug,,,,,1998-03,3988,0,RRC well layers + Statewide API data,0
+TX,42-155-30594,HALSELL #2,HALSELL,2,"RED-TEX ENERGY SERVICES, INC.",155,Foard,WILDCAT,33.88062,-99.67641,,,unknown,plugged,plug,,,,,1999-01,6132,0,RRC well layers + Statewide API data,0
+TX,42-155-30595,"KUEHN, WARD #7","KUEHN, WARD",7,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01131,-99.55792,,,gas,active,well,,,,1999-04,,1000,0,RRC well layers + Statewide API data,0
+TX,42-155-30596,GAMBLE #7,GAMBLE,7,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00679,-99.54288,,,gas,active,well,,,,1999-01,,964,0,RRC well layers + Statewide API data,0
+TX,42-155-30597,JOHNSON-KUEHN TRUST UNIT #2,JOHNSON-KUEHN TRUST UNIT,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01571,-99.55431,,,gas,active,well,,,,1999-01,,1006,0,RRC well layers + Statewide API data,0
+TX,42-155-30598,JOHNSON-KUEHN TRUST #3,JOHNSON-KUEHN TRUST,3,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01547,-99.55787,,,gas,active,well,,,,1999-04,,1036,0,RRC well layers + Statewide API data,0
+TX,42-155-30599,"KUEHN, WARD #8","KUEHN, WARD",8,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00686,-99.55774,,,gas,active,well,,,,1999-04,,1055,0,RRC well layers + Statewide API data,0
+TX,42-155-30600,COOPER #2,COOPER,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00791,-99.53335,,,gas,active,well,,,,1999-06,,986,0,RRC well layers + Statewide API data,0
+TX,42-155-30601,COOPER #3,COOPER,3,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0078,-99.5359,,,gas,active,well,,,,2000-10,,2000,0,RRC well layers + Statewide API data,0
+TX,42-155-30602,"KUEHN, WARD #6","KUEHN, WARD",6,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01203,-99.55262,,,gas,active,well,,,,1999-09,,985,0,RRC well layers + Statewide API data,0
+TX,42-155-30603,HAZEL #2,HAZEL,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.02034,-99.54643,,,gas,active,well,,,,1999-09,,1031,0,RRC well layers + Statewide API data,0
+TX,42-155-30604,JOHN GLENN HALSELL -A- #1,JOHN GLENN HALSELL -A-,1,BRIDWELL OIL COMPANY,155,Foard,"FOARD CITY, E (OCNGL)",33.85862,-99.7077,,,unknown,plugged,plug,,,,,2000-01,5900,0,RRC well layers + Statewide API data,0
+TX,42-155-30605,SWAN #1,SWAN,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01379,-99.54964,,,gas,active,well,,,,2000-04,,945,0,RRC well layers + Statewide API data,0
+TX,42-155-30606,COOPER #4,COOPER,4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (TANNEHILL),34.01074,-99.53583,,,gas,active,well,,,,2001-03,,1886,0,RRC well layers + Statewide API data,0
+TX,42-155-30607,BURSEY #1,BURSEY,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00333,-99.55292,,,gas,active,well,,,,2000-04,,955,0,RRC well layers + Statewide API data,0
+TX,42-155-30608,"HALSELL, JOHN GLENN -A- #2","HALSELL, JOHN GLENN -A-",2,BRIDWELL OIL COMPANY,155,Foard,"FOARD CITY, E. (CONGL.)",33.85849,-99.70476,,,unknown,plugged,plug,,,,,2001-02,5787,0,RRC well layers + Statewide API data,0
+TX,42-155-30609,DURRETT #7,DURRETT,7,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (TANNEHILL),34.00872,-99.52315,,,gas,active,well,,,,2001-02,,1430,0,RRC well layers + Statewide API data,0
+TX,42-155-30610,"MATUS, JOHN JR. #3","MATUS, JOHN JR.",3,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01744,-99.53035,,,gas,active,well,,,,2001-02,,1008,0,RRC well layers + Statewide API data,0
+TX,42-155-30611,SWAN #2,SWAN,2,"MID-CONTINENTAL EXPLORATION,INC.",155,Foard,,34.00502,-99.5484,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30612,SWAN #3,SWAN,3,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00573,-99.54579,,,gas,active,well,,,,2001-03,,976,0,RRC well layers + Statewide API data,0
+TX,42-155-30613,"JOHNSON, L. K. #101","JOHNSON, L. K.",101,NWG OPERATING LLC,155,Foard,JOHNSON (CISCO),33.95532,-100.03361,,,gas,active,well,,,,2001-02,,3800,0,RRC well layers + Statewide API data,0
+TX,42-155-30614,"JOHNSON, L. K. #92","JOHNSON, L. K.",92,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95381,-100.00875,,,oil,active,well,,,,2001-10,,4122,0,RRC well layers + Statewide API data,0
+TX,42-155-30615,"JOHNSON, L. K. #93","JOHNSON, L. K.",93,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95357,-99.9958,,,oil,active,well,,,,2001-10,,4150,0,RRC well layers + Statewide API data,0
+TX,42-155-30616,"JOHNSON, L. K. #94","JOHNSON, L. K.",94,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95722,-99.99579,,,oil,active,well,,,,2001-10,,4200,0,RRC well layers + Statewide API data,0
+TX,42-155-30617,"JOHNSON, L. K. #95","JOHNSON, L. K.",95,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.94984,-99.99622,,,oil,active,well,,,,2001-11,,4200,0,RRC well layers + Statewide API data,0
+TX,42-155-30618,"JOHNSON, L. K. #96","JOHNSON, L. K.",96,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.9485,-100.00599,,,oil,plugged,plug,,,,2001-11,2015-07,4200,0,RRC well layers + Statewide API data,0
+TX,42-155-30619,JOHNSON #1,JOHNSON,1,"BETTIS, BOYLE & STOVALL",155,Foard,,33.87843,-99.74008,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30620,"HALSELL, PAUL #1","HALSELL, PAUL",1,"HITEX RESOURCES, LP",155,Foard,WILDCAT,33.8713,-99.57201,,,unknown,plugged,plug,,,,2002-02,2023-06,6060,0,RRC well layers + Statewide API data,0
+TX,42-155-30621,MYBJ #1,MYBJ,1,"BETTIS, BOYLE & STOVALL",155,Foard,WILDCAT,33.88013,-99.73658,,,unknown,plugged,plug,,,,,2002-03,5841,0,RRC well layers + Statewide API data,0
+TX,42-155-30622,VECERA #1,VECERA,1,"WELLS, KEITH",155,Foard,WILDCAT,34.07123,-99.69152,,,unknown,plugged,plug,,,,,2003-10,4078,0,RRC well layers + Statewide API data,0
+TX,42-155-30623,GRAY #3,GRAY,3,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00924,-99.55927,,,gas,active,well,,,,2002-09,,1038,0,RRC well layers + Statewide API data,0
+TX,42-155-30624,JOHNSON-HAMMONDS #1,JOHNSON-HAMMONDS,1,"MB EXPLORATION, LLC",155,Foard,,34.01349,-99.56802,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30625,JOHNSON-HAMMONDS #4,JOHNSON-HAMMONDS,4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01721,-99.57435,,,gas,active,well,,,,2002-08,,1096,0,RRC well layers + Statewide API data,0
+TX,42-155-30626,JOHNSON-HAMMONDS #5,JOHNSON-HAMMONDS,5,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01463,-99.57369,,,gas,active,well,,,,2002-09,,1100,0,RRC well layers + Statewide API data,0
+TX,42-155-30627,RAMSEY #1,RAMSEY,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01907,-99.56792,,,gas,active,well,,,,2002-09,,1079,0,RRC well layers + Statewide API data,0
+TX,42-155-30628,RAMSEY #2,RAMSEY,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01938,-99.57122,,,gas,active,well,,,,2002-09,,1080,0,RRC well layers + Statewide API data,0
+TX,42-155-30629,BACHMAN-WOOLF-KUEHN UNIT #4,BACHMAN-WOOLF-KUEHN UNIT,4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0147,-99.56577,,,gas,active,well,,,,2002-09,,1084,0,RRC well layers + Statewide API data,0
+TX,42-155-30630,BACHMAN-WOOLF-KUEHN UNIT #5,BACHMAN-WOOLF-KUEHN UNIT,5,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01238,-99.56258,,,gas,active,well,,,,2002-09,,1095,0,RRC well layers + Statewide API data,0
+TX,42-155-30631,BACHMAN-WOOLF-KUEHN UNIT #6,BACHMAN-WOOLF-KUEHN UNIT,6,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01337,-99.56003,,,gas,active,well,,,,2002-09,,1038,0,RRC well layers + Statewide API data,0
+TX,42-155-30632,BACHMAN-WOOLF-KUEHN UNIT #7,BACHMAN-WOOLF-KUEHN UNIT,7,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01904,-99.56557,,,gas,active,well,,,,2002-09,,1100,0,RRC well layers + Statewide API data,0
+TX,42-155-30633,JOHNSON-HAMMONDS #3,JOHNSON-HAMMONDS,3,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01718,-99.57055,,,gas,active,well,,,,2002-09,,1094,0,RRC well layers + Statewide API data,0
+TX,42-155-30634,RAMSEY #3,RAMSEY,3,"MB EXPLORATION, LLC",155,Foard,,34.01942,-99.57399,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30635,BACHMAN-WOOLF-KUEHN UNIT #8,BACHMAN-WOOLF-KUEHN UNIT,8,"MB EXPLORATION, LLC",155,Foard,THALIA (WICHITA FALLS),34.019,-99.5626,,,unknown,plugged,plug,,,,,2002-10,1085,0,RRC well layers + Statewide API data,0
+TX,42-155-30636,BACHMAN-WOOLF-KUEHN UNIT #9,BACHMAN-WOOLF-KUEHN UNIT,9,"MB EXPLORATION, LLC",155,Foard,,34.02121,-99.56627,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30637,RAMSEY #4,RAMSEY,4,"MB EXPLORATION, LLC",155,Foard,,34.02125,-99.56906,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30638,JOHNSON-HAMMONDS EAST #6,JOHNSON-HAMMONDS EAST,6,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01633,-99.56725,,,gas,active,well,,,,2002-11,,1088,0,RRC well layers + Statewide API data,0
+TX,42-155-30639,GRAY #2,GRAY,2,"MB EXPLORATION, LLC",155,Foard,,34.00782,-99.56127,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30640,WALTER RAMSEY #1,WALTER RAMSEY,1,"MB EXPLORATION, LLC",155,Foard,THALIA (WICHITA FALLS),34.01829,-99.6025,,,unknown,plugged,plug,,,,,2003-01,1888,0,RRC well layers + Statewide API data,0
+TX,42-155-30641,KUEHN #9,KUEHN,9,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01796,-99.54403,,,gas,active,well,,,,2002-10,,1023,0,RRC well layers + Statewide API data,0
+TX,42-155-30642,KUEHN #2,KUEHN,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (CISCO),34.01838,-99.54138,,,gas,active,well,,,,2002-11,,1800,0,RRC well layers + Statewide API data,0
+TX,42-155-30643,MATTHEWS ESTATE #4,MATTHEWS ESTATE,4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.014,-99.53616,,,gas,active,well,,,,2002-11,,1015,0,RRC well layers + Statewide API data,0
+TX,42-155-30644,MCCOY #1,MCCOY,1,"MODERN EXPLORATION, INC.",155,Foard,RASBERRY (CADDO 6100),34.03146,-99.79931,,,oil,plugged,plug,,,,2014-01,2026-01,6200,0,RRC well layers + Statewide API data,0
+TX,42-155-30645,KUEHN #10,KUEHN,10,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01703,-99.54624,,,gas,active,well,,,,2003-01,,1820,0,RRC well layers + Statewide API data,0
+TX,42-155-30646,"MATUS, JOHN JR. #4","MATUS, JOHN JR.",4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01861,-99.53617,,,gas,active,well,,,,2003-02,,1830,0,RRC well layers + Statewide API data,0
+TX,42-155-30647,MATTHEWS ESTATE #6,MATTHEWS ESTATE,6,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01203,-99.53699,,,gas,active,well,,,,2003-02,,1786,0,RRC well layers + Statewide API data,0
+TX,42-155-30648,MATTHEWS ESTATE #5,MATTHEWS ESTATE,5,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01543,-99.53813,,,gas,active,well,,,,2003-02,,1605,0,RRC well layers + Statewide API data,0
+TX,42-155-30649,"MATUS, JOHN ESTATE #9","MATUS, JOHN ESTATE",9,"MID-CONTINENTAL EXPLORATION,INC.",155,Foard,,34.01229,-99.52573,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30650,VECERA #1A,VECERA,1A,"WELLS, KEITH",155,Foard,WILDCAT,34.07188,-99.69189,,,unknown,plugged,plug,,,,,2003-10,4070,0,RRC well layers + Statewide API data,0
+TX,42-155-30651,ABSTON #2,ABSTON,2,PALMER PETROLEUM INC.,155,Foard,,34.00758,-99.54974,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30652,SWAN #2,SWAN,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (TANNEHILL),34.01304,-99.5569,,,oil_gas,active,well,,,,2004-02,,2350,0,RRC well layers + Statewide API data,0
+TX,42-155-30653,GAMBLE #8,GAMBLE,8,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00845,-99.54478,,,gas,active,well,,,,2003-09,,2200,0,RRC well layers + Statewide API data,0
+TX,42-155-30654,MORRIS #8,MORRIS,8,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (CISCO),34.00472,-99.53949,,,gas,active,well,,,,2003-09,,2200,0,RRC well layers + Statewide API data,0
+TX,42-155-30655,MORRIS #7,MORRIS,7,"BLACKBRUSH O & G, LLC",155,Foard,"THALIA, N. (CANYON)",34.0062,-99.52631,,,oil,active,well,,,,2003-10,,2200,0,RRC well layers + Statewide API data,0
+TX,42-155-30656,SWAN #5,SWAN,5,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (TANNEHILL),34.00443,-99.55074,,,gas,active,well,,,,2003-09,,2380,0,RRC well layers + Statewide API data,0
+TX,42-155-30657,MORRIS #14,MORRIS,14,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00416,-99.53594,,,gas,active,well,,,,2004-03,,2285,0,RRC well layers + Statewide API data,0
+TX,42-155-30658,MORRIS #10,MORRIS,10,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00582,-99.52122,,,gas,active,well,,,,2004-03,,2400,0,RRC well layers + Statewide API data,0
+TX,42-155-30659,MORRIS #12,MORRIS,12,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00641,-99.51902,,,gas,active,well,,,,2004-03,,2348,0,RRC well layers + Statewide API data,0
+TX,42-155-30660,MORRIS UNIT #13,MORRIS UNIT,13,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00325,-99.53064,,,gas,active,well,,,,2004-03,,1100,0,RRC well layers + Statewide API data,0
+TX,42-155-30661,MORRIS #15,MORRIS,15,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00331,-99.53797,,,gas,active,well,,,,2004-03,,2350,0,RRC well layers + Statewide API data,0
+TX,42-155-30662,MORRIS #9,MORRIS,9,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00755,-99.52215,,,gas,active,well,,,,2005-10,,1121,0,RRC well layers + Statewide API data,0
+TX,42-155-30663,MORRIS #11,MORRIS,11,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0052,-99.52349,,,gas,active,well,,,,2005-10,,1121,0,RRC well layers + Statewide API data,0
+TX,42-155-30664,MORRIS #16,MORRIS,16,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00277,-99.53312,,,gas,active,well,,,,2004-03,,2350,0,RRC well layers + Statewide API data,0
+TX,42-155-30665,MORRIS #17,MORRIS,17,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0023,-99.53536,,,gas,active,well,,,,2005-10,,1121,0,RRC well layers + Statewide API data,0
+TX,42-155-30666,SWAN #4,SWAN,4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01467,-99.55127,,,gas,active,well,,,,2004-03,,2300,0,RRC well layers + Statewide API data,0
+TX,42-155-30667,COOPER #12,COOPER,12,"MUIRFIELD EXPLORATION, LTD.",155,Foard,FOARD COUNTY REGULAR,34.00806,-99.53664,,,injection,active,swd,,,,2015-04,,2080,0,RRC well layers + Statewide API data,0
+TX,42-155-30668,HALSELL #1,HALSELL,1,"SCHALK OIL COMPANY, INC.",155,Foard,WILDCAT,33.85642,-99.70774,,,unknown,plugged,plug,,,,,2004-04,5755,0,RRC well layers + Statewide API data,0
+TX,42-155-30669,WORRALL #1,WORRALL,1,PALMER PETROLEUM INC.,155,Foard,WILDCAT,33.99783,-99.50848,,,unknown,plugged,plug,,,,,2004-06,5387,0,RRC well layers + Statewide API data,0
+TX,42-155-30670,DAVIS-RIETHMAYER UNIT #1,DAVIS-RIETHMAYER UNIT,1,FOREE OIL COMPANY,155,Foard,WILDCAT,34.05631,-99.66638,,,unknown,plugged,plug,,,,,2004-10,5950,0,RRC well layers + Statewide API data,0
+TX,42-155-30671,THOMAS #1,THOMAS,1,BUFFCO PRODUCTION INC.,155,Foard,MARGARET (CONGLOMERATE),34.07438,-99.67736,,,oil,active,well,,,,2004-09,,6440,0,RRC well layers + Statewide API data,0
+TX,42-155-30672,BACHMAN-BRADFORD UNIT #1,BACHMAN-BRADFORD UNIT,1,FOREE OIL COMPANY,155,Foard,WILDCAT,34.06518,-99.66184,,,unknown,plugged,plug,,,,,2004-10,3970,0,RRC well layers + Statewide API data,0
+TX,42-155-30673,FISH #1,FISH,1,ALPINE PETROLEUM,155,Foard,TRIANGLES HEADQUARTERS,34.0979,-100.02123,,,unknown,plugged,plug,,,,,2005-07,5070,0,RRC well layers + Statewide API data,0
+TX,42-155-30674,GAMBLE #9,GAMBLE,9,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0105,-99.54461,,,gas,active,well,,,,2005-10,,1121,0,RRC well layers + Statewide API data,0
+TX,42-155-30675,SWAN #6,SWAN,6,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0049,-99.5479,,,gas,active,well,,,,2005-10,,1098,0,RRC well layers + Statewide API data,0
+TX,42-155-30676,"ABSTON ""A"" #2","ABSTON ""A""",2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00758,-99.54974,,,gas,active,well,,,,2005-11,,1096,0,RRC well layers + Statewide API data,0
+TX,42-155-30677,SWAN #7,SWAN,7,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00361,-99.54541,,,gas,active,well,,,,2005-10,,1098,0,RRC well layers + Statewide API data,0
+TX,42-155-30678,DURRETT #9,DURRETT,9,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01153,-99.52151,,,gas,active,well,,,,2005-10,,1121,0,RRC well layers + Statewide API data,0
+TX,42-155-30679,DURRETT #8,DURRETT,8,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01084,-99.52353,,,gas,active,well,,,,2005-10,,1121,0,RRC well layers + Statewide API data,0
+TX,42-155-30680,MORRIS #18,MORRIS,18,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00455,-99.5335,,,gas,active,well,,,,2005-10,,1121,0,RRC well layers + Statewide API data,0
+TX,42-155-30681,COOPER #5,COOPER,5,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00946,-99.53464,,,gas,active,well,,,,2005-10,,1121,0,RRC well layers + Statewide API data,0
+TX,42-155-30682,COOPER #6,COOPER,6,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01061,-99.53838,,,gas,active,well,,,,2005-10,,1121,0,RRC well layers + Statewide API data,0
+TX,42-155-30683,KUEHN #11,KUEHN,11,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01978,-99.54284,,,gas,active,well,,,,2007-03,,1089,0,RRC well layers + Statewide API data,0
+TX,42-155-30684,GAMBLE #11,GAMBLE,11,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0082,-99.54206,,,gas,active,well,,,,2005-10,,1120,0,RRC well layers + Statewide API data,0
+TX,42-155-30685,GAMBLE #10,GAMBLE,10,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01251,-99.54429,,,gas,active,well,,,,2005-11,,1098,0,RRC well layers + Statewide API data,0
+TX,42-155-30686,MATUS #4,MATUS,4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00909,-99.53197,,,gas,active,well,,,,2005-11,,1031,0,RRC well layers + Statewide API data,0
+TX,42-155-30687,MATUS #5,MATUS,5,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0107,-99.53259,,,gas,active,well,,,,2007-03,,1024,0,RRC well layers + Statewide API data,0
+TX,42-155-30688,MATUS #6,MATUS,6,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01265,-99.53146,,,gas,active,well,,,,2007-03,,1024,0,RRC well layers + Statewide API data,0
+TX,42-155-30689,MATUS #7,MATUS,7,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01088,-99.5301,,,gas,active,well,,,,2007-03,,1024,0,RRC well layers + Statewide API data,0
+TX,42-155-30690,MATUS #8,MATUS,8,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00916,-99.52761,,,gas,active,well,,,,2005-11,,1035,0,RRC well layers + Statewide API data,0
+TX,42-155-30691,COOPER #13,COOPER,13,"MUIRFIELD EXPLORATION, LTD.",155,Foard,FOARD COUNTY REGULAR,34.00849,-99.53569,,,oil,plugged,plug,,,,2005-09,2026-05,2081,0,RRC well layers + Statewide API data,0
+TX,42-155-30692,MORRIS #19,MORRIS,19,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00697,-99.51687,,,gas,active,well,,,,2007-03,,1052,0,RRC well layers + Statewide API data,0
+TX,42-155-30693,MORRIS #20,MORRIS,20,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00879,-99.51757,,,gas,active,well,,,,2007-03,,1053,0,RRC well layers + Statewide API data,0
+TX,42-155-30694,DURRETT #11,DURRETT,11,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01443,-99.52485,,,gas,active,well,,,,2007-03,,1024,0,RRC well layers + Statewide API data,0
+TX,42-155-30695,DURRETT #10,DURRETT,10,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0098,-99.52085,,,gas,active,well,,,,2007-03,,1028,0,RRC well layers + Statewide API data,0
+TX,42-155-30696,MATUS ESTATE #9,MATUS ESTATE,9,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00869,-99.52529,,,gas,active,well,,,,2007-03,,1024,0,RRC well layers + Statewide API data,0
+TX,42-155-30697,MATUS ESTATE #10,MATUS ESTATE,10,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01092,-99.5274,,,gas,active,well,,,,2007-03,,102,0,RRC well layers + Statewide API data,0
+TX,42-155-30698,MATUS ESTATE #11,MATUS ESTATE,11,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01333,-99.52892,,,gas,active,well,,,,2007-03,,1026,0,RRC well layers + Statewide API data,0
+TX,42-155-30699,JOHNSON-KUEHN TRUST UNIT #4,JOHNSON-KUEHN TRUST UNIT,4,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01747,-99.55128,,,gas,active,well,,,,2007-03,,1057,0,RRC well layers + Statewide API data,0
+TX,42-155-30700,MORRIS #21,MORRIS,21,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0031,-99.54022,,,gas,active,well,,,,2007-05,,1061,0,RRC well layers + Statewide API data,0
+TX,42-155-30702,KUEHN-THOMPSON #2,KUEHN-THOMPSON,2,"BLACKBRUSH O & G, INC.",155,Foard,,34.00696,-99.55279,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30703,"MATUS, JOHN JR. #5","MATUS, JOHN JR.",5,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01679,-99.53266,,,gas,active,well,,,,2007-06,,1065,0,RRC well layers + Statewide API data,0
+TX,42-155-30704,JOHNSON-KUEHN TRUST UNIT #5,JOHNSON-KUEHN TRUST UNIT,5,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01865,-99.55341,,,gas,active,well,,,,2007-05,,1060,0,RRC well layers + Statewide API data,0
+TX,42-155-30705,JOHNSON-KUEHN TRUST UNIT #6,JOHNSON-KUEHN TRUST UNIT,6,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01734,-99.55555,,,gas,active,well,,,,2007-05,,1059,0,RRC well layers + Statewide API data,0
+TX,42-155-30706,JOHNSON-KUEHN TRUST UNIT #7,JOHNSON-KUEHN TRUST UNIT,7,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01678,-99.55744,,,gas,active,well,,,,2007-05,,1061,0,RRC well layers + Statewide API data,0
+TX,42-155-30707,GRAY #2,GRAY,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00768,-99.56016,,,gas,active,well,,,,2007-05,,1059,0,RRC well layers + Statewide API data,0
+TX,42-155-30709,BACHMAN-WOOLF-KUEHN UNIT #10,BACHMAN-WOOLF-KUEHN UNIT,10,"BLACKBRUSH O & G, INC.",155,Foard,THALIA (WICHITA FALLS),34.01973,-99.56163,,,unknown,plugged,plug,,,,2007-04,2011-12,1185,0,RRC well layers + Statewide API data,0
+TX,42-155-30710,BACHMAN-WOOLF-KUEHN UNIT #11,BACHMAN-WOOLF-KUEHN UNIT,11,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.02053,-99.5634,,,unknown,plugged,plug,,,,2007-05,2013-08,1091,0,RRC well layers + Statewide API data,0
+TX,42-155-30711,SWAN #9,SWAN,9,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00306,-99.54744,,,gas,active,well,,,,2007-05,,1054,0,RRC well layers + Statewide API data,0
+TX,42-155-30712,"ABSTON ""A"" #1","ABSTON ""A""",1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00958,-99.54934,,,gas,active,well,,,,2007-06,,1072,0,RRC well layers + Statewide API data,0
+TX,42-155-30713,BACCUS #1,BACCUS,1,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01204,-99.55036,,,gas,active,well,,,,2007-06,,1060,0,RRC well layers + Statewide API data,0
+TX,42-155-30715,HAZEL #3,HAZEL,3,"BLACKBRUSH O & G, INC.",155,Foard,THALIA (WICHITA FALLS),34.02117,-99.54892,,,gas,plugged,plug,,,,2007-06,2011-12,1057,0,RRC well layers + Statewide API data,0
+TX,42-155-30716,BURSEY #2,BURSEY,2,"BLACKBRUSH O & G, INC.",155,Foard,,34.00552,-99.55593,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30717,JOHNSON-HAMMONDS EAST #7,JOHNSON-HAMMONDS EAST,7,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01747,-99.56293,,,gas,active,well,,,,2007-05,,1063,0,RRC well layers + Statewide API data,0
+TX,42-155-30719,"KUEHN, WARD #10","KUEHN, WARD",10,"BLACKBRUSH O & G, INC.",155,Foard,,34.01096,-99.55529,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30720,MORRIS #22,MORRIS,22,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00748,-99.51499,,,gas,active,well,,,,2007-06,,1058,0,RRC well layers + Statewide API data,0
+TX,42-155-30721,MORRIS #23,MORRIS,23,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00929,-99.51569,,,gas,active,well,,,,2007-05,,1061,0,RRC well layers + Statewide API data,0
+TX,42-155-30722,MATHEWS #2,MATHEWS,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01618,-99.52552,,,gas,active,well,,,,2007-05,,1060,0,RRC well layers + Statewide API data,0
+TX,42-155-30723,DURRETT #12,DURRETT,12,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01502,-99.52267,,,gas,active,well,,,,2007-06,,1060,0,RRC well layers + Statewide API data,0
+TX,42-155-30725,BACHMAN-WOOLF-KUEHN UNIT #12,BACHMAN-WOOLF-KUEHN UNIT,12,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.0116,-99.55987,,,gas,active,well,,,,2007-06,,1072,0,RRC well layers + Statewide API data,0
+TX,42-155-30727,DURRETT #13,DURRETT,13,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.01211,-99.51937,,,gas,active,well,,,,2007-06,,1058,0,RRC well layers + Statewide API data,0
+TX,42-155-30728,GAMBLE #12,GAMBLE,12,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00576,-99.54129,,,gas,active,well,,,,2007-06,,1072,0,RRC well layers + Statewide API data,0
+TX,42-155-30729,GRAY #4,GRAY,4,"BLACKBRUSH O & G, INC.",155,Foard,,34.01037,-99.56057,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30730,GRAY #5,GRAY,5,"BLACKBRUSH O & G, INC.",155,Foard,,34.00845,-99.561,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30732,"JOHN MATUS, JR. #6","JOHN MATUS, JR.",6,"BLACKBRUSH O & G, INC.",155,Foard,,34.01573,-99.53028,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30735,DURRETT #17,DURRETT,17,"BLACKBRUSH O & G, INC.",155,Foard,,34.01277,-99.52462,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30738,ABSTON 'A' #4,ABSTON 'A',4,"BLACKBRUSH O & G, INC.",155,Foard,,34.00711,-99.54678,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30739,"MATUS, JOHN JR. #9","MATUS, JOHN JR.",9,"BLACKBRUSH O & G, LLC",155,Foard,FOARD COUNTY REGULAR,34.0177,-99.53405,,,oil,active,well,,,,2009-02,,2000,0,RRC well layers + Statewide API data,0
+TX,42-155-30740,KUEHN #12,KUEHN,12,"BLACKBRUSH O & G, INC.",155,Foard,,34.01947,-99.54454,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30742,KUEHN #14,KUEHN,14,"BLACKBRUSH O & G, INC.",155,Foard,,34.01666,-99.54048,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30746,GAMBLE #13,GAMBLE,13,"BLACKBRUSH O & G, INC.",155,Foard,,34.00499,-99.54411,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30747,GAMBLE #14,GAMBLE,14,"BLACKBRUSH O & G, INC.",155,Foard,,34.01383,-99.54557,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30749,SWAN #1,SWAN,1,BRIDWELL OIL CO.,155,Foard,"MARGARET, SOUTH (NOBLE LIME)",34.02271,-99.64358,,,oil,active,well,,,,2007-12,,3100,0,RRC well layers + Statewide API data,0
+TX,42-155-30750,"INGLE, C. -A- #6","INGLE, C. -A-",6,BRIDWELL OIL CO.,155,Foard,FOARD COUNTY REGULAR,34.02854,-99.64301,,,oil,active,well,,,,2008-02,,3200,0,RRC well layers + Statewide API data,0
+TX,42-155-30751,RIETHMEYER #1,RIETHMEYER,1,BRIDWELL OIL CO.,155,Foard,FOARD COUNTY REGULAR,34.02328,-99.64875,,,oil,plugged,plug,,,,2008-05,2017-11,3670,0,RRC well layers + Statewide API data,0
+TX,42-155-30752,SWING UNIT #1,SWING UNIT,1,BRIDWELL OIL CO.,155,Foard,FOARD COUNTY REGULAR,34.02651,-99.64086,,,oil,plugged,plug,,,,2017-02,2023-10,3515,0,RRC well layers + Statewide API data,0
+TX,42-155-30753,BOWEN #1,BOWEN,1,"CHISHOLM OPERATING, INC.",155,Foard,RASBERRY (CADDO 6100),34.02878,-99.84599,,,oil,plugged,plug,,,,2008-10,2015-12,6140,0,RRC well layers + Statewide API data,0
+TX,42-155-30754,COOPER #7,COOPER,7,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00923,-99.53688,,,gas,active,well,,,,2008-11,,2013,0,RRC well layers + Statewide API data,0
+TX,42-155-30755,MORRIS #24,MORRIS,24,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00886,-99.51894,,,gas,active,well,,,,2008-11,,1049,0,RRC well layers + Statewide API data,0
+TX,42-155-30756,JOHNSON-KUEHN TRUST #8,JOHNSON-KUEHN TRUST,8,"BLACKBRUSH O & G, INC.",155,Foard,,34.01603,-99.55195,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30757,"JOHNSON, L.K. #201","JOHNSON, L.K.",201,NWG OPERATING LLC,155,Foard,JOHNSON,33.96708,-100.04418,,,oil,active,well,,,,2009-01,,4229,0,RRC well layers + Statewide API data,0
+TX,42-155-30758,"JOHNSON, L. K. #202","JOHNSON, L. K.",202,WILCOX PETROLEUM OPERATING LLC.,155,Foard,,33.96928,-100.04613,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30759,ANDERSON #1,ANDERSON,1,"ACIERTO RESOURCES COMPANY, LLC",155,Foard,RASBERRY (CADDO 6100),34.03045,-99.85014,,,oil,active,well,,,,2010-01,,6153,0,RRC well layers + Statewide API data,0
+TX,42-155-30760,ANDERSON #2,ANDERSON,2,"ACIERTO RESOURCES COMPANY, LLC",155,Foard,RASBERRY (CADDO 6100),34.0318,-99.8542,,,oil,active,well,,,,2010-03,,6180,0,RRC well layers + Statewide API data,0
+TX,42-155-30761,"JOHNSON, L. K. #302","JOHNSON, L. K.",302,NWG OPERATING LLC,155,Foard,DRY CREEK (TANNEHILL),33.96695,-100.03599,,,oil_gas,active,well,,,,2010-09,,4200,0,RRC well layers + Statewide API data,0
+TX,42-155-30762,"MATUS, JOHN ESTATE #12","MATUS, JOHN ESTATE",12,"SUNFLOWER OIL, INC.",155,Foard,,34.01262,-99.5256,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30763,ANDERSON #4,ANDERSON,4,"ACIERTO RESOURCES COMPANY, LLC",155,Foard,RASBERRY (CADDO 6100),34.03834,-99.8509,,,injection,active,swd,,,,2011-06,,6600,0,RRC well layers + Statewide API data,0
+TX,42-155-30764,ANDERSON #3,ANDERSON,3,"CHISHOLM OPERATING, INC.",155,Foard,,34.02903,-99.85375,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30765,"BURGESS ""26"" #1","BURGESS ""26""",1,L.C.S. PRODUCTION COMPANY,155,Foard,WILDCAT,33.86977,-100.03446,,,unknown,plugged,plug,,,,,2010-08,6218,0,RRC well layers + Statewide API data,0
+TX,42-155-30766,JOHNSON #1,JOHNSON,1,"CHISHOLM OPERATING, INC.",155,Foard,WILDCAT,34.06593,-99.83979,,,unknown,plugged,plug,,,,,2012-12,5855,0,RRC well layers + Statewide API data,0
+TX,42-155-30767,"JOHNSON, L.K. #303","JOHNSON, L.K.",303,WILCOX PETROLEUM OPERATING LLC.,155,Foard,WILDCAT,33.96678,-100.03351,,,unknown,plugged,plug,,,,,2011-11,3715,0,RRC well layers + Statewide API data,0
+TX,42-155-30768,PICKENS #1,PICKENS,1,"ACIERTO RESOURCES COMPANY, LLC",155,Foard,RASBERRY (CADDO 6100),34.02417,-99.83569,,,oil,active,well,,,,2012-03,,6226,0,RRC well layers + Statewide API data,0
+TX,42-155-30769,PICKENS #2,PICKENS,2,"ACIERTO RESOURCES COMPANY, LLC",155,Foard,RASBERRY (CADDO 6100),34.0241,-99.84602,,,oil,active,well,,,,2012-03,,6180,0,RRC well layers + Statewide API data,0
+TX,42-155-30770,RASBERRY UNIT #215,RASBERRY UNIT,215,"PHOENIX PETROCORP, INC.",155,Foard,,34.0499,-99.8779,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30771,RASBERRY UNIT #905,RASBERRY UNIT,905,"PHOENIX PETROCORP, INC.",155,Foard,,34.03426,-99.88621,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30772,RASBERRY UNIT #216,RASBERRY UNIT,216,"PHOENIX PETROCORP, INC.",155,Foard,,34.05059,-99.87634,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30773,RASBERRY UNIT #818,RASBERRY UNIT,818,"PHOENIX PETROCORP, INC.",155,Foard,,34.03818,-99.87429,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30774,RASBERRY UNIT #819,RASBERRY UNIT,819,"PHOENIX PETROCORP, INC.",155,Foard,,34.03402,-99.87435,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30775,RASBERRY UNIT #820,RASBERRY UNIT,820,"PHOENIX PETROCORP, INC.",155,Foard,,34.03026,-99.87424,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30776,"JOHNSON, L.K. #304","JOHNSON, L.K.",304,WILCOX PETROLEUM OPERATING LLC.,155,Foard,DRY CREEK (TANNEHILL),33.96815,-100.03768,,,unknown,plugged,plug,,,,,2012-11,3733,0,RRC well layers + Statewide API data,0
+TX,42-155-30777,PICKENS #4,PICKENS,4,"CHISHOLM OPERATING, INC.",155,Foard,,34.02306,-99.83952,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30778,PICKENS #3,PICKENS,3,"ACIERTO RESOURCES COMPANY, LLC",155,Foard,RASBERRY (CADDO 6100),34.02476,-99.83244,,,oil,active,well,,,,2012-11,,6082,0,RRC well layers + Statewide API data,0
+TX,42-155-30779,BILBERRY #1,BILBERRY,1,"LAKEWOOD OPERATING, LTD.",155,Foard,WILDCAT,33.89989,-99.75264,,,unknown,plugged,plug,,,,,2013-01,5800,0,RRC well layers + Statewide API data,0
+TX,42-155-30780,PICKENS A #1,PICKENS A,1,"ACIERTO RESOURCES COMPANY, LLC",155,Foard,RASBERRY (CADDO 6100),34.0574,-99.85143,,,oil,active,well,,,,2013-04,,6000,0,RRC well layers + Statewide API data,0
+TX,42-155-30781,PICKENS 'B' #2,PICKENS 'B',2,"CHISHOLM OPERATING, INC.",155,Foard,,34.0247,-99.81477,,,unknown,dry,plug,,,,,,6924,0,RRC well layers + Statewide API data,0
+TX,42-155-30782,WHATLEY #1,WHATLEY,1,STAGGERED T OIL LLC,155,Foard,"CROWELL, N. (CONGL. 2ND)",34.07665,-99.73053,,,oil,active,well,,,,2013-06,,6197,0,RRC well layers + Statewide API data,0
+TX,42-155-30783,STRAWBERRY #1,STRAWBERRY,1,"LAKEWOOD OPERATING, LTD.",155,Foard,WILDCAT,33.8734,-99.76113,,,unknown,plugged,plug,,,,,2013-08,6150,0,RRC well layers + Statewide API data,0
+TX,42-155-30784,HUCKLEBERRY #1,HUCKLEBERRY,1,"LAKEWOOD OPERATING, LTD.",155,Foard,WILDCAT,33.91317,-99.76254,,,unknown,plugged,plug,,,,,2013-07,6084,0,RRC well layers + Statewide API data,0
+TX,42-155-30785,PICKENS B #1,PICKENS B,1,"CHISHOLM OPERATING, INC.",155,Foard,RASBERRY (CADDO 6100),34.02634,-99.82159,,,unknown,plugged,plug,,,,2013-12,2016-01,6900,0,RRC well layers + Statewide API data,0
+TX,42-155-30786,TE-144 #1CP,TE-144,1CP,ENTERPRISE PRODUCTS OPERATINGLLC,155,Foard,,34.05458,-99.67493,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30787,TURNBOUGH #1,TURNBOUGH,1,JLA RESOURCES COMPANY,155,Foard,WILDCAT,33.89256,-99.97408,,,unknown,plugged,plug,,,,,2013-11,6075,0,RRC well layers + Statewide API data,0
+TX,42-155-30788,MCCOY #1,MCCOY,1,"S.B. STREET OPERATING, INC.",155,Foard,WILDCAT,33.90498,-99.70426,,,unknown,plugged,plug,,,,,2014-04,5650,0,RRC well layers + Statewide API data,0
+TX,42-155-30789,PICKENS 'B' #3,PICKENS 'B',3,"CHISHOLM OPERATING, INC.",155,Foard,,34.03146,-99.81884,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30790,SANDIFIER-CAMPBELL #6101,SANDIFIER-CAMPBELL,6101,"STAR PRODUCTION, INC.",155,Foard,WILDCAT,33.83676,-99.74054,,,unknown,plugged,plug,,,,,2015-01,5849,0,RRC well layers + Statewide API data,0
+TX,42-155-30791,JOHN GLENN HALSELL '49' #4901,JOHN GLENN HALSELL '49',4901,"STAR PRODUCTION, INC.",155,Foard,WILDCAT,33.84439,-99.71221,,,unknown,plugged,plug,,,,,2014-11,6200,0,RRC well layers + Statewide API data,0
+TX,42-155-30792,JOHN GLENN HALSELL '377' #1,JOHN GLENN HALSELL '377',1,"STAR PRODUCTION, INC.",155,Foard,WILDCAT,33.86758,-99.66429,,,unknown,plugged,plug,,,,,2014-12,6200,0,RRC well layers + Statewide API data,0
+TX,42-155-30793,CARROLL #1,CARROLL,1,"WILLIAMS, A. OIL",155,Foard,"CROWELL, NORTH (DES MOINES)",34.06934,-99.73392,,,oil,active,well,,,,2015-01,,6350,0,RRC well layers + Statewide API data,0
+TX,42-155-30794,BABE #1,BABE,1,"FIRST EXPLORATION, LTD.",155,Foard,RASBERRY (CADDO 6100),34.0631,-99.82859,,,oil,active,well,,,,2015-04,,6646,0,RRC well layers + Statewide API data,0
+TX,42-155-30795,BLACK JACK #1,BLACK JACK,1,"FIRST EXPLORATION, LTD.",155,Foard,WILDCAT,34.09259,-99.91638,,,unknown,plugged,plug,,,,,2015-04,7104,0,RRC well layers + Statewide API data,0
+TX,42-155-30796,BABE #2,BABE,2,"FIRST EXPLORATION, LTD.",155,Foard,RASBERRY (CADDO 6100),34.05672,-99.81815,,,oil,shut_in,well,,,,2015-09,,6067,0,RRC well layers + Statewide API data,0
+TX,42-155-30797,USO #1701,USO,1701,"U. S. OPERATING, INC.",155,Foard,WILDCAT,34.11782,-99.94659,,,unknown,plugged,plug,,,,,2015-09,7996,0,RRC well layers + Statewide API data,0
+TX,42-155-30798,COOPER #14,COOPER,14,"MUIRFIELD EXPLORATION, LTD.",155,Foard,,34.01098,-99.53747,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30799,HWMINGWAY #1,HWMINGWAY,1,"MODERN EXPLORATION, INC.",155,Foard,WILDCAT,34.02899,-99.79674,,,unknown,plugged,plug,,,,,2026-01,6651,0,RRC well layers + Statewide API data,0
+TX,42-155-30800,DRABEK #1,DRABEK,1,"CLEAR BROOKE RANCHES, LLC",155,Foard,FOARD COUNTY REGULAR,34.02524,-99.77042,,,oil,plugged,plug,,,,2021-10,2022-09,8376,0,RRC well layers + Statewide API data,0
+TX,42-155-30801,"JOHNSON, L. K. #1N","JOHNSON, L. K.",1N,NWG OPERATING LLC,155,Foard,JOHNSON (GUNSIGHT),33.97101,-100.04129,,,oil,active,well,,,,2017-02,,3656,0,RRC well layers + Statewide API data,0
+TX,42-155-30802,"JOHNSON, L. K. #2N","JOHNSON, L. K.",2N,NWG OPERATING LLC,155,Foard,JOHNSON (GUNSIGHT),33.97103,-100.0465,,,oil,active,well,,,,2017-10,,3531,0,RRC well layers + Statewide API data,0
+TX,42-155-30803,THOMAS-WRIGHT #1,THOMAS-WRIGHT,1,BUFFCO PRODUCTION INC.,155,Foard,BBBB (CONGL.),34.0813,-99.69564,,,oil,active,well,,,,2017-08,,7987,0,RRC well layers + Statewide API data,0
+TX,42-155-30804,"WELCH, JAMES A. #2","WELCH, JAMES A.",2,"WILLIAMS, A. OIL",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.06927,-99.72065,,,oil,active,well,,,,2017-11,,6200,0,RRC well layers + Statewide API data,0
+TX,42-155-30805,HALSELL #1,HALSELL,1,RIDGE PETROLEUM INC.,155,Foard,WILDCAT,33.83204,-99.74117,,,unknown,plugged,plug,,,,,2018-03,6000,0,RRC well layers + Statewide API data,0
+TX,42-155-30806,WALSER #1,WALSER,1,"DRY FORK PRODUCTION CO., LLC",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.06923,-99.71722,,,oil,active,well,,,,2018-08,,6200,0,RRC well layers + Statewide API data,0
+TX,42-155-30807,CARROLL #2,CARROLL,2,"WILLIAMS, A. OIL",155,Foard,"CROWELL, NORTH (DES MOINES)",34.0675,-99.73667,,,unknown,plugged,plug,,,,,2018-06,6366,0,RRC well layers + Statewide API data,0
+TX,42-155-30808,"JOHNSON, L. K. #3N","JOHNSON, L. K.",3N,NWG OPERATING LLC,155,Foard,JOHNSON (GUNSIGHT),33.96844,-100.04762,,,oil,active,well,,,,2018-06,,5311,0,RRC well layers + Statewide API data,0
+TX,42-155-30809,L.K. JOHNSON #6N,L.K. JOHNSON,6N,NWG OPERATING LLC,155,Foard,WILDCAT,33.96919,-100.03762,,,unknown,plugged,plug,,,,,2019-03,5235,0,RRC well layers + Statewide API data,0
+TX,42-155-30810,"JOHNSON, L. K. #7N","JOHNSON, L. K.",7N,NWG OPERATING LLC,155,Foard,JOHNSON (GUNSIGHT),33.96549,-100.04768,,,oil,active,well,,,,2019-11,,3586,0,RRC well layers + Statewide API data,0
+TX,42-155-30811,"WELCH, JAMES A. #3","WELCH, JAMES A.",3,"WILLIAMS, A. OIL",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.06601,-99.72068,,,oil,active,well,,,,2022-05,,6725,0,RRC well layers + Statewide API data,0
+TX,42-155-30812,THOMAS-WRIGHT #2,THOMAS-WRIGHT,2,BUFFCO PRODUCTION INC.,155,Foard,BBBB (CONGL.),34.08133,-99.69154,34.08135,-99.69155,unknown,permit,well,,,,2022-06,,7494,0,RRC well layers + Statewide API data,0
+TX,42-155-30813,MCMAHON #1,MCMAHON,1,"ABB OIL CO., INC.",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.07188,-99.71752,,,oil,active,well,,,,2020-01,,6291,0,RRC well layers + Statewide API data,0
+TX,42-155-30814,CHRISTOPHER #1,CHRISTOPHER,1,"DELFIN OPERATING, LLC",155,Foard,HANAGAN (DES MOINES),34.03178,-99.75033,34.03181,-99.75033,oil,plugged,plug,,,,2022-10,2026-01,7850,0,RRC well layers + Statewide API data,0
+TX,42-155-30815,"JOHNSON, L. K. #8N","JOHNSON, L. K.",8N,NWG OPERATING LLC,155,Foard,"CHOATE, W. (CISCO -K-)",33.95247,-100.03643,,,oil,active,well,,,,2021-01,,5304,0,RRC well layers + Statewide API data,0
+TX,42-155-30816,THOMPSON #1,THOMPSON,1,"ABB OIL CO., INC.",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.07189,-99.72184,34.07191,-99.72185,unknown,permit,well,,,,2021-04,,6311,0,RRC well layers + Statewide API data,0
+TX,42-155-30817,WHATLEY #1A,WHATLEY,1A,FERGUS OIL & GAS,155,Foard,UNKNOWN,34.072,-99.72651,,,unknown,plugged,plug,,,,,2021-11,6202,0,RRC well layers + Statewide API data,0
+TX,42-155-30818,THOMPSON #2,THOMPSON,2,"ABB OIL CO., INC.",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.07491,-99.72185,34.07493,-99.72185,unknown,permit,well,,,,2022-01,,6216,0,RRC well layers + Statewide API data,0
+TX,42-155-30819,HUGHSTON UNIT #1,HUGHSTON UNIT,1,"3-T EXPLORATION, INC.",155,Foard,WILDCAT,33.93432,-99.86839,,,unknown,plugged,plug,,,,,2022-04,5550,0,RRC well layers + Statewide API data,0
+TX,42-155-30820,BELL #1,BELL,1,"ABB OIL CO., INC.",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.0791,-99.72065,,,oil,plugged,plug,,,,2022-06,2023-01,6497,0,RRC well layers + Statewide API data,0
+TX,42-155-30821,HORD #1,HORD,1,"ABB OIL CO., INC.",155,Foard,"CROWELL, N (CONGLOMERATE)",34.0521,-99.74258,,,unknown,plugged,plug,,,,,2023-01,,0,RRC well layers + Statewide API data,0
+TX,42-155-30822,WAGGONER NWNA #541NN,WAGGONER NWNA,541NN,"W.T. WAGGONER ESTATE, INC.",155,Foard,FOARD COUNTY REGULAR,33.88943,-99.4808,,,unknown,plugged,plug,,,,,2023-06,5983,0,RRC well layers + Statewide API data,0
+TX,42-155-30823,WALSER #1,WALSER,1,"ABB OIL CO., INC.",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.06149,-99.72038,,,oil,active,well,,,,2023-07,,6300,0,RRC well layers + Statewide API data,0
+TX,42-155-30824,JACKSON ADAMS #1,JACKSON ADAMS,1,ROBERTS & HAMMACK INC.,155,Foard,,34.0853,-99.713,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-30825,RASBERRY /6100 CADDO/ UNIT #818H,RASBERRY /6100 CADDO/ UNIT,818H,FALCON PRODUCTION LLC,155,Foard,,34.03801,-99.87464,34.03803,-99.86973,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-155-30826,RASBERRY /6100 CADDO/ UNIT #819H,RASBERRY /6100 CADDO/ UNIT,819H,FALCON PRODUCTION LLC,155,Foard,,34.03402,-99.87435,34.03405,-99.86938,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-155-30827,WALSER #2,WALSER,2,"ABB OIL CO., INC.",155,Foard,"CROWELL, N. (CONGLOMERATE 5740)",34.05786,-99.72176,,,oil,shut_in,well,,,,2025-08,,6300,0,RRC well layers + Statewide API data,1
+TX,42-155-30828,Waggoner NWSD #581NW,Waggoner NWSD,581NW,"WAGGONER OPERATING, L.L.C.",155,Foard,FOARD COUNTY REGULAR,33.85793,-99.49786,,,unknown,plugged,plug,,,,,2026-01,6200,0,RRC well layers + Statewide API data,0
+TX,42-155-30829,L.K. JOHNSON 'A' #9N,L.K. JOHNSON 'A',9N,"S.B. STREET OPERATING, INC.",155,Foard,,33.94685,-100.03996,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80002,"WARD, T. L. #4","WARD, T. L.",4,CORVETTE OIL CORPORATION,155,Foard,THALIA (WICHITA FALLS),34.0164,-99.54121,,,gas,plugged,plug,,,,1949-12,1973-11,974,0,RRC well layers + Statewide API data,0
+TX,42-155-80004,"JOHNSON, NANNIE #1","JOHNSON, NANNIE",1,BRECKENRIDGE SALVAGE&SUPPLY CO.,155,Foard,THALIA (CISCO),34.01398,-99.54902,,,oil_gas,plugged,plug,,,,,1969-08,2041,0,RRC well layers + Statewide API data,0
+TX,42-155-80007,"MORRIS,C. B. E #1","MORRIS,C. B. E",1,"MORRIS, C. B. ESTATE OF",155,Foard,THALIA (WICHITA FALLS),34.00532,-99.53042,,,gas,active,well,,,,,,2211,0,RRC well layers + Statewide API data,0
+TX,42-155-80008,MORRIS #2,MORRIS,2,"BLACKBRUSH O & G, LLC",155,Foard,THALIA (WICHITA FALLS),34.00588,-99.52836,,,gas,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80013,COOPER #1,COOPER,1,"MUIRFIELD EXPLORATION, LTD.",155,Foard,FOARD COUNTY REGULAR,34.00708,-99.53765,,,oil,plugged,plug,,,,,1985-01,2104,0,RRC well layers + Statewide API data,0
+TX,42-155-80014,COOPER #2,COOPER,2,"MUIRFIELD EXPLORATION, LTD.",155,Foard,FOARD COUNTY REGULAR,34.01002,-99.53892,,,oil,plugged,plug,,,,,2026-04,2064,0,RRC well layers + Statewide API data,0
+TX,42-155-80015,COOPER #3,COOPER,3,"MUIRFIELD EXPLORATION, LTD.",155,Foard,FOARD COUNTY REGULAR,34.00886,-99.53725,,,oil,plugged,plug,,,,,2026-04,2029,0,RRC well layers + Statewide API data,0
+TX,42-155-80016,COOPER #4,COOPER,4,"MUIRFIELD EXPLORATION, LTD.",155,Foard,FOARD COUNTY REGULAR,34.00687,-99.53727,,,oil,active,well,,,,2000-10,,1991,0,RRC well layers + Statewide API data,0
+TX,42-155-80017,COOPER #5,COOPER,5,"MUIRFIELD EXPLORATION, LTD.",155,Foard,FOARD COUNTY REGULAR,34.0107,-99.53662,,,oil,plugged,plug,,,,2016-03,2022-03,2044,0,RRC well layers + Statewide API data,0
+TX,42-155-80018,COOPER #7,COOPER,7,"MUIRFIELD EXPLORATION, LTD.",155,Foard,FOARD COUNTY REGULAR,34.00758,-99.53561,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80024,"JOHNSON, L. K. #13W","JOHNSON, L. K.",13W,NWG OPERATING LLC,155,Foard,CHOATE (CANYON),33.96027,-100.03363,,,injection,active,swd,,,,,,3561,0,RRC well layers + Statewide API data,0
+TX,42-155-80044,"JOHNSON, L. K. #23","JOHNSON, L. K.",23,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.94778,-100.00364,,,injection,active,swd,,,,1997-05,,4400,0,RRC well layers + Statewide API data,0
+TX,42-155-80047,"JOHNSON, L. K. #24","JOHNSON, L. K.",24,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95205,-100.00758,,,oil,plugged,plug,,,,,1985-04,4800,0,RRC well layers + Statewide API data,0
+TX,42-155-80052,"JOHNSON, L. K. #28","JOHNSON, L. K.",28,NWG OPERATING LLC,155,Foard,CHOATE (CISCO -K-),33.95542,-99.9931,,,oil,plugged,plug,,,,,1983-11,4850,0,RRC well layers + Statewide API data,0
+TX,42-155-80065,"JOHNSON, L. K. #35","JOHNSON, L. K.",35,NWG OPERATING LLC,155,Foard,"CHOATE, N. (CISCO -K-)",33.96376,-100.0099,,,oil,plugged,plug,,,,,1983-05,4193,0,RRC well layers + Statewide API data,0
+TX,42-155-80069,"JOHNSON, L. K. #40","JOHNSON, L. K.",40,NWG OPERATING LLC,155,Foard,"CHOATE, N. (CISCO -K-)",33.97229,-100.02421,,,oil,plugged,plug,,,,,1987-03,4115,0,RRC well layers + Statewide API data,0
+TX,42-155-80070,"JOHNSON, L. K. #41","JOHNSON, L. K.",41,NWG OPERATING LLC,155,Foard,"CHOATE, N. (CISCO -K-)",33.97081,-100.02432,,,oil,plugged,plug,,,,,1983-08,4050,0,RRC well layers + Statewide API data,0
+TX,42-155-80072,"JOHNSON, L. K. #45","JOHNSON, L. K.",45,NWG OPERATING LLC,155,Foard,"CHOATE, N. (CISCO -K-)",33.97265,-100.03281,,,oil,plugged,plug,,,,,1985-03,3950,0,RRC well layers + Statewide API data,0
+TX,42-155-80073,"JOHNSON, L. K. #18","JOHNSON, L. K.",18,NWG OPERATING LLC,155,Foard,CHOATE (PERMIAN),33.96706,-100.02982,,,oil,plugged,plug,,,,,2023-12,2488,0,RRC well layers + Statewide API data,0
+TX,42-155-80079,RASBERRY /6100 CADDO/ UNIT #201,RASBERRY /6100 CADDO/ UNIT,201,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04284,-99.88085,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80080,RASBERRY /6100 CADDO/ UNIT #202,RASBERRY /6100 CADDO/ UNIT,202,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04278,-99.87674,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80081,RASBERRY /6100 CADDO/ UNIT #203,RASBERRY /6100 CADDO/ UNIT,203,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04281,-99.87271,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80084,RASBERRY /6100 CADDO/ UNIT #206,RASBERRY /6100 CADDO/ UNIT,206,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04719,-99.87046,,,oil,plugged,plug,,,,,2002-03,6085,0,RRC well layers + Statewide API data,0
+TX,42-155-80086,RASBERRY /6100 CADDO/ UNIT #208,RASBERRY /6100 CADDO/ UNIT,208,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.05013,-99.88077,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80089,RASBERRY /6100 CADDO/ UNIT #211,RASBERRY /6100 CADDO/ UNIT,211,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.05224,-99.87696,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80090,RASBERRY /6100 CADDO/ UNIT #212,RASBERRY /6100 CADDO/ UNIT,212,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04984,-99.87226,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80091,RASBERRY /6100 CADDO/ UNIT #213,RASBERRY /6100 CADDO/ UNIT,213,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.05311,-99.87307,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80093,RASBERRY /6100 CADDO/ UNIT #301,RASBERRY /6100 CADDO/ UNIT,301,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04978,-99.88374,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80096,RASBERRY /6100 CADDO/ UNIT #402,RASBERRY /6100 CADDO/ UNIT,402,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04308,-99.89385,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80097,RASBERRY /6100 CADDO/ UNIT #403,RASBERRY /6100 CADDO/ UNIT,403,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04302,-99.889,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80101,RASBERRY /6100 CADDO/ UNIT #407,RASBERRY /6100 CADDO/ UNIT,407,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04576,-99.89217,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80103,RASBERRY /6100 CADDO/ UNIT #501,RASBERRY /6100 CADDO/ UNIT,501,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04339,-99.90115,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80104,RASBERRY /6100 CADDO/ UNIT #502,RASBERRY /6100 CADDO/ UNIT,502,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04327,-99.90589,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80106,RASBERRY /6100 CADDO/ UNIT #504,RASBERRY /6100 CADDO/ UNIT,504,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04619,-99.90347,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80107,RASBERRY /6100 CADDO/ UNIT #601,RASBERRY /6100 CADDO/ UNIT,601,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04314,-99.91041,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80108,RASBERRY /6100 CADDO/ UNIT #702,RASBERRY /6100 CADDO/ UNIT,702,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03283,-99.86296,,,oil,plugged,plug,,,,,1984-05,6188,0,RRC well layers + Statewide API data,0
+TX,42-155-80111,RASBERRY /6100 CADDO/ UNIT #802,RASBERRY /6100 CADDO/ UNIT,802,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03607,-99.88074,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80112,RASBERRY /6100 CADDO/ UNIT #803,RASBERRY /6100 CADDO/ UNIT,803,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02883,-99.88101,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80113,RASBERRY /6100 CADDO/ UNIT #804,RASBERRY /6100 CADDO/ UNIT,804,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03572,-99.87656,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80115,RASBERRY /6100 CADDO/ UNIT #806W,RASBERRY /6100 CADDO/ UNIT,806W,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03183,-99.87197,,,oil,plugged,plug,,,,,2000-09,6187,0,RRC well layers + Statewide API data,0
+TX,42-155-80116,RASBERRY /6100 CADDO/ UNIT #807,RASBERRY /6100 CADDO/ UNIT,807,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03942,-99.88086,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80118,RASBERRY /6100 CADDO/ UNIT #809,RASBERRY /6100 CADDO/ UNIT,809,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02855,-99.8763,,,oil,active,well,,,,2003-08,,6155,0,RRC well layers + Statewide API data,0
+TX,42-155-80119,RASBERRY /6100 CADDO/ UNIT #810,RASBERRY /6100 CADDO/ UNIT,810,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04076,-99.87655,,,oil,active,well,,,,1958-12,,6103,0,RRC well layers + Statewide API data,0
+TX,42-155-80120,RASBERRY /6100 CADDO/ UNIT #811,RASBERRY /6100 CADDO/ UNIT,811,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04039,-99.87306,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80121,RASBERRY /6100 CADDO/ UNIT #812,RASBERRY /6100 CADDO/ UNIT,812,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.0404,-99.86846,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80122,RASBERRY /6100 CADDO/ UNIT #813,RASBERRY /6100 CADDO/ UNIT,813,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02798,-99.86713,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80123,RASBERRY /6100 CADDO/ UNIT #814,RASBERRY /6100 CADDO/ UNIT,814,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03242,-99.87638,,,oil,active,well,,,,1959-08,,6219,0,RRC well layers + Statewide API data,0
+TX,42-155-80124,RASBERRY /6100 CADDO/ UNIT #815,RASBERRY /6100 CADDO/ UNIT,815,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03701,-99.86801,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80125,RASBERRY /6100 CADDO/ UNIT #816,RASBERRY /6100 CADDO/ UNIT,816,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03338,-99.86787,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80126,RASBERRY /6100 CADDO/ UNIT #901,RASBERRY /6100 CADDO/ UNIT,901,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03674,-99.88879,,,oil,active,well,,,,1991-06,,6160,0,RRC well layers + Statewide API data,0
+TX,42-155-80127,RASBERRY /6100 CADDO/ UNIT #902,RASBERRY /6100 CADDO/ UNIT,902,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03688,-99.88409,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80129,RASBERRY /6100 CADDO/ UNIT #904,RASBERRY /6100 CADDO/ UNIT,904,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04008,-99.88408,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80130,RASBERRY /6100 CADDO/ UNIT #1001,RASBERRY /6100 CADDO/ UNIT,1001,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03289,-99.88879,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80131,RASBERRY /6100 CADDO/ UNIT #1002,RASBERRY /6100 CADDO/ UNIT,1002,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03236,-99.88368,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80132,RASBERRY /6100 CADDO/ UNIT #1003,RASBERRY /6100 CADDO/ UNIT,1003,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02941,-99.88389,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80136,RASBERRY /6100 CADDO/ UNIT #1204,RASBERRY /6100 CADDO/ UNIT,1204,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03617,-99.89847,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80137,RASBERRY /6100 CADDO/ UNIT #1206,RASBERRY /6100 CADDO/ UNIT,1206,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03977,-99.8939,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80140,RASBERRY /6100 CADDO/ UNIT #1401,RASBERRY /6100 CADDO/ UNIT,1401,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.0405,-99.90134,,,oil,active,well,,,,,,6153,0,RRC well layers + Statewide API data,0
+TX,42-155-80141,RASBERRY /6100 CADDO/ UNIT #1402,RASBERRY /6100 CADDO/ UNIT,1402,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03624,-99.90091,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80142,RASBERRY /6100 CADDO/ UNIT #1403,RASBERRY /6100 CADDO/ UNIT,1403,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.04055,-99.90579,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80145,RASBERRY /6100 CADDO/ UNIT #1501,RASBERRY /6100 CADDO/ UNIT,1501,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.03307,-99.90147,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80147,RASBERRY /6100 CADDO/ UNIT #1801,RASBERRY /6100 CADDO/ UNIT,1801,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02449,-99.87244,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80149,RASBERRY /6100 CADDO/ UNIT #1803,RASBERRY /6100 CADDO/ UNIT,1803,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02576,-99.86891,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80150,RASBERRY /6100 CADDO/ UNIT #1901,RASBERRY /6100 CADDO/ UNIT,1901,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02588,-99.87511,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80151,RASBERRY /6100 CADDO/ UNIT #1902,RASBERRY /6100 CADDO/ UNIT,1902,FALCON PRODUCTION LLC,155,Foard,RASBERRY (CADDO 6100),34.02583,-99.88091,,,injection,active,swd,,,,2013-06,,6217,0,RRC well layers + Statewide API data,0
+TX,42-155-80156,SNOW #1,SNOW,1,"S.B. STREET OPERATING, INC.",155,Foard,HONK (BEND CONGLOMERATE 5200),33.95666,-99.65378,,,oil,plugged,plug,,,,1981-05,2012-02,5357,0,RRC well layers + Statewide API data,0
+TX,42-155-80162,"FASKE, H. A. #1","FASKE, H. A.",1,"BENTLEY, CHARLES H.",155,Foard,,34.07151,-99.63883,,,unknown,plugged,plug,,,,,1981-08,,0,RRC well layers + Statewide API data,0
+TX,42-155-80163,KUEHN #2,KUEHN,2,NEBO OIL COMPANY,155,Foard,,34.01589,-99.54129,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80164,MORGAN #1,MORGAN,1,"SOBERSTROM, GLEN S.",155,Foard,FOARD COUNTY REGULAR,33.99678,-99.49052,,,unknown,plugged,plug,,,,,1986-08,2225,0,RRC well layers + Statewide API data,0
+TX,42-155-80167,MORRIS #5,MORRIS,5,CROUCH PETROLEUM COMPANY,155,Foard,,34.00573,-99.53546,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80168,SPECK #1,SPECK,1,"C&M OPERATING, INC.",155,Foard,,33.93602,-99.86157,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80169,"RAMSEY, WALTER E. #1","RAMSEY, WALTER E.",1,BRIDWELL OIL CO.,155,Foard,,33.87608,-99.71572,,,unknown,plugged,plug,,,,,1983-03,,0,RRC well layers + Statewide API data,0
+TX,42-155-80177,"MATUS, JOHN #1W","MATUS, JOHN",1W,"PAUTSKY, JIMMY",155,Foard,FOARD COUNTY REGULAR,34.01979,-99.53611,,,oil,plugged,plug,,,,1959-10,1989-06,2053,0,RRC well layers + Statewide API data,0
+TX,42-155-80181,SANDIFER #2,SANDIFER,2,SPECIAL JHR CORP,155,Foard,"CROWELL, EAST (CANYON REEF)",33.99581,-99.65235,,,oil,plugged,plug,,,,1981-00,1995-07,4766,0,RRC well layers + Statewide API data,0
+TX,42-155-80182,"MATUS, JOHN ESTATE #4R","MATUS, JOHN ESTATE",4R,GUNN OIL COMPANY,155,Foard,,34.01062,-99.53227,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80183,"MATTHEWS, J. F. #2","MATTHEWS, J. F.",2,BRECKENRIDGE SALVAGE&SUPPLY CO.,155,Foard,THALIA (WICHITA FALLS),34.0136,-99.53986,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-155-80185,,,1,,155,Foard,,34.01087,-99.54251,,,oil,plugged,plug,,,,,1998-12,2037,0,RRC well layers + Statewide API data,0
+TX,42-155-80186,POPE #1,POPE,1,"SUNDANCE RESOURCES, INC.",155,Foard,WILDCAT,34.06056,-99.60775,,,unknown,plugged,plug,,,,,2003-08,4329,0,RRC well layers + Statewide API data,0
+TX,42-155-80187,,,2,,155,Foard,,34.01701,-99.59889,,,oil,plugged,plug,,,,,1941-07,2350,0,RRC well layers + Statewide API data,0
+TX,42-155-80188,,,1,,155,Foard,,34.00515,-99.60116,,,unknown,plugged,plug,,,,,1948-08,2934,0,RRC well layers + Statewide API data,0
+TX,42-155-80189,,,8,,155,Foard,,34.00794,-99.53624,,,unknown,plugged,plug,,,,,1956-06,1890,0,RRC well layers + Statewide API data,0
+TX,42-155-80190,,,1,,155,Foard,,34.01337,-99.54078,,,unknown,plugged,plug,,,,,1928-03,2585,0,RRC well layers + Statewide API data,0
+TX,42-155-80191,,,3,,155,Foard,,34.01555,-99.53717,,,unknown,plugged,plug,,,,,1929-01,2525,0,RRC well layers + Statewide API data,0

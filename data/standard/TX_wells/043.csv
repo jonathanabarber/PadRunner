@@ -1,0 +1,60 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-043-00020,,,3,,043,Brewster,,29.79507,-103.7787,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-00021,,,1,,043,Brewster,,29.78628,-103.76427,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-00022,,,2,,043,Brewster,,29.79603,-103.76097,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-00031,,,1,,043,Brewster,,29.80309,-103.75525,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-00041,,,1,,043,Brewster,,29.79569,-103.77792,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-00046,,,1,,043,Brewster,,29.84605,-103.76215,,,unknown,plugged,plug,,,,,1960-04,4063,0,RRC well layers + Statewide API data,0
+TX,42-043-00047,,,2,,043,Brewster,,29.91209,-103.72121,,,unknown,plugged,plug,,,,,1961-02,4650,0,RRC well layers + Statewide API data,0
+TX,42-043-00051,,,1,,043,Brewster,,29.75769,-103.73304,,,unknown,plugged,plug,,,,,1940-10,2835,0,RRC well layers + Statewide API data,0
+TX,42-043-00053,,,1,,043,Brewster,,29.79012,-103.78368,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-00069,,,2,,043,Brewster,,29.79486,-103.77775,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-00071,,,1,,043,Brewster,,29.73046,-103.76819,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30001,,,1,"WEDIN, ANNEJO /MRS. FRANK/",043,Brewster,QUEEN ANN (120 FT),30.21018,-103.24996,,,unknown,dry,plug,,,,,,125,0,RRC well layers + Statewide API data,0
+TX,42-043-30265,KALINGA #1,KALINGA,1,KALINGA CORPORATION,043,Brewster,,30.53688,-103.30369,,,unknown,dry,plug,,,,,,12845,0,RRC well layers + Statewide API data,0
+TX,42-043-30266,MADRE GRANDE #1,MADRE GRANDE,1,"TEXAS PACIFIC OIL COMPANY, INC.",043,Brewster,,30.42778,-103.13112,,,unknown,plugged,plug,,,,,1980-09,,0,RRC well layers + Statewide API data,0
+TX,42-043-30268,"COASTAL C. T. LYKES BROS. ""38"" #1","COASTAL C. T. LYKES BROS. ""38""",1,COASTAL OIL & GAS CORPORATION,043,Brewster,,29.77674,-103.57832,,,unknown,plugged,plug,,,,,1981-02,,0,RRC well layers + Statewide API data,0
+TX,42-043-30269,"COASTAL C. T. LYKES BROS. ""14"" #1","COASTAL C. T. LYKES BROS. ""14""",1,COASTAL OIL & GAS CORPORATION,043,Brewster,,29.85663,-103.57578,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30270,"COASTAL C. T. LYKES BROS. ""21"" #1","COASTAL C. T. LYKES BROS. ""21""",1,COASTAL OIL & GAS CORPORATION,043,Brewster,,29.7798,-103.64388,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30271,"COASTAL C. T. LYKES BROS ""1"" #1","COASTAL C. T. LYKES BROS ""1""",1,COASTAL OIL & GAS CORPORATION,043,Brewster,,29.81365,-103.74221,,,unknown,plugged,plug,,,,,1981-03,,0,RRC well layers + Statewide API data,0
+TX,42-043-30272,"COASTAL C. T. LYKES BROS. ""58"" #1","COASTAL C. T. LYKES BROS. ""58""",1,COASTAL OIL & GAS CORPORATION,043,Brewster,,29.69493,-103.68826,,,unknown,plugged,plug,,,,,1981-02,,0,RRC well layers + Statewide API data,0
+TX,42-043-30273,"COASTAL C. T. LYKES BROS. ""14"" #1A","COASTAL C. T. LYKES BROS. ""14""",1A,COASTAL OIL & GAS CORPORATION,043,Brewster,,29.85839,-103.576,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30274,"HOLLAND ""4"" #1","HOLLAND ""4""",1,"BROWN, H. L., JR.",043,Brewster,,30.12026,-103.05307,,,unknown,plugged,plug,,,,,1981-10,,0,RRC well layers + Statewide API data,0
+TX,42-043-30275,"HOLLAND ""11"" #2","HOLLAND ""11""",2,"BROWN, H. L., JR.",043,Brewster,,30.10255,-103.00492,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30277,HOLLAND #1 #3,HOLLAND #1,3,"BROWN, H. L., JR.",043,Brewster,,30.11582,-103.10254,,,unknown,plugged,plug,,,,,1982-02,,0,RRC well layers + Statewide API data,0
+TX,42-043-30278,LAW-A #44-1,LAW-A,44-1,PHILLIPS PETROLEUM COMPANY,043,Brewster,,30.30698,-103.12136,,,unknown,plugged,plug,,,,,1982-08,,0,RRC well layers + Statewide API data,0
+TX,42-043-30279,STROUD-PARKER SOUTH #2,STROUD-PARKER SOUTH,2,"ASCENT OPERATING, LP",043,Brewster,,30.45502,-103.36198,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30284,"COMBS, DAVID S. #1","COMBS, DAVID S.",1,TEXACO INC.,043,Brewster,,30.17516,-103.28209,,,unknown,plugged,plug,,,,,1983-10,,0,RRC well layers + Statewide API data,0
+TX,42-043-30285,LYKES #2,LYKES,2,UNION OIL CO. OF CALIFORNIA,043,Brewster,WILDCAT,29.90625,-103.79402,,,unknown,plugged,plug,,,,,1984-01,6000,0,RRC well layers + Statewide API data,0
+TX,42-043-30286,MCGONAGILL #1,MCGONAGILL,1,"LONGHORN RESOURCES, INC.",043,Brewster,WILDCAT,30.32141,-102.97222,,,unknown,plugged,plug,,,,,1984-03,4663,0,RRC well layers + Statewide API data,0
+TX,42-043-30287,"KELLER ""54"" #1","KELLER ""54""",1,TENNECO OIL COMPANY,043,Brewster,WILDCAT,30.3001,-103.04737,,,unknown,plugged,plug,,,,,1985-02,6000,0,RRC well layers + Statewide API data,0
+TX,42-043-30288,KIM #1,KIM,1,GUNNELS OPERATING COMPANY,043,Brewster,WILDCAT,30.51502,-103.37987,,,unknown,plugged,plug,,,,1987-10,1992-09,4276,0,RRC well layers + Statewide API data,0
+TX,42-043-30291,"STOVALL, GUY F. NO. 1 #1","STOVALL, GUY F. NO. 1",1,WATCO RESOURCES,043,Brewster,,29.84827,-102.77941,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30292,"STOVALL, GUY F. JR. #2 #2","STOVALL, GUY F. JR. #2",2,WATCO RESOURCES,043,Brewster,,29.76858,-102.79145,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30293,MARGARET #1,MARGARET,1,GUNNELS OPERATING COMPANY,043,Brewster,WILDCAT,30.50569,-103.35209,,,unknown,plugged,plug,,,,1987-06,1992-08,10333,0,RRC well layers + Statewide API data,0
+TX,42-043-30294,MARGARET #2,MARGARET,2,KALINGA CORPORATION,043,Brewster,WILDCAT,30.50944,-103.35185,,,unknown,plugged,plug,,,,1988-03,1993-09,1420,0,RRC well layers + Statewide API data,0
+TX,42-043-30295,MARGARET #3,MARGARET,3,GUNNELS OPERATING COMPANY,043,Brewster,WILDCAT,30.50559,-103.35624,,,unknown,plugged,plug,,,,1987-04,1993-09,2029,0,RRC well layers + Statewide API data,0
+TX,42-043-30296,JANE #1,JANE,1,KALINGA CORPORATION,043,Brewster,WILDCAT,30.52979,-103.38028,,,unknown,plugged,plug,,,,1987-06,1993-09,2417,0,RRC well layers + Statewide API data,0
+TX,42-043-30297,DARCY #1,DARCY,1,KALINGA CORPORATION,043,Brewster,WILDCAT,30.50941,-103.35258,,,unknown,plugged,plug,,,,1988-02,1993-09,4027,0,RRC well layers + Statewide API data,0
+TX,42-043-30298,BEVO #1,BEVO,1,TEJAS DRILLING INC.,043,Brewster,WILDCAT,30.42063,-103.27448,,,unknown,plugged,plug,,,,,1989-11,183,0,RRC well layers + Statewide API data,0
+TX,42-043-30300,NELLIE -C- #1,NELLIE -C-,1,"COYANOSA ENTERPRISES, INC.",043,Brewster,WILDCAT,30.42954,-103.27361,,,unknown,plugged,plug,,,,,1993-05,2018,0,RRC well layers + Statewide API data,0
+TX,42-043-30301,"""02"" RANCH #1","""02"" RANCH",1,UNION OIL COMPANY OF CALIFORNIA,043,Brewster,WILDCAT,29.93259,-103.79224,,,unknown,plugged,plug,,,,,1991-03,5487,0,RRC well layers + Statewide API data,0
+TX,42-043-30302,STUMBERG #1,STUMBERG,1,B & B OPERATING COMPANY,043,Brewster,,30.19734,-102.89546,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30303,STUMBERG #2,STUMBERG,2,B & B OPERATING COMPANY,043,Brewster,,30.19058,-102.87866,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30304,DAVIS #1,DAVIS,1,"ALLEGRO OPERATING, INC.",043,Brewster,,30.50541,-103.35827,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30305,SIMS #2,SIMS,2,"ALLEGRO OPERATING, INC.",043,Brewster,,30.50125,-103.36063,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30306,BIG MOOSEHEAD #1,BIG MOOSEHEAD,1,"THREE STAR ENERGY, INC",043,Brewster,WILDCAT,30.34176,-103.03231,,,unknown,plugged,plug,,,,,2004-05,3913,0,RRC well layers + Statewide API data,0
+TX,42-043-30307,PATE - PARKER EAST #1,PATE - PARKER EAST,1,"RAM OPERATING COMPANY, INC.",043,Brewster,WILDCAT,30.44207,-103.48193,,,gas,plugged,plug,,,,2006-11,2009-08,7700,0,RRC well layers + Statewide API data,0
+TX,42-043-30308,STROUG-PARKER NORTH #1,STROUG-PARKER NORTH,1,"ASCENT OPERATING, LP",043,Brewster,WILDCAT,30.48525,-103.42199,,,unknown,plugged,plug,,,,,2008-03,1583,0,RRC well layers + Statewide API data,0
+TX,42-043-30309,STROUD-PARKER SOUTH #1,STROUD-PARKER SOUTH,1,"ASCENT OPERATING, LP",043,Brewster,,30.45319,-103.39251,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30310,POMEROL 23 #1,POMEROL 23,1,"MLC OPERATING, LP",043,Brewster,WILDCAT,30.34463,-103.04992,,,unknown,plugged,plug,,,,,2011-03,1398,0,RRC well layers + Statewide API data,0
+TX,42-043-30311,CHIANTI 45 #1,CHIANTI 45,1,"MLC OPERATING, LP",043,Brewster,WILDCAT,30.30672,-103.10988,,,unknown,plugged,plug,,,,,2011-05,5015,0,RRC well layers + Statewide API data,0
+TX,42-043-30312,ZINFANDEL 29 #1,ZINFANDEL 29,1,"MLC OPERATING, LP",043,Brewster,WILDCAT,30.37024,-103.02751,,,unknown,plugged,plug,,,,,2011-08,10696,0,RRC well layers + Statewide API data,0
+TX,42-043-30313,POMEROL 23 #1R,POMEROL 23,1R,"MLC OPERATING, LP",043,Brewster,WILDCAT,30.34463,-103.04982,,,unknown,plugged,plug,,,,,2012-11,9000,0,RRC well layers + Statewide API data,0
+TX,42-043-30314,CIELO #1,CIELO,1,TULAROSA OPERATING COMPANY,043,Brewster,WILDCAT,30.54113,-103.32477,,,unknown,plugged,plug,,,,,2011-06,360,0,RRC well layers + Statewide API data,0
+TX,42-043-30315,CIELO #1R,CIELO,1R,TULAROSA OPERATING COMPANY,043,Brewster,,30.54113,-103.32494,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30316,CIELO #2R,CIELO,2R,TULAROSA OPERATING COMPANY,043,Brewster,,30.54092,-103.32478,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30317,CIELO #3,CIELO,3,CIPEM-USA LLC.,043,Brewster,,30.53859,-103.32186,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30318,CIELO #2,CIELO,2,CIPEM-USA LLC.,043,Brewster,,30.54329,-103.32182,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-043-30319,LINCOLN 10-31 #1,LINCOLN 10-31,1,"DEVON ENERGY PRODUCTION CO, L.P.",043,Brewster,WILDCAT,30.58504,-103.52873,,,unknown,plugged,plug,,,,2017-04,2019-07,11073,0,RRC well layers + Statewide API data,0
+TX,42-043-30320,STATE JMB MCGILL #101,STATE JMB MCGILL,101,CODY ENERGY LLC,043,Brewster,,30.57832,-103.33836,30.57835,-103.33838,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0

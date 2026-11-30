@@ -1,0 +1,50 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-385-00014,"FRYAR, J. H. ET AL #1","FRYAR, J. H. ET AL",1,"CLARO OPERATING, LLC",385,Real,LOMAS PIEDRAS (PENN. LIME),29.92357,-99.83317,,,gas,active,well,,,,1972-11,,6512,0,RRC well layers + Statewide API data,0
+TX,42-385-10001,RAMSEY #5,RAMSEY,5,"CASHFLOW EXPLORATION, INC.",385,Real,WILDCAT,29.96205,-99.69888,,,gas,plugged,plug,,,,,2016-12,1363,0,RRC well layers + Statewide API data,0
+TX,42-385-30010,,,1071,,385,Real,,30.04288,-99.93872,,,other,plugged,plug,,,,,1974-09,1400,0,RRC well layers + Statewide API data,0
+TX,42-385-30096,MARSHALL #1,MARSHALL,1,TEAL PETROLEUM COMPANY,385,Real,,30.05544,-99.93499,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30097,ENERGY LAND #1,ENERGY LAND,1,WORLDWIDE ENERGY CORPORATION,385,Real,,29.77096,-99.90939,,,unknown,plugged,plug,,,,,1979-01,,0,RRC well layers + Statewide API data,0
+TX,42-385-30098,"KELLY, REX R. #1","KELLY, REX R.",1,MRT EXPLORATION COMPANY,385,Real,,29.8474,-99.61382,,,unknown,plugged,plug,,,,,1979-01,,0,RRC well layers + Statewide API data,0
+TX,42-385-30101,ENERGY LANDS #1,ENERGY LANDS,1,SAXON OIL COMPANY,385,Real,WILDCAT,29.78161,-99.91855,,,unknown,plugged,plug,,,,,1981-12,8102,0,RRC well layers + Statewide API data,0
+TX,42-385-30102,GREENWOOD VALLEY #1,GREENWOOD VALLEY,1,"TEXEN RESOURCES, INC.",385,Real,WILDCAT,30.02618,-99.95444,,,unknown,plugged,plug,,,,,1982-06,1112,0,RRC well layers + Statewide API data,0
+TX,42-385-30103,DIETERT RANCH #7,DIETERT RANCH,7,"TEXEN RESOURCES, INC.",385,Real,WILDCAT,30.03722,-99.86684,,,unknown,plugged,plug,,,,,1982-05,1204,0,RRC well layers + Statewide API data,0
+TX,42-385-30104,"WALTON, S.L. #1","WALTON, S.L.",1,TEXAS OPERATING & PRODUCTION CO.,385,Real,,29.81219,-100.00384,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30105,RIM ROCK #1,RIM ROCK,1,"RIO-TEX, INC.",385,Real,WILDCAT,29.80642,-99.89501,,,unknown,plugged,plug,,,,,2001-08,7282,0,RRC well layers + Statewide API data,0
+TX,42-385-30106,HUTTO #1,HUTTO,1,"RIO-TEX, INC.",385,Real,WILDCAT,29.74468,-100.01679,,,unknown,plugged,plug,,,,,2002-09,8247,0,RRC well layers + Statewide API data,0
+TX,42-385-30107,LEWIS #3501,LEWIS,3501,"RIO-TEX, INC.",385,Real,WILDCAT,29.82273,-99.88752,,,gas,plugged,plug,,,,,2008-01,8055,0,RRC well layers + Statewide API data,0
+TX,42-385-30108,LEWIS #1201,LEWIS,1201,"RIO-TEX, INC.",385,Real,,29.83943,-99.84312,,,gas,plugged,plug,,,,,,5006,0,RRC well layers + Statewide API data,0
+TX,42-385-30109,"JENKINS ""63"" #1","JENKINS ""63""",1,"DIAMONDBACK OPERATING, LP",385,Real,,30.0214,-99.97734,,,gas,plugged,plug,,,,,,2300,0,RRC well layers + Statewide API data,0
+TX,42-385-30110,LEWIS #1202,LEWIS,1202,"RIO-TEX, INC.",385,Real,RIMROCK (CANYON 4100),29.84135,-99.84656,,,oil,active,well,,,,2003-06,,5220,0,RRC well layers + Statewide API data,0
+TX,42-385-30111,GARZA #1,GARZA,1,"RIO-TEX, INC.",385,Real,WILDCAT,29.76127,-100.00681,,,unknown,plugged,plug,,,,,2003-04,6943,0,RRC well layers + Statewide API data,0
+TX,42-385-30112,LEWIS #2801,LEWIS,2801,"RIO-TEX, INC.",385,Real,WILDCAT,29.83172,-99.84617,,,unknown,plugged,plug,,,,,2003-05,5696,0,RRC well layers + Statewide API data,0
+TX,42-385-30113,"JENKINS ""63"" #2","JENKINS ""63""",2,PATRICK EXPLORATION COMPANY,385,Real,WILDCAT,30.01294,-99.98659,,,unknown,plugged,plug,,,,,2003-05,375,0,RRC well layers + Statewide API data,0
+TX,42-385-30114,LEWIS #1101,LEWIS,1101,"RIO-TEX, INC.",385,Real,RIMROCK (CANYON 4100),29.841,-99.83749,,,oil,active,well,,,,2003-10,,6380,0,RRC well layers + Statewide API data,0
+TX,42-385-30115,LEWIS #1103,LEWIS,1103,"RIO-TEX, INC.",385,Real,WILDCAT,29.85037,-99.82649,,,unknown,plugged,plug,,,,,2003-08,5111,0,RRC well layers + Statewide API data,0
+TX,42-385-30116,"JENKINS ""63"" #3","JENKINS ""63""",3,"DIAMONDBACK OPERATING, LP",385,Real,,30.02316,-99.98653,,,gas,plugged,plug,,,,,,2341,0,RRC well layers + Statewide API data,0
+TX,42-385-30117,LEWIS #1203,LEWIS,1203,"RIO-TEX, INC.",385,Real,RIMROCK (CANYON 4600),29.83881,-99.85118,,,gas,active,well,,,,2004-06,,4975,0,RRC well layers + Statewide API data,0
+TX,42-385-30118,LEWIS #2701,LEWIS,2701,"RIO-TEX, INC.",385,Real,RIMROCK (CANYON 4600),29.83484,-99.85777,,,gas,plugged,plug,,,,2004-10,2024-01,4797,0,RRC well layers + Statewide API data,0
+TX,42-385-30119,LEWIS #1301,LEWIS,1301,"RIO-TEX, INC.",385,Real,WILDCAT,29.8392,-99.85764,,,gas,plugged,plug,,,,2004-05,2008-01,4233,0,RRC well layers + Statewide API data,0
+TX,42-385-30120,JENKINS #6304,JENKINS,6304,MUSKEGON DEVELOPMENT COMPANY,385,Real,"COOL WATER RANCH (WLFC ""A"" COAL)",30.01354,-99.97965,,,gas,plugged,plug,,,,2004-07,2020-03,2360,0,RRC well layers + Statewide API data,0
+TX,42-385-30121,MARSHALL #1,MARSHALL,1,"DIAMONDBACK OPERATING, LP",385,Real,WILDCAT,30.04909,-99.95625,,,unknown,plugged,plug,,,,,2004-12,2394,0,RRC well layers + Statewide API data,0
+TX,42-385-30122,MARSHALL #3,MARSHALL,3,"DIAMONDBACK OPERATING, LP",385,Real,,30.04558,-99.93998,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30123,MARSHALL #2,MARSHALL,2,"DIAMONDBACK OPERATING, LP",385,Real,,30.07636,-99.94018,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30124,LIVE OAK #1,LIVE OAK,1,"CLARO OPERATING, LLC",385,Real,WILDCAT,29.92322,-99.84314,,,unknown,plugged,plug,,,,,2008-07,5050,0,RRC well layers + Statewide API data,0
+TX,42-385-30125,TANK BATTERY #1,TANK BATTERY,1,"CLARO OPERATING, LLC",385,Real,,29.9357,-99.84328,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30126,WINDMILL #2,WINDMILL,2,"CLARO OPERATING, LLC",385,Real,,29.98628,-99.81679,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30127,LEWIS #1204,LEWIS,1204,"RIO-TEX, INC.",385,Real,WILDCAT,29.84695,-99.84565,,,unknown,plugged,plug,,,,,2005-05,806,0,RRC well layers + Statewide API data,0
+TX,42-385-30128,LEWIS #2802,LEWIS,2802,"RIO-TEX, INC.",385,Real,"WILDCAT RIMROCK CANYON4700,4600",29.83511,-99.84687,,,unknown,plugged,plug,,,,,2008-01,5034,0,RRC well layers + Statewide API data,0
+TX,42-385-30129,LEWIS #1204R,LEWIS,1204R,"RIO-TEX, INC.",385,Real,WILDCAT,29.84695,-99.84558,,,unknown,plugged,plug,,,,,2005-05,4845,0,RRC well layers + Statewide API data,0
+TX,42-385-30130,JENKINS #584,JENKINS,584,MUSKEGON DEVELOPMENT COMPANY,385,Real,"COOL WATER RANCH (WLFC ""A"" COAL)",30.00415,-99.99022,30.00841,-99.9825,gas,plugged,plug,,,,2006-07,2020-02,2258,1,RRC well layers + Statewide API data,0
+TX,42-385-30131,JENKINS #6302A,JENKINS,6302A,MUSKEGON DEVELOPMENT COMPANY,385,Real,"COOL WATER RANCH (WLFC ""A"" COAL)",30.01277,-99.98944,30.01271,-99.98862,gas,plugged,plug,,,,2008-07,2020-03,2372,1,RRC well layers + Statewide API data,0
+TX,42-385-30132,COOK #4901,COOK,4901,"DIAMONDBACK OPERATING, LP",385,Real,,29.99618,-99.98907,29.99549,-99.98914,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-385-30133,JENKINS #586,JENKINS,586,MUSKEGON DEVELOPMENT COMPANY,385,Real,"COOL WATER RANCH (WLFC ""A"" COAL)",30.00371,-99.99027,,,gas,plugged,plug,,,,2009-07,2020-02,2673,0,RRC well layers + Statewide API data,0
+TX,42-385-30135,4S RANCH HO #1,4S RANCH HO,1,"SK & CO. OIL AND GAS OPER., LLC",385,Real,,29.99525,-99.81759,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30136,T-RIO RANCH HO #1,T-RIO RANCH HO,1,"SK & CO. OIL AND GAS OPER., LLC",385,Real,,30.02789,-99.84072,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30137,D. SCHNEIDER HO #1,D. SCHNEIDER HO,1,"SK & CO. OIL AND GAS OPER., LLC",385,Real,,30.01301,-99.83011,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30138,LEINWEBER HO #1,LEINWEBER HO,1,"SK & CO. OIL AND GAS OPER., LLC",385,Real,,29.99171,-99.82014,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30139,2 I PARTNERSHIP HO #1,2 I PARTNERSHIP HO,1,"SK & CO. OIL AND GAS OPER., LLC",385,Real,,29.9917,-99.82694,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30140,HOPE-LEINWEBER #1,HOPE-LEINWEBER,1,SED ENERGY INC.,385,Real,WILDCAT,29.96682,-99.81813,,,unknown,plugged,plug,,,,,2010-11,3500,0,RRC well layers + Statewide API data,0
+TX,42-385-30141,COOK #1H,COOK,1H,"DIAMONDBACK OPERATING, LP",385,Real,,30.02651,-99.95449,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-385-30142,JENKINS #6306H,JENKINS,6306H,MUSKEGON DEVELOPMENT COMPANY,385,Real,"COOL WATER RANCH (WLFC ""A"" COAL)",30.01345,-99.97972,30.00902,-99.97614,gas,plugged,plug,,,,2013-08,2020-03,2240,1,RRC well layers + Statewide API data,0
+TX,42-385-31795,,,583,,385,Real,,29.99939,-99.99155,30.00053,-99.9828,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-385-32020,,,585,,385,Real,,29.99926,-99.99172,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0

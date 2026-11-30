@@ -1,0 +1,47 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-099-00001,"BOWLIN, W. D. #1","BOWLIN, W. D.",1,"NORRIS, W. D. I.",099,Coryell,BOWLIN (ELLEN 3300),31.29141,-97.92113,,,oil,plugged,plug,,,,1965-04,2016-12,3583,0,RRC well layers + Statewide API data,0
+TX,42-099-00461,"SUMMERS, J.R. #1","SUMMERS, J.R.",1,PROFESSIONAL PETROLEUM EXPL. INC,099,Coryell,BOWLIN (ELLEN. 3300),31.15278,-97.92702,,,unknown,plugged,plug,,,,,1987-09,2332,0,RRC well layers + Statewide API data,0
+TX,42-099-30096,"ADAMS, HOMER #1","ADAMS, HOMER",1,"ANSCHUTZ CORPORATION, THE",099,Coryell,,31.51471,-98.05975,,,unknown,plugged,plug,,,,,1978-11,,0,RRC well layers + Statewide API data,0
+TX,42-099-30097,"DAVIDSON, J. Q. #1","DAVIDSON, J. Q.",1,WYNCO,099,Coryell,,31.35885,-97.62286,,,unknown,plugged,plug,,,,,1980-09,,0,RRC well layers + Statewide API data,0
+TX,42-099-30098,"GARTMAN, A.D. #1","GARTMAN, A.D.",1,C.B.G. ENERGY CO.,099,Coryell,WILDCAT,31.468,-97.87364,,,unknown,plugged,plug,,,,,1985-07,4100,0,RRC well layers + Statewide API data,0
+TX,42-099-30099,"MCKENZIE, WALTER #1","MCKENZIE, WALTER",1,AMER. PETRL. CO. OF TEX.,099,Coryell,WILDCAT,31.50567,-97.6244,,,unknown,plugged,plug,,,,,1983-07,,0,RRC well layers + Statewide API data,0
+TX,42-099-30100,"SUMMERS, J.R. #2","SUMMERS, J.R.",2,PROFESSIONAL PETROLEUM EXPL.INC.,099,Coryell,BOWLIN (ELLEN. 3300),31.15558,-97.926,,,unknown,plugged,plug,,,,,1987-09,1800,0,RRC well layers + Statewide API data,0
+TX,42-099-30101,"SUMMERS, J.R. #1A","SUMMERS, J.R.",1A,PROFESSIONAL PETROLEUM EXPL.INC.,099,Coryell,BOWLIN (ELLEN. 3300),31.15381,-97.92686,,,unknown,plugged,plug,,,,,1987-09,1800,0,RRC well layers + Statewide API data,0
+TX,42-099-30102,"KOKEL, ARTHUR #2","KOKEL, ARTHUR",2,"OPEN AIRE PETROLEUM, INC.",099,Coryell,WILDCAT,31.18094,-97.91951,,,unknown,plugged,plug,,,,,1984-12,3400,0,RRC well layers + Statewide API data,0
+TX,42-099-30103,DANIEL UNIT #1,DANIEL UNIT,1,MS KLOTZMAN EXPL & RC MCKAY OIL,099,Coryell,WILDCAT,31.66883,-97.77066,,,unknown,plugged,plug,,,,,1987-08,5512,0,RRC well layers + Statewide API data,0
+TX,42-099-30104,"DIXON, JAMES A. #1","DIXON, JAMES A.",1,"KLM VENTURES, INC.",099,Coryell,WILDCAT,31.48003,-97.76157,,,unknown,plugged,plug,,,,,1988-07,998,0,RRC well layers + Statewide API data,0
+TX,42-099-30105,BACON #1,BACON,1,R & D OPERATING,099,Coryell,WILDCAT,31.35641,-98.06578,,,oil,plugged,plug,,,,1993-01,1994-10,2665,0,RRC well layers + Statewide API data,0
+TX,42-099-30106,YOUNG #1,YOUNG,1,LOMETA EXPLORATION CORPORATION,099,Coryell,WILDCAT,31.49486,-97.64591,,,unknown,plugged,plug,,,,,2003-11,8478,0,RRC well layers + Statewide API data,0
+TX,42-099-30107,WILLIAMS #1,WILLIAMS,1,CENTRAL BASIN OIL INV. INC.,099,Coryell,,31.13307,-97.94288,,,gas,plugged,plug,,,,,,3992,0,RRC well layers + Statewide API data,0
+TX,42-099-30109,BARNES UNIT #1,BARNES UNIT,1,"COKAMO OPERATING, LLC",099,Coryell,WILDCAT,31.13759,-97.94382,,,unknown,plugged,plug,,,,2006-12,2011-09,3189,0,RRC well layers + Statewide API data,0
+TX,42-099-30110,PITTSFORD #1,PITTSFORD,1,LOMETA EXPLORATION CORPORATION,099,Coryell,WILDCAT,31.20984,-97.91892,,,unknown,plugged,plug,,,,,2006-04,5031,0,RRC well layers + Statewide API data,0
+TX,42-099-30111,YOWS #1,YOWS,1,LOMETA EXPLORATION CORPORATION,099,Coryell,WILDCAT,31.45507,-97.73293,,,unknown,plugged,plug,,,,,2006-05,6862,0,RRC well layers + Statewide API data,0
+TX,42-099-30112,DECAMP UNIT #1,DECAMP UNIT,1,"COKAMO OPERATING, LLC",099,Coryell,WILDCAT,31.14188,-97.94447,,,unknown,plugged,plug,,,,,2011-08,3306,0,RRC well layers + Statewide API data,0
+TX,42-099-30113,O'BRYAN UNIT #1,O'BRYAN UNIT,1,"COKAMO OPERATING, LLC",099,Coryell,WILDCAT,31.14437,-97.94174,,,unknown,plugged,plug,,,,,2011-08,2601,0,RRC well layers + Statewide API data,0
+TX,42-099-30114,KURIEN UNIT #1,KURIEN UNIT,1,SCULLY ENERGY CORPORATION,099,Coryell,,31.13863,-97.94448,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-099-30115,BARNHILL #1,BARNHILL,1,"THE CORYELL-OUACHITA GROUP, INC.",099,Coryell,WILDCAT,31.50707,-97.65153,,,gas,shut_in,well,,,,2009-03,,16260,0,RRC well layers + Statewide API data,0
+TX,42-099-30117,KURIEN #1,KURIEN,1,"COKAMO OPERATING, LLC",099,Coryell,WILDCAT,31.13975,-97.94725,,,gas,plugged,plug,,,,,2011-09,3406,0,RRC well layers + Statewide API data,0
+TX,42-099-30118,SCHROEDER #1,SCHROEDER,1,"COKAMO OPERATING, LLC",099,Coryell,WILDCAT,31.14412,-97.95066,,,unknown,plugged,plug,,,,,2011-09,3739,0,RRC well layers + Statewide API data,0
+TX,42-099-30119,CARACCIA #1,CARACCIA,1,"COKAMO OPERATING, LLC",099,Coryell,WILDCAT,31.16287,-97.92897,,,unknown,plugged,plug,,,,,2011-09,3818,0,RRC well layers + Statewide API data,0
+TX,42-099-30120,SHEEHY #1,SHEEHY,1,"COKAMO OPERATING, LLC",099,Coryell,WILDCAT,31.30292,-97.8784,,,unknown,plugged,plug,,,,,2011-09,3754,0,RRC well layers + Statewide API data,0
+TX,42-099-30121,MORSE #1,MORSE,1,CENTRAL BASIN OIL INV. INC.,099,Coryell,"NEWARK, EAST (BARNETT SHALE)",31.27034,-97.91666,,,oil,plugged,plug,,,,2008-06,2016-06,3897,0,RRC well layers + Statewide API data,0
+TX,42-099-30122,THOMAS LEASE #1H,THOMAS LEASE,1H,HALEK ENERGY L.L.C.,099,Coryell,,31.39647,-97.97244,31.39651,-97.97437,unknown,dry,plug,,,,,,2990,1,RRC well layers + Statewide API data,0
+TX,42-099-30123,WILLIAMS #1,WILLIAMS,1,WILBOURN ENERGY INC.,099,Coryell,TOGA (CISCO),31.12944,-97.94462,,,gas,plugged,plug,,,,2008-02,2016-07,1998,0,RRC well layers + Statewide API data,0
+TX,42-099-30124,KINDLER LEASE #1,KINDLER LEASE,1,CENTRAL BASIN OIL INV. INC.,099,Coryell,WILDCAT,31.23675,-97.91932,,,oil,plugged,plug,,,,2008-02,2016-06,3450,0,RRC well layers + Statewide API data,0
+TX,42-099-30125,MCMULLIN LEASE #1CB,MCMULLIN LEASE,1CB,HALEK ENERGY L.L.C.,099,Coryell,,31.23997,-97.91732,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-099-30126,THOMAS #2CB,THOMAS,2CB,CENTRAL BASIN OIL INV. INC.,099,Coryell,WILDCAT,31.39405,-97.93802,,,unknown,plugged,plug,,,,2008-05,2016-06,3960,0,RRC well layers + Statewide API data,0
+TX,42-099-30127,WILLIAMS #2CB,WILLIAMS,2CB,CENTRAL BASIN OIL INV. INC.,099,Coryell,,31.12903,-97.9417,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-099-30128,MCKAMIE #1CB,MCKAMIE,1CB,CENTRAL BASIN OIL INV. INC.,099,Coryell,WILDCAT,31.39425,-97.95631,,,unknown,plugged,plug,,,,2008-05,2016-07,3014,0,RRC well layers + Statewide API data,0
+TX,42-099-30129,MCCLENNY #5CB,MCCLENNY,5CB,CENTRAL BASIN OIL INV. INC.,099,Coryell,WILDCAT,31.39335,-97.95324,,,unknown,plugged,plug,,,,2008-07,2016-05,3093,0,RRC well layers + Statewide API data,0
+TX,42-099-30130,"HITT, J. B. #4CB","HITT, J. B.",4CB,CENTRAL BASIN OIL INV. INC.,099,Coryell,,31.39183,-97.95791,31.39323,-97.96733,unknown,dry,plug,,,,,,5626,1,RRC well layers + Statewide API data,0
+TX,42-099-30131,LEHMANN #1,LEHMANN,1,SCULLY ENERGY CORPORATION,099,Coryell,WILDCAT,31.15252,-97.90905,,,unknown,plugged,plug,,,,,2008-06,3910,0,RRC well layers + Statewide API data,0
+TX,42-099-30132,PIDCOKE UNIT #1,PIDCOKE UNIT,1,SCULLY ENERGY CORPORATION,099,Coryell,,31.29445,-97.88151,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-099-30133,ATKINSON #7CB,ATKINSON,7CB,CENTRAL BASIN OIL INV. INC.,099,Coryell,,31.13153,-97.94662,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-099-30134,BAILEY #6CB,BAILEY,6CB,CENTRAL BASIN OIL INV. INC.,099,Coryell,WILDCAT,31.40529,-97.94374,,,unknown,plugged,plug,,,,,2016-05,3706,0,RRC well layers + Statewide API data,0
+TX,42-099-30135,YOUNG #2,YOUNG,2,"THE CORYELL-OUACHITA GROUP, INC.",099,Coryell,WILDCAT,31.49372,-97.6454,,,unknown,plugged,plug,,,,,2009-02,6124,0,RRC well layers + Statewide API data,0
+TX,42-099-30136,AJAX DAVIDSON #1,AJAX DAVIDSON,1,"BAKER, JAMES W.",099,Coryell,WILDCAT,31.38112,-97.63033,,,unknown,plugged,plug,,,,2011-08,2013-05,3650,0,RRC well layers + Statewide API data,0
+TX,42-099-30137,AJAX CLEMENT #1,AJAX CLEMENT,1,"BAKER, JAMES W.",099,Coryell,,31.36297,-97.59435,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-099-30138,AJAX DAVIDSON #2,AJAX DAVIDSON,2,"BAKER, JAMES W.",099,Coryell,,31.3815,-97.63195,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-099-30139,CH-305 #1CP,CH-305,1CP,ENTERPRISE PRODUCTS OPERATINGLLC,099,Coryell,,31.49542,-97.74581,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-099-30226,,,5CB,,099,Coryell,,31.13014,-97.94765,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-099-80006,"KOKEL, ARTHUR #1","KOKEL, ARTHUR",1,WILDCAT,099,Coryell,WILDCAT,31.18261,-97.91908,,,unknown,plugged,plug,,,,,1984-09,3400,0,RRC well layers + Statewide API data,0

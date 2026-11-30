@@ -1,0 +1,358 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-491-00003,,,1,,491,Williamson,,30.79588,-97.91278,,,unknown,plugged,plug,,,,,1954-09,9479,0,RRC well layers + Statewide API data,0
+TX,42-491-00124,"STILES, H. A. #76","STILES, H. A.",76,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57785,-97.27522,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00125,"STILES, H. A. #75","STILES, H. A.",75,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57161,-97.27746,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00283,,,1,,491,Williamson,,30.50963,-97.32203,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00284,,,1,,491,Williamson,,30.50519,-97.31951,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00287,,,1,,491,Williamson,,30.50641,-97.33463,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00314,"STILES, H. A. #72","STILES, H. A.",72,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.5763,-97.27382,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00377,"ABBOTT, FANNIE #1","ABBOTT, FANNIE",1,THOMAS & ROGERS,491,Williamson,CHAPMAN ABBOTT,30.49349,-97.22143,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00467,,,2,,491,Williamson,,30.49243,-97.34029,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00468,,,5,,491,Williamson,,30.49549,-97.33446,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00469,,,4,,491,Williamson,,30.49372,-97.33532,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00470,,,3,,491,Williamson,,30.49167,-97.33758,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00482,HEBBE #3,HEBBE,3,"BACHMEYER, MARVIN",491,Williamson,"COUPLAND, E. (SERPENTINE)",30.48484,-97.35579,,,oil,plugged,plug,,,,1976-00,2006-04,1260,0,RRC well layers + Statewide API data,0
+TX,42-491-00483,HEBBE #1,HEBBE,1,"BACHMEYER, MARVIN",491,Williamson,"COUPLAND, E. (SERPENTINE)",30.48547,-97.35566,,,oil,plugged,plug,,,,1975-10,2006-04,1020,0,RRC well layers + Statewide API data,0
+TX,42-491-00484,HEBBE #2,HEBBE,2,"BACHMEYER, MARVIN",491,Williamson,"COUPLAND, E. (SERPENTINE)",30.48567,-97.35645,,,oil,plugged,plug,,,,1976-01,2006-04,1020,0,RRC well layers + Statewide API data,0
+TX,42-491-00552,,,1,,491,Williamson,,30.47724,-97.48479,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00562,"LAWRENCE, BARNEY #1","LAWRENCE, BARNEY",1,SUN EXPL. & PROD. CO.-CORPUS,491,Williamson,CHAPMAN ABBOTT,30.48717,-97.23226,,,oil,plugged,plug,,,,,1983-03,2041,0,RRC well layers + Statewide API data,0
+TX,42-491-00578,BRINKMEYER -A- #1,BRINKMEYER -A-,1,"BLACK JACK SERVICES, L.L.C.",491,Williamson,"BEYERSVILLE, SW.",30.50471,-97.33681,,,oil,plugged,plug,,,,1947-00,2020-04,1278,0,RRC well layers + Statewide API data,0
+TX,42-491-00579,,,2,,491,Williamson,,30.50349,-97.33727,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00580,,,1,,491,Williamson,,30.50657,-97.33756,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00583,,,3,,491,Williamson,,30.50339,-97.33703,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00584,,,1,,491,Williamson,,30.49305,-97.33958,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00598,,,1,,491,Williamson,,30.54171,-97.19727,,,unknown,plugged,plug,,,,,1959-08,2890,0,RRC well layers + Statewide API data,0
+TX,42-491-00612,,,3A,,491,Williamson,,30.54309,-97.30594,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00613,,,4A,,491,Williamson,,30.54305,-97.3049,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00614,,,5,,491,Williamson,,30.54236,-97.3046,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00615,,,6A,,491,Williamson,,30.54244,-97.30663,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00616,,,7A,,491,Williamson,,30.54416,-97.30607,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00617,,,8A,,491,Williamson,,30.54028,-97.30479,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00618,,,9A,,491,Williamson,,30.53872,-97.30413,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00623,CHAPMAN-ABBOTT UNIT #31,CHAPMAN-ABBOTT UNIT,31,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49733,-97.22977,,,oil,plugged,plug,,,,1930-00,,1972,0,RRC well layers + Statewide API data,0
+TX,42-491-00625,,,2B,,491,Williamson,,30.53973,-97.30338,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00626,,,3B,,491,Williamson,,30.53912,-97.30314,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00627,,,4B,,491,Williamson,,30.53944,-97.30197,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00629,,,5B,,491,Williamson,,30.54158,-97.30261,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00632,,,6B,,491,Williamson,,30.54085,-97.30221,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00633,,,7B,,491,Williamson,,30.54248,-97.3029,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00634,,,8B,,491,Williamson,,30.54,-97.3027,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00676,"SLADEK, A. #1","SLADEK, A.",1,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.54281,-97.30771,,,oil,plugged,plug,,,,,2020-05,700,0,RRC well layers + Statewide API data,0
+TX,42-491-00677,"SLADEK, A. #2","SLADEK, A.",2,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.53962,-97.30805,,,oil,plugged,plug,,,,,2020-05,696,0,RRC well layers + Statewide API data,0
+TX,42-491-00678,"SLADEK, A. #3","SLADEK, A.",3,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.53998,-97.30892,,,oil,plugged,plug,,,,,2020-05,696,0,RRC well layers + Statewide API data,0
+TX,42-491-00681,"SLADEK, EUGENE #3","SLADEK, EUGENE",3,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.54568,-97.30518,,,oil,plugged,plug,,,,,2020-05,824,0,RRC well layers + Statewide API data,0
+TX,42-491-00682,"SLADEK, EUGENE #1A","SLADEK, EUGENE",1A,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.54456,-97.30499,,,oil,plugged,plug,,,,,2020-04,599,0,RRC well layers + Statewide API data,0
+TX,42-491-00683,"SLADEK, EUGENE #2A","SLADEK, EUGENE",2A,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.54498,-97.30386,,,oil,plugged,plug,,,,,2020-04,824,0,RRC well layers + Statewide API data,0
+TX,42-491-00699,"LAWRENCE, M. V. #1","LAWRENCE, M. V.",1,"BOOTH, C. H., TR.",491,Williamson,CHAPMAN ABBOTT,30.49402,-97.22465,,,oil,plugged,plug,,,,,1996-11,1920,0,RRC well layers + Statewide API data,0
+TX,42-491-00700,,,1A,,491,Williamson,,30.54065,-97.30584,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00705,CHAPMAN-ABBOTT UNIT #156,CHAPMAN-ABBOTT UNIT,156,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49038,-97.2287,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00764,CHAPMAN-ABBOTT UNIT #203,CHAPMAN-ABBOTT UNIT,203,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.4922,-97.22298,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00788,CHAPMAN-ABBOTT UNIT #254,CHAPMAN-ABBOTT UNIT,254,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48875,-97.2255,,,oil,plugged,plug,,,,1983-11,2025-12,1800,0,RRC well layers + Statewide API data,0
+TX,42-491-00790,CHAPMAN-ABBOTT UNIT #251,CHAPMAN-ABBOTT UNIT,251,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48905,-97.2232,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00808,"STILES, H. A. #74","STILES, H. A.",74,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57714,-97.27827,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00825,,,1,,491,Williamson,,30.63224,-97.24903,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00875,CHAPMAN-ABBOTT UNIT #131,CHAPMAN-ABBOTT UNIT,131,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49395,-97.22823,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00892,CHAPMAN-ABBOTT UNIT #164,CHAPMAN-ABBOTT UNIT,164,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.4925,-97.22592,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-00893,"STILES, H. A. #20","STILES, H. A.",20,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57437,-97.27776,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00894,"STILES, H. A. #30","STILES, H. A.",30,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57879,-97.2794,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00895,"STILES, H. A. #32","STILES, H. A.",32,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.5745,-97.27479,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00896,"STILES, H. A. #36","STILES, H. A.",36,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57076,-97.27694,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00897,"STILES, H. A. #39","STILES, H. A.",39,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57573,-97.27525,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00898,"STILES, H. A. #40","STILES, H. A.",40,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57188,-97.27429,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00899,"STILES, H. A. #46","STILES, H. A.",46,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57545,-97.27349,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00900,"STILES, H. A. #49","STILES, H. A.",49,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.5783,-97.27621,,,oil,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00902,"STILES, H. A. #51A","STILES, H. A.",51A,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57844,-97.27269,,,oil,plugged,plug,,,,,,990,0,RRC well layers + Statewide API data,0
+TX,42-491-00904,,,1,,491,Williamson,,30.54388,-97.30442,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-20000,BRINKMEYER -A- #5,BRINKMEYER -A-,5,"BLACK JACK SERVICES, L.L.C.",491,Williamson,"BEYERSVILLE, SW.",30.50581,-97.33738,,,oil,plugged,plug,,,,,2020-04,1010,0,RRC well layers + Statewide API data,0
+TX,42-491-20001,,,4,,491,Williamson,,30.50648,-97.33652,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-20002,BRINKMEYER -A- #3A,BRINKMEYER -A-,3A,"BLACK JACK SERVICES, L.L.C.",491,Williamson,"BEYERSVILLE, SW.",30.50667,-97.33773,,,oil,plugged,plug,,,,1967-03,2020-04,1041,0,RRC well layers + Statewide API data,0
+TX,42-491-20003,,,3,,491,Williamson,,30.50455,-97.33826,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-20004,,,4,,491,Williamson,,30.50408,-97.33551,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-20005,BRINKMEYER -A- #2,BRINKMEYER -A-,2,"BLACK JACK SERVICES, L.L.C.",491,Williamson,"BEYERSVILLE, SW.",30.50435,-97.33657,,,oil,plugged,plug,,,,,2020-04,1208,0,RRC well layers + Statewide API data,0
+TX,42-491-20006,,,7,,491,Williamson,,30.50306,-97.33592,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-20008,,,1,,491,Williamson,,30.50595,-97.33953,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-20009,BRINKMEYER -A- #4,BRINKMEYER -A-,4,"BLACK JACK SERVICES, L.L.C.",491,Williamson,"BEYERSVILLE, SW.",30.50615,-97.33752,,,oil,plugged,plug,,,,,2020-04,1045,0,RRC well layers + Statewide API data,0
+TX,42-491-20013,,,6,,491,Williamson,,30.50285,-97.33593,,,unknown,plugged,plug,,,,,1988-01,1248,0,RRC well layers + Statewide API data,0
+TX,42-491-30052,SEGGERN #1,SEGGERN,1,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57828,-97.2814,,,oil,plugged,plug,,,,1976-04,2006-05,952,0,RRC well layers + Statewide API data,0
+TX,42-491-30067,TIMMONS #1,TIMMONS,1,"CADDO ENERGY CO., INC.",491,Williamson,BRUSHY CREEK (SERPENTINE),30.47799,-97.36918,,,oil,plugged,plug,,,,1977-02,2006-04,1152,0,RRC well layers + Statewide API data,0
+TX,42-491-30193,"PRINZ, OTTO ET AL #5","PRINZ, OTTO ET AL",5,"SPILLER, H. G.",491,Williamson,,30.47892,-97.37041,,,oil,plugged,plug,,,,,,1100,0,RRC well layers + Statewide API data,0
+TX,42-491-30194,OTTO PRINZ ET AL #6,OTTO PRINZ ET AL,6,"SPILLER, H. G.",491,Williamson,,30.47838,-97.37055,,,oil,plugged,plug,,,,,,1115,0,RRC well layers + Statewide API data,0
+TX,42-491-30195,"PRINZ, OTTO ET AL #7","PRINZ, OTTO ET AL",7,"SPILLER, H. G.",491,Williamson,,30.47975,-97.37165,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30196,"HALL, RAY W. #1","HALL, RAY W.",1,GUARDIAN OIL COMPANY,491,Williamson,,30.52236,-97.29513,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30198,"KOTRLA, EDWIN #1","KOTRLA, EDWIN",1,"STONE, WYATT O. JR.",491,Williamson,,30.65882,-97.50111,,,unknown,plugged,plug,,,,,1977-11,,0,RRC well layers + Statewide API data,0
+TX,42-491-30201,"FILLA, LEROY A. #1","FILLA, LEROY A.",1,"WAGNER, DUER & CO.",491,Williamson,,30.75615,-97.37135,,,unknown,plugged,plug,,,,,1979-12,,0,RRC well layers + Statewide API data,0
+TX,42-491-30202,"ROSS, ROBERT E. #1","ROSS, ROBERT E.",1,"WAGNER, DUER & CO.",491,Williamson,,30.72925,-97.34174,,,unknown,plugged,plug,,,,,1978-05,,0,RRC well layers + Statewide API data,0
+TX,42-491-30203,"SIMCIK, GEORGE J. #1","SIMCIK, GEORGE J.",1,"WAGNER, DUER & CO.",491,Williamson,,30.74807,-97.33343,,,unknown,plugged,plug,,,,,1979-12,,0,RRC well layers + Statewide API data,0
+TX,42-491-30205,"CAVANAUGH, JAMES #1","CAVANAUGH, JAMES",1,"HURLBUT & R.K.G. ENG., INC.",491,Williamson,,30.68874,-97.45517,,,unknown,plugged,plug,,,,,1978-08,,0,RRC well layers + Statewide API data,0
+TX,42-491-30207,"KOTRLA, HENRY A. #3","KOTRLA, HENRY A.",3,"MARTINETS, FRANK E. JR.",491,Williamson,,30.60076,-97.35033,,,unknown,plugged,plug,,,,,1978-08,,0,RRC well layers + Statewide API data,0
+TX,42-491-30208,"ZIESCHANG, CLARENCE #1","ZIESCHANG, CLARENCE",1,"PUMPHREY, W. H. JR.",491,Williamson,,30.54867,-97.25305,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30209,"JENSEN, ARNOLD #1","JENSEN, ARNOLD",1,"DUGGER & HERRING DRLG. CO., INC.",491,Williamson,,30.53196,-97.229,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
+TX,42-491-30211,"JONES, RAY #1","JONES, RAY",1,"WAGNER, DUER & CO.",491,Williamson,,30.43024,-97.25956,,,unknown,plugged,plug,,,,,1979-04,,0,RRC well layers + Statewide API data,0
+TX,42-491-30212,"ANDERSON, ERIC V. #1","ANDERSON, ERIC V.",1,MKBM OIL CO.,491,Williamson,,30.5224,-97.46471,,,unknown,plugged,plug,,,,,1979-06,,0,RRC well layers + Statewide API data,0
+TX,42-491-30213,"ANDERSON, ERIC V. #2","ANDERSON, ERIC V.",2,MKBM OIL CO.,491,Williamson,,30.52304,-97.47019,,,unknown,plugged,plug,,,,,1979-06,,0,RRC well layers + Statewide API data,0
+TX,42-491-30214,"KAUTZ, ELLA NORA ET AL #1","KAUTZ, ELLA NORA ET AL",1,MKBM OIL CO.,491,Williamson,,30.52803,-97.45256,,,unknown,plugged,plug,,,,,1979-11,,0,RRC well layers + Statewide API data,0
+TX,42-491-30217,LEHMAN #1,LEHMAN,1,LEHMAN COMPANY,491,Williamson,,30.67408,-97.63206,,,unknown,plugged,plug,,,,,1980-03,,0,RRC well layers + Statewide API data,0
+TX,42-491-30219,"ANDERSON, ERIC V. #4","ANDERSON, ERIC V.",4,MKBM OIL CO.,491,Williamson,,30.52195,-97.46508,,,unknown,plugged,plug,,,,,1980-03,,0,RRC well layers + Statewide API data,0
+TX,42-491-30221,"HERZER, J. F. #1","HERZER, J. F.",1,"DELTA SIX, INC.(RRC)",491,Williamson,CHAPMAN - ABBOTT,30.49469,-97.21883,,,unknown,plugged,plug,,,,,1986-04,2136,0,RRC well layers + Statewide API data,0
+TX,42-491-30222,"TURNER, BILLY #1","TURNER, BILLY",1,CONSOLIDATED OIL & GAS CO.,491,Williamson,,30.52805,-97.20119,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30223,"DOWNING, OSSA B. #1","DOWNING, OSSA B.",1,RAMBO OIL & GAS CO,491,Williamson,WILDCAT,30.45575,-97.30002,,,unknown,plugged,plug,,,,,1996-11,2700,0,RRC well layers + Statewide API data,0
+TX,42-491-30226,SCHWENKE #1,SCHWENKE,1,"LEWTER, DAVID A.",491,Williamson,,30.44967,-97.39465,,,oil,plugged,plug,,,,,,1088,0,RRC well layers + Statewide API data,0
+TX,42-491-30227,"KERLINE, ARTHUR #3","KERLINE, ARTHUR",3,"BLACKWELL, BLACKIE",491,Williamson,TURKEY CREEK OR WILDCAT FIELD,30.62937,-97.3031,,,unknown,plugged,plug,,,,,1987-02,863,0,RRC well layers + Statewide API data,0
+TX,42-491-30229,STAUFFER UNIT #1,STAUFFER UNIT,1,"BACHMEYER, JOE C.",491,Williamson,,30.55086,-97.27946,,,unknown,dry,plug,,,,,,1700,0,RRC well layers + Statewide API data,0
+TX,42-491-30230,"BOX, RICHARD A. #1","BOX, RICHARD A.",1,"ASPECT ENERGY, LLC",491,Williamson,"MAGILL (ELLENBURGER, UPPER)",30.79245,-97.90592,,,gas,plugged,plug,,,,1982-10,2010-06,7210,0,RRC well layers + Statewide API data,0
+TX,42-491-30231,"DOWNING, OSSA #2","DOWNING, OSSA",2,RAMBO OIL & GAS INC,491,Williamson,WILDCAT,30.45985,-97.30134,,,unknown,plugged,plug,,,,,1996-11,2700,0,RRC well layers + Statewide API data,0
+TX,42-491-30234,CHRISTIAN #1,CHRISTIAN,1,"FERGUSON, TED R.",491,Williamson,WILDCAT,30.4465,-97.30451,,,unknown,plugged,plug,,,,,1995-06,2550,0,RRC well layers + Statewide API data,0
+TX,42-491-30235,"HERZER, J. F. #3","HERZER, J. F.",3,"DELTA SIX, INC.",491,Williamson,CHAPMAN - ABBOTT,30.48813,-97.21772,,,unknown,plugged,plug,,,,,1985-04,1900,0,RRC well layers + Statewide API data,0
+TX,42-491-30236,"MEISKE, OTTO #1","MEISKE, OTTO",1,MKBM OIL CO.,491,Williamson,,30.60059,-97.34082,,,unknown,plugged,plug,,,,,1981-02,,0,RRC well layers + Statewide API data,0
+TX,42-491-30240,SCHWENKE #2,SCHWENKE,2,"PENROD OIL CO. OF TEXAS, INC.",491,Williamson,COPELAND SOUTH,30.44722,-97.39436,,,unknown,plugged,plug,,,,,1994-02,1034,0,RRC well layers + Statewide API data,0
+TX,42-491-30241,SIMMONS #1,SIMMONS,1,"ROSE, J. & ASSOCIATES, INC.",491,Williamson,WILDCAT,30.46925,-97.22095,,,unknown,plugged,plug,,,,,1995-06,2800,0,RRC well layers + Statewide API data,0
+TX,42-491-30242,"RINDERNECHT, W. A. JR. #1","RINDERNECHT, W. A. JR.",1,FREEDOM ENERGY CORP.,491,Williamson,,30.46861,-97.2887,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30243,"SCHULZE, BENTON #1","SCHULZE, BENTON",1,CRH CORPORATION,491,Williamson,,30.67394,-97.39675,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30244,"ROBERTS, EVELYN #1","ROBERTS, EVELYN",1,"LAB-RESIN, INC.",491,Williamson,,30.49355,-97.35649,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30245,"PAVELKA, JOHN G. #1","PAVELKA, JOHN G.",1,CRH CORPORATION,491,Williamson,WILDCAT,30.73317,-97.44555,,,unknown,plugged,plug,,,,,1983-02,2945,0,RRC well layers + Statewide API data,0
+TX,42-491-30246,"FINN, LEROY #1","FINN, LEROY",1,"H - A ENERGY, INC.",491,Williamson,LEROY FINN (GEORGETOWN),30.50889,-97.29367,,,oil,plugged,plug,,,,1981-11,1998-06,2219,0,RRC well layers + Statewide API data,0
+TX,42-491-30254,"FUCHS ""D"" #1","FUCHS ""D""",1,"BEREN, I. B.",491,Williamson,,30.56863,-97.27156,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
+TX,42-491-30255,"HUGHES, B. J. RNRC #2","HUGHES, B. J. RNRC",2,"CHISOS OPERATING, INC.",491,Williamson,WILDCAT,30.53925,-97.68238,,,unknown,plugged,plug,,,,,1992-02,3000,0,RRC well layers + Statewide API data,0
+TX,42-491-30258,"FUCHS ""D"" #1A","FUCHS ""D""",1A,"P&F OPERATIONS, LLC",491,Williamson,THRALL,30.56839,-97.27138,,,oil,active,well,,,,1982-07,,946,0,RRC well layers + Statewide API data,0
+TX,42-491-30260,"STILES, H. A. #37A","STILES, H. A.",37A,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57093,-97.27631,,,oil,plugged,plug,,,,1990-07,2006-04,822,0,RRC well layers + Statewide API data,0
+TX,42-491-30261,"JANAK, FRANK A.W. INDIVIDUALLY #1","JANAK, FRANK A.W. INDIVIDUALLY",1,"JANAK, FRANK A.W.",491,Williamson,,30.72754,-97.3662,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30262,"BEARD, TRUETT #1","BEARD, TRUETT",1,"SEAGULL OPERATING CO., INC.",491,Williamson,,30.71551,-97.305,,,unknown,plugged,plug,,,,,1982-03,,0,RRC well layers + Statewide API data,0
+TX,42-491-30263,"STILES, H. A. #4A","STILES, H. A.",4A,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57828,-97.27541,,,oil,plugged,plug,,,,1988-02,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-30264,"STILES, H. A. #2A","STILES, H. A.",2A,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.58055,-97.27243,,,unknown,plugged,plug,,,,1988-10,2006-04,1055,0,RRC well layers + Statewide API data,0
+TX,42-491-30265,"STILES, H. A. #1A","STILES, H. A.",1A,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57697,-97.26966,,,unknown,plugged,plug,,,,1985-12,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-30266,"STILES, H. A. #3A","STILES, H. A.",3A,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.5792,-97.27512,,,unknown,plugged,plug,,,,1986-01,2006-04,970,0,RRC well layers + Statewide API data,0
+TX,42-491-30270,"JANAK, FRANK A.W. INDIVIDUALLY #2","JANAK, FRANK A.W. INDIVIDUALLY",2,"JANAK, FRANK A.W.",491,Williamson,WILDCAT,30.69105,-97.30263,,,unknown,plugged,plug,,,,,2008-03,,0,RRC well layers + Statewide API data,0
+TX,42-491-30276,LYDIA EIBEN #1,LYDIA EIBEN,1,"HOOPER, RICHARD R.",491,Williamson,,30.48925,-97.36035,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30277,WENTRCEK #3,WENTRCEK,3,"WMJ ENTERPRISES, INC.",491,Williamson,THRALL,30.72957,-97.29172,,,oil,plugged,plug,,,,1982-06,1993-03,1234,0,RRC well layers + Statewide API data,0
+TX,42-491-30279,CHAPMAN-ABBOTT UNIT #33,CHAPMAN-ABBOTT UNIT,33,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49594,-97.23038,,,oil,active,well,,,,1985-07,,2150,0,RRC well layers + Statewide API data,0
+TX,42-491-30282,"BOETHEL, PAUL C. ET AL #1","BOETHEL, PAUL C. ET AL",1,PAS CEMENTING SERVICES,491,Williamson,WILDCAT,30.44355,-97.30204,,,unknown,plugged,plug,,,,,1996-11,2488,0,RRC well layers + Statewide API data,0
+TX,42-491-30283,GERALD M. HALL #1,GERALD M. HALL,1,"BOWIE OIL COMPANY, INC.",491,Williamson,,30.50979,-97.29946,,,unknown,dry,plug,,,,,,2600,0,RRC well layers + Statewide API data,0
+TX,42-491-30285,CHAPMAN-ABBOTT UNIT #165,CHAPMAN-ABBOTT UNIT,165,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49133,-97.22699,,,oil,active,well,,,,1983-05,,2600,0,RRC well layers + Statewide API data,0
+TX,42-491-30287,GOETZ A/R UNIT #1,GOETZ A/R UNIT,1,"LYNCH, W.W.",491,Williamson,WILDCAT,30.42524,-97.37346,,,unknown,plugged,plug,,,,,1982-06,1507,0,RRC well layers + Statewide API data,0
+TX,42-491-30289,"FUCHS ""D"" #2","FUCHS ""D""",2,"P&F OPERATIONS, LLC",491,Williamson,THRALL,30.56873,-97.27129,,,oil,plugged,plug,,,,1983-11,2013-02,445,0,RRC well layers + Statewide API data,0
+TX,42-491-30290,CHAPMAN-ABBOTT UNIT #411,CHAPMAN-ABBOTT UNIT,411,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49616,-97.22645,,,injection,active,swd,,,,1983-11,,3110,0,RRC well layers + Statewide API data,0
+TX,42-491-30291,"EIBEN, LYDIA #2","EIBEN, LYDIA",2,"HOOPER, RICHARD R.",491,Williamson,,30.48771,-97.35687,,,unknown,plugged,plug,,,,,1983-06,,0,RRC well layers + Statewide API data,0
+TX,42-491-30292,"EIBEN, LYDIA #3","EIBEN, LYDIA",3,"HOOPER, RICHARD R.",491,Williamson,,30.48799,-97.35761,,,unknown,plugged,plug,,,,,1983-06,,0,RRC well layers + Statewide API data,0
+TX,42-491-30296,"JANAK, FRANK A. W., INDIVIDUAL #3","JANAK, FRANK A. W., INDIVIDUAL",3,"JANAK, FRANK A.W.",491,Williamson,,30.69189,-97.30302,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30306,"RYAN, LUELLA #1","RYAN, LUELLA",1,BLACK HAWK PRODUCTION CO.,491,Williamson,CHAPMAN ABBOTT,30.50305,-97.23284,,,oil,plugged,plug,,,,1983-08,1995-06,2886,0,RRC well layers + Statewide API data,0
+TX,42-491-30307,"TURNER, BILLY #1","TURNER, BILLY",1,RATHBUN PRODUCTION SERVICE INC.,491,Williamson,,30.51783,-97.19638,,,unknown,plugged,plug,,,,,1982-11,,0,RRC well layers + Statewide API data,0
+TX,42-491-30308,"EIBEN, LYDIA #4","EIBEN, LYDIA",4,"HOOPER, RICHARD R.",491,Williamson,,30.48766,-97.36657,,,unknown,plugged,plug,,,,,1983-06,,0,RRC well layers + Statewide API data,0
+TX,42-491-30309,"SLADEK, A. #4","SLADEK, A.",4,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.54036,-97.30665,,,unknown,plugged,plug,,,,,2020-05,1200,0,RRC well layers + Statewide API data,0
+TX,42-491-30310,"BOX, RICHARD #1","BOX, RICHARD",1,RANGE OIL CORPORATION,491,Williamson,,30.79488,-97.90439,,,unknown,plugged,plug,,,,,1983-03,,0,RRC well layers + Statewide API data,0
+TX,42-491-30317,"RIEGER, OTTO #7","RIEGER, OTTO",7,SUN EXPL. & PROD. CO.-HOUSTON,491,Williamson,MATTHEWS,30.53109,-97.31069,,,unknown,plugged,plug,,,,,2008-03,,0,RRC well layers + Statewide API data,0
+TX,42-491-30318,"SITMAN, CLARENCE #1","SITMAN, CLARENCE",1,MELISSA OIL COMPANY,491,Williamson,,30.49367,-97.36487,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30324,BOHLS #1,BOHLS,1,CUTRER ENERGY,491,Williamson,NOACK,30.54276,-97.28067,,,oil,active,well,,,,1985-01,,1985,0,RRC well layers + Statewide API data,0
+TX,42-491-30326,CHAPMAN-ABBOTT UNIT #412,CHAPMAN-ABBOTT UNIT,412,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49834,-97.22673,,,oil,active,well,,,,1984-05,,2185,0,RRC well layers + Statewide API data,0
+TX,42-491-30327,CHAPMAN-ABBOTT UNIT #171,CHAPMAN-ABBOTT UNIT,171,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49371,-97.22358,,,injection,active,swd,,,,1984-12,,2418,0,RRC well layers + Statewide API data,0
+TX,42-491-30336,"STILES, H. A. #9A","STILES, H. A.",9A,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57241,-97.27839,,,unknown,plugged,plug,,,,1988-07,2006-04,813,0,RRC well layers + Statewide API data,0
+TX,42-491-30343,"CAFFEY, LEE ROY #1","CAFFEY, LEE ROY",1,WELLS DRILLING CO.,491,Williamson,CHAPMAN ABBOTT,30.51582,-97.19994,,,oil,plugged,plug,,,,1984-01,1992-10,5989,0,RRC well layers + Statewide API data,0
+TX,42-491-30345,"PUMPHREY, W. HENRY #1","PUMPHREY, W. HENRY",1,HOUSTON PETROLEUM COMPANY,491,Williamson,,30.53717,-97.25415,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30347,"KROSCHEWSKY, J. #1","KROSCHEWSKY, J.",1,OUTLINE OIL CORPORATION,491,Williamson,WILDCAT,30.60224,-97.44726,,,unknown,plugged,plug,,,,,1984-02,1096,0,RRC well layers + Statewide API data,0
+TX,42-491-30348,"SCHULTZ, BILLIE D. #1","SCHULTZ, BILLIE D.",1,"POWELL, J. C., JR.",491,Williamson,WILDCAT,30.50147,-97.32354,,,unknown,plugged,plug,,,,,1991-04,733,0,RRC well layers + Statewide API data,0
+TX,42-491-30349,"SCHULTZ, BILLIE D. #2","SCHULTZ, BILLIE D.",2,"POWELL, J. C., JR.",491,Williamson,WILDCAT,30.50161,-97.32325,,,unknown,plugged,plug,,,,,1991-04,2100,0,RRC well layers + Statewide API data,0
+TX,42-491-30350,PRINZ #1,PRINZ,1,JAMES D. CORPORATION,491,Williamson,WILDCAT,30.47072,-97.24632,,,unknown,plugged,plug,,,,,1984-03,2920,0,RRC well layers + Statewide API data,0
+TX,42-491-30352,"MEISKE, ROY J. #1","MEISKE, ROY J.",1,CUTRER ENERGY,491,Williamson,NOACK,30.60174,-97.37795,,,oil,active,well,,,,1984-04,,1200,0,RRC well layers + Statewide API data,0
+TX,42-491-30353,"MEISKE, ROY J. #2","MEISKE, ROY J.",2,CUTRER ENERGY,491,Williamson,WILDCAT,30.60283,-97.38299,,,unknown,permit,well,,,,1984-06,,1106,0,RRC well layers + Statewide API data,0
+TX,42-491-30354,"LAWRENCE, LEE R. #1","LAWRENCE, LEE R.",1,EAGLE ASSOCIATES DRILLING,491,Williamson,WILDCAT,30.52424,-97.24049,,,unknown,plugged,plug,,,,,1984-06,2000,0,RRC well layers + Statewide API data,0
+TX,42-491-30355,MMH #1,MMH,1,CUTRER ENERGY,491,Williamson,WILDCAT,30.62293,-97.37098,,,unknown,permit,well,,,,1984-05,,300,0,RRC well layers + Statewide API data,0
+TX,42-491-30356,"GOETZ, LENA & GLEN #1","GOETZ, LENA & GLEN",1,"GOETZ, C. G. COMPANY, INC.",491,Williamson,,30.59508,-97.21382,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30357,"SCHULTZ, BILLIE D. #3","SCHULTZ, BILLIE D.",3,PETRO-PHOENIX CORP.,491,Williamson,WILDCAT,30.50122,-97.3196,,,unknown,plugged,plug,,,,,1991-04,1600,0,RRC well layers + Statewide API data,0
+TX,42-491-30358,MMH #3,MMH,3,CUTRER ENERGY,491,Williamson,WILDCAT,30.60254,-97.37907,,,unknown,permit,well,,,,1985-01,,837,0,RRC well layers + Statewide API data,0
+TX,42-491-30360,"RINDERKNECHT, W. A., JR. #1","RINDERKNECHT, W. A., JR.",1,STRUCTURE OIL CO.,491,Williamson,WILDCAT,30.48129,-97.29362,,,unknown,plugged,plug,,,,,1985-02,1850,0,RRC well layers + Statewide API data,0
+TX,42-491-30361,"LAWRENCE, LEE R. #1","LAWRENCE, LEE R.",1,LIVINGSTON OIL CO.,491,Williamson,WILDCAT,30.52532,-97.23259,,,unknown,plugged,plug,,,,,1984-08,443,0,RRC well layers + Statewide API data,0
+TX,42-491-30362,"BROOKSHIRE, W. C. #A1","BROOKSHIRE, W. C.",A1,MCCALL AND COMPANY,491,Williamson,THRALL,30.69639,-97.31705,,,unknown,plugged,plug,,,,,1994-06,1043,0,RRC well layers + Statewide API data,0
+TX,42-491-30363,"BARKER, MANUEL L. #1","BARKER, MANUEL L.",1,EAGLE ASSOC. DRLG.PROGRAM 1984-A,491,Williamson,WILDCAT,30.61785,-97.30559,,,unknown,plugged,plug,,,,,2008-03,,0,RRC well layers + Statewide API data,0
+TX,42-491-30364,"CARLSON, EDWARD #1","CARLSON, EDWARD",1,EAGLE ASSOC. DRLG. PROGRAM 1984A,491,Williamson,WILDCAT,30.57861,-97.32316,,,unknown,plugged,plug,,,,,1984-11,1200,0,RRC well layers + Statewide API data,0
+TX,42-491-30366,"PRIKRYL, VIRGINIA DOLLINGER #1","PRIKRYL, VIRGINIA DOLLINGER",1,"DURANGO EXPLORATION, INC.",491,Williamson,THRALL,30.56135,-97.2791,,,unknown,plugged,plug,,,,,1984-12,1460,0,RRC well layers + Statewide API data,0
+TX,42-491-30368,"RICHARDS, SHIRLEY #1","RICHARDS, SHIRLEY",1,"HANKAMER, C. DOUGLAS",491,Williamson,,30.49677,-97.20326,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30369,"GING, HILDA #1","GING, HILDA",1,"PRYOR, ARTHUR",491,Williamson,"COUPLAND, SOUTH",30.44687,-97.39788,,,unknown,plugged,plug,,,,,1991-09,1150,0,RRC well layers + Statewide API data,0
+TX,42-491-30370,"WUENSCHE, C. A. #1","WUENSCHE, C. A.",1,B & B DRILLING,491,Williamson,WILDCAT,30.58682,-97.21797,,,unknown,plugged,plug,,,,,1985-04,1202,0,RRC well layers + Statewide API data,0
+TX,42-491-30371,GREGORY #1,GREGORY,1,"SHIELD ENERGY, INC.",491,Williamson,WILDCAT,30.54004,-97.19377,,,unknown,plugged,plug,,,,,1985-05,2703,0,RRC well layers + Statewide API data,0
+TX,42-491-30372,FAREK UNIT #1,FAREK UNIT,1,MUELLER ENGINEERING CORP.,491,Williamson,WILDCAT,30.61919,-97.24975,,,unknown,plugged,plug,,,,,1985-07,1200,0,RRC well layers + Statewide API data,0
+TX,42-491-30373,PATTON #1,PATTON,1,ALTRO ENERGY RESOURCES,491,Williamson,BRUSHY CREEK,30.4841,-97.36847,,,unknown,plugged,plug,,,,,1986-02,2750,0,RRC well layers + Statewide API data,0
+TX,42-491-30374,E. RANDIG #1,E. RANDIG,1,TEJAS ENERGY,491,Williamson,WILDCAT,30.53353,-97.36398,,,unknown,plugged,plug,,,,,1991-02,1500,0,RRC well layers + Statewide API data,0
+TX,42-491-30376,"RICHARDS, HANKAMER MARSHALL #2","RICHARDS, HANKAMER MARSHALL",2,"HANKAMER, C. DOUGLAS",491,Williamson,,30.49753,-97.20287,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30377,BRINKMEYER #7,BRINKMEYER,7,"WELPETCO, INC.",491,Williamson,BEYERSVILLE S.W.,30.50525,-97.33599,,,unknown,plugged,plug,,,,,1988-01,1190,0,RRC well layers + Statewide API data,0
+TX,42-491-30378,"FINN, LEE ROY #1","FINN, LEE ROY",1,TEJAS ENERGY,491,Williamson,,30.51,-97.30007,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30379,CITY OF THRALL #1,CITY OF THRALL,1,GEOPHYSICAL EXPLORATION CORP.,491,Williamson,,30.58924,-97.29936,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30380,"WINTERROWD, J. #1","WINTERROWD, J.",1,WELLS DRILLING COMPANY,491,Williamson,THRALL,30.62454,-97.26674,,,unknown,plugged,plug,,,,,1986-12,1489,0,RRC well layers + Statewide API data,0
+TX,42-491-30381,"KERLIN, G. #1","KERLIN, G.",1,TEJAS ENERGY,491,Williamson,,30.63182,-97.2816,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30382,RINDERKNECHT #1,RINDERKNECHT,1,R.D. OIL COMPANY,491,Williamson,WILDCAT,30.47006,-97.28869,,,unknown,plugged,plug,,,,,1986-09,1850,0,RRC well layers + Statewide API data,0
+TX,42-491-30383,BRINKMEYER A #8A,BRINKMEYER A,8A,TEJAS ENERGY,491,Williamson,,30.50427,-97.33793,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30385,"SRNENSKY, JOSEPH #1","SRNENSKY, JOSEPH",1,TARA PETROLEUM COMPANY,491,Williamson,,30.53542,-97.37433,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30387,"POLZIN, ALLEN J. #1","POLZIN, ALLEN J.",1,WESTIN OIL CO.,491,Williamson,,30.44127,-97.38946,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30388,"SLADEK, A. #5","SLADEK, A.",5,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.53978,-97.30703,,,oil,plugged,plug,,,,1987-11,2020-05,954,0,RRC well layers + Statewide API data,0
+TX,42-491-30389,"GOETZ, LENA #1","GOETZ, LENA",1,"GOETZ, C. G. COMPANY, INC.",491,Williamson,,30.59412,-97.21281,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30390,"SLADEK, A. #6","SLADEK, A.",6,KAYE POTH OIL CORP.,491,Williamson,,30.54178,-97.30861,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30391,BARTHOLOMEW #1,BARTHOLOMEW,1,"BARTHOLOMEW, PAUL P.",491,Williamson,,30.4807,-97.255,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30392,WEISS #1,WEISS,1,"BLACKWELL, BLACKIE",491,Williamson,WILDCAT,30.43162,-97.30431,,,unknown,plugged,plug,,,,,1988-11,839,0,RRC well layers + Statewide API data,0
+TX,42-491-30393,WEISS #2,WEISS,2,"BLACKWELL, BLACKIE",491,Williamson,WILDCAT,30.43265,-97.30404,,,unknown,plugged,plug,,,,,1988-11,860,0,RRC well layers + Statewide API data,0
+TX,42-491-30394,WINTERROWD #1,WINTERROWD,1,WELLS DRILLING CO.,491,Williamson,,30.62264,-97.2601,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30395,KERLIN #2K,KERLIN,2K,WILHITE PRODUCTIONS,491,Williamson,,30.62796,-97.28154,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30396,"STILES, H. A. #71G","STILES, H. A.",71G,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.57374,-97.27783,,,unknown,plugged,plug,,,,1990-11,2006-04,1046,0,RRC well layers + Statewide API data,0
+TX,42-491-30397,WIL-TEX LAND COMPANY #1,WIL-TEX LAND COMPANY,1,CHART-X CORP.,491,Williamson,WILDCAT,30.495,-97.27377,,,unknown,plugged,plug,,,,,1991-02,1400,0,RRC well layers + Statewide API data,0
+TX,42-491-30398,MEISKE ET AL #1A,MEISKE ET AL,1A,SOUTHWESTERN OIL CO.,491,Williamson,,30.60436,-97.37949,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30399,LONG MOUNTAIN - CARMINE #372,LONG MOUNTAIN - CARMINE,372,SEMINOLE PIPELINE COMPANY,491,Williamson,,30.50409,-97.45482,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30401,"ZUCKNICK, DANIEL #1","ZUCKNICK, DANIEL",1,CHART-X CORPORATION,491,Williamson,CHAPMAN - ABBOTT,30.48201,-97.25625,,,unknown,plugged,plug,,,,,1991-11,1951,0,RRC well layers + Statewide API data,0
+TX,42-491-30402,BACHMEYER #1,BACHMEYER,1,"HENSCHEID, RUFUS",491,Williamson,"BEYERVILLE, S. W.",30.51533,-97.28481,,,unknown,plugged,plug,,,,,1992-08,1602,0,RRC well layers + Statewide API data,0
+TX,42-491-30403,FINN #2,FINN,2,GRACE OIL & GAS INC.,491,Williamson,,30.50916,-97.29477,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30404,FINN #1,FINN,1,GRACE OIL & GAS INC.,491,Williamson,,30.50923,-97.29327,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30405,RAUM #1,RAUM,1,"ULTRA OIL & GAS, INC.",491,Williamson,WILDCAT,30.63051,-97.61401,,,unknown,plugged,plug,,,,,1992-08,1947,0,RRC well layers + Statewide API data,0
+TX,42-491-30407,"KAISER, MICHAEL #1","KAISER, MICHAEL",1,CHART-X CORPORATION,491,Williamson,WILDCAT,30.58523,-97.35265,,,unknown,plugged,plug,,,,,1994-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-30408,"STILES, H. A. #8A","STILES, H. A.",8A,"THRALL OPERATING COMPANY, INC.",491,Williamson,,30.57237,-97.27227,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30409,"STILES, H. A. #5A","STILES, H. A.",5A,"THRALL OPERATING COMPANY, INC.",491,Williamson,,30.5792,-97.26889,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30410,"STILES, H.A. #6A","STILES, H.A.",6A,"THRALL OPERATING COMPANY, INC.",491,Williamson,THRALL,30.58055,-97.27393,,,unknown,plugged,plug,,,,,2006-04,990,0,RRC well layers + Statewide API data,0
+TX,42-491-30411,"STILES, H.A. #7A","STILES, H.A.",7A,"THRALL OPERATING COMPANY, INC.",491,Williamson,,30.57469,-97.271,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30412,"MATTECK, CARL #4","MATTECK, CARL",4,"TRACKER OIL & GAS, INC.",491,Williamson,NOACK,30.53782,-97.29994,,,oil,plugged,plug,,,,1995-09,2016-12,1130,0,RRC well layers + Statewide API data,0
+TX,42-491-30413,"MOEHNKE, CARL #1","MOEHNKE, CARL",1,"BLACK JACK SERVICES, L.L.C.",491,Williamson,NOACK,30.5373,-97.30162,,,oil,plugged,plug,,,,1995-09,2020-04,1102,0,RRC well layers + Statewide API data,0
+TX,42-491-30414,"RIEGER, OTTO #1A","RIEGER, OTTO",1A,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.53084,-97.30966,,,oil,active,well,,,,1995-11,,1177,0,RRC well layers + Statewide API data,0
+TX,42-491-30415,"HALL, RAY W. #1A","HALL, RAY W.",1A,MAGNUM OILFIELD SERVICES LLC,491,Williamson,MATTHEWS,30.53528,-97.30502,,,oil,active,well,,,,1995-11,,1135,0,RRC well layers + Statewide API data,0
+TX,42-491-30416,KERLIN #1 A,KERLIN,1 A,"SMITH, J. BASSETT",491,Williamson,,30.63531,-97.28366,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30417,WOELFEL #1,WOELFEL,1,OIL CREEK PRODUCTION CO. INC.,491,Williamson,,30.54116,-97.29649,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30418,STILES RANCH #1,STILES RANCH,1,HEARTLAND RESOURCES INC.,491,Williamson,WILDCAT,30.62438,-97.28039,,,unknown,plugged,plug,,,,,1998-10,1495,0,RRC well layers + Statewide API data,0
+TX,42-491-30419,KERLIN #2A,KERLIN,2A,PAY-DIRT PETROLEUM,491,Williamson,WILDCAT,30.6321,-97.28133,30.6319,-97.28104,unknown,plugged,plug,,,,1999-10,2016-12,466,0,RRC well layers + Statewide API data,0
+TX,42-491-30420,KERLIN #3A,KERLIN,3A,PAF EXPLORATION,491,Williamson,WILDCAT/THRALL,30.63378,-97.2833,,,unknown,plugged,plug,,,,,1999-12,1130,0,RRC well layers + Statewide API data,0
+TX,42-491-30421,KERLIN #4A,KERLIN,4A,PAF EXPLORATION L.C.,491,Williamson,,30.63158,-97.28151,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30422,PRIKRYL #1,PRIKRYL,1,VOSKAMP EXPLORATION,491,Williamson,THRALL,30.55739,-97.27739,,,unknown,plugged,plug,,,,,2002-02,1068,0,RRC well layers + Statewide API data,0
+TX,42-491-30423,ESI #1 - KNAPEK #1,ESI #1 - KNAPEK,1,"BLACK JACK SERVICES, L.L.C.",491,Williamson,THRALL,30.56694,-97.31308,,,oil,plugged,plug,,,,2002-08,2016-12,1338,0,RRC well layers + Statewide API data,0
+TX,42-491-30425,ESI #1 - KNAPEK #2,ESI #1 - KNAPEK,2,CHART - X CORPORATION,491,Williamson,,30.5663,-97.31269,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30426,E S I # 3 - KNAPEK #3,E S I # 3 - KNAPEK,3,"BLACK JACK SERVICES, L.L.C.",491,Williamson,THRALL,30.56578,-97.31493,,,oil,plugged,plug,,,,2002-11,2017-01,1532,0,RRC well layers + Statewide API data,0
+TX,42-491-30427,E S I # 1 - KNAPEK #4,E S I # 1 - KNAPEK,4,CHART - X CORPORATION,491,Williamson,,30.56691,-97.31448,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30428,RINDERKNECHT #1,RINDERKNECHT,1,KALER ENERGY CORP,491,Williamson,WILDCAT,30.48023,-97.28476,,,unknown,plugged,plug,,,,,2003-08,2100,0,RRC well layers + Statewide API data,0
+TX,42-491-30429,GB L21-02 #2,GB L21-02,2,TXU LONE STAR PIPELINE,491,Williamson,,30.58051,-97.56958,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30430,"MOEHNKE, CARL #2","MOEHNKE, CARL",2,"BLACK JACK SERVICES, L.L.C.",491,Williamson,NOACK,30.53605,-97.30041,,,oil,plugged,plug,,,,2005-05,2020-04,1165,0,RRC well layers + Statewide API data,0
+TX,42-491-30431,WOELFEL #1,WOELFEL,1,"BLACK JACK SERVICES, L.L.C.",491,Williamson,,30.54171,-97.2979,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30432,COUPLAND STATION #376CP,COUPLAND STATION,376CP,ENTERPRISE PRODUCTS OPERATING LP,491,Williamson,,30.48102,-97.39932,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30433,GB L40-02 #2,GB L40-02,2,ATMOS PIPELINE - TEXAS,491,Williamson,,30.52467,-97.69411,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30434,"COHRS, DALE R. & JANICE A. #1","COHRS, DALE R. & JANICE A.",1,"M. A. MUELLER CONST. CO., INC.",491,Williamson,WILDCAT,30.49201,-97.1731,,,unknown,plugged,plug,,,,,2006-12,2177,0,RRC well layers + Statewide API data,0
+TX,42-491-30435,"KRUEGER, MORRIS #1","KRUEGER, MORRIS",1,HIDALGO EXPLORATION & PROD. CO.,491,Williamson,WILDCAT,30.60588,-97.25907,,,unknown,plugged,plug,,,,2008-04,2014-12,1887,0,RRC well layers + Statewide API data,0
+TX,42-491-30436,JONES #1,JONES,1,"PATTON EXPLORATION, INC.",491,Williamson,JANCA RANCH (AUSTIN CHALK),30.4286,-97.25601,,,oil,plugged,plug,,,,2008-03,2017-01,3006,0,RRC well layers + Statewide API data,0
+TX,42-491-30437,G. B. P-05 #5,G. B. P-05,5,"ATMOS ENERGY CORP., MID-TEX DIV.",491,Williamson,,30.75363,-97.43623,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30438,"KRUEGER, MORRIS #2","KRUEGER, MORRIS",2,HIDALGO EXPLORATION & PROD. CO.,491,Williamson,,30.60464,-97.2591,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30439,G.B. L19-04 #4,G.B. L19-04,4,"ATMOS ENERGY CORP., MID-TEX DIV.",491,Williamson,,30.57989,-97.44649,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30440,G.B. L19-03 #3,G.B. L19-03,3,"ATMOS ENERGY CORP., MID-TEX DIV.",491,Williamson,,30.59413,-97.47338,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30441,"KRUEGER, MORRIS #3","KRUEGER, MORRIS",3,HIDALGO EXPLORATION & PROD. CO.,491,Williamson,,30.60262,-97.2598,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30442,ALLEN #1V,ALLEN,1V,ASPECT ABUNDANT SHALE LP,491,Williamson,,30.7966,-97.90505,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30443,MALISH #1,MALISH,1,"WINDOW OPERATING CO., THE",491,Williamson,WILDCAT,30.54915,-97.22274,,,unknown,plugged,plug,,,,,2009-11,1734,0,RRC well layers + Statewide API data,0
+TX,42-491-30444,WOELFEL #1,WOELFEL,1,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.54171,-97.2979,,,oil,active,well,,,,2009-10,,925,0,RRC well layers + Statewide API data,0
+TX,42-491-30445,KENNEDY #1,KENNEDY,1,HOTCO ENERGY COMPANY,491,Williamson,,30.57435,-97.24856,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30446,KENNEDY #2,KENNEDY,2,HOTCO ENERGY COMPANY,491,Williamson,,30.57635,-97.24709,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30447,PETZOLT #1,PETZOLT,1,"WM C RAYMOND OIL AND GAS, LLC",491,Williamson,THRALL,30.59596,-97.34329,,,unknown,plugged,plug,,,,,2011-09,1000,0,RRC well layers + Statewide API data,0
+TX,42-491-30448,GARRETT #1,GARRETT,1,"WM C RAYMOND OIL AND GAS, LLC",491,Williamson,THRALL,30.59186,-97.34939,,,unknown,plugged,plug,,,,,2011-09,1320,0,RRC well layers + Statewide API data,0
+TX,42-491-30449,KENNEDY #3,KENNEDY,3,HOTCO ENERGY COMPANY,491,Williamson,,30.57516,-97.24931,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30450,GARRETT #2,GARRETT,2,"WM C RAYMOND OIL AND GAS, LLC",491,Williamson,THRALL,30.58842,-97.34788,,,unknown,plugged,plug,,,,,2012-05,1200,0,RRC well layers + Statewide API data,0
+TX,42-491-30451,PETRUCCI #1,PETRUCCI,1,HOTCO ENERGY COMPANY,491,Williamson,,30.58527,-97.25504,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30452,RINDERKNECHT #1,RINDERKNECHT,1,BISSELL OPERATING LLC,491,Williamson,WILDCAT,30.48021,-97.28488,,,unknown,plugged,plug,,,,,2015-12,1534,0,RRC well layers + Statewide API data,0
+TX,42-491-30453,H. A. STILES #1I,H. A. STILES,1I,"P&F OPERATIONS, LLC",491,Williamson,THRALL,30.57054,-97.27738,,,oil,shut_in,well,,,,2012-11,,900,0,RRC well layers + Statewide API data,0
+TX,42-491-30454,CP #C 01,CP,C 01,SUNOCO PIPELINE L.P.,491,Williamson,,30.48198,-97.27931,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30456,KENNEDY #A 1,KENNEDY,A 1,HOTCO ENERGY COMPANY,491,Williamson,,30.57426,-97.24902,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30457,LONG BRANCH #55,LONG BRANCH,55,"MAVERICK PROD. CO., INC.",491,Williamson,WILDCAT,30.58323,-97.32776,,,unknown,plugged,plug,,,,,2012-10,4387,0,RRC well layers + Statewide API data,0
+TX,42-491-30458,MALISH #1,MALISH,1,"MALISH OPERATING, LLC",491,Williamson,NOACK,30.54802,-97.2242,,,oil,plugged,plug,,,,2012-10,2021-11,1950,0,RRC well layers + Statewide API data,0
+TX,42-491-30459,H. A. STILES #200,H. A. STILES,200,"P&F OPERATIONS, LLC",491,Williamson,THRALL,30.5723,-97.2784,,,oil,active,well,,,,2013-12,,900,0,RRC well layers + Statewide API data,0
+TX,42-491-30460,H. A. STILES #201,H. A. STILES,201,"P&F OPERATIONS, LLC",491,Williamson,THRALL,30.57097,-97.27908,,,oil,active,well,,,,2017-07,,1150,0,RRC well layers + Statewide API data,0
+TX,42-491-30461,OTTO RIEGER #R 1,OTTO RIEGER,R 1,"BLACK JACK SERVICES, L.L.C.",491,Williamson,,30.53111,-97.31191,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30462,RINDERKNECHT #2,RINDERKNECHT,2,BISSELL OPERATING LLC,491,Williamson,WILDCAT,30.48013,-97.28447,,,unknown,plugged,plug,,,,2014-04,2015-12,1559,0,RRC well layers + Statewide API data,0
+TX,42-491-30463,A. SLADEK #1C,A. SLADEK,1C,"BLACK JACK SERVICES, L.L.C.",491,Williamson,,30.54099,-97.30744,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30464,BRACHMEYER #1,BRACHMEYER,1,"BLACK JACK SERVICES, L.L.C.",491,Williamson,,30.50916,-97.33455,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30465,THRALL UNIT #202,THRALL UNIT,202,JMR RESOURCES LLC,491,Williamson,,30.57048,-97.2785,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30466,THRALL UNIT #203,THRALL UNIT,203,JMR RESOURCES LLC,491,Williamson,,30.56875,-97.27584,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30467,THRALL UNIT #204,THRALL UNIT,204,JMR RESOURCES LLC,491,Williamson,,30.56921,-97.27124,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30468,KNAPEK #1,KNAPEK,1,"MALISH OPERATING, LLC",491,Williamson,THRALL,30.56709,-97.31558,,,oil,plugged,plug,,,,2014-03,2021-11,1796,0,RRC well layers + Statewide API data,0
+TX,42-491-30469,ZARZA #1,ZARZA,1,MAGNUM OILFIELD SERVICES LLC,491,Williamson,,30.65342,-97.32979,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30470,ATMOS CP WELL L1910 #1CP,ATMOS CP WELL L1910,1CP,ATMOS PIPELINE - TEXAS,491,Williamson,,30.6003,-97.26622,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30471,MOODY #1,MOODY,1,"M. A. MUELLER CONST. CO., INC.",491,Williamson,WILDCAT,30.48465,-97.47795,,,unknown,plugged,plug,,,,,2014-08,1000,0,RRC well layers + Statewide API data,0
+TX,42-491-30472,THRALL UNIT #101,THRALL UNIT,101,"NEW ERA PETROLEUM, INC.",491,Williamson,THRALL,30.57229,-97.27811,,,unknown,plugged,plug,,,,,2014-10,1182,0,RRC well layers + Statewide API data,0
+TX,42-491-30473,THRALL UNIT #103,THRALL UNIT,103,"NEW ERA PETROLEUM, INC.",491,Williamson,THRALL,30.56997,-97.27179,,,unknown,plugged,plug,,,,,2014-12,1377,0,RRC well layers + Statewide API data,0
+TX,42-491-30474,THRALL UNIT #102,THRALL UNIT,102,"NEW ERA PETROLEUM, INC.",491,Williamson,THRALL,30.56957,-97.27591,,,unknown,plugged,plug,,,,,2014-11,1276,0,RRC well layers + Statewide API data,0
+TX,42-491-30475,SH #1,SH,1,TEXAS SECONDARY OIL CORPORATION,491,Williamson,,30.49577,-97.31041,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30476,SH #2,SH,2,WINCHESTER OIL & GAS LLC,491,Williamson,,30.49292,-97.30947,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30477,POLDRACK #1,POLDRACK,1,WINCHESTER OIL & GAS LLC,491,Williamson,,30.50156,-97.30266,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30478,BOHLS #1,BOHLS,1,TEXAS SECONDARY OIL CORPORATION,491,Williamson,WILDCAT,30.50189,-97.30828,,,unknown,plugged,plug,,,,,2016-02,2000,0,RRC well layers + Statewide API data,0
+TX,42-491-30479,ZEPLIN #Z 1,ZEPLIN,Z 1,"TRINITY BROTHERS ENERGY, LLC",491,Williamson,THRALL,30.59419,-97.35296,,,unknown,plugged,plug,,,,,2020-12,500,0,RRC well layers + Statewide API data,0
+TX,42-491-30480,L21-02 #3,L21-02,3,"ATMOS ENERGY CORP., MID-TEX DIV.",491,Williamson,,30.58065,-97.56934,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30481,ZEPLIN #Z 2,ZEPLIN,Z 2,"TRINITY BROTHERS ENERGY, LLC",491,Williamson,THRALL,30.59419,-97.35334,,,unknown,plugged,plug,,,,,2020-12,865,0,RRC well layers + Statewide API data,0
+TX,42-491-30482,"RIEGER, OTTO #7","RIEGER, OTTO",7,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.52364,-97.31123,,,oil,active,well,,,,2019-01,,1000,0,RRC well layers + Statewide API data,0
+TX,42-491-30483,"RIEGER, OTTO #8","RIEGER, OTTO",8,"NORTH TEXAS ENERGY,INC.",491,Williamson,,30.52583,-97.31125,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30484,SCHNEIDER UNIT #1,SCHNEIDER UNIT,1,U S ENERGY CORP. OF AMER. INC.,491,Williamson,THRALL,30.57154,-97.30562,,,unknown,plugged,plug,,,,,2018-12,1741,0,RRC well layers + Statewide API data,0
+TX,42-491-30485,"RIEGER, OTTO #9","RIEGER, OTTO",9,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.52804,-97.31659,,,oil,active,well,,,,2020-03,,1000,0,RRC well layers + Statewide API data,0
+TX,42-491-30486,SE-378 #1,SE-378,1,ENTERPRISE PRODUCTS OPERATINGLLC,491,Williamson,,30.46587,-97.36161,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30487,SE 376 #1,SE 376,1,ENTERPRISE PRODUCTS OPERATINGLLC,491,Williamson,,30.48054,-97.39873,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30488,SPELLINGS #1,SPELLINGS,1,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.47858,-97.34441,,,oil,active,well,,,,2021-11,,2000,0,RRC well layers + Statewide API data,0
+TX,42-491-30489,SIMCIK #1,SIMCIK,1,WALKER OPERATING COMPANY,491,Williamson,THRALL,30.72652,-97.41366,,,unknown,plugged,plug,,,,,2022-01,1500,0,RRC well layers + Statewide API data,0
+TX,42-491-30490,SIMCIK #2,SIMCIK,2,WALKER OPERATING COMPANY,491,Williamson,,30.72744,-97.41449,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30491,PETRUCCI #1,PETRUCCI,1,WALKER OPERATING COMPANY,491,Williamson,,30.59849,-97.24892,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30492,PETRUCCI #2,PETRUCCI,2,WALKER OPERATING COMPANY,491,Williamson,,30.59744,-97.24852,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30493,POLDRACK #1,POLDRACK,1,WALKER OPERATING COMPANY,491,Williamson,THRALL/WILDCAT,30.67973,-97.29507,,,unknown,plugged,plug,,,,,2022-03,1303,0,RRC well layers + Statewide API data,0
+TX,42-491-30494,POLDRACK #2,POLDRACK,2,WALKER OPERATING COMPANY,491,Williamson,,30.68096,-97.29458,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30495,POLDRACK #3,POLDRACK,3,WALKER OPERATING COMPANY,491,Williamson,,30.68218,-97.29401,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30496,STORM TPL1 #1,STORM TPL1,1,"FLINT HILLS RESOURCES, LC",491,Williamson,,30.52488,-97.48977,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30497,SPELLINGS #2,SPELLINGS,2,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.47795,-97.34352,,,oil,active,well,,,,2024-03,,1500,0,RRC well layers + Statewide API data,1
+TX,42-491-30499,DANIEL #1,DANIEL,1,WALKER OPERATING COMPANY,491,Williamson,,30.7272,-97.30244,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30500,DANIEL #2,DANIEL,2,WALKER OPERATING COMPANY,491,Williamson,,30.72509,-97.29276,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30501,ALAN #1,ALAN,1,WALKER OPERATING COMPANY,491,Williamson,,30.7397,-97.4552,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30502,JOSEPH #1,JOSEPH,1,WALKER OPERATING COMPANY,491,Williamson,,30.6916,-97.41319,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-30503,WARNER #1,WARNER,1,WALKER OPERATING COMPANY,491,Williamson,CHAPMAN ABBOTT,30.52019,-97.20817,,,unknown,plugged,plug,,,,,2024-09,1600,0,RRC well layers + Statewide API data,0
+TX,42-491-30504,RIEGER #10,RIEGER,10,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.52046,-97.31518,,,oil,active,well,,,,2024-08,,1500,0,RRC well layers + Statewide API data,1
+TX,42-491-80002,CHAPMAN-ABBOTT UNIT #91,CHAPMAN-ABBOTT UNIT,91,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49509,-97.22003,,,oil,plugged,plug,,,,1983-11,2009-06,1782,0,RRC well layers + Statewide API data,0
+TX,42-491-80003,CHAPMAN-ABBOTT UNIT #202,CHAPMAN-ABBOTT UNIT,202,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49264,-97.22492,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80004,CHAPMAN-ABBOTT UNIT #204,CHAPMAN-ABBOTT UNIT,204,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49082,-97.22257,,,oil,active,well,,,,,,1954,0,RRC well layers + Statewide API data,0
+TX,42-491-80005,CHAPMAN-ABBOTT UNIT #211,CHAPMAN-ABBOTT UNIT,211,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49005,-97.2238,,,oil,active,well,,,,,,1869,0,RRC well layers + Statewide API data,0
+TX,42-491-80006,CHAPMAN-ABBOTT UNIT #221,CHAPMAN-ABBOTT UNIT,221,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.4905,-97.22459,,,oil,active,well,,,,,,1940,0,RRC well layers + Statewide API data,0
+TX,42-491-80007,CHAPMAN-ABBOTT UNIT #205,CHAPMAN-ABBOTT UNIT,205,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49111,-97.22363,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80009,CHAPMAN-ABBOTT UNIT #201,CHAPMAN-ABBOTT UNIT,201,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48973,-97.22253,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80012,CHAPMAN-ABBOTT UNIT #311,CHAPMAN-ABBOTT UNIT,311,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48674,-97.22594,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80013,CHAPMAN-ABBOTT UNIT #312,CHAPMAN-ABBOTT UNIT,312,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48738,-97.22829,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80014,CHAPMAN-ABBOTT UNIT #313,CHAPMAN-ABBOTT UNIT,313,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48771,-97.22937,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80015,CHAPMAN-ABBOTT UNIT #314,CHAPMAN-ABBOTT UNIT,314,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48606,-97.22929,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80016,CHAPMAN-ABBOTT UNIT #315,CHAPMAN-ABBOTT UNIT,315,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48822,-97.2315,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80017,CHAPMAN-ABBOTT UNIT #241,CHAPMAN-ABBOTT UNIT,241,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48909,-97.22732,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80018,CHAPMAN-ABBOTT UNIT #242,CHAPMAN-ABBOTT UNIT,242,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48822,-97.22768,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80019,CHAPMAN-ABBOTT UNIT #243,CHAPMAN-ABBOTT UNIT,243,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49009,-97.23097,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80020,CHAPMAN-ABBOTT UNIT #244,CHAPMAN-ABBOTT UNIT,244,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.4897,-97.23032,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80021,CHAPMAN-ABBOTT UNIT #245,CHAPMAN-ABBOTT UNIT,245,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48831,-97.22855,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80022,CHAPMAN-ABBOTT UNIT #246,CHAPMAN-ABBOTT UNIT,246,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.4889,-97.2311,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80023,CHAPMAN-ABBOTT UNIT #331,CHAPMAN-ABBOTT UNIT,331,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48564,-97.2302,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80024,"ABBOTT, LEE #1","ABBOTT, LEE",1,SUN EXPL. & PROD. CO.-CORPUS,491,Williamson,CHAPMAN ABBOTT,30.48649,-97.22495,,,oil,plugged,plug,,,,,1983-04,2100,0,RRC well layers + Statewide API data,0
+TX,42-491-80025,CHAPMAN-ABBOTT UNIT #252,CHAPMAN-ABBOTT UNIT,252,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48862,-97.22399,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80026,CHAPMAN-ABBOTT UNIT #253,CHAPMAN-ABBOTT UNIT,253,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48901,-97.22622,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80028,"KILGORE, LEE #6","KILGORE, LEE",6,SUN EXPL. & PROD. CO.-HOUSTON,491,Williamson,CHAPMAN ABBOTT,30.49424,-97.2306,,,oil,plugged,plug,,,,,1983-02,2000,0,RRC well layers + Statewide API data,0
+TX,42-491-80029,CHAPMAN-ABBOTT UNIT #151,CHAPMAN-ABBOTT UNIT,151,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49202,-97.22813,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80030,CHAPMAN-ABBOTT UNIT #152,CHAPMAN-ABBOTT UNIT,152,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.4924,-97.22981,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80031,CHAPMAN-ABBOTT UNIT #153,CHAPMAN-ABBOTT UNIT,153,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49109,-97.2309,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80032,CHAPMAN-ABBOTT UNIT #154,CHAPMAN-ABBOTT UNIT,154,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49176,-97.23038,,,oil,active,well,,,,1930-00,,1900,0,RRC well layers + Statewide API data,0
+TX,42-491-80033,CHAPMAN-ABBOTT UNIT #155,CHAPMAN-ABBOTT UNIT,155,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49073,-97.22982,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80034,CHAPMAN-ABBOTT UNIT #161,CHAPMAN-ABBOTT UNIT,161,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49023,-97.22747,,,oil,plugged,plug,,,,1983-11,2009-06,,0,RRC well layers + Statewide API data,0
+TX,42-491-80035,CHAPMAN-ABBOTT UNIT #162,CHAPMAN-ABBOTT UNIT,162,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.48997,-97.22696,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80036,CHAPMAN-ABBOTT UNIT #163,CHAPMAN-ABBOTT UNIT,163,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.4908,-97.2266,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80038,SIDES -A- #1,SIDES -A-,1,SUN EXPL. & PROD. CO.-HOUSTON,491,Williamson,CHAPMAN ABBOTT,30.50081,-97.22865,,,oil,plugged,plug,,,,,1983-03,2000,0,RRC well layers + Statewide API data,0
+TX,42-491-80039,CHAPMAN-ABBOTT UNIT #41,CHAPMAN-ABBOTT UNIT,41,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49594,-97.22453,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80040,CHAPMAN-ABBOTT UNIT #42,CHAPMAN-ABBOTT UNIT,42,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49676,-97.22891,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80041,CHAPMAN-ABBOTT UNIT #43,CHAPMAN-ABBOTT UNIT,43,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49698,-97.22793,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80043,CHAPMAN-ABBOTT UNIT #44,CHAPMAN-ABBOTT UNIT,44,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49569,-97.22576,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80044,CHAPMAN-ABBOTT UNIT #45,CHAPMAN-ABBOTT UNIT,45,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49726,-97.22584,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80046,CHAPMAN-ABBOTT UNIT #32,CHAPMAN-ABBOTT UNIT,32,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49998,-97.23231,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80047,CHAPMAN-ABBOTT UNIT #46,CHAPMAN-ABBOTT UNIT,46,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49833,-97.22357,,,oil,active,well,,,,,,2045,0,RRC well layers + Statewide API data,0
+TX,42-491-80048,CHAPMAN-ABBOTT UNIT #47,CHAPMAN-ABBOTT UNIT,47,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49516,-97.2267,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80049,CHAPMAN-ABBOTT UNIT #48,CHAPMAN-ABBOTT UNIT,48,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49475,-97.22968,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80050,CHAPMAN-ABBOTT UNIT #49,CHAPMAN-ABBOTT UNIT,49,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49564,-97.22841,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80051,CHAPMAN-ABBOTT UNIT #410,CHAPMAN-ABBOTT UNIT,410,GENESIS WELL SERVICE,491,Williamson,CHAPMAN ABBOTT,30.49541,-97.2275,,,oil,active,well,,,,1983-11,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80053,"RIEGER OTTO ""A"" #1","RIEGER OTTO ""A""",1,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.53168,-97.31001,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80054,"RIEGER, OTTO #2","RIEGER, OTTO",2,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.53295,-97.3092,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80055,"RIEGER, OTTO #3","RIEGER, OTTO",3,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.5323,-97.31129,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80056,"RIEGER, OTTO #4","RIEGER, OTTO",4,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.53153,-97.3086,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80057,"RIEGER, OTTO #5","RIEGER, OTTO",5,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.53046,-97.31017,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80058,"RIEGER OTTO ""A"" #6","RIEGER OTTO ""A""",6,"NORTH TEXAS ENERGY,INC.",491,Williamson,MATTHEWS,30.53348,-97.31078,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80060,"SLADEK, EUGENE #1","SLADEK, EUGENE",1,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.53818,-97.30229,,,oil,plugged,plug,,,,,2020-04,824,0,RRC well layers + Statewide API data,0
+TX,42-491-80061,"SLADEK, EUGENE #2","SLADEK, EUGENE",2,MAGNUM OILFIELD SERVICES LLC,491,Williamson,NOACK,30.53808,-97.3031,,,oil,plugged,plug,,,,,2020-04,729,0,RRC well layers + Statewide API data,0
+TX,42-491-80067,"FUCHS, FRITZ -A- #4A","FUCHS, FRITZ -A-",4A,"P&F OPERATIONS, LLC",491,Williamson,THRALL,30.56708,-97.27685,,,oil,plugged,plug,,,,,2013-02,900,0,RRC well layers + Statewide API data,0
+TX,42-491-80089,WENTRCEK #1,WENTRCEK,1,"WMJ ENTERPRISES, INC.",491,Williamson,THRALL,30.72992,-97.29029,,,oil,plugged,plug,,,,1979-10,1993-03,730,0,RRC well layers + Statewide API data,0
+TX,42-491-80090,WENTRCEK #2,WENTRCEK,2,"WMJ ENTERPRISES, INC.",491,Williamson,THRALL,30.73127,-97.28831,,,oil,plugged,plug,,,,1979-09,1993-03,732,0,RRC well layers + Statewide API data,0
+TX,42-491-80091,"KOTRLA, HENRY A. #2","KOTRLA, HENRY A.",2,"MARTINETS, FRANK E. JR.",491,Williamson,,30.60105,-97.35156,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80096,"SIMMONS, H.B. #1","SIMMONS, H.B.",1,PECOS PETROLEUM CORP.,491,Williamson,,30.49157,-97.19391,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-491-80149,,,71,,491,Williamson,,30.5735,-97.27773,,,unknown,plugged,plug,,,,,1989-10,3414,0,RRC well layers + Statewide API data,0
+TX,42-491-80152,,,1,,491,Williamson,,30.69844,-97.31791,,,oil,plugged,plug,,,,,1992-10,1198,0,RRC well layers + Statewide API data,0
+TX,42-491-80153,,,A,,491,Williamson,,30.44841,-97.39396,,,unknown,plugged,plug,,,,,1994-03,1058,0,RRC well layers + Statewide API data,0
+TX,42-491-80158,,,A,,491,Williamson,,30.53737,-97.3167,,,unknown,plugged,plug,,,,,2005-06,1500,0,RRC well layers + Statewide API data,0
+TX,42-491-80159,,,B,,491,Williamson,,30.53592,-97.31627,,,unknown,plugged,plug,,,,,2000-06,1500,0,RRC well layers + Statewide API data,0
+TX,42-491-80160,,,B,,491,Williamson,,30.57701,-97.28255,,,oil,plugged,plug,,,,,2006-05,990,0,RRC well layers + Statewide API data,0
+TX,42-491-80161,,,A,,491,Williamson,,30.57719,-97.28183,,,oil,plugged,plug,,,,,2006-05,990,0,RRC well layers + Statewide API data,0

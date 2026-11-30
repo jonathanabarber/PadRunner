@@ -1,0 +1,86 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-075-00006,,,1,,075,Childress,,34.32536,-100.0827,,,unknown,plugged,plug,,,,,1951-10,8194,0,RRC well layers + Statewide API data,0
+TX,42-075-00007,FOWLER-ELLIS UNIT #1,FOWLER-ELLIS UNIT,1,ROBERTSON OPERATING LLC,075,Childress,KIRKLAND (CISCO REEF),34.35492,-100.01571,,,oil,plugged,plug,,,,1964-12,2011-08,4624,0,RRC well layers + Statewide API data,0
+TX,42-075-00020,,,1,,075,Childress,,34.32421,-100.03883,,,unknown,plugged,plug,,,,,1950-12,6010,0,RRC well layers + Statewide API data,0
+TX,42-075-00026,,,1,,075,Childress,,34.33782,-100.12588,,,unknown,plugged,plug,,,,,1945-10,7374,0,RRC well layers + Statewide API data,0
+TX,42-075-00030,"MCSPADDEN, KENT #1","MCSPADDEN, KENT",1,LARANCE ENGINEERING CO.,075,Childress,WILDCAT,34.40423,-100.0025,,,unknown,plugged,plug,,,,,1991-06,6515,0,RRC well layers + Statewide API data,0
+TX,42-075-00038,"COATS, ODA, -B- #1","COATS, ODA, -B-",1,CHEVRON U. S. A. INC.,075,Childress,KIRKLAND (CISCO REEF),34.35093,-100.00638,,,unknown,plugged,plug,,,,1961-10,1987-12,4612,0,RRC well layers + Statewide API data,0
+TX,42-075-00060,FOWLER-ELLIS UNIT #1 D,FOWLER-ELLIS UNIT,1 D,ROBERTSON OPERATING LLC,075,Childress,KIRKLAND (CISCO REEF),34.35744,-100.01774,,,injection,active,swd,,,,1990-04,,2900,0,RRC well layers + Statewide API data,0
+TX,42-075-00074,"COATS, ODA, -B- #2","COATS, ODA, -B-",2,CHEVRON U. S. A. INC.,075,Childress,KIRKLAND (CISCO REEF),34.35113,-100.01145,,,unknown,plugged,plug,,,,,1987-12,4660,0,RRC well layers + Statewide API data,0
+TX,42-075-00114,,,1,,075,Childress,,34.34662,-100.05556,,,unknown,plugged,plug,,,,,1938-08,5762,0,RRC well layers + Statewide API data,0
+TX,42-075-00117,,,1,,075,Childress,,34.34215,-100.01624,,,unknown,plugged,plug,,,,,1947-08,8497,0,RRC well layers + Statewide API data,0
+TX,42-075-30006,"COATS, ODA #W 1A","COATS, ODA",W 1A,"LEONARD, O. P.",075,Childress,KIRKLAND (CISCO REEF),34.349,-100.00616,,,unknown,plugged,plug,,,,,1982-01,600,0,RRC well layers + Statewide API data,0
+TX,42-075-30096,COLLINS #1,COLLINS,1,"LARSON, PERRY E.",075,Childress,,34.36679,-100.05237,,,unknown,plugged,plug,,,,,1977-12,,0,RRC well layers + Statewide API data,0
+TX,42-075-30097,SMITH #1,SMITH,1,MERIDIAN OIL CORPORATION,075,Childress,,34.61448,-100.15562,,,unknown,plugged,plug,,,,,1978-06,,0,RRC well layers + Statewide API data,0
+TX,42-075-30098,"LANGFORD, JIMMY UNIT #1","LANGFORD, JIMMY UNIT",1,"TEXAS-PETROTECH, INC.",075,Childress,,34.74121,-100.15123,,,unknown,plugged,plug,,,,,1978-11,,0,RRC well layers + Statewide API data,0
+TX,42-075-30099,"HEAD, VIRGINIA #1","HEAD, VIRGINIA",1,CORPENING ENTERPRISES,075,Childress,,34.4607,-100.27993,,,unknown,plugged,plug,,,,,1979-01,,0,RRC well layers + Statewide API data,0
+TX,42-075-30100,"MITCHIE, J. #1-R","MITCHIE, J.",1-R,"MCCOUN CO., INC., THE",075,Childress,,34.44378,-100.35077,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-075-30101,HARP #1,HARP,1,SAXON OIL COMPANY,075,Childress,WILDCAT,34.33177,-100.04291,,,unknown,plugged,plug,,,,,1979-07,5655,0,RRC well layers + Statewide API data,0
+TX,42-075-30102,"VAUGHAN, DAVIS #1","VAUGHAN, DAVIS",1,ENRE CORP.,075,Childress,,34.35993,-100.1033,,,unknown,plugged,plug,,,,,1979-11,,0,RRC well layers + Statewide API data,0
+TX,42-075-30103,"CARTER, WILLIAM #1","CARTER, WILLIAM",1,ENRE CORP.,075,Childress,,34.43584,-100.36339,,,unknown,plugged,plug,,,,,1980-03,,0,RRC well layers + Statewide API data,0
+TX,42-075-30104,SHARP #1,SHARP,1,CAMBRIDGE & NAIL,075,Childress,,34.37812,-100.04518,,,unknown,plugged,plug,,,,,1980-02,,0,RRC well layers + Statewide API data,0
+TX,42-075-30105,SANSOM #1,SANSOM,1,GUNN OIL COMPANY,075,Childress,,34.37619,-100.06647,,,unknown,plugged,plug,,,,,1980-03,,0,RRC well layers + Statewide API data,0
+TX,42-075-30107,SEAL #1-632,SEAL,1-632,PAGE PETROLEUM INC.,075,Childress,,34.43365,-100.25932,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-075-30108,"HUDLOW, JOHN D. #1","HUDLOW, JOHN D.",1,"FISHER-WEBB, INC.",075,Childress,,34.38765,-100.4153,,,unknown,plugged,plug,,,,,1981-01,,0,RRC well layers + Statewide API data,0
+TX,42-075-30109,CLARK #3,CLARK,3,SOUTHWEST GAS EXPLORATION CO.,075,Childress,,34.63471,-100.09894,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-075-30112,"HUTCHINS, JIM #1","HUTCHINS, JIM",1,GUNN OIL COMPANY,075,Childress,,34.43907,-100.32446,,,unknown,plugged,plug,,,,,1981-06,,0,RRC well layers + Statewide API data,0
+TX,42-075-30113,HEAD #1,HEAD,1,SAMSON RESOURCES COMPANY,075,Childress,,34.48389,-100.3279,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-075-30114,"WEIR, M. L. EST #1","WEIR, M. L. EST",1,GUNN OIL COMPANY,075,Childress,,34.42564,-100.34726,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-075-30115,JOHNSON #1,JOHNSON,1,"H & S PRODUCTION, INC.",075,Childress,,34.48797,-100.21313,,,unknown,plugged,plug,,,,,1981-12,,0,RRC well layers + Statewide API data,0
+TX,42-075-30116,HEAD #2,HEAD,2,SAMSON RESOURCES COMPANY,075,Childress,,34.48355,-100.3275,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-075-30117,"MULLINS, C. W. #1","MULLINS, C. W.",1,"WHITEHEAD PROD. CO., INC.",075,Childress,,34.55237,-100.20214,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-075-30118,HIGHTOWER UNIT #1,HIGHTOWER UNIT,1,"DECLEVA, PAUL",075,Childress,,34.39419,-100.18168,,,unknown,plugged,plug,,,,,1982-02,,0,RRC well layers + Statewide API data,0
+TX,42-075-30119,"RICKS, BRENDA #1","RICKS, BRENDA",1,SOJOURNER DRILLING CORPORATION,075,Childress,,34.38584,-100.38913,,,unknown,plugged,plug,,,,,1982-06,,0,RRC well layers + Statewide API data,0
+TX,42-075-30120,GARDEN VALLEY #1,GARDEN VALLEY,1,RAW ENERGY CORPORATION,075,Childress,,34.46302,-100.04356,,,unknown,plugged,plug,,,,,1982-10,,0,RRC well layers + Statewide API data,0
+TX,42-075-30121,"PERKINS, R. #1","PERKINS, R.",1,"BARBEE, INC.",075,Childress,,34.38794,-100.13778,,,unknown,plugged,plug,,,,,1982-12,,0,RRC well layers + Statewide API data,0
+TX,42-075-30122,CLARK RANCH #1,CLARK RANCH,1,"FOREE, R. L.",075,Childress,,34.65009,-100.11592,,,unknown,plugged,plug,,,,,1982-12,,0,RRC well layers + Statewide API data,0
+TX,42-075-30123,BRADLEY #1,BRADLEY,1,RYDER SCOTT OIL COMPANY,075,Childress,,34.62902,-100.34574,,,unknown,plugged,plug,,,,,1983-03,,0,RRC well layers + Statewide API data,0
+TX,42-075-30124,"TEAGUE, IRBY #1","TEAGUE, IRBY",1,ALTA LOMA CORP.,075,Childress,,34.53887,-100.22854,,,unknown,plugged,plug,,,,,1983-06,,0,RRC well layers + Statewide API data,0
+TX,42-075-30125,ELLIS #1,ELLIS,1,SCANDRILL INC.,075,Childress,WILDCAT,34.33409,-100.00874,,,unknown,plugged,plug,,,,,1983-09,8443,0,RRC well layers + Statewide API data,0
+TX,42-075-30126,BIGGERSTAFF #1,BIGGERSTAFF,1,CAMBRIDGE & NAIL,075,Childress,WILDCAT,34.37867,-100.03216,,,unknown,plugged,plug,,,,,1984-01,4890,0,RRC well layers + Statewide API data,0
+TX,42-075-30127,VEST RANCH #1,VEST RANCH,1,"BLAIR, JACK N.",075,Childress,WILDCAT,34.71679,-100.26043,,,unknown,plugged,plug,,,,,1984-04,5650,0,RRC well layers + Statewide API data,0
+TX,42-075-30128,GARRISON #1,GARRISON,1,"ADAMS, PAUL J. OIL CO.",075,Childress,,34.45547,-100.35835,,,unknown,dry,plug,,,,,,7514,0,RRC well layers + Statewide API data,0
+TX,42-075-30129,COLLINS #1,COLLINS,1,SAMEDAN OIL CORPORATION,075,Childress,WILDCAT,34.36591,-100.04155,,,unknown,plugged,plug,,,,,1984-09,4961,0,RRC well layers + Statewide API data,0
+TX,42-075-30130,MCMINN SWD #1,MCMINN SWD,1,ROBERTSON OPERATING LLC,075,Childress,"KIRKLAND, S. (CANYON REEF)",34.36909,-100.05857,,,injection,active,swd,,,,2008-10,,4700,0,RRC well layers + Statewide API data,0
+TX,42-075-30131,FOWLER-HOWARD UNITE #1,FOWLER-HOWARD UNITE,1,GUNN OIL CO.,075,Childress,WILDCAT,34.37629,-100.10052,,,unknown,plugged,plug,,,,,1984-10,4869,0,RRC well layers + Statewide API data,0
+TX,42-075-30132,"MULLINS ""A"" #1","MULLINS ""A""",1,BRIDWELL OIL CO.,075,Childress,WILDCAT,34.55273,-100.2,,,unknown,plugged,plug,,,,,1985-03,7130,0,RRC well layers + Statewide API data,0
+TX,42-075-30133,BRADLEY RANCH #1,BRADLEY RANCH,1,"DICKINSON, ROY",075,Childress,WILDCAT,34.6618,-100.33978,,,unknown,plugged,plug,,,,,1985-04,5935,0,RRC well layers + Statewide API data,0
+TX,42-075-30134,MCQUINN-KEY UNIT #1,MCQUINN-KEY UNIT,1,KADANE OIL CO,075,Childress,WILDCAT,34.38601,-100.095,,,unknown,plugged,plug,,,,,1985-04,4741,0,RRC well layers + Statewide API data,0
+TX,42-075-30135,PRYOR #1,PRYOR,1,KADANE OIL COMPANY,075,Childress,,34.3847,-100.10091,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-075-30136,VEST #1,VEST,1,WALTER EXPLORATION INC.,075,Childress,WILDCAT,34.57146,-100.33401,,,unknown,plugged,plug,,,,,1987-01,3035,0,RRC well layers + Statewide API data,0
+TX,42-075-30137,FOWLER-ELLIS #1SW,FOWLER-ELLIS,1SW,LEONARD BROTHERS OPERATING CO.,075,Childress,,34.35632,-100.02065,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-075-30138,CAROLINE #1,CAROLINE,1,"LAKEWOOD OPERATING, LTD.",075,Childress,C. A. HOBBY (CANYON REEF),34.36588,-100.05463,,,oil,plugged,plug,,,,1988-03,1996-12,4604,0,RRC well layers + Statewide API data,0
+TX,42-075-30139,ROVILLO #1,ROVILLO,1,WEST BAY EXPLORATION COMPANY,075,Childress,WILDCAT,34.42075,-100.39109,,,unknown,plugged,plug,,,,,1989-05,5000,0,RRC well layers + Statewide API data,0
+TX,42-075-30140,CAROLINE SWD #2,CAROLINE SWD,2,CORLENA OIL COMPANY,075,Childress,,34.36594,-100.05083,,,unknown,dry,plug,,,,,,4660,0,RRC well layers + Statewide API data,0
+TX,42-075-30141,DAVENPORT #1,DAVENPORT,1,KADANE OIL COMPANY,075,Childress,WILDCAT,34.398,-100.13802,,,unknown,plugged,plug,,,,,1991-03,4735,0,RRC well layers + Statewide API data,0
+TX,42-075-30142,"MCSPADDEN, L #2","MCSPADDEN, L",2,LARANCE ENGINEERING COMPANY,075,Childress,WILDCAT,34.40295,-100.00169,,,unknown,plugged,plug,,,,,1991-07,5840,0,RRC well layers + Statewide API data,0
+TX,42-075-30143,WATERS #1,WATERS,1,CANYON EXPLORATION CO.,075,Childress,WILDCAT,34.50538,-100.18751,,,unknown,plugged,plug,,,,,1992-05,7800,0,RRC well layers + Statewide API data,0
+TX,42-075-30144,WATERS #2,WATERS,2,CANYON EXPLORATION CO.,075,Childress,,34.49951,-100.16308,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-075-30145,PERKINS #4,PERKINS,4,"TSAR ENERGY, LLC",075,Childress,KIRKLAND (CISCO REEF),34.35002,-100.00171,,,oil,active,well,,,,1995-05,,4581,0,RRC well layers + Statewide API data,0
+TX,42-075-30146,FOWLER #2,FOWLER,2,MINERAL DEVELOPMENT INC.,075,Childress,WILDCAT,34.3571,-100.02068,,,unknown,plugged,plug,,,,,1995-09,8400,0,RRC well layers + Statewide API data,0
+TX,42-075-30147,WATERS #1,WATERS,1,KERMITT L. WATERS,075,Childress,WILDCAT,34.50632,-100.15573,,,unknown,plugged,plug,,,,,1996-02,4899,0,RRC well layers + Statewide API data,0
+TX,42-075-30149,LOCK UNIT #1,LOCK UNIT,1,CORLENA OIL COMPANY,075,Childress,"KIRKLAND, S. (CANYON REEF)",34.37098,-100.06624,,,oil,plugged,plug,,,,1996-02,2020-09,4700,0,RRC well layers + Statewide API data,0
+TX,42-075-30150,CATHODIC PROTECTION #56,CATHODIC PROTECTION,56,PRIDE PIPELINE COMPANY,075,Childress,,34.4785,-100.32484,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-075-30151,CATHODIC PROTECTION #55,CATHODIC PROTECTION,55,PRIDE PIPELINE COMPANY,075,Childress,,34.38271,-100.26242,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-075-30152,COATS #5,COATS,5,"LA ROCA ENERGY, LP",075,Childress,KIRKLAND (CISCO REEF),34.35425,-100.01153,,,oil,plugged,plug,,,,1997-03,2019-01,4598,0,RRC well layers + Statewide API data,0
+TX,42-075-30153,DOWLEN #1,DOWLEN,1,"MORTIMER EXPL.,CO.",075,Childress,WILDCAT,34.3903,-100.12338,,,unknown,plugged,plug,,,,,1997-06,4660,0,RRC well layers + Statewide API data,0
+TX,42-075-30154,WILCOXSON #1,WILCOXSON,1,"MORTIMER EXPL., CO.",075,Childress,WILDCAT,34.40451,-100.17117,,,unknown,plugged,plug,,,,,1997-06,4700,0,RRC well layers + Statewide API data,0
+TX,42-075-30155,WATERS #1,WATERS,1,"WATERS, KERMITT L.",075,Childress,WILDCAT,34.49437,-100.15964,,,unknown,plugged,plug,,,,1998-00,2002-10,8464,0,RRC well layers + Statewide API data,0
+TX,42-075-30156,JOUETT #1,JOUETT,1,ROBERTSON OPERATING LLC,075,Childress,"KIRKLAND, S. (CANYON REEF)",34.36965,-100.06214,,,oil,active,well,,,,2018-02,,4700,0,RRC well layers + Statewide API data,0
+TX,42-075-30157,,,1,,075,Childress,,34.35747,-100.02336,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-075-30158,"KEY, A. #1","KEY, A.",1,CORLENA OIL COMPANY,075,Childress,"KIRKLAND, S. (CANYON REEF)",34.3574,-100.02298,,,oil,plugged,plug,,,,2017-10,2018-02,4630,0,RRC well layers + Statewide API data,0
+TX,42-075-30159,BIG KAHUNA #1,BIG KAHUNA,1,NORDAN OIL & GAS CORP.,075,Childress,WILDCAT,34.45569,-100.05622,,,unknown,plugged,plug,,,,,2001-12,5010,0,RRC well layers + Statewide API data,0
+TX,42-075-30160,SHARP #1,SHARP,1,ROBERTSON OPERATING LLC,075,Childress,"KIRKLAND, S. (CANYON REEF)",34.35956,-100.0321,,,oil,active,well,,,,2017-10,,4622,0,RRC well layers + Statewide API data,0
+TX,42-075-30161,SHARP #2,SHARP,2,ROBERTSON OPERATING LLC,075,Childress,"KIRKLAND, S. (CANYON REEF)",34.36054,-100.03586,,,oil,active,well,,,,2003-12,,4625,0,RRC well layers + Statewide API data,0
+TX,42-075-30162,CORDELL #1,CORDELL,1,CORLENA OIL COMPANY,075,Childress,WILDCAT,34.40815,-100.18653,,,unknown,plugged,plug,,,,,2005-10,4690,0,RRC well layers + Statewide API data,0
+TX,42-075-30163,C8N CANADA #1,C8N CANADA,1,"ANNAVAS DEVELOPMENT CO., LTD.",075,Childress,WILDCAT,34.45127,-100.10719,,,unknown,plugged,plug,,,,,2006-01,520,0,RRC well layers + Statewide API data,0
+TX,42-075-30164,C2W ELLIS #1,C2W ELLIS,1,"ANNAVAS DEVELOPMENT CO., LTD.",075,Childress,WILDCAT,34.32338,-100.07638,,,unknown,plugged,plug,,,,,2006-01,540,0,RRC well layers + Statewide API data,0
+TX,42-075-30165,LINDA #1,LINDA,1,CORLENA OIL COMPANY,075,Childress,C. A. HOBBY (CANYON REEF),34.36745,-100.05588,,,oil,plugged,plug,,,,2008-06,2014-07,4712,0,RRC well layers + Statewide API data,0
+TX,42-075-30166,MAXIE THOMPSON #O 1,MAXIE THOMPSON,O 1,"OAKRIDGE OIL AND GAS, LP",075,Childress,WILDCAT,34.49194,-100.05055,,,unknown,plugged,plug,,,,,2018-08,9274,0,RRC well layers + Statewide API data,0
+TX,42-075-30167,TEAGUE #O 1,TEAGUE,O 1,"OAKRIDGE OIL AND GAS, LP",075,Childress,WILDCAT,34.51043,-100.24268,,,unknown,plugged,plug,,,,,2018-08,8130,0,RRC well layers + Statewide API data,0
+TX,42-075-30168,TP 25 #1,TP 25,1,SUNOCO PIPELINE L.P.,075,Childress,,34.36605,-100.25747,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-075-80000,"PERKINS, E. V. -A- #1","PERKINS, E. V. -A-",1,"LEONARD, O. P.",075,Childress,KIRKLAND (CISCO REEF),34.34898,-100.00319,,,oil,plugged,plug,,,,,1974-11,,0,RRC well layers + Statewide API data,0
+TX,42-075-80001,"PERKINS, E. V. -A- #2","PERKINS, E. V. -A-",2,"LEONARD, O. P.",075,Childress,KIRKLAND (CISCO REEF),34.35203,-100.00391,,,oil,plugged,plug,,,,,1974-11,,0,RRC well layers + Statewide API data,0
+TX,42-075-80002,"PERKINS, E. V. -A- #3","PERKINS, E. V. -A-",3,"LEONARD, O. P.",075,Childress,KIRKLAND (CISCO REEF),34.35016,-99.99938,,,oil,plugged,plug,,,,,1976-07,,0,RRC well layers + Statewide API data,0
+TX,42-075-80005,"COATS, ODA #1","COATS, ODA",1,"LEONARD, O. P.",075,Childress,KIRKLAND (CISCO REEF),34.35353,-100.0112,,,oil,plugged,plug,,,,,1977-07,4614,0,RRC well layers + Statewide API data,0
+TX,42-075-80006,"COATS, ODA #3","COATS, ODA",3,"LEONARD, O. P.",075,Childress,KIRKLAND (CISCO REEF),34.353,-100.00758,,,unknown,plugged,plug,,,,,1974-11,,0,RRC well layers + Statewide API data,0

@@ -1,0 +1,4 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-319-30096,"LEHMBERG, L. D. #1","LEHMBERG, L. D.",1,JACKSON PETROLEUM CONSULTING,319,Mason,WILDCAT,30.60904,-99.45394,,,unknown,plugged,plug,,,,,1994-03,1905,0,RRC well layers + Statewide API data,0
+TX,42-319-30097,ALLAR #1,ALLAR,1,GEO SURVEYS,319,Mason,WILDCAT,30.60308,-99.45149,,,unknown,plugged,plug,,,,,1998-07,4600,0,RRC well layers + Statewide API data,0
+TX,42-319-77778,,,1,,319,Mason,,30.86454,-99.43379,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0

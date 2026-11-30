@@ -1,0 +1,7 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-397-30096,"AKIN, L. M. #1","AKIN, L. M.",1,DELHI OIL CORP.,397,Rockwall,,32.81775,-96.38777,,,unknown,plugged,plug,,,,,1978-04,,0,RRC well layers + Statewide API data,0
+TX,42-397-30097,LEWIS #1,LEWIS,1,"MARSH, TOM F. INC.",397,Rockwall,,32.83169,-96.3788,,,unknown,plugged,plug,,,,,1979-11,,0,RRC well layers + Statewide API data,0
+TX,42-397-30098,"MEYERS, ALBERT #1","MEYERS, ALBERT",1,MCCORMICK OPERATING COMPANY,397,Rockwall,,32.84464,-96.39886,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
+TX,42-397-30099,"HUBBARD, JOHN G. #1","HUBBARD, JOHN G.",1,ATLANTIC RICHFIELD COMPANY,397,Rockwall,WILDCAT,32.83736,-96.44486,32.8393,-96.44998,oil,plugged,plug,,,,1985-06,2018-01,1456,1,RRC well layers + Statewide API data,0
+TX,42-397-30100,RECTIFIER #M 75,RECTIFIER,M 75,"KOCH PIPELINE COMPANY, L.P.",397,Rockwall,,32.88739,-96.35143,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-397-30101,GROUND BED #1,GROUND BED,1,"ONEOK NGL PIPELINE, L.P.",397,Rockwall,,32.97541,-96.34972,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0

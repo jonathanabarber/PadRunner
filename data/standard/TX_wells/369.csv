@@ -1,0 +1,10 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-369-30003,,,1,,369,Parmer,,34.48161,-102.87937,,,unknown,plugged,plug,,,,,1970-12,4250,0,RRC well layers + Statewide API data,0
+TX,42-369-30097,"FERGUSON, J. W #1","FERGUSON, J. W",1,"MASSINGILL, B. D.",369,Parmer,,34.38826,-102.56589,,,unknown,plugged,plug,,,,,1978-02,,0,RRC well layers + Statewide API data,0
+TX,42-369-30098,"GAMMON, J. W. #1","GAMMON, J. W.",1,"MASSINGILL, B. D.",369,Parmer,,34.41834,-102.5619,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-369-30099,JAMISON #1,JAMISON,1,U.S. PETROLEUM CO.,369,Parmer,,34.31903,-102.90438,,,unknown,plugged,plug,,,,,1979-06,,0,RRC well layers + Statewide API data,0
+TX,42-369-30100,"JARMAN, O. L. #1","JARMAN, O. L.",1,CONVEST ENERGY CORPORATION,369,Parmer,,34.33949,-102.65146,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-369-30101,FLOWERS #1,FLOWERS,1,"D & J OPERATING, INC.",369,Parmer,,34.33321,-102.92654,,,unknown,plugged,plug,,,,,1983-05,,0,RRC well layers + Statewide API data,0
+TX,42-369-30102,MAURER #1,MAURER,1,"ROBERT-GAY ENERGY DRILLING, INC.",369,Parmer,WILDCAT,34.6672,-102.74389,,,unknown,plugged,plug,,,,,1987-07,9540,0,RRC well layers + Statewide API data,0
+TX,42-369-30103,WILSON-FERGUSON FARMS #1 #1,WILSON-FERGUSON FARMS #1,1,KILMER-WERNER,369,Parmer,WILDCAT,34.38776,-102.56431,,,unknown,plugged,plug,,,,,1991-10,9381,0,RRC well layers + Statewide API data,0
+TX,42-369-30104,"RECTIFIER, C. P. #765CP","RECTIFIER, C. P.",765CP,EL PASO NATURAL GAS COMPANY,369,Parmer,,34.31756,-102.70346,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0

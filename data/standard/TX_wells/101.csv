@@ -1,0 +1,595 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-101-00003,,,1,,101,Cottle,,34.30608,-100.1712,,,unknown,plugged,plug,,,,,1936-04,6002,0,RRC well layers + Statewide API data,0
+TX,42-101-00007,,,1,,101,Cottle,,34.26416,-100.33577,,,unknown,plugged,plug,,,,,1992-01,7358,0,RRC well layers + Statewide API data,0
+TX,42-101-00011,"GIBSON, J. J. #4","GIBSON, J. J.",4,"EDWARDS, GUS CO.",101,Cottle,PROVIDENCE (ATOKA),33.83689,-100.16508,,,gas,plugged,plug,,,,,1987-08,6221,0,RRC well layers + Statewide API data,0
+TX,42-101-00013,"SWENSON DEVELOPMENT CO. ""B"" #1201","SWENSON DEVELOPMENT CO. ""B""",1201,PRIMROSE OPERATING COMPANY,101,Cottle,WILIE (FLIPPEN),33.96603,-100.48437,,,oil,plugged,plug,,,,,1996-10,3242,0,RRC well layers + Statewide API data,0
+TX,42-101-00025,"SWENSON DEVELOPMENT CO. ""B"" #3902","SWENSON DEVELOPMENT CO. ""B""",3902,PRIMROSE OPERATING COMPANY,101,Cottle,WILIE (FLIPPEN),33.96453,-100.48873,,,oil,plugged,plug,,,,1968-12,1988-05,3200,0,RRC well layers + Statewide API data,0
+TX,42-101-10029,PERKINS #1,PERKINS,1,GEOFFROY-TIPPEN CORPORATION,101,Cottle,"TIPPEN, SW. (CONGL. 6800)",33.89381,-100.25226,,,gas,plugged,plug,,,,1965-05,1993-01,6900,0,RRC well layers + Statewide API data,0
+TX,42-101-10031,"TIPPEN, J. #1","TIPPEN, J.",1,NUEVE OPERATING CO. OF TEXAS,101,Cottle,TIPPEN (CONGL. 6800),33.90076,-100.23867,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-10032,"TIPPEN, J. #2","TIPPEN, J.",2,SMITH PIPE OF ABILENE,101,Cottle,"TIPPEN, SW. (CONGL. 6800)",33.89672,-100.24375,,,oil_gas,plugged,plug,,,,1964-04,1993-04,6990,0,RRC well layers + Statewide API data,0
+TX,42-101-10203,"MEYERS, JOLLY S. #1","MEYERS, JOLLY S.",1,STRAWN DRLG. CO.,101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.84619,-100.08851,,,gas,plugged,plug,,,,1966-08,1995-01,6130,0,RRC well layers + Statewide API data,0
+TX,42-101-10214,"WINDFOHR, ANNE BURNETT #2","WINDFOHR, ANNE BURNETT",2,KREIS EXPLORATION INC,101,Cottle,WILDCAT,33.97997,-100.10524,,,unknown,plugged,plug,,,,,1991-05,4950,0,RRC well layers + Statewide API data,0
+TX,42-101-30005,"GILBREATH, G. W. #1","GILBREATH, G. W.",1,SMITH PIPE OF ABILENE,101,Cottle,"TIPPEN, SE.(CONGL. 6800)",33.89824,-100.23562,,,oil,plugged,plug,,,,1969-09,1993-04,6892,0,RRC well layers + Statewide API data,0
+TX,42-101-30006,,,1,,101,Cottle,,33.94973,-100.36505,,,unknown,plugged,plug,,,,,1969-10,6930,0,RRC well layers + Statewide API data,0
+TX,42-101-30014,"GIBSON, J. J. #1-42","GIBSON, J. J.",1-42,"EDWARDS, -GUS-",101,Cottle,,33.84239,-100.10247,,,unknown,plugged,plug,,,,,1981-03,,0,RRC well layers + Statewide API data,0
+TX,42-101-30029,"GIBSON, J. J. #1","GIBSON, J. J.",1,"TREK RESOURCES, INC.",101,Cottle,PROVIDENCE (ATOKA),33.85079,-100.16539,,,gas,plugged,plug,,,,1973-10,2002-08,6325,0,RRC well layers + Statewide API data,0
+TX,42-101-30030,"GIBSON, J. J. #2","GIBSON, J. J.",2,PPC OPERATING COMPANY LLC,101,Cottle,PROVIDENCE (ATOKA),33.84784,-100.15761,,,oil_gas,plugged,plug,,,,1974-02,2013-11,6300,0,RRC well layers + Statewide API data,0
+TX,42-101-30031,"SWENSON ""G"" #1","SWENSON ""G""",1,PETEX,101,Cottle,PROTHRO (CANYON),33.90697,-100.43615,,,oil,plugged,plug,,,,1994-08,2019-09,4485,0,RRC well layers + Statewide API data,0
+TX,42-101-30034,"PARNELL, C. L. ET AL UNIT #1","PARNELL, C. L. ET AL UNIT",1,NUEVE OPERATING CO. OF TEXAS,101,Cottle,"TIPPEN, SW. (CONGL. 6800)",33.89211,-100.23329,,,gas,plugged,plug,,,,,1983-06,6716,0,RRC well layers + Statewide API data,0
+TX,42-101-30035,"CATE, JAMIE ""A"" #1","CATE, JAMIE ""A""",1,"GRIMM, JACK F.",101,Cottle,,33.86489,-100.19838,,,unknown,dry,plug,,,,,,6450,0,RRC well layers + Statewide API data,0
+TX,42-101-30036,"GIBSON, J. J. ""34"" #3","GIBSON, J. J. ""34""",3,"NEW HEIGHT ENERGY, LLC",101,Cottle,PROVIDENCE (ATOKA),33.85288,-100.15713,,,gas,plugged,plug,,,,1974-06,2026-03,6301,0,RRC well layers + Statewide API data,0
+TX,42-101-30037,"GIBSON, J. J. #5D","GIBSON, J. J.",5D,"NEW HEIGHT ENERGY, LLC",101,Cottle,PERSEVERANCE (CANYON REEF),33.84898,-100.15461,,,unknown,plugged,plug,,,,1974-07,1986-08,4835,0,RRC well layers + Statewide API data,0
+TX,42-101-30038,"SWENSON ""G"" #2","SWENSON ""G""",2,PETEX,101,Cottle,PROTHRO (CANYON),33.90881,-100.4427,,,oil,plugged,plug,,,,1974-11,2007-09,4540,0,RRC well layers + Statewide API data,0
+TX,42-101-30039,"SWENSON ""G"" #3D","SWENSON ""G""",3D,PETEX,101,Cottle,PROTHRO (CANYON),33.91032,-100.43816,,,oil,plugged,plug,,,,1974-11,1992-03,4500,0,RRC well layers + Statewide API data,0
+TX,42-101-30043,"BROWNING, B. J. #1","BROWNING, B. J.",1,CASE OIL,101,Cottle,PROVIDENCE (ATOKA),33.8598,-100.17557,,,gas,plugged,plug,,,,1974-12,2007-03,6310,0,RRC well layers + Statewide API data,0
+TX,42-101-30045,"GIBSON, J. J. #6","GIBSON, J. J.",6,"NEW HEIGHT ENERGY, LLC",101,Cottle,PERSEVERANCE (CANYON REEF),33.83804,-100.17489,,,oil_gas,active,well,,,,1986-06,,6200,0,RRC well layers + Statewide API data,0
+TX,42-101-30046,"SWENSON ""G"" #4","SWENSON ""G""",4,PETEX,101,Cottle,PROTHRO (CANYON),33.90458,-100.43392,,,oil,plugged,plug,,,,1974-12,2007-09,4455,0,RRC well layers + Statewide API data,0
+TX,42-101-30048,"GIBSON, J. J. #7","GIBSON, J. J.",7,"TREK RESOURCES, INC.",101,Cottle,PROVIDENCE (ATOKA),33.83795,-100.15346,,,gas,plugged,plug,,,,1975-01,2009-09,6188,0,RRC well layers + Statewide API data,0
+TX,42-101-30050,ETTER ESTATE #1,ETTER ESTATE,1,"EDWARDS, GUS CO.",101,Cottle,PROVIDENCE (ATOKA),33.85,-100.17575,,,gas,plugged,plug,,,,1975-03,1983-10,6251,0,RRC well layers + Statewide API data,0
+TX,42-101-30051,"GIBSON, J. J. #9","GIBSON, J. J.",9,"TREK RESOURCES, INC.",101,Cottle,PROVIDENCE (ATOKA),33.8396,-100.17615,,,gas,plugged,plug,,,,1978-04,2009-09,6163,0,RRC well layers + Statewide API data,0
+TX,42-101-30053,ETTER #2,ETTER,2,"EDWARDS, GUS CO.",101,Cottle,PROVIDENCE (ATOKA),33.84726,-100.18077,,,gas,plugged,plug,,,,,1983-04,6320,0,RRC well layers + Statewide API data,0
+TX,42-101-30054,"SWENSON ""G"" #5","SWENSON ""G""",5,PETEX,101,Cottle,PROTHRO (CANYON),33.90156,-100.4298,,,oil,plugged,plug,,,,1975-05,2019-09,4456,0,RRC well layers + Statewide API data,0
+TX,42-101-30055,"SWENSON ""G"" #6","SWENSON ""G""",6,PETEX,101,Cottle,PROTHRO (CANYON),33.90538,-100.42908,,,oil,active,well,,,,1985-02,,4440,0,RRC well layers + Statewide API data,0
+TX,42-101-30058,CARROLL #2,CARROLL,2,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.17958,-100.40506,,,oil,plugged,plug,,,,1975-08,2010-10,4815,0,RRC well layers + Statewide API data,0
+TX,42-101-30059,"GIBSON, J. J. ""40"" #10","GIBSON, J. J. ""40""",10,SMITH PIPE OF ABILENE,101,Cottle,PROVIDENCE (ATOKA),33.83839,-100.14133,,,gas,plugged,plug,,,,1975-08,2007-08,6233,0,RRC well layers + Statewide API data,0
+TX,42-101-30061,"GIBSON, J. J. #11","GIBSON, J. J.",11,"EDWARDS, GUS CO.",101,Cottle,PROVIDENCE (ATOKA),33.85812,-100.16177,,,gas,plugged,plug,,,,1975-09,1987-02,6324,0,RRC well layers + Statewide API data,0
+TX,42-101-30065,"HAVINS, C. #1","HAVINS, C.",1,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,STESCOTT (ATOKA),33.84019,-100.23708,,,oil,plugged,plug,,,,1975-12,1990-02,6311,0,RRC well layers + Statewide API data,0
+TX,42-101-30067,CARROLL #3,CARROLL,3,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.18204,-100.40041,,,oil,plugged,plug,,,,1976-01,1992-02,5000,0,RRC well layers + Statewide API data,0
+TX,42-101-30073,"SWENSON ""G"" #8","SWENSON ""G""",8,PETEX,101,Cottle,PROTHRO (CANYON),33.90343,-100.42662,,,oil,plugged,plug,,,,1976-02,1993-10,4412,0,RRC well layers + Statewide API data,0
+TX,42-101-30074,"HAVINS, T. B. ""A"" GAS UNIT #1","HAVINS, T. B. ""A"" GAS UNIT",1,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,STESCOTT (ATOKA 6185),33.83871,-100.24337,,,gas,plugged,plug,,,,1976-03,1990-02,6284,0,RRC well layers + Statewide API data,0
+TX,42-101-30078,CARROLL #5,CARROLL,5,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.18326,-100.39742,,,oil,plugged,plug,,,,1976-06,2009-06,4834,0,RRC well layers + Statewide API data,0
+TX,42-101-30080,CARROLL #4,CARROLL,4,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.18264,-100.40486,,,oil,active,well,,,,1976-05,,4730,0,RRC well layers + Statewide API data,0
+TX,42-101-30086,CARROLL #6D,CARROLL,6D,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.18114,-100.40904,,,unknown,plugged,plug,,,,,2026-07,4900,0,RRC well layers + Statewide API data,0
+TX,42-101-30096,CARROLL #8,CARROLL,8,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.17872,-100.39817,,,oil,plugged,plug,,,,1977-06,2017-08,4735,0,RRC well layers + Statewide API data,0
+TX,42-101-30098,CARROLL #9,CARROLL,9,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.17793,-100.41351,,,oil,active,well,,,,1977-07,,4825,0,RRC well layers + Statewide API data,0
+TX,42-101-30099,"BROTHERS, A. L. #1","BROTHERS, A. L.",1,"GRIMM, JACK F.",101,Cottle,JACK GRIMM (CONGL.),33.96861,-100.20176,,,oil,plugged,plug,,,,1977-06,1986-03,7250,0,RRC well layers + Statewide API data,0
+TX,42-101-30103,"HAVINS, C. ""A"" #1R","HAVINS, C. ""A""",1R,LEA CORPORATION,101,Cottle,STESCOTT (CANYON),33.838,-100.22939,,,oil,plugged,plug,,,,1977-05,1991-10,6395,0,RRC well layers + Statewide API data,0
+TX,42-101-30104,DAVIS-JONES #1,DAVIS-JONES,1,CASE OIL,101,Cottle,PROVIDENCE (ATOKA),33.87608,-100.16639,,,gas,active,well,,,,1988-04,,6660,0,RRC well layers + Statewide API data,0
+TX,42-101-30192,"SWENSON ""P"" #1","SWENSON ""P""",1,PERKINS-PROTHRO COMPANY,101,Cottle,,33.90218,-100.49448,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30193,"GIBSON, J. J. #1031","GIBSON, J. J.",1031,"EDWARDS, GUS CO.",101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.84917,-100.09748,,,gas,plugged,plug,,,,1977-09,1993-05,6244,0,RRC well layers + Statewide API data,0
+TX,42-101-30194,BROWNING-GIBSON UNIT #1,BROWNING-GIBSON UNIT,1,"EDWARDS, GUS CO.",101,Cottle,PROVIDENCE (ATOKA),33.87593,-100.16207,,,gas,plugged,plug,,,,,,6560,0,RRC well layers + Statewide API data,0
+TX,42-101-30195,CARROLL #10,CARROLL,10,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.17698,-100.41844,,,oil,plugged,plug,,,,1977-08,1992-03,4800,0,RRC well layers + Statewide API data,0
+TX,42-101-30196,"CARROLL ""B"" #1","CARROLL ""B""",1,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.18072,-100.41845,,,oil,active,well,,,,1977-09,,4825,0,RRC well layers + Statewide API data,0
+TX,42-101-30197,"CARROLL ""B"" #2","CARROLL ""B""",2,PERKINS-PROTHRO COMPANY,101,Cottle,,34.18075,-100.42284,,,unknown,plugged,plug,,,,,1977-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30198,"THOMAS, FRANK H. ET AL #1","THOMAS, FRANK H. ET AL",1,"LOUISIANA LAND & EXPL. CO., THE",101,Cottle,,34.24824,-100.51117,,,unknown,plugged,plug,,,,,1977-12,,0,RRC well layers + Statewide API data,0
+TX,42-101-30199,"CARROLL ""B"" #3","CARROLL ""B""",3,PERKINS-PROTHRO COMPANY,101,Cottle,,34.17669,-100.42277,,,unknown,plugged,plug,,,,,1977-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30202,SWENSON #1-1,SWENSON,1-1,GUNN OIL COMPANY,101,Cottle,,33.83967,-100.46503,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30204,"BIGHAM, W. V. #1","BIGHAM, W. V.",1,GUNN OIL COMPANY,101,Cottle,,33.83824,-100.44451,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30205,"GIBSON, J. J. #2031","GIBSON, J. J.",2031,"EDWARDS, GUS CO.",101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.84933,-100.10561,,,gas,plugged,plug,,,,1978-05,1993-04,6294,0,RRC well layers + Statewide API data,0
+TX,42-101-30206,TIPPEN #1,TIPPEN,1,SMITH PIPE OF ABILENE,101,Cottle,"TIPPEN, S.W. (CONGL. 6660)",33.88923,-100.25612,,,oil,plugged,plug,,,,1977-11,1993-04,6830,0,RRC well layers + Statewide API data,0
+TX,42-101-30207,"GIBSON, NAIDA #4","GIBSON, NAIDA",4,"EDWARDS, -GUS-",101,Cottle,,33.87563,-100.15542,,,unknown,plugged,plug,,,,,1977-12,,0,RRC well layers + Statewide API data,0
+TX,42-101-30208,"BROTHERS, A. L. #1","BROTHERS, A. L.",1,"MAY PETROLEUM, INC.",101,Cottle,"JACK GRIMM, NE (CONGL.)",33.97185,-100.19872,,,oil,plugged,plug,,,,1978-12,1984-04,7113,0,RRC well layers + Statewide API data,0
+TX,42-101-30209,COTTLE COUNTY FARM #1,COTTLE COUNTY FARM,1,"HARKEN OIL & GAS, INC",101,Cottle,PROVIDENCE (ATOKA),33.86033,-100.18413,,,gas,plugged,plug,,,,1978-02,1981-12,6352,0,RRC well layers + Statewide API data,0
+TX,42-101-30210,"HAVINS, C. ""A"" #2","HAVINS, C. ""A""",2,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,,33.84742,-100.20678,,,unknown,plugged,plug,,,,,1978-01,,0,RRC well layers + Statewide API data,0
+TX,42-101-30211,"TIPPEN ""A"" #1","TIPPEN ""A""",1,SMITH PIPE OF ABILENE,101,Cottle,"TIPPEN, S. (CONGL.)",33.88587,-100.25608,,,gas,plugged,plug,,,,1978-03,1993-04,6754,0,RRC well layers + Statewide API data,0
+TX,42-101-30212,"BROTHERS, A. L. -A- #1","BROTHERS, A. L. -A-",1,"HARKEN OIL & GAS, INC",101,Cottle,,33.96498,-100.20717,,,unknown,plugged,plug,,,,,1978-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30213,"GLIDEWELL, HUGH #1","GLIDEWELL, HUGH",1,"EDWARDS, GUS CO.",101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.84258,-100.08359,,,gas,plugged,plug,,,,1978-05,1992-06,6258,0,RRC well layers + Statewide API data,0
+TX,42-101-30214,"FRAZIER, MARY #1","FRAZIER, MARY",1,"SEQUOIA FOSSIL FUELS, INC.",101,Cottle,"TIPPEN, S. (CONGL.)",33.8782,-100.25138,,,gas,plugged,plug,,,,1978-05,2008-11,6729,0,RRC well layers + Statewide API data,0
+TX,42-101-30216,CHALK-GOODWIN UNIT #1,CHALK-GOODWIN UNIT,1,TEXAS PRODUCTION COMPANY,101,Cottle,"TIPPEN, S. (CONGL.)",33.87841,-100.22322,,,oil_gas,plugged,plug,,,,1982-09,1992-12,6610,0,RRC well layers + Statewide API data,0
+TX,42-101-30217,"PRENTISS FIELDS ""A"" #1","PRENTISS FIELDS ""A""",1,"PATTON EXPLORATION, INC.",101,Cottle,"TIPPEN, S. (CONGL.)",33.87816,-100.23946,,,gas,plugged,plug,,,,1978-05,1997-04,6650,0,RRC well layers + Statewide API data,0
+TX,42-101-30218,"SWENSON ""G"" #10","SWENSON ""G""",10,PERKINS-PROTHRO COMPANY,101,Cottle,,33.90571,-100.44041,,,unknown,plugged,plug,,,,,1978-07,,0,RRC well layers + Statewide API data,0
+TX,42-101-30219,"DAVIS, S. E., ET AL UNIT #1","DAVIS, S. E., ET AL UNIT",1,NUEVE OPERATING CO. OF TEXAS,101,Cottle,,33.87844,-100.23543,,,unknown,plugged,plug,,,,,1978-08,,0,RRC well layers + Statewide API data,0
+TX,42-101-30220,"SWENSON ""Q"" #1","SWENSON ""Q""",1,PERKINS-PROTHRO COMPANY,101,Cottle,,33.92729,-100.48749,,,unknown,plugged,plug,,,,,1978-06,,0,RRC well layers + Statewide API data,0
+TX,42-101-30221,BERRY UNIT #1,BERRY UNIT,1,SOJOURNER DRILLING CORPORATION,101,Cottle,,33.87313,-100.22373,,,unknown,plugged,plug,,,,,1978-06,,0,RRC well layers + Statewide API data,0
+TX,42-101-30222,CATE #1,CATE,1,"GRIMM, JACK F. & HUNT, N. B.",101,Cottle,,33.89031,-100.1708,,,unknown,plugged,plug,,,,,1978-06,,0,RRC well layers + Statewide API data,0
+TX,42-101-30223,"PERKINS, C.E. A #1","PERKINS, C.E. A",1,BRIDWELL OIL CO.,101,Cottle,"TIPPEN, S. (CONGL.)",33.88118,-100.24672,,,gas,active,well,,,,1979-09,,6750,0,RRC well layers + Statewide API data,0
+TX,42-101-30224,"PERKINS, C. E. ""A"" #1","PERKINS, C. E. ""A""",1,NUEVE OPERATING CO. OF TEXAS,101,Cottle,"TIPPEN, S. (CONGL.)",33.88567,-100.25068,,,gas,plugged,plug,,,,,1982-05,6737,0,RRC well layers + Statewide API data,0
+TX,42-101-30225,"ARMSTRONG, PEARL #1","ARMSTRONG, PEARL",1,"GRIMM, JACK F.",101,Cottle,,33.87013,-100.24444,,,unknown,plugged,plug,,,,,1978-10,,0,RRC well layers + Statewide API data,0
+TX,42-101-30226,GILBREATH #1,GILBREATH,1,"HARKEN OIL & GAS, INC",101,Cottle,,33.8984,-100.23585,,,unknown,plugged,plug,,,,,1978-07,,0,RRC well layers + Statewide API data,0
+TX,42-101-30227,GILBREATH #1R,GILBREATH,1R,SMITH PIPE OF ABILENE,101,Cottle,"TIPPEN, SE.(CONGL. 6800)",33.89879,-100.23086,,,oil_gas,plugged,plug,,,,1989-03,1993-03,6988,0,RRC well layers + Statewide API data,0
+TX,42-101-30228,VIVIAN PARNELL #1,VIVIAN PARNELL,1,NAGUAL EXPLORATION LLC,101,Cottle,SHAVOR,33.87113,-100.26575,,,unknown,plugged,plug,,,,,2016-07,,0,RRC well layers + Statewide API data,0
+TX,42-101-30229,ETTER UNIT #1,ETTER UNIT,1,"HARKEN OIL & GAS, INC",101,Cottle,,33.86105,-100.19328,,,unknown,plugged,plug,,,,,1978-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30230,FIELDS GAS UNIT #1,FIELDS GAS UNIT,1,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,STESCOTT (ATOKA 6185),33.84619,-100.23964,,,gas,plugged,plug,,,,1978-11,1993-05,6275,0,RRC well layers + Statewide API data,0
+TX,42-101-30231,WALKER #1,WALKER,1,"HARKEN OIL & GAS, INC",101,Cottle,,33.89686,-100.22356,,,unknown,plugged,plug,,,,,1978-10,,0,RRC well layers + Statewide API data,0
+TX,42-101-30232,WALLING #1,WALLING,1,PERKINS OIL COMPANY,101,Cottle,,34.21506,-100.2953,,,unknown,plugged,plug,,,,,1978-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30234,"PERKINS, C. E. ""B"" #1","PERKINS, C. E. ""B""",1,NUEVE OPERATING CO. OF TEXAS,101,Cottle,"TIPPEN, S. (CONGL.)",33.88397,-100.23919,,,gas,plugged,plug,,,,1979-02,1982-05,6715,0,RRC well layers + Statewide API data,0
+TX,42-101-30235,CARROLL #11,CARROLL,11,PERKINS-PROTHRO COMPANY,101,Cottle,,34.17461,-100.41506,,,unknown,plugged,plug,,,,,1979-01,,0,RRC well layers + Statewide API data,0
+TX,42-101-30236,CARROLL #12,CARROLL,12,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.18144,-100.38627,,,oil,active,well,,,,1979-02,,4720,0,RRC well layers + Statewide API data,0
+TX,42-101-30237,"BROTHERS, A. L. #1-10","BROTHERS, A. L.",1-10,"GRIMM, JACK F.",101,Cottle,,33.97291,-100.1869,,,unknown,plugged,plug,,,,,1978-12,,0,RRC well layers + Statewide API data,0
+TX,42-101-30238,"SWENSON LAND & CATTLE CO. ""A"" #1","SWENSON LAND & CATTLE CO. ""A""",1,GUNN OIL COMPANY,101,Cottle,,33.83817,-100.46625,,,unknown,plugged,plug,,,,,1978-12,,0,RRC well layers + Statewide API data,0
+TX,42-101-30239,"BROTHERS, A. L. ""B"" #2","BROTHERS, A. L. ""B""",2,GENERAL ATLANTIC ENERGY CORP.,101,Cottle,"JACK GRIMM, E. (CONGL.)",33.9686,-100.1942,,,oil,plugged,plug,,,,1979-04,1987-06,7077,0,RRC well layers + Statewide API data,0
+TX,42-101-30240,"BROTHERS, A. L. #3","BROTHERS, A. L.",3,"HARKEN OIL & GAS, INC",101,Cottle,,33.97298,-100.2024,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30241,RUTLEDGE #1,RUTLEDGE,1,"GRIMM, JACK F. & HUNT, N. B.",101,Cottle,"TIPPEN, S. (CONGL.)",33.8781,-100.25627,,,gas,plugged,plug,,,,1979-03,1986-07,6700,0,RRC well layers + Statewide API data,0
+TX,42-101-30242,STALLINGS-HUTCHISON UNIT #1,STALLINGS-HUTCHISON UNIT,1,"GRIMM, JACK F.",101,Cottle,,33.90379,-100.23419,,,unknown,plugged,plug,,,,,1979-05,,0,RRC well layers + Statewide API data,0
+TX,42-101-30243,"GIBSON, J. J. #3031","GIBSON, J. J.",3031,"EDWARDS, GUS CO.",101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.85535,-100.10688,,,gas,plugged,plug,,,,1979-04,1992-07,6401,0,RRC well layers + Statewide API data,0
+TX,42-101-30245,"CARROLL ""B"" #4","CARROLL ""B""",4,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.18065,-100.41739,,,oil,plugged,plug,,,,1979-03,1983-03,4814,0,RRC well layers + Statewide API data,0
+TX,42-101-30247,"TIPPEN, G. R. #1","TIPPEN, G. R.",1,"EDWARDS, GUS CO.",101,Cottle,STESCOTT (ATOKA 6185),33.8511,-100.23527,,,gas,plugged,plug,,,,1979-03,1988-04,6307,0,RRC well layers + Statewide API data,0
+TX,42-101-30248,"SWENSON ""S"" #1","SWENSON ""S""",1,PERKINS-PROTHRO COMPANY,101,Cottle,,33.9435,-100.48849,,,unknown,plugged,plug,,,,,1979-03,,0,RRC well layers + Statewide API data,0
+TX,42-101-30249,IRONS-MARRS UNIT #1,IRONS-MARRS UNIT,1,NORTHERN MICHIGAN EXP. CO.,101,Cottle,,34.1572,-100.29317,,,unknown,plugged,plug,,,,,1979-04,,0,RRC well layers + Statewide API data,0
+TX,42-101-30250,CARROLL #13,CARROLL,13,PERKINS-PROTHRO COMPANY,101,Cottle,,34.18208,-100.38178,,,unknown,plugged,plug,,,,,1979-03,,0,RRC well layers + Statewide API data,0
+TX,42-101-30251,CARROLL #14,CARROLL,14,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.18025,-100.38975,,,oil,plugged,plug,,,,1979-04,2010-04,4675,0,RRC well layers + Statewide API data,0
+TX,42-101-30252,CARROLL #15,CARROLL,15,PERKINS-PROTHRO COMPANY,101,Cottle,,34.18397,-100.38438,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30253,"SWENSON ""G"" #11","SWENSON ""G""",11,PETEX,101,Cottle,PROTHRO (CANYON),33.89994,-100.42499,,,oil,plugged,plug,,,,1979-04,1993-10,4423,0,RRC well layers + Statewide API data,0
+TX,42-101-30254,"PARNELL, VIVIAN #2","PARNELL, VIVIAN",2,"SEQUOIA FOSSIL FUELS, INC.",101,Cottle,"TIPPEN, S. (CONGL.)",33.87843,-100.26528,,,gas,plugged,plug,,,,1981-07,2001-10,6575,0,RRC well layers + Statewide API data,0
+TX,42-101-30255,LONGHORN #1,LONGHORN,1,LAKEWOOD & FULTON,101,Cottle,WILDCAT,34.26837,-100.04445,,,unknown,plugged,plug,,,,,1987-11,,0,RRC well layers + Statewide API data,0
+TX,42-101-30256,"GIBSON, J. J. #1-32","GIBSON, J. J.",1-32,"EDWARDS, GUS CO.",101,Cottle,,33.84995,-100.1153,,,unknown,plugged,plug,,,,,1979-04,,0,RRC well layers + Statewide API data,0
+TX,42-101-30257,"GIBSON, J. J. #4031","GIBSON, J. J.",4031,"EDWARDS, GUS CO.",101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.85533,-100.09797,,,gas,plugged,plug,,,,1979-05,1992-06,6285,0,RRC well layers + Statewide API data,0
+TX,42-101-30258,"HAVINS, C.N. ""B"" GAS UNIT #1","HAVINS, C.N. ""B"" GAS UNIT",1,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,STESCOTT (ATOKA 6185),33.84736,-100.23559,,,gas,plugged,plug,,,,1979-04,1993-06,6290,0,RRC well layers + Statewide API data,0
+TX,42-101-30259,BROTHERS #1,BROTHERS,1,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96357,-100.18222,,,gas,active,well,,,,1989-11,,10301,0,RRC well layers + Statewide API data,0
+TX,42-101-30260,"GIBSON, J. J. #1","GIBSON, J. J.",1,"GRIMM, JACK F.",101,Cottle,,33.86484,-100.15436,,,unknown,plugged,plug,,,,,1979-06,,0,RRC well layers + Statewide API data,0
+TX,42-101-30261,HOWELL #1,HOWELL,1,INDEPENDENT EXPLORATION CO.,101,Cottle,,34.00863,-100.28659,,,unknown,plugged,plug,,,,,1979-08,,0,RRC well layers + Statewide API data,0
+TX,42-101-30262,BROOKS #1,BROOKS,1,INDEPENDENT EXPLORATION CO.,101,Cottle,,33.99787,-100.26137,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30263,ROCHELLE #1,ROCHELLE,1,INDEPENDENT EXPLORATION CO.,101,Cottle,,33.99373,-100.24111,,,unknown,plugged,plug,,,,,1979-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30264,"TAYLOR, B. J. #1","TAYLOR, B. J.",1,"NEW HEIGHT ENERGY, LLC",101,Cottle,STESCOTT (ATOKA 6185),33.85048,-100.22618,,,gas,active,well,,,,1979-08,,6347,0,RRC well layers + Statewide API data,0
+TX,42-101-30267,"KING, DEVA GAS UNIT #1","KING, DEVA GAS UNIT",1,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,STESCOTT (ATOKA 6185),33.84726,-100.22705,,,gas,plugged,plug,,,,1979-09,1990-01,6330,0,RRC well layers + Statewide API data,0
+TX,42-101-30268,"MARTIN, CORRINE FEE #1","MARTIN, CORRINE FEE",1,"GRIMM, JACK F. & HUNT, N. B.",101,Cottle,,33.88161,-100.26703,,,unknown,plugged,plug,,,,,1979-11,,0,RRC well layers + Statewide API data,0
+TX,42-101-30269,"SWENSON ""G"" #12","SWENSON ""G""",12,PETEX,101,Cottle,PROTHRO (CANYON),33.91202,-100.44306,,,oil,plugged,plug,,,,1979-11,1993-10,4555,0,RRC well layers + Statewide API data,0
+TX,42-101-30270,HUTCHINSON OIL UNIT #1,HUTCHINSON OIL UNIT,1,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,STESCOTT (ATOKA),33.85236,-100.24033,,,gas,plugged,plug,,,,1979-11,1990-01,6310,0,RRC well layers + Statewide API data,0
+TX,42-101-30271,"JONES, PAT #1","JONES, PAT",1,SOJOURNER DRILLING CORPORATION,101,Cottle,,33.90245,-100.29557,,,unknown,plugged,plug,,,,,1979-11,,0,RRC well layers + Statewide API data,0
+TX,42-101-30272,"GIBSON, J. J. #1-22","GIBSON, J. J.",1-22,"EDWARDS, GUS CO.",101,Cottle,,33.86108,-100.10637,,,unknown,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-101-30274,MARTIN #1,MARTIN,1,PERKINS-PROTHRO COMPANY,101,Cottle,,34.18358,-100.47157,,,unknown,plugged,plug,,,,,1979-11,,0,RRC well layers + Statewide API data,0
+TX,42-101-30275,"SMITH, D. L. #1","SMITH, D. L.",1,"GRIMM, JACK F.",101,Cottle,,34.1943,-100.38663,,,unknown,plugged,plug,,,,,1980-01,,0,RRC well layers + Statewide API data,0
+TX,42-101-30279,"RICHARDS, T. J. RANCH #1","RICHARDS, T. J. RANCH",1,"GRIMM, JACK F. & HUNT, N. B.",101,Cottle,,33.97547,-100.3072,,,unknown,plugged,plug,,,,,1980-02,,0,RRC well layers + Statewide API data,0
+TX,42-101-30280,"JOHNSTON, V. A. #1","JOHNSTON, V. A.",1,SAFARI DRILLING COMPANY,101,Cottle,,34.29618,-100.40092,,,unknown,plugged,plug,,,,,1980-03,,0,RRC well layers + Statewide API data,0
+TX,42-101-30281,"GREGORY, IVA LEE #1","GREGORY, IVA LEE",1,DOODLE BUG JOINT VENTURE #1,101,Cottle,,33.92108,-100.36648,,,unknown,plugged,plug,,,,,1980-04,,0,RRC well layers + Statewide API data,0
+TX,42-101-30282,CHEWNING #1,CHEWNING,1,PERKINS-PROTHRO COMPANY,101,Cottle,,34.18346,-100.4642,,,unknown,plugged,plug,,,,,1980-04,,0,RRC well layers + Statewide API data,0
+TX,42-101-30284,JONES #1,JONES,1,"RANIER AMERICAN ENERGY, INC.",101,Cottle,,33.97908,-100.41353,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-101-30285,MACK #1A,MACK,1A,"BETTIS, BOYLE & STOVALL",101,Cottle,,33.84566,-100.28175,,,unknown,plugged,plug,,,,,1980-07,,0,RRC well layers + Statewide API data,0
+TX,42-101-30286,"BROTHERS, A. L. #2","BROTHERS, A. L.",2,"GRIMM, JACK F.",101,Cottle,"JACK GRIMM, E. (CONGL.)",33.96907,-100.19755,,,oil,plugged,plug,,,,1980-09,1989-11,7070,0,RRC well layers + Statewide API data,0
+TX,42-101-30287,"GARRISON, TOMMY #1","GARRISON, TOMMY",1,"WOODSIDE, F. G.",101,Cottle,,34.31239,-100.40665,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30288,MARTIN #2,MARTIN,2,PERKINS-PROTHRO COMPANY,101,Cottle,,34.17491,-100.46785,,,unknown,plugged,plug,,,,,1980-10,,0,RRC well layers + Statewide API data,0
+TX,42-101-30289,EAGLE-MAVERICK CROSS #1,EAGLE-MAVERICK CROSS,1,"LECLAIR OPERATING CO., INC.",101,Cottle,,33.98571,-100.43064,,,unknown,plugged,plug,,,,,1981-07,,0,RRC well layers + Statewide API data,0
+TX,42-101-30290,EAGLE-MAVERICK BROTHERS #1,EAGLE-MAVERICK BROTHERS,1,"LECLAIR OPERATING CO., INC.",101,Cottle,,33.96648,-100.33915,,,unknown,plugged,plug,,,,,1980-12,,0,RRC well layers + Statewide API data,0
+TX,42-101-30291,"BOSTICK, R. W. #1","BOSTICK, R. W.",1,"TRENCO, INC.",101,Cottle,,34.22699,-100.41776,,,unknown,plugged,plug,,,,,1981-06,,0,RRC well layers + Statewide API data,0
+TX,42-101-30292,"RUSSELL, HG #1","RUSSELL, HG",1,SOJOURNER DRLG. CORP.,101,Cottle,WILDCAT,33.96091,-100.24212,,,unknown,plugged,plug,,,,,2003-12,,0,RRC well layers + Statewide API data,0
+TX,42-101-30293,"RICHARDS, W. Q. ET AL #1","RICHARDS, W. Q. ET AL",1,SOJOURNER DRILLING CORPORATION,101,Cottle,,33.83758,-100.36077,,,unknown,plugged,plug,,,,,1981-02,,0,RRC well layers + Statewide API data,0
+TX,42-101-30294,MAVERICK-RICHARDS #1,MAVERICK-RICHARDS,1,"LECLAIR OPERATING CO., INC.",101,Cottle,,33.97457,-100.2912,,,unknown,plugged,plug,,,,,1981-03,,0,RRC well layers + Statewide API data,0
+TX,42-101-30295,SEXTON #1A,SEXTON,1A,CASE OIL,101,Cottle,"TIPPEN, S. (CONGL.)",33.87795,-100.21168,,,gas,active,well,,,,1983-01,,6547,0,RRC well layers + Statewide API data,0
+TX,42-101-30296,BEARDEN #1,BEARDEN,1,"GRIMM, JACK F.",101,Cottle,,33.90891,-100.38455,,,unknown,plugged,plug,,,,,1981-04,,0,RRC well layers + Statewide API data,0
+TX,42-101-30297,"RYAN, BERNICE #1","RYAN, BERNICE",1,"MIDLAND RES. OPER. CO., INC.",101,Cottle,INDEPENDENT (BEND CONGL.),33.87735,-100.17998,,,gas,plugged,plug,,,,1981-05,1995-04,6506,0,RRC well layers + Statewide API data,0
+TX,42-101-30298,FIELDS GAS UNIT #2,FIELDS GAS UNIT,2,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,STOSCOTT (ATOKA 6185),33.84705,-100.24677,,,unknown,plugged,plug,,,,,1981-06,6304,0,RRC well layers + Statewide API data,0
+TX,42-101-30299,PORTWOOD RANCH #1,PORTWOOD RANCH,1,TAYLOR OPER. CO.,101,Cottle,,34.20239,-100.24485,,,unknown,plugged,plug,,,,,1982-06,,0,RRC well layers + Statewide API data,0
+TX,42-101-30301,SHOTTS #1,SHOTTS,1,INDEPENDENT EXPLORATION CO.,101,Cottle,,33.87678,-100.18608,,,gas,plugged,plug,,,,,,6625,0,RRC well layers + Statewide API data,0
+TX,42-101-30304,HAVINS #U,HAVINS,U,WALTER EXPLORATION INC.,101,Cottle,,34.07242,-100.09061,,,unknown,plugged,plug,,,,,1981-10,,0,RRC well layers + Statewide API data,0
+TX,42-101-30305,SMITH-WHITE UNIT #1,SMITH-WHITE UNIT,1,GUNN OIL COMPANY,101,Cottle,,33.85509,-100.51507,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30306,"SLAPE, J. D. #1","SLAPE, J. D.",1,"POLK & PATTON, INC.",101,Cottle,,33.86058,-100.24824,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30307,STINSON #1,STINSON,1,INDEPENDENT EXPLORATION CO.,101,Cottle,,33.87712,-100.20217,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30309,"GLIDEWELL, HUGH #2","GLIDEWELL, HUGH",2,"EDWARDS, GUS CO.",101,Cottle,,33.85417,-100.0843,,,unknown,plugged,plug,,,,,1982-03,,0,RRC well layers + Statewide API data,0
+TX,42-101-30310,PRENTISS FIELDS #105,PRENTISS FIELDS,105,BRIDWELL OIL CO.,101,Cottle,INDEPENDENT (BEND CONGL.),33.87402,-100.19264,,,gas,plugged,plug,,,,1981-11,1993-08,6457,0,RRC well layers + Statewide API data,0
+TX,42-101-30312,"GIBSON, J.J. #1","GIBSON, J.J.",1,"GRIMM, JACK F.",101,Cottle,,33.8748,-100.28085,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
+TX,42-101-30313,OPAL #1,OPAL,1,"SEQUOIA NATURAL GAS, INC.",101,Cottle,INDEPENDENT (BEND CONGL.),33.87928,-100.19253,,,gas,active,well,,,,1981-12,,6475,0,RRC well layers + Statewide API data,0
+TX,42-101-30314,"JONES, E. V. #1","JONES, E. V.",1,"SSC, INC.",101,Cottle,INDEPENDENT (BEND CONGL.),33.8829,-100.17136,,,gas,plugged,plug,,,,1982-01,2024-10,6608,0,RRC well layers + Statewide API data,0
+TX,42-101-30315,CARROLL #15,CARROLL,15,PERKINS-PROTHRO COMPANY,101,Cottle,,34.17963,-100.38249,,,unknown,plugged,plug,,,,,1982-02,,0,RRC well layers + Statewide API data,0
+TX,42-101-30316,BURGESS #2,BURGESS,2,"TRIUMPH EXPLORATION, INC.",101,Cottle,WILDCAT,33.84974,-100.05761,,,unknown,plugged,plug,,,,,2005-05,,0,RRC well layers + Statewide API data,0
+TX,42-101-30317,EVANS #1,EVANS,1,PERKINS-PROTHRO COMPANY,101,Cottle,,34.18319,-100.45668,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30318,ASAMERA - V. CROSS #1,ASAMERA - V. CROSS,1,ASAMERA OIL (U.S.) INC.,101,Cottle,,33.98573,-100.4318,,,unknown,plugged,plug,,,,,1982-07,,0,RRC well layers + Statewide API data,0
+TX,42-101-30319,"RYAN, CLAYTON #2","RYAN, CLAYTON",2,CASE OIL,101,Cottle,INDEPENDENT (BEND CONGL.),33.88163,-100.17583,,,gas,active,well,,,,1982-03,,6550,0,RRC well layers + Statewide API data,0
+TX,42-101-30320,"GIBSON, J. J. #1","GIBSON, J. J.",1,"BURNETT OIL CO., INC.",101,Cottle,,33.84076,-100.12337,,,unknown,plugged,plug,,,,,1982-04,,0,RRC well layers + Statewide API data,0
+TX,42-101-30321,SEXTON #1,SEXTON,1,"PETRO-TEX RESOURCES, INC.",101,Cottle,,33.87037,-100.21116,,,unknown,plugged,plug,,,,,1982-04,,0,RRC well layers + Statewide API data,0
+TX,42-101-30322,HUTCHISON UNIT #1,HUTCHISON UNIT,1,"POLK & PATTON, INC.",101,Cottle,,33.89018,-100.26303,,,unknown,plugged,plug,,,,,1982-04,,0,RRC well layers + Statewide API data,0
+TX,42-101-30323,WALKER #1,WALKER,1,GRO-TEX,101,Cottle,,33.90041,-100.22533,,,unknown,plugged,plug,,,,,1983-05,,0,RRC well layers + Statewide API data,0
+TX,42-101-30324,"OWENS, C.H. #1","OWENS, C.H.",1,"POLK & PATTON, INC.",101,Cottle,"TIPPEN, SE.(CONGL. 6800)",33.89523,-100.25623,,,oil,plugged,plug,,,,1982-06,1982-12,7170,0,RRC well layers + Statewide API data,0
+TX,42-101-30327,"SEAL, GLEN #1","SEAL, GLEN",1,GRO-TEX,101,Cottle,,34.2042,-100.41618,,,unknown,plugged,plug,,,,,1983-01,,0,RRC well layers + Statewide API data,0
+TX,42-101-30328,"THOMAS, R. A. ET AL #1","THOMAS, R. A. ET AL",1,"DELWINTEX OIL & GAS PROP., INC.",101,Cottle,,33.854,-100.20105,,,unknown,plugged,plug,,,,,1982-08,,0,RRC well layers + Statewide API data,0
+TX,42-101-30329,"ARMSTRONG, PEARL #1","ARMSTRONG, PEARL",1,SMITH PIPE OF ABILENE,101,Cottle,ARMSTRONG (ATOKA CONGL.),33.85688,-100.20974,,,gas,plugged,plug,,,,1982-06,1989-10,6410,0,RRC well layers + Statewide API data,0
+TX,42-101-30330,"BROWNING, B. J. #1","BROWNING, B. J.",1,PPC OPERATING COMPANY LLC,101,Cottle,INDEPENDENT (BEND CONGL.),33.8698,-100.17078,,,gas,plugged,plug,,,,1982-08,2013-08,6439,0,RRC well layers + Statewide API data,0
+TX,42-101-30331,GOODWIN #1,GOODWIN,1,GRO-TEX,101,Cottle,,33.89207,-100.21199,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30332,"LONG, H. L. #1","LONG, H. L.",1,GRO-TEX,101,Cottle,,33.91649,-100.22742,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30333,"THOMPSON, L. L. #1","THOMPSON, L. L.",1,GETTY OIL CO.,101,Cottle,,34.14383,-100.2739,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30335,"CROSS, JOHN E. #1","CROSS, JOHN E.",1,GETTY OIL CO.,101,Cottle,,34.14506,-100.26861,,,unknown,plugged,plug,,,,,1982-10,,0,RRC well layers + Statewide API data,0
+TX,42-101-30336,"BROWNING, B. J. #2","BROWNING, B. J.",2,CASE OIL,101,Cottle,INDEPENDENT (BEND CONGL.),33.87065,-100.17544,,,gas,active,well,,,,1982-12,,6450,0,RRC well layers + Statewide API data,0
+TX,42-101-30337,MCGOWAN #1,MCGOWAN,1,"CRAWFORD ENERGY, INC.",101,Cottle,,33.90505,-100.16308,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30338,"THOMAS, R. A. ET AL #2","THOMAS, R. A. ET AL",2,"NEW HEIGHT ENERGY, LLC",101,Cottle,THOMAS (ATOKA CONGL.),33.85092,-100.19211,,,gas,active,well,,,,1982-10,,6336,0,RRC well layers + Statewide API data,0
+TX,42-101-30339,"TIPPEN, G. R. #2","TIPPEN, G. R.",2,"EDWARDS, GUS CO.",101,Cottle,STESCOTT (ATOKA),33.85153,-100.21801,,,oil,plugged,plug,,,,1983-04,1985-08,6350,0,RRC well layers + Statewide API data,0
+TX,42-101-30340,"GIBSON, J. J. #14","GIBSON, J. J.",14,"EDWARDS, GUS CO.",101,Cottle,,33.84614,-100.15094,,,unknown,plugged,plug,,,,,1982-10,,0,RRC well layers + Statewide API data,0
+TX,42-101-30341,STAGGS-CLARK UNIT #1,STAGGS-CLARK UNIT,1,GUNN OIL COMPANY,101,Cottle,,34.0315,-100.25472,,,unknown,plugged,plug,,,,,1983-02,,0,RRC well layers + Statewide API data,0
+TX,42-101-30342,"ETTER, R. B. #4","ETTER, R. B.",4,"EDWARDS, GUS CO.",101,Cottle,THOMAS (ATOKA CONGL.),33.85088,-100.18963,,,gas,plugged,plug,,,,1982-12,1987-01,6350,0,RRC well layers + Statewide API data,0
+TX,42-101-30343,ARMSTRONG #2,ARMSTRONG,2,"GRIMM, JACK F.",101,Cottle,,33.86858,-100.2392,,,unknown,plugged,plug,,,,,1982-12,,0,RRC well layers + Statewide API data,0
+TX,42-101-30344,RICHARDS #1,RICHARDS,1,"H & S OPERATING, INC.",101,Cottle,,34.25726,-100.31245,,,unknown,plugged,plug,,,,,1983-01,,0,RRC well layers + Statewide API data,0
+TX,42-101-30345,"ETTER, R. B. EST. #1","ETTER, R. B. EST.",1,"GRIMM, JACK F.",101,Cottle,,33.84394,-100.1897,,,unknown,plugged,plug,,,,,1983-03,,0,RRC well layers + Statewide API data,0
+TX,42-101-30346,"MARTIN, MARY #1","MARTIN, MARY",1,"GRIMM, JACK F.",101,Cottle,,33.88264,-100.16626,,,unknown,plugged,plug,,,,,1983-01,,0,RRC well layers + Statewide API data,0
+TX,42-101-30347,"RUSHIN, WILLIE #1","RUSHIN, WILLIE",1,BARNES-RUSHIN PETROLEUM,101,Cottle,,33.94015,-100.16416,,,unknown,plugged,plug,,,,,1983-08,,0,RRC well layers + Statewide API data,0
+TX,42-101-30349,MACK #1,MACK,1,"GROW-TEX, INC.",101,Cottle,MACK (CANYON SD.),33.85097,-100.29237,,,oil,plugged,plug,,,,1983-04,1986-07,5159,0,RRC well layers + Statewide API data,0
+TX,42-101-30350,ETTER #2,ETTER,2,"PETROTEX, INC.",101,Cottle,THOMAS (ATOKA CONGL.),33.85335,-100.18908,,,gas,plugged,plug,,,,1983-03,1997-04,6300,0,RRC well layers + Statewide API data,0
+TX,42-101-30352,LONG #1,LONG,1,"GROW-TEX, INC.",101,Cottle,WILDCAT,33.90938,-100.19323,,,unknown,plugged,plug,,,,,1986-07,7535,0,RRC well layers + Statewide API data,0
+TX,42-101-30354,"JONES, J. A. #1","JONES, J. A.",1,RIDGEWAY PETROLEUM CO.,101,Cottle,,34.30091,-100.2924,,,unknown,plugged,plug,,,,,1983-04,,0,RRC well layers + Statewide API data,0
+TX,42-101-30355,SEXTON #2 A,SEXTON,2 A,"PETROTEX RESOURCES, INC.",101,Cottle,WILDCAT,33.8643,-100.21146,,,unknown,plugged,plug,,,,,1983-06,6403,0,RRC well layers + Statewide API data,0
+TX,42-101-30356,ETTER #3,ETTER,3,"GRIMM, JACK F.",101,Cottle,,33.85611,-100.19232,,,unknown,plugged,plug,,,,,1983-06,,0,RRC well layers + Statewide API data,0
+TX,42-101-30357,RICHARDS ESTATE #1,RICHARDS ESTATE,1,"DELWINTEX OIL & GAS PROP., INC.",101,Cottle,,33.85276,-100.29897,,,oil,plugged,plug,,,,,,6500,0,RRC well layers + Statewide API data,0
+TX,42-101-30360,ALLEN #1,ALLEN,1,"GREGCO, INC.",101,Cottle,WILDCAT,33.87303,-100.23513,,,unknown,plugged,plug,,,,,1983-08,,0,RRC well layers + Statewide API data,0
+TX,42-101-30361,SWENSON 'A' #1036,SWENSON 'A',1036,GUNN OIL COMPANY,101,Cottle,,33.91659,-100.49119,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30362,SWENSON 'A' #1042,SWENSON 'A',1042,GUNN OIL COMPANY,101,Cottle,,33.90057,-100.51342,,,unknown,plugged,plug,,,,,1983-10,,0,RRC well layers + Statewide API data,0
+TX,42-101-30363,"THOMAS, R.A. ET AL #4","THOMAS, R.A. ET AL",4,DELWINTEX OIL AND GAS PROPERTIES,101,Cottle,WILDCAT,33.85159,-100.19857,,,unknown,plugged,plug,,,,,1983-08,6350,0,RRC well layers + Statewide API data,0
+TX,42-101-30364,"ISBELL, JOHN E. JR. #11707H","ISBELL, JOHN E. JR.",11707H,DOVER PETROLEUM COMPANY,101,Cottle,,34.16735,-100.31766,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
+TX,42-101-30365,WILIE #1,WILIE,1,GUNN OIL COMPANY,101,Cottle,,33.8395,-100.2151,,,unknown,plugged,plug,,,,,1983-10,,0,RRC well layers + Statewide API data,0
+TX,42-101-30366,PERKINS #1,PERKINS,1,"GREGCO, INC.",101,Cottle,WILDCAT,33.8708,-100.20275,,,unknown,plugged,plug,,,,,1983-02,247,0,RRC well layers + Statewide API data,0
+TX,42-101-30367,"ISBELL, JOHN E. JR. #707H","ISBELL, JOHN E. JR.",707H,DOVER PETROLEUM COMPANY,101,Cottle,WILDCAT,34.16694,-100.31849,,,unknown,plugged,plug,,,,,1983-10,6708,0,RRC well layers + Statewide API data,0
+TX,42-101-30368,SWEENEY #1,SWEENEY,1,"FORTUNE ENERGY, INC.",101,Cottle,WILDCAT,34.17325,-100.35581,,,unknown,plugged,plug,,,,,1983-10,5411,0,RRC well layers + Statewide API data,0
+TX,42-101-30369,PERKINS #1A,PERKINS,1A,"GREGCO, INC.",101,Cottle,,33.87137,-100.2036,,,unknown,plugged,plug,,,,,1983-11,,0,RRC well layers + Statewide API data,0
+TX,42-101-30370,SWENSON RANCH -12- #1,SWENSON RANCH -12-,1,WHALEN DRILLING & MINING CO.,101,Cottle,WILDCAT,33.9696,-100.4797,,,unknown,plugged,plug,,,,,1983-10,3507,0,RRC well layers + Statewide API data,0
+TX,42-101-30371,MOSS #1,MOSS,1,TALISMAN RESOURCES INC.,101,Cottle,WILDCAT,33.88386,-100.22321,,,unknown,plugged,plug,,,,,1984-07,6612,0,RRC well layers + Statewide API data,0
+TX,42-101-30372,RANKIN #1,RANKIN,1,BRT VENTURE,101,Cottle,WILDCAT,33.91377,-100.14591,,,unknown,plugged,plug,,,,,1984-01,8000,0,RRC well layers + Statewide API data,0
+TX,42-101-30373,SWENSON RANCH -4- #1,SWENSON RANCH -4-,1,WHALEN DRILLING & MINING COMPANY,101,Cottle,WILDCAT,33.97508,-100.43565,,,unknown,plugged,plug,,,,,1983-12,6354,0,RRC well layers + Statewide API data,0
+TX,42-101-30374,ETTER-CATE #1,ETTER-CATE,1,"GREGCO, INC.",101,Cottle,THOMAS (ATOKA CONGL.),33.84347,-100.1838,,,unknown,plugged,plug,,,,,1983-12,6275,0,RRC well layers + Statewide API data,0
+TX,42-101-30375,"SWENSON RANCH ""28"" #1","SWENSON RANCH ""28""",1,WHALEN DRILLING & MINING CO.,101,Cottle,WILDCAT,33.89993,-100.42071,,,unknown,plugged,plug,,,,,1984-01,5908,0,RRC well layers + Statewide API data,0
+TX,42-101-30376,STAGGS #1,STAGGS,1,W. L. GUPTON,101,Cottle,WILDCAT,34.07685,-100.30268,,,unknown,plugged,plug,,,,,1984-02,8125,0,RRC well layers + Statewide API data,0
+TX,42-101-30377,"SWENSON RANCH ""15"" #1","SWENSON RANCH ""15""",1,WHALEN DRILLING & MINING CO.,101,Cottle,WILDCAT,33.96026,-100.44916,,,unknown,plugged,plug,,,,,1984-02,6000,0,RRC well layers + Statewide API data,0
+TX,42-101-30379,SPELLINGS #1,SPELLINGS,1,"GROW-TEX, INC.",101,Cottle,WILDCAT,33.84026,-100.3036,,,unknown,plugged,plug,,,,,1984-04,6508,0,RRC well layers + Statewide API data,0
+TX,42-101-30380,"CLARK, E.B. #1","CLARK, E.B.",1,"ENSERCH EXPLORATION, INC.",101,Cottle,"WLD.,PROVIDENCE(ATOKA)",33.87176,-100.14116,,,unknown,plugged,plug,,,,,1984-05,6500,0,RRC well layers + Statewide API data,0
+TX,42-101-30381,RICHARDS ESTATE #3,RICHARDS ESTATE,3,"DELWINTEX OIL & GAS PROP., INC.",101,Cottle,MACK (CANYON SD.),33.85442,-100.30139,,,oil,plugged,plug,,,,1984-06,1997-08,5077,0,RRC well layers + Statewide API data,0
+TX,42-101-30382,HUTCHINSON-GOODWIN UNIT #1,HUTCHINSON-GOODWIN UNIT,1,"EDWARDS, GUS CO.",101,Cottle,WILDCAT,33.84713,-100.20874,,,unknown,plugged,plug,,,,,1984-05,6340,0,RRC well layers + Statewide API data,0
+TX,42-101-30383,"BEARDEN, DECKER, BIDDY UNIT #1","BEARDEN, DECKER, BIDDY UNIT",1,"GRIMM, JACK F.",101,Cottle,WILDCAT,33.89607,-100.19911,,,unknown,plugged,plug,,,,,1984-04,6900,0,RRC well layers + Statewide API data,0
+TX,42-101-30384,"SWENSON RANCH ""23"" #1","SWENSON RANCH ""23""",1,WHALEN DRILLING & MINING CO.,101,Cottle,WILDCAT,33.91534,-100.44709,,,unknown,plugged,plug,,,,,1984-05,4513,0,RRC well layers + Statewide API data,0
+TX,42-101-30385,WYLIE #2,WYLIE,2,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.98296,-100.50797,,,unknown,plugged,plug,,,,,1984-06,3317,0,RRC well layers + Statewide API data,0
+TX,42-101-30386,"CROSS, V. #1","CROSS, V.",1,ODOM OPERATING COMPANY,101,Cottle,WILDCAT,33.98998,-100.42808,,,unknown,plugged,plug,,,,,1984-07,3947,0,RRC well layers + Statewide API data,0
+TX,42-101-30387,MACK #3,MACK,3,"GROW-TEX, INC.",101,Cottle,MACK (CANYON SD.),33.853,-100.29553,,,oil,plugged,plug,,,,1984-11,1986-07,5304,0,RRC well layers + Statewide API data,0
+TX,42-101-30388,C. PEARSON #1,C. PEARSON,1,"MILLWORTH, INC.",101,Cottle,WILDCAT,33.93762,-100.42623,,,unknown,plugged,plug,,,,,1984-09,4673,0,RRC well layers + Statewide API data,0
+TX,42-101-30389,RICHARDS ESTATE #4,RICHARDS ESTATE,4,"DELWINTEX OIL & GAS PROP., INC.",101,Cottle,MACK (CANYON SD.),33.85759,-100.29939,,,oil,plugged,plug,,,,1984-08,1997-08,5182,0,RRC well layers + Statewide API data,0
+TX,42-101-30390,"RICHARDS, M.A. ESTATE #1","RICHARDS, M.A. ESTATE",1,RICHARDS EXPLOR. & DRLG CO.,101,Cottle,WILDCAT,33.86259,-100.31174,,,unknown,plugged,plug,,,,,1984-10,6334,0,RRC well layers + Statewide API data,0
+TX,42-101-30391,"SWENSON RANCH ""15"" #2","SWENSON RANCH ""15""",2,WHALEN DRILLING & MINING CO.,101,Cottle,WILDCAT,33.95389,-100.43984,,,unknown,plugged,plug,,,,,1984-09,5935,0,RRC well layers + Statewide API data,0
+TX,42-101-30406,WILLIE #3,WILLIE,3,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.97718,-100.50511,,,unknown,plugged,plug,,,,,1984-09,3280,0,RRC well layers + Statewide API data,0
+TX,42-101-30407,HUTCHINSON #1,HUTCHINSON,1,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,WILDCAT,33.89546,-100.26294,,,unknown,plugged,plug,,,,,1984-11,7175,0,RRC well layers + Statewide API data,0
+TX,42-101-30408,CARROLL #16,CARROLL,16,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.18384,-100.38718,,,oil,active,well,,,,1985-03,,4750,0,RRC well layers + Statewide API data,0
+TX,42-101-30409,JONES #1,JONES,1,PERKINS - PROTHRO COMPANY,101,Cottle,WILDCAT,34.18964,-100.45356,,,unknown,plugged,plug,,,,,1985-01,5000,0,RRC well layers + Statewide API data,0
+TX,42-101-30410,BIDDY #1,BIDDY,1,"QUITA, INC",101,Cottle,WILDCAT,33.9005,-100.33878,,,unknown,plugged,plug,,,,,1986-12,5840,0,RRC well layers + Statewide API data,0
+TX,42-101-30411,"SWEENEY, JAMES #1","SWEENEY, JAMES",1,STRAND ENERGY CORP.,101,Cottle,,34.19026,-100.36167,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30412,LEON THOMPSON #1,LEON THOMPSON,1,BRIDWELL OIL COMPANY,101,Cottle,WILDCAT,33.85639,-100.3532,,,unknown,plugged,plug,,,,,1985-02,6500,0,RRC well layers + Statewide API data,0
+TX,42-101-30415,"SWENSON RANCH ""39"" #1","SWENSON RANCH ""39""",1,WHALEN DRILLING AND MINING CO.,101,Cottle,WILDCAT,33.96636,-100.48862,,,unknown,plugged,plug,,,,,1986-05,3340,0,RRC well layers + Statewide API data,0
+TX,42-101-30416,"TIPPEN, G. R. #3","TIPPEN, G. R.",3,"TREK RESOURCES, INC.",101,Cottle,ARMSTRONG (ATOKA CONGL.),33.8541,-100.20929,,,gas,plugged,plug,,,,1985-05,2011-06,6346,0,RRC well layers + Statewide API data,0
+TX,42-101-30417,GOODWIN #1,GOODWIN,1,"NEW HEIGHT ENERGY, LLC",101,Cottle,"CHALK, N. (ATOKA CONGL.)",33.89029,-100.20291,,,gas,active,well,,,,1985-05,,6703,0,RRC well layers + Statewide API data,0
+TX,42-101-30418,"WYLIE ""A"" #1401","WYLIE ""A""",1401,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98428,-100.51613,,,oil,active,well,,,,1985-04,,3124,0,RRC well layers + Statewide API data,0
+TX,42-101-30419,"ETTER, R. B. ESTATE #1R","ETTER, R. B. ESTATE",1R,"EDWARDS, GUS CO.",101,Cottle,PROVIDENCE (ATOKA),33.8517,-100.17499,,,unknown,plugged,plug,,,,1985-04,1987-01,6179,0,RRC well layers + Statewide API data,0
+TX,42-101-30420,THOMAS #1,THOMAS,1,BRIDWELL OIL CO.,101,Cottle,STESCOTT (ATOKA),33.89324,-100.27361,,,oil,plugged,plug,,,,1985-07,1986-08,7585,0,RRC well layers + Statewide API data,0
+TX,42-101-30421,"WYLIE ""A"" #1402","WYLIE ""A""",1402,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98423,-100.51407,,,oil,active,well,,,,1985-07,,3154,0,RRC well layers + Statewide API data,0
+TX,42-101-30422,CARROLL #17,CARROLL,17,PERKINS-PROTHRO COMPANY,101,Cottle,CEE VEE (CANYON),34.1872,-100.38813,,,unknown,plugged,plug,,,,,1985-07,4900,0,RRC well layers + Statewide API data,0
+TX,42-101-30423,BEARDEN #2,BEARDEN,2,"SEQUOIA NATURAL GAS, INC.",101,Cottle,"CHALK, N. (ATOKA CONGL.)",33.88988,-100.19922,,,gas,active,well,,,,1985-06,,6650,0,RRC well layers + Statewide API data,0
+TX,42-101-30424,ROCHELLE-BROWNING-BENNETT UNIT #1,ROCHELLE-BROWNING-BENNETT UNIT,1,SOJOURNER DRILLING CORPORATION,101,Cottle,DAD WERNER (STRAWN),33.97128,-100.21442,,,oil,plugged,plug,,,,1985-10,1987-01,7300,0,RRC well layers + Statewide API data,0
+TX,42-101-30425,"WYLIE ""40"" #1","WYLIE ""40""",1,WHALEN DRILLING & MINING CO.,101,Cottle,WILDCAT,33.97552,-100.49026,,,unknown,plugged,plug,,,,,1985-11,3316,0,RRC well layers + Statewide API data,0
+TX,42-101-30426,WYLIE #1405,WYLIE,1405,WHALEN DRILLING AND MINING,101,Cottle,WILDCAT,33.98622,-100.51619,,,unknown,plugged,plug,,,,,1985-10,3171,0,RRC well layers + Statewide API data,0
+TX,42-101-30427,"WYLIE ""A"" #1406","WYLIE ""A""",1406,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98209,-100.51404,,,oil,active,well,,,,1985-10,,3188,0,RRC well layers + Statewide API data,0
+TX,42-101-30428,"GIBSON, J.J. #15","GIBSON, J.J.",15,"EDWARDS, GUS CO.",101,Cottle,PERSEVERANCE (CANYON REEF),33.84352,-100.16265,,,unknown,plugged,plug,,,,,1985-09,4375,0,RRC well layers + Statewide API data,0
+TX,42-101-30429,"WYLIE ""A"" #1407","WYLIE ""A""",1407,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98211,-100.5161,,,injection,active,swd,,,,1986-04,,3200,0,RRC well layers + Statewide API data,0
+TX,42-101-30430,CORRINE MARTIN #1RE,CORRINE MARTIN,1RE,SOJOURNER DRILLING CORPORATION,101,Cottle,,33.97139,-100.22394,,,unknown,dry,plug,,,,,,7500,0,RRC well layers + Statewide API data,0
+TX,42-101-30431,RICHARDS ESTATE #5,RICHARDS ESTATE,5,"DELWINTEX OIL & GAS PROP., INC.",101,Cottle,SHAVOR,33.85595,-100.30579,,,oil,plugged,plug,,,,1985-12,1991-04,6270,0,RRC well layers + Statewide API data,0
+TX,42-101-30432,SWENSON #1,SWENSON,1,"SINGER OIL & GAS COMPANY, INC.",101,Cottle,WILIE (FLIPPEN),33.96271,-100.48366,,,unknown,plugged,plug,,,,,1985-11,3259,0,RRC well layers + Statewide API data,0
+TX,42-101-30433,SOWELL #1,SOWELL,1,KREIS EXPLORATION,101,Cottle,WILDCAT,33.98182,-100.09152,,,unknown,plugged,plug,,,,,1985-11,4862,0,RRC well layers + Statewide API data,0
+TX,42-101-30434,NELSON #101,NELSON,101,"ERWIN, JAMES D.",101,Cottle,WILDCAT,34.20885,-100.19726,,,unknown,plugged,plug,,,,,1986-01,6500,0,RRC well layers + Statewide API data,0
+TX,42-101-30435,MACK #4,MACK,4,"GROW-TEX, INC.",101,Cottle,MACK (CANYON SD.),33.85095,-100.29156,,,unknown,plugged,plug,,,,,1986-07,5485,0,RRC well layers + Statewide API data,0
+TX,42-101-30437,TRIANGLE RANCH #1,TRIANGLE RANCH,1,TEXLAND-RECTOR & SCHUMACHER,101,Cottle,,34.0541,-100.10815,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30438,WYLIE #1408,WYLIE,1408,WHALEN DRILLING & MINING,101,Cottle,WILDCAT,33.98172,-100.51138,,,unknown,plugged,plug,,,,,1986-02,3210,0,RRC well layers + Statewide API data,0
+TX,42-101-30439,"WYLIE ""A"" #1409","WYLIE ""A""",1409,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98261,-100.51228,,,oil,active,well,,,,1986-02,,3178,0,RRC well layers + Statewide API data,0
+TX,42-101-30440,"WYLIE ""A"" #701","WYLIE ""A""",701,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.974,-100.48418,,,oil,active,well,,,,1986-03,,3230,0,RRC well layers + Statewide API data,0
+TX,42-101-30441,WYLIE #14010,WYLIE,14010,WHALEN DRILLING & MINING CO,101,Cottle,WHALEN (SILVER BOW),33.9846,-100.51056,,,unknown,plugged,plug,,,,,1986-04,3202,0,RRC well layers + Statewide API data,0
+TX,42-101-30442,"SOWELL ""TF"" #1","SOWELL ""TF""",1,"BURNETT OIL CO., INC.",101,Cottle,,34.01572,-100.14703,,,unknown,dry,plug,,,,,,7100,0,RRC well layers + Statewide API data,0
+TX,42-101-30443,"SOWELL ""T"" #1","SOWELL ""T""",1,BURNETT OIL CO. INC.,101,Cottle,WILDCAT,33.98686,-100.05459,,,unknown,plugged,plug,,,,,1986-06,7025,0,RRC well layers + Statewide API data,0
+TX,42-101-30444,"SOWELL ""TE"" #1","SOWELL ""TE""",1,"BURNETT OIL CO., INC.",101,Cottle,WILDCAT,33.99636,-100.20995,,,unknown,plugged,plug,,,,,1986-06,5500,0,RRC well layers + Statewide API data,0
+TX,42-101-30445,BUCK CREEK #1,BUCK CREEK,1,"SUNLIGHT EXPLORATION, INC.",101,Cottle,WHALEN (SILVER BOW III),33.90936,-100.37455,,,oil,plugged,plug,,,,1986-04,2006-04,4906,0,RRC well layers + Statewide API data,0
+TX,42-101-30446,"WYLIE ""A"" #703","WYLIE ""A""",703,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.97742,-100.48559,,,oil,active,well,,,,1986-06,,3236,0,RRC well layers + Statewide API data,0
+TX,42-101-30447,"WYLIE ""A"" #702","WYLIE ""A""",702,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.97577,-100.48435,,,oil,active,well,,,,1986-06,,3228,0,RRC well layers + Statewide API data,0
+TX,42-101-30448,BUCK CREEK #2,BUCK CREEK,2,"SUNLIGHT EXPLORATION, INC.",101,Cottle,WHALEN (SILVER BOW III),33.90743,-100.36712,,,oil,plugged,plug,,,,1986-07,2006-04,5466,0,RRC well layers + Statewide API data,0
+TX,42-101-30449,BUCK CREEK #3,BUCK CREEK,3,WHALEN DRILLING & MINING CO.,101,Cottle,,33.90797,-100.3717,,,oil,plugged,plug,,,,,,5926,0,RRC well layers + Statewide API data,0
+TX,42-101-30450,BUCK CREEK #4,BUCK CREEK,4,WHALEN DRILLING & MINING CO.,101,Cottle,WHALEN (SILVER BOW III),33.90918,-100.36889,,,unknown,plugged,plug,,,,,1986-11,4988,0,RRC well layers + Statewide API data,0
+TX,42-101-30451,"JONES, PAT N. #1","JONES, PAT N.",1,"BEAVER OIL & GAS OPERATING, LLC",101,Cottle,PADUCAH (7400),33.91708,-100.28228,,,oil,plugged,plug,,,,2006-06,2007-11,7878,0,RRC well layers + Statewide API data,0
+TX,42-101-30452,BUCK CREEK #5,BUCK CREEK,5,"SUNLIGHT EXPLORATION, INC.",101,Cottle,WHALEN (SILVER BOW III),33.90396,-100.37332,,,unknown,plugged,plug,,,,1987-02,2009-04,5480,0,RRC well layers + Statewide API data,0
+TX,42-101-30453,PEARSON-SANDHILLS #1,PEARSON-SANDHILLS,1,OASIS OPERATING INC.,101,Cottle,WILDCAT,33.94651,-100.41425,,,unknown,plugged,plug,,,,,1986-12,5598,0,RRC well layers + Statewide API data,0
+TX,42-101-30454,"MARTIN, CORINNE DRUMOND ESTATE #1","MARTIN, CORINNE DRUMOND ESTATE",1,BRIDWELL OIL COMPANY,101,Cottle,WILDCAT,33.88131,-100.34274,,,unknown,plugged,plug,,,,,1987-01,6432,0,RRC well layers + Statewide API data,0
+TX,42-101-30455,BUCK CREEK #6,BUCK CREEK,6,WHALEN DRILLING & MINING CO.,101,Cottle,WHALEN (SILVER BOW III),33.90946,-100.37703,,,unknown,plugged,plug,,,,,1988-05,5950,0,RRC well layers + Statewide API data,0
+TX,42-101-30456,WORLEY #1,WORLEY,1,SOJOURNER DRILLING CORPORATION,101,Cottle,WILDCAT,33.92637,-100.27725,,,unknown,plugged,plug,,,,,1987-03,7758,0,RRC well layers + Statewide API data,0
+TX,42-101-30457,"JONES, PAT N. #2","JONES, PAT N.",2,"BEAVER OIL & GAS OPERATING, LLC",101,Cottle,PADUCAH (7400),33.90953,-100.28103,,,oil,plugged,plug,,,,,1998-10,8030,0,RRC well layers + Statewide API data,0
+TX,42-101-30458,"WYLIE ""A"" #704","WYLIE ""A""",704,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.97329,-100.48229,,,oil,active,well,,,,1987-06,,3330,0,RRC well layers + Statewide API data,0
+TX,42-101-30459,"RICHARDS ""A"" #6","RICHARDS ""A""",6,"DELWINTEX OIL & GAS PROP., INC.",101,Cottle,SHAVOR FIELD,33.85906,-100.30524,,,unknown,plugged,plug,,,,,1987-06,5207,0,RRC well layers + Statewide API data,0
+TX,42-101-30460,"BUCK CREEK ""A"" #7","BUCK CREEK ""A""",7,WHALEN DRILLING & MINING CO.,101,Cottle,WHALEN (SILVER BOW III),33.90558,-100.36951,,,unknown,plugged,plug,,,,,1987-06,6500,0,RRC well layers + Statewide API data,0
+TX,42-101-30461,"BUCK CREEK ""B"" #8","BUCK CREEK ""B""",8,WHALEN DRILLING & MINING CORP.,101,Cottle,WHALEN (SILVER BOW III),33.89,-100.35675,,,unknown,plugged,plug,,,,,1987-07,6009,0,RRC well layers + Statewide API data,0
+TX,42-101-30462,"WYLIE ""A"" #4004","WYLIE ""A""",4004,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.97749,-100.48855,,,oil,active,well,,,,1987-09,,4050,0,RRC well layers + Statewide API data,0
+TX,42-101-30463,"BUCKLE ""L"" RANCH #1","BUCKLE ""L"" RANCH",1,"WILLIAMSON, HARRY W. INC.",101,Cottle,WILDCAT,34.23,-100.1858,,,unknown,plugged,plug,,,,,1987-09,7152,0,RRC well layers + Statewide API data,0
+TX,42-101-30464,BURNETT-TRIANGLE #A 1,BURNETT-TRIANGLE,A 1,WAGNER OIL COMPANY,101,Cottle,"MOON CAMP (PALO PINTO REEF, LO)",33.99854,-100.18575,,,oil_gas,active,well,,,,1987-08,,5490,0,RRC well layers + Statewide API data,0
+TX,42-101-30465,"WYLIE ""A"" #4003","WYLIE ""A""",4003,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.97596,-100.48769,,,oil,active,well,,,,1987-09,,3350,0,RRC well layers + Statewide API data,0
+TX,42-101-30466,"WYLIE ""A"" #4005","WYLIE ""A""",4005,WHALEN DRILLING & MINING CO.,101,Cottle,"WHALEN (SILVER BOW II),WILDCAT",33.98094,-100.48843,,,unknown,plugged,plug,,,,,1987-09,3300,0,RRC well layers + Statewide API data,0
+TX,42-101-30467,"WYLIE ""A"" #4006","WYLIE ""A""",4006,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.97373,-100.48684,,,oil,active,well,,,,1987-10,,3350,0,RRC well layers + Statewide API data,0
+TX,42-101-30468,"JONES, PAT N. #3","JONES, PAT N.",3,"BEAVER OIL & GAS OPERATING, LLC",101,Cottle,PADUCAH (7400),33.91512,-100.28341,,,injection,active,swd,,,,2015-09,,7610,0,RRC well layers + Statewide API data,0
+TX,42-101-30469,HARRISON #1,HARRISON,1,"SELECT WATER SOLUTIONS, LLC",101,Cottle,PROTHRO (CANYON),33.8942,-100.40093,,,oil,plugged,plug,,,,1992-05,2024-04,5790,0,RRC well layers + Statewide API data,0
+TX,42-101-30470,BURNETT-TRIANGLE #B 1,BURNETT-TRIANGLE,B 1,WAGNER OIL COMPANY,101,Cottle,MOON CAMP (CONGLOMERATE),33.9822,-100.17822,,,oil,active,well,,,,1988-04,,8075,0,RRC well layers + Statewide API data,0
+TX,42-101-30472,WILIE #A 1,WILIE,A 1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.99236,-100.45319,,,unknown,plugged,plug,,,,,1987-11,4500,0,RRC well layers + Statewide API data,0
+TX,42-101-30473,PORTWOOD #1,PORTWOOD,1,"FAIR OPERATING, INC.",101,Cottle,WILDCAT,34.21572,-100.23502,,,unknown,plugged,plug,,,,,1988-01,6004,0,RRC well layers + Statewide API data,0
+TX,42-101-30474,SWENSON #1028,SWENSON,1028,PETEX,101,Cottle,PROTHRO (CANYON),33.90115,-100.43324,,,oil,active,well,,,,1994-07,,4700,0,RRC well layers + Statewide API data,0
+TX,42-101-30475,WYLIE A #4008,WYLIE A,4008,WHALEN DRILLING & MINING CO.,101,Cottle,WHALEN SILVER BOW II,33.9818,-100.49124,,,unknown,plugged,plug,,,,,1988-03,3298,0,RRC well layers + Statewide API data,0
+TX,42-101-30476,"WYLIE ""A"" #4007","WYLIE ""A""",4007,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98051,-100.49022,,,oil,active,well,,,,1988-04,,3326,0,RRC well layers + Statewide API data,0
+TX,42-101-30477,WILIE #B 1,WILIE,B 1,GUNN OIL COMPANY,101,Cottle,WHALEN (SILVER BOW II),33.97188,-100.48575,,,oil,plugged,plug,,,,1988-02,1991-04,3340,0,RRC well layers + Statewide API data,0
+TX,42-101-30478,RICHARDS #1,RICHARDS,1,"OASIS OPERATING, INC.",101,Cottle,WILDCAT,33.95842,-100.32453,,,unknown,plugged,plug,,,,,1988-02,6695,0,RRC well layers + Statewide API data,0
+TX,42-101-30479,BURNETT-TRIANGLE #C 1,BURNETT-TRIANGLE,C 1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.99238,-100.14573,,,unknown,plugged,plug,,,,,1988-03,7000,0,RRC well layers + Statewide API data,0
+TX,42-101-30480,BURNETT TRIANGLE #A 2,BURNETT TRIANGLE,A 2,WAGNER OIL COMPANY,101,Cottle,"MOON CAMP (PALO PINTO REEF, LO)",33.99991,-100.19625,,,gas,active,well,,,,1988-05,,7110,0,RRC well layers + Statewide API data,0
+TX,42-101-30481,"MASTERSON, MARY #1","MASTERSON, MARY",1,RILEY G. MAXWELL COMPANY,101,Cottle,WILDCAT,34.00464,-100.49161,,,unknown,plugged,plug,,,,,1988-05,4855,0,RRC well layers + Statewide API data,0
+TX,42-101-30482,"WYLIE ""A"" #4009","WYLIE ""A""",4009,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98436,-100.49361,,,oil,active,well,,,,1988-04,,3307,0,RRC well layers + Statewide API data,0
+TX,42-101-30483,TRIANGLE B #2R,TRIANGLE B,2R,"BURNETT OIL CO., INC.",101,Cottle,MOON CAMP (CONGLOMERATE),33.98036,-100.17587,,,gas,plugged,plug,,,,1995-10,2000-09,7100,0,RRC well layers + Statewide API data,0
+TX,42-101-30484,"WYLIE ""A"" #4010","WYLIE ""A""",4010,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98483,-100.49539,,,oil,active,well,,,,1988-04,,4000,0,RRC well layers + Statewide API data,0
+TX,42-101-30485,"PORTWOOD, FRANKIE #1057","PORTWOOD, FRANKIE",1057,"FAIR OPERATING, INC.",101,Cottle,WILDCAT,34.21036,-100.25477,,,unknown,plugged,plug,,,,,1988-05,5968,0,RRC well layers + Statewide API data,0
+TX,42-101-30486,"WYLIE ""A"" #4012","WYLIE ""A""",4012,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98431,-100.50063,,,oil,active,well,,,,1988-08,,3300,0,RRC well layers + Statewide API data,0
+TX,42-101-30487,"WYLIE ""A"" #4011","WYLIE ""A""",4011,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98317,-100.49908,,,oil,plugged,plug,,,,1988-06,2015-08,3265,0,RRC well layers + Statewide API data,0
+TX,42-101-30488,"WYLIE ""A"" #4016","WYLIE ""A""",4016,WHALEN DRILLING & MINING CO.,101,Cottle,,33.98225,-100.49428,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30489,"WYLIE ""A"" #4014","WYLIE ""A""",4014,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98334,-100.49474,,,oil,active,well,,,,1988-06,,3260,0,RRC well layers + Statewide API data,0
+TX,42-101-30490,BURNETT-TRIANGLE #D 1,BURNETT-TRIANGLE,D 1,GUNN OIL CO.,101,Cottle,WILDCAT,33.99023,-100.07353,,,unknown,plugged,plug,,,,,1988-06,5790,0,RRC well layers + Statewide API data,0
+TX,42-101-30491,HARRISON #1,HARRISON,1,WHALEN DRILLING & MINING CO.,101,Cottle,WILDCAT,33.91944,-100.39023,,,unknown,plugged,plug,,,,,1988-07,4595,0,RRC well layers + Statewide API data,0
+TX,42-101-30492,BURNETT-TRIANGLE #A 3R,BURNETT-TRIANGLE,A 3R,WAGNER OIL COMPANY,101,Cottle,"MOON CAMP (PALO PINTO REEF, LO)",33.99642,-100.20594,,,injection,active,swd,,,,1995-01,,5410,0,RRC well layers + Statewide API data,0
+TX,42-101-30493,"WYLIE ""A"" #4015","WYLIE ""A""",4015,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.9853,-100.49899,,,oil,active,well,,,,1988-08,,3220,0,RRC well layers + Statewide API data,0
+TX,42-101-30494,"WYLIE ""A"" #601","WYLIE ""A""",601,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.9886,-100.50241,,,oil,active,well,,,,1988-08,,3292,0,RRC well layers + Statewide API data,0
+TX,42-101-30495,"WYLIE ""A"" #4101","WYLIE ""A""",4101,WHALEN DRILLING & MINING CO.,101,Cottle,WHALEN (SILVER BOW II),33.9889,-100.50465,,,unknown,plugged,plug,,,,,1988-09,3250,0,RRC well layers + Statewide API data,0
+TX,42-101-30496,"WYLIE ""A"" #603","WYLIE ""A""",603,WHALEN DRILLING & MINING CO.,101,Cottle,WHALEN (SILVER BOW II),33.9905,-100.50227,,,unknown,plugged,plug,,,,,1988-09,3250,0,RRC well layers + Statewide API data,0
+TX,42-101-30497,BURNETT-TRIANGLE #E 1,BURNETT-TRIANGLE,E 1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.99532,-100.1281,,,unknown,plugged,plug,,,,,1988-09,6730,0,RRC well layers + Statewide API data,0
+TX,42-101-30498,"WYLIE ""A"" #602","WYLIE ""A""",602,DAYLIGHT PETROLEUM LLC,101,Cottle,WHALEN (SILVER BOW II),33.98679,-100.49932,,,oil,active,well,,,,1988-10,,3250,0,RRC well layers + Statewide API data,0
+TX,42-101-30499,"WYLIE ""A"" #604","WYLIE ""A""",604,WHALEN DRILLING & MINING CO.,101,Cottle,WHALEN (SILVER BOW II),33.98696,-100.502,,,unknown,plugged,plug,,,,,1988-10,3250,0,RRC well layers + Statewide API data,0
+TX,42-101-30500,"WYLIE ""A"" #4017","WYLIE ""A""",4017,WHALEN DRILLING & MINING CO.,101,Cottle,WHALEN (SILVER BOW II),33.98106,-100.49808,,,unknown,plugged,plug,,,,,1988-10,3250,0,RRC well layers + Statewide API data,0
+TX,42-101-30501,"JONES, WM. R., INC. #1","JONES, WM. R., INC.",1,SOJOURNER DRLG. CORPORATION,101,Cottle,WILDCAT,34.18281,-100.44569,,,unknown,plugged,plug,,,,,1988-11,4990,0,RRC well layers + Statewide API data,0
+TX,42-101-30502,"JONES, PAT N. #4","JONES, PAT N.",4,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,PADUCAH (7400),33.91979,-100.28446,,,unknown,plugged,plug,,,,,1989-01,4461,0,RRC well layers + Statewide API data,0
+TX,42-101-30503,SWENSON #2028,SWENSON,2028,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.89838,-100.43035,,,unknown,plugged,plug,,,,,1988-12,4550,0,RRC well layers + Statewide API data,0
+TX,42-101-30504,CARROLL #1,CARROLL,1,SAMEDAN OIL CORPORATION,101,Cottle,WILDCAT,34.1843,-100.4179,,,unknown,plugged,plug,,,,,1989-01,4855,0,RRC well layers + Statewide API data,0
+TX,42-101-30505,RICHARDS #2,RICHARDS,2,"OASIS OPERATING, INC.",101,Cottle,WILDCAT,33.95827,-100.31838,,,unknown,plugged,plug,,,,,1989-01,7206,0,RRC well layers + Statewide API data,0
+TX,42-101-30506,"JONES UNIT ""A"" #1","JONES UNIT ""A""",1,"BEAVER OIL & GAS OPERATING, LLC",101,Cottle,PADUCAH (7400),33.9198,-100.28384,,,oil,active,well,,,,1989-03,,7626,0,RRC well layers + Statewide API data,0
+TX,42-101-30507,MOON UNIT #1,MOON UNIT,1,"JACO, TROY INC.",101,Cottle,WILDCAT,33.93379,-100.15118,,,unknown,plugged,plug,,,,,1989-05,3356,0,RRC well layers + Statewide API data,0
+TX,42-101-30508,"MARTIN, CORINNE ESTATE #1","MARTIN, CORINNE ESTATE",1,"CHOLLA PETROLEUM, INC.",101,Cottle,BOYLES (ATOKA CONGL.),33.97202,-100.23776,,,gas,plugged,plug,,,,2012-02,2021-10,7989,0,RRC well layers + Statewide API data,0
+TX,42-101-30509,BURNETT TRIANGLE #F 1,BURNETT TRIANGLE,F 1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.98747,-100.07157,,,unknown,plugged,plug,,,,,1989-06,4550,0,RRC well layers + Statewide API data,0
+TX,42-101-30510,"REKIETA, MARIE #1","REKIETA, MARIE",1,SOJOURNER DRILLING CORP.,101,Cottle,WILDCAT,33.97293,-100.24631,,,unknown,plugged,plug,,,,,1989-10,7400,0,RRC well layers + Statewide API data,0
+TX,42-101-30511,"JONES UNIT ""B"" #1","JONES UNIT ""B""",1,"BEAVER OIL & GAS OPERATING, LLC",101,Cottle,PADUCAH (7400),33.91424,-100.28019,,,oil,active,well,,,,1990-02,,7625,0,RRC well layers + Statewide API data,0
+TX,42-101-30512,DETWILER #1,DETWILER,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.97515,-100.39294,,,unknown,plugged,plug,,,,,1989-12,5000,0,RRC well layers + Statewide API data,0
+TX,42-101-30513,"JOHNSON, L.K. #57","JOHNSON, L.K.",57,NWG OPERATING LLC,101,Cottle,JOHNSON,33.96696,-100.05391,,,oil,plugged,plug,,,,1990-04,2012-07,3850,0,RRC well layers + Statewide API data,0
+TX,42-101-30514,MAJORS UNIT #1,MAJORS UNIT,1,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.94344,-100.20451,,,gas,active,well,,,,1991-04,,13600,0,RRC well layers + Statewide API data,0
+TX,42-101-30515,WOODLEY #1,WOODLEY,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.89099,-100.40151,,,unknown,plugged,plug,,,,,1991-01,4565,0,RRC well layers + Statewide API data,0
+TX,42-101-30516,MAYES #1,MAYES,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.8916,-100.4248,,,unknown,plugged,plug,,,,,1990-11,5465,0,RRC well layers + Statewide API data,0
+TX,42-101-30517,"JONES, PAT N. ""C"" #1","JONES, PAT N. ""C""",1,BASS ENTERPRISES PRODUCTION CO.,101,Cottle,PADUCAH (7400),33.92429,-100.28381,,,unknown,plugged,plug,,,,,1991-01,7800,0,RRC well layers + Statewide API data,0
+TX,42-101-30518,FIELDS UNIT #1,FIELDS UNIT,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.92832,-100.2613,,,unknown,plugged,plug,,,,,1991-07,13489,0,RRC well layers + Statewide API data,0
+TX,42-101-30519,"BROTHERS ""A"" #2","BROTHERS ""A""",2,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96528,-100.19887,,,gas,active,well,,,,1991-04,,11136,0,RRC well layers + Statewide API data,0
+TX,42-101-30520,"CASE, JAMIE #1L","CASE, JAMIE",1L,DIAMOND ENERGY INC.,101,Cottle,"CHALK, S. (CANYON 4420)",33.83892,-100.18396,,,unknown,plugged,plug,,,,,1991-01,4450,0,RRC well layers + Statewide API data,0
+TX,42-101-30521,CARROLL #1A,CARROLL,1A,SAMEDAN OIL CORPORATION,101,Cottle,WILDCAT,34.18411,-100.42953,,,unknown,plugged,plug,,,,,1991-04,4900,0,RRC well layers + Statewide API data,0
+TX,42-101-30522,CORRINE MARTIN #2RE,CORRINE MARTIN,2RE,SOJOURNER DRILLING CORPORATION,101,Cottle,,33.97013,-100.23776,,,unknown,dry,plug,,,,,,8292,0,RRC well layers + Statewide API data,0
+TX,42-101-30523,CARROLL #18,CARROLL,18,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.1798,-100.39405,,,oil,plugged,plug,,,,1992-04,2026-03,4690,0,RRC well layers + Statewide API data,0
+TX,42-101-30524,"GIBSON ""B"" #1","GIBSON ""B""",1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.8767,-100.12939,,,unknown,plugged,plug,,,,,1992-10,4650,0,RRC well layers + Statewide API data,0
+TX,42-101-30525,BROOKS #1,BROOKS,1,GUNN OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.92726,-100.17858,33.92657,-100.17827,gas,plugged,plug,,,,1993-03,1995-02,11290,1,RRC well layers + Statewide API data,0
+TX,42-101-30526,"A B W ""A"" #1","A B W ""A""",1,"BURNETT OIL CO., INC.",101,Cottle,WILDCAT,33.97291,-100.05529,,,unknown,plugged,plug,,,,,1993-09,4000,0,RRC well layers + Statewide API data,0
+TX,42-101-30527,BROTHERS #3 T,BROTHERS,3 T,GUNN OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.97155,-100.18742,33.97244,-100.1866,gas,plugged,plug,,,,1994-04,2014-11,9060,1,RRC well layers + Statewide API data,0
+TX,42-101-30528,C B #1,C B,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.84375,-100.37502,,,unknown,plugged,plug,,,,,1994-01,5000,0,RRC well layers + Statewide API data,0
+TX,42-101-30529,"WINDFOHR, A.B. 10 #1","WINDFOHR, A.B. 10",1,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96772,-100.13404,,,gas,active,well,,,,1994-08,,8562,0,RRC well layers + Statewide API data,0
+TX,42-101-30531,"ABW ""A"" #2","ABW ""A""",2,"BURNETT OIL CO., INC.",101,Cottle,"NEW BOOTS (GUNSIGHT SAND, UP.)",33.97362,-100.04899,,,oil,plugged,plug,,,,1995-02,1996-07,3759,0,RRC well layers + Statewide API data,0
+TX,42-101-30532,"WINDFOHR, A.B. 10 #2","WINDFOHR, A.B. 10",2,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96716,-100.14703,,,gas,active,well,,,,1995-06,,7980,0,RRC well layers + Statewide API data,0
+TX,42-101-30533,BRATTON #2,BRATTON,2,OMNI PETROLEUM CORPORATION,101,Cottle,WILDCAT,34.18286,-100.48253,,,unknown,plugged,plug,,,,,1995-05,445,0,RRC well layers + Statewide API data,0
+TX,42-101-30534,BRATTON #3,BRATTON,3,OMNI PETROLEUM CORPORATION,101,Cottle,WILDCAT,34.17243,-100.4875,,,unknown,plugged,plug,,,,,1995-05,523,0,RRC well layers + Statewide API data,0
+TX,42-101-30535,BRATTON #4,BRATTON,4,OMNI PETROLEUM CORPORATION,101,Cottle,WILDCAT,34.17196,-100.47501,,,unknown,plugged,plug,,,,,1995-05,447,0,RRC well layers + Statewide API data,0
+TX,42-101-30536,BRATTON #1,BRATTON,1,OMNI PETROLEUM CORPORATION,101,Cottle,WILDCAT,34.17717,-100.47799,,,unknown,plugged,plug,,,,,1995-05,468,0,RRC well layers + Statewide API data,0
+TX,42-101-30537,LATIMER #1,LATIMER,1,P.L.O.,101,Cottle,WILDCAT,33.9244,-100.42179,,,unknown,plugged,plug,,,,,1995-07,4590,0,RRC well layers + Statewide API data,0
+TX,42-101-30538,CARROLL #19,CARROLL,19,PERKINS-PROTHRO COMPANY,101,Cottle,CEE VEE (CANYON),34.18452,-100.38303,,,unknown,plugged,plug,,,,,1995-08,4780,0,RRC well layers + Statewide API data,0
+TX,42-101-30539,"WINDFOHR, A.B. 10 #3","WINDFOHR, A.B. 10",3,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96632,-100.15518,,,gas,active,well,,,,1995-11,,8330,0,RRC well layers + Statewide API data,0
+TX,42-101-30540,"WINDFOHR, A.B. 10 #4","WINDFOHR, A.B. 10",4,"BURNETT OIL CO., INC.",101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.97229,-100.14996,,,gas,plugged,plug,,,,,2002-02,8240,0,RRC well layers + Statewide API data,0
+TX,42-101-30541,"WINDFOHR, A.B. 10 #5","WINDFOHR, A.B. 10",5,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96583,-100.16116,,,gas,active,well,,,,,,8450,0,RRC well layers + Statewide API data,0
+TX,42-101-30542,TRIANGLE B #3,TRIANGLE B,3,"BURNETT OIL CO., INC.",101,Cottle,WILDCAT,33.97883,-100.15948,,,unknown,plugged,plug,,,,,1996-03,7380,0,RRC well layers + Statewide API data,0
+TX,42-101-30543,CATHODIC PROTECTION #54,CATHODIC PROTECTION,54,PRIDE PIPELINE COMPANY,101,Cottle,,34.10605,-100.17603,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30544,CATHODIC PROTECTION #73,CATHODIC PROTECTION,73,PRIDE PIPELINE COMPANY,101,Cottle,,33.96744,-100.12134,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30545,"WINDFOHR, A.B. 10 #6","WINDFOHR, A.B. 10",6,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96013,-100.15816,33.9611,-100.1585,gas,active,well,,,,,,8400,1,RRC well layers + Statewide API data,0
+TX,42-101-30546,"WINDFOHR, A.B. 10 #7","WINDFOHR, A.B. 10",7,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96407,-100.16717,,,gas,active,well,,,,1996-10,,8820,0,RRC well layers + Statewide API data,0
+TX,42-101-30547,RUSSELL #1,RUSSELL,1,WAGNER OIL COMPANY,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.95904,-100.17146,,,gas,plugged,plug,,,,1997-02,2023-12,9550,0,RRC well layers + Statewide API data,0
+TX,42-101-30548,SWENSON 2-38 #1,SWENSON 2-38,1,BASS OPERATING COMPANY,101,Cottle,,33.94602,-100.49383,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30549,SWENSON 1-38 #1,SWENSON 1-38,1,"BASS OPERATING CO., INC.",101,Cottle,WILDCAT,33.95167,-100.49409,,,unknown,plugged,plug,,,,,1997-05,4000,0,RRC well layers + Statewide API data,0
+TX,42-101-30550,SWENSON 1-39 #1,SWENSON 1-39,1,BASS OPERATING CO.,101,Cottle,WILDCAT,33.96865,-100.49447,,,unknown,plugged,plug,,,,,1996-12,3411,0,RRC well layers + Statewide API data,0
+TX,42-101-30551,JONES #1,JONES,1,"POLK PETRO., INC.",101,Cottle,WILDCAT,34.18226,-100.44254,,,unknown,plugged,plug,,,,,1997-02,5000,0,RRC well layers + Statewide API data,0
+TX,42-101-30552,"WINDFOHR, A.B. 10 #10","WINDFOHR, A.B. 10",10,"BURNETT OIL CO., INC.",101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96981,-100.1238,33.9705,-100.12344,gas,plugged,plug,,,,,2013-10,8130,1,RRC well layers + Statewide API data,0
+TX,42-101-30553,"WINDFOHR, A.B. 10 #8","WINDFOHR, A.B. 10",8,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96295,-100.15051,,,gas,active,well,,,,,,8000,0,RRC well layers + Statewide API data,0
+TX,42-101-30554,"WINDFOHR, A.B. 10 #9","WINDFOHR, A.B. 10",9,"BURNETT OIL CO., INC.",101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.9641,-100.14099,,,gas,plugged,plug,,,,,2002-01,7730,0,RRC well layers + Statewide API data,0
+TX,42-101-30555,BROTHERS #4,BROTHERS,4,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96393,-100.1745,,,gas,active,well,,,,1997-03,,9359,0,RRC well layers + Statewide API data,0
+TX,42-101-30556,BUCK CREEK #1A,BUCK CREEK,1A,"SUNLIGHT EXPLORATION, INC.",101,Cottle,WHALEN (SILVER BOW III),33.90924,-100.37096,,,oil,plugged,plug,,,,1997-06,2009-03,4929,0,RRC well layers + Statewide API data,0
+TX,42-101-30557,RUSSELL #2,RUSSELL,2,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.95896,-100.17756,,,gas,active,well,,,,1997-06,,9500,0,RRC well layers + Statewide API data,0
+TX,42-101-30558,"TONGUE RIVER ""4"" #1","TONGUE RIVER ""4""",1,"BASS OPERATING CO., INC.",101,Cottle,WILDCAT,33.96248,-100.43757,,,unknown,plugged,plug,,,,,1997-06,4250,0,RRC well layers + Statewide API data,0
+TX,42-101-30559,"RIO-TEX, INC. #1","RIO-TEX, INC.",1,GIBSON,101,Cottle,WILDCAT,33.87245,-100.13572,,,unknown,plugged,plug,,,,,1997-12,4600,0,RRC well layers + Statewide API data,0
+TX,42-101-30560,VERDINE #1,VERDINE,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.88243,-100.40169,,,unknown,plugged,plug,,,,,1997-10,4600,0,RRC well layers + Statewide API data,0
+TX,42-101-30561,HARRISON #1A,HARRISON,1A,GUNN OIL COMPANY,101,Cottle,,33.89895,-100.40086,33.89896,-100.40086,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30562,WOOLEY #1,WOOLEY,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.89419,-100.4234,,,unknown,plugged,plug,,,,,1998-01,4470,0,RRC well layers + Statewide API data,0
+TX,42-101-30563,VERDINE #2,VERDINE,2,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.88165,-100.40446,,,unknown,plugged,plug,,,,,1998-01,4510,0,RRC well layers + Statewide API data,0
+TX,42-101-30564,"GIBSON, J.J. #1","GIBSON, J.J.",1,"CREED OPERATING CO., LLC",101,Cottle,PROVIDENCE (ATOKA),33.86155,-100.16581,,,gas,active,well,,,,2002-05,,6375,0,RRC well layers + Statewide API data,0
+TX,42-101-30565,"WINDFOHR, A.B. 10 #12","WINDFOHR, A.B. 10",12,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96789,-100.15124,,,gas,active,well,,,,1998-07,,8140,0,RRC well layers + Statewide API data,0
+TX,42-101-30566,"WINDFOHR, A.B. 10 #11","WINDFOHR, A.B. 10",11,"BURNETT OIL CO., INC.",101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96789,-100.14068,,,gas,plugged,plug,,,,,2013-10,7875,0,RRC well layers + Statewide API data,0
+TX,42-101-30567,"WINDFOHR, A.B. 10 #14","WINDFOHR, A.B. 10",14,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96233,-100.16134,,,gas,active,well,,,,1998-09,,8425,0,RRC well layers + Statewide API data,0
+TX,42-101-30568,"WINDFOHR, A.B. 10 #15","WINDFOHR, A.B. 10",15,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96322,-100.15667,,,gas,active,well,,,,1998-11,,8249,0,RRC well layers + Statewide API data,0
+TX,42-101-30569,"WINDFOHR, A.B. 10 #16","WINDFOHR, A.B. 10",16,"BURNETT OIL CO., INC.",101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.97021,-100.14392,,,gas,plugged,plug,,,,,2013-10,7947,0,RRC well layers + Statewide API data,0
+TX,42-101-30570,HARRISON UNIT #1,HARRISON UNIT,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.89952,-100.40131,,,unknown,plugged,plug,,,,,1999-04,4500,0,RRC well layers + Statewide API data,0
+TX,42-101-30571,"WINDFOHR, A.B. 10 #17","WINDFOHR, A.B. 10",17,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96978,-100.1372,,,gas,active,well,,,,1999-06,,7850,0,RRC well layers + Statewide API data,0
+TX,42-101-30572,"WINDFOHR, A.B. 10 #18","WINDFOHR, A.B. 10",18,"BURNETT OIL CO., INC.",101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.97208,-100.12659,33.97295,-100.12695,gas,plugged,plug,,,,1999-10,2006-07,8100,1,RRC well layers + Statewide API data,0
+TX,42-101-30573,EVANS #1B,EVANS,1B,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,MA'S (CANYON REEF),34.1827,-100.45853,,,oil,plugged,plug,,,,2000-02,2015-08,4765,0,RRC well layers + Statewide API data,0
+TX,42-101-30574,BIDDY #1,BIDDY,1,"CHANCE OIL CO., INC.",101,Cottle,WILDCAT,33.98118,-100.43216,,,unknown,plugged,plug,,,,,2000-03,4550,0,RRC well layers + Statewide API data,0
+TX,42-101-30575,JONES #1B,JONES,1B,"E.N. PATTON OIL CO., INC.",101,Cottle,WILDCAT,34.17934,-100.44288,,,unknown,plugged,plug,,,,,2000-04,5050,0,RRC well layers + Statewide API data,0
+TX,42-101-30576,"WINDFOHR, A.B. 10 #19","WINDFOHR, A.B. 10",19,"BURNETT OIL CO., INC.",101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.97101,-100.13317,,,gas,plugged,plug,,,,2000-08,2011-01,7900,0,RRC well layers + Statewide API data,0
+TX,42-101-30577,"WINDFOHR, A.B. 10 #20","WINDFOHR, A.B. 10",20,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96553,-100.14359,,,gas,active,well,,,,2000-09,,7900,0,RRC well layers + Statewide API data,0
+TX,42-101-30578,"WINDFOHR, A.B. 10 #21","WINDFOHR, A.B. 10",21,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.97023,-100.14813,33.97037,-100.14751,gas,active,well,,,,2000-11,,8170,1,RRC well layers + Statewide API data,0
+TX,42-101-30579,"WINDFOHR, A.B. 10 #22","WINDFOHR, A.B. 10",22,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.9656,-100.13757,,,gas,active,well,,,,2001-06,,7770,0,RRC well layers + Statewide API data,0
+TX,42-101-30580,WORLEY #1,WORLEY,1,SOJOURNER DRILLING CORPORATION,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.95305,-100.16868,33.95432,-100.16897,unknown,plugged,plug,,,,2003-11,2012-07,9489,1,RRC well layers + Statewide API data,0
+TX,42-101-30581,RUSSELL #3,RUSSELL,3,GUNN OIL COMPANY,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.95961,-100.16714,,,gas,plugged,plug,,,,2001-05,2018-06,8950,0,RRC well layers + Statewide API data,0
+TX,42-101-30582,"WINDFOHR, A.B. 10 #24","WINDFOHR, A.B. 10",24,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.95957,-100.1638,33.96012,-100.16357,gas,active,well,,,,2001-06,,8730,1,RRC well layers + Statewide API data,0
+TX,42-101-30583,BRATTON #1B,BRATTON,1B,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,MA'S (CANYON REEF),34.17687,-100.47757,,,oil,active,well,,,,2001-11,,4938,0,RRC well layers + Statewide API data,0
+TX,42-101-30584,"MARRS ""48"" #1","MARRS ""48""",1,"CLEAR FORK, INCORPORATED",101,Cottle,WILDCAT,34.19694,-100.28303,,,unknown,plugged,plug,,,,,2001-11,5485,0,RRC well layers + Statewide API data,0
+TX,42-101-30585,FOX #1,FOX,1,SOJOURNER DRILLING CORPORATION,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.95906,-100.14491,,,gas,active,well,,,,2002-03,,8189,0,RRC well layers + Statewide API data,0
+TX,42-101-30586,"WINDFOHR, A.B. 10 #23","WINDFOHR, A.B. 10",23,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96759,-100.15845,33.96663,-100.15808,gas,active,well,,,,2002-02,,8510,1,RRC well layers + Statewide API data,0
+TX,42-101-30587,"WINDFOHR, A.B. 10 #25","WINDFOHR, A.B. 10",25,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.97217,-100.13954,,,gas,active,well,,,,2002-02,,7960,0,RRC well layers + Statewide API data,0
+TX,42-101-30588,KEITH #1,KEITH,1,SOJOURNER DRLG. CORP.,101,Cottle,WILDCAT,33.98603,-100.25178,,,unknown,plugged,plug,,,,,2002-06,7200,0,RRC well layers + Statewide API data,0
+TX,42-101-30589,"WINDFOHR, A.B. 10 #26","WINDFOHR, A.B. 10",26,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96433,-100.14652,,,gas,active,well,,,,2002-06,,7951,0,RRC well layers + Statewide API data,0
+TX,42-101-30590,"GIBSON, J. J. #4A","GIBSON, J. J.",4A,PPC OPERATING COMPANY LLC,101,Cottle,PROVIDENCE (ATOKA),33.84116,-100.16189,,,gas,plugged,plug,,,,2002-09,2017-12,6220,0,RRC well layers + Statewide API data,0
+TX,42-101-30591,"GIBSON, J.J. #7A","GIBSON, J.J.",7A,"TREK RESOURCES, INC.",101,Cottle,PROVIDENCE (ATOKA),33.84423,-100.15285,,,unknown,plugged,plug,,,,,2002-09,6350,0,RRC well layers + Statewide API data,0
+TX,42-101-30592,"GIBSON, JJ #1A","GIBSON, JJ",1A,"TREK RESOURCES, INC.",101,Cottle,PROVIDENCE (ATOKA),33.84664,-100.16661,,,unknown,plugged,plug,,,,,2002-09,6220,0,RRC well layers + Statewide API data,0
+TX,42-101-30593,RICHARDO #1,RICHARDO,1,"RICKS EXPLORATION, INC.",101,Cottle,MACK (CANYON SAND),33.89423,-100.31631,,,unknown,plugged,plug,,,,,2002-10,7200,0,RRC well layers + Statewide API data,0
+TX,42-101-30594,BRATTON #2B,BRATTON,2B,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,MA'S (CANYON REEF),34.17667,-100.47822,,,oil,active,well,,,,2003-02,,5020,0,RRC well layers + Statewide API data,0
+TX,42-101-30595,GREGORY #1,GREGORY,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.90465,-100.36409,,,unknown,plugged,plug,,,,,2003-01,5910,0,RRC well layers + Statewide API data,0
+TX,42-101-30596,"WINDFOHR, A. B. 10 #29","WINDFOHR, A. B. 10",29,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96875,-100.15421,33.96867,-100.15346,gas,active,well,,,,2003-05,,8390,1,RRC well layers + Statewide API data,0
+TX,42-101-30597,"WINDFOHR, A. B. 10 #33","WINDFOHR, A. B. 10",33,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96515,-100.14993,,,gas,active,well,,,,2003-05,,8070,0,RRC well layers + Statewide API data,0
+TX,42-101-30598,DOZER #1,DOZER,1,SOJOURNER DRILLING CORPORATION,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.95855,-100.1271,,,oil,plugged,plug,,,,2004-01,2012-07,8700,0,RRC well layers + Statewide API data,0
+TX,42-101-30599,BROTHERS #5,BROTHERS,5,WAGNER OIL COMPANY,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96267,-100.17169,,,gas,active,well,,,,2003-05,,9100,0,RRC well layers + Statewide API data,0
+TX,42-101-30600,BRATTON #3B,BRATTON,3B,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,MA'S (CANYON REEF),34.17269,-100.47813,,,oil,shut_in,well,,,,2004-03,,5300,0,RRC well layers + Statewide API data,0
+TX,42-101-30601,JONES #2B,JONES,2B,"PATTON, E. N. OIL CO., INC.",101,Cottle,WILDCAT,34.18627,-100.45391,,,unknown,plugged,plug,,,,,2003-09,4990,0,RRC well layers + Statewide API data,0
+TX,42-101-30602,EVANS #2B,EVANS,2B,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,MA'S (CANYON REEF),34.18374,-100.46117,,,oil,plugged,plug,,,,2003-09,2015-08,5100,0,RRC well layers + Statewide API data,0
+TX,42-101-30603,"GIBSON, J. J. ""40"" #10A","GIBSON, J. J. ""40""",10A,"NEW HEIGHT ENERGY, LLC",101,Cottle,PROVIDENCE (ATOKA),33.83761,-100.13475,,,gas,active,well,,,,2003-09,,6200,0,RRC well layers + Statewide API data,0
+TX,42-101-30604,"WINDFOHR, A. B. 10 #31","WINDFOHR, A. B. 10",31,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.97439,-100.13987,33.97568,-100.13933,gas,active,well,,,,2003-10,,7601,1,RRC well layers + Statewide API data,0
+TX,42-101-30605,"WINDFOHR, A. B. 10 #28","WINDFOHR, A. B. 10",28,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96319,-100.13195,33.96462,-100.13259,gas,active,well,,,,2003-11,,8030,1,RRC well layers + Statewide API data,0
+TX,42-101-30606,"HAVINS, J.C. #1","HAVINS, J.C.",1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.89383,-100.35478,,,unknown,plugged,plug,,,,,2003-12,5955,0,RRC well layers + Statewide API data,0
+TX,42-101-30607,"GIBSON, J. J. #9A","GIBSON, J. J.",9A,"NEW HEIGHT ENERGY, LLC",101,Cottle,PROVIDENCE (ATOKA),33.84181,-100.16884,,,gas,active,well,,,,2004-02,,6260,0,RRC well layers + Statewide API data,0
+TX,42-101-30608,"GIBSON, J. J. #2A","GIBSON, J. J.",2A,PPC OPERATING COMPANY LLC,101,Cottle,PROVIDENCE (ATOKA),33.84887,-100.15287,,,gas,plugged,plug,,,,2004-02,2017-12,6340,0,RRC well layers + Statewide API data,0
+TX,42-101-30609,BRATTON #4B,BRATTON,4B,"PATTON, E. N. OIL CO., INC.",101,Cottle,MA'S (CANYON REEF),34.17496,-100.48171,,,unknown,plugged,plug,,,,,2004-03,4990,0,RRC well layers + Statewide API data,0
+TX,42-101-30610,"WINDFOHR, A.B. 10 #34","WINDFOHR, A.B. 10",34,"BURNETT OIL CO., INC.",101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96325,-100.12173,,,unknown,plugged,plug,,,,2004-05,2011-07,8512,0,RRC well layers + Statewide API data,0
+TX,42-101-30611,BROTHERS #6,BROTHERS,6,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96281,-100.17805,,,gas,active,well,,,,2004-06,,9650,0,RRC well layers + Statewide API data,0
+TX,42-101-30612,TIPPEN #1,TIPPEN,1,"SHELBY PRODUCTION, INC.",101,Cottle,"TIPPEN, S. (CONGL.)",33.89307,-100.2407,,,gas,active,well,,,,2005-03,,6850,0,RRC well layers + Statewide API data,0
+TX,42-101-30613,RUTLEDGE #1,RUTLEDGE,1,CITORI OIL COMPANY,101,Cottle,TIPPEN (CONG. 6800),33.87492,-100.25859,,,unknown,plugged,plug,,,,,2005-03,7500,0,RRC well layers + Statewide API data,0
+TX,42-101-30614,GIBSON #1,GIBSON,1,CORDA CORPORATION,101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.84724,-100.08486,,,gas,plugged,plug,,,,2004-06,2022-09,6171,0,RRC well layers + Statewide API data,0
+TX,42-101-30615,HUTCHINSON #1,HUTCHINSON,1,"PARWEST LAND EXPLORATION, INC.",101,Cottle,"WILDCAT, STESCOTT",33.8415,-100.26609,,,unknown,plugged,plug,,,,,2004-08,7000,0,RRC well layers + Statewide API data,0
+TX,42-101-30616,DELWIN-JETT #1,DELWIN-JETT,1,"ABLEREADY, INC.",101,Cottle,ERATZ (CANYON LIME),33.90417,-100.33836,,,oil,active,well,,,,2005-03,,6576,0,RRC well layers + Statewide API data,0
+TX,42-101-30617,RUSSELL #4,RUSSELL,4,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.95934,-100.18424,,,gas,active,well,,,,2004-10,,10150,0,RRC well layers + Statewide API data,0
+TX,42-101-30618,CARROLL #1C,CARROLL,1C,"PATTON, E. N. OIL CO., INC.",101,Cottle,WILDCAT,34.17967,-100.42638,,,unknown,plugged,plug,,,,,2005-01,4900,0,RRC well layers + Statewide API data,0
+TX,42-101-30619,GIBSON GH 14 #1,GIBSON GH 14,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.88684,-100.09587,,,unknown,plugged,plug,,,,,2004-09,7211,0,RRC well layers + Statewide API data,0
+TX,42-101-30620,"WINDFOHR, A. B. 10 #32","WINDFOHR, A. B. 10",32,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96335,-100.13601,33.96432,-100.13642,gas,active,well,,,,2004-11,,7780,1,RRC well layers + Statewide API data,0
+TX,42-101-30621,GIBSON A #1,GIBSON A,1,CORDA CORPORATION,101,Cottle,SOPHIE GRACE (CANYON),33.8472,-100.09289,,,oil_gas,plugged,plug,,,,2012-08,2013-06,6276,0,RRC well layers + Statewide API data,0
+TX,42-101-30622,GIBSON GH 21 #1,GIBSON GH 21,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.8723,-100.12318,,,unknown,plugged,plug,,,,,2004-10,6500,0,RRC well layers + Statewide API data,0
+TX,42-101-30623,RUCHARDS NG #1,RUCHARDS NG,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.95418,-100.27947,,,unknown,plugged,plug,,,,,2004-10,8515,0,RRC well layers + Statewide API data,0
+TX,42-101-30624,LONG #1,LONG,1,ERATZ INVESTMENTS INC.,101,Cottle,WILDCAT,33.90325,-100.1882,,,unknown,plugged,plug,,,,,2004-11,8020,0,RRC well layers + Statewide API data,0
+TX,42-101-30625,GIBSON B #1,GIBSON B,1,CORDA CORPORATION,101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.84563,-100.07938,,,unknown,plugged,plug,,,,2005-02,2013-06,6178,0,RRC well layers + Statewide API data,0
+TX,42-101-30626,ADAMS SC #1,ADAMS SC,1,"NEW HEIGHT ENERGY, LLC",101,Cottle,STESCOTT (ATOKA 6185),33.85632,-100.2342,,,oil,active,well,,,,2005-01,,6371,0,RRC well layers + Statewide API data,0
+TX,42-101-30627,HUTCHINSON #1,HUTCHINSON,1,ERATZ INVESTMENTS INC.,101,Cottle,WILDCAT,33.87346,-100.23339,,,unknown,plugged,plug,,,,,2005-09,5800,0,RRC well layers + Statewide API data,0
+TX,42-101-30628,MOSS UNIT #1,MOSS UNIT,1,GUNN OIL COMPANY,101,Cottle,"TIPPEN, S. (CONGL.)",33.88831,-100.2253,,,gas,plugged,plug,,,,2005-01,2018-06,6700,0,RRC well layers + Statewide API data,0
+TX,42-101-30629,BURGESS #1,BURGESS,1,"TRIUMPH EXPLORATION, INC.",101,Cottle,WILDCAT,33.84365,-100.05777,,,unknown,plugged,plug,,,,,2005-03,6268,0,RRC well layers + Statewide API data,0
+TX,42-101-30630,RUSSELL #5,RUSSELL,5,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96012,-100.1808,,,gas,active,well,,,,2005-09,,9700,0,RRC well layers + Statewide API data,0
+TX,42-101-30631,"BROTHERS ""A"" #7","BROTHERS ""A""",7,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96263,-100.18561,33.96281,-100.18479,gas,active,well,,,,2005-08,,10600,1,RRC well layers + Statewide API data,0
+TX,42-101-30632,OWENS #1,OWENS,1,BUFFCO PRODUCTION INC.,101,Cottle,TIPPEN (CONGL. 6800),33.90276,-100.25108,,,oil_gas,plugged,plug,,,,2018-03,2021-11,7772,0,RRC well layers + Statewide API data,0
+TX,42-101-30633,KINNEY #1,KINNEY,1,"SHELBY PRODUCTION, INC.",101,Cottle,"CHALK, N. (ATOKA CONGL.)",33.87443,-100.21305,,,gas,plugged,plug,,,,2005-10,2022-10,6543,0,RRC well layers + Statewide API data,0
+TX,42-101-30634,LONG #2,LONG,2,ERATZ INVESTMENTS INC.,101,Cottle,WILDCAT,33.90726,-100.18899,,,unknown,plugged,plug,,,,,2005-09,7100,0,RRC well layers + Statewide API data,0
+TX,42-101-30635,"BROTHERS ""A"" #8","BROTHERS ""A""",8,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96287,-100.20321,,,gas,active,well,,,,2005-11,,11728,0,RRC well layers + Statewide API data,0
+TX,42-101-30636,FIELDS #1,FIELDS,1,BRIDWELL OIL CO.,101,Cottle,WICHITA DOME (ATOKA),33.84859,-100.27021,,,unknown,plugged,plug,,,,,2005-06,6350,0,RRC well layers + Statewide API data,0
+TX,42-101-30637,BURGESS #3,BURGESS,3,"TRIUMPH EXPLORATION, INC.",101,Cottle,WILDCAT,33.8503,-100.05497,,,unknown,plugged,plug,,,,,2005-06,5100,0,RRC well layers + Statewide API data,0
+TX,42-101-30638,BROTHERS #9,BROTHERS,9,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96584,-100.17953,,,gas,active,well,,,,2005-10,,10060,0,RRC well layers + Statewide API data,0
+TX,42-101-30639,GIBSON C #2,GIBSON C,2,CORDA CORPORATION,101,Cottle,"JUNIPER, N. (BEND CONGL)",33.85229,-100.10509,,,unknown,plugged,plug,,,,,2005-11,6404,0,RRC well layers + Statewide API data,0
+TX,42-101-30640,RUSSELL #7,RUSSELL,7,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.9598,-100.18813,,,gas,active,well,,,,2006-02,,10820,0,RRC well layers + Statewide API data,0
+TX,42-101-30641,MAYES #1,MAYES,1,SOJOURNER DRILLING CORPORATION,101,Cottle,BOYLES (STOKA CONGL.),33.98345,-100.26332,,,unknown,plugged,plug,,,,,2005-11,7800,0,RRC well layers + Statewide API data,0
+TX,42-101-30642,BOYLES #1,BOYLES,1,"CHOLLA PETROLEUM, INC.",101,Cottle,BOYLES (ATOKA CONGL.),33.97564,-100.229,,,gas,plugged,plug,,,,2006-06,2013-03,7400,0,RRC well layers + Statewide API data,0
+TX,42-101-30643,C7 SSW CRABTREE #1,C7 SSW CRABTREE,1,"ANNAVAS DEVELOPMENT CO., LTD.",101,Cottle,WILDCAT,34.22702,-100.0691,,,unknown,plugged,plug,,,,,2006-01,160,0,RRC well layers + Statewide API data,0
+TX,42-101-30644,G16 SSW FISH #1,G16 SSW FISH,1,"ANNAVAS DEVELOPMENT CO., LTD.",101,Cottle,WILDCAT,34.10169,-100.05198,,,unknown,plugged,plug,,,,,2006-01,520,0,RRC well layers + Statewide API data,0
+TX,42-101-30645,GIBSON GH 4 #1,GIBSON GH 4,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.9009,-100.1199,,,unknown,plugged,plug,,,,,2006-04,7147,0,RRC well layers + Statewide API data,0
+TX,42-101-30646,TIPPEN #2,TIPPEN,2,"CITORI OIL COMPANY, LLC",101,Cottle,,33.89579,-100.24345,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30647,BROTHERS #15,BROTHERS,15,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96709,-100.17566,,,gas,active,well,,,,2006-10,,9790,0,RRC well layers + Statewide API data,0
+TX,42-101-30648,"WINDFOHR, A. B. 10 #13","WINDFOHR, A. B. 10",13,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96895,-100.16601,,,gas,active,well,,,,2006-06,,9236,0,RRC well layers + Statewide API data,0
+TX,42-101-30649,DAVIS MOSS UNIT #1,DAVIS MOSS UNIT,1,GUNN OIL COMPANY,101,Cottle,"TIPPEN, SW. (CONGL. 6800)",33.8912,-100.22294,,,gas,plugged,plug,,,,2006-06,2018-06,6748,0,RRC well layers + Statewide API data,0
+TX,42-101-30650,BROTHERS #11,BROTHERS,11,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.9665,-100.18341,,,gas,plugged,plug,,,,2006-10,2024-01,10875,0,RRC well layers + Statewide API data,0
+TX,42-101-30651,CARROLL #21,CARROLL,21,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.17904,-100.41792,,,oil,active,well,,,,2006-08,,4739,0,RRC well layers + Statewide API data,0
+TX,42-101-30652,CARROLL #22,CARROLL,22,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,CEE VEE (CANYON),34.18103,-100.40388,,,unknown,plugged,plug,,,,,2006-08,4771,0,RRC well layers + Statewide API data,0
+TX,42-101-30653,"MARTIN, CORINNE ESTATE #3","MARTIN, CORINNE ESTATE",3,SOJOURNER DRILLING CORPORATION,101,Cottle,,33.97132,-100.2307,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30654,"MARTIN, CORINNE ESTATE #4","MARTIN, CORINNE ESTATE",4,SOJOURNER DRILLING CORPORATION,101,Cottle,,33.96885,-100.22447,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30655,"MARTIN, CORINNE ESTATE #5","MARTIN, CORINNE ESTATE",5,SOJOURNER DRILLING CORPORATION,101,Cottle,,33.9725,-100.22395,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30656,"WINDFOHR, A. B. 10 #35","WINDFOHR, A. B. 10",35,"BURNETT OIL CO., INC.",101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.96622,-100.1273,,,unknown,plugged,plug,,,,2006-11,2011-07,8200,0,RRC well layers + Statewide API data,0
+TX,42-101-30657,RUTLEDGE #2,RUTLEDGE,2,"CITORI OIL COMPANY, LLC",101,Cottle,"TIPPEN, SW (CONG.6900)",33.8711,-100.25799,,,unknown,plugged,plug,,,,,2007-09,6550,0,RRC well layers + Statewide API data,0
+TX,42-101-30658,"WINDFOHR, A. B. 10 #36","WINDFOHR, A. B. 10",36,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.97143,-100.16362,,,gas,active,well,,,,2006-08,,9420,0,RRC well layers + Statewide API data,0
+TX,42-101-30659,GIBSON D #1,GIBSON D,1,CORDA CORPORATION,101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.84224,-100.0749,,,unknown,plugged,plug,,,,,2006-10,6104,0,RRC well layers + Statewide API data,0
+TX,42-101-30660,GIBBSON #1,GIBBSON,1,"CITORI OIL COMPANY, LLC",101,Cottle,INDEPENDENT (BEND CONGL),33.86919,-100.15122,,,unknown,plugged,plug,,,,,2006-09,6475,0,RRC well layers + Statewide API data,0
+TX,42-101-30661,"WINDFOHR, A. B. 10 #37","WINDFOHR, A. B. 10",37,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.9701,-100.16911,,,gas,active,well,,,,2006-09,,9725,0,RRC well layers + Statewide API data,0
+TX,42-101-30662,"MARTIN, CORINNE ESTATE #2","MARTIN, CORINNE ESTATE",2,SOJOURNER DRILLING CORPORATION,101,Cottle,,33.97249,-100.2339,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30663,"GIBSON, J.J. #3A","GIBSON, J.J.",3A,"TREK RESOURCES, INC.",101,Cottle,PROVIDENCE (ATOKA),33.85999,-100.15429,,,unknown,plugged,plug,,,,,2006-10,6452,0,RRC well layers + Statewide API data,0
+TX,42-101-30664,"GIBSON, J.J. 16 #1","GIBSON, J.J. 16",1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.87581,-100.12316,,,unknown,plugged,plug,,,,,2006-09,4585,0,RRC well layers + Statewide API data,0
+TX,42-101-30665,BROTHERS #1D,BROTHERS,1D,"BURGUNDY OIL & GAS, INC.",101,Cottle,JACK GRIMM (CONGL.),33.97926,-100.2246,,,unknown,plugged,plug,,,,2008-07,2013-08,7566,0,RRC well layers + Statewide API data,0
+TX,42-101-30666,INDIANOLA #1,INDIANOLA,1,"CHOLLA PETROLEUM, INC.",101,Cottle,JACK GRIMM (CONGL.),33.97564,-100.21935,,,oil,plugged,plug,,,,2007-02,2021-05,7310,0,RRC well layers + Statewide API data,0
+TX,42-101-30667,BATES LEASE #18,BATES LEASE,18,"BURNETT OIL CO., INC.",101,Cottle,WILDCAT,33.92919,-100.10961,,,unknown,plugged,plug,,,,,2007-01,8581,0,RRC well layers + Statewide API data,0
+TX,42-101-30668,BROTHERS #16,BROTHERS,16,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96808,-100.17173,,,gas,active,well,,,,2007-06,,9550,0,RRC well layers + Statewide API data,0
+TX,42-101-30669,GOODWIN #1C,GOODWIN,1C,BOA ENERGY RESOURCES LLC,101,Cottle,WILDCAT,33.88379,-100.2169,,,unknown,plugged,plug,,,,,2015-03,6700,0,RRC well layers + Statewide API data,0
+TX,42-101-30670,"WINDFOHR, A. B. 10 #38","WINDFOHR, A. B. 10",38,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.9707,-100.15857,,,gas,active,well,,,,2007-04,,8930,0,RRC well layers + Statewide API data,0
+TX,42-101-30671,"WINDFOHR, A.B. 10 #39","WINDFOHR, A.B. 10",39,"BURNETT OIL CO., INC.",101,Cottle,RHOMBOCHASM,33.97453,-100.16587,,,unknown,plugged,plug,,,,,2007-07,7778,0,RRC well layers + Statewide API data,0
+TX,42-101-30672,RICHARDS #1,RICHARDS,1,BRIDWELL OIL CO.,101,Cottle,WILDCAT,33.89976,-100.30013,,,unknown,plugged,plug,,,,,2007-05,7900,0,RRC well layers + Statewide API data,0
+TX,42-101-30673,GIBSON E #1,GIBSON E,1,CORDA CORPORATION,101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.85036,-100.09954,,,unknown,plugged,plug,,,,,2007-04,6226,0,RRC well layers + Statewide API data,0
+TX,42-101-30674,"WINDFOHR, A. B. 10 #42","WINDFOHR, A. B. 10",42,PETEX,101,Cottle,RHOMBOCHASM (BEND CONGLOMERATE),33.97285,-100.15432,,,gas,active,well,,,,2007-06,,8222,0,RRC well layers + Statewide API data,0
+TX,42-101-30675,BURGESS #1,BURGESS,1,"E.G.L. RESOURCES, INC.",101,Cottle,WILDCAT,33.87279,-100.04901,,,unknown,plugged,plug,,,,,2007-05,6034,0,RRC well layers + Statewide API data,0
+TX,42-101-30676,MARTIN 3 #1,MARTIN 3,1,GUNN OIL COMPANY,101,Cottle,VCG (CONGL.),33.96412,-100.22402,,,gas,plugged,plug,,,,2008-01,2022-06,11602,0,RRC well layers + Statewide API data,0
+TX,42-101-30677,GIBSON #131,GIBSON,131,"CITORI OIL COMPANY, LLC",101,Cottle,"JUNIPER, N. (BEND CONG.)",33.84786,-100.09692,,,unknown,plugged,plug,,,,,2007-10,6275,0,RRC well layers + Statewide API data,0
+TX,42-101-30678,HUTCHINSON GAS UNIT #1,HUTCHINSON GAS UNIT,1,BRIDWELL OIL CO.,101,Cottle,WICHITA DOME (ATOKA),33.84706,-100.21247,,,unknown,plugged,plug,,,,,2008-02,6375,0,RRC well layers + Statewide API data,0
+TX,42-101-30679,"BROTHERS ""A"" #13","BROTHERS ""A""",13,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96274,-100.18956,,,gas,active,well,,,,2008-01,,11262,0,RRC well layers + Statewide API data,0
+TX,42-101-30680,"BROTHERS ""A"" #12","BROTHERS ""A""",12,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96367,-100.20705,,,gas,active,well,,,,2008-02,,12440,0,RRC well layers + Statewide API data,0
+TX,42-101-30681,JONES ST UNIT #1,JONES ST UNIT,1,GUNN OIL COMPANY,101,Cottle,THOMAS (ATOKA CONGL.),33.84167,-100.19201,,,gas,plugged,plug,,,,2008-03,2024-02,6375,0,RRC well layers + Statewide API data,0
+TX,42-101-30682,RUSSELL #8,RUSSELL,8,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.95983,-100.19217,,,gas,active,well,,,,2008-04,,11700,0,RRC well layers + Statewide API data,0
+TX,42-101-30683,"CARROLL ""D"" #1","CARROLL ""D""",1,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,MA'S (CANYON REEF),34.16895,-100.38481,,,oil,active,well,,,,2008-04,,4809,0,RRC well layers + Statewide API data,0
+TX,42-101-30684,BROTHERS #17,BROTHERS,17,GUNN OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.97042,-100.17458,,,gas,plugged,plug,,,,2008-04,2022-06,10500,0,RRC well layers + Statewide API data,0
+TX,42-101-30685,BRASELTON UNIT #1,BRASELTON UNIT,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.91595,-100.16106,,,unknown,plugged,plug,,,,,2008-03,8500,0,RRC well layers + Statewide API data,0
+TX,42-101-30686,MAJORS A UNIT #2,MAJORS A UNIT,2,WAGNER OIL COMPANY,101,Cottle,VCG (CONGL.),33.95532,-100.20248,,,gas,active,well,,,,2008-05,,13556,0,RRC well layers + Statewide API data,0
+TX,42-101-30687,KINNEY UNIT #1,KINNEY UNIT,1,"SHELBY PRODUCTION, INC.",101,Cottle,"TIPPEN, SW. (CONGL. 6900)",33.87942,-100.21788,,,gas,plugged,plug,,,,2008-12,2022-10,6600,0,RRC well layers + Statewide API data,0
+TX,42-101-30688,"BROTHERS ""A"" #14","BROTHERS ""A""",14,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96578,-100.18734,,,gas,active,well,,,,2008-07,,11650,0,RRC well layers + Statewide API data,0
+TX,42-101-30689,MAXWELL #1,MAXWELL,1,CITORI OIL COMPANY,101,Cottle,"TIPPEN, SW (CONG 6900)",33.86538,-100.25238,,,unknown,plugged,plug,,,,,2008-04,6375,0,RRC well layers + Statewide API data,0
+TX,42-101-30690,LHB #1,LHB,1,WAGNER OIL COMPANY,101,Cottle,VCG (CONGL.),33.96423,-100.21713,,,gas,active,well,,,,2008-08,,11950,0,RRC well layers + Statewide API data,0
+TX,42-101-30691,BROTHERS A #10,BROTHERS A,10,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96277,-100.19826,,,gas,active,well,,,,2013-09,,12865,0,RRC well layers + Statewide API data,0
+TX,42-101-30692,RICHARDS #1,RICHARDS,1,"CITORI OIL COMPANY, LLC",101,Cottle,WHALEN (SILVER BOW III),33.89286,-100.31966,,,unknown,plugged,plug,,,,,2010-09,6949,0,RRC well layers + Statewide API data,0
+TX,42-101-30693,RUSSELL #6,RUSSELL,6,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96027,-100.17445,,,gas,active,well,,,,2008-08,,9445,0,RRC well layers + Statewide API data,0
+TX,42-101-30694,HOWARD #1,HOWARD,1,GUNN OIL COMPANY,101,Cottle,,33.95332,-100.22016,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30695,BROTHERS #20,BROTHERS,20,GUNN OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96978,-100.18236,,,gas,plugged,plug,,,,2008-12,2022-07,10250,0,RRC well layers + Statewide API data,0
+TX,42-101-30696,MAJORS A #3,MAJORS A,3,WAGNER OIL COMPANY,101,Cottle,VCG (CONGL.),33.95577,-100.21036,,,oil_gas,active,well,,,,2009-03,,15096,0,RRC well layers + Statewide API data,0
+TX,42-101-30697,RUSSELL #9,RUSSELL,9,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.95372,-100.193,,,gas,active,well,,,,2009-02,,12292,0,RRC well layers + Statewide API data,0
+TX,42-101-30698,BURGESS 25 #1,BURGESS 25,1,"MULLOY OPERATING, INC.",101,Cottle,WILDCAT,33.86979,-100.05607,,,unknown,plugged,plug,,,,,2009-05,4850,0,RRC well layers + Statewide API data,0
+TX,42-101-30699,"JOHNSON, L. K. #301","JOHNSON, L. K.",301,NWG OPERATING LLC,101,Cottle,JOHNSON (GUNSIGHT),33.96591,-100.05244,,,oil_gas,active,well,,,,2010-05,,4375,0,RRC well layers + Statewide API data,0
+TX,42-101-30700,TRIANGLE MC #1,TRIANGLE MC,1,WAGNER OIL COMPANY,101,Cottle,MOON CAMP (CONGLOMERATE),33.9828,-100.18466,,,oil,active,well,,,,2010-03,,7254,0,RRC well layers + Statewide API data,0
+TX,42-101-30701,BURNETT #1,BURNETT,1,WILCOX PETROLEUM OPERATING LLC.,101,Cottle,WILDCAT,33.96543,-100.07685,,,unknown,plugged,plug,,,,,2010-05,5090,0,RRC well layers + Statewide API data,0
+TX,42-101-30702,TRIANGLE MC #2,TRIANGLE MC,2,WAGNER OIL COMPANY,101,Cottle,MOON CAMP (CONGLOMERATE),33.98675,-100.1781,,,oil,active,well,,,,2010-07,,7295,0,RRC well layers + Statewide API data,0
+TX,42-101-30703,CHARLES HAVINS #1,CHARLES HAVINS,1,MWL ENERGY LLC,101,Cottle,STESCOTT (CANYON),33.83825,-100.23697,,,oil,active,well,,,,2010-12,,4585,0,RRC well layers + Statewide API data,0
+TX,42-101-30704,"JAMES SWEENEY ""B"" #1","JAMES SWEENEY ""B""",1,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,WILDCAT,34.17896,-100.36887,,,unknown,plugged,plug,,,,,2010-11,5190,0,RRC well layers + Statewide API data,0
+TX,42-101-30705,BROTHERS #3,BROTHERS,3,"BURGUNDY OIL & GAS, INC.",101,Cottle,JACK GRIMM (CONGL.),33.97874,-100.21372,,,oil,active,well,,,,2011-04,,7200,0,RRC well layers + Statewide API data,0
+TX,42-101-30706,GIBSON #1,GIBSON,1,TEXAS ROYALTY CORP.,101,Cottle,SHAVOR,33.85374,-100.30413,,,oil,plugged,plug,,,,2011-03,2026-09,5200,0,RRC well layers + Statewide API data,0
+TX,42-101-30707,KOEGLER #1,KOEGLER,1,WAGNER OIL COMPANY,101,Cottle,VCG (CONGL.),33.92823,-100.22064,,,gas,active,well,,,,2011-07,,13380,0,RRC well layers + Statewide API data,0
+TX,42-101-30708,RATLIFF #1,RATLIFF,1,TEXAS ROYALTY CORP.,101,Cottle,SHAVOR,33.84957,-100.29589,,,oil,plugged,plug,,,,2013-10,2026-09,5230,0,RRC well layers + Statewide API data,0
+TX,42-101-30709,GIBSON UNIT #2,GIBSON UNIT,2,CORDA CORPORATION,101,Cottle,WILDCAT,33.84303,-100.0784,,,unknown,plugged,plug,,,,,2011-08,6095,0,RRC well layers + Statewide API data,0
+TX,42-101-30710,GIBSON #2,GIBSON,2,TEXAS ROYALTY CORP.,101,Cottle,SHAVOR,33.8555,-100.30742,,,oil,plugged,plug,,,,2012-03,2026-09,5197,0,RRC well layers + Statewide API data,0
+TX,42-101-30711,"CARROLL ""D"" #2","CARROLL ""D""",2,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,MA'S (CANYON REEF),34.16803,-100.38768,,,unknown,plugged,plug,,,,,2012-08,4803,0,RRC well layers + Statewide API data,0
+TX,42-101-30712,BROTHERS #4,BROTHERS,4,"CHOLLA PETROLEUM, INC.",101,Cottle,JACK GRIMM (CONGL.),33.9825,-100.20692,,,unknown,plugged,plug,,,,,2012-11,7204,0,RRC well layers + Statewide API data,0
+TX,42-101-30713,RATLIFF #2,RATLIFF,2,TEXAS ROYALTY CORP.,101,Cottle,WILDCAT,33.84742,-100.29586,,,unknown,plugged,plug,,,,,2012-07,5400,0,RRC well layers + Statewide API data,0
+TX,42-101-30714,GIBSON #3,GIBSON,3,TEXAS ROYALTY CORP.,101,Cottle,SHAVOR,33.85446,-100.30021,,,oil,plugged,plug,,,,2013-03,2026-08,5120,0,RRC well layers + Statewide API data,0
+TX,42-101-30715,JONES #1,JONES,1,"CHOLLA PETROLEUM, INC.",101,Cottle,CEE VEE (CANYON),34.1759,-100.44736,,,unknown,plugged,plug,,,,,2013-04,4708,0,RRC well layers + Statewide API data,0
+TX,42-101-30716,GIBSON #4,GIBSON,4,TEXAS ROYALTY CORP.,101,Cottle,SHAVOR,33.85983,-100.31224,,,oil,plugged,plug,,,,2013-10,2026-08,5894,0,RRC well layers + Statewide API data,0
+TX,42-101-30717,BROTHERS A #21,BROTHERS A,21,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.96303,-100.19346,,,gas,active,well,,,,2014-03,,12250,0,RRC well layers + Statewide API data,0
+TX,42-101-30718,RUSSELL #12,RUSSELL,12,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.95713,-100.19465,,,gas,active,well,,,,2014-05,,11430,0,RRC well layers + Statewide API data,0
+TX,42-101-30719,POPP #1,POPP,1,"PATTON, E. N. OIL COMPANY, INC.",101,Cottle,WILDCAT,34.17496,-100.51168,,,unknown,plugged,plug,,,,,2014-04,5050,0,RRC well layers + Statewide API data,0
+TX,42-101-30720,ROCHELLE #1,ROCHELLE,1,GUNN OIL COMPANY,101,Cottle,VCG (CONGL.),33.92804,-100.2273,,,unknown,plugged,plug,,,,,2014-06,13550,0,RRC well layers + Statewide API data,0
+TX,42-101-30721,MAJORS A UNIT #4,MAJORS A UNIT,4,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.9598,-100.20191,,,gas,active,well,,,,2014-10,,13475,0,RRC well layers + Statewide API data,0
+TX,42-101-30722,SADDLEHORN #1,SADDLEHORN,1,GUNN OIL COMPANY,101,Cottle,,33.92837,-100.21405,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30723,GIBSON #5,GIBSON,5,TEXAS ROYALTY CORP.,101,Cottle,SHAVOR,33.85719,-100.31136,,,oil,plugged,plug,,,,2014-09,2026-08,5462,0,RRC well layers + Statewide API data,0
+TX,42-101-30724,RUSSELL #13,RUSSELL,13,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.95739,-100.19872,,,gas,active,well,,,,2016-08,,13575,0,RRC well layers + Statewide API data,0
+TX,42-101-30725,RUSSELL #11,RUSSELL,11,WAGNER OIL COMPANY,101,Cottle,BROKEN BONE (CONGL.),33.95996,-100.19606,,,gas,active,well,,,,2014-12,,12550,0,RRC well layers + Statewide API data,0
+TX,42-101-30726,JISTA #1,JISTA,1,JISTA LLC,101,Cottle,,34.15964,-100.25579,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30727,BROTHERS A #19,BROTHERS A,19,GUNN OIL COMPANY,101,Cottle,,33.96591,-100.1913,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30728,JISTA #2,JISTA,2,JISTA LLC,101,Cottle,WILDCAT,34.16596,-100.25114,,,unknown,plugged,plug,,,,,2020-05,2000,0,RRC well layers + Statewide API data,0
+TX,42-101-30729,RUSSELL #10,RUSSELL,10,WAGNER OIL COMPANY,101,Cottle,VCG (CONGL.),33.95159,-100.18124,,,gas,active,well,,,,2016-09,,11225,0,RRC well layers + Statewide API data,0
+TX,42-101-30730,VIKING #1,VIKING,1,GUNN OIL COMPANY,101,Cottle,,33.9528,-100.155,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30731,WESTBROOK WP #1,WESTBROOK WP,1,GUNN OIL COMPANY,101,Cottle,PROTHRO (CANYON),33.99913,-100.42513,,,unknown,plugged,plug,,,,,2015-05,4800,0,RRC well layers + Statewide API data,0
+TX,42-101-30732,WESTBROOK N #1,WESTBROOK N,1,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,PROTHRO (CANYON),33.99131,-100.46014,,,oil,active,well,,,,2015-06,,3979,0,RRC well layers + Statewide API data,0
+TX,42-101-30733,BEARDEN ND #1,BEARDEN ND,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.92202,-100.41272,33.92194,-100.41232,unknown,plugged,plug,,,,,2015-06,4430,0,RRC well layers + Statewide API data,0
+TX,42-101-30734,WICHITA RIVER BC #1,WICHITA RIVER BC,1,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,STESCOTT (CANYON),33.8467,-100.33364,,,oil,active,well,,,,2016-01,,5820,0,RRC well layers + Statewide API data,0
+TX,42-101-30735,WESTBROOK N #2R,WESTBROOK N,2R,GUNN OIL COMPANY,101,Cottle,,33.99461,-100.46025,,,unknown,dry,plug,,,,,,4000,0,RRC well layers + Statewide API data,0
+TX,42-101-30736,WESTBROOK N #3,WESTBROOK N,3,GUNN OIL COMPANY,101,Cottle,,33.99452,-100.46421,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30737,WESTBROOK UNIT N #1,WESTBROOK UNIT N,1,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,PROTHRO (CANYON),33.98867,-100.45777,,,oil,active,well,,,,2016-05,,4030,0,RRC well layers + Statewide API data,0
+TX,42-101-30738,WESTBROOK N #5,WESTBROOK N,5,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,PROTHRO (CANYON),34.00929,-100.46225,,,unknown,plugged,plug,,,,2016-05,2022-10,4400,0,RRC well layers + Statewide API data,0
+TX,42-101-30739,RICHARDS #1,RICHARDS,1,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,STESCOTT (CANYON),33.8512,-100.33855,,,oil,active,well,,,,2016-09,,4690,0,RRC well layers + Statewide API data,0
+TX,42-101-30740,CHURCH #1,CHURCH,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.98605,-100.4554,,,unknown,plugged,plug,,,,,2016-06,4100,0,RRC well layers + Statewide API data,0
+TX,42-101-30741,CHURCH #2,CHURCH,2,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,PROTHRO (CANYON),33.98564,-100.45934,,,oil,active,well,,,,2016-07,,4000,0,RRC well layers + Statewide API data,0
+TX,42-101-30742,CHURCH #3,CHURCH,3,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.98237,-100.45922,,,unknown,plugged,plug,,,,,2016-08,4030,0,RRC well layers + Statewide API data,0
+TX,42-101-30743,CHURCH #4,CHURCH,4,GUNN OIL COMPANY,101,Cottle,,33.97905,-100.45911,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30744,LECROY #1,LECROY,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.86163,-100.3643,,,unknown,plugged,plug,,,,,2016-09,5270,0,RRC well layers + Statewide API data,0
+TX,42-101-30745,RICHARDS #2,RICHARDS,2,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,STESCOTT (CANYON),33.8531,-100.34176,,,oil,active,well,,,,2016-10,,4680,0,RRC well layers + Statewide API data,0
+TX,42-101-30746,T & P RICHARDS #3,T & P RICHARDS,3,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,STESCOTT (CANYON),33.85011,-100.34348,,,oil,active,well,,,,2021-04,,4686,0,RRC well layers + Statewide API data,0
+TX,42-101-30747,CHURCH #5,CHURCH,5,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.99133,-100.45565,,,unknown,plugged,plug,,,,,2016-12,4020,0,RRC well layers + Statewide API data,0
+TX,42-101-30748,RICHARDS UNIT #4,RICHARDS UNIT,4,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,STESCOTT (CANYON),33.84952,-100.33551,,,oil,active,well,,,,2017-01,,4700,0,RRC well layers + Statewide API data,0
+TX,42-101-30749,THOMPSON #1,THOMPSON,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.85136,-100.35288,,,unknown,plugged,plug,,,,,2016-12,4700,0,RRC well layers + Statewide API data,0
+TX,42-101-30750,HOLMAN #1,HOLMAN,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.8747,-100.33544,,,unknown,plugged,plug,,,,,2017-05,5500,0,RRC well layers + Statewide API data,0
+TX,42-101-30751,GIBSON #1,GIBSON,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.85987,-100.28339,,,unknown,plugged,plug,,,,,2017-05,5310,0,RRC well layers + Statewide API data,0
+TX,42-101-30752,FIELDS #1,FIELDS,1,TEXAS ROYALTY CORP.,101,Cottle,WILDCAT,33.84901,-100.26456,,,unknown,plugged,plug,,,,,2018-04,6400,0,RRC well layers + Statewide API data,0
+TX,42-101-30753,NORTH DELWIN #1,NORTH DELWIN,1,BOONDOCKS SOLUTIONS LLC,101,Cottle,WILDCAT,33.86436,-100.42783,,,unknown,plugged,plug,,,,,2019-05,4700,0,RRC well layers + Statewide API data,0
+TX,42-101-30754,JJ DOME #4101,JJ DOME,4101,"OASIS OPERATING, INC.",101,Cottle,"JUNIPER, N. (BEND CONGL.)",33.8398,-100.11042,,,unknown,plugged,plug,,,,,2018-12,6300,0,RRC well layers + Statewide API data,0
+TX,42-101-30755,"JOHNSON, L. K. #5N","JOHNSON, L. K.",5N,NWG OPERATING LLC,101,Cottle,JOHNSON (GUNSIGHT),33.97022,-100.05035,,,oil,active,well,,,,2019-12,,3688,0,RRC well layers + Statewide API data,0
+TX,42-101-30756,WICHITA RIVER 2 UNIT #2,WICHITA RIVER 2 UNIT,2,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,STESCOTT (CANYON),33.84194,-100.33369,,,unknown,permit,well,,,,2021-11,,4700,0,RRC well layers + Statewide API data,0
+TX,42-101-30757,CARLEEN UNIT #1,CARLEEN UNIT,1,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,PROTHRO (CANYON),33.98833,-100.46132,33.98835,-100.46132,unknown,permit,well,,,,2022-06,,4020,0,RRC well layers + Statewide API data,0
+TX,42-101-30758,METHODIST UNIT #1,METHODIST UNIT,1,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,PROTHRO (CANYON),33.98711,-100.45015,33.98714,-100.45015,unknown,permit,well,,,,2021-10,,4100,0,RRC well layers + Statewide API data,0
+TX,42-101-30759,SHONDA #1,SHONDA,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.84191,-100.0927,,,unknown,plugged,plug,,,,,2021-11,4675,0,RRC well layers + Statewide API data,0
+TX,42-101-30760,CHURCH UNIT #6,CHURCH UNIT,6,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.99482,-100.45599,,,unknown,plugged,plug,,,,,2021-10,4020,0,RRC well layers + Statewide API data,0
+TX,42-101-30761,BURKES #1,BURKES,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.89999,-100.35399,,,unknown,plugged,plug,,,,,2021-12,6120,0,RRC well layers + Statewide API data,0
+TX,42-101-30762,SUSANNA UNIT #1,SUSANNA UNIT,1,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,PROTHRO (CANYON),33.98393,-100.45123,33.98396,-100.45123,unknown,permit,well,,,,2022-01,,4130,0,RRC well layers + Statewide API data,0
+TX,42-101-30763,SUSANNA #2,SUSANNA,2,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,PROTHRO (CANYON),33.98165,-100.45456,,,oil,active,well,,,,2022-06,,4070,0,RRC well layers + Statewide API data,0
+TX,42-101-30764,WESLEY UNIT #1,WESLEY UNIT,1,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,PROTHRO (CANYON),33.98967,-100.45114,33.98969,-100.45114,unknown,permit,well,,,,2022-07,,4050,0,RRC well layers + Statewide API data,0
+TX,42-101-30765,WQ #1,WQ,1,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,STESCOTT (CANYON),33.84293,-100.34346,33.84295,-100.34346,unknown,permit,well,,,,2022-07,,4705,0,RRC well layers + Statewide API data,0
+TX,42-101-30766,DENNIS #1,DENNIS,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.83722,-100.35309,,,unknown,plugged,plug,,,,,2022-07,4776,0,RRC well layers + Statewide API data,0
+TX,42-101-30767,PRESTA #1,PRESTA,1,GUNN OIL COMPANY,101,Cottle,WILDCATE,33.87043,-100.10235,,,unknown,plugged,plug,,,,,2022-08,4550,0,RRC well layers + Statewide API data,0
+TX,42-101-30768,CBA #1,CBA,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.84404,-100.36865,,,unknown,plugged,plug,,,,,2022-07,4800,0,RRC well layers + Statewide API data,0
+TX,42-101-30769,CBA #2,CBA,2,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,STESCOTT (CANYON),33.84295,-100.34808,33.84298,-100.34808,unknown,permit,well,,,,2022-12,,4710,0,RRC well layers + Statewide API data,0
+TX,42-101-30770,WQ #2,WQ,2,"HIGHMARK ENERGY OPERATING, LLC",101,Cottle,STESCOTT (CANYON),33.84482,-100.33692,,,oil,active,well,,,,2023-05,,4700,0,RRC well layers + Statewide API data,0
+TX,42-101-30771,WESTBROOK UNIT #6,WESTBROOK UNIT,6,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.99319,-100.45762,,,unknown,plugged,plug,,,,,2022-11,4010,0,RRC well layers + Statewide API data,0
+TX,42-101-30772,HARRIS #1,HARRIS,1,GUNN OIL COMPANY,101,Cottle,,33.86402,-100.10033,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30773,NAIDA UNIT #1,NAIDA UNIT,1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.85274,-100.11055,,,unknown,plugged,plug,,,,,2023-06,5900,0,RRC well layers + Statewide API data,0
+TX,42-101-30774,CBA #3,CBA,3,GUNN OIL COMPANY,101,Cottle,STESCOTT(CANYON),33.83958,-100.3476,,,unknown,plugged,plug,,,,,2024-01,4700,0,RRC well layers + Statewide API data,0
+TX,42-101-30775,FARM LAND RESERVE #1,FARM LAND RESERVE,1,GUNN OIL CO.,101,Cottle,WILDCAT,33.96914,-100.08244,,,unknown,plugged,plug,,,,,2024-03,4340,0,RRC well layers + Statewide API data,0
+TX,42-101-30776,'THOMPSON' #1,'THOMPSON',1,WEST TEXAS CRUDE ENERGY LLC,101,Cottle,,33.84655,-100.35328,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30777,"SMITH, HOWARD #1","SMITH, HOWARD",1,GUNN OIL COMPANY,101,Cottle,WILDCAT,33.9708,-100.39922,,,unknown,plugged,plug,,,,,2024-10,4727,0,RRC well layers + Statewide API data,0
+TX,42-101-30778,'THOMPSON' #2,'THOMPSON',2,WEST TEXAS CRUDE ENERGY LLC,101,Cottle,,33.85169,-100.35327,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30779,DELWIN-JETT #2,DELWIN-JETT,2,WEST TEXAS CRUDE ENERGY LLC,101,Cottle,,33.90759,-100.33936,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30780,EUNICE #1,EUNICE,1,GUNN OIL COMPANY,101,Cottle,,33.87202,-100.40279,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-30797,,,3,,101,Cottle,,33.83641,-100.23352,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-80009,,,1,AMOCO PRODUCTION COMPANY,101,Cottle,TRIANGLE RANCH (STRAWN),34.06097,-100.10819,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-101-80016,"RICHARDS, M. B. #1","RICHARDS, M. B.",1,"EDWARDS, -GUS-",101,Cottle,,33.87635,-100.32089,,,unknown,plugged,plug,,,,,1978-01,,0,RRC well layers + Statewide API data,0
+TX,42-101-80018,"JONES, PAT #2","JONES, PAT",2,"POLK & PATTON, INC.",101,Cottle,,33.91728,-100.2928,,,unknown,plugged,plug,,,,,1979-02,,0,RRC well layers + Statewide API data,0
+TX,42-101-80019,JOHNSTON ESTATE #1,JOHNSTON ESTATE,1,"FISHER-WEBB, INC.",101,Cottle,,34.26477,-100.43372,,,unknown,plugged,plug,,,,,1979-12,,0,RRC well layers + Statewide API data,0
+TX,42-101-80020,"HARRISON, BILLY #1","HARRISON, BILLY",1,"GRIMM, JACK F.",101,Cottle,,33.89045,-100.34239,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0

@@ -1,0 +1,24 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-243-00004,VELMA C. ROUNSAVILLE #1,VELMA C. ROUNSAVILLE,1,"FRANKLIN MOUNTAIN KC OP TX, LLC",243,Jeff Davis,"FORD, WEST (2500)",30.95087,-103.99214,,,oil,shut_in,well,,,,2017-10,,8630,0,RRC well layers + Statewide API data,0
+TX,42-243-00006,RAWHIDE #1H,RAWHIDE,1H,CABOT OIL & GAS CORPORATION,243,Jeff Davis,GOLDEN CORRAL (BARNETT SHALE),30.93118,-103.93851,30.93885,-103.93047,unknown,plugged,plug,,,,2007-12,2019-10,8722,1,RRC well layers + Statewide API data,0
+TX,42-243-10001,LETHCO #1,LETHCO,1,QUICKSILVER RESOURCES INC.,243,Jeff Davis,WILDCAT,31.02997,-104.02941,,,unknown,plugged,plug,,,,2008-11,2014-06,10250,0,RRC well layers + Statewide API data,0
+TX,42-243-30096,WEINACHT ESTATE #1,WEINACHT ESTATE,1,"TEXAS PACIFIC OIL COMPANY, INC.",243,Jeff Davis,,30.87627,-103.76299,,,unknown,plugged,plug,,,,,1979-04,,0,RRC well layers + Statewide API data,0
+TX,42-243-30097,LETHCO #1,LETHCO,1,MERCURY EXPLORATION COMPANY,243,Jeff Davis,WILDCAT,31.03001,-104.02971,,,unknown,plugged,plug,,,,,1985-12,400,0,RRC well layers + Statewide API data,0
+TX,42-243-30098,LEONCITTA LAND CO. #1B,LEONCITTA LAND CO.,1B,"PECOS RIVER OIL & GAS, INC.",243,Jeff Davis,WILDCAT,30.70546,-103.50505,,,unknown,plugged,plug,,,,,1994-04,4375,0,RRC well layers + Statewide API data,0
+TX,42-243-30099,DYER #801,DYER,801,"ASA OIL & GAS, INC.",243,Jeff Davis,,30.53977,-104.32237,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-243-30100,MCKNIGHT 11 #781,MCKNIGHT 11,781,COG OPERATING LLC,243,Jeff Davis,WILDCAT,30.76536,-103.61095,,,unknown,plugged,plug,,,,2008-04,2014-05,11725,0,RRC well layers + Statewide API data,0
+TX,42-243-30101,LEONCITA STATE 11-10 #1,LEONCITA STATE 11-10,1,COG OPERATING LLC,243,Jeff Davis,WILDCAT,30.71573,-103.54442,,,unknown,plugged,plug,,,,2008-07,2014-07,11520,0,RRC well layers + Statewide API data,0
+TX,42-243-30102,WORLD'S FAIR #2,WORLD'S FAIR,2,PINNACLE MINING CORPORATION,243,Jeff Davis,WILDCAT,30.68675,-103.70057,,,unknown,plugged,plug,,,,2011-01,2025-08,3750,0,RRC well layers + Statewide API data,0
+TX,42-243-30103,WORLD'S FAIR #3,WORLD'S FAIR,3,PINNACLE MINING CORPORATION,243,Jeff Davis,,30.67597,-103.7029,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-243-30105,WORLDS FAIR #6,WORLDS FAIR,6,PINNACLE MINING CORPORATION,243,Jeff Davis,WILDCAT,30.63495,-103.71098,,,unknown,plugged,plug,,,,,2025-07,7520,0,RRC well layers + Statewide API data,0
+TX,42-243-30106,LEONCITA STATE B 9 #1,LEONCITA STATE B 9,1,THRONE PETROLEUM RESOURCES LLC,243,Jeff Davis,,30.71185,-103.5297,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-243-30107,HAMILTON 11-109 #1,HAMILTON 11-109,1,"DEVON ENERGY PRODUCTION CO, L.P.",243,Jeff Davis,WILDCAT,30.77625,-103.6847,,,gas,plugged,plug,,,,2017-05,2019-07,9360,0,RRC well layers + Statewide API data,0
+TX,42-243-30108,TAFT #101,TAFT,101,CODY ENERGY LLC,243,Jeff Davis,WILDCAT,30.9098,-103.87224,30.89698,-103.87177,unknown,plugged,plug,,,,2017-11,2019-10,8128,1,RRC well layers + Statewide API data,0
+TX,42-243-30109,TEXAN #101,TEXAN,101,CODY ENERGY LLC,243,Jeff Davis,,30.78267,-103.71655,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-243-30110,STATE TEXAN #101,STATE TEXAN,101,CODY ENERGY LLC,243,Jeff Davis,WILDCAT,30.78779,-103.73277,30.79717,-103.7332,unknown,plugged,plug,,,,2017-09,2019-11,9526,1,RRC well layers + Statewide API data,0
+TX,42-243-30111,ROCKET #101,ROCKET,101,CABOT OIL & GAS CORPORATION,243,Jeff Davis,WILDCAT,30.75641,-103.64713,30.74347,-103.64723,unknown,plugged,plug,,,,2018-02,2019-11,10239,1,RRC well layers + Statewide API data,0
+TX,42-243-30112,VAN BUREN #101,VAN BUREN,101,CODY ENERGY LLC,243,Jeff Davis,WILDCAT,30.91934,-103.97472,,,unknown,plugged,plug,,,,,2017-11,2180,0,RRC well layers + Statewide API data,0
+TX,42-243-30113,FRANKLEN 320-31 #1,FRANKLEN 320-31,1,"DEVON ENERGY PRODUCTION CO, L.P.",243,Jeff Davis,WILDCAT,30.68944,-103.59996,,,unknown,plugged,plug,,,,,2017-10,2266,0,RRC well layers + Statewide API data,0
+TX,42-243-30114,FRANKLIN 320-31 #2,FRANKLIN 320-31,2,"DEVON ENERGY PRODUCTION CO, L.P.",243,Jeff Davis,,30.68946,-103.60002,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-243-30115,VAN BUREN #102,VAN BUREN,102,CODY ENERGY LLC,243,Jeff Davis,,30.91918,-103.97453,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-243-30116,ROCKET #201,ROCKET,201,CABOT OIL & GAS CORPORATION,243,Jeff Davis,WILDCAT,30.75686,-103.64668,30.74347,-103.64713,unknown,plugged,plug,,,,2018-03,2019-11,7486,1,RRC well layers + Statewide API data,0

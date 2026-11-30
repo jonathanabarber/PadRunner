@@ -1,0 +1,32 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-265-00003,RAMSEY #4,RAMSEY,4,"CASHFLOW EXPLORATION, INC.",265,Kerr,WILDCAT,29.93087,-99.68143,,,unknown,plugged,plug,,,,1991-03,2016-12,1636,0,RRC well layers + Statewide API data,0
+TX,42-265-00004,RAMSEY #2,RAMSEY,2,"CASHFLOW EXPLORATION, INC.",265,Kerr,WILDCAT,29.95249,-99.67718,,,gas,shut_in,well,,,,1991-02,,1518,0,RRC well layers + Statewide API data,0
+TX,42-265-00010,RAMSEY #3,RAMSEY,3,"CASHFLOW EXPLORATION, INC.",265,Kerr,WILDCAT,29.94887,-99.68282,,,oil,shut_in,well,,,,1991-06,,1438,0,RRC well layers + Statewide API data,0
+TX,42-265-20002,"SCHREINER, JOSEPHINE CARR ET AL #1","SCHREINER, JOSEPHINE CARR ET AL",1,EVEREST MINERALS CORPORATION,265,Kerr,WILDCAT,30.15051,-99.53873,,,unknown,plugged,plug,,,,,1983-05,3860,0,RRC well layers + Statewide API data,0
+TX,42-265-20004,SCHREINER #1,SCHREINER,1,"GEO-GRAPHIC PRODUCTION, INC.",265,Kerr,,30.17211,-99.6205,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-265-20010,,,2,,265,Kerr,,30.09355,-99.65628,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-265-20012,,,1,,265,Kerr,,30.08755,-99.66346,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-265-30015,,,1,,265,Kerr,,30.08782,-99.66346,,,unknown,plugged,plug,,,,,1977-07,4636,0,RRC well layers + Statewide API data,0
+TX,42-265-30017,SMART #2,SMART,2,"GOSE, STEVE",265,Kerr,WILDCAT,30.06115,-99.64127,,,unknown,plugged,plug,,,,,1977-07,4427,0,RRC well layers + Statewide API data,0
+TX,42-265-30096,SCHREINER #1,SCHREINER,1,"GOSE, STEVE",265,Kerr,,30.16851,-99.66522,,,unknown,plugged,plug,,,,,1977-08,,0,RRC well layers + Statewide API data,0
+TX,42-265-30097,"HALL, THOMAS D #1","HALL, THOMAS D",1,"ARK ENERGY, INC.",265,Kerr,,30.13427,-99.61136,,,unknown,plugged,plug,,,,,1981-08,,0,RRC well layers + Statewide API data,0
+TX,42-265-30098,HURT #1,HURT,1,BROKEN H OIL,265,Kerr,,30.15208,-99.53286,,,oil,plugged,plug,,,,,,3886,0,RRC well layers + Statewide API data,0
+TX,42-265-30099,"SCHULZ, MANFRED #1","SCHULZ, MANFRED",1,KAISER OIL (U.S.) LTD.,265,Kerr,MOUNTAIN HOME (ELLENBERGER 3730),30.15557,-99.53289,,,unknown,plugged,plug,,,,,1982-11,3875,0,RRC well layers + Statewide API data,0
+TX,42-265-30100,BROWN-SMITH #1,BROWN-SMITH,1,"PITCOCK, INC.",265,Kerr,WILDCAT,30.27128,-99.73628,,,unknown,plugged,plug,,,,,1982-06,4600,0,RRC well layers + Statewide API data,0
+TX,42-265-30101,"HURT, ROBBY #2","HURT, ROBBY",2,EVEREST MINERALS CORP.,265,Kerr,,30.15109,-99.52611,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
+TX,42-265-30102,"WENZEL, CAROLYN #1","WENZEL, CAROLYN",1,EVEREST MINERALS CORP.,265,Kerr,WILDCAT,30.15012,-99.50596,,,unknown,plugged,plug,,,,,1983-06,3900,0,RRC well layers + Statewide API data,0
+TX,42-265-30103,"WALLACE, J. F. #1","WALLACE, J. F.",1,FT. BEND OIL CO.,265,Kerr,WILDCAT,30.20814,-99.33201,,,unknown,plugged,plug,,,,,1984-10,5060,0,RRC well layers + Statewide API data,0
+TX,42-265-30104,"JUNG, CONN NO. 1 #1","JUNG, CONN NO. 1",1,"CONN, DAVID",265,Kerr,WILDCAT,29.95292,-99.00824,,,unknown,plugged,plug,,,,,1984-08,1500,0,RRC well layers + Statewide API data,0
+TX,42-265-30105,"HURT, BOBBY ET AL #3","HURT, BOBBY ET AL",3,EVEREST MINERALS CORPORATION,265,Kerr,MOUNTAIN HOME (ELLENBURGER 3730),30.14827,-99.53248,,,unknown,plugged,plug,,,,,1984-09,3750,0,RRC well layers + Statewide API data,0
+TX,42-265-30106,LOOMILLER #2,LOOMILLER,2,PETROPLAN EXPLORATION CORP.,265,Kerr,,29.95025,-98.99127,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-265-30107,LOOMILLER #1,LOOMILLER,1,PETROPLAN EXPLORATION CORP.,265,Kerr,,29.94502,-98.99131,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-265-30108,O'QUINN #1,O'QUINN,1,"CAMERON, PAUL E., JR., INC.",265,Kerr,WILDCAT,29.98915,-98.92672,,,unknown,plugged,plug,,,,,1985-09,400,0,RRC well layers + Statewide API data,0
+TX,42-265-30109,"SCHULZ, MANFRED #1","SCHULZ, MANFRED",1,"MILLER, W. C. OPERATING COMPANY",265,Kerr,MOUNTAIN HOME (ELLENBURGER 3730),30.15698,-99.52251,,,unknown,plugged,plug,,,,,1988-12,1268,0,RRC well layers + Statewide API data,0
+TX,42-265-30110,"SCHULZ, MANFRED #1R","SCHULZ, MANFRED",1R,"MILLER, W.C. OPERATING COMPANY",265,Kerr,MOUNTAIN HOME (ELLENBURGER 3730),30.15764,-99.52245,,,unknown,plugged,plug,,,,,1988-12,4200,0,RRC well layers + Statewide API data,0
+TX,42-265-30111,RAMSEY #1,RAMSEY,1,"CASHFLOW EXPLORATION, INC.",265,Kerr,WILDCAT,29.93178,-99.68135,,,unknown,plugged,plug,,,,,2016-12,3265,0,RRC well layers + Statewide API data,0
+TX,42-265-30112,CRENWELGE-METTING UNIT #1,CRENWELGE-METTING UNIT,1,MUELLER ENGINEERING CORP.,265,Kerr,WILDCAT,30.25125,-99.31528,,,unknown,plugged,plug,,,,,1990-07,1430,0,RRC well layers + Statewide API data,0
+TX,42-265-30114,HALL/HEY #1,HALL/HEY,1,"PHOENIX FUND, INC.",265,Kerr,WILDCAT,30.12708,-99.58885,,,unknown,plugged,plug,,,,1995-05,2000-04,4184,0,RRC well layers + Statewide API data,0
+TX,42-265-30115,LANGFORD #1,LANGFORD,1,"RIO-TEX, INC.",265,Kerr,WILDCAT,29.94725,-99.6656,,,unknown,plugged,plug,,,,,2004-02,4032,0,RRC well layers + Statewide API data,0
+TX,42-265-30116,KLEIN #1,KLEIN,1,"RIO-TEX, INC.",265,Kerr,WILDCAT,30.13099,-99.62762,,,unknown,plugged,plug,,,,,2004-01,4107,0,RRC well layers + Statewide API data,0
+TX,42-265-30117,CALLCOTT #1,CALLCOTT,1,"DOMINION OKLAHOMA TEXAS E&P, INC",265,Kerr,WILDCAT,29.96734,-99.68583,,,gas,plugged,plug,,,,2005-05,2006-09,5915,0,RRC well layers + Statewide API data,0
+TX,42-265-80002,"WATKINS, T.C. #1","WATKINS, T.C.",1,EVEREST MINERALS CORP.,265,Kerr,,30.16873,-99.47506,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0

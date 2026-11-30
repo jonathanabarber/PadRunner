@@ -1,0 +1,30 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-129-00022,MCMURTRY #1,MCMURTRY,1,QUESTA ENERGY CORPORATION,129,Donley,,35.18084,-100.66488,,,gas,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-00025,BROWN #1,BROWN,1,BCE-MACH III LLC,129,Donley,"PANHANDLE, EAST",35.18207,-100.58805,,,gas,active,well,,,,1958-09,,2746,0,RRC well layers + Statewide API data,0
+TX,42-129-00027,LEWIS #6,LEWIS,6,BCE-MACH III LLC,129,Donley,"PANHANDLE, EAST",35.18157,-100.66158,,,gas,active,well,,,,1957-01,,2645,0,RRC well layers + Statewide API data,0
+TX,42-129-30096,CRAFT #1,CRAFT,1,MERIDIAN OIL CORPORATION,129,Donley,,34.80978,-100.75089,,,unknown,plugged,plug,,,,,1978-07,,0,RRC well layers + Statewide API data,0
+TX,42-129-30097,HERMESMYER #7-34,HERMESMYER,7-34,SUOCO OIL CORP.,129,Donley,,35.12549,-100.88328,,,unknown,plugged,plug,,,,,1980-04,,0,RRC well layers + Statewide API data,0
+TX,42-129-30098,HERMESMYER #5-28,HERMESMYER,5-28,SUOCO OIL CORP.,129,Donley,,35.14124,-100.88708,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30099,HERMESMYER #2-1,HERMESMYER,2-1,SUOCO OIL CORP.,129,Donley,,35.13775,-100.87806,,,unknown,plugged,plug,,,,,1980-04,,0,RRC well layers + Statewide API data,0
+TX,42-129-30100,HERMESMYER #3-35,HERMESMYER,3-35,SUOCO OIL CORP.,129,Donley,,35.12965,-100.86567,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30101,HERMESMYER #1-1,HERMESMYER,1-1,SUOCO OIL CORP.,129,Donley,,35.14681,-100.8794,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30102,JOHNSON #9-37,JOHNSON,9-37,SUOCO OIL CORP.,129,Donley,,35.11959,-100.86457,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30103,JOHNSON #8-27,JOHNSON,8-27,SUOCO OIL CORP.,129,Donley,,35.11871,-100.88096,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30104,FREDERIKSEN #6-28,FREDERIKSEN,6-28,SUOCO OIL CORP.,129,Donley,,35.11967,-100.88654,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30105,"BROWN, E. D. #1","BROWN, E. D.",1,"UNITED PETROSEARCH, INC.",129,Donley,,35.182,-100.55181,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30106,"SAWYER, FORREST E. #1","SAWYER, FORREST E.",1,STONE & WEBSTER ENGINEERING CORP,129,Donley,WILDCAT,35.00851,-100.88671,,,unknown,plugged,plug,,,,,1982-10,4805,0,RRC well layers + Statewide API data,0
+TX,42-129-30108,"BROWDER, VIRGINIA #1","BROWDER, VIRGINIA",1,WINN EXPLORATION/DULCE COMPANY,129,Donley,WILDCAT,34.80955,-100.63201,,,unknown,plugged,plug,,,,,1984-01,6700,0,RRC well layers + Statewide API data,0
+TX,42-129-30109,MC CORMICK & VICARS #1,MC CORMICK & VICARS,1,"KASLE ENERGY, INC.",129,Donley,WILDCAT,35.02562,-100.67235,,,unknown,plugged,plug,,,,,1993-03,4825,0,RRC well layers + Statewide API data,0
+TX,42-129-30110,CATHODIC PROTECTION #71,CATHODIC PROTECTION,71,PRIDE PIPELINE COMPANY,129,Donley,,35.17821,-100.81636,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30111,CATHODIC PROTECTION #103,CATHODIC PROTECTION,103,PRIDE PIPELINE COMPANY,129,Donley,,34.82325,-100.55967,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30112,MARTINEZ #1,MARTINEZ,1,BCE-MACH III LLC,129,Donley,"PANHANDLE, EAST",35.17656,-100.61209,,,gas,shut_in,well,,,,1997-11,,2650,0,RRC well layers + Statewide API data,0
+TX,42-129-30113,LEWIS #7,LEWIS,7,BCE-MACH III LLC,129,Donley,"PANHANDLE, EAST",35.17736,-100.64635,,,gas,active,well,,,,1997-11,,2710,0,RRC well layers + Statewide API data,0
+TX,42-129-30114,MARTINEZ #4,MARTINEZ,4,GRUY PETROLEUM MANAGEMENT CO.,129,Donley,,35.16986,-100.6438,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30115,MARTINEZ #2,MARTINEZ,2,BCE-MACH III LLC,129,Donley,"PANHANDLE, EAST",35.18122,-100.62867,,,gas,active,well,,,,1997-11,,2506,0,RRC well layers + Statewide API data,0
+TX,42-129-30116,BROWN -A- #2,BROWN -A-,2,BCE-MACH III LLC,129,Donley,"PANHANDLE, EAST",35.17927,-100.54322,,,gas,shut_in,well,,,,1998-01,,2910,0,RRC well layers + Statewide API data,0
+TX,42-129-30117,BAPTIST #1,BAPTIST,1,GRUY PETROLEUM MANAGEMENT CO.,129,Donley,,35.17768,-100.55877,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30118,BROWN #2,BROWN,2,GRUY PETROLEUM MANAGEMENT CO.,129,Donley,,35.17832,-100.57876,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-129-30119,SIMMONS #2,SIMMONS,2,BCE-MACH III LLC,129,Donley,"PANHANDLE, EAST",35.18059,-100.68385,,,gas,shut_in,well,,,,1998-06,,3450,0,RRC well layers + Statewide API data,0
+TX,42-129-30120,HOMMEL #2,HOMMEL,2,BCE-MACH III LLC,129,Donley,"PANHANDLE, EAST",35.18286,-100.70182,,,gas,shut_in,well,,,,1998-06,,3410,0,RRC well layers + Statewide API data,0
+TX,42-129-30121,SALT FORK #103,SALT FORK,103,"FIRST EXPLORATION, LTD.",129,Donley,WILDCAT,35.09494,-101.05561,,,oil,shut_in,well,,,,2012-10,,5757,0,RRC well layers + Statewide API data,0
+TX,42-129-80001,SAUNDERS #1,SAUNDERS,1,BCE-MACH III LLC,129,Donley,"PANHANDLE, EAST",35.18182,-100.59429,,,gas,plugged,plug,,,,1957-07,,2608,0,RRC well layers + Statewide API data,0

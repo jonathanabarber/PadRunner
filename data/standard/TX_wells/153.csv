@@ -1,0 +1,70 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-153-00003,"CARMICKLE, E. M. ""A"" #1","CARMICKLE, E. M. ""A""",1,SOUTHWEST PETROLEUM,153,Floyd,ARICK,33.89067,-101.55502,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-00007,"CARMICKLE, E. M. ""B"" #2","CARMICKLE, E. M. ""B""",2,SOUTHWEST PETROLEUM,153,Floyd,ARICK (WOLFCAMP),33.88993,-101.56325,,,oil,plugged,plug,,,,1988-09,1991-01,5910,0,RRC well layers + Statewide API data,0
+TX,42-153-00013,,,1,,153,Floyd,,34.12711,-101.20242,,,unknown,plugged,plug,,,,,1947-08,7745,0,RRC well layers + Statewide API data,0
+TX,42-153-00028,"OVERSTREET, FRANCIS #1","OVERSTREET, FRANCIS",1,CEDAR OIL COMPANY,153,Floyd,WILDCAT,33.89317,-101.54652,,,unknown,plugged,plug,,,,1961-08,2013-03,6010,0,RRC well layers + Statewide API data,0
+TX,42-153-10004,,,1,,153,Floyd,,34.18424,-101.24275,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30004,,,1,,153,Floyd,,34.18492,-101.24765,,,unknown,plugged,plug,,,,,1970-01,9963,0,RRC well layers + Statewide API data,0
+TX,42-153-30006,,,1,,153,Floyd,,33.99079,-101.36181,,,unknown,plugged,plug,,,,,1970-02,9642,0,RRC well layers + Statewide API data,0
+TX,42-153-30045,,,1,,153,Floyd,,33.85435,-101.49765,,,unknown,plugged,plug,,,,,1977-03,9788,0,RRC well layers + Statewide API data,0
+TX,42-153-30046,"STEPHENS, LUCIE D. #1","STEPHENS, LUCIE D.",1,NRM PETROLEUM CORP.,153,Floyd,NRM (MISS.),33.87087,-101.14653,,,oil,plugged,plug,,,,1977-03,,10621,0,RRC well layers + Statewide API data,0
+TX,42-153-30047,"NEFF, ONA RUTH #1 A","NEFF, ONA RUTH",1 A,MERIDIAN OIL CORPORATION,153,Floyd,FLOYDADA (PENNSYLVANIAN),33.88233,-101.25778,,,oil,plugged,plug,,,,1977-08,,8755,0,RRC well layers + Statewide API data,0
+TX,42-153-30192,FILLINGIM #1,FILLINGIM,1,"HILLIARD OIL & GAS, INC. & NRM",153,Floyd,,33.88219,-101.08897,,,unknown,plugged,plug,,,,,1977-12,,0,RRC well layers + Statewide API data,0
+TX,42-153-30193,"STANSELL, EMOGENE #1","STANSELL, EMOGENE",1,"WERNER, ANDREW P-POLK&PATTON INC",153,Floyd,,34.15809,-101.23055,,,unknown,plugged,plug,,,,,1977-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30194,"REEVES, SALLY #1","REEVES, SALLY",1,AMOCO PRODUCTION COMPANY,153,Floyd,,34.3089,-101.31838,,,unknown,plugged,plug,,,,,1978-12,,0,RRC well layers + Statewide API data,0
+TX,42-153-30195,"KENDRICK, B. H. #1","KENDRICK, B. H.",1,"RESERVE OIL, INC.",153,Floyd,NRM (MISS.),33.86244,-101.17413,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30196,"PYLE, L. #1","PYLE, L.",1,GUNN OIL COMPANY,153,Floyd,,33.91721,-101.32171,,,unknown,plugged,plug,,,,,1978-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30197,"CAMPBELL, BUNDY HAL #1","CAMPBELL, BUNDY HAL",1,EXXON CORP.,153,Floyd,,33.95444,-101.0688,,,unknown,plugged,plug,,,,,1979-03,,0,RRC well layers + Statewide API data,0
+TX,42-153-30198,PIGG #1,PIGG,1,"HARKEN OIL & GAS, INC",153,Floyd,,34.29294,-101.11644,,,unknown,plugged,plug,,,,,1980-01,,0,RRC well layers + Statewide API data,0
+TX,42-153-30199,PAYNE #P1,PAYNE,P1,SABINE PRODUCTION COMPANY,153,Floyd,,34.04659,-101.2428,,,other,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30200,GUFFEE #G2,GUFFEE,G2,SABINE PRODUCTION COMPANY,153,Floyd,,34.01501,-101.22485,,,other,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30201,GUFFEE #G3,GUFFEE,G3,SABINE PRODUCTION COMPANY,153,Floyd,,34.02156,-101.2286,,,other,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30202,GUFFEE #G1,GUFFEE,G1,SABINE PRODUCTION COMPANY,153,Floyd,,34.00807,-101.22093,,,other,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30203,DUNLAP #D1,DUNLAP,D1,SABINE PRODUCTION COMPANY,153,Floyd,,33.994,-101.23725,,,other,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30204,DUNLAP #D2,DUNLAP,D2,SABINE PRODUCTION COMPANY,153,Floyd,,34.00086,-101.23734,,,other,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30205,DUBOIS #E1,DUBOIS,E1,SABINE PRODUCTION COMPANY,153,Floyd,,34.04053,-101.23775,,,other,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30206,DUBOIS #E2,DUBOIS,E2,SABINE PRODUCTION COMPANY,153,Floyd,,34.03715,-101.2255,,,other,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30207,COLLINS #1,COLLINS,1,ARGONAUT ENERGY CORPORATION,153,Floyd,,33.88522,-101.30925,,,unknown,plugged,plug,,,,,1981-04,,0,RRC well layers + Statewide API data,0
+TX,42-153-30208,REEVES #1,REEVES,1,"POLK & PATTON, INC.",153,Floyd,,34.29914,-101.29575,,,unknown,plugged,plug,,,,,1982-02,,0,RRC well layers + Statewide API data,0
+TX,42-153-30209,"HALE, J. S. JR. #1","HALE, J. S. JR.",1,GULF OIL CORP.,153,Floyd,,33.87195,-101.33546,,,unknown,plugged,plug,,,,,1982-10,,0,RRC well layers + Statewide API data,0
+TX,42-153-30210,"STEPHENS, LUCIE D. #1A","STEPHENS, LUCIE D.",1A,"O.I.L. ENERGY, INC.",153,Floyd,NRM (MISS.),33.87116,-101.14571,,,oil,plugged,plug,,,,1982-09,1984-06,9825,0,RRC well layers + Statewide API data,0
+TX,42-153-30211,"TEEPLE, SYBIL #1","TEEPLE, SYBIL",1,"TEXZONA OIL & GAS, INC.",153,Floyd,,34.25064,-101.26713,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
+TX,42-153-30212,"HAMBRIGHT, BILLY JOE #1","HAMBRIGHT, BILLY JOE",1,"POLK & PATTON, INC.",153,Floyd,WILDCAT,33.88941,-101.25364,33.88941,-101.25365,unknown,plugged,plug,,,,,1983-11,10755,0,RRC well layers + Statewide API data,0
+TX,42-153-30213,KRAUSE #1,KRAUSE,1,"POLK & PATTON, INC.",153,Floyd,WILDCAT,33.88891,-101.51035,,,unknown,plugged,plug,,,,,1984-04,6600,0,RRC well layers + Statewide API data,0
+TX,42-153-30214,ADAMS #1,ADAMS,1,"CONTINENTAL EXPLORATION, L.L.C.",153,Floyd,STANLEY GRAY (CANYON),33.87302,-101.26696,,,oil,active,well,,,,1985-03,,7808,0,RRC well layers + Statewide API data,0
+TX,42-153-30215,DORRELL #1070,DORRELL,1070,SOUTHPORT EXPLORATION,153,Floyd,WILDCAT,33.9914,-101.25392,,,unknown,plugged,plug,,,,,1985-10,8050,0,RRC well layers + Statewide API data,0
+TX,42-153-30216,CRUMP #1,CRUMP,1,STALEY OPERATING CO.,153,Floyd,ARICK (YATES),33.88571,-101.53605,33.88592,-101.53588,gas,plugged,plug,,,,1987-09,2001-08,5949,1,RRC well layers + Statewide API data,0
+TX,42-153-30217,COLLINS #1,COLLINS,1,TEXAS CRUDE EXPLORATION INC.,153,Floyd,WILDCAT,33.88572,-101.31766,,,unknown,plugged,plug,,,,,1988-02,6834,0,RRC well layers + Statewide API data,0
+TX,42-153-30218,ASSITER #1,ASSITER,1,CHANOCO CORP.,153,Floyd,WILDCAT,33.87941,-101.35325,,,unknown,plugged,plug,,,,,1991-06,6650,0,RRC well layers + Statewide API data,0
+TX,42-153-30219,"BYRD ""A"" #1","BYRD ""A""",1,STALEY OPERATING CO.,153,Floyd,ARICK,33.88755,-101.55539,,,oil,plugged,plug,,,,1992-02,1994-05,5901,0,RRC well layers + Statewide API data,0
+TX,42-153-30220,PRITCHARD #1,PRITCHARD,1,GUNN OIL COMPANY,153,Floyd,WILDCAT,33.88142,-101.3206,,,unknown,plugged,plug,,,,,1993-03,7050,0,RRC well layers + Statewide API data,0
+TX,42-153-30221,HALE #1,HALE,1,GUNN OIL COMPANY,153,Floyd,WILDCAT,33.87823,-101.331,,,unknown,plugged,plug,,,,,1993-12,6600,0,RRC well layers + Statewide API data,0
+TX,42-153-30222,QUEBE #1,QUEBE,1,"PETROTEX, INC.",153,Floyd,WILDCAT,34.20504,-101.52498,,,unknown,plugged,plug,,,,,1995-05,9515,0,RRC well layers + Statewide API data,0
+TX,42-153-30223,CRUMP #2,CRUMP,2,"TITAN RESOURCES I, INC",153,Floyd,WILDCAT,33.88896,-101.53509,,,unknown,plugged,plug,,,,,1998-01,5901,0,RRC well layers + Statewide API data,0
+TX,42-153-30224,FOWLER UNIT #1,FOWLER UNIT,1,ESCO OIL OPERATING COMPANY LLC,153,Floyd,WILDCAT,34.17677,-101.15834,,,oil,shut_in,well,,,,2005-04,,5130,0,RRC well layers + Statewide API data,0
+TX,42-153-30225,"JOHNSON, L.N. #1","JOHNSON, L.N.",1,"BASA RESOURCES, INC.",153,Floyd,WILDCAT,34.30306,-101.23998,,,unknown,plugged,plug,,,,,2005-09,9500,0,RRC well layers + Statewide API data,0
+TX,42-153-30226,4 DG'S CORPORATION #1,4 DG'S CORPORATION,1,TYNER TEXAS OPERATING COMPANY,153,Floyd,,34.12661,-101.27656,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30227,"BROSEH, KENNETH #1","BROSEH, KENNETH",1,"WEST TEXAS ROYALTIES, INC.",153,Floyd,BIRNIE (CONGL.),34.2004,-101.09854,,,oil,active,well,,,,2006-03,,9623,0,RRC well layers + Statewide API data,0
+TX,42-153-30228,"MILLER, W. D. #1","MILLER, W. D.",1,"APOLLO ENERGY OPERATING CO, LP",153,Floyd,WILDCAT,34.0488,-101.2886,,,oil,plugged,plug,,,,2005-12,2010-04,9823,0,RRC well layers + Statewide API data,0
+TX,42-153-30229,YEARY #1 #1,YEARY #1,1,"BASS PETROLEUM, INC",153,Floyd,,34.14472,-101.28112,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30230,SMITHERMAN #1,SMITHERMAN,1,"BASA RESOURCES, INC.",153,Floyd,,34.17807,-101.27382,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30231,YEARY #2 #2,YEARY #2,2,"BASS PETROLEUM, INC",153,Floyd,,34.16278,-101.29002,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30232,YEARY 3 #3,YEARY 3,3,"BASS PETROLEUM, INC",153,Floyd,,34.12968,-101.36884,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30233,"WATSON, CERETHA #1","WATSON, CERETHA",1,"APOLLO ENERGY OPERATING CO, LP",153,Floyd,WILDCAT,33.97492,-101.06509,,,unknown,plugged,plug,,,,2005-12,2010-04,10500,0,RRC well layers + Statewide API data,0
+TX,42-153-30234,"CAMPBELL, MAURICE #1","CAMPBELL, MAURICE",1,ESCO OIL OPERATING COMPANY LLC,153,Floyd,WILDCAT,33.99524,-101.13164,33.99563,-101.13175,gas,shut_in,well,,,,2007-05,,9930,1,RRC well layers + Statewide API data,0
+TX,42-153-30235,FOSTER #1,FOSTER,1,"ROCK SOLID OPERATING, LLC",153,Floyd,,34.05856,-101.25441,34.05212,-101.25726,unknown,dry,plug,,,,,,9002,1,RRC well layers + Statewide API data,0
+TX,42-153-30236,"YEARY, VIKKI 1 #1","YEARY, VIKKI 1",1,"BASS PETROLEUM, INC",153,Floyd,,33.98018,-101.27457,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30237,REDDING 1 #1,REDDING 1,1,"BASS PETROLEUM, INC",153,Floyd,,34.02741,-101.24027,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30238,"MILLER, W.D. #2","MILLER, W.D.",2,"APOLLO ENERGY OPERATING CO, LP",153,Floyd,,34.03794,-101.28843,34.04375,-101.28139,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-153-30239,MISENER #1,MISENER,1,ESCO OIL OPERATING COMPANY LLC,153,Floyd,WILDCAT,34.02396,-101.22293,,,oil,shut_in,well,,,,2006-08,,10145,0,RRC well layers + Statewide API data,0
+TX,42-153-30240,JONES #1,JONES,1,TYNER TEXAS OPERATING COMPANY,153,Floyd,MCINTOSH (PENN),33.92691,-101.13455,,,oil,plugged,plug,,,,2012-06,2015-08,10946,0,RRC well layers + Statewide API data,0
+TX,42-153-30241,RUSHING #1,RUSHING,1,TYNER TEXAS OPERATING COMPANY,153,Floyd,,34.05253,-101.21965,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30242,"SHERMAN, BILL #1","SHERMAN, BILL",1,"TEXCEL EXPLORATION, INC.",153,Floyd,,34.30216,-101.42878,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30243,STANSELL #1,STANSELL,1,ESCO OIL OPERATING COMPANY LLC,153,Floyd,WILDCAT,33.97607,-101.39629,,,oil,active,well,,,,2015-01,,9794,0,RRC well layers + Statewide API data,0
+TX,42-153-30244,MCINTOSH #1077,MCINTOSH,1077,TYNER TEXAS OPERATING COMPANY,153,Floyd,MCINTOSH (PENN),33.98494,-101.1314,,,oil_gas,plugged,plug,,,,2010-05,2014-11,9900,0,RRC well layers + Statewide API data,0
+TX,42-153-30245,COX #1013,COX,1013,PETROGLOBE ENERGY USA LTD.,153,Floyd,,34.1756,-101.54886,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30246,MCINTOSH #176,MCINTOSH,176,TYNER TEXAS OPERATING COMPANY,153,Floyd,WILDCAT,33.98131,-101.13961,33.99212,-101.13533,unknown,plugged,plug,,,,2007-03,2015-08,11517,1,RRC well layers + Statewide API data,0
+TX,42-153-30247,CRAZY 'C' CHARLES A. GOODNIGHT #1,CRAZY 'C' CHARLES A. GOODNIGHT,1,"WEST TEXAS ROYALTIES, INC.",153,Floyd,,34.06302,-101.04622,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-30248,MATHIS-CARTHEL #1,MATHIS-CARTHEL,1,GORDY OIL COMPANY,153,Floyd,WILDCAT,34.27341,-101.50537,,,unknown,plugged,plug,,,,2015-09,2017-08,10500,0,RRC well layers + Statewide API data,0
+TX,42-153-30249,CRAZY 'C' #1,CRAZY 'C',1,ESCO OIL OPERATING COMPANY LLC,153,Floyd,,34.06239,-101.04666,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-153-80002,"ROSS, W. J. #1","ROSS, W. J.",1,"BROWN, H. L., JR.",153,Floyd,,33.83869,-101.07446,,,unknown,plugged,plug,,,,,1982-01,,0,RRC well layers + Statewide API data,0

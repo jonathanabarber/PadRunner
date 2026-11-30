@@ -1,0 +1,16 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-011-00038,,,1,,011,Armstrong,,35.01196,-101.28824,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-011-30096,"PARKER, J. O. ESTATE #PHF-10","PARKER, J. O. ESTATE",PHF-10,SOHIO WESTERN MINING COMPANY,011,Armstrong,,34.79366,-101.52515,,,unknown,plugged,plug,,,,,1980-06,,0,RRC well layers + Statewide API data,0
+TX,42-011-30097,PARKER CATTLE COMPANY #PHF-8,PARKER CATTLE COMPANY,PHF-8,SOHIO WESTERN MINING COMPANY,011,Armstrong,,34.79182,-101.60889,,,unknown,plugged,plug,,,,,1980-06,,0,RRC well layers + Statewide API data,0
+TX,42-011-30098,"MCNEIL, R. W. #PHF-7","MCNEIL, R. W.",PHF-7,SOHIO WESTERN MINING COMPANY,011,Armstrong,,34.8256,-101.6009,,,unknown,plugged,plug,,,,,1980-06,,0,RRC well layers + Statewide API data,0
+TX,42-011-30099,J. A. CATTLE CO. #1,J. A. CATTLE CO.,1,"PARAGON RESOURCES, INC.",011,Armstrong,,34.81577,-101.20548,,,unknown,plugged,plug,,,,,1981-04,,0,RRC well layers + Statewide API data,0
+TX,42-011-30102,ESCHLE #1-86,ESCHLE,1-86,BRYAN EXPLORATION COMPANY,011,Armstrong,,35.17654,-101.11138,,,unknown,plugged,plug,,,,,1983-01,,0,RRC well layers + Statewide API data,0
+TX,42-011-30103,BALLARD #1,BALLARD,1,HUDSON RESOURCES CORP.,011,Armstrong,WILDCAT,35.16152,-101.36144,,,unknown,plugged,plug,,,,,1984-04,7000,0,RRC well layers + Statewide API data,0
+TX,42-011-30104,"GRIGSBY, R.L. #PHF-23","GRIGSBY, R.L.",PHF-23,SOHIO WESTERN MINING COMPANY,011,Armstrong,,34.8029,-101.56939,,,other,unknown,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-011-30105,"PARKER, JAMES FOSTER #PHF-22","PARKER, JAMES FOSTER",PHF-22,SOHIO WESTERN MINING COMPANY,011,Armstrong,,34.79501,-101.52906,,,other,unknown,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-011-30106,"GRIGSBY, R.L. ESTATE #PHF-24","GRIGSBY, R.L. ESTATE",PHF-24,SOHIO WESTERN MINING COMPANY,011,Armstrong,,34.80594,-101.581,,,other,unknown,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-011-30107,CAMPBELL #1132,CAMPBELL,1132,"ROSEWOOD RESOURCES, INC.",011,Armstrong,WILDCAT,35.14634,-101.46447,,,unknown,plugged,plug,,,,,1989-11,6660,0,RRC well layers + Statewide API data,0
+TX,42-011-30108,STEVENS #1212,STEVENS,1212,HADAWAY ENGINEERING INC.,011,Armstrong,WILDCAT,34.81096,-101.61222,,,unknown,plugged,plug,,,,,2003-07,5100,0,RRC well layers + Statewide API data,0
+TX,42-011-30109,WAYSIDE RECTIFIER #1,WAYSIDE RECTIFIER,1,NORTHERN NATURAL GAS CO.,011,Armstrong,,34.76329,-101.50384,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-011-30110,SALT FORK #1065,SALT FORK,1065,"FIRST EXPLORATION, LTD.",011,Armstrong,WILDCAT,35.10374,-101.10319,,,oil,shut_in,well,,,,2012-11,,5940,0,RRC well layers + Statewide API data,0
+TX,42-011-80001,MASSIE-MOORE #1,MASSIE-MOORE,1,"LAWRENCE, CHARLES H. JR.",011,Armstrong,,35.05884,-101.36515,,,unknown,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0

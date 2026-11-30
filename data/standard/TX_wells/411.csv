@@ -1,0 +1,52 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-411-00013,,,1,,411,San Saba,,31.42702,-98.94503,,,unknown,plugged,plug,,,,,1984-11,2785,0,RRC well layers + Statewide API data,0
+TX,42-411-30096,"MOORE, VIVIAN C. #C-1-1","MOORE, VIVIAN C.",C-1-1,HOUSTON OIL & MINERALS CORP.,411,San Saba,,31.26939,-98.92647,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-411-30100,"WALKER, GEORGE B. #D-1-1","WALKER, GEORGE B.",D-1-1,HOUSTON OIL & MINERALS CORP.,411,San Saba,,31.25212,-98.84948,,,other,unknown,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-411-30101,"LOCKER, W. G. #B-2-1","LOCKER, W. G.",B-2-1,HOUSTON OIL & MINERALS CORP.,411,San Saba,,31.33729,-99.01136,,,other,unknown,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-411-30108,DYER #1,DYER,1,KAHAN ENERGY CORP.,411,San Saba,WILDCAT,31.28362,-98.65484,,,unknown,plugged,plug,,,,,1996-06,2557,0,RRC well layers + Statewide API data,0
+TX,42-411-30109,"ARMOR, LUCY K. CHRANE, ET AL #1","ARMOR, LUCY K. CHRANE, ET AL",1,"DYER, STEVEN B. & ASSOCIATES",411,San Saba,,31.29587,-98.69028,,,unknown,plugged,plug,,,,,1981-01,,0,RRC well layers + Statewide API data,0
+TX,42-411-30110,"EDMONDSON, T. CARSON #1","EDMONDSON, T. CARSON",1,"CAYCE PETROLEUM CORP., INC.",411,San Saba,,31.2976,-98.66076,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-411-30112,"CHRANE ARMOR, LUCY K. ET AL #1","CHRANE ARMOR, LUCY K. ET AL",1,GARTH WOMMACK,411,San Saba,WILDCAT,31.29504,-98.69219,,,unknown,plugged,plug,,,,,1982-10,1044,0,RRC well layers + Statewide API data,0
+TX,42-411-30113,"ROBERTSON, JOE A. #1","ROBERTSON, JOE A.",1,"HICKS, ROJEAN",411,San Saba,,31.15662,-98.83763,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-411-30115,CARYA GROVE RANCH #1,CARYA GROVE RANCH,1,F M E INC.,411,San Saba,WILDCAT,31.31347,-98.63623,,,unknown,plugged,plug,,,,,1985-02,4000,0,RRC well layers + Statewide API data,0
+TX,42-411-30119,PHILLIPS #1,PHILLIPS,1,KENNY & KENNETH BONNER,411,San Saba,WILDCAT,31.22446,-98.7138,,,unknown,plugged,plug,,,,,1981-08,525,0,RRC well layers + Statewide API data,0
+TX,42-411-30120,"EPPERSON, GEORGE #1","EPPERSON, GEORGE",1,LORD & PHILPOT COMPANIES,411,San Saba,WILDCAT,31.03205,-98.6789,,,unknown,plugged,plug,,,,,1984-06,2700,0,RRC well layers + Statewide API data,0
+TX,42-411-30122,"DEEDS, BOBBY #1","DEEDS, BOBBY",1,SAN MARCOS PETROLEUM CO.,411,San Saba,WILDCAT,31.40146,-99.08532,,,unknown,plugged,plug,,,,,1983-10,1250,0,RRC well layers + Statewide API data,0
+TX,42-411-30126,"JOHNSON, HUBERT #1","JOHNSON, HUBERT",1,SAN MARCOS PETROLEUM CO.,411,San Saba,WILDCAT,31.41443,-99.0658,,,unknown,plugged,plug,,,,,1984-08,1130,0,RRC well layers + Statewide API data,0
+TX,42-411-30127,"JOHNSON, HUBERT #2","JOHNSON, HUBERT",2,SAN MARCOS PETROLEUM CO.,411,San Saba,,31.40989,-99.07039,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-411-30130,"HOWELL, PEARSON B. #1","HOWELL, PEARSON B.",1,CRUDE TEX PRODUCTION INC.,411,San Saba,WILDCAT,31.46682,-98.99714,,,unknown,plugged,plug,,,,,1994-03,1000,0,RRC well layers + Statewide API data,0
+TX,42-411-30132,"EPPERSON, ELIZABETH UNIT #2","EPPERSON, ELIZABETH UNIT",2,LOMETA OIL CO.,411,San Saba,WILDCAT,31.07387,-98.64882,,,unknown,plugged,plug,,,,,1984-10,2360,0,RRC well layers + Statewide API data,0
+TX,42-411-30133,MILAGRO #1,MILAGRO,1,"BOYD, DICK",411,San Saba,WILDCAT,31.42746,-99.06101,,,unknown,plugged,plug,,,,,1984-01,1233,0,RRC well layers + Statewide API data,0
+TX,42-411-30135,"MAXWELL, ROY #1","MAXWELL, ROY",1,CENTRAL TEXAS ENERGY FINDERS,411,San Saba,WILDCAT,31.45721,-99.07144,,,unknown,plugged,plug,,,,,1990-04,1140,0,RRC well layers + Statewide API data,0
+TX,42-411-30140,GIBBONS EAST ROUNDTREE #1,GIBBONS EAST ROUNDTREE,1,J & M OPERATING,411,San Saba,WILDCAT,31.16308,-98.98651,,,unknown,plugged,plug,,,,,1985-01,9213,0,RRC well layers + Statewide API data,0
+TX,42-411-30141,"DAVIS, D. E. #1","DAVIS, D. E.",1,CIRCLE H PETROLEUM,411,San Saba,,30.92677,-98.9439,,,unknown,dry,plug,,,,,,1184,0,RRC well layers + Statewide API data,0
+TX,42-411-30142,GIBBONS EAST ROUNDTREE #2,GIBBONS EAST ROUNDTREE,2,J & M OPERATING INC,411,San Saba,WILDCAT,31.17248,-98.98715,,,unknown,plugged,plug,,,,,1986-06,2452,0,RRC well layers + Statewide API data,0
+TX,42-411-30143,GIBBONS EAST ROUNDTREE #3,GIBBONS EAST ROUNDTREE,3,"J & M OPERATING, INC.",411,San Saba,WILDCAT,31.17473,-98.98493,,,unknown,plugged,plug,,,,,1985-07,384,0,RRC well layers + Statewide API data,0
+TX,42-411-30144,GIBBONS EAST ROUNDTREE #997,GIBBONS EAST ROUNDTREE,997,J & M OPERATING INC,411,San Saba,WILDCAT,31.17682,-98.9852,,,unknown,plugged,plug,,,,,1986-06,2295,0,RRC well layers + Statewide API data,0
+TX,42-411-30145,LIB #1,LIB,1,"J & M OPERATING, INC.",411,San Saba,WILDCAT,31.19827,-98.97984,,,unknown,plugged,plug,,,,,1986-06,2082,0,RRC well layers + Statewide API data,0
+TX,42-411-30146,"SOFTGEE, DON #1","SOFTGEE, DON",1,LOMETA OIL CO.,411,San Saba,,31.4011,-98.9269,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-411-30148,WHITLEY #1,WHITLEY,1,LOMETA OIL CO.,411,San Saba,WILDCAT,31.34493,-98.80654,,,unknown,plugged,plug,,,,,1990-10,1340,0,RRC well layers + Statewide API data,0
+TX,42-411-30149,DRAPER #1,DRAPER,1,"STF EXPLORATION, INC.",411,San Saba,WILDCAT,31.4304,-98.95095,,,unknown,plugged,plug,,,,,1991-07,1655,0,RRC well layers + Statewide API data,0
+TX,42-411-30150,DRAPER #2,DRAPER,2,STF EXPLORATION,411,San Saba,WILDCAT,31.43466,-98.95167,,,unknown,plugged,plug,,,,,1992-02,2364,0,RRC well layers + Statewide API data,0
+TX,42-411-30151,"ASHLEY, C. #1","ASHLEY, C.",1,"P & S PRODUCTION, INC.",411,San Saba,WILDCAT,31.05008,-98.63906,,,oil,plugged,plug,,,,,1994-02,751,0,RRC well layers + Statewide API data,0
+TX,42-411-30152,KETCHUM #1,KETCHUM,1,PAF EXPLORATION L.C.,411,San Saba,WILDCAT,31.09935,-98.54518,,,unknown,plugged,plug,,,,,1993-04,906,0,RRC well layers + Statewide API data,0
+TX,42-411-30153,ASHLEY #1,ASHLEY,1,PAF EXPLORATION L.C.,411,San Saba,WILDCAT,31.04685,-98.61079,,,unknown,plugged,plug,,,,,1993-12,3500,0,RRC well layers + Statewide API data,0
+TX,42-411-30154,BROWN #1,BROWN,1,"P & S PRODUCTION, INC.",411,San Saba,,31.05489,-98.58925,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-411-30157,SHAHON #1,SHAHON,1,WISE PRODUCTION COMPANY,411,San Saba,WILDCAT,31.21874,-98.61087,,,unknown,plugged,plug,,,,,2000-09,3616,0,RRC well layers + Statewide API data,0
+TX,42-411-30158,SOWERS #1,SOWERS,1,WISE PRODUCTION COMPANY,411,San Saba,WILDCAT,31.19389,-98.58208,,,unknown,plugged,plug,,,,,2002-03,3484,0,RRC well layers + Statewide API data,0
+TX,42-411-30159,HORNE #1,HORNE,1,MILLENNIUM MINERALS CORPORATION,411,San Saba,WILDCAT,31.23437,-98.63944,,,unknown,plugged,plug,,,,,2002-04,2372,0,RRC well layers + Statewide API data,0
+TX,42-411-30160,CARPENTER #1,CARPENTER,1,"BOWERMAN EXPLORATION, INC.",411,San Saba,WILDCAT,31.24912,-98.73809,,,unknown,plugged,plug,,,,,2005-06,2766,0,RRC well layers + Statewide API data,0
+TX,42-411-30161,BIG BADDA BROWN #1,BIG BADDA BROWN,1,INTEGRATIVE OPERATING CORP.,411,San Saba,WILDCAT,31.00645,-98.86898,,,unknown,plugged,plug,,,,,2010-03,1361,0,RRC well layers + Statewide API data,0
+TX,42-411-30162,WILD HORSE MOUNTAIN #1,WILD HORSE MOUNTAIN,1,INTEGRATIVE OPERATING CORP.,411,San Saba,WILDCAT,31.3027,-98.71352,,,unknown,plugged,plug,,,,,2011-01,1447,0,RRC well layers + Statewide API data,0
+TX,42-411-30163,HOLT #1,HOLT,1,"MINUTEMAN ENERGY, LLC",411,San Saba,WILDCAT,31.32589,-99.05428,,,unknown,plugged,plug,,,,,2010-06,990,0,RRC well layers + Statewide API data,0
+TX,42-411-30164,"HOLT ""A"" #2","HOLT ""A""",2,"MINUTEMAN ENERGY, LLC",411,San Saba,WILDCAT,31.34796,-99.03819,,,unknown,plugged,plug,,,,,2010-06,640,0,RRC well layers + Statewide API data,0
+TX,42-411-30165,ROCKY PASTURE #1,ROCKY PASTURE,1,CAYCE OPERATING CORPORATION,411,San Saba,WILDCAT,31.28636,-98.66552,,,unknown,plugged,plug,,,,,2012-01,2991,0,RRC well layers + Statewide API data,0
+TX,42-411-30166,BALD EAGLE #1,BALD EAGLE,1,"PRODUCTION OPERATORS OF TX, LLC",411,San Saba,WILDCAT,31.23511,-98.86702,,,unknown,plugged,plug,,,,,2015-07,5091,0,RRC well layers + Statewide API data,0
+TX,42-411-30167,N-45 #1CP,N-45,1CP,ATMOS PIPELINE - TEXAS,411,San Saba,,31.08874,-98.52688,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-411-30168,DESERTPEONY #1,DESERTPEONY,1,QUIDNET ENERGY DEPLOYMENT LLC,411,San Saba,WILDCAT,31.32105,-99.04558,31.32106,-99.0456,unknown,plugged,plug,,,,2021-02,2026-06,471,0,RRC well layers + Statewide API data,0
+TX,42-411-30169,DESERTPEONY #2,DESERTPEONY,2,QUIDNET ENERGY DEPLOYMENT LLC,411,San Saba,WILDCAT,31.32225,-99.0472,,,unknown,plugged,plug,,,,2022-01,2026-06,438,0,RRC well layers + Statewide API data,0
+TX,42-411-30170,DESERTPEONY #5,DESERTPEONY,5,QUIDNET ENERGY DEPLOYMENT LLC,411,San Saba,WILDCAT,31.32255,-99.04458,,,unknown,plugged,plug,,,,2022-01,2026-06,431,0,RRC well layers + Statewide API data,0
+TX,42-411-30171,DESERTPEONY #4,DESERTPEONY,4,QUIDNET ENERGY DEPLOYMENT LLC,411,San Saba,,31.3227,-99.0491,,,unknown,dry,plug,,,,,,109,0,RRC well layers + Statewide API data,0
+TX,42-411-30172,DESERTPEONY #3,DESERTPEONY,3,QUIDNET ENERGY DEPLOYMENT LLC,411,San Saba,WILDCAT,31.32056,-99.04759,,,unknown,plugged,plug,,,,2024-06,2026-06,447,0,RRC well layers + Statewide API data,1
+TX,42-411-80002,,,1,,411,San Saba,,31.42766,-98.94376,,,unknown,plugged,plug,,,,,1984-11,312,0,RRC well layers + Statewide API data,0
+TX,42-411-80003,,,A,,411,San Saba,,31.30742,-98.75402,,,unknown,plugged,plug,,,,,2007-09,2042,0,RRC well layers + Statewide API data,0

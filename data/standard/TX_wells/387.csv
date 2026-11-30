@@ -1,0 +1,426 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-387-00029,,,1,,387,Red River,,33.78019,-95.17271,,,unknown,plugged,plug,,,,,1994-06,2500,0,RRC well layers + Statewide API data,0
+TX,42-387-00186,"BUZBEE, SAM #1","BUZBEE, SAM",1,BUZBEE OIL COMPANY,387,Red River,BUZBEE,33.65434,-95.1633,,,oil,plugged,plug,,,,1949-10,1994-10,1820,0,RRC well layers + Statewide API data,0
+TX,42-387-00211,"MORRIS, E. E. #1","MORRIS, E. E.",1,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.60656,-95.20214,,,oil,plugged,plug,,,,,1987-03,2045,0,RRC well layers + Statewide API data,0
+TX,42-387-00213,"MORRIS, E. E. #2","MORRIS, E. E.",2,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.60685,-95.20499,,,oil,plugged,plug,,,,,1991-10,2050,0,RRC well layers + Statewide API data,0
+TX,42-387-00216,"MORRIS, E. E. #5","MORRIS, E. E.",5,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.60952,-95.20219,,,oil,plugged,plug,,,,,1991-10,2045,0,RRC well layers + Statewide API data,0
+TX,42-387-00217,"MORRIS, E. E. #7","MORRIS, E. E.",7,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.60965,-95.20405,,,oil,plugged,plug,,,,,1987-03,2040,0,RRC well layers + Statewide API data,0
+TX,42-387-00218,"MORRIS, E. E. #8","MORRIS, E. E.",8,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.6108,-95.20533,,,oil,plugged,plug,,,,,1991-10,2048,0,RRC well layers + Statewide API data,0
+TX,42-387-00219,"MORRIS, E. E. #9","MORRIS, E. E.",9,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.60797,-95.2059,,,oil,plugged,plug,,,,,1992-07,2045,0,RRC well layers + Statewide API data,0
+TX,42-387-00220,"MORRIS, E. E. #10","MORRIS, E. E.",10,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.60893,-95.20722,,,oil,plugged,plug,,,,,1974-12,2063,0,RRC well layers + Statewide API data,0
+TX,42-387-00239,"MORRIS, E. E. #13","MORRIS, E. E.",13,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.61069,-95.2021,,,oil,plugged,plug,,,,1965-10,1991-10,2045,0,RRC well layers + Statewide API data,0
+TX,42-387-00240,"MORRIS, E. E. #14","MORRIS, E. E.",14,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.61154,-95.20431,,,oil,plugged,plug,,,,1965-11,1992-07,2030,0,RRC well layers + Statewide API data,0
+TX,42-387-00242,"MORRIS, E. E. #16","MORRIS, E. E.",16,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.61179,-95.20598,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-00279,COLINE OIL CO. #1,COLINE OIL CO.,1,"MCGLOTHLIN, RAY",387,Red River,TRIX-LIZ (WOODBINE -A-),33.38193,-95.02072,,,oil,plugged,plug,,,,,1994-08,5580,0,RRC well layers + Statewide API data,0
+TX,42-387-00302,"MORRIS, E. E. #17","MORRIS, E. E.",17,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.61099,-95.2074,,,oil,plugged,plug,,,,,1991-09,2040,0,RRC well layers + Statewide API data,0
+TX,42-387-00318,,,1A,,387,Red River,,33.79405,-95.23121,,,unknown,plugged,plug,,,,,1987-07,1900,0,RRC well layers + Statewide API data,0
+TX,42-387-20010,"JONES, R. M. #1","JONES, R. M.",1,"Z & O, INC.",387,Red River,BUZBEE,33.64829,-95.17337,,,oil,plugged,plug,,,,1966-06,1986-04,1807,0,RRC well layers + Statewide API data,0
+TX,42-387-20013,,,1,,387,Red River,,33.61922,-95.20474,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-20036,"THOMPSON, J. W. #1","THOMPSON, J. W.",1,"TOWNES, DON",387,Red River,I & L (PALUXY),33.79778,-95.23476,,,oil,plugged,plug,,,,1989-07,2006-02,1912,0,RRC well layers + Statewide API data,0
+TX,42-387-30029,,,1,,387,Red River,,33.84862,-95.25864,,,unknown,plugged,plug,,,,,1986-04,1050,0,RRC well layers + Statewide API data,0
+TX,42-387-30034,CUNNINGHAM #1,CUNNINGHAM,1,"REEDER, WENDELL A.",387,Red River,BOGATA (SMACKOVER),33.51006,-95.17891,,,gas,plugged,plug,,,,1975-08,2010-12,5770,0,RRC well layers + Statewide API data,0
+TX,42-387-30036,CUNNINGHAM #2,CUNNINGHAM,2,W.A.R. OPERATING LLP,387,Red River,BOGATA (SMACKOVER),33.51016,-95.18957,,,oil_gas,plugged,plug,,,,1982-03,2014-08,5770,0,RRC well layers + Statewide API data,0
+TX,42-387-30037,,,1,,387,Red River,,33.62013,-95.20994,,,unknown,plugged,plug,,,,,1984-06,1491,0,RRC well layers + Statewide API data,0
+TX,42-387-30039,,,1,,387,Red River,,33.82568,-94.95199,,,unknown,dry,plug,,,,,,450,0,RRC well layers + Statewide API data,0
+TX,42-387-30046,THOMPSON #2,THOMPSON,2,PINE MILLS OIL COMPANY,387,Red River,I & L (PALUXY),33.79703,-95.23382,,,oil,plugged,plug,,,,,1986-11,1940,0,RRC well layers + Statewide API data,0
+TX,42-387-30192,"WARD, DEAN #1","WARD, DEAN",1,"SHELTON, D. W.",387,Red River,SHELTON (COTTON VALLEY),33.50925,-95.23261,,,oil,plugged,plug,,,,1978-04,1986-04,5800,0,RRC well layers + Statewide API data,0
+TX,42-387-30193,"MORRIS, WILLIAM #1","MORRIS, WILLIAM",1,OLEUM INCORPORATED,387,Red River,,33.45286,-95.2746,,,unknown,plugged,plug,,,,,1977-08,,0,RRC well layers + Statewide API data,0
+TX,42-387-30194,"ISBELL, JIM #1","ISBELL, JIM",1,HINTON PRODUCTION COMPANY,387,Red River,,33.52325,-95.00372,,,unknown,plugged,plug,,,,,1977-10,,0,RRC well layers + Statewide API data,0
+TX,42-387-30198,SUGAR #1,SUGAR,1,WISHBONE OIL & GAS CO.,387,Red River,,33.50934,-95.19705,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30200,"LEWIS, C. R. #1","LEWIS, C. R.",1,PYRON INVESTMENTS,387,Red River,WILDCAT,33.58189,-95.19509,,,unknown,dry,plug,,,,,,2240,0,RRC well layers + Statewide API data,0
+TX,42-387-30201,"MOORE, K.-BEAN, B.- DIAMOND, J. #1","MOORE, K.-BEAN, B.- DIAMOND, J.",1,"ANDREWS, WAYNE",387,Red River,,33.85827,-95.15672,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30202,"FLEMING, G. W. EST. #1","FLEMING, G. W. EST.",1,"GLASS, DALE & SMITH, CLAUDE",387,Red River,,33.6259,-95.17847,,,unknown,plugged,plug,,,,,1979-08,,0,RRC well layers + Statewide API data,0
+TX,42-387-30203,"MOORE,KATHLENE,BEAN BRUCE,DIAMON #2","MOORE,KATHLENE,BEAN BRUCE,DIAMON",2,"ANDREWS, WAYNE",387,Red River,,33.859,-95.15448,,,unknown,plugged,plug,,,,,1979-01,,0,RRC well layers + Statewide API data,0
+TX,42-387-30204,"WARD, DEAN #2","WARD, DEAN",2,"SHELTON, D. W.",387,Red River,SHELTON (COTTON VALLEY),33.5095,-95.23405,,,oil,plugged,plug,,,,1979-07,1986-04,5450,0,RRC well layers + Statewide API data,0
+TX,42-387-30205,"LEWIS, C. R. ET AL #2","LEWIS, C. R. ET AL",2,PYRON INVESTMENTS,387,Red River,,33.58527,-95.19517,,,unknown,plugged,plug,,,,,1978-08,,0,RRC well layers + Statewide API data,0
+TX,42-387-30206,SMAKO #1,SMAKO,1,WISHBONE OIL & GAS CO.,387,Red River,,33.49562,-95.20863,,,unknown,plugged,plug,,,,,1979-01,,0,RRC well layers + Statewide API data,0
+TX,42-387-30207,"HUDDLESTON, GARY #1","HUDDLESTON, GARY",1,"SHELTON, D. W.",387,Red River,,33.50624,-95.24245,,,unknown,dry,plug,,,,,,5450,0,RRC well layers + Statewide API data,0
+TX,42-387-30208,"EDRINGTON, IMA D. #2","EDRINGTON, IMA D.",2,SOUTHEASTERN RESOURCES CORP.,387,Red River,,33.48058,-94.82414,,,unknown,plugged,plug,,,,,1980-04,,0,RRC well layers + Statewide API data,0
+TX,42-387-30209,"BEATY, INEZ G. #1","BEATY, INEZ G.",1,AMOCO PRODUCTION COMPANY,387,Red River,,33.51572,-94.90209,,,unknown,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-387-30210,"LANE, GARY L. #2","LANE, GARY L.",2,"DACUS, KIN & FAMILY/DONRICK OIL",387,Red River,WILDCAT,33.80882,-95.23068,,,unknown,plugged,plug,,,,,1986-10,1792,0,RRC well layers + Statewide API data,0
+TX,42-387-30211,"HARP, MARY #1","HARP, MARY",1,SABINE EXPLORATION,387,Red River,,33.69422,-95.16144,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30212,"HANCOCK, P. ET AL #1","HANCOCK, P. ET AL",1,"GRIZZLE, JOE B.",387,Red River,SHELTON (COTTON VALLEY),33.50986,-95.22935,,,oil,plugged,plug,,,,1996-01,2024-07,5769,0,RRC well layers + Statewide API data,0
+TX,42-387-30213,"HARP, MARY #2","HARP, MARY",2,SABINE EXPLORATION,387,Red River,,33.69479,-95.15902,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30215,"LEE, MARK B. #1","LEE, MARK B.",1,"HAGEMAN ENERGY, LLC",387,Red River,SHELTON (COTTON VALLEY),33.51265,-95.21056,,,oil,plugged,plug,,,,1979-09,2013-02,5800,0,RRC well layers + Statewide API data,0
+TX,42-387-30216,"DEBERRY, T. G. #1","DEBERRY, T. G.",1,"SHELTON, D. W.",387,Red River,SHELTON (COTTON VALLEY),33.50643,-95.21878,,,oil,plugged,plug,,,,1979-12,1986-09,5465,0,RRC well layers + Statewide API data,0
+TX,42-387-30217,"MORRIS, E. E. #20","MORRIS, E. E.",20,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.60893,-95.20456,,,oil,plugged,plug,,,,1980-03,1992-07,2020,0,RRC well layers + Statewide API data,0
+TX,42-387-30218,GRANTHAM #1,GRANTHAM,1,GLASS DRILLING,387,Red River,I & L. FIELD,33.57831,-95.19652,,,unknown,plugged,plug,,,,,1984-04,2000,0,RRC well layers + Statewide API data,0
+TX,42-387-30219,"JAMISON, JOHN #1","JAMISON, JOHN",1,"GLASS, DALE",387,Red River,,33.63268,-95.18551,,,unknown,plugged,plug,,,,,1979-12,,0,RRC well layers + Statewide API data,0
+TX,42-387-30221,"STROBLE, ROSS #1","STROBLE, ROSS",1,"MARTIN & MARTIN OIL, INC.",387,Red River,I & L (PALUXY),33.61062,-95.20109,,,oil,plugged,plug,,,,1980-01,1994-10,2040,0,RRC well layers + Statewide API data,0
+TX,42-387-30222,"FORD, J. K. #1","FORD, J. K.",1,"GRIZZLE, JOE B.",387,Red River,SHELTON (COTTON VALLEY),33.51105,-95.22465,,,oil,plugged,plug,,,,1995-05,2024-07,5480,0,RRC well layers + Statewide API data,0
+TX,42-387-30223,"STROBLE, ROSS #3","STROBLE, ROSS",3,"TEXAS INTL. GAS & OIL, INC.",387,Red River,,33.61266,-95.19996,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30224,CREMEEN NO. 1 #1,CREMEEN NO. 1,1,"ENERGY 2000, INC.",387,Red River,SHELTON (COTTON VALLEY),33.5152,-95.20028,,,oil,plugged,plug,,,,1980-04,2012-06,5440,0,RRC well layers + Statewide API data,0
+TX,42-387-30225,"STROBLE, ROSS #5","STROBLE, ROSS",5,MARTIN & MARTIN OIL CO.,387,Red River,I & L PALUXY,33.61101,-95.19869,,,unknown,plugged,plug,,,,,1987-02,2030,0,RRC well layers + Statewide API data,0
+TX,42-387-30227,"FORD, J. K. #2","FORD, J. K.",2,TECHNOLOGY & ENGR. CAREERS INC.,387,Red River,SHELTON (COTTON VALLEY),33.51107,-95.21863,,,oil,plugged,plug,,,,1992-09,2014-08,5477,0,RRC well layers + Statewide API data,0
+TX,42-387-30229,"STROBLE, ROSS ""A"" #6","STROBLE, ROSS ""A""",6,"TEXAS INTL. GAS & OIL, INC.",387,Red River,,33.61702,-95.20611,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30230,"MORRIS, E. E. #22","MORRIS, E. E.",22,I & L DEVELOPMENT CO.,387,Red River,,33.60855,-95.20645,,,unknown,plugged,plug,,,,,1980-05,,0,RRC well layers + Statewide API data,0
+TX,42-387-30231,"MORRIS, E. E. #21","MORRIS, E. E.",21,I & L DEVELOPMENT CO.,387,Red River,,33.6076,-95.20787,,,unknown,plugged,plug,,,,,1980-04,,0,RRC well layers + Statewide API data,0
+TX,42-387-30232,"HUDDLESTON, GARY #2","HUDDLESTON, GARY",2,"SHELTON, D. W.",387,Red River,,33.50642,-95.24593,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30233,"DEBERRY, T. G. #2","DEBERRY, T. G.",2,"SHELTON, D. W.",387,Red River,,33.5068,-95.21078,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30234,"LEE, MARK B. #2","LEE, MARK B.",2,"HAGEMAN ENERGY, LLC",387,Red River,SHELTON (COTTON VALLEY),33.51117,-95.20673,,,oil,plugged,plug,,,,1980-05,1992-05,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30235,ERAD INC. #1,ERAD INC.,1,ERAD INC.,387,Red River,,33.60495,-95.15896,,,unknown,plugged,plug,,,,,1982-03,,0,RRC well layers + Statewide API data,0
+TX,42-387-30236,"STROBLE, ROSS #7","STROBLE, ROSS",7,"TEXAS INTL. GAS & OIL, INC.",387,Red River,,33.6085,-95.20057,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-387-30237,GILL #1,GILL,1,"OPTIMAL UTILITIES, INC.",387,Red River,SHELTON (COTTON VALLEY),33.51422,-95.21644,,,oil,plugged,plug,,,,1980-05,2017-11,5490,0,RRC well layers + Statewide API data,0
+TX,42-387-30238,"STROBLE, ROSS #8","STROBLE, ROSS",8,"MARTIN & MARTIN OIL, INC.",387,Red River,I & L (PALUXY),33.60923,-95.19942,,,oil,plugged,plug,,,,1980-04,1994-10,2002,0,RRC well layers + Statewide API data,0
+TX,42-387-30239,WILLIAMS #1,WILLIAMS,1,SANTA FE ENERGY CO.,387,Red River,,33.51279,-95.20216,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30240,"LEE, MARK B. 5 #5","LEE, MARK B. 5",5,"TOWNES, DON",387,Red River,SHELTON (COTTON VALLEY),33.51762,-95.20561,,,oil,plugged,plug,,,,1980-07,2012-06,5400,0,RRC well layers + Statewide API data,0
+TX,42-387-30241,"LEE, MARK B. #3","LEE, MARK B.",3,"HAGEMAN ENERGY, LLC",387,Red River,SHELTON (COTTON VALLEY),33.51782,-95.20988,,,oil,plugged,plug,,,,1980-05,1992-05,5375,0,RRC well layers + Statewide API data,0
+TX,42-387-30242,"FORD, J. K. #3","FORD, J. K.",3,TECHNOLOGY & ENGR. CAREERS INC.,387,Red River,SHELTON (COTTON VALLEY),33.51396,-95.21866,,,oil,plugged,plug,,,,1980-07,1983-07,5380,0,RRC well layers + Statewide API data,0
+TX,42-387-30243,"LEE, MARK B. #4","LEE, MARK B.",4,SANTA FE ENERGY CO.,387,Red River,,33.51462,-95.20699,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30244,"MORRIS, E. E. #23","MORRIS, E. E.",23,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.60801,-95.20792,,,oil,plugged,plug,,,,1980-04,1991-09,2035,0,RRC well layers + Statewide API data,0
+TX,42-387-30245,GILL -A- #2,GILL -A-,2,"OPTIMAL UTILITIES, INC.",387,Red River,SHELTON (COTTON VALLEY),33.50921,-95.21487,,,oil,plugged,plug,,,,1980-06,2017-11,5550,0,RRC well layers + Statewide API data,0
+TX,42-387-30246,"LEWIS, CLAUDE #1","LEWIS, CLAUDE",1,"TEXAS INTL. GAS & OIL, INC.",387,Red River,,33.58082,-95.19688,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30247,"LEWIS, CLAUDE #2","LEWIS, CLAUDE",2,"TEXAS INTL. GAS & OIL, INC.",387,Red River,,33.58094,-95.19543,,,unknown,plugged,plug,,,,,1980-04,,0,RRC well layers + Statewide API data,0
+TX,42-387-30248,"LEWIS, CLAUDE #3","LEWIS, CLAUDE",3,"TEXAS INTL. GAS & OIL, INC.",387,Red River,,33.58101,-95.1944,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30249,EME OIL & GAS #1,EME OIL & GAS,1,EME OIL & GAS,387,Red River,,33.63219,-95.20501,,,unknown,plugged,plug,,,,,1980-06,,0,RRC well layers + Statewide API data,0
+TX,42-387-30250,"STROBLE, ROSS #9","STROBLE, ROSS",9,"TEXAS INTL. GAS & OIL, INC.",387,Red River,,33.6081,-95.19874,,,unknown,plugged,plug,,,,,1980-06,,0,RRC well layers + Statewide API data,0
+TX,42-387-30251,"GILL, J. W. #1","GILL, J. W.",1,"SHELTON, D. W.",387,Red River,,33.52229,-95.20805,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30252,"WARD, DEAN #3","WARD, DEAN",3,"SHELTON, D. W.",387,Red River,SHELTON (COTTON VALLEY),33.51008,-95.23936,,,unknown,plugged,plug,,,,,1986-05,5350,0,RRC well layers + Statewide API data,0
+TX,42-387-30253,"GILL, OLLIE #3","GILL, OLLIE",3,SANTA FE ENERGY CO.,387,Red River,,33.50854,-95.22438,,,unknown,plugged,plug,,,,,1980-09,,0,RRC well layers + Statewide API data,0
+TX,42-387-30254,LASACA HARRINGTON #1,LASACA HARRINGTON,1,GLASS DRILLING CO.,387,Red River,I & L. FIELD,33.61382,-95.19506,,,unknown,plugged,plug,,,,,1984-04,1836,0,RRC well layers + Statewide API data,0
+TX,42-387-30255,"BROOKS, JIM & MARTHA #1","BROOKS, JIM & MARTHA",1,"Z & O, INC.",387,Red River,,33.65353,-95.16671,,,unknown,plugged,plug,,,,,1980-06,,0,RRC well layers + Statewide API data,0
+TX,42-387-30256,UNDERWOOD #1,UNDERWOOD,1,"BRAMMER SUPPLY, INC.",387,Red River,,33.50668,-95.23596,,,oil,plugged,plug,,,,,,5425,0,RRC well layers + Statewide API data,0
+TX,42-387-30257,RITCHIE & POTTER #1,RITCHIE & POTTER,1,LLOYD & ROBBINS,387,Red River,,33.61556,-95.23783,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-387-30259,WILBURN & HARRINGTON #1,WILBURN & HARRINGTON,1,TEXAS INTERNATIONAL GAS & OIL,387,Red River,I & L (PALUXY),33.61206,-95.19262,,,unknown,plugged,plug,,,,,1986-04,1973,0,RRC well layers + Statewide API data,0
+TX,42-387-30260,"FORD, J. K. -A- #1","FORD, J. K. -A-",1,"OPTIMAL UTILITIES, INC.",387,Red River,SHELTON (COTTON VALLEY),33.51235,-95.22769,,,oil,plugged,plug,,,,1980-08,2017-11,5346,0,RRC well layers + Statewide API data,0
+TX,42-387-30261,"STROBLE, ROSS #10","STROBLE, ROSS",10,"MARTIN & MARTIN OIL, INC.",387,Red River,I & L (PALUXY),33.60917,-95.19785,,,oil,plugged,plug,,,,1980-08,1994-09,2013,0,RRC well layers + Statewide API data,0
+TX,42-387-30263,"LEWIS, CLAUDE #4","LEWIS, CLAUDE",4,"TEXAS INTL. GAS & OIL, INC.",387,Red River,,33.58518,-95.19354,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30264,HELEN WRIGHT CHOPMAN-HENRY #1,HELEN WRIGHT CHOPMAN-HENRY,1,EMPIRE OIL,387,Red River,WILDCAT,33.52054,-95.2705,,,unknown,plugged,plug,,,,,1980-08,2683,0,RRC well layers + Statewide API data,0
+TX,42-387-30265,TEMPLE INDUSTRIES INC. #1,TEMPLE INDUSTRIES INC.,1,ATKINS OIL LTD.,387,Red River,,33.76795,-95.01381,,,unknown,plugged,plug,,,,,1980-10,,0,RRC well layers + Statewide API data,0
+TX,42-387-30266,ARROWHEAD RANCH #1,ARROWHEAD RANCH,1,ATKINS OIL LTD.,387,Red River,,33.7662,-94.94832,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-387-30267,WILBURN & HARRINGTON #2,WILBURN & HARRINGTON,2,TEXAS INTERNATIONAL GAS & OIL,387,Red River,I & L (PALUXY),33.61185,-95.19075,,,unknown,plugged,plug,,,,,1986-04,2000,0,RRC well layers + Statewide API data,0
+TX,42-387-30268,"STROBLE, ROSS #11","STROBLE, ROSS",11,"TEXAS INTL. GAS & OIL, INC.",387,Red River,,33.61077,-95.20006,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-387-30271,"WILLIANS, SAMMIE #1","WILLIANS, SAMMIE",1,"FLINT OIL COMPANY, INC.",387,Red River,I & L (PALUXY),33.55362,-95.20811,,,oil,plugged,plug,,,,1983-10,1985-09,2352,0,RRC well layers + Statewide API data,0
+TX,42-387-30273,"STROBLE, ROSS #11R","STROBLE, ROSS",11R,"TEXAS NATL. GAS & OIL, INC.",387,Red River,I & L (PALUXY),33.61023,-95.19627,,,unknown,plugged,plug,,,,,1980-09,2018,0,RRC well layers + Statewide API data,0
+TX,42-387-30274,"ANDERSON, ROBERT E., ETAL #1","ANDERSON, ROBERT E., ETAL",1,"SHELTON, D. W.",387,Red River,WILDCAT,33.67434,-95.04051,,,unknown,plugged,plug,,,,,1986-04,1900,0,RRC well layers + Statewide API data,0
+TX,42-387-30275,"STROBLE, ROSS #14","STROBLE, ROSS",14,"TEXAS INTL. GAS & OIL, INC.",387,Red River,I & L (PALUXY),33.6088,-95.19592,,,unknown,plugged,plug,,,,,1987-01,,0,RRC well layers + Statewide API data,0
+TX,42-387-30276,"MORRIS, E. E. #24","MORRIS, E. E.",24,I & L DEVELOPMENT CO.,387,Red River,I & L (PALUXY),33.61138,-95.20876,,,oil,plugged,plug,,,,1981-01,1991-09,2046,0,RRC well layers + Statewide API data,0
+TX,42-387-30277,"STROBLE, ROSS #7R","STROBLE, ROSS",7R,"MARTIN & MARTIN OIL, INC.",387,Red River,I & L (PALUXY),33.60933,-95.20084,,,oil,plugged,plug,,,,1980-11,1994-10,2007,0,RRC well layers + Statewide API data,0
+TX,42-387-30278,ERAD INC #2,ERAD INC,2,EME OIL & GAS,387,Red River,,33.60593,-95.15934,,,unknown,plugged,plug,,,,,1981-03,,0,RRC well layers + Statewide API data,0
+TX,42-387-30279,"ANDERSON, R.E. ET AL #2","ANDERSON, R.E. ET AL",2,"SHELTON, D. W.",387,Red River,,33.67915,-95.04131,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30280,POTTER #1,POTTER,1,"BULLARD, FRED",387,Red River,,33.61161,-95.21858,,,unknown,plugged,plug,,,,,1980-12,,0,RRC well layers + Statewide API data,0
+TX,42-387-30281,"CARPENTER, R. E. #1","CARPENTER, R. E.",1,SUPRON ENERGY CORP.,387,Red River,,33.67408,-95.27905,,,unknown,plugged,plug,,,,,1981-01,,0,RRC well layers + Statewide API data,0
+TX,42-387-30282,"STROBLE, ROSS ""A"" #15","STROBLE, ROSS ""A""",15,"TEXAS INTL. GAS & OIL, INC.",387,Red River,,33.61418,-95.20665,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30283,MITCHELL ESTATE #1,MITCHELL ESTATE,1,"CANDLEWOOD EXPLORATION, INC.",387,Red River,WILDCAT,33.69589,-95.10803,,,unknown,plugged,plug,,,,,1980-12,1482,0,RRC well layers + Statewide API data,0
+TX,42-387-30284,"MORRIS, E. E. #25","MORRIS, E. E.",25,I & L DEVELOPMENT CO.,387,Red River,,33.61155,-95.21007,,,unknown,plugged,plug,,,,,1981-03,,0,RRC well layers + Statewide API data,0
+TX,42-387-30286,"DEPRIEST, LARRY #1","DEPRIEST, LARRY",1,"DON-DALE, INC.",387,Red River,I. & L. FIELD,33.61884,-95.18034,,,unknown,plugged,plug,,,,,1984-04,2000,0,RRC well layers + Statewide API data,0
+TX,42-387-30287,"FISHER, FRED #3","FISHER, FRED",3,TEXAS INTERNATIONAL GAS & OIL,387,Red River,I & L (PALUXY),33.61971,-95.20482,,,unknown,plugged,plug,,,,,1987-04,1982,0,RRC well layers + Statewide API data,0
+TX,42-387-30288,"DUNBAR, DAVID L. #1","DUNBAR, DAVID L.",1,"CANDLEWOOD EXPLORATION, INC.",387,Red River,WILDCAT,33.70517,-95.14705,,,unknown,plugged,plug,,,,,1981-01,1634,0,RRC well layers + Statewide API data,0
+TX,42-387-30289,"FORD, J. K. (A) #2","FORD, J. K. (A)",2,"POWER FUEL PRODUCERS, INC.",387,Red River,,33.51411,-95.23215,,,unknown,plugged,plug,,,,,1983-07,,0,RRC well layers + Statewide API data,0
+TX,42-387-30290,POTTER -A- #1,POTTER -A-,1,"BULLARD, FRED",387,Red River,,33.60773,-95.21629,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30291,MITCHELL ESTATE #2,MITCHELL ESTATE,2,CANDLEWOOD EXPLORATION INC.,387,Red River,WILDCAT,33.6959,-95.10634,,,unknown,plugged,plug,,,,,1991-09,1488,0,RRC well layers + Statewide API data,0
+TX,42-387-30292,"MORRIS, E. E. #26","MORRIS, E. E.",26,I & L DEVELOPMENT CO.,387,Red River,,33.6103,-95.21096,,,unknown,plugged,plug,,,,,1981-04,,0,RRC well layers + Statewide API data,0
+TX,42-387-30294,"SOMERVILLE, EMILY #1 D","SOMERVILLE, EMILY",1 D,ATKINS OIL L.C.,387,Red River,I & L (PALUXY),33.79809,-95.23146,,,oil,plugged,plug,,,,1989-04,2002-09,1902,0,RRC well layers + Statewide API data,0
+TX,42-387-30295,"STROBLE, ROSS #1","STROBLE, ROSS",1,"DON-DALE, INC.",387,Red River,I & L FIELD (PALUXY),33.60414,-95.20542,,,unknown,plugged,plug,,,,,1981-05,2100,0,RRC well layers + Statewide API data,0
+TX,42-387-30296,"WILLIAMS, SAMMIE #1","WILLIAMS, SAMMIE",1,DON-DALE CORP.,387,Red River,,33.55475,-95.20692,,,unknown,plugged,plug,,,,,1981-05,,0,RRC well layers + Statewide API data,0
+TX,42-387-30297,MITCHELL ESTATE #3,MITCHELL ESTATE,3,CANDLEWOOD EXPLORATION INC.,387,Red River,WILDCAT,33.69695,-95.10822,,,unknown,plugged,plug,,,,,1991-10,1488,0,RRC well layers + Statewide API data,0
+TX,42-387-30298,ROBARDY #1,ROBARDY,1,"DON-DALE, INC.",387,Red River,I & L. FIELD,33.69123,-95.1623,,,unknown,plugged,plug,,,,,1984-04,1734,0,RRC well layers + Statewide API data,0
+TX,42-387-30299,"WILLIAMS, SAMMIE #2","WILLIAMS, SAMMIE",2,"DON-DALE, INC.",387,Red River,,33.55501,-95.20539,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30300,WILBURN & HARRINGTON #3,WILBURN & HARRINGTON,3,TEXAS INTERNATIONAL GAS AND OIL,387,Red River,I & L (PALUXY),33.61248,-95.18849,,,unknown,plugged,plug,,,,,1986-04,2100,0,RRC well layers + Statewide API data,0
+TX,42-387-30301,"YOST, MERLE ET AL #1","YOST, MERLE ET AL",1,"BULLARD, FRED",387,Red River,,33.69895,-95.20387,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30302,JACKSON UNIT #1,JACKSON UNIT,1,CENTRAL TEXAS PET. SERV. INC.,387,Red River,WILDCAT,33.55668,-95.18787,,,unknown,plugged,plug,,,,,1984-07,1300,0,RRC well layers + Statewide API data,0
+TX,42-387-30305,"WILLIAMS, SAM #3","WILLIAMS, SAM",3,FLINT OIL CO.,387,Red River,I & L (PALUXY),33.55598,-95.20928,,,unknown,plugged,plug,,,,,1986-03,2360,0,RRC well layers + Statewide API data,0
+TX,42-387-30306,"THOMPSON, J. W. #3","THOMPSON, J. W.",3,GLASS DRILLING CO.,387,Red River,,33.7987,-95.23431,,,oil,plugged,plug,,,,,,1898,0,RRC well layers + Statewide API data,0
+TX,42-387-30307,"MORRIS, E. E. #27","MORRIS, E. E.",27,I & L DEVELOPMENT CO.,387,Red River,,33.60867,-95.20782,,,unknown,plugged,plug,,,,,1981-07,,0,RRC well layers + Statewide API data,0
+TX,42-387-30308,"HARP, MARY #1","HARP, MARY",1,"D. J. DRILLING, INC.",387,Red River,WILDCAT,33.69491,-95.16178,,,unknown,plugged,plug,,,,,1987-07,1730,0,RRC well layers + Statewide API data,0
+TX,42-387-30309,DAVIS FARM #1,DAVIS FARM,1,IMC EXPLORATON CO.,387,Red River,,33.48899,-94.8166,,,unknown,plugged,plug,,,,,1981-12,,0,RRC well layers + Statewide API data,0
+TX,42-387-30310,"SOMERVILLE, JOHNNY #1","SOMERVILLE, JOHNNY",1,"BULLARD, FRED",387,Red River,I & L (PALUXY),33.64239,-95.18917,,,oil,plugged,plug,,,,1982-03,1986-11,1819,0,RRC well layers + Statewide API data,0
+TX,42-387-30311,"ANDERSON, R.E. ET AL #3","ANDERSON, R.E. ET AL",3,"SHELTON, D. W.",387,Red River,,33.67069,-95.04424,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30312,"DUREN, M. A. #1","DUREN, M. A.",1,BUZBEE & GUEST,387,Red River,,33.6049,-95.1603,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-387-30314,WILLIAMS #1,WILLIAMS,1,"BULLARD, FRED",387,Red River,WILDCAT,33.89276,-95.21002,,,unknown,plugged,plug,,,,,1991-08,500,0,RRC well layers + Statewide API data,0
+TX,42-387-30315,"HENDRICKSON, J.L. #1","HENDRICKSON, J.L.",1,PETRO-LEWIS CORPORATION,387,Red River,,33.42471,-95.25599,,,unknown,plugged,plug,,,,,1981-12,,0,RRC well layers + Statewide API data,0
+TX,42-387-30316,"VERNER, HAROLD #1","VERNER, HAROLD",1,SABINE EXPLORATION,387,Red River,I & L (PALUXY),33.59968,-95.21227,,,unknown,plugged,plug,,,,,1987-05,2065,0,RRC well layers + Statewide API data,0
+TX,42-387-30317,"DUREN, M.A. #1","DUREN, M.A.",1,I & L DEVELOPMENT CO.,387,Red River,,33.60572,-95.15749,,,unknown,plugged,plug,,,,,1982-02,,0,RRC well layers + Statewide API data,0
+TX,42-387-30318,ROLLING HEIRS #1,ROLLING HEIRS,1,"VINTAGE PETROLEUM, INC.",387,Red River,MEGAN (SMACKOVER),33.46234,-94.80364,,,oil,plugged,plug,,,,1982-04,1987-10,7502,0,RRC well layers + Statewide API data,0
+TX,42-387-30319,"VERNER, HAROLD #2","VERNER, HAROLD",2,"SABINE EXPLORATION, INC.",387,Red River,I & L (PALUXY),33.60154,-95.21012,,,unknown,plugged,plug,,,,,1987-04,2100,0,RRC well layers + Statewide API data,0
+TX,42-387-30320,"THOMPSON, J. W. #4","THOMPSON, J. W.",4,PINE MILLS OIL CO./SABINE EXPL.,387,Red River,I & L (PALUXY),33.80135,-95.23431,,,unknown,plugged,plug,,,,,1986-11,1890,0,RRC well layers + Statewide API data,0
+TX,42-387-30321,"KOETTER, THOMAS B. #1","KOETTER, THOMAS B.",1,PETRO-LEWIS CORPORATION,387,Red River,,33.39001,-95.21522,,,unknown,plugged,plug,,,,,1982-02,,0,RRC well layers + Statewide API data,0
+TX,42-387-30322,THORNTON #1,THORNTON,1,REPUBLIC DRILLING CORP. C.V.P.,387,Red River,SHELTON (COTTON VALLEY),33.50746,-95.25754,,,unknown,plugged,plug,,,,,1982-03,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30324,HOLLINGSWORTH (BURL) #1,HOLLINGSWORTH (BURL),1,"BULLARD, FRED",387,Red River,,33.69727,-95.20119,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30326,"DUREN, M.A. #2","DUREN, M.A.",2,I & L DEVELOPMENT CO.,387,Red River,,33.60611,-95.15684,,,unknown,plugged,plug,,,,,1982-03,,0,RRC well layers + Statewide API data,0
+TX,42-387-30327,"CONNER, MOLLY #1","CONNER, MOLLY",1,"D. J. DRILLING, INC.",387,Red River,WILDCAT,33.7086,-95.12877,,,unknown,plugged,plug,,,,,1987-07,1405,0,RRC well layers + Statewide API data,0
+TX,42-387-30328,"FIVEASH, ARTHUR #1","FIVEASH, ARTHUR",1,"D. J. DRILLING, INC.",387,Red River,WILDCAT,33.72094,-95.12643,,,unknown,plugged,plug,,,,,1987-07,1458,0,RRC well layers + Statewide API data,0
+TX,42-387-30329,"THOMPSON, J. W. #5","THOMPSON, J. W.",5,"TOWNES, DON",387,Red River,I & L (PALUXY),33.79739,-95.23651,,,oil,plugged,plug,,,,1989-08,2006-04,1940,0,RRC well layers + Statewide API data,0
+TX,42-387-30330,"VERNER, HAROLD #3","VERNER, HAROLD",3,"SABINE EXPLORATION, INC.",387,Red River,I & L (PALUXY),33.5995,-95.20991,,,unknown,plugged,plug,,,,,1987-04,2100,0,RRC well layers + Statewide API data,0
+TX,42-387-30331,"THOMPSON, J. W. #7","THOMPSON, J. W.",7,PINE MILLS OIL CO./SABINE EXPL.,387,Red River,I & L (PALUXY),33.79862,-95.2377,,,unknown,plugged,plug,,,,,1986-10,1890,0,RRC well layers + Statewide API data,0
+TX,42-387-30332,"DACUZ,DON R. #1","DACUZ,DON R.",1,"SABINE EXPLORATION, INC",387,Red River,WILDCAT,33.81135,-95.23328,,,unknown,plugged,plug,,,,,2006-03,2300,0,RRC well layers + Statewide API data,0
+TX,42-387-30334,"SOMMERVILLE, H. L. #2","SOMMERVILLE, H. L.",2,"SABINE EXPLORATION, INC",387,Red River,I & L (PALUXY),33.79656,-95.23117,,,oil,plugged,plug,,,,1982-05,1986-10,1899,0,RRC well layers + Statewide API data,0
+TX,42-387-30335,"PEEK, PAUL #1","PEEK, PAUL",1,PETRO-LEWIS CORPORATION,387,Red River,,33.45935,-94.80022,,,unknown,plugged,plug,,,,,1982-08,,0,RRC well layers + Statewide API data,0
+TX,42-387-30337,"HARP, MAR #2","HARP, MAR",2,"D.J. DRILLING, INC.",387,Red River,WILDCAT,33.6927,-95.16156,,,unknown,plugged,plug,,,,,1987-07,1770,0,RRC well layers + Statewide API data,0
+TX,42-387-30338,"WILSON, H.L. JR. #1","WILSON, H.L. JR.",1,SISCO INC.,387,Red River,,33.82938,-95.06461,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30339,"LONG, J. & M. #1","LONG, J. & M.",1,SISCO INC.,387,Red River,,33.8345,-95.05861,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30340,"WILSON, H.L. JR. #2","WILSON, H.L. JR.",2,SISCO INC.,387,Red River,,33.82367,-95.06452,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30341,"FLEMING, TRAVIS #1","FLEMING, TRAVIS",1,TAUBERT & STEED,387,Red River,,33.77574,-95.29533,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
+TX,42-387-30342,"THOMPSON, J.W. ""A"" #2A","THOMPSON, J.W. ""A""",2A,"SABINE EXPLORATION, INC.",387,Red River,I & L (PALUXY),33.79395,-95.22964,,,unknown,plugged,plug,,,,,1987-07,1900,0,RRC well layers + Statewide API data,0
+TX,42-387-30343,"SISCO, INC. #1","SISCO, INC.",1,SISCO INC.,387,Red River,,33.83465,-95.07478,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30344,"FARMER, CHARLES M. #1","FARMER, CHARLES M.",1,BUZBEE & GUEST,387,Red River,,33.60296,-95.15953,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
+TX,42-387-30345,SISCO INC. LEASE #1 #2,SISCO INC. LEASE #1,2,SISCO INC.,387,Red River,,33.8347,-95.07317,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30346,"LYNN, SHERI #1","LYNN, SHERI",1,SISCO INC.,387,Red River,,33.82004,-95.06912,,,unknown,plugged,plug,,,,,1982-10,,0,RRC well layers + Statewide API data,0
+TX,42-387-30348,"COWPER, B.G. #1","COWPER, B.G.",1,TAUBERT & STEED,387,Red River,,33.84526,-95.26701,,,unknown,plugged,plug,,,,,1982-12,,0,RRC well layers + Statewide API data,0
+TX,42-387-30349,"COWPER, B.G. #2","COWPER, B.G.",2,TAUBERT & STEED,387,Red River,,33.84986,-95.24158,,,unknown,plugged,plug,,,,,1982-12,,0,RRC well layers + Statewide API data,0
+TX,42-387-30350,"DIAMOND, JACK #1","DIAMOND, JACK",1,TAUBERT & STEED,387,Red River,,33.82371,-95.24275,,,unknown,plugged,plug,,,,,1983-04,,0,RRC well layers + Statewide API data,0
+TX,42-387-30351,"HAMIL, ROBERT #1","HAMIL, ROBERT",1,TAUBERT & STEED,387,Red River,,33.81463,-95.23007,,,unknown,plugged,plug,,,,,1983-04,,0,RRC well layers + Statewide API data,0
+TX,42-387-30352,"VERNER, H. #3","VERNER, H.",3,R-K WEST OIL COMPANY,387,Red River,,33.60504,-95.21182,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30353,"VERNER, H. #2","VERNER, H.",2,R-K WEST OIL COMPANY,387,Red River,,33.60589,-95.21075,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30354,"VERNER, H. #1","VERNER, H.",1,R-K WEST OIL COMPANY,387,Red River,,33.60457,-95.21055,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30355,"CARTER, CLYDE #1","CARTER, CLYDE",1,BUZBEE & GUEST,387,Red River,,33.61466,-95.17027,,,unknown,plugged,plug,,,,,1983-07,,0,RRC well layers + Statewide API data,0
+TX,42-387-30356,"HAMMETT, R.D. #1","HAMMETT, R.D.",1,BUZBEE & GUEST,387,Red River,,33.60295,-95.16163,,,unknown,plugged,plug,,,,,1983-08,,0,RRC well layers + Statewide API data,0
+TX,42-387-30357,MITCHELL ESTATE #4,MITCHELL ESTATE,4,CANDLEWOOD EXPLORATION,387,Red River,WILDCAT,33.69769,-95.1086,,,unknown,plugged,plug,,,,,1991-09,,0,RRC well layers + Statewide API data,0
+TX,42-387-30358,"LOCKEY, DAN O. ET AL #1","LOCKEY, DAN O. ET AL",1,PEND OREILLE OIL & GAS CO.,387,Red River,,33.42973,-94.97941,,,unknown,plugged,plug,,,,,1983-10,,0,RRC well layers + Statewide API data,0
+TX,42-387-30359,BAKER #1,BAKER,1,WEEKS EXPLORATION,387,Red River,WILDCAT,33.74021,-95.2987,,,unknown,plugged,plug,,,,,1983-11,2510,0,RRC well layers + Statewide API data,0
+TX,42-387-30360,SANTA FE ENERGY #B1,SANTA FE ENERGY,B1,PEND OREILLE OIL & GAS CO.,387,Red River,WILDCAT,33.422,-94.9562,,,unknown,plugged,plug,,,,,1984-03,8200,0,RRC well layers + Statewide API data,0
+TX,42-387-30361,MARRIS #1,MARRIS,1,THE ANSCHUTZ CORP.,387,Red River,WILDCAT,33.4424,-95.2683,,,unknown,plugged,plug,,,,,1984-07,6700,0,RRC well layers + Statewide API data,0
+TX,42-387-30362,BAKER #1,BAKER,1,THE ANSCHUTZ CORP.,387,Red River,WILDCAT,33.49852,-94.92085,,,unknown,plugged,plug,,,,,1984-08,6856,0,RRC well layers + Statewide API data,0
+TX,42-387-30363,KELSOE #1,KELSOE,1,ANSGHUTZ CORP.,387,Red River,WILDCAT,33.46848,-94.78287,,,unknown,plugged,plug,,,,,1984-09,8500,0,RRC well layers + Statewide API data,0
+TX,42-387-30364,SANTA FE ENERGY CO. #B2,SANTA FE ENERGY CO.,B2,PEND OREILLE OIL & GAS COMPANY,387,Red River,WILDCAT,33.40652,-94.9773,,,unknown,plugged,plug,,,,,1985-03,8442,0,RRC well layers + Statewide API data,0
+TX,42-387-30365,MOORE INV. CO. #1,MOORE INV. CO.,1,KERR MCGEE CORPORATION,387,Red River,WILDCAT,33.32713,-94.76506,,,unknown,plugged,plug,,,,,1985-04,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30366,CLARKSVILLE COTTON VALLEY UNIT #801,CLARKSVILLE COTTON VALLEY UNIT,801,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54385,-95.0882,,,oil,plugged,plug,,,,1986-01,,6991,0,RRC well layers + Statewide API data,0
+TX,42-387-30367,TOWNES #1,TOWNES,1,"HAGEMAN ENERGY, LLC",387,Red River,SHELTON (COTTON VALLEY),33.49485,-95.25893,,,oil,plugged,plug,,,,1986-05,2012-02,5378,0,RRC well layers + Statewide API data,0
+TX,42-387-30368,"WARD, JOE M. #1","WARD, JOE M.",1,"TOWNES, DON",387,Red River,SHELTON (COTTON VALLEY),33.50913,-95.24693,,,oil,plugged,plug,,,,1986-06,1997-05,5594,0,RRC well layers + Statewide API data,0
+TX,42-387-30369,CLARKSVILLE COTTON VALLEY UNIT #1301,CLARKSVILLE COTTON VALLEY UNIT,1301,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53761,-95.09235,,,oil,active,well,,,,1993-11,,5800,0,RRC well layers + Statewide API data,0
+TX,42-387-30370,CLARKSVILLE COTTON VALLEY UNIT #701,CLARKSVILLE COTTON VALLEY UNIT,701,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53926,-95.08556,,,oil,plugged,plug,,,,1987-11,2002-05,5800,0,RRC well layers + Statewide API data,0
+TX,42-387-30371,"WRIGHT, S. L. #1","WRIGHT, S. L.",1,"SANTA FE MINERALS, INC.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54151,-95.07343,,,unknown,plugged,plug,,,,,1987-02,5750,0,RRC well layers + Statewide API data,0
+TX,42-387-30372,CLARKSVILLE COTTON VALLEY UNIT #1302,CLARKSVILLE COTTON VALLEY UNIT,1302,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54033,-95.09485,,,injection,active,swd,,,,1993-05,,6500,0,RRC well layers + Statewide API data,0
+TX,42-387-30373,,,6,,387,Red River,,33.80218,-95.23941,,,unknown,plugged,plug,,,,,1986-11,1890,0,RRC well layers + Statewide API data,0
+TX,42-387-30374,CLARKSVILLE COTTON VALLEY UNIT #1401,CLARKSVILLE COTTON VALLEY UNIT,1401,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54672,-95.09762,,,oil,plugged,plug,,,,2012-08,2023-09,6200,0,RRC well layers + Statewide API data,0
+TX,42-387-30375,"TOWNES, JOHN #1","TOWNES, JOHN",1,GLASS DRILLING CO.,387,Red River,WILDCAT,33.5517,-95.04828,,,oil,plugged,plug,,,,,1989-05,2250,0,RRC well layers + Statewide API data,0
+TX,42-387-30376,CLARKSVILLE COTTON VALLEY UNIT #601,CLARKSVILLE COTTON VALLEY UNIT,601,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54446,-95.08352,,,oil,active,well,,,,1987-07,,5750,0,RRC well layers + Statewide API data,0
+TX,42-387-30377,"HAMMER, PAUL #1","HAMMER, PAUL",1,GLASS DRILLING COMPANY,387,Red River,WILDCAT,33.54587,-95.10463,,,unknown,plugged,plug,,,,,1987-07,5109,0,RRC well layers + Statewide API data,0
+TX,42-387-30378,"HAMMER, PAUL #1 A","HAMMER, PAUL",1 A,"TOWNES, DON",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54543,-95.10444,,,oil,plugged,plug,,,,1988-11,2012-06,5470,0,RRC well layers + Statewide API data,0
+TX,42-387-30379,"SOMERVILLE, EMILY #1","SOMERVILLE, EMILY",1,ATKINS OIL L.C.,387,Red River,I & L (PALUXY),33.79741,-95.23001,,,oil,plugged,plug,,,,1987-09,2002-09,1922,0,RRC well layers + Statewide API data,0
+TX,42-387-30380,CLARKSVILLE COTTON VALLEY UNIT #1901,CLARKSVILLE COTTON VALLEY UNIT,1901,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53653,-95.11036,,,oil,active,well,,,,1987-11,,5983,0,RRC well layers + Statewide API data,0
+TX,42-387-30381,WALDRIP #1,WALDRIP,1,HINTON PRODUCTION COMPANY,387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54633,-95.11186,,,oil,plugged,plug,,,,1987-12,1989-04,5618,0,RRC well layers + Statewide API data,0
+TX,42-387-30382,CLARKSVILLE COTTON VALLEY UNIT #101,CLARKSVILLE COTTON VALLEY UNIT,101,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54805,-95.08051,,,injection,active,swd,,,,2016-03,,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30383,C.W./RESOURCES-YOUNGBLOOD #1,C.W./RESOURCES-YOUNGBLOOD,1,WINCHESTER PRODUCTION COMPANY,387,Red River,WILDCAT,33.55724,-94.90756,,,unknown,plugged,plug,,,,,1987-10,5600,0,RRC well layers + Statewide API data,0
+TX,42-387-30384,"WRIGHT, S. L. #2","WRIGHT, S. L.",2,"SANTA FE MINERALS, INC.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53318,-95.0804,,,oil,plugged,plug,,,,1988-02,1989-10,7200,0,RRC well layers + Statewide API data,0
+TX,42-387-30385,DAWSON #1,DAWSON,1,"JACO, TROY INC.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.56039,-95.11025,,,oil,plugged,plug,,,,1987-12,1988-12,5194,0,RRC well layers + Statewide API data,0
+TX,42-387-30386,"LAWLER, D. #1","LAWLER, D.",1,EXXON CORP.,387,Red River,WILDCAT,33.5409,-94.99931,,,unknown,plugged,plug,,,,,1987-12,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30387,"BAIN ""B"" #1","BAIN ""B""",1,TXO PRODUCTION CORP.,387,Red River,WILDCAT,33.40668,-95.27196,,,unknown,plugged,plug,,,,,1988-02,7216,0,RRC well layers + Statewide API data,0
+TX,42-387-30388,"HARVEY, RILEY W. ESTATE #1","HARVEY, RILEY W. ESTATE",1,"C. W. RESOURCES, INC.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54914,-95.11981,,,unknown,plugged,plug,,,,,1988-04,5406,0,RRC well layers + Statewide API data,0
+TX,42-387-30389,CROCKETT #1,CROCKETT,1,"LONG TRUSTS, THE",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.52756,-95.09761,,,oil,plugged,plug,,,,1988-08,2016-07,5880,0,RRC well layers + Statewide API data,0
+TX,42-387-30390,LOVE #1,LOVE,1,"GOLDSMITH, J.P.",387,Red River,CLARKSVILLE (COTTON VALLEY),33.5766,-95.1127,,,unknown,plugged,plug,,,,,1988-03,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30391,MITCHELL #1,MITCHELL,1,HINTON PRODUCTION COMPANY,387,Red River,WILDCAT,33.53076,-95.18882,,,unknown,plugged,plug,,,,,1988-03,5060,0,RRC well layers + Statewide API data,0
+TX,42-387-30392,SMITH #1,SMITH,1,"D-S-B PROPERTIES, INC.",387,Red River,WILDCAT,33.51325,-95.10945,,,oil,plugged,plug,,,,1988-06,1994-04,6060,0,RRC well layers + Statewide API data,0
+TX,42-387-30393,"BUTLER, J. D. #1","BUTLER, J. D.",1,ST. MARY ENERGY COMPANY,387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54214,-95.11305,,,unknown,plugged,plug,,,,,2001-12,5614,0,RRC well layers + Statewide API data,0
+TX,42-387-30394,CONWAY #1,CONWAY,1,AMOCO PRODUCTION CO-RATLIFF CITY,387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.55135,-95.08794,,,unknown,plugged,plug,,,,,1996-09,5850,0,RRC well layers + Statewide API data,0
+TX,42-387-30395,ALLEN #1,ALLEN,1,MAXWELL OIL & GAS CORP.,387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.49329,-95.10504,,,unknown,plugged,plug,,,,,1988-06,6540,0,RRC well layers + Statewide API data,0
+TX,42-387-30396,CLARKSVILLE COTTON VALLEY UNIT #1303,CLARKSVILLE COTTON VALLEY UNIT,1303,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54579,-95.09302,,,oil,plugged,plug,,,,2014-10,2025-07,5550,0,RRC well layers + Statewide API data,0
+TX,42-387-30397,"ROSS ""B"" #1","ROSS ""B""",1,"SANTA FE MINERALS, INC.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54944,-95.06971,,,unknown,plugged,plug,,,,,1988-06,5650,0,RRC well layers + Statewide API data,0
+TX,42-387-30398,PHILLIPS #1,PHILLIPS,1,WAGNER & BROWN,387,Red River,WILDCAT,33.54278,-95.16097,,,unknown,plugged,plug,,,,,1988-08,5350,0,RRC well layers + Statewide API data,0
+TX,42-387-30399,REEDER-BARTON #1,REEDER-BARTON,1,"MOORE, CHARLES",387,Red River,,33.5246,-95.16013,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30400,WARD #1,WARD,1,"MOORE, CHARLES",387,Red River,,33.5068,-95.20862,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30402,REEDER-GRAZING ASSN. C #6,REEDER-GRAZING ASSN. C,6,"MOORE, CHARLES",387,Red River,,33.50657,-95.19315,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30403,REEDER-GRAZING ASSN. A #1,REEDER-GRAZING ASSN. A,1,"MOORE, CHARLES",387,Red River,,33.51208,-95.19306,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30404,REEDER-GRAZING ASSN. B #12,REEDER-GRAZING ASSN. B,12,"MOORE, CHARLES",387,Red River,,33.5053,-95.18099,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30405,REEDER-GRAZING ASSN. B #10,REEDER-GRAZING ASSN. B,10,"MOORE, CHARLES",387,Red River,,33.50653,-95.18641,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30406,REEDER-GRAZING ASSN. A #4,REEDER-GRAZING ASSN. A,4,"MOORE, CHARLES",387,Red River,,33.50933,-95.18261,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30407,CLARKSVILLE COTTON VALLEY UNIT #1601,CLARKSVILLE COTTON VALLEY UNIT,1601,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54009,-95.10574,,,oil,active,well,,,,1992-07,,5605,0,RRC well layers + Statewide API data,0
+TX,42-387-30408,CLARKSVILLE COTTON VALLEY UNIT #2001,CLARKSVILLE COTTON VALLEY UNIT,2001,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53372,-95.10557,,,oil,active,well,,,,1988-08,,5650,0,RRC well layers + Statewide API data,0
+TX,42-387-30409,"LANE, GARY L. #1","LANE, GARY L.",1,"TOWNES, DON",387,Red River,I & L (PALUXY),33.80964,-95.22959,,,oil,plugged,plug,,,,1988-08,2006-04,1799,0,RRC well layers + Statewide API data,0
+TX,42-387-30410,CLARKSVILLE COTTON VALLEY UNIT #1304,CLARKSVILLE COTTON VALLEY UNIT,1304,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53454,-95.09994,,,oil,active,well,,,,1993-05,,5670,0,RRC well layers + Statewide API data,0
+TX,42-387-30411,CLARKSVILLE COTTON VALLEY UNIT #1801,CLARKSVILLE COTTON VALLEY UNIT,1801,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53459,-95.11521,,,oil,active,well,,,,2005-05,,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30412,"TUCKER, T. E. #1","TUCKER, T. E.",1,"TORTUGA EXPLORATION, INC.",387,Red River,WILDCAT,33.53421,-95.00047,,,unknown,plugged,plug,,,,,1988-10,5615,0,RRC well layers + Statewide API data,0
+TX,42-387-30413,"BARTLETT, G.W. ESTATE #1","BARTLETT, G.W. ESTATE",1,TRIAD ENERGY CORPORATION,387,Red River,WILDCAT,33.57952,-95.07888,,,unknown,plugged,plug,,,,,1988-12,5000,0,RRC well layers + Statewide API data,0
+TX,42-387-30414,C. W. RESOURCES/RUSSELL #1,C. W. RESOURCES/RUSSELL,1,WINCHESTER PRODUCTION COMPANY,387,Red River,WILDCAT,33.55705,-94.87072,,,unknown,plugged,plug,,,,,1988-10,5977,0,RRC well layers + Statewide API data,0
+TX,42-387-30415,CLARKSVILLE COTTON VALLEY UNIT #2201,CLARKSVILLE COTTON VALLEY UNIT,2201,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53205,-95.12243,,,oil,active,well,,,,1989-01,,5650,0,RRC well layers + Statewide API data,0
+TX,42-387-30416,"WARD, JOHN #A 1","WARD, JOHN",A 1,RED RIVER COUNTY PROSPECT,387,Red River,WILDCAT,33.52702,-95.24043,,,unknown,plugged,plug,,,,,1989-01,5955,0,RRC well layers + Statewide API data,0
+TX,42-387-30417,CLARKSVILLE COTTON VALLEY UNIT #1WS,CLARKSVILLE COTTON VALLEY UNIT,1WS,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.5294,-95.11275,,,unknown,plugged,plug,,,,1992-07,1994-09,5744,0,RRC well layers + Statewide API data,0
+TX,42-387-30418,CLARKSVILLE COTTON VALLEY UNIT #2202,CLARKSVILLE COTTON VALLEY UNIT,2202,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.52989,-95.12654,,,injection,active,swd,,,,1993-10,,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30419,PEEK #1,PEEK,1,"SANTA FE MINERALS, INC.",387,Red River,WILDCAT,33.58107,-94.86925,,,unknown,plugged,plug,,,,,1989-05,5803,0,RRC well layers + Statewide API data,0
+TX,42-387-30420,CLARKSVILLE COTTON VALLEY UNIT #2203,CLARKSVILLE COTTON VALLEY UNIT,2203,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.5276,-95.12752,,,oil,active,well,,,,2012-10,,5750,0,RRC well layers + Statewide API data,0
+TX,42-387-30421,CLARKSVILLE COTTON VALLEY UNIT #2204,CLARKSVILLE COTTON VALLEY UNIT,2204,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53636,-95.11966,,,oil,active,well,,,,1993-05,,5575,0,RRC well layers + Statewide API data,0
+TX,42-387-30422,FRANZINA #1,FRANZINA,1,HINTON PRODUCTION COMPANY,387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.5301,-95.14438,,,unknown,plugged,plug,,,,,1989-10,5850,0,RRC well layers + Statewide API data,0
+TX,42-387-30423,GARY L. LANE #2,GARY L. LANE,2,RED RIVER OPERATING - MARK CECIL,387,Red River,D & L,33.80905,-95.22991,,,unknown,plugged,plug,,,,,1990-08,670,0,RRC well layers + Statewide API data,0
+TX,42-387-30424,"BARTON, HENRY #1","BARTON, HENRY",1,DIAMOND D OILFIELD SERVICES,387,Red River,I & L (PALUXY),33.64217,-95.18501,,,oil,plugged,plug,,,,1989-11,1994-06,1816,0,RRC well layers + Statewide API data,0
+TX,42-387-30425,"PIRTLE, H. D. #1","PIRTLE, H. D.",1,NEARBURG PRODUCING COMPANY,387,Red River,WILDCAT,33.38695,-95.18683,,,unknown,plugged,plug,,,,,1989-12,8300,0,RRC well layers + Statewide API data,0
+TX,42-387-30426,HENRY #2,HENRY,2,"BARTON, HENRY",387,Red River,I & L (PALUXY),33.64597,-95.18267,,,unknown,plugged,plug,,,,,1994-06,1850,0,RRC well layers + Statewide API data,0
+TX,42-387-30427,DAVIS UNIT #1,DAVIS UNIT,1,BRASFIELD OIL & GAS CO.,387,Red River,WILDCAT,33.61388,-94.87345,,,unknown,plugged,plug,,,,,1990-03,6000,0,RRC well layers + Statewide API data,0
+TX,42-387-30428,MITCHELL #1,MITCHELL,1,WAGNER & BROWN,387,Red River,WILDCAT,33.52962,-95.19868,33.52882,-95.19901,unknown,plugged,plug,,,,,1990-07,5450,1,RRC well layers + Statewide API data,0
+TX,42-387-30429,TITUS #1,TITUS,1,"MURPHY OIL USA, INC.",387,Red River,WILDCAT,33.54465,-94.83161,,,unknown,plugged,plug,,,,,1990-08,6080,0,RRC well layers + Statewide API data,0
+TX,42-387-30430,MORRIS #1,MORRIS,1,"CROW, DAVID",387,Red River,WILDCAT,33.51584,-94.80943,,,unknown,plugged,plug,,,,,1990-09,6800,0,RRC well layers + Statewide API data,0
+TX,42-387-30431,"BARTON, HENRY #3","BARTON, HENRY",3,DIAMOND D OILFIELD SERVICES,387,Red River,I & L (PALUXY),33.64806,-95.17521,,,unknown,plugged,plug,,,,,1994-09,1850,0,RRC well layers + Statewide API data,0
+TX,42-387-30432,"BARTON, HENRY #4","BARTON, HENRY",4,DIAMOND D OILFIELD SERVICES,387,Red River,I & L (PALUXY),33.64468,-95.18322,,,oil,plugged,plug,,,,1991-09,1994-06,1812,0,RRC well layers + Statewide API data,0
+TX,42-387-30433,JONES #1,JONES,1,"MURPHY OIL USA, INC",387,Red River,WILDCAT,33.54796,-94.83278,,,unknown,plugged,plug,,,,,1990-11,5622,0,RRC well layers + Statewide API data,0
+TX,42-387-30434,"THOMPSON, J. W. #6","THOMPSON, J. W.",6,"TOWNES, DON",387,Red River,I & L (PALUXY),33.79865,-95.23642,,,unknown,plugged,plug,,,,1991-06,2006-03,1893,0,RRC well layers + Statewide API data,0
+TX,42-387-30435,"WARD, A. #2","WARD, A.",2,"J B ENERGY, INC.",387,Red River,,33.52519,-95.23038,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30436,"BARTON, HENRY #5","BARTON, HENRY",5,DIAMOND D OILFIELD SERVICES,387,Red River,I & L (PALUXY),33.64658,-95.18355,,,unknown,plugged,plug,,,,,1994-06,1850,0,RRC well layers + Statewide API data,0
+TX,42-387-30437,JONES #1,JONES,1,"ROGERS, MIKE DRLG.",387,Red River,WC PARTEE,33.56188,-94.84446,,,unknown,plugged,plug,,,,,1991-06,5511,0,RRC well layers + Statewide API data,0
+TX,42-387-30438,"BARTON, HENRY #1A","BARTON, HENRY",1A,"LEWIS, KERRY W.",387,Red River,WILDCAT,33.64188,-95.1823,,,unknown,plugged,plug,,,,,1994-09,500,0,RRC well layers + Statewide API data,0
+TX,42-387-30439,JONES #2,JONES,2,SHULER DRILLING CO. INC.,387,Red River,WILDCAT,33.54644,-94.81746,,,unknown,plugged,plug,,,,,1991-11,5649,0,RRC well layers + Statewide API data,0
+TX,42-387-30440,MARVIN STEARMAN #1,MARVIN STEARMAN,1,HINTON PROUCTION CO.,387,Red River,WILDCAT,33.47055,-94.80871,,,unknown,plugged,plug,,,,,1992-08,7481,0,RRC well layers + Statewide API data,0
+TX,42-387-30441,CLARKSVILLE COTTON VALLEY UNIT #1305,CLARKSVILLE COTTON VALLEY UNIT,1305,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53899,-95.09782,,,oil,active,well,,,,1993-11,,5616,0,RRC well layers + Statewide API data,0
+TX,42-387-30442,"OLEN, JESSE #1","OLEN, JESSE",1,MERIDIAN OIL PROD. INC,387,Red River,WILDCAT,33.49044,-95.0327,,,unknown,plugged,plug,,,,,1994-02,8548,0,RRC well layers + Statewide API data,0
+TX,42-387-30443,CLARKSVILLE COTTON VALLEY UNIT #A 1WS,CLARKSVILLE COTTON VALLEY UNIT,A 1WS,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.52907,-95.11322,,,oil,active,well,,,,1994-07,,3370,0,RRC well layers + Statewide API data,0
+TX,42-387-30444,CLARKSVILLE COTTON VALLEY UNIT #802,CLARKSVILLE COTTON VALLEY UNIT,802,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54376,-95.08741,,,oil,active,well,,,,1995-11,,5588,0,RRC well layers + Statewide API data,0
+TX,42-387-30445,REEDER OIL UNIT #1,REEDER OIL UNIT,1,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.52185,-95.17612,,,oil,plugged,plug,,,,1995-03,2018-11,5690,0,RRC well layers + Statewide API data,0
+TX,42-387-30446,"COOPER ""A"" #1","COOPER ""A""",1,"OPTIMAL UTILITIES, INC.",387,Red River,TOPAZ (CLARKSVILLE),33.55253,-94.81642,,,oil,plugged,plug,,,,1995-04,2017-11,5525,0,RRC well layers + Statewide API data,0
+TX,42-387-30447,REEDER OIL UNIT #2,REEDER OIL UNIT,2,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.52059,-95.17956,,,oil,plugged,plug,,,,1999-04,2018-11,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30449,TOPAZ WATERFLOOD UNIT #13S,TOPAZ WATERFLOOD UNIT,13S,"TOPAZ MINERAL OPERATIONS, LLC",387,Red River,TOPAZ (CLARKSVILLE),33.55501,-94.83109,,,oil,plugged,plug,,,,1999-09,2012-05,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30450,REEDER OIL UNIT #7,REEDER OIL UNIT,7,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.51619,-95.17823,,,oil,plugged,plug,,,,1996-05,2018-12,5725,0,RRC well layers + Statewide API data,0
+TX,42-387-30451,"WOOLEY, VERA MAE #1","WOOLEY, VERA MAE",1,TEXAS ROYALTY CORP.,387,Red River,WILDCAT,33.56561,-95.07401,,,unknown,plugged,plug,,,,,1995-08,5502,0,RRC well layers + Statewide API data,0
+TX,42-387-30452,"COOPER ""C"" #3","COOPER ""C""",3,CALI CRUDE LLC,387,Red River,TOPAZ (CLARKSVILLE),33.5536,-94.82573,,,injection,active,swd,,,,2019-04,,5355,0,RRC well layers + Statewide API data,0
+TX,42-387-30453,BLANKENSHIP HEIRS #14,BLANKENSHIP HEIRS,14,CALI CRUDE LLC,387,Red River,TOPAZ (CLARKSVILLE),33.55637,-94.83494,,,oil,active,well,,,,1996-04,,5387,0,RRC well layers + Statewide API data,0
+TX,42-387-30454,KING HEIRS #1,KING HEIRS,1,GENESIS PRODUCING CO.,387,Red River,WILDCAT,33.56355,-94.94046,,,unknown,plugged,plug,,,,,1995-09,5150,0,RRC well layers + Statewide API data,0
+TX,42-387-30455,"COOPER, RONALD #4","COOPER, RONALD",4,GENESIS PRODUCING COMPANY,387,Red River,,33.55901,-94.83168,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30456,WEBB #1,WEBB,1,BARROW-SHAVER RESOURCES CO.,387,Red River,WILDCAT,33.55524,-94.80991,,,unknown,plugged,plug,,,,,1996-07,5328,0,RRC well layers + Statewide API data,0
+TX,42-387-30457,STUBBLEFIELD #1,STUBBLEFIELD,1,"LCT ENERGY, LP",387,Red River,SHELTON (COTTON VALLEY),33.50655,-95.23086,,,oil,active,well,,,,1996-06,,5800,0,RRC well layers + Statewide API data,0
+TX,42-387-30458,S.E. IOWA GRAIN #1,S.E. IOWA GRAIN,1,TEXAS ROYALTY CORP.,387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.5626,-95.06652,,,oil,plugged,plug,,,,1996-02,1996-05,5403,0,RRC well layers + Statewide API data,0
+TX,42-387-30459,"REEDER ""C"" #6 #1","REEDER ""C"" #6",1,GENESIS PRODUCING COMPANY,387,Red River,DOMINO (CLARKSVILLE),33.52201,-95.17019,,,oil,plugged,plug,,,,1999-03,2018-11,5600,0,RRC well layers + Statewide API data,0
+TX,42-387-30460,EDC ISBELL #1,EDC ISBELL,1,EDC ENERGY DEVELOPMENT CORP,387,Red River,WILDCAT,33.49347,-95.00893,33.49303,-95.01455,unknown,plugged,plug,,,,,1996-02,7941,1,RRC well layers + Statewide API data,0
+TX,42-387-30461,IOWA GRAIN #1,IOWA GRAIN,1,GENESIS PRODUCING COMPANY,387,Red River,WILDCAT,33.54424,-94.95057,,,unknown,plugged,plug,,,,,1996-01,5450,0,RRC well layers + Statewide API data,0
+TX,42-387-30462,FRICK #1,FRICK,1,"OPTIMAL UTILITIES, INC.",387,Red River,WILDCAT,33.49493,-95.26572,,,unknown,plugged,plug,,,,1996-03,2017-12,5620,0,RRC well layers + Statewide API data,0
+TX,42-387-30463,BLAKE #1,BLAKE,1,"UNITED OIL & MINERALS, INC.",387,Red River,WILDCAT,33.5299,-94.85496,,,unknown,plugged,plug,,,,1996-03,1999-11,5997,0,RRC well layers + Statewide API data,0
+TX,42-387-30464,REEDER OIL UNIT #5,REEDER OIL UNIT,5,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.52258,-95.16589,,,oil,plugged,plug,,,,1996-06,2019-08,5622,0,RRC well layers + Statewide API data,0
+TX,42-387-30465,BEAN #1,BEAN,1,TEXAS ROYALTY CORP.,387,Red River,WILDCAT,33.55979,-95.05022,,,unknown,plugged,plug,,,,,1996-04,5502,0,RRC well layers + Statewide API data,0
+TX,42-387-30466,CREMEEN #2,CREMEEN,2,TEXAS ROYALTY CORP.,387,Red River,WILDCAT,33.52067,-95.20054,,,unknown,plugged,plug,,,,,1996-07,5630,0,RRC well layers + Statewide API data,0
+TX,42-387-30467,MCLEAN #1,MCLEAN,1,"CLASSIC OIL & GAS, INC.",387,Red River,TOPAZ (CLARKSVILLE),33.55394,-94.83866,,,unknown,plugged,plug,,,,1999-09,2012-05,5445,0,RRC well layers + Statewide API data,0
+TX,42-387-30468,DUNCAN #1,DUNCAN,1,CALI CRUDE LLC,387,Red River,TOPAZ (CLARKSVILLE),33.55138,-94.81137,,,oil,active,well,,,,1997-01,,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30469,PARKS #1,PARKS,1,SONAT EXPLORATION CO.-TYLER,387,Red River,WILDCAT,33.55622,-94.82159,,,unknown,plugged,plug,,,,,1996-07,5400,0,RRC well layers + Statewide API data,0
+TX,42-387-30470,SMITH #1,SMITH,1,GENISIS PRODUCING COMPANY,387,Red River,WILDCAT,33.55314,-94.90414,,,unknown,plugged,plug,,,,,1996-07,5320,0,RRC well layers + Statewide API data,0
+TX,42-387-30472,CLARKSVILLE COTTON VALLEY UNIT #2101,CLARKSVILLE COTTON VALLEY UNIT,2101,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53027,-95.11627,,,injection,active,swd,,,,2014-04,,5650,0,RRC well layers + Statewide API data,0
+TX,42-387-30473,CLARKSVILLE COTTON VALLEY UNIT #1902,CLARKSVILLE COTTON VALLEY UNIT,1902,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53497,-95.10802,,,oil,active,well,,,,2013-01,,5726,0,RRC well layers + Statewide API data,0
+TX,42-387-30474,CLARKSVILLE COTTON VALLEY UNIT #1307,CLARKSVILLE COTTON VALLEY UNIT,1307,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53481,-95.09437,,,oil,active,well,,,,1996-11,,5780,0,RRC well layers + Statewide API data,0
+TX,42-387-30475,CLARKSVILLE COTTON VALLEY UNIT #1306,CLARKSVILLE COTTON VALLEY UNIT,1306,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.5402,-95.10235,,,oil,active,well,,,,1996-12,,5480,0,RRC well layers + Statewide API data,0
+TX,42-387-30476,REEDER OIL UNIT #6,REEDER OIL UNIT,6,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.518,-95.16762,,,oil,plugged,plug,,,,1996-08,2019-08,5710,0,RRC well layers + Statewide API data,0
+TX,42-387-30477,CLARKSVILLE COTTON VALLEY UNIT #1308,CLARKSVILLE COTTON VALLEY UNIT,1308,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54256,-95.09447,,,oil,active,well,,,,1996-10,,5585,0,RRC well layers + Statewide API data,0
+TX,42-387-30478,RUSSELL #1,RUSSELL,1,GENESIS PRODUCING COMPANY,387,Red River,WILDCAT,33.54889,-94.90575,,,unknown,plugged,plug,,,,,1996-08,5350,0,RRC well layers + Statewide API data,0
+TX,42-387-30479,ROZELL #1,ROZELL,1,"LCT ENERGY, LP",387,Red River,SHELTON (COTTON VALLEY),33.5009,-95.23442,,,oil,active,well,,,,1996-09,,6000,0,RRC well layers + Statewide API data,0
+TX,42-387-30480,CLARKSVILLE COTTON VALLEY UNIT #2206,CLARKSVILLE COTTON VALLEY UNIT,2206,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.52953,-95.12108,,,oil,active,well,,,,1997-02,,5688,0,RRC well layers + Statewide API data,0
+TX,42-387-30481,CLARKSVILLE COTTON VALLEY UNIT #201,CLARKSVILLE COTTON VALLEY UNIT,201,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54496,-95.08761,,,oil,active,well,,,,1997-03,,5530,0,RRC well layers + Statewide API data,0
+TX,42-387-30482,CLARKSVILLE COTTON VALLEY UNIT #2002,CLARKSVILLE COTTON VALLEY UNIT,2002,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53673,-95.10383,,,oil,plugged,plug,,,,1997-04,2003-04,5590,0,RRC well layers + Statewide API data,0
+TX,42-387-30483,CLARKSVILLE COTTON VALLEY UNIT #1903,CLARKSVILLE COTTON VALLEY UNIT,1903,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53228,-95.10971,,,injection,active,swd,,,,1997-07,,5626,0,RRC well layers + Statewide API data,0
+TX,42-387-30484,CLARKSVILLE COTTON VALLEY UNIT #1402,CLARKSVILLE COTTON VALLEY UNIT,1402,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54399,-95.10163,,,oil,active,well,,,,1997-01,,5480,0,RRC well layers + Statewide API data,0
+TX,42-387-30485,CLARKSVILLE COTTON VALLEY UNIT #1309,CLARKSVILLE COTTON VALLEY UNIT,1309,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54634,-95.09585,,,injection,active,swd,,,,1997-02,,5474,0,RRC well layers + Statewide API data,0
+TX,42-387-30486,COOPER #3A,COOPER,3A,"CLASSIC OIL & GAS, INC.",387,Red River,TOPAZ (CLARKSVILLE),33.55122,-94.8216,,,oil,plugged,plug,,,,1997-03,2012-05,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30487,BROOKSHIRE #2,BROOKSHIRE,2,TEXAS ROYALTY CORP.,387,Red River,TOPAZ (CLARKSVILLE),33.55249,-94.80128,,,oil,plugged,plug,,,,1996-11,2003-03,5475,0,RRC well layers + Statewide API data,0
+TX,42-387-30488,CLARKSVILLE COTTON VALLEY UNIT #2205,CLARKSVILLE COTTON VALLEY UNIT,2205,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53418,-95.12321,,,oil,active,well,,,,1996-09,,5543,0,RRC well layers + Statewide API data,0
+TX,42-387-30489,"UNDERWOOD ""A"" #1A","UNDERWOOD ""A""",1A,"LCT ENERGY, LP",387,Red River,SHELTON (COTTON VALLEY),33.50322,-95.23758,,,oil,active,well,,,,2000-04,,5768,0,RRC well layers + Statewide API data,0
+TX,42-387-30490,DEBERRY #1,DEBERRY,1,"TOWNES, DON",387,Red River,,33.50661,-95.22157,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30491,COOPER #5I,COOPER,5I,"CLASSIC OIL & GAS, INC.",387,Red River,TOPAZ (CLARKSVILLE),33.55039,-94.82549,,,oil,plugged,plug,,,,1999-02,2012-05,5525,0,RRC well layers + Statewide API data,0
+TX,42-387-30492,REEDER OIL UNIT #3,REEDER OIL UNIT,3,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.51962,-95.17621,,,oil,plugged,plug,,,,2000-01,2008-04,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30493,STUBBLEFIELD #2,STUBBLEFIELD,2,"TOWNES, DON",387,Red River,SHELTON (COTTON VALLEY),33.50347,-95.23452,,,unknown,plugged,plug,,,,,1996-12,5781,0,RRC well layers + Statewide API data,0
+TX,42-387-30494,"WARD, ALLAN SCOTT #1","WARD, ALLAN SCOTT",1,"OPTIMAL UTILITIES, INC.",387,Red River,SHELTON (COTTON VALLEY),33.50896,-95.23725,,,oil,plugged,plug,,,,1997-01,2017-12,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30495,WARTHAN #1,WARTHAN,1,"CLASSIC OIL & GAS, INC.",387,Red River,TOPAZ (CLARKSVILLE),33.55094,-94.80605,,,oil,plugged,plug,,,,1997-07,,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30496,WARTHAN OIL UNIT #2,WARTHAN OIL UNIT,2,SONAT EXPLORATION COMPANY -TYLER,387,Red River,,33.55263,-94.80812,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30497,HUDDLESTON #1,HUDDLESTON,1,"OPTIMAL UTILITIES, INC.",387,Red River,SHELTON (COTTON VALLEY),33.50223,-95.24392,,,oil,plugged,plug,,,,1997-04,2017-12,5710,0,RRC well layers + Statewide API data,0
+TX,42-387-30498,CLARKSVILLE COTTON VALLEY UNIT #1602,CLARKSVILLE COTTON VALLEY UNIT,1602,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53828,-95.11364,,,oil,active,well,,,,1997-02,,5480,0,RRC well layers + Statewide API data,0
+TX,42-387-30499,BARTLETT ESTATE #1,BARTLETT ESTATE,1,W.A.R. OPERATING LLP,387,Red River,SHELTON (COTTON VALLEY),33.50927,-95.2065,,,oil,plugged,plug,,,,1997-03,2014-08,5770,0,RRC well layers + Statewide API data,0
+TX,42-387-30500,MCLEAN #4,MCLEAN,4,"CLASSIC OIL & GAS, INC.",387,Red River,WILDCAT,33.55379,-94.8464,,,oil,plugged,plug,,,,1997-05,2012-04,5600,0,RRC well layers + Statewide API data,0
+TX,42-387-30501,"REEDER, WENDELL #1","REEDER, WENDELL",1,W.A.R. OPERATING LLP,387,Red River,SHELTON (COTTON VALLEY),33.50698,-95.19381,,,oil,plugged,plug,,,,1997-03,2020-01,6221,0,RRC well layers + Statewide API data,0
+TX,42-387-30502,LENNOX FOUNDATION #1,LENNOX FOUNDATION,1,BARROW-SHAVER RESOURCES CO.,387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53185,-95.13468,,,oil,plugged,plug,,,,1997-03,2009-10,5600,0,RRC well layers + Statewide API data,0
+TX,42-387-30503,CLARKSVILLE COTTON VALLEY UNIT #1501,CLARKSVILLE COTTON VALLEY UNIT,1501,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.5408,-95.10862,,,oil,active,well,,,,1997-05,,5492,0,RRC well layers + Statewide API data,0
+TX,42-387-30504,CLARKSVILLE COTTON VALLEY UNIT #2102,CLARKSVILLE COTTON VALLEY UNIT,2102,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53096,-95.10319,,,oil,active,well,,,,1997-05,,5740,0,RRC well layers + Statewide API data,0
+TX,42-387-30505,DUNCAN #2,DUNCAN,2,"CLASSIC OIL & GAS, INC.",387,Red River,TOPAZ (CLARKSVILLE),33.548,-94.81247,,,oil,plugged,plug,,,,1999-09,2012-05,5550,0,RRC well layers + Statewide API data,0
+TX,42-387-30506,A. MITCHELL #1,A. MITCHELL,1,"TOWNES, DON",387,Red River,WILDCAT,33.50077,-95.20697,,,unknown,plugged,plug,,,,,2006-02,275,0,RRC well layers + Statewide API data,0
+TX,42-387-30507,"CAROL, MARY #1","CAROL, MARY",1,"TOWNES, DON",387,Red River,,33.50093,-95.23085,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30508,KAPP UNIT #1,KAPP UNIT,1,GENESIS PRODUCTING COMPANY,387,Red River,WILDCAT,33.51824,-95.19423,,,unknown,plugged,plug,,,,,1997-04,5708,0,RRC well layers + Statewide API data,0
+TX,42-387-30509,RUFUS WARD JR #1,RUFUS WARD JR,1,"SPARTAN OPERATING CO., INC.",387,Red River,SHELTON (COTTON VALLEY),33.49923,-95.24076,,,unknown,plugged,plug,,,,,1997-05,276,0,RRC well layers + Statewide API data,0
+TX,42-387-30510,UNDERWOOD #2,UNDERWOOD,2,"SPARTAN OPERATING CO., INC.",387,Red River,DON TOWNES (JURASSIC),33.50241,-95.2412,,,unknown,plugged,plug,,,,,1997-05,5803,0,RRC well layers + Statewide API data,0
+TX,42-387-30511,LENNOX FOUNDATION #1,LENNOX FOUNDATION,1,"PALMER PETROLEUM, INC.",387,Red River,WILDCAT,33.53916,-95.02952,,,unknown,plugged,plug,,,,,1997-07,5796,0,RRC well layers + Statewide API data,0
+TX,42-387-30512,ODGEN #1,ODGEN,1,SONAT EXPLORATION COMPANY -TYLER,387,Red River,,33.55452,-94.85513,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30513,"WARD, RUFUS JR. #1X","WARD, RUFUS JR.",1X,"LCT ENERGY, LP",387,Red River,SHELTON (COTTON VALLEY),33.49925,-95.24086,,,injection,active,swd,,,,1997-07,,5780,0,RRC well layers + Statewide API data,0
+TX,42-387-30514,COOPER #8I,COOPER,8I,"CLASSIC OIL & GAS, INC.",387,Red River,TOPAZ (CLARKSVILLE),33.55261,-94.82383,,,unknown,plugged,plug,,,,1997-09,2005-04,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30515,REEDER #3,REEDER,3,TEXAS ROYALTY CORP.,387,Red River,,33.52588,-95.1662,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30516,BROOKSHIRE #1,BROOKSHIRE,1,TEXAS ROYALTY CORP.,387,Red River,TOPAZ (CLARKSVILLE),33.54975,-94.80144,,,oil,plugged,plug,,,,1997-09,2003-03,5550,0,RRC well layers + Statewide API data,0
+TX,42-387-30517,HILL TOP FARMS #1,HILL TOP FARMS,1,"WOOD OPERATING CO., INC.",387,Red River,WILDCAT,33.62259,-95.17673,,,unknown,plugged,plug,,,,,1997-09,4207,0,RRC well layers + Statewide API data,0
+TX,42-387-30518,TOPAZ WATERFLOOD UNIT #7,TOPAZ WATERFLOOD UNIT,7,"TOPAZ MINERAL OPERATIONS, LLC",387,Red River,TOPAZ (CLARKSVILLE),33.54872,-94.81633,,,oil,plugged,plug,,,,1999-09,2012-05,5530,0,RRC well layers + Statewide API data,0
+TX,42-387-30519,"COOPER ""B"" #9","COOPER ""B""",9,CALI CRUDE LLC,387,Red River,TOPAZ (CLARKSVILLE),33.55372,-94.82133,,,oil,active,well,,,,1997-08,,5400,0,RRC well layers + Statewide API data,0
+TX,42-387-30520,"COOPER ""D"" #6","COOPER ""D""",6,CALI CRUDE LLC,387,Red River,TOPAZ (CLARKSVILLE),33.55667,-94.8293,,,oil,active,well,,,,1997-10,,5400,0,RRC well layers + Statewide API data,0
+TX,42-387-30521,"MCLEAN ""A"" #3","MCLEAN ""A""",3,"CLASSIC OIL & GAS, INC.",387,Red River,TOPAZ (CLARKSVILLE),33.55678,-94.84219,,,oil,plugged,plug,,,,1997-10,2012-04,5450,0,RRC well layers + Statewide API data,0
+TX,42-387-30522,"COOPER ""B"" #10","COOPER ""B""",10,"CLASSIC OIL & GAS, INC.",387,Red River,TOPAZ (CLARKSVILLE),33.55379,-94.82986,,,oil,plugged,plug,,,,1999-09,2012-05,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30523,LENNOX FOUNDATION #2,LENNOX FOUNDATION,2,BARROW-SHAVER RESOURCES CO.,387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.5353,-95.13412,,,oil,plugged,plug,,,,1997-08,1999-03,5600,0,RRC well layers + Statewide API data,0
+TX,42-387-30524,LENNOX UNIT #1,LENNOX UNIT,1,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.51852,-95.15,,,oil,plugged,plug,,,,1997-08,2017-11,5826,0,RRC well layers + Statewide API data,0
+TX,42-387-30525,TRISSELL #1,TRISSELL,1,FORTSON OIL CO.,387,Red River,WILDCAT,33.56946,-95.0461,,,unknown,plugged,plug,,,,,1997-09,5380,0,RRC well layers + Statewide API data,0
+TX,42-387-30526,CASTLEBURY #1,CASTLEBURY,1,GENESIS PRODUCING COMPANY,387,Red River,,33.49735,-95.29046,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30527,"WARD, RUFUS JR. #2","WARD, RUFUS JR.",2,"LCT ENERGY, LP",387,Red River,SHELTON (COTTON VALLEY),33.49926,-95.23699,,,oil,active,well,,,,1997-10,,5805,0,RRC well layers + Statewide API data,0
+TX,42-387-30528,CASTLEBURY #2,CASTLEBURY,2,GENESIS PRODUCING CO.,387,Red River,WILDCAT,33.49735,-95.29423,,,unknown,plugged,plug,,,,,1997-08,5956,0,RRC well layers + Statewide API data,0
+TX,42-387-30529,LEDBETTER #2,LEDBETTER,2,"CLASSIC OIL & GAS, INC.",387,Red River,TOPAZ (CLARKSVILLE),33.55081,-94.83832,,,oil,plugged,plug,,,,1999-09,2012-05,5550,0,RRC well layers + Statewide API data,0
+TX,42-387-30530,UNDERWOOD #3,UNDERWOOD,3,"SPARTAN OPERATING COMPANY, INC.",387,Red River,,33.50281,-95.23758,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30531,LEGGETT #1,LEGGETT,1,"GILL OIL COMPANY, LP",387,Red River,SHELTON (COTTON VALLEY),33.50587,-95.22742,,,oil,active,well,,,,1997-10,,5800,0,RRC well layers + Statewide API data,0
+TX,42-387-30532,"SCHWEMBERGER, HANS #1","SCHWEMBERGER, HANS",1,SMITH OPERATING & MANAGEMENT CO.,387,Red River,,33.40241,-95.27748,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30533,HILL TOP FARMS #2,HILL TOP FARMS,2,"WOODS OPERATING CO., INC.",387,Red River,WILDCAT,33.62257,-95.17608,,,unknown,plugged,plug,,,,,1997-10,3500,0,RRC well layers + Statewide API data,0
+TX,42-387-30534,"LENNOX UNIT ""A"" #2","LENNOX UNIT ""A""",2,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.52176,-95.15182,,,oil,plugged,plug,,,,1997-12,2009-06,5729,0,RRC well layers + Statewide API data,0
+TX,42-387-30535,LENNOX #1,LENNOX,1,TEXAS ROYALTY CORP.,387,Red River,LENNOX (COTTON VALLEY CONGL.),33.56214,-95.07778,,,oil,plugged,plug,,,,1998-02,2013-08,5300,0,RRC well layers + Statewide API data,0
+TX,42-387-30536,FRANZINA #1,FRANZINA,1,GENESIS PRODUCING COMPANY,387,Red River,WILDCAT,33.52426,-95.14375,,,unknown,plugged,plug,,,,,1997-12,5710,0,RRC well layers + Statewide API data,0
+TX,42-387-30537,LEGGETT-DEBERRY #1 #1,LEGGETT-DEBERRY #1,1,"SPARTAN OPERATING CO.,INC.",387,Red River,WILDCAT,33.50659,-95.22423,,,unknown,plugged,plug,,,,,1998-01,5800,0,RRC well layers + Statewide API data,0
+TX,42-387-30538,IGO #1,IGO,1,GENESIS PRODUCING CO.,387,Red River,WILDCAT,33.49523,-95.24874,,,unknown,plugged,plug,,,,,1998-03,5750,0,RRC well layers + Statewide API data,0
+TX,42-387-30539,FOY #1,FOY,1,GENESIS PRODUCING CO.,387,Red River,WILDCAT,33.55428,-94.86355,,,unknown,plugged,plug,,,,,1998-03,5430,0,RRC well layers + Statewide API data,0
+TX,42-387-30541,"UNDERWOOD ""B"" #1","UNDERWOOD ""B""",1,"LCT ENERGY, LP",387,Red River,DON TOWNES (JURASSIC),33.50482,-95.23916,,,oil,active,well,,,,1998-06,,5794,0,RRC well layers + Statewide API data,0
+TX,42-387-30542,B. W. JONES #1,B. W. JONES,1,"PETRO. TECH. SERV., CO.",387,Red River,WILDCAT,33.56701,-94.88648,,,unknown,plugged,plug,,,,,1998-05,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30543,LENNOX FOUNDATION #4,LENNOX FOUNDATION,4,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.52152,-95.14182,,,oil,plugged,plug,,,,1998-07,2017-11,5775,0,RRC well layers + Statewide API data,0
+TX,42-387-30544,JONES #1,JONES,1,BARROW-SHAVER RESOURCES CO.,387,Red River,"HEAVY ""O"" (PALUXY)",33.52094,-94.95058,,,oil,plugged,plug,,,,1998-07,1999-07,6100,0,RRC well layers + Statewide API data,0
+TX,42-387-30545,GILL B #1,GILL B,1,J B ENERGY,387,Red River,SHELTON (COTTON VALLEY),33.51129,-95.21668,,,unknown,plugged,plug,,,,,1998-07,4880,0,RRC well layers + Statewide API data,0
+TX,42-387-30546,CLUTTER JOE PAUL #1,CLUTTER JOE PAUL,1,"WOODS OPERATING CO, INC.",387,Red River,WILDCAT,33.61939,-95.15612,,,unknown,plugged,plug,,,,,1998-07,4200,0,RRC well layers + Statewide API data,0
+TX,42-387-30547,"REEDER ""B"" #5","REEDER ""B""",5,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.51964,-95.15846,,,oil,plugged,plug,,,,1998-07,2019-08,5730,0,RRC well layers + Statewide API data,0
+TX,42-387-30548,LENNOX #2,LENNOX,2,"TEXAS ROYALTY, CORP.",387,Red River,"LENNOX (COTTON VALLEY, CONGL.)",33.55836,-95.08299,,,unknown,plugged,plug,,,,,1998-09,5376,0,RRC well layers + Statewide API data,0
+TX,42-387-30549,ABERNATHY #1,ABERNATHY,1,SMITH OPERATING & MANAGEMENT CO.,387,Red River,WILDCAT,33.41721,-95.26754,,,unknown,plugged,plug,,,,,1998-08,7200,0,RRC well layers + Statewide API data,0
+TX,42-387-30550,"KELTY, HAZEL JO #1","KELTY, HAZEL JO",1,"WOODS OPERATING CO., INC.",387,Red River,WILDCAT,33.62452,-95.18447,,,unknown,plugged,plug,,,,,1998-07,4200,0,RRC well layers + Statewide API data,0
+TX,42-387-30551,"GILL ""B"" #1R","GILL ""B""",1R,"J B ENERGY, INC.",387,Red River,,33.51129,-95.21653,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30552,"GILL ""B"" #2R","GILL ""B""",2R,"OPTIMAL UTILITIES, INC.",387,Red River,SHELTON (COTTON VALLEY),33.51125,-95.21663,,,oil,plugged,plug,,,,1998-09,2017-11,5802,0,RRC well layers + Statewide API data,0
+TX,42-387-30553,VESSELS #1,VESSELS,1,FELDERHOFF PRODUCTION COMPANY,387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.54739,-95.10119,,,oil,plugged,plug,,,,1999-07,2009-03,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30554,LONG TRUST #1,LONG TRUST,1,BARROW-SHAVER RESOURCES CO.,387,Red River,"HEAVY ""O"" (PALUXY)",33.52039,-94.94621,,,unknown,plugged,plug,,,,,1999-06,2800,0,RRC well layers + Statewide API data,0
+TX,42-387-30555,"LENNOX FOUNDATION ""B"" #6","LENNOX FOUNDATION ""B""",6,GENESIS PRODUCINGCOMPANY,387,Red River,WILDCAT,33.52179,-95.12104,,,unknown,plugged,plug,,,,,1999-11,5900,0,RRC well layers + Statewide API data,0
+TX,42-387-30556,FASKEN #1,FASKEN,1,GRAYROCK CORPORATION,387,Red River,WILDCAT,33.72698,-95.28604,,,unknown,plugged,plug,,,,,2000-07,2922,0,RRC well layers + Statewide API data,0
+TX,42-387-30557,"LENNOX UNIT ""C"" #3","LENNOX UNIT ""C""",3,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.51908,-95.14536,,,oil,plugged,plug,,,,2011-07,2017-11,5750,0,RRC well layers + Statewide API data,0
+TX,42-387-30558,KAPP #1,KAPP,1,"FOSTER, STEVEN CONSTRUCTION",387,Red River,I & L (PALUXY),33.53304,-95.18604,,,oil,shut_in,well,,,,2002-06,,1283,0,RRC well layers + Statewide API data,0
+TX,42-387-30559,LENNOX FOUNDATION #1,LENNOX FOUNDATION,1,ROOSTH PRODUCTION CO.,387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.89162,-95.11443,,,unknown,plugged,plug,,,,,2002-08,5676,0,RRC well layers + Statewide API data,0
+TX,42-387-30560,RED RIVER COUNTRY CLUB #1,RED RIVER COUNTRY CLUB,1,"TEXAS CRUDE OPERATOR, INC.",387,Red River,WILDCAT,33.52692,-95.05537,,,unknown,plugged,plug,,,,,2001-11,6050,0,RRC well layers + Statewide API data,0
+TX,42-387-30561,KAPP #2,KAPP,2,"FOSTER, STEVEN CONSTRUCTION",387,Red River,,33.53434,-95.18533,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30562,RUSSELL #1,RUSSELL,1,S.E.D.I.,387,Red River,WILDCAT,33.54815,-94.91735,,,unknown,plugged,plug,,,,,2002-06,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30563,INGRAM #1,INGRAM,1,NEWFIELD EXPL. MID-CON. INC,387,Red River,WILDCAT,33.55337,-95.03122,,,unknown,plugged,plug,,,,,2002-08,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30564,"WHITEMAN, SFT #1 #1","WHITEMAN, SFT #1",1,"STF AMERICA, LLC",387,Red River,WILDCAT,33.677,-95.01375,,,unknown,plugged,plug,,,,,2003-09,3480,0,RRC well layers + Statewide API data,0
+TX,42-387-30565,ALLEY #1,ALLEY,1,GRAYSON PETROLEUM COMPANY,387,Red River,I & L (PALUXY),33.56086,-95.27783,,,unknown,plugged,plug,,,,,2003-07,2376,0,RRC well layers + Statewide API data,0
+TX,42-387-30566,RUSSELL #1,RUSSELL,1,ROOSTH PRODUCTION CO.,387,Red River,WILDCAT,33.53637,-94.90494,,,unknown,plugged,plug,,,,,2004-11,6000,0,RRC well layers + Statewide API data,0
+TX,42-387-30567,BARKER #1,BARKER,1,BUFFCO PRODUCTION INC.,387,Red River,WILDCAT,33.51932,-95.24216,,,unknown,plugged,plug,,,,,2003-09,5300,0,RRC well layers + Statewide API data,0
+TX,42-387-30568,WARD #1,WARD,1,"GILL OIL COMPANY, LP",387,Red River,,33.50433,-95.21384,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30569,DEBERRY #1,DEBERRY,1,"GILL OIL COMPANY, LP",387,Red River,WILDCAT,33.50366,-95.21433,,,unknown,plugged,plug,,,,,2005-12,768,0,RRC well layers + Statewide API data,0
+TX,42-387-30570,LENNOX #5,LENNOX,5,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.52602,-95.13541,,,oil,plugged,plug,,,,2005-12,2019-08,5761,0,RRC well layers + Statewide API data,0
+TX,42-387-30571,LENNOX FOUNDATION #6,LENNOX FOUNDATION,6,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.52399,-95.13898,,,unknown,plugged,plug,,,,,2005-10,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30572,WILLIAMS & WARD #1,WILLIAMS & WARD,1,"REEDER, WENDELL A.",387,Red River,WILDCAT,33.51205,-95.20504,,,unknown,plugged,plug,,,,,2004-10,877,0,RRC well layers + Statewide API data,0
+TX,42-387-30573,CREMEEN & WARD #2,CREMEEN & WARD,2,"REEDER, WENDELL A.",387,Red River,,33.51601,-95.20046,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30574,DONALDSON #1,DONALDSON,1,BIG RUN PRODUCTION COMPANY,387,Red River,WILDCAT,33.45242,-94.96402,,,unknown,plugged,plug,,,,,2006-11,5100,0,RRC well layers + Statewide API data,0
+TX,42-387-30575,RED RIVER UNIT #1,RED RIVER UNIT,1,"CHOLLA PETROLEUM, INC.",387,Red River,WILDCAT,33.54568,-95.05568,,,unknown,plugged,plug,,,,,2006-10,5619,0,RRC well layers + Statewide API data,0
+TX,42-387-30576,CALVIN #1,CALVIN,1,"LEACH, D. L. JR.",387,Red River,WILDCAT,33.81255,-95.2842,,,unknown,plugged,plug,,,,,2006-11,3533,0,RRC well layers + Statewide API data,0
+TX,42-387-30577,"WALKER, T. #1","WALKER, T.",1,"LCT ENERGY, LP",387,Red River,WILDCAT,33.79016,-95.28581,,,unknown,plugged,plug,,,,,2007-10,18515,0,RRC well layers + Statewide API data,0
+TX,42-387-30578,G.B. 038-1-02 #2,G.B. 038-1-02,2,"ATMOS ENERGY CORP., MID-TEX DIV.",387,Red River,,33.41991,-95.17899,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30579,G. B. 038-1-15 #15,G. B. 038-1-15,15,"ATMOS ENERGY CORP., MID-TEX DIV.",387,Red River,,33.563,-95.25172,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30580,FINN #1,FINN,1,"CREST RESOURCES, INC.",387,Red River,WILDCAT,33.55127,-95.05812,,,unknown,plugged,plug,,,,,2007-10,5525,0,RRC well layers + Statewide API data,0
+TX,42-387-30581,SFL UNIT #1,SFL UNIT,1,84 ENERGY LLC,387,Red River,LENNOX (COTTON VALLEY CONGL.),33.55038,-95.08095,,,oil,active,well,,,,2008-04,,5800,0,RRC well layers + Statewide API data,0
+TX,42-387-30582,FREEMAN #1,FREEMAN,1,"C. W. RESOURCES, INC.",387,Red River,WILDCAT,33.46652,-94.80764,,,unknown,plugged,plug,,,,,2008-05,7500,0,RRC well layers + Statewide API data,0
+TX,42-387-30583,SFL UNIT #2H,SFL UNIT,2H,84 ENERGY LLC,387,Red River,LENNOX (COTTON VALLEY CONGL.),33.55202,-95.07927,33.5556,-95.07403,oil,active,well,,,,2009-03,,5129,1,RRC well layers + Statewide API data,0
+TX,42-387-30584,JERRY WARD JR #1,JERRY WARD JR,1,"WARD, JERRY AND RUFUS OPERATING",387,Red River,WILDCAT,33.55412,-95.17121,,,unknown,plugged,plug,,,,,2012-08,700,0,RRC well layers + Statewide API data,0
+TX,42-387-30585,CONNOR B #1,CONNOR B,1,"LCT ENERGY, LP",387,Red River,,33.50322,-95.23939,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30586,HOWISON ESTATE #1,HOWISON ESTATE,1,"WARD, JERRY AND RUFUS OPERATING",387,Red River,WILDCAT,33.48839,-95.21535,,,unknown,plugged,plug,,,,,2011-06,1013,0,RRC well layers + Statewide API data,0
+TX,42-387-30587,SFL UNIT #3H,SFL UNIT,3H,84 ENERGY LLC,387,Red River,LENNOX (COTTON VALLEY CONGL.),33.55191,-95.06792,33.56214,-95.06975,oil,active,well,,,,2017-01,,5288,1,RRC well layers + Statewide API data,0
+TX,42-387-30588,GRANGER #1,GRANGER,1,"3-T EXPLORATION, INC.",387,Red River,WILDCAT,33.63476,-94.85345,,,unknown,plugged,plug,,,,,2011-03,5500,0,RRC well layers + Statewide API data,0
+TX,42-387-30590,LENNOX FOUNDATION D #7,LENNOX FOUNDATION D,7,"TMR EXPLORATION, INC.",387,Red River,DOMINO (CLARKSVILLE),33.52769,-95.13879,,,oil,plugged,plug,,,,2011-07,2019-08,5800,0,RRC well layers + Statewide API data,0
+TX,42-387-30591,REEDER OIL UNIT #8,REEDER OIL UNIT,8,"TMR EXPLORATION, INC.",387,Red River,,33.52102,-95.16586,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30592,DEBERRY #1,DEBERRY,1,"HAGEMAN ENERGY, LLC",387,Red River,WILDCAT,33.50634,-95.20425,,,unknown,plugged,plug,,,,,2011-10,3404,0,RRC well layers + Statewide API data,0
+TX,42-387-30593,DEBERRY #2,DEBERRY,2,"HAGEMAN ENERGY, LLC",387,Red River,,33.50467,-95.20429,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30594,DEBERRY #3,DEBERRY,3,"HAGEMAN ENERGY, LLC",387,Red River,WILDCAT,33.50662,-95.2208,,,unknown,plugged,plug,,,,,2012-01,6004,0,RRC well layers + Statewide API data,0
+TX,42-387-30595,JERRY & RUFUS WARD #1,JERRY & RUFUS WARD,1,"HAGEMAN ENERGY, LLC",387,Red River,SHELTON (COTTON VALLEY),33.50909,-95.23363,,,oil,plugged,plug,,,,2012-05,2013-03,6502,0,RRC well layers + Statewide API data,0
+TX,42-387-30596,BANTA #1,BANTA,1,PALMER PETROLEUM INC.,387,Red River,WILDCAT,33.4522,-94.83875,,,unknown,plugged,plug,,,,,2012-07,7858,0,RRC well layers + Statewide API data,0
+TX,42-387-30597,COOPER #2E,COOPER,2E,CALI CRUDE LLC,387,Red River,TOPAZ (CLARKSVILLE),33.55197,-94.81449,,,oil,active,well,,,,2013-05,,5450,0,RRC well layers + Statewide API data,0
+TX,42-387-30598,COOPER #1F,COOPER,1F,TECHNOLOGY & ENGR. CAREERS INC.,387,Red River,,33.55355,-94.8197,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30599,NICHOLS #1,NICHOLS,1,"SDG OPERATING COMPANY, INC",387,Red River,WILDCAT,33.85473,-95.05945,,,unknown,plugged,plug,,,,,2013-04,2500,0,RRC well layers + Statewide API data,0
+TX,42-387-30600,E30 #8,E30,8,"ATMOS ENERGY CORP., MID-TEX DIV.",387,Red River,,33.58839,-94.92062,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30601,CLARKSVILLE COTTON VALLEY UNIT #1310,CLARKSVILLE COTTON VALLEY UNIT,1310,"SND OPERATING, L.L.C.",387,Red River,CLARKSVILLE (COTTON VALLEY SAND),33.53698,-95.10272,,,oil,active,well,,,,2014-07,,5621,0,RRC well layers + Statewide API data,0
+TX,42-387-30603,O38-1 #18,O38-1,18,"ATMOS ENERGY CORP., MID-TEX DIV.",387,Red River,,33.61285,-95.19734,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30604,O38-1 #8,O38-1,8,"ATMOS ENERGY CORP., MID-TEX DIV.",387,Red River,,33.49178,-95.24288,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-30605,ROZELL #2,ROZELL,2,"LCT ENERGY, LP",387,Red River,SHELTON (COTTON VALLEY),33.50108,-95.23388,,,oil,active,well,,,,2017-01,,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30606,"UNDERWOOD ""A"" #2","UNDERWOOD ""A""",2,"LCT ENERGY, LP",387,Red River,SHELTON (COTTON VALLEY),33.50353,-95.23685,,,oil,active,well,,,,2017-05,,5690,0,RRC well layers + Statewide API data,0
+TX,42-387-30607,"UNDERWOOD ""B"" #3","UNDERWOOD ""B""",3,"LCT ENERGY, LP",387,Red River,DON TOWNES (JURASSIC),33.50496,-95.23852,,,oil,active,well,,,,2017-05,,5580,0,RRC well layers + Statewide API data,0
+TX,42-387-30608,STUBBLEFIELD #2,STUBBLEFIELD,2,"LCT ENERGY, LP",387,Red River,SHELTON (COTTON VALLEY),33.50646,-95.23183,,,oil,shut_in,well,,,,2023-01,,5694,0,RRC well layers + Statewide API data,0
+TX,42-387-30609,CONWAY #1,CONWAY,1,BROOKS PETROLEUM COMPANY,387,Red River,CLARKSVILLE (COTTON VALLEY SAND,33.56067,-95.09191,,,unknown,plugged,plug,,,,,2017-08,5600,0,RRC well layers + Statewide API data,0
+TX,42-387-30610,PACE #1,PACE,1,BROOKS PETROLEUM COMPANY,387,Red River,CLARKSVILLE(COTTON VALLEY SAND),33.57819,-95.0354,,,unknown,plugged,plug,,,,,2017-08,5600,0,RRC well layers + Statewide API data,0
+TX,42-387-30611,RODGERS #1,RODGERS,1,BROOKS PETROLEUM COMPANY,387,Red River,CLARKSVILLE (COTTON VALLEY SAND,33.59022,-95.02322,,,unknown,plugged,plug,,,,,2018-01,5025,0,RRC well layers + Statewide API data,0
+TX,42-387-30612,LENNOX #1,LENNOX,1,"MACHIN & ASSOCIATES, INC.",387,Red River,DOMINO (CLARKSVILLE),33.52219,-95.15155,33.52221,-95.15156,unknown,permit,well,,,,2021-10,,5700,0,RRC well layers + Statewide API data,0
+TX,42-387-30613,REEDER #1,REEDER,1,"MACHIN & ASSOCIATES, INC.",387,Red River,DOMINO (CLARKSVILLE),33.52185,-95.15484,,,unknown,plugged,plug,,,,,2023-04,5711,0,RRC well layers + Statewide API data,0
+TX,42-387-30614,FRANZINA #1,FRANZINA,1,"MACHIN & ASSOCIATES, INC.",387,Red River,,33.52349,-95.14697,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-80003,"JONES, OLA MAE #100","JONES, OLA MAE",100,"GLASS, DALE & SMITH, CLAUDE",387,Red River,BUZBEE,33.64124,-95.18298,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-80006,"LANE, GARY L. #1","LANE, GARY L.",1,"DACUS, KIM FAMILY CO.",387,Red River,DERON (GLEN ROSE),33.8091,-95.22927,,,oil,plugged,plug,,,,1981-11,1986-10,1786,0,RRC well layers + Statewide API data,0
+TX,42-387-80010,"STROBLE, ROSS #2","STROBLE, ROSS",2,"GLASS, DALE",387,Red River,,33.61581,-95.20313,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-80011,"STROBLE, ROSS ""A"" #2","STROBLE, ROSS ""A""",2,TEXAS INTERNATIONAL GAS & OIL IN,387,Red River,I & L (PALUXY),33.61336,-95.2011,,,unknown,plugged,plug,,,,,1991-04,,0,RRC well layers + Statewide API data,0
+TX,42-387-80012,"SOMERVILLE, EMILY #1","SOMERVILLE, EMILY",1,"DON-DALE, INC.",387,Red River,,33.80203,-95.23238,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-387-80018,"BARTON, HENRY #1","BARTON, HENRY",1,"TOWNES, GENE",387,Red River,I & L (PALUXY),33.64068,-95.18532,,,oil,plugged,plug,,,,1987-11,1988-11,1797,0,RRC well layers + Statewide API data,0
+TX,42-387-80022,,,1,,387,Red River,,33.76477,-95.03058,,,unknown,plugged,plug,,,,,1994-10,2100,0,RRC well layers + Statewide API data,0

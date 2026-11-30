@@ -1,0 +1,22 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-119-30096,"SCOTT, T.J. #1","SCOTT, T.J.",1,"REBICH, ELI",119,Delta,WILDCAT,33.41115,-95.52938,,,unknown,plugged,plug,,,,,1984-02,1317,0,RRC well layers + Statewide API data,0
+TX,42-119-30099,"MERRICK, ANICE M. #1","MERRICK, ANICE M.",1,GIBSON DRLG. CO.,119,Delta,,33.40013,-95.84107,,,unknown,plugged,plug,,,,,1979-02,,0,RRC well layers + Statewide API data,0
+TX,42-119-30100,"HAMMER, D. B. #1","HAMMER, D. B.",1,"ROBERTS & HAMMACK, INC.",119,Delta,,33.27213,-95.79209,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-119-30101,"WATERS, ZETTIE #2","WATERS, ZETTIE",2,"PALMER, JOHN T.",119,Delta,,33.39855,-95.82563,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-119-30102,"FOSTER, EUDORA ETAL #1","FOSTER, EUDORA ETAL",1,"MULLINS, J.J.",119,Delta,,33.46722,-95.76206,,,unknown,plugged,plug,,,,,1980-04,,0,RRC well layers + Statewide API data,0
+TX,42-119-30103,"ROGERS, WM. CHESTER ET AL #1","ROGERS, WM. CHESTER ET AL",1,IMC EXPLORATON CO.,119,Delta,,33.34009,-95.70786,,,unknown,plugged,plug,,,,,1981-08,,0,RRC well layers + Statewide API data,0
+TX,42-119-30105,BLACKWELL #1,BLACKWELL,1,BORDER EXPLORATION CO.,119,Delta,,33.35973,-95.68046,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
+TX,42-119-30108,LUNA #1,LUNA,1,"SULPHUR RIVER EXPLORATION, INC.",119,Delta,SULPHUR RIVER (SMACKOVER),33.2855,-95.76641,33.28425,-95.76841,oil,plugged,plug,,,,1984-04,1992-02,8961,1,RRC well layers + Statewide API data,0
+TX,42-119-30109,"LUNA ""A"" #1","LUNA ""A""",1,WESSELY ENERGY COMPANY,119,Delta,SULPHUR RIVER (SMACKOVER),33.28314,-95.77273,33.28373,-95.77379,oil,plugged,plug,,,,1984-09,1987-09,8915,1,RRC well layers + Statewide API data,0
+TX,42-119-30110,STEGALL #1,STEGALL,1,THE ANSCHUTZ CORP.,119,Delta,WILDCAT,33.44738,-95.73323,,,unknown,plugged,plug,,,,,1984-08,7000,0,RRC well layers + Statewide API data,0
+TX,42-119-30111,HUFFMAN #1,HUFFMAN,1,CENERGY EXPLORATION,119,Delta,WILDCAT,33.25064,-95.85582,,,unknown,plugged,plug,,,,,1984-10,9500,0,RRC well layers + Statewide API data,0
+TX,42-119-30112,"LEONARD, O.P. #1","LEONARD, O.P.",1,HUDSON RESOURCES CORPORATION,119,Delta,WILDCAT,33.3727,-95.41198,,,unknown,plugged,plug,,,,,1984-12,8393,0,RRC well layers + Statewide API data,0
+TX,42-119-30113,WILLEY #1,WILLEY,1,TXO PRODUCTION CORP.,119,Delta,WILDCAT,33.26632,-95.83628,,,unknown,plugged,plug,,,,,1986-03,9415,0,RRC well layers + Statewide API data,0
+TX,42-119-30114,KURN #1,KURN,1,BASIN OPERATING,119,Delta,WILDCAT,33.2683,-95.81505,,,unknown,plugged,plug,,,,,1988-06,9200,0,RRC well layers + Statewide API data,0
+TX,42-119-30115,"FOUST, JOE C. #1","FOUST, JOE C.",1,EXXON CORPORATION,119,Delta,WILDCAT,33.46619,-95.65263,,,unknown,plugged,plug,,,,,1988-10,6187,0,RRC well layers + Statewide API data,0
+TX,42-119-30116,"CHANDLER, EUTAH #1","CHANDLER, EUTAH",1,FAIR OIL COMPANY,119,Delta,WILDCAT,33.38909,-95.44298,,,unknown,plugged,plug,,,,,1989-09,7960,0,RRC well layers + Statewide API data,0
+TX,42-119-30117,"SCOTT, JACK #1","SCOTT, JACK",1,HELMER ENERGY,119,Delta,WILDCAT,33.39668,-95.52685,,,oil,plugged,plug,,,,1989-12,1990-02,1450,0,RRC well layers + Statewide API data,0
+TX,42-119-30118,OLSON #1,OLSON,1,SONAT EXPLORATION COMPANY-TYLER,119,Delta,WILDCAT,33.45597,-95.82885,,,unknown,plugged,plug,,,,,1998-11,6400,0,RRC well layers + Statewide API data,0
+TX,42-119-30119,016-22 #1,016-22,1,"ATMOS ENERGY CORP., MID-TEX DIV.",119,Delta,,33.38148,-95.69598,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-119-30120,016-23 #1,016-23,1,"ATMOS ENERGY CORP., MID-TEX DIV.",119,Delta,,33.39729,-95.68741,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-119-30121,016-24 #1,016-24,1,"ATMOS ENERGY CORP., MID-TEX DIV.",119,Delta,,33.4144,-95.67675,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0

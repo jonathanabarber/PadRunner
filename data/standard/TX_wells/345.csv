@@ -1,0 +1,215 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-345-00002,TONGUE RIVER RANCH #108,TONGUE RIVER RANCH,108,CONDOR PETROLEUM CO.,345,Motley,WILDCAT,33.93521,-100.54949,,,unknown,plugged,plug,,,,,1984-02,5700,0,RRC well layers + Statewide API data,0
+TX,42-345-00007,"HAWLEY, BEN #2D","HAWLEY, BEN",2D,"BROOKS, E. B., JR.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.90257,-100.77217,,,unknown,plugged,plug,,,,,1998-03,4244,0,RRC well layers + Statewide API data,0
+TX,42-345-00031,,,1,,345,Motley,,33.89745,-100.77193,,,unknown,plugged,plug,,,,,1992-03,4260,0,RRC well layers + Statewide API data,0
+TX,42-345-00173,,,1,,345,Motley,,33.88869,-100.87723,,,unknown,plugged,plug,,,,,1993-08,4644,0,RRC well layers + Statewide API data,0
+TX,42-345-00177,,,1,COBRA OIL & GAS CORPORATION,345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.89314,-100.81101,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-00179,"SCOTT, O. C. #1","SCOTT, O. C.",1,HAMILTON BROTHERS,345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.89072,-100.83699,,,injection,plugged,plug,,,,,1984-03,1700,0,RRC well layers + Statewide API data,0
+TX,42-345-00180,,,1,,345,Motley,,33.89495,-100.87123,,,unknown,plugged,plug,,,,,1992-12,2873,0,RRC well layers + Statewide API data,0
+TX,42-345-00181,"SCOTT, O. C. #2","SCOTT, O. C.",2,HAMILTON BROTHERS,345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.88973,-100.83079,33.88973,-100.8308,oil,plugged,plug,,,,,2002-09,4215,0,RRC well layers + Statewide API data,0
+TX,42-345-00184,"COOPER, J. W. #1","COOPER, J. W.",1,"GEOMARK RESOURCES, L.L.C.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.88604,-100.80302,,,oil,plugged,plug,,,,,2000-06,4320,0,RRC well layers + Statewide API data,0
+TX,42-345-00185,"COOPER, J. W. #2","COOPER, J. W.",2,"GEOMARK RESOURCES, L.L.C.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.88822,-100.80641,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-00186,,,1,,345,Motley,,33.89677,-100.71601,,,unknown,plugged,plug,,,,,1993-08,5000,0,RRC well layers + Statewide API data,0
+TX,42-345-00187,"HAWLEY, BEN #1","HAWLEY, BEN",1,"BROOKS, E. B., JR.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.90042,-100.77207,,,oil,plugged,plug,,,,,1998-03,4185,0,RRC well layers + Statewide API data,0
+TX,42-345-00189,,,1,,345,Motley,,33.88955,-100.78149,,,unknown,plugged,plug,,,,,1992-04,4410,0,RRC well layers + Statewide API data,0
+TX,42-345-00190,"SANDERS, G. C. #1","SANDERS, G. C.",1,"ROGERS, S. K. OIL, INC.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.88649,-100.79903,,,oil,plugged,plug,,,,,2000-06,4224,0,RRC well layers + Statewide API data,0
+TX,42-345-00191,"SANDERS, G. C. #2","SANDERS, G. C.",2,"ROGERS, S. K. OIL, INC.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.88678,-100.79668,,,oil,plugged,plug,,,,,2000-06,4250,0,RRC well layers + Statewide API data,0
+TX,42-345-00193,"BRANDON, C. R. #1","BRANDON, C. R.",1,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.89745,-100.75934,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-00194,"BRANDON, C. R. ""B"" #1","BRANDON, C. R. ""B""",1,"GEOMARK RESOURCES, L.L.C.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.89045,-100.79992,,,injection,active,swd,,,,1991-01,,6215,0,RRC well layers + Statewide API data,0
+TX,42-345-00196,"BRANDON, FRED E. #1","BRANDON, FRED E.",1,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.89355,-100.75545,,,injection,active,swd,,,,2002-10,,6123,0,RRC well layers + Statewide API data,0
+TX,42-345-00197,"BRANDON, FRED E. #2D","BRANDON, FRED E.",2D,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.89476,-100.762,,,oil,shut_in,well,,,,1996-06,,4307,0,RRC well layers + Statewide API data,0
+TX,42-345-00200,"CAMPBELL, O. C. ""A"" #1D","CAMPBELL, O. C. ""A""",1D,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.89003,-100.75886,,,unknown,plugged,plug,,,,,1982-06,4280,0,RRC well layers + Statewide API data,0
+TX,42-345-00205,"PAYNE, A. W. ""B"" #1","PAYNE, A. W. ""B""",1,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.90495,-100.76263,,,unknown,dry,plug,,,,1984-12,,4201,0,RRC well layers + Statewide API data,0
+TX,42-345-00207,"VAN EMAN, MARTHA #1","VAN EMAN, MARTHA",1,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.89597,-100.75145,,,oil,plugged,plug,,,,,1995-06,4166,0,RRC well layers + Statewide API data,0
+TX,42-345-00209,"PAYNE, A. W. ""A"" #1","PAYNE, A. W. ""A""",1,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.90052,-100.75494,,,oil,plugged,plug,,,,,1995-06,4224,0,RRC well layers + Statewide API data,0
+TX,42-345-00210,"PAYNE, AVERY #1","PAYNE, AVERY",1,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.90137,-100.76307,,,oil,active,well,,,,1984-07,,4238,0,RRC well layers + Statewide API data,0
+TX,42-345-00211,"PAYNE, AVERY #2","PAYNE, AVERY",2,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.90048,-100.76674,,,oil,plugged,plug,,,,,1995-06,4237,0,RRC well layers + Statewide API data,0
+TX,42-345-00215,,,1,,345,Motley,,33.89689,-100.82796,,,unknown,plugged,plug,,,,,1992-04,4200,0,RRC well layers + Statewide API data,0
+TX,42-345-00216,"BROOKS, C. F. #2","BROOKS, C. F.",2,"ROGERS, S. K. OIL, INC.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.89303,-100.8164,,,oil,plugged,plug,,,,,1995-06,4205,0,RRC well layers + Statewide API data,0
+TX,42-345-00217,"HAMILTON, J. A. #1","HAMILTON, J. A.",1,"ROGERS, S. K. OIL, INC.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.89029,-100.82272,,,oil,plugged,plug,,,,,1995-08,4247,0,RRC well layers + Statewide API data,0
+TX,42-345-00218,"HAMILTON, J. A. #3","HAMILTON, J. A.",3,"ROGERS, S. K. OIL, INC.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.88884,-100.81884,,,oil,plugged,plug,,,,,2003-11,4180,0,RRC well layers + Statewide API data,0
+TX,42-345-00219,"HAMILTON, J. A. #2","HAMILTON, J. A.",2,"ROGERS, S. K. OIL, INC.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.89038,-100.82814,,,oil,plugged,plug,,,,,1992-04,4207,0,RRC well layers + Statewide API data,0
+TX,42-345-00220,HAMILTON-BROOKS UNIT #1D,HAMILTON-BROOKS UNIT,1D,"ROGERS, S. K. OIL, INC.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.89015,-100.81432,,,oil,plugged,plug,,,,,1991-03,4152,0,RRC well layers + Statewide API data,0
+TX,42-345-00223,,,1,,345,Motley,,33.88636,-100.7837,,,unknown,plugged,plug,,,,,1992-12,4300,0,RRC well layers + Statewide API data,0
+TX,42-345-00229,"STEARNS, W. A. #1","STEARNS, W. A.",1,GILMORE OIL & GAS,345,Motley,ROARING SPRINGS (PERMO-PENN),33.88973,-100.75093,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-00230,"STEARNS, W. A. #2","STEARNS, W. A.",2,GILMORE OIL & GAS,345,Motley,ROARING SPRINGS (PERMO-PENN),33.8902,-100.74655,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-00231,"STEARNS, W. A. #3D","STEARNS, W. A.",3D,GILMORE OIL & GAS,345,Motley,ROARING SPRINGS (PERMO-PENN),33.88585,-100.74645,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-00234,,,1,,345,Motley,,34.23925,-100.91845,,,unknown,plugged,plug,,,,,1992-05,8293,0,RRC well layers + Statewide API data,0
+TX,42-345-10206,"SANDERS, G. C. #3W","SANDERS, G. C.",3W,"ROGERS, S. K. OIL, INC.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.88647,-100.80116,,,unknown,plugged,plug,,,,1986-07,1992-04,1000,0,RRC well layers + Statewide API data,0
+TX,42-345-30005,"CALLAWAY, C. B. #1","CALLAWAY, C. B.",1,"BROOKS, E. B., JR.",345,Motley,"ROARING SPRINGS, N.(PERMO-PENN)",33.90118,-100.79341,,,injection,plugged,plug,,,,1971-03,1986-07,4337,0,RRC well layers + Statewide API data,0
+TX,42-345-30006,"FREEMONT, W. A. #1","FREEMONT, W. A.",1,"BROOKS, E. B., JR.",345,Motley,"ROARING SPRINGS, N.(PERMO-PENN)",33.89824,-100.79023,,,oil,active,well,,,,,,4335,0,RRC well layers + Statewide API data,0
+TX,42-345-30010,"COUCH, J. C. #1","COUCH, J. C.",1,"BROOKS, E. B., JR.",345,Motley,"ROARING SPRINGS, N.(PERMO-PENN)",33.89817,-100.78616,,,oil,plugged,plug,,,,1971-03,1998-03,4350,0,RRC well layers + Statewide API data,0
+TX,42-345-30011,"FREEMONT, W. A. #2","FREEMONT, W. A.",2,"BROOKS, E. B., JR.",345,Motley,"ROARING SPRINGS, N.(PERMO-PENN)",33.89718,-100.7902,,,oil,plugged,plug,,,,1971-07,1993-04,4343,0,RRC well layers + Statewide API data,0
+TX,42-345-30016,"ROBINSON, REX #1","ROBINSON, REX",1,STALEY OPERATING COMPANY,345,Motley,"ROARING SPRINGS, W.",33.88501,-100.79024,,,unknown,plugged,plug,,,,,1989-09,4321,0,RRC well layers + Statewide API data,0
+TX,42-345-30018,"VAN EMAN, MARTHA #2","VAN EMAN, MARTHA",2,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.89578,-100.74713,,,oil,plugged,plug,,,,1998-01,2003-11,5584,0,RRC well layers + Statewide API data,0
+TX,42-345-30025,"BIRNIE, OLLIE #2","BIRNIE, OLLIE",2,BNK PETROLEUM (US) INC.,345,Motley,BIRNIE (CONGL.),34.12115,-100.97326,,,unknown,plugged,plug,,,,1977-08,2007-11,9037,0,RRC well layers + Statewide API data,0
+TX,42-345-30027,"EIRING, FRANK #1","EIRING, FRANK",1,"PETROTEX, INC.",345,Motley,GRIMM (PERMIAN SAND),34.13579,-100.95743,,,unknown,plugged,plug,,,,1977-09,2001-08,1500,0,RRC well layers + Statewide API data,0
+TX,42-345-30028,BRANDON #1,BRANDON,1,EQUITABLE PETROLEUM CORP.,345,Motley,ROARING SPRINGS (PERMO-PENN),33.8893,-100.79204,,,oil,plugged,plug,,,,,1983-05,4269,0,RRC well layers + Statewide API data,0
+TX,42-345-30032,"BRANDON, C. R. -B- #2D","BRANDON, C. R. -B-",2D,EQUITABLE PETROLEUM CORP.,345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.88778,-100.79402,,,oil,plugged,plug,,,,,1983-05,1021,0,RRC well layers + Statewide API data,0
+TX,42-345-30192,"ARCHER, LIZZIE #1","ARCHER, LIZZIE",1,"GRIMM, JACK F. & HUNT, N. B.",345,Motley,,34.00878,-100.74924,,,unknown,plugged,plug,,,,,1978-07,,0,RRC well layers + Statewide API data,0
+TX,42-345-30193,SWENSON -R- #1,SWENSON -R-,1,PERKINS-PROTHRO COMPANY,345,Motley,,34.01889,-100.57289,,,unknown,plugged,plug,,,,,1978-08,,0,RRC well layers + Statewide API data,0
+TX,42-345-30195,"SHAW, F. #1","SHAW, F.",1,GUNN OIL COMPANY,345,Motley,,33.87572,-100.76791,,,unknown,plugged,plug,,,,,1978-09,,0,RRC well layers + Statewide API data,0
+TX,42-345-30196,MITCHELL-KINGERY #1,MITCHELL-KINGERY,1,"BROOKS, E. B., JR.",345,Motley,,33.89601,-100.73038,,,unknown,plugged,plug,,,,,1979-02,,0,RRC well layers + Statewide API data,0
+TX,42-345-30197,"CALLAWAY, C. B. #1","CALLAWAY, C. B.",1,"GEOMARK RESOURCES, L.L.C.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.89315,-100.81082,,,oil,active,well,,,,1979-08,,4230,0,RRC well layers + Statewide API data,0
+TX,42-345-30198,PAYNE #1,PAYNE,1,TRANSCONTINENTAL OIL CORPORATION,345,Motley,,33.88574,-100.69207,,,unknown,plugged,plug,,,,,1979-08,,0,RRC well layers + Statewide API data,0
+TX,42-345-30199,HAMILTON #1,HAMILTON,1,HAMILTON BROTHERS,345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.88354,-100.81908,,,oil,plugged,plug,,,,1984-11,1994-09,4270,0,RRC well layers + Statewide API data,0
+TX,42-345-30200,"HAMILTON ""A"" #4","HAMILTON ""A""",4,"ROGERS, S. K. OIL, INC.",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.88692,-100.8148,,,oil,plugged,plug,,,,1980-11,2003-11,4200,0,RRC well layers + Statewide API data,0
+TX,42-345-30201,"JAMESON, BOB ET AL(40) #1","JAMESON, BOB ET AL(40)",1,KOCH EXPL.CO.DIV.OF KOCH IND.INC,345,Motley,,34.01381,-100.78254,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
+TX,42-345-30202,"TAYLOR, J.P. #1","TAYLOR, J.P.",1,KOCH EXPL.CO.DIV.OF KOCH IND.INC,345,Motley,,34.18809,-100.56933,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
+TX,42-345-30203,"CAMPBELL, H.H. ET AL (49) #1","CAMPBELL, H.H. ET AL (49)",1,KOCH EXPL.CO.DIV.OF KOCH IND.INC,345,Motley,,33.95537,-101.01382,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-345-30204,MATADOR CATTLE COMPANY (1) #1,MATADOR CATTLE COMPANY (1),1,KOCH EXPL.CO.DIV.OF KOCH IND.INC,345,Motley,,33.93386,-100.58473,,,unknown,plugged,plug,,,,,1981-07,,0,RRC well layers + Statewide API data,0
+TX,42-345-30205,"STEARNS, C.A. #1","STEARNS, C.A.",1,BRUCE CHEMICAL SERVICE,345,Motley,,33.8614,-100.76293,,,unknown,plugged,plug,,,,,1981-07,,0,RRC well layers + Statewide API data,0
+TX,42-345-30206,DILLARD #1,DILLARD,1,"ENERGY RESERVES GROUP, INC.",345,Motley,,33.89269,-100.71099,,,unknown,plugged,plug,,,,,1981-08,,0,RRC well layers + Statewide API data,0
+TX,42-345-30209,"LUCKETT, HUGH A. #1","LUCKETT, HUGH A.",1,WESTLAND OIL DEVELOPMENT CORP.,345,Motley,,33.89686,-100.83984,,,unknown,plugged,plug,,,,,1981-10,,0,RRC well layers + Statewide API data,0
+TX,42-345-30210,HUNTER #1,HUNTER,1,BLANKS ENERGY CORPORATION,345,Motley,,33.92662,-100.8354,,,unknown,plugged,plug,,,,,1983-10,,0,RRC well layers + Statewide API data,0
+TX,42-345-30211,SEIBER ET AL #1-26,SEIBER ET AL,1-26,"HOFCO, INC.",345,Motley,,34.21708,-100.77823,,,unknown,plugged,plug,,,,,1982-08,,0,RRC well layers + Statewide API data,0
+TX,42-345-30212,"MARRS, NORMA NELL #1","MARRS, NORMA NELL",1,"CHALMERS OPERATING CO., INC.",345,Motley,,34.06678,-100.81654,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30213,"BURLESON, S. C. #1","BURLESON, S. C.",1,GULF ENERGY PRODUCING COMPANY,345,Motley,,34.17253,-100.92205,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
+TX,42-345-30214,GROVES #1,GROVES,1,BLANKS ENERGY CORPORATION,345,Motley,,33.92206,-100.83348,,,unknown,plugged,plug,,,,,1983-10,,0,RRC well layers + Statewide API data,0
+TX,42-345-30215,DOBBINS #1,DOBBINS,1,GUNN OIL COMPANY,345,Motley,,34.2665,-100.60738,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
+TX,42-345-30216,SWENSON #107,SWENSON,107,GUNN OIL COMPANY,345,Motley,,33.94438,-100.54112,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
+TX,42-345-30217,SWENSON #1055,SWENSON,1055,GUNN OIL COMPANY,345,Motley,,33.97065,-100.54853,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
+TX,42-345-30218,TONGUE RIVER RANCH #1-46,TONGUE RIVER RANCH,1-46,CONDOR PETROLEUM,345,Motley,WILDCAT,33.89266,-100.56498,,,unknown,plugged,plug,,,,,1984-02,6066,0,RRC well layers + Statewide API data,0
+TX,42-345-30219,S.N.C. #1,S.N.C.,1,"ABLEREADY, INC.",345,Motley,GUPTON (CANYON),34.27149,-100.77032,,,oil,active,well,,,,1984-08,,8700,0,RRC well layers + Statewide API data,0
+TX,42-345-30220,SWENSON #102,SWENSON,102,GUNN OIL COMPANY,345,Motley,WILDCAT,33.96128,-100.54907,,,unknown,plugged,plug,,,,,1984-06,3350,0,RRC well layers + Statewide API data,0
+TX,42-345-30223,"SNC ""C"" #2","SNC ""C""",2,"WALSH, F. HOWARD, JR.",345,Motley,GUPTON (CANYON),34.27104,-100.78353,,,unknown,plugged,plug,,,,1985-01,1986-04,5850,0,RRC well layers + Statewide API data,0
+TX,42-345-30224,SEIGLER #1,SEIGLER,1,"SIEBER, E. HAYES",345,Motley,WILDCAT,34.20565,-100.70826,,,unknown,plugged,plug,,,,,1985-03,6561,0,RRC well layers + Statewide API data,0
+TX,42-345-30225,SMYTH #1,SMYTH,1,GILMORE OIL & GAS,345,Motley,"ROARING SPRINGS, N.(PERMO-PENN)",33.89582,-100.78158,,,oil,plugged,plug,,,,1985-05,1986-02,4390,0,RRC well layers + Statewide API data,0
+TX,42-345-30226,PARNELL #101,PARNELL,101,BURK ROYALTY CO.,345,Motley,WILDCAT,34.04576,-100.82347,,,unknown,plugged,plug,,,,,1985-07,9800,0,RRC well layers + Statewide API data,0
+TX,42-345-30227,"S.N.C. ""A"" #1","S.N.C. ""A""",1,LALOC,345,Motley,GUPTON (CANYON),34.27528,-100.77447,,,oil,plugged,plug,,,,1985-05,1997-08,5516,0,RRC well layers + Statewide API data,0
+TX,42-345-30228,WYLIE #1403,WYLIE,1403,WHALEN DRILLING AND MINING,345,Motley,WILDCAT,34.19841,-100.52087,,,unknown,plugged,plug,,,,,1985-07,3600,0,RRC well layers + Statewide API data,0
+TX,42-345-30229,MONTGOMERY #1,MONTGOMERY,1,"USEMCO, INC.",345,Motley,,34.21096,-100.89621,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30230,SEYMOUR #1,SEYMOUR,1,LALOC,345,Motley,GUPTON (CANYON),34.28578,-100.76187,,,unknown,plugged,plug,,,,1986-10,2006-10,7707,0,RRC well layers + Statewide API data,0
+TX,42-345-30231,JOHNSON #1,JOHNSON,1,"WALSH, HOWARD F. JR.",345,Motley,WILDCAT,34.28537,-100.81781,,,unknown,plugged,plug,,,,,1985-07,5580,0,RRC well layers + Statewide API data,0
+TX,42-345-30232,CASE #1,CASE,1,"BETTIS, BOYLE & STOVALL",345,Motley,GUPTON (CANYON),34.28576,-100.77153,,,oil,plugged,plug,,,,1985-11,1990-08,5493,0,RRC well layers + Statewide API data,0
+TX,42-345-30235,"S.N.C. ""B"" #1","S.N.C. ""B""",1,FORTSON OIL COMPANY,345,Motley,GUPTON (CANYON),34.2797,-100.78386,,,oil,plugged,plug,,,,1985-11,1995-04,5540,0,RRC well layers + Statewide API data,0
+TX,42-345-30236,MATADOR CATTLE CO. #1,MATADOR CATTLE CO.,1,"GREGCO, INC.",345,Motley,WILDCAT,33.92276,-100.77364,,,unknown,plugged,plug,,,,,1984-12,5093,0,RRC well layers + Statewide API data,0
+TX,42-345-30237,BRANDON #3,BRANDON,3,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.89478,-100.75415,,,oil,active,well,,,,1986-04,,4130,0,RRC well layers + Statewide API data,0
+TX,42-345-30238,JBR #1,JBR,1,SPANISH ENERGY DEVELOPMENT CORP.,345,Motley,,34.14737,-100.7109,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30239,ELVA REED UNIT #1,ELVA REED UNIT,1,"BETTIS, BOYLE & STOVALL",345,Motley,WILDCAT,34.29732,-101.00544,,,unknown,plugged,plug,,,,,1986-03,6846,0,RRC well layers + Statewide API data,0
+TX,42-345-30240,SMITH #1,SMITH,1,WHALEN DRILLING & MINING CO.,345,Motley,WILDCAT,33.92905,-100.56588,,,unknown,plugged,plug,,,,,1986-02,3452,0,RRC well layers + Statewide API data,0
+TX,42-345-30241,CASE #2,CASE,2,"BETTIS, BOYLE & STOVALL",345,Motley,GUPTON (CANYON),34.28604,-100.7693,,,unknown,plugged,plug,,,,,1986-08,5415,0,RRC well layers + Statewide API data,0
+TX,42-345-30242,BEARDEN #1,BEARDEN,1,AMOCO PRODUCTION COMPANY,345,Motley,WILDCAT,33.86712,-100.63473,,,unknown,plugged,plug,,,,,1986-12,4600,0,RRC well layers + Statewide API data,0
+TX,42-345-30243,BRANDON #1,BRANDON,1,STALEY OPERATING CO.,345,Motley,WILDCAT AND ROARING SPRINGS,33.90121,-100.78895,,,oil,plugged,plug,,,,,1987-07,4263,0,RRC well layers + Statewide API data,0
+TX,42-345-30244,"MULLIN, W. W. #1","MULLIN, W. W.",1,"DRY FORK PRODUCTION CO., LLC",345,Motley,WOLF FLAT (CISCO),34.29785,-100.87687,,,oil,active,well,,,,1987-10,,6000,0,RRC well layers + Statewide API data,0
+TX,42-345-30245,"MULLIN, W. W. #2","MULLIN, W. W.",2,"DRY FORK PRODUCTION CO., LLC",345,Motley,WOLF FLAT (CISCO),34.29807,-100.87222,,,oil,plugged,plug,,,,,2023-11,5580,0,RRC well layers + Statewide API data,0
+TX,42-345-30246,"CRUSE, TOMMY #1","CRUSE, TOMMY",1,"WILLARD OIL & GAS, INC.",345,Motley,WOLF FLAT (CISCO),34.28489,-100.87864,,,unknown,plugged,plug,,,,,1988-03,6310,0,RRC well layers + Statewide API data,0
+TX,42-345-30247,"BIRD, J. 26 #331","BIRD, J. 26",331,"TRANSAMERICAN ENERGY, LTD.",345,Motley,WILDCAT,33.87753,-100.62667,,,unknown,plugged,plug,,,,,1988-06,4600,0,RRC well layers + Statewide API data,0
+TX,42-345-30248,"MULLIN, W. W. #3","MULLIN, W. W.",3,"DRY FORK PRODUCTION CO., LLC",345,Motley,WOLF FLAT (CISCO),34.30119,-100.8775,,,oil,plugged,plug,,,,1988-07,2013-03,5800,0,RRC well layers + Statewide API data,0
+TX,42-345-30249,"MULLIN, W. W. #4D","MULLIN, W. W.",4D,"DRY FORK PRODUCTION CO., LLC",345,Motley,WOLF FLAT (CISCO),34.30133,-100.87064,,,unknown,permit,well,,,,1988-10,,5800,0,RRC well layers + Statewide API data,0
+TX,42-345-30250,WASHINGTON #1,WASHINGTON,1,"CREW ENERGY USA, INC.",345,Motley,WILDCAT,34.2687,-100.97049,,,unknown,plugged,plug,,,,,1988-09,6903,0,RRC well layers + Statewide API data,0
+TX,42-345-30251,YOUNG #1,YOUNG,1,"CREW ENERGY USA, INC.",345,Motley,WILDCAT,34.25932,-100.71608,,,unknown,plugged,plug,,,,,1988-10,6342,0,RRC well layers + Statewide API data,0
+TX,42-345-30252,WILIE #1301,WILIE,1301,WHALEN DRILLING & MINING CO.,345,Motley,WHALEN (SILVER BOW),33.98712,-100.52485,,,unknown,plugged,plug,,,,,1988-10,3250,0,RRC well layers + Statewide API data,0
+TX,42-345-30253,ANNIE SHANNON UNIT #1A,ANNIE SHANNON UNIT,1A,WILLARD OIL & GAS INC.,345,Motley,WILDCAT,34.30886,-100.92958,34.31097,-100.92944,unknown,plugged,plug,,,,,1989-03,5800,1,RRC well layers + Statewide API data,0
+TX,42-345-30254,E. J. BROWNING #1,E. J. BROWNING,1,ENRE CORP,345,Motley,WILDCAT,34.30068,-100.91222,,,unknown,plugged,plug,,,,,1991-02,8852,0,RRC well layers + Statewide API data,0
+TX,42-345-30255,"MULLIN, W. W. #5","MULLIN, W. W.",5,"DRY FORK PRODUCTION CO., LLC",345,Motley,WOLF FLAT (CISCO),34.30151,-100.88224,,,oil,active,well,,,,1994-01,,8820,0,RRC well layers + Statewide API data,0
+TX,42-345-30256,"PAYNE, A. W. ""A"" #2","PAYNE, A. W. ""A""",2,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.89998,-100.75902,,,oil,active,well,,,,2012-06,,4557,0,RRC well layers + Statewide API data,0
+TX,42-345-30257,"BRANDON, C. R. #2","BRANDON, C. R.",2,"ROGERS, S. K. OIL, INC.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.89822,-100.76091,,,injection,active,swd,,,,1989-10,,4270,0,RRC well layers + Statewide API data,0
+TX,42-345-30258,"ARCHER, LIZZIE #2","ARCHER, LIZZIE",2,"GRIMM, JACK F.",345,Motley,WILDCAT,34.00707,-100.74996,,,unknown,plugged,plug,,,,,1994-06,2281,0,RRC well layers + Statewide API data,0
+TX,42-345-30259,"JOHNSON, REX ETAL #1","JOHNSON, REX ETAL",1,"CHEVRON USA, INC.",345,Motley,WOLF FLAT (CISCO),34.29366,-100.85449,,,unknown,plugged,plug,,,,,1990-03,5645,0,RRC well layers + Statewide API data,0
+TX,42-345-30260,DUTCHMAN'S CREEK #1,DUTCHMAN'S CREEK,1,"MOORE, B. OIL COMPANY",345,Motley,WILDCAT,33.9599,-100.95255,,,unknown,plugged,plug,,,,,1990-01,5450,0,RRC well layers + Statewide API data,0
+TX,42-345-30261,"MULLIN, W. W. #6","MULLIN, W. W.",6,"DRY FORK PRODUCTION CO., LLC",345,Motley,WOLF FLAT (CISCO),34.30421,-100.88415,,,oil,plugged,plug,,,,1991-04,1995-07,5532,0,RRC well layers + Statewide API data,0
+TX,42-345-30262,MULLIN. W. W. #7,MULLIN. W. W.,7,CHEVRON U. S. A. INC.,345,Motley,,34.30627,-100.89089,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30263,COGDELL #1 E,COGDELL,1 E,EXMOOR OIL & MINERAL CORP.,345,Motley,WILDCAT,34.09829,-100.98694,,,unknown,plugged,plug,,,,,1991-07,,0,RRC well layers + Statewide API data,0
+TX,42-345-30264,CHEVRON-CRUSE #1,CHEVRON-CRUSE,1,WHEELER PROPERTIES,345,Motley,WILDCAT,34.27418,-100.90838,,,unknown,plugged,plug,,,,,1991-12,6100,0,RRC well layers + Statewide API data,0
+TX,42-345-30265,CRUSE 96 #1,CRUSE 96,1,ENRE CORP.,345,Motley,WILDCAT,34.27077,-100.85781,,,unknown,plugged,plug,,,,,1991-11,8978,0,RRC well layers + Statewide API data,0
+TX,42-345-30266,BIRD RANCH #1,BIRD RANCH,1,"COX, JOHN L.",345,Motley,WILDCAT,33.85698,-100.63202,,,unknown,plugged,plug,,,,,1992-01,5425,0,RRC well layers + Statewide API data,0
+TX,42-345-30267,SWENSON #1054,SWENSON,1054,GUNN OIL CO.,345,Motley,WILDCAT,33.96872,-100.5446,,,unknown,plugged,plug,,,,,1993-07,3370,0,RRC well layers + Statewide API data,0
+TX,42-345-30268,MATADOR #2,MATADOR,2,"SUTHERLAND ENERGY CO., LLC",345,Motley,MATADOR (WOLFCAMP),33.92522,-100.59893,,,oil,active,well,,,,2003-04,,3500,0,RRC well layers + Statewide API data,0
+TX,42-345-30269,COGDELL RANCH #1,COGDELL RANCH,1,"ABLEREADY, INC.",345,Motley,GUPTON (CANYON),34.27841,-100.77109,,,oil,active,well,,,,1994-04,,5500,0,RRC well layers + Statewide API data,0
+TX,42-345-30270,"LANE, BILLY D. #1","LANE, BILLY D.",1,"PATTON EXPLORATION, INC.",345,Motley,WILDCAT,34.29574,-100.85322,,,unknown,plugged,plug,,,,,1994-06,4112,0,RRC well layers + Statewide API data,0
+TX,42-345-30271,"MULLIN, W. W. #7","MULLIN, W. W.",7,"DRY FORK PRODUCTION CO., LLC",345,Motley,WOLF FLAT (CISCO),34.29652,-100.87202,,,oil,plugged,plug,,,,1994-07,1996-04,5650,0,RRC well layers + Statewide API data,0
+TX,42-345-30272,MATADOR #1,MATADOR,1,"SUTHERLAND ENERGY CO., LLC",345,Motley,MATADOR (WOLFCAMP),33.92615,-100.60053,,,unknown,plugged,plug,,,,1994-06,2001-12,650,0,RRC well layers + Statewide API data,0
+TX,42-345-30273,"LANE, BILLY D. #1R","LANE, BILLY D.",1R,"PATTON EXPLORATION, INC.",345,Motley,WILDCAT,34.29594,-100.85316,,,unknown,plugged,plug,,,,,1994-06,5650,0,RRC well layers + Statewide API data,0
+TX,42-345-30274,MATADOR #1A,MATADOR,1A,"SUTHERLAND ENERGY CO., LLC",345,Motley,MATADOR (WOLFCAMP),33.92601,-100.60055,,,oil,active,well,,,,1994-08,,3507,0,RRC well layers + Statewide API data,0
+TX,42-345-30275,COGDELL #1,COGDELL,1,TASCOSA PETROLEUM CORPORATION,345,Motley,GUPTON (CANYON),34.28655,-100.77359,,,unknown,plugged,plug,,,,,1994-12,5458,0,RRC well layers + Statewide API data,0
+TX,42-345-30276,MATADOR #3,MATADOR,3,"SUTHERLAND ENERGY CO., LLC",345,Motley,MATADOR (WOLFCAMP),33.92472,-100.60228,,,injection,active,swd,,,,2026-07,,3459,0,RRC well layers + Statewide API data,1
+TX,42-345-30277,MATADOR #4,MATADOR,4,"SUTHERLAND ENERGY CO., LLC",345,Motley,MATADOR (WOLFCAMP),33.92716,-100.6032,,,injection,active,swd,,,,2020-03,,3474,0,RRC well layers + Statewide API data,0
+TX,42-345-30278,MATADOR #5,MATADOR,5,"SUTHERLAND ENERGY CO., LLC",345,Motley,MATADOR (WOLFCAMP),33.92285,-100.59706,,,oil,plugged,plug,,,,1995-07,2026-07,3488,0,RRC well layers + Statewide API data,0
+TX,42-345-30279,"BODINE, JETHRO #1","BODINE, JETHRO",1,"MATADOR OPERATING, LLC",345,Motley,"ROARING SPRINGS, W. (PERMO-PENN)",33.8868,-100.81029,,,oil,plugged,plug,,,,1995-10,2022-04,5610,0,RRC well layers + Statewide API data,0
+TX,42-345-30280,LEO ARCHER #3,LEO ARCHER,3,"PETROTEX, INC.",345,Motley,WILDCAT,34.00819,-100.74721,,,unknown,plugged,plug,,,,,1995-09,4110,0,RRC well layers + Statewide API data,0
+TX,42-345-30281,MATADOR #6,MATADOR,6,P.L.O.,345,Motley,MATADOR (WOLFCAMP),33.92897,-100.60397,,,unknown,plugged,plug,,,,,1995-10,3448,0,RRC well layers + Statewide API data,0
+TX,42-345-30282,MATADOR-TOREADOR #1,MATADOR-TOREADOR,1,GUNN OIL COMPANY,345,Motley,MATADOR (WOLFCAMP),33.93814,-100.57965,,,unknown,plugged,plug,,,,,1995-10,3450,0,RRC well layers + Statewide API data,0
+TX,42-345-30283,MATADOR -A- #7,MATADOR -A-,7,WILCOX OIL COMPANY,345,Motley,,33.92477,-100.59493,,,unknown,dry,plug,,,,,,3507,0,RRC well layers + Statewide API data,0
+TX,42-345-30284,DILLARD #1,DILLARD,1,DYNAMIC PRODUCTION INC.,345,Motley,WILDCAT,33.88618,-100.71639,,,unknown,plugged,plug,,,,,1996-02,4480,0,RRC well layers + Statewide API data,0
+TX,42-345-30285,MATADOR-TOREADOR #2,MATADOR-TOREADOR,2,GUNN OIL COMPANY,345,Motley,MATADOR (WOLFCAMP),33.94025,-100.57845,,,unknown,plugged,plug,,,,,1996-03,3461,0,RRC well layers + Statewide API data,0
+TX,42-345-30286,"COGDELL RANCH ""A"" #2","COGDELL RANCH ""A""",2,BUFFCO PRODUCTION INC.,345,Motley,GUPTON (CANYON),34.28317,-100.76802,,,oil,plugged,plug,,,,1996-07,2022-11,5409,0,RRC well layers + Statewide API data,0
+TX,42-345-30287,SWENSON 1-55 #1,SWENSON 1-55,1,BASS OPERATING COMPANY,345,Motley,WILDCAT,33.9688,-100.5514,,,unknown,plugged,plug,,,,,1996-12,3355,0,RRC well layers + Statewide API data,0
+TX,42-345-30288,SWENSON 1-8 #1,SWENSON 1-8,1,"BASS OPERATING CO., INC.",345,Motley,WILDCAT,33.93332,-100.54512,,,unknown,plugged,plug,,,,,1997-05,3670,0,RRC well layers + Statewide API data,0
+TX,42-345-30289,"PAYNE, A.W. ""B"" #207CH","PAYNE, A.W. ""B""",207CH,"ROGERS, S. K. OIL, INC.",345,Motley,,33.89746,-100.76735,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30290,"PAYNE, MARGIE #108CH","PAYNE, MARGIE",108CH,"ROGERS, S. K. OIL, INC.",345,Motley,,33.89386,-100.77214,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30291,"BRANDON, FRED E. #107CH","BRANDON, FRED E.",107CH,"ROGERS, S. K. OIL, INC.",345,Motley,,33.89384,-100.76906,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30292,SWENSON 1-54 #1,SWENSON 1-54,1,"PROBE OFFSHORE, LLC",345,Motley,MATADOR (WOLFCAMP),33.97201,-100.53254,,,oil,plugged,plug,,,,1997-03,1998-05,4591,0,RRC well layers + Statewide API data,0
+TX,42-345-30293,SWENSON 1-54 #2,SWENSON 1-54,2,BASS OPERATING COMPANY,345,Motley,,33.96335,-100.53848,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30294,"COGDELL RANCH ""B"" #3","COGDELL RANCH ""B""",3,"ABLEREADY, INC.",345,Motley,GUPTON (CANYON),34.27585,-100.77316,,,oil,active,well,,,,1997-12,,5342,0,RRC well layers + Statewide API data,0
+TX,42-345-30295,MATADOR-TOREADOR #1,MATADOR-TOREADOR,1,"SUTHERLAND ENERGY CO., LLC",345,Motley,MATADOR (WOLFCAMP),33.92377,-100.60652,,,oil,active,well,,,,1998-01,,3501,0,RRC well layers + Statewide API data,0
+TX,42-345-30296,"COGDELL RANCH ""B"" #4","COGDELL RANCH ""B""",4,"ABLEREADY, INC.",345,Motley,GUPTON (CANYON),34.27586,-100.77051,,,injection,active,swd,,,,1998-05,,5370,0,RRC well layers + Statewide API data,0
+TX,42-345-30297,MATADOR-TOREADOR #3,MATADOR-TOREADOR,3,APACHE CORPORATION,345,Motley,,33.92049,-100.59935,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30298,MATADOR-TOREADOR #1,MATADOR-TOREADOR,1,APACHE CORP.,345,Motley,MATADOR (WLFCMP) WILDCAT,33.92049,-100.60278,,,unknown,plugged,plug,,,,,2000-06,3500,0,RRC well layers + Statewide API data,0
+TX,42-345-30299,MATADOR-TOREADOR #4,MATADOR-TOREADOR,4,APACHE CORPORATION,345,Motley,,33.92048,-100.60608,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30300,SEYMOUR-CASE #1,SEYMOUR-CASE,1,"RICKS EXPLORATION, INC.",345,Motley,,34.29328,-100.76497,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30301,KOCH #1A,KOCH,1A,"RICKS EXPLORATION, INC.",345,Motley,WILDCAT,33.93588,-100.79892,,,unknown,plugged,plug,,,,,1999-04,5500,0,RRC well layers + Statewide API data,0
+TX,42-345-30302,KOCH #2A,KOCH,2A,RICKS EXPLORATION INC,345,Motley,WILDCAT,33.93621,-100.79476,,,unknown,plugged,plug,,,,,1999-06,5496,0,RRC well layers + Statewide API data,0
+TX,42-345-30303,MOTLEY #2,MOTLEY,2,"SUTHERLAND ENERGY CO., LLC",345,Motley,MATADOR (WOLFCAMP),33.92759,-100.61078,,,oil,active,well,,,,2000-08,,3450,0,RRC well layers + Statewide API data,0
+TX,42-345-30304,BRAY-SEYMOUR UNIT #1,BRAY-SEYMOUR UNIT,1,RICKS EXPLORATION INC.,345,Motley,WILDCAT,34.29491,-100.76891,,,unknown,plugged,plug,,,,,2000-08,5397,0,RRC well layers + Statewide API data,0
+TX,42-345-30305,MOTLEY #3,MOTLEY,3,"SUTHERLAND ENERGY CO., LLC",345,Motley,MATADOR (WOLFCAMP),33.92671,-100.60846,,,oil,plugged,plug,,,,2001-02,2001-09,3420,0,RRC well layers + Statewide API data,0
+TX,42-345-30306,"COGDELL, D. M. JR EST. #1001","COGDELL, D. M. JR EST.",1001,ESCO OIL OPERATING COMPANY LLC,345,Motley,WILDCAT,34.11642,-100.96189,,,gas,shut_in,well,,,,,,9300,0,RRC well layers + Statewide API data,0
+TX,42-345-30307,"COGDELL, D. M. JR. ESTATE #1007","COGDELL, D. M. JR. ESTATE",1007,"LEGACY EXPLORATION, LLC",345,Motley,,34.13008,-100.98169,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30308,"ECHOLS ""2"" #1","ECHOLS ""2""",1,ESCO OIL OPERATING COMPANY LLC,345,Motley,WILDCAT,34.09204,-100.97465,,,gas,shut_in,well,,,,2005-06,,9340,0,RRC well layers + Statewide API data,0
+TX,42-345-30309,"BURLESON ""60"" #1","BURLESON ""60""",1,ESCO OIL OPERATING COMPANY LLC,345,Motley,FLOYDADA (ATOKA),33.99018,-101.02828,,,oil_gas,active,well,,,,2022-01,,10665,0,RRC well layers + Statewide API data,0
+TX,42-345-30310,"STEPHENS, R. G. #1","STEPHENS, R. G.",1,TYNER TEXAS OPERATING COMPANY,345,Motley,BIRNIE (CONGL.),34.0787,-100.9496,,,oil,active,well,,,,2006-03,,9500,0,RRC well layers + Statewide API data,0
+TX,42-345-30311,AQUA NEGRA #155,AQUA NEGRA,155,GUNN OIL COMPANY,345,Motley,WILDCAT,33.97007,-100.55769,,,unknown,plugged,plug,,,,,2006-11,4194,0,RRC well layers + Statewide API data,0
+TX,42-345-30312,AGUA NEGRA #154,AGUA NEGRA,154,GUNN OIL COMPANY,345,Motley,WILDCAT,33.97167,-100.52983,,,unknown,plugged,plug,,,,,2006-11,3330,0,RRC well layers + Statewide API data,0
+TX,42-345-30313,"MATADOR ""A"" #1","MATADOR ""A""",1,GUNN OIL COMPANY,345,Motley,WILDCAT,33.94515,-100.57898,,,unknown,plugged,plug,,,,,2006-11,3349,0,RRC well layers + Statewide API data,0
+TX,42-345-30314,COGDELL #6401H,COGDELL,6401H,"WEST TEXAS ROYALTIES, INC.",345,Motley,WILDCAT,34.11729,-100.95516,,,unknown,permit,well,,,,2007-11,,8550,0,RRC well layers + Statewide API data,0
+TX,42-345-30315,BLACK 4 #1,BLACK 4,1,YOST EXPLORATION AND PRODUCTION,345,Motley,WILDCAT,34.05152,-100.98544,,,gas,shut_in,well,,,,2007-07,,9454,0,RRC well layers + Statewide API data,0
+TX,42-345-30316,HAMILTON #1,HAMILTON,1,"GEOMARK RESOURCES, L.L.C.",345,Motley,ROARING SPRINGS (PERMO-PENN),33.89089,-100.82931,,,oil,shut_in,well,,,,2008-05,,4247,0,RRC well layers + Statewide API data,0
+TX,42-345-30317,VINSON FARMS #1,VINSON FARMS,1,"SHARP IMAGE ENERGY, INC.",345,Motley,WILDCAT,34.15158,-100.95792,,,unknown,plugged,plug,,,,,2008-07,5697,0,RRC well layers + Statewide API data,0
+TX,42-345-30318,BROWNING #1,BROWNING,1,GUNN OIL COMPANY,345,Motley,,34.3099,-100.85604,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30319,COGDELL RB #1,COGDELL RB,1,GUNN OIL COMPANY,345,Motley,WILDCAT,34.26665,-100.74805,,,unknown,plugged,plug,,,,,2009-08,5940,0,RRC well layers + Statewide API data,0
+TX,42-345-30320,KEY WEST #1,KEY WEST,1,PAY-DIRT PETROLEUM,345,Motley,WILDCAT,34.10247,-100.78346,,,unknown,plugged,plug,,,,,2009-09,1675,0,RRC well layers + Statewide API data,0
+TX,42-345-30321,STEARNS #1X,STEARNS,1X,"MOMENTUM OPERATING CO., INC.",345,Motley,,33.88918,-100.74971,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30322,"STEPHENS, R.G. #1","STEPHENS, R.G.",1,"SOUTHSTONE ENERGY, LLC",345,Motley,WILDCAT,34.079,-100.95487,,,unknown,plugged,plug,,,,,2011-06,3400,0,RRC well layers + Statewide API data,0
+TX,42-345-30323,MATADOR 'B' #1,MATADOR 'B',1,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,WILDCAT,34.1435,-100.5711,,,unknown,plugged,plug,,,,,2012-01,8561,0,RRC well layers + Statewide API data,0
+TX,42-345-30324,J. B. COOPER 'B' #1,J. B. COOPER 'B',1,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,WILDCAT,34.16439,-100.56576,,,unknown,plugged,plug,,,,,2012-11,6006,0,RRC well layers + Statewide API data,0
+TX,42-345-30325,TAYLOR #1,TAYLOR,1,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,WILDCAT,34.18887,-100.55634,34.18841,-100.55785,unknown,plugged,plug,,,,,2013-06,571,1,RRC well layers + Statewide API data,0
+TX,42-345-30326,MATADOR B #1,MATADOR B,1,GUNN OIL COMPANY,345,Motley,WILDCAT,33.93365,-100.68186,,,unknown,plugged,plug,,,,,2013-07,6104,0,RRC well layers + Statewide API data,0
+TX,42-345-30327,TAYLOR #1A,TAYLOR,1A,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,THE 8TH DIMENSION (CANYON REEF),34.18866,-100.55668,34.18823,-100.5584,injection,active,swd,,,,2020-04,,5135,1,RRC well layers + Statewide API data,0
+TX,42-345-30328,CRAZY C #1,CRAZY C,1,"WEST TEXAS ROYALTIES, INC.",345,Motley,,34.16436,-100.93184,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30329,TAYLOR #2,TAYLOR,2,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,THE 8TH DIMENSION (CANYON REEF),34.18875,-100.56382,,,oil,active,well,,,,2014-06,,5140,0,RRC well layers + Statewide API data,0
+TX,42-345-30330,COGDELL #1 #2,COGDELL #1,2,ESCO OIL OPERATING COMPANY LLC,345,Motley,WILDCAT,34.11643,-100.96208,,,gas,shut_in,well,,,,2014-09,,1262,0,RRC well layers + Statewide API data,0
+TX,42-345-30331,COGDEL #3,COGDEL,3,ESCO OIL OPERATING COMPANY LLC,345,Motley,BIRNIE (CONGL.),34.0961,-100.98815,,,gas,shut_in,well,,,,2015-10,,950,0,RRC well layers + Statewide API data,0
+TX,42-345-30332,ECHOLS #4,ECHOLS,4,ESCO OIL OPERATING COMPANY LLC,345,Motley,BIRNIE (CONGL.),34.09168,-100.97513,,,gas,active,well,,,,2015-04,,974,0,RRC well layers + Statewide API data,0
+TX,42-345-30333,TAYLOR #3,TAYLOR,3,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,THE 8TH DIMENSION (CANYON REEF),34.18595,-100.56343,,,oil,active,well,,,,2015-08,,5275,0,RRC well layers + Statewide API data,0
+TX,42-345-30334,COGDELL #5,COGDELL,5,ESCO OIL OPERATING COMPANY LLC,345,Motley,GRIMM (PERMIAN SAND),34.13245,-100.96137,,,gas,shut_in,well,,,,2016-06,,913,0,RRC well layers + Statewide API data,0
+TX,42-345-30335,CLARY #1,CLARY,1,GUNN OIL COMPANY,345,Motley,WILDCAT,34.00438,-100.54011,,,unknown,plugged,plug,,,,,2016-05,4402,0,RRC well layers + Statewide API data,0
+TX,42-345-30336,COGDELL A #6,COGDELL A,6,ESCO OIL OPERATING COMPANY LLC,345,Motley,,34.13197,-100.99254,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30337,TAYLOR #4,TAYLOR,4,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,THE 8TH DIMENSION (CANYON REEF),34.19177,-100.56491,,,unknown,plugged,plug,,,,,2017-09,5200,0,RRC well layers + Statewide API data,0
+TX,42-345-30338,COGDELL B #7,COGDELL B,7,ESCO OIL OPERATING COMPANY LLC,345,Motley,GRIMM (PERMIAN SAND),34.13657,-100.95672,,,gas,shut_in,well,,,,2016-12,,844,0,RRC well layers + Statewide API data,0
+TX,42-345-30339,COGDELL #1,COGDELL,1,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,THE 8TH DIMENSION (CANYON REEF),34.18722,-100.58715,,,oil,active,well,,,,2017-05,,5118,0,RRC well layers + Statewide API data,0
+TX,42-345-30340,COGDELL C #8,COGDELL C,8,ESCO OIL OPERATING COMPANY LLC,345,Motley,,34.08948,-100.99671,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30341,CRAZY C #2,CRAZY C,2,ESCO OIL OPERATING COMPANY LLC,345,Motley,,34.05574,-101.018,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30342,TAYLOR #5,TAYLOR,5,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,THE 8TH DIMENSION (CANYON REEF),34.18751,-100.56677,,,oil,active,well,,,,2018-09,,5104,0,RRC well layers + Statewide API data,0
+TX,42-345-30343,COGDELL B #9,COGDELL B,9,ESCO OIL OPERATING COMPANY LLC,345,Motley,GRIMM (PERMIAN SAND),34.13589,-100.95717,,,gas,shut_in,well,,,,2018-07,,994,0,RRC well layers + Statewide API data,0
+TX,42-345-30344,COGDELL #2,COGDELL,2,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,THE 8TH DIMENSION (CANYON REEF),34.18779,-100.58374,,,oil,active,well,,,,2019-01,,5203,0,RRC well layers + Statewide API data,0
+TX,42-345-30345,COGDELL #10,COGDELL,10,ESCO OIL OPERATING COMPANY LLC,345,Motley,WILDCAT,34.15579,-100.93714,,,unknown,plugged,plug,,,,,2019-01,950,0,RRC well layers + Statewide API data,0
+TX,42-345-30346,CRAZY C 1 #3,CRAZY C 1,3,ESCO OIL OPERATING COMPANY LLC,345,Motley,WILDCAT,34.16436,-100.93179,,,unknown,plugged,plug,,,,,2018-12,990,0,RRC well layers + Statewide API data,0
+TX,42-345-30347,COGDELL T #11,COGDELL T,11,ESCO OIL OPERATING COMPANY LLC,345,Motley,GRIMM (PERMIAN SAND),34.13199,-100.91409,,,unknown,plugged,plug,,,,,2019-07,900,0,RRC well layers + Statewide API data,0
+TX,42-345-30348,CRAZY C-9 #4,CRAZY C-9,4,ESCO OIL OPERATING COMPANY LLC,345,Motley,GRIMM (PERMIAN SAND),34.03603,-100.84042,,,unknown,plugged,plug,,,,,2020-01,990,0,RRC well layers + Statewide API data,0
+TX,42-345-30349,COGDELL-62 #12,COGDELL-62,12,ESCO OIL OPERATING COMPANY LLC,345,Motley,GRIMM (PERMAIN SAND),34.13651,-100.91294,,,unknown,plugged,plug,,,,,2020-01,740,0,RRC well layers + Statewide API data,0
+TX,42-345-30350,COGDELL #13,COGDELL,13,ESCO OIL OPERATING COMPANY LLC,345,Motley,GRIMM (PERMIAN SAND),34.13259,-100.96052,,,unknown,plugged,plug,,,,,2020-08,250,0,RRC well layers + Statewide API data,0
+TX,42-345-30351,COGDELL B #14,COGDELL B,14,REO OPERATING LLC,345,Motley,GRIMM (PERMIAN SAND),34.13907,-100.95575,,,unknown,plugged,plug,,,,,2021-01,892,0,RRC well layers + Statewide API data,0
+TX,42-345-30352,CRAZY C #5,CRAZY C,5,REO OPERATING LLC,345,Motley,GRIMM (PERMIAN SAND),34.03728,-100.83598,,,unknown,plugged,plug,,,,,2021-01,907,0,RRC well layers + Statewide API data,0
+TX,42-345-30353,TURTLE HOLE #1,TURTLE HOLE,1,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,THE 8TH DIMENSION (CANYON REEF),34.18747,-100.65464,,,unknown,plugged,plug,,,,,2021-03,5617,0,RRC well layers + Statewide API data,0
+TX,42-345-30354,COGDELL #15,COGDELL,15,ESCO OIL OPERATING COMPANY LLC,345,Motley,,34.0933,-100.91578,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30355,COGDELL #16,COGDELL,16,ESCO OIL OPERATING COMPANY LLC,345,Motley,GRIMM (PERMIAN SAND),34.14766,-100.92835,,,unknown,plugged,plug,,,,,2022-01,,0,RRC well layers + Statewide API data,0
+TX,42-345-30356,COGDELL #17,COGDELL,17,ESCO OIL OPERATING COMPANY LLC,345,Motley,GRIMM (PERMIAN SAND),34.14572,-100.94292,,,unknown,plugged,plug,,,,,2022-01,990,0,RRC well layers + Statewide API data,0
+TX,42-345-30357,"MULLIN, W.W. #8","MULLIN, W.W.",8,"DRY FORK PRODUCTION CO., LLC",345,Motley,GUPTON (CANYON),34.29797,-100.87462,,,oil,active,well,,,,2022-05,,5456,0,RRC well layers + Statewide API data,0
+TX,42-345-30358,SHOENAIL #1,SHOENAIL,1,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,THE 8TH DIMENSION (CANYON REEF),34.24711,-100.7085,,,oil,active,well,,,,2022-08,,6000,0,RRC well layers + Statewide API data,0
+TX,42-345-30360,TAYLOR 'B' #6,TAYLOR 'B',6,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,THE 8TH DIMENSION (CANYON REEF),34.18841,-100.5601,,,oil,active,well,,,,2024-03,,5175,0,RRC well layers + Statewide API data,1
+TX,42-345-30361,SHOENAIL #2,SHOENAIL,2,"PATTON, E.N. OIL COMPANY, INC.",345,Motley,THE 8TH DEMENSION(CANYON REEF),34.24239,-100.70319,,,unknown,plugged,plug,,,,,2023-12,5305,0,RRC well layers + Statewide API data,0
+TX,42-345-30362,MOORE #1,MOORE,1,GUNN OIL CO.,345,Motley,WILDCAT,33.95403,-100.80275,,,unknown,plugged,plug,,,,,2024-11,6191,0,RRC well layers + Statewide API data,0
+TX,42-345-30363,TAYLOR 'C' #7,TAYLOR 'C',7,"PATTON, E. N. OIL COMPANY, INC.",345,Motley,,34.1904,-100.55688,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30365,BLACK 4 #2,BLACK 4,2,YOST EXPLORATION AND PRODUCTION,345,Motley,,34.0515,-100.9856,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-30366,BLACK 4 #3,BLACK 4,3,YOST EXPLORATION AND PRODUCTION,345,Motley,,34.05133,-100.98562,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-345-80016,"SWENSON ""F"" #1","SWENSON ""F""",1,PERKINS-PROTHRO COMPANY,345,Motley,,33.97339,-100.53381,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0

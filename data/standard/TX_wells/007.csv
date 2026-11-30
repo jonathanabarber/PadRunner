@@ -1,0 +1,784 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-007-00004,,,3,,007,Aransas,,27.91054,-96.98462,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00022,,,1,,007,Aransas,,28.31442,-96.7965,,,oil,plugged,plug,,,,,1956-10,11285,0,RRC well layers + Statewide API data,0
+TX,42-007-00030,,,16,,007,Aransas,,28.24394,-96.86071,,,oil,plugged,plug,,,,,2002-09,10981,0,RRC well layers + Statewide API data,0
+TX,42-007-00031,,,13,CONTINENTAL OIL COMPANY,007,Aransas,BLACKJACK (U),28.24016,-96.86657,,,gas,plugged,plug,,,,1951-06,1989-04,11275,0,RRC well layers + Statewide API data,0
+TX,42-007-00032,ST. CHARLES CO. #24,ST. CHARLES CO.,24,CONOCO INC.,007,Aransas,"ST. CHARLES (FRIO CONS., UPPER)",28.24244,-96.87066,,,gas,plugged,plug,,,,1998-08,2002-09,11118,0,RRC well layers + Statewide API data,0
+TX,42-007-00033,ST. CHARLES COMPANY #14,ST. CHARLES COMPANY,14,CONOCO INC.,007,Aransas,,28.23171,-96.86831,,,oil_gas,plugged,plug,,,,,,11616,0,RRC well layers + Statewide API data,0
+TX,42-007-00034,,,25,,007,Aransas,,28.24108,-96.87303,,,unknown,plugged,plug,,,,,2002-09,11876,0,RRC well layers + Statewide API data,0
+TX,42-007-00035,,,30,,007,Aransas,,28.24893,-96.88459,,,unknown,plugged,plug,,,,,2002-09,8746,0,RRC well layers + Statewide API data,0
+TX,42-007-00037,ST. CHARLES CO. #26,ST. CHARLES CO.,26,CONOCO INC.,007,Aransas,WILDCAT,28.20956,-96.89583,,,gas,plugged,plug,,,,1971-03,1996-10,11557,0,RRC well layers + Statewide API data,0
+TX,42-007-00038,ST. CHARLES CO. #12,ST. CHARLES CO.,12,CONOCO INC.,007,Aransas,ST. CHARLES ( B-4),28.20692,-96.90358,,,gas,plugged,plug,,,,1971-03,2001-08,11420,0,RRC well layers + Statewide API data,0
+TX,42-007-00039,,,4,CONTINENTAL OIL COMPANY,007,Aransas,"ST. CHARLES, N. (B-1)",28.2027,-96.89936,,,gas,active,well,,,,1970-01,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00040,ST. CHARLES CO. #21,ST. CHARLES CO.,21,CONOCO INC.,007,Aransas,"ST. CHARLES, N. (B-1)",28.20143,-96.90116,,,oil_gas,plugged,plug,,,,1994-06,1996-09,11533,0,RRC well layers + Statewide API data,0
+TX,42-007-00041,ST. CHARLES CO. #9,ST. CHARLES CO.,9,CONOCO INC.,007,Aransas,ST. CHARLES (0-2 FRIO),28.20272,-96.90788,,,gas,plugged,plug,,,,1979-09,1996-10,12020,0,RRC well layers + Statewide API data,0
+TX,42-007-00042,,,23,,007,Aransas,,28.19858,-96.91305,,,gas,plugged,plug,,,,,2001-09,11606,0,RRC well layers + Statewide API data,0
+TX,42-007-00044,ST. CHARLES CO. #2,ST. CHARLES CO.,2,HILCORP ENERGY COMPANY,007,Aransas,ST. CHARLES,28.20511,-96.91817,,,gas,plugged,plug,,,,1977-07,1986-02,8406,0,RRC well layers + Statewide API data,0
+TX,42-007-00045,ST. CHARLES CO #1,ST. CHARLES CO,1,HILCORP ENERGY COMPANY,007,Aransas,,28.20668,-96.92134,28.20667,-96.92135,unknown,dry,plug,,,,,,9335,0,RRC well layers + Statewide API data,0
+TX,42-007-00047,,,10,,007,Aransas,,28.21044,-96.92105,,,unknown,plugged,plug,,,,,2002-09,11245,0,RRC well layers + Statewide API data,0
+TX,42-007-00048,ST. CHARLES CO. #15 L,ST. CHARLES CO.,15 L,CONOCO INC.,007,Aransas,ST. CHARLES ( A-4),28.21477,-96.9291,,,gas,plugged,plug,,,,1962-11,1992-09,8800,0,RRC well layers + Statewide API data,0
+TX,42-007-00049,ST. CHARLES CO. #6,ST. CHARLES CO.,6,CONOCO INC.,007,Aransas,ST. CHARLES ( A-4),28.22063,-96.92438,,,gas,plugged,plug,,,,1967-12,1992-09,8098,0,RRC well layers + Statewide API data,0
+TX,42-007-00050,,,22,CONTINENTAL OIL COMPANY,007,Aransas,ST. CHARLES ( A-7500),28.22046,-96.91821,,,gas,active,well,,,,1952-07,,8704,0,RRC well layers + Statewide API data,0
+TX,42-007-00052,,,18,CONTINENTAL OIL COMPANY,007,Aransas,ST. CHARLES ( A-4),28.22399,-96.91646,,,gas,active,well,,,,1958-05,,8720,0,RRC well layers + Statewide API data,0
+TX,42-007-00053,,,19,CONTINENTAL OIL COMPANY,007,Aransas,ST. CHARLES ( T),28.22681,-96.90894,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00054,ST. CHARLES CO. #27,ST. CHARLES CO.,27,CONOCO INC.,007,Aransas,"ST. CHARLES, N. (A SAND)",28.22563,-96.90318,,,oil,plugged,plug,,,,,1997-05,8468,0,RRC well layers + Statewide API data,0
+TX,42-007-00061,"TATTON, V. H. #2","TATTON, V. H.",2,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.19669,-96.97517,,,injection,active,swd,,,,2022-06,,11135,0,RRC well layers + Statewide API data,0
+TX,42-007-00062,"TATTON, V. H. #1","TATTON, V. H.",1,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.19299,-96.97509,,,oil_gas,active,well,,,,1950-02,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00063,"TATTON, V. H. #3","TATTON, V. H.",3,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.18995,-96.98242,,,oil_gas,active,well,,,,1998-02,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00081,BRUNDRETT #1 C,BRUNDRETT,1 C,C. B. GAS GATHERING CO.,007,Aransas,FULTON BEACH (B-2),28.14932,-97.00126,,,unknown,plugged,plug,,,,1953-03,1974-07,7348,0,RRC well layers + Statewide API data,0
+TX,42-007-00093,STATE TRACT 201 #1,STATE TRACT 201,1,GULFPORT ENERGY CORPORATION,007,Aransas,"ROCKPORT, S. (FRIO 10,000)",27.98859,-97.01032,,,gas,plugged,plug,,,,1968-09,2004-07,11250,0,RRC well layers + Statewide API data,0
+TX,42-007-00095,,,1,COASTAL STATES GAS PROD. CO.,007,Aransas,GOOSE ISLAND (A-2),28.11979,-96.99525,,,oil_gas,plugged,plug,,,,1961-00,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00097,,,1,HUMBLE OIL & REFINING CO.,007,Aransas,GOOSE ISLAND (5625),28.10082,-96.99863,,,oil_gas,plugged,plug,,,,1953-05,,7800,0,RRC well layers + Statewide API data,0
+TX,42-007-00127,,,1 U,JOHNSON & JOHNSON OIL & GAS CO.,007,Aransas,,28.14238,-97.00752,,,gas,plugged,plug,,,,,1979-06,7521,0,RRC well layers + Statewide API data,0
+TX,42-007-00139,STATE TRACT 83 #1,STATE TRACT 83,1,HUNT OIL COMPANY,007,Aransas,"GOOSE ISLAND (C SD, LO.)",28.13151,-97.00999,,,oil,plugged,plug,,,,1979-09,1995-06,8694,0,RRC well layers + Statewide API data,0
+TX,42-007-00140,,,34 L,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (B-3-8),28.13644,-97.0121,,,oil_gas,active,well,,,,1966-05,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00141,,,66,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (B-2),28.13752,-97.01497,,,oil_gas,active,well,,,,1959-05,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00142,,,55,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (B-3-8),28.14041,-97.01504,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00144,,,65,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (A-2),28.14185,-97.02329,,,oil_gas,active,well,,,,1959-02,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00146,,,46,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (A-2),28.14433,-97.03122,,,oil_gas,active,well,,,,1959-09,,7251,0,RRC well layers + Statewide API data,0
+TX,42-007-00148,,,61,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (A-2),28.13622,-97.02375,,,oil_gas,plugged,plug,,,,1960-05,,7210,0,RRC well layers + Statewide API data,0
+TX,42-007-00149,STATE TRACT 39 #4,STATE TRACT 39,4,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.13367,-97.02676,,,oil_gas,plugged,plug,,,,1976-04,,7175,0,RRC well layers + Statewide API data,0
+TX,42-007-00152,STATE TRACT 39-B #5,STATE TRACT 39-B,5,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.13117,-97.03198,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00153,STATE TRACT 39-B #3,STATE TRACT 39-B,3,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.13378,-97.03199,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00154,,,39 U,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (B-2),28.13648,-97.03215,,,gas,active,well,,,,1965-09,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00155,STATE TRACT 40-B #6,STATE TRACT 40-B,6,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.13369,-97.03488,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00156,STATE TRACT 40-B #7,STATE TRACT 40-B,7,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.13117,-97.03587,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00157,,,53,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (B-2),28.14039,-97.03526,,,oil_gas,active,well,,,,1963-04,,7200,0,RRC well layers + Statewide API data,0
+TX,42-007-00158,,,25,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (A-2),28.14054,-97.04353,,,oil_gas,plugged,plug,,,,1959-05,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00159,,,19,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (B-3-8),28.14024,-97.04765,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00173,,,8,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (A-4-6),28.1304,-97.04302,,,oil_gas,plugged,plug,,,,1966-03,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00174,STATE TRACT 40-B #5,STATE TRACT 40-B,5,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.13117,-97.04024,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00175,STATE TRACT 40-B #4,STATE TRACT 40-B,4,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.1286,-97.03969,,,oil_gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00176,STATE TRACT 40 -B- #3 U,STATE TRACT 40 -B-,3 U,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (A-2),28.12462,-97.04009,,,oil_gas,plugged,plug,,,,1957-04,,7304,0,RRC well layers + Statewide API data,0
+TX,42-007-00180,,,5,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-3-8),28.13315,-97.04791,,,oil_gas,plugged,plug,,,,1952-09,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00181,,,27 C,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (A-2),28.12961,-97.05182,,,oil_gas,plugged,plug,,,,1962-04,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00182,,,59 C,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (A-3),28.13317,-97.0518,,,oil_gas,active,well,,,,1962-07,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00191,,,30 L,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (G)",28.13327,-97.07259,,,oil_gas,plugged,plug,,,,1952-04,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00192,,,26,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (G)",28.1333,-97.07687,,,oil_gas,plugged,plug,,,,1952-03,,8001,0,RRC well layers + Statewide API data,0
+TX,42-007-00193,COPANO BAY STATE #77 U,COPANO BAY STATE,77 U,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (C)",28.13327,-97.07982,,,oil_gas,active,well,,,,1961-03,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00198,,,60 L,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, W. (D-1)",28.13396,-97.0844,,,oil_gas,active,well,,,,1956-12,,7310,0,RRC well layers + Statewide API data,0
+TX,42-007-00200,,,72 L,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (A-3)",28.12746,-97.08923,,,gas,plugged,plug,,,,1963-10,,7110,0,RRC well layers + Statewide API data,0
+TX,42-007-00201,COPANO BAY STATE #70,COPANO BAY STATE,70,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (A-4)",28.12869,-97.08503,,,oil_gas,active,well,,,,1971-01,,7377,0,RRC well layers + Statewide API data,0
+TX,42-007-00202,COPANO BAY STATE #62,COPANO BAY STATE,62,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (A-1)",28.12623,-97.08499,,,oil_gas,active,well,,,,1996-08,,7400,0,RRC well layers + Statewide API data,0
+TX,42-007-00203,COPANO BAY STATE #23,COPANO BAY STATE,23,PHILLIPS PETROLEUM COMPANY,007,Aransas,,28.12989,-97.08105,,,oil_gas,plugged,plug,,,,,,7950,0,RRC well layers + Statewide API data,0
+TX,42-007-00204,COPANO BAY STATE #73,COPANO BAY STATE,73,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (A-1)",28.12807,-97.08092,,,gas,active,well,,,,1994-11,,7694,0,RRC well layers + Statewide API data,0
+TX,42-007-00205,COPANO BAY STATE #16,COPANO BAY STATE,16,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (A-2)",28.12625,-97.08089,,,oil_gas,active,well,,,,2007-03,,7915,0,RRC well layers + Statewide API data,0
+TX,42-007-00208,,,12 C,PHILLIPS PETROLEUM COMPANY,007,Aransas,FULTON BEACH (B-3-8),28.08989,-97.07331,,,oil,plugged,plug,,,,1963-09,,7250,0,RRC well layers + Statewide API data,0
+TX,42-007-00211,STATE TRACT #70 #4,STATE TRACT #70,4,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.1191,-97.05599,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00219,,,697 L,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-3),28.11904,-97.06007,,,oil_gas,plugged,plug,,,,1959-09,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00221,,,693,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-4-6),28.11545,-97.06489,,,oil_gas,plugged,plug,,,,1960-09,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00223,STATE TRACT #70 #6 L,STATE TRACT #70,6 L,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.11534,-97.05601,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00224,STATE TRACT #70 #8,STATE TRACT #70,8,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.11535,-97.05296,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00227,STATE TRACT 40 -B- #2 T,STATE TRACT 40 -B-,2 T,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.11826,-97.03726,,,oil,plugged,plug,,,,,1983-07,7197,0,RRC well layers + Statewide API data,0
+TX,42-007-00228,"STATE TRACT 40 ""B"" #1","STATE TRACT 40 ""B""",1,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.11676,-97.03395,,,oil_gas,plugged,plug,,,,,1983-07,7535,0,RRC well layers + Statewide API data,0
+TX,42-007-00229,"STATE TRACT 39 ""B"" #1","STATE TRACT 39 ""B""",1,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.11542,-97.03201,,,oil,plugged,plug,,,,,,7600,0,RRC well layers + Statewide API data,0
+TX,42-007-00231,SPENCER-KENT-CRANE UNIT 1 #3,SPENCER-KENT-CRANE UNIT 1,3,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,FULTON BEACH (B-3-8),28.11365,-97.03193,,,oil_gas,plugged,plug,,,,1972-11,1985-06,7568,0,RRC well layers + Statewide API data,0
+TX,42-007-00232,SPENCER-KENT-CRANE UNIT 1 0 #1,SPENCER-KENT-CRANE UNIT 1 0,1,OMEGA ENERGY CORP.,007,Aransas,FULTON BEACH (B-3-8),28.11574,-97.03566,,,oil_gas,plugged,plug,,,,1969-08,2008-09,7181,0,RRC well layers + Statewide API data,0
+TX,42-007-00233,SPENCER-KENT-CRANE #10,SPENCER-KENT-CRANE,10,OMEGA ENERGY CORP.,007,Aransas,FULTON BEACH (A-4 MIOCENE),28.11248,-97.03611,,,oil_gas,plugged,plug,,,,1983-02,1990-06,7175,0,RRC well layers + Statewide API data,0
+TX,42-007-00234,"F.B.GAS UNIT TRACT 1-WALKER,T.J. #2","F.B.GAS UNIT TRACT 1-WALKER,T.J.",2,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,FULTON BEACH (A-4-6),28.11583,-97.039,,,oil_gas,plugged,plug,,,,,1985-07,7152,0,RRC well layers + Statewide API data,0
+TX,42-007-00236,"MILTON, JACKSON #3","MILTON, JACKSON",3,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,FULTON BEACH (A-2),28.11561,-97.04538,,,oil_gas,active,well,,,,1966-04,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00237,"WALKER, T. J. #1 L","WALKER, T. J.",1 L,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,FULTON BEACH (A-4-6),28.11216,-97.04015,,,oil_gas,plugged,plug,,,,,1985-07,7185,0,RRC well layers + Statewide API data,0
+TX,42-007-00239,FULTON BEACH /C SAND/ UNIT #12,FULTON BEACH /C SAND/ UNIT,12,"OMEGA ENERGY, LLC",007,Aransas,FULTON BEACH (C-1-2-3 SAND),28.11306,-97.04475,,,oil,plugged,plug,,,,,1985-07,7172,0,RRC well layers + Statewide API data,0
+TX,42-007-00240,,,2 C,"ENERGY RESERVES GROUP, INC.",007,Aransas,,28.11339,-97.04798,,,oil,plugged,plug,,,,,1982-02,7966,0,RRC well layers + Statewide API data,0
+TX,42-007-00241,STATE TRACT #70 #5,STATE TRACT #70,5,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (B-3-8),28.11177,-97.056,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00244,,,682,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-3-8),28.11117,-97.06763,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00252,COPANO BAY-STATE TRACT #70 #3,COPANO BAY-STATE TRACT #70,3,"ENERGY RESERVES GROUP, INC.",007,Aransas,FULTON BEACH (A-2),28.1081,-97.05606,,,oil_gas,plugged,plug,,,,1962-02,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00253,,,1,,007,Aransas,,28.10838,-97.04892,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00254,SPENCER-KENT-CRANE #17,SPENCER-KENT-CRANE,17,OMEGA ENERGY CORP.,007,Aransas,FULTON BEACH (A-4 MIOCENE),28.10932,-97.04471,,,oil_gas,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00255,SPENCER-KENT-CRANE #8,SPENCER-KENT-CRANE,8,OMEGA ENERGY CORP.,007,Aransas,FULTON BEACH (A-4 MIOCENE),28.10917,-97.04403,,,oil_gas,plugged,plug,,,,1983-09,1990-06,7193,0,RRC well layers + Statewide API data,0
+TX,42-007-00256,SPENCER-KENT-CRANE #9,SPENCER-KENT-CRANE,9,OMEGA ENERGY CORP.,007,Aransas,FULTON BEACH (B-2),28.10862,-97.04066,,,oil_gas,plugged,plug,,,,1972-05,2008-09,7207,0,RRC well layers + Statewide API data,0
+TX,42-007-00257,SPENCER-KENT-CRANE UNIT #1 #2,SPENCER-KENT-CRANE UNIT #1,2,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,"FULTON BEACH (E-1,N)",28.11056,-97.02868,,,oil_gas,plugged,plug,,,,,1985-07,7536,0,RRC well layers + Statewide API data,0
+TX,42-007-00259,STATE TRACT 81 #1,STATE TRACT 81,1,HUNT OIL COMPANY,007,Aransas,GOOSE ISLAND (7100 -B-),28.11903,-97.01486,,,gas,plugged,plug,,,,1992-04,1995-06,8505,0,RRC well layers + Statewide API data,0
+TX,42-007-00262,FULTON BEACH/C SAND/UNIT #4,FULTON BEACH/C SAND/UNIT,4,"WALLIS ENERGY, INC.",007,Aransas,FULTON BEACH (B-3-8),28.10768,-97.0302,,,oil_gas,active,well,,,,2006-07,,8996,0,RRC well layers + Statewide API data,0
+TX,42-007-00263,SPENCER-KENT-CRANE #3A,SPENCER-KENT-CRANE,3A,"WALLIS ENERGY, INC.",007,Aransas,FULTON BEACH (B-2),28.10699,-97.03622,,,injection,active,swd,,,,2010-12,,7970,0,RRC well layers + Statewide API data,0
+TX,42-007-00266,FULTON BEACH /C SAND/ UNIT #I 3,FULTON BEACH /C SAND/ UNIT,I 3,"OMEGA ENERGY, LLC",007,Aransas,FULTON BEACH (C-1-2-3 SAND),28.10664,-97.04469,,,oil,plugged,plug,,,,,1985-06,7175,0,RRC well layers + Statewide API data,0
+TX,42-007-00268,,,9,,007,Aransas,,28.10431,-97.04849,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00269,,,8,ATLANTIC RICHFIELD CO.,007,Aransas,FULTON BEACH (A-4-6),28.10469,-97.05582,,,oil,active,well,,,,1966-03,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00271,STATE TRACT #72 #4,STATE TRACT #72,4,HUNT OIL COMPANY,007,Aransas,FULTON BEACH (B-3-8),28.10484,-97.06481,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00272,,,735,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (A-3),28.10382,-97.06744,,,oil_gas,plugged,plug,,,,1966-04,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00273,,,736,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-4-6),28.10383,-97.07124,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00279,STATE TRACT #72 #3,STATE TRACT #72,3,HUNT OIL COMPANY,007,Aransas,FULTON BEACH (B-3-8),28.1002,-97.06466,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00280,STATE TRACT #72 #7,STATE TRACT #72,7,HUNT OIL COMPANY,007,Aransas,FULTON BEACH (B-3-8),28.10012,-97.06184,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00281,,,7,ATLANTIC RICHFIELD CO.,007,Aransas,FULTON BEACH (B-3-8),28.10217,-97.05588,,,oil_gas,active,well,,,,1963-00,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00282,,,6,,007,Aransas,,28.09926,-97.05597,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00286,SPENCER-KENT-CRANE #18,SPENCER-KENT-CRANE,18,OMEGA ENERGY CORP.,007,Aransas,FULTON BEACH (A-4 MIOCENE),28.10562,-97.04511,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00287,SPENCER-KENT-CRANE #19,SPENCER-KENT-CRANE,19,OMEGA ENERGY CORP.,007,Aransas,FULTON BEACH (A-4 MIOCENE),28.10182,-97.04585,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00288,SPENCER-KENT-CRANE #2,SPENCER-KENT-CRANE,2,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,FULTON BEACH (B-3-8),28.10205,-97.0444,,,oil_gas,plugged,plug,,,,1983-03,1985-06,8450,0,RRC well layers + Statewide API data,0
+TX,42-007-00289,SPENCER-KENT-CRANE #21,SPENCER-KENT-CRANE,21,OMEGA ENERGY CORP.,007,Aransas,FULTON BEACH (A-4 MIOCENE),28.10477,-97.03993,,,oil,plugged,plug,,,,,1985-06,5292,0,RRC well layers + Statewide API data,0
+TX,42-007-00290,FULTON BEACH #5 #5,FULTON BEACH #5,5,"WALLIS ENERGY, INC.",007,Aransas,FULTON BEACH (C-1-2-3 SAND),28.10481,-97.03936,,,injection,active,swd,,,,1988-04,,7174,0,RRC well layers + Statewide API data,0
+TX,42-007-00291,,,7,,007,Aransas,,28.10263,-97.03703,,,oil,plugged,plug,,,,,1983-03,,0,RRC well layers + Statewide API data,0
+TX,42-007-00293,,,14,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,FULTON BEACH (B-3-8),28.10176,-97.034,,,oil_gas,plugged,plug,,,,1971-01,1985-07,7546,0,RRC well layers + Statewide API data,0
+TX,42-007-00294,SPENCER-KENT-CRANE #2A,SPENCER-KENT-CRANE,2A,"WALLIS ENERGY, INC.",007,Aransas,FULTON BEACH (C-1-2-3 SAND),28.1045,-97.03154,,,oil_gas,active,well,,,,2008-11,,8020,0,RRC well layers + Statewide API data,0
+TX,42-007-00295,"GLASS, A.C. #1","GLASS, A.C.",1,"FIRST ARANSAS RESERVES, INC.",007,Aransas,,28.10427,-97.02845,28.10476,-97.02876,gas,plugged,plug,,,,,,7550,1,RRC well layers + Statewide API data,0
+TX,42-007-00298,STATE TRACT #91 #1,STATE TRACT #91,1,HUNT OIL COMPANY,007,Aransas,,28.09709,-97.02721,,,oil_gas,plugged,plug,,,,,,8635,0,RRC well layers + Statewide API data,0
+TX,42-007-00299,"GLASS, ETAL UNIT #1 #1","GLASS, ETAL UNIT #1",1,HARVEY BROTHERS OIL & GAS,007,Aransas,FULTON BEACH (E-4 SAND),28.1045,-97.02932,28.10347,-97.02896,oil,plugged,plug,,,,,1996-04,7800,1,RRC well layers + Statewide API data,0
+TX,42-007-00300,SPENCER-KENT-CRANE #1,SPENCER-KENT-CRANE,1,OMEGA ENERGY CORP.,007,Aransas,FULTON BEACH (B-2),28.0991,-97.04044,,,oil_gas,plugged,plug,,,,1984-12,2008-10,8330,0,RRC well layers + Statewide API data,0
+TX,42-007-00301,FULTON BEACH /C SAND/ UNIT #9,FULTON BEACH /C SAND/ UNIT,9,"OMEGA ENERGY, LLC",007,Aransas,FULTON BEACH (C-1-2-3 SAND),28.0997,-97.04396,,,oil,plugged,plug,,,,,2008-10,6936,0,RRC well layers + Statewide API data,0
+TX,42-007-00305,STATE TRACT 71 #2 C,STATE TRACT 71,2 C,ATLANTIC RICHFIELD CO.,007,Aransas,FULTON BEACH (B-2),28.0965,-97.05371,,,oil_gas,plugged,plug,,,,1959-11,1972-04,7341,0,RRC well layers + Statewide API data,0
+TX,42-007-00315,STATE TRACT 9 #1,STATE TRACT 9,1,"ATURA INTERNATIONAL, INC.",007,Aransas,"FULTON BEACH, N. (B-3-8)",28.16875,-97.04912,,,oil,plugged,plug,,,,1953-10,1993-07,7004,0,RRC well layers + Statewide API data,0
+TX,42-007-00319,,,1,ALUMINUM CO. OF AMERICA,007,Aransas,"COPANO BAY, S. (FB-H, 07)",28.10081,-97.1293,,,gas,plugged,plug,,,,1962-12,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00320,,,1,ALUMINUM CO. OF AMERICA,007,Aransas,"COPANO BAY, S. (FB-D, 03)",28.10446,-97.13774,,,gas,plugged,plug,,,,1968-10,,9780,0,RRC well layers + Statewide API data,0
+TX,42-007-00321,,,1 E,ALUMINUM CO. OF AMERICA,007,Aransas,"COPANO BAY, S. (FB-F, N-6)",28.10799,-97.12928,28.10969,-97.1311,gas,plugged,plug,,,,1963-04,,8924,1,RRC well layers + Statewide API data,0
+TX,42-007-00328,COPANO BAY STATE #63,COPANO BAY STATE,63,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (A-1)",28.12254,-97.09294,,,oil_gas,active,well,,,,1994-11,,7302,0,RRC well layers + Statewide API data,0
+TX,42-007-00329,COPANO BAY STATE #15,COPANO BAY STATE,15,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (B)",28.12263,-97.08887,,,oil_gas,active,well,,,,1976-01,,7870,0,RRC well layers + Statewide API data,0
+TX,42-007-00330,,,14,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (B)",28.12277,-97.08483,,,oil_gas,active,well,,,,1971-04,,7947,0,RRC well layers + Statewide API data,0
+TX,42-007-00331,COPANO BAY STATE #11 C,COPANO BAY STATE,11 C,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (C)",28.12263,-97.08083,28.12489,-97.07744,oil_gas,active,well,,,,1964-04,,,1,RRC well layers + Statewide API data,0
+TX,42-007-00332,COPANO BAY STATE #9,COPANO BAY STATE,9,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (E)",28.11891,-97.08087,,,oil_gas,plugged,plug,,,,1982-05,1984-02,8050,0,RRC well layers + Statewide API data,0
+TX,42-007-00333,COPANO BAY STATE #13 L,COPANO BAY STATE,13 L,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (A-1)",28.11898,-97.08487,,,oil_gas,active,well,,,,1995-12,,8000,0,RRC well layers + Statewide API data,0
+TX,42-007-00339,COPANO BAY STATE #22,COPANO BAY STATE,22,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (A-1)",28.11526,-97.08879,,,oil_gas,active,well,,,,1995-01,,7885,0,RRC well layers + Statewide API data,0
+TX,42-007-00340,,,17 U,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (E UPPER)",28.11516,-97.08478,,,oil_gas,plugged,plug,,,,1969-05,,7919,0,RRC well layers + Statewide API data,0
+TX,42-007-00341,,,58 L,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (J)",28.11524,-97.08069,,,oil,plugged,plug,,,,1966-02,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00342,,,21 T,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (H MIDDLE)",28.11159,-97.08488,,,oil_gas,plugged,plug,,,,1967-04,,8617,0,RRC well layers + Statewide API data,0
+TX,42-007-00345,COPANO BAY STATE #32,COPANO BAY STATE,32,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (A-1)",28.108,-97.09284,,,oil,active,well,,,,1994-08,,9710,0,RRC well layers + Statewide API data,0
+TX,42-007-00348,,,753 U,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,"FULTON BEACH, WEST (L-1)",28.10426,-97.08877,,,oil_gas,active,well,,,,1969-06,,8673,0,RRC well layers + Statewide API data,0
+TX,42-007-00352,,,2,NEUMIN PRODUCTION COMPANY,007,Aransas,"COPANO BAY,S. (FB-D, N-6)",28.10074,-97.14122,,,gas,plugged,plug,,,,1963-02,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00358,STATE TRACT 121 #4,STATE TRACT 121,4,"LAMAR OIL & GAS, INC.",007,Aransas,HALF MOON REEF (5200),28.07797,-97.02799,,,oil_gas,active,well,,,,1983-05,,5652,0,RRC well layers + Statewide API data,0
+TX,42-007-00359,STATE TRACT 121 #3,STATE TRACT 121,3,ARCO OIL & GAS CO.,007,Aransas,HALF MOON REEF (4110),28.07795,-97.03079,,,oil_gas,plugged,plug,,,,1980-04,1985-12,8379,0,RRC well layers + Statewide API data,0
+TX,42-007-00360,STATE TRACT 123 #3,STATE TRACT 123,3,"GAS PRODUCING ENTERPRISES, INC.",007,Aransas,HALF MOON REEF (5650),28.076,-97.0319,,,oil_gas,plugged,plug,,,,,1978-12,5645,0,RRC well layers + Statewide API data,0
+TX,42-007-00385,,,3 T,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,FULTON BEACH (B-3-8),28.09156,-97.05354,,,oil_gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00387,,,2 C,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,FULTON BEACH (A-3),28.09005,-97.05743,,,oil,active,well,,,,1960-00,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00405,L. E. SANDERS UNIT #1 T,L. E. SANDERS UNIT,1 T,"PHILLIPS, A. O.",007,Aransas,"FULTON BEACH, EAST (B-1)",28.0742,-97.04161,,,oil_gas,plugged,plug,,,,1958-08,1996-07,8511,0,RRC well layers + Statewide API data,0
+TX,42-007-00412,,,2,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,FULTON BEACH (A-2),28.11685,-97.04264,,,oil_gas,active,well,,,,1965-11,,6874,0,RRC well layers + Statewide API data,0
+TX,42-007-00414,STATE TRACT 72 #1,STATE TRACT 72,1,HUNT OIL COMPANY,007,Aransas,FULTON BEACH (B-2),28.09259,-97.06521,,,oil_gas,plugged,plug,,,,1970-00,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00422,STATE TRACT #72 #2 L,STATE TRACT #72,2 L,HUNT OIL COMPANY,007,Aransas,FULTON BEACH (B-3-8),28.09265,-97.05911,,,oil_gas,plugged,plug,,,,,1979-01,7225,0,RRC well layers + Statewide API data,0
+TX,42-007-00423,,,731 L,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-2),28.09305,-97.06759,,,oil_gas,plugged,plug,,,,1959-08,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00429,,,7502 U,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,"FULTON BEACH, W. (G, SOUTH)",28.09252,-97.08969,,,oil,plugged,plug,,,,1966-03,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00439,,,4,R B R OIL COMPANY,007,Aransas,SALT LAKE (7100),28.07951,-97.08813,28.0807,-97.08797,oil_gas,plugged,plug,,,,1962-10,,7950,1,RRC well layers + Statewide API data,0
+TX,42-007-00442,,,1046,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,"FULTON BEACH, WEST (E-3)",28.08418,-97.09496,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00449,,,1,,007,Aransas,,28.04733,-97.13246,,,unknown,plugged,plug,,,,,1954-11,8150,0,RRC well layers + Statewide API data,0
+TX,42-007-00476,,,2,DUQUESNE NATURAL GAS COMPANY,007,Aransas,SALT LAKE (A),28.07816,-97.0846,,,oil,plugged,plug,,,,1955-08,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00480,,,8,DUQUESNE NATURAL GAS COMPANY,007,Aransas,SALT LAKE (A),28.07709,-97.08797,,,oil_gas,active,well,,,,1968-08,,8055,0,RRC well layers + Statewide API data,0
+TX,42-007-00494,,,1,DUQUESNE NATURAL GAS COMPANY,007,Aransas,SALT LAKE (A),28.07461,-97.08527,,,oil,plugged,plug,,,,1959-03,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00503,"BAILEY, TRAVIS ""A"" #3","BAILEY, TRAVIS ""A""",3,POGO PRODUCING COMPANY LLC,007,Aransas,"ROCKPORT, WEST (K-4)",28.04168,-97.09713,,,oil_gas,plugged,plug,,,,2001-06,2009-12,11265,0,RRC well layers + Statewide API data,0
+TX,42-007-00505,"BAILEY, TRAVIS #1","BAILEY, TRAVIS",1,POGO PRODUCING COMPANY LLC,007,Aransas,"ROCKPORT, WEST (-K-2)",28.04467,-97.09619,,,gas,plugged,plug,,,,1997-02,2009-12,10609,0,RRC well layers + Statewide API data,0
+TX,42-007-00508,ROUQUETTE #1B,ROUQUETTE,1B,BALBOA EXPLORATION COMPANY,007,Aransas,,28.03721,-97.10485,,,oil_gas,plugged,plug,,,,,,8296,0,RRC well layers + Statewide API data,0
+TX,42-007-00510,ROUQUETTE #2B,ROUQUETTE,2B,BALBOA EXPLORATION COMPANY,007,Aransas,,28.03984,-97.10402,,,oil_gas,plugged,plug,,,,,,9200,0,RRC well layers + Statewide API data,0
+TX,42-007-00512,ROUQUETTE #4B,ROUQUETTE,4B,BALBOA EXPLORATION COMPANY,007,Aransas,,28.03785,-97.09956,,,gas,plugged,plug,,,,,,10800,0,RRC well layers + Statewide API data,0
+TX,42-007-00517,ROUQUETTE #3B,ROUQUETTE,3B,BALBOA EXPLORATION COMPANY,007,Aransas,,28.03524,-97.10761,,,oil,plugged,plug,,,,,,8882,0,RRC well layers + Statewide API data,0
+TX,42-007-00519,"SELLERS, H. T. #2","SELLERS, H. T.",2,"GRAHAM, GEORGE W., INC.",007,Aransas,"ROCKPORT, WEST (-I-2)",28.02886,-97.11433,,,gas,active,well,,,,1961-04,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00533,,,1043,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,"FULTON BEACH, WEST (H LOWER)",28.09026,-97.09203,,,oil_gas,plugged,plug,,,,1953-00,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00545,STATE TRACT 123 #2,STATE TRACT 123,2,"GAS PRODUCING ENTERPRISES, INC.",007,Aransas,HALF MOON REEF (5650),28.07235,-97.02671,28.07441,-97.02962,oil,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-00546,,,1 U,COASTAL STATES GAS PROD. CO.,007,Aransas,HALF MOON REEF (5100),28.07413,-97.0281,,,gas,plugged,plug,,,,1956-07,1980-09,7519,0,RRC well layers + Statewide API data,0
+TX,42-007-00548,STATE TRACT 93 #1,STATE TRACT 93,1,PRIZE OPERATING COMPANY,007,Aransas,"COPANO BAY, S. (FB-B, M- 7)",28.07878,-97.18261,,,oil_gas,active,well,,,,1988-07,,9750,0,RRC well layers + Statewide API data,0
+TX,42-007-00549,STATE TRACT 115 #1ST,STATE TRACT 115,1ST,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FB-B-FRIO CONS.)",28.0752,-97.17824,,,oil_gas,active,well,,,,2008-09,,9750,0,RRC well layers + Statewide API data,0
+TX,42-007-00550,STATE TRACT 114 #1L,STATE TRACT 114,1L,LANGHAM PETROLEUM EXPL. CORP.,007,Aransas,,28.07575,-97.16575,,,oil_gas,plugged,plug,,,,,,9738,0,RRC well layers + Statewide API data,0
+TX,42-007-00551,,,4 L,CITIES SERVICE OIL CO.,007,Aransas,"COPANO BAY,S. (FB-A, L-2)",28.07229,-97.16224,,,oil_gas,active,well,,,,1963-05,,10312,0,RRC well layers + Statewide API data,0
+TX,42-007-00552,STATE TRACT 114 #6 L,STATE TRACT 114,6 L,LANGHAM PETROLEUM EXPL. CORP.,007,Aransas,"COPANO BAY, S. (FB-A, M-3)",28.07171,-97.17044,,,oil_gas,plugged,plug,,,,1963-08,1991-08,9025,0,RRC well layers + Statewide API data,0
+TX,42-007-00553,STATE TRACT 116 #1ST,STATE TRACT 116,1ST,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FB-B, M-10)",28.07114,-97.18233,28.07245,-97.18185,gas,active,well,,,,2012-05,,9615,1,RRC well layers + Statewide API data,0
+TX,42-007-00555,"STATE TRACT 112, COPANO BAY #1","STATE TRACT 112, COPANO BAY",1,LA COASTAL PET. CORP.,007,Aransas,"COPANO BAY, S. (8650)",28.06794,-97.15475,,,gas,plugged,plug,,,,1961-12,1993-10,10260,0,RRC well layers + Statewide API data,0
+TX,42-007-00559,,,2,"SINCLAIR, CARL OIL WELL SERVICE",007,Aransas,CAVASSO CREEK (FRIO 8300),28.27187,-97.01565,,,gas,active,well,,,,1964-00,,9350,0,RRC well layers + Statewide API data,0
+TX,42-007-00564,BANKERS MORTGAGE CO. #1 L,BANKERS MORTGAGE CO.,1 L,"FOX, HEWITT B., INC.",007,Aransas,MUD FLATS (FRIO 9450),28.03891,-97.21418,,,gas,plugged,plug,,,,,1984-11,9859,0,RRC well layers + Statewide API data,0
+TX,42-007-00565,,,2,"BURNS, BOBBY M.",007,Aransas,MUD FLATS (FRIO DEEP),28.03943,-97.21147,,,oil_gas,plugged,plug,,,,1961-03,1984-11,9775,0,RRC well layers + Statewide API data,0
+TX,42-007-00568,BANKERS MORTGAGE CO. #A 3,BANKERS MORTGAGE CO.,A 3,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,"COPANO BAY, SW (N-6 FB II)",28.04089,-97.19807,,,gas,plugged,plug,,,,,1984-06,9596,0,RRC well layers + Statewide API data,0
+TX,42-007-00574,"WERLAND, K. E. #1A","WERLAND, K. E.",1A,OWL PETROLEUM COMPANY,007,Aransas,MUD FLATS (9000),28.03992,-97.22254,,,gas,plugged,plug,,,,,1982-05,9914,0,RRC well layers + Statewide API data,0
+TX,42-007-00579,"GABRIEL, F. G., -B- #1","GABRIEL, F. G., -B-",1,FISCHER PETROLEUM CORPORATION,007,Aransas,MUD FLATS (9000),28.04423,-97.21494,,,gas,plugged,plug,,,,,1980-04,9676,0,RRC well layers + Statewide API data,0
+TX,42-007-00582,"GABRIEL, F. G. #1","GABRIEL, F. G.",1,HEWIT & DOUGHERTY,007,Aransas,MUD FLATS,28.04299,-97.22051,,,oil_gas,plugged,plug,,,,,1989-05,10292,0,RRC well layers + Statewide API data,0
+TX,42-007-00584,"GABRIEL, F. B. #2","GABRIEL, F. B.",2,HEWIT & DOUGHERTY,007,Aransas,MUD FLATS (9000),28.04122,-97.21692,,,oil_gas,plugged,plug,,,,1975-01,1989-05,9800,0,RRC well layers + Statewide API data,0
+TX,42-007-00587,,,1,ALUMINUM CO. OF AMERICA,007,Aransas,"COPANO BAY, S. (FB-D, 08)",28.09351,-97.1623,,,gas,plugged,plug,,,,1963-05,,9524,0,RRC well layers + Statewide API data,0
+TX,42-007-00588,,,1,ALUMINUM CO. OF AMERICA,007,Aransas,"COPANO BAY,S. (FB-A, J-1)",28.09296,-97.15472,,,gas,plugged,plug,,,,1965-09,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00590,STATE TRACT 95 #5,STATE TRACT 95,5,OXY USA INC.,007,Aransas,,28.08247,-97.16629,,,oil_gas,plugged,plug,,,,,,9120,0,RRC well layers + Statewide API data,0
+TX,42-007-00591,STATE TRACT 95 & 96 #2,STATE TRACT 95 & 96,2,PRIZE OPERATING COMPANY,007,Aransas,"COPANO BAY, S. (FB-A, J-3)",28.08242,-97.16284,,,oil_gas,active,well,,,,1993-09,,9030,0,RRC well layers + Statewide API data,0
+TX,42-007-00592,STATE TRACTS 95 & 96 #3,STATE TRACTS 95 & 96,3,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FB-A CONS. G-L)",28.07879,-97.16224,,,oil_gas,active,well,,,,1993-02,,9015,0,RRC well layers + Statewide API data,0
+TX,42-007-00594,,,1 L,CITIES SERVICE OIL CO.,007,Aransas,"COPANO BAY, S. (FB-B, M- 7)",28.08254,-97.17841,,,oil_gas,plugged,plug,,,,1963-02,,9750,0,RRC well layers + Statewide API data,0
+TX,42-007-00600,,,1,"HUNT, W. H.",007,Aransas,PUERTO BAY (6750 SAND),27.9696,-97.18195,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00604,,,1,,007,Aransas,,27.95903,-97.15216,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00616,"MCCAMPBELL, W. G. JR. #3","MCCAMPBELL, W. G. JR.",3,XTO ENERGY INC.,007,Aransas,MCCAMPBELL (Q SAND),27.9581,-97.16524,,,oil,plugged,plug,,,,,2013-05,7120,0,RRC well layers + Statewide API data,0
+TX,42-007-00667,PORTERFIELD -B- #6,PORTERFIELD -B-,6,"HLS PRODUCING, INC.",007,Aransas,ARANSAS PASS (6800),27.94537,-97.14756,,,oil,plugged,plug,,,,,1997-03,7247,0,RRC well layers + Statewide API data,0
+TX,42-007-00680,PORTERFIELD -B- #7,PORTERFIELD -B-,7,"HLS PRODUCING, INC.",007,Aransas,ARANSAS PASS (6800),27.94245,-97.14987,,,oil,plugged,plug,,,,,1997-03,7253,0,RRC well layers + Statewide API data,0
+TX,42-007-00686,CAMERON #1,CAMERON,1,DIAMOND M. DRILLING CO.,007,Aransas,ARANSAS PASS,27.94048,-97.14664,,,oil,plugged,plug,,,,,1987-07,7214,0,RRC well layers + Statewide API data,0
+TX,42-007-00688,CAMERON #2,CAMERON,2,DIAMOND M. DRILLING CO.,007,Aransas,ARANSAS PASS,27.93904,-97.14766,,,oil,plugged,plug,,,,,1987-07,7213,0,RRC well layers + Statewide API data,0
+TX,42-007-00714,CARLOCK #5,CARLOCK,5,ARANSAS MINERALS CORPORATION,007,Aransas,ARANSAS PASS (6800),27.9315,-97.15339,,,oil,plugged,plug,,,,1996-01,2001-05,7199,0,RRC well layers + Statewide API data,0
+TX,42-007-00718,FLORES #1,FLORES,1,"H.K.E., INC.",007,Aransas,,27.94131,-97.1417,,,oil_gas,plugged,plug,,,,,,7260,0,RRC well layers + Statewide API data,0
+TX,42-007-00726,"FREEMAN, H. Y. #1","FREEMAN, H. Y.",1,"OBERLENDER, H.B.",007,Aransas,ARANSAS PASS (6800),27.94099,-97.14124,,,oil,plugged,plug,,,,,1997-01,7223,0,RRC well layers + Statewide API data,0
+TX,42-007-00727,HUTTON-EVANS #1,HUTTON-EVANS,1,"G & D INVESTMENTS, INC.",007,Aransas,ARANSAS PASS (6800),27.94338,-97.14195,,,oil,plugged,plug,,,,,1979-10,7219,0,RRC well layers + Statewide API data,0
+TX,42-007-00729,"WINSOR, T. M. #1","WINSOR, T. M.",1,"MARINE CONTRAC. & SUPPLY, INC.",007,Aransas,ARANSAS PASS,27.94201,-97.14292,,,oil,plugged,plug,,,,,1997-04,7218,0,RRC well layers + Statewide API data,0
+TX,42-007-00740,"KIDD, E. #1","KIDD, E.",1,"HLS PRODUCING, INC.",007,Aransas,ARANSAS PASS,27.9333,-97.14279,,,oil,plugged,plug,,,,,1997-02,7210,0,RRC well layers + Statewide API data,0
+TX,42-007-00741,"GRIEF, D. M. #1","GRIEF, D. M.",1,EXXCEL OPERATING COMPANY,007,Aransas,ARANSAS PASS (6600 FRIO),27.93895,-97.14138,,,oil_gas,plugged,plug,,,,1963-04,1990-07,7200,0,RRC well layers + Statewide API data,0
+TX,42-007-00742,HARRISON #1,HARRISON,1,"HLS PRODUCING, INC.",007,Aransas,ARANSAS PASS,27.93695,-97.14154,,,oil,plugged,plug,,,,,1997-02,7208,0,RRC well layers + Statewide API data,0
+TX,42-007-00743,DUPHORNE #1,DUPHORNE,1,"HLS PRODUCING, INC.",007,Aransas,ARANSAS PASS,27.93777,-97.13864,,,oil,plugged,plug,,,,,1997-02,7270,0,RRC well layers + Statewide API data,0
+TX,42-007-00744,CLARK & HILL #1,CLARK & HILL,1,"HLS PRODUCING, INC.",007,Aransas,ARANSAS PASS,27.93509,-97.14217,,,oil,plugged,plug,,,,,1997-02,7261,0,RRC well layers + Statewide API data,0
+TX,42-007-00771,CARLOCK #4,CARLOCK,4,"HLS PRODUCING, INC.",007,Aransas,ARANSAS PASS,27.92991,-97.15436,,,oil,plugged,plug,,,,1943-00,1997-02,7161,0,RRC well layers + Statewide API data,0
+TX,42-007-00772,"LITTLEFIELD, C. E. #1","LITTLEFIELD, C. E.",1,"OBERLENDER, H.B.",007,Aransas,ARANSAS PASS (6800),27.94265,-97.14079,,,oil,plugged,plug,,,,,1990-07,7241,0,RRC well layers + Statewide API data,0
+TX,42-007-00773,"CAMPBELL, J. A. #1","CAMPBELL, J. A.",1,"HLS PRODUCING, INC.",007,Aransas,ARANSAS PASS (6800),27.94428,-97.13991,,,oil,plugged,plug,,,,,1997-01,7247,0,RRC well layers + Statewide API data,0
+TX,42-007-00774,"HUMPHREY, A. P. #1","HUMPHREY, A. P.",1,"HLS PRODUCING, INC.",007,Aransas,ARANSAS PASS,27.94027,-97.13981,,,oil,plugged,plug,,,,,1997-02,7206,0,RRC well layers + Statewide API data,0
+TX,42-007-00779,BARBER GAS UNIT #1CB,BARBER GAS UNIT,1CB,"OMEGA ENERGY, LLC",007,Aransas,"ARANSAS PASS, EAST (D-6)",27.96644,-97.10424,,,oil_gas,plugged,plug,,,,1976-01,2018-02,9050,0,RRC well layers + Statewide API data,0
+TX,42-007-00781,HEIST OIL UNIT #1,HEIST OIL UNIT,1,ENCO EXPLORATION COMPANY,007,Aransas,"ARANSAS PASS, EAST (B-3-7)",27.97416,-97.10327,,,oil_gas,plugged,plug,,,,1992-11,2001-05,8803,0,RRC well layers + Statewide API data,0
+TX,42-007-00784,BARBER GAS UNIT #1,BARBER GAS UNIT,1,"PETROLEUM MANAGEMENT, INC.",007,Aransas,"ARANSAS PASS, EAST (7370)",27.96333,-97.10758,,,gas,plugged,plug,,,,1980-05,1985-05,10000,0,RRC well layers + Statewide API data,0
+TX,42-007-00791,FEE ARANSAS UNIT #1 L,FEE ARANSAS UNIT,1 L,"PETROLEUM MANAGEMENT, INC.",007,Aransas,"ARANSAS PASS, EAST (9900)",27.96081,-97.09754,,,gas,plugged,plug,,,,1968-01,1984-12,10510,0,RRC well layers + Statewide API data,0
+TX,42-007-00800,HEPWORTH ET AL UNIT #1 C,HEPWORTH ET AL UNIT,1 C,"BELL, KELLY",007,Aransas,"ARANSAS PASS, EAST (B-2- 7300)",27.9816,-97.09757,,,gas,plugged,plug,,,,1956-11,1973-10,10500,0,RRC well layers + Statewide API data,0
+TX,42-007-00806,STATE OF TEXAS UNIT #4,STATE OF TEXAS UNIT,4,"BESCO OPERATING, L.P.",007,Aransas,BLIND PASS (MARGINULINA-FRIO),27.93364,-97.01018,,,gas,plugged,plug,,,,1952-11,2021-09,8604,0,RRC well layers + Statewide API data,0
+TX,42-007-00809,STATE OF TEXAS UNIT #5,STATE OF TEXAS UNIT,5,"BESCO OPERATING, L.P.",007,Aransas,BLIND PASS (MARGINULINA-FRIO),27.92225,-97.027,,,gas,plugged,plug,,,,1952-11,2019-12,10922,0,RRC well layers + Statewide API data,0
+TX,42-007-00810,STATE OF TEXAS UNIT #1,STATE OF TEXAS UNIT,1,"BESCO OPERATING, L.P.",007,Aransas,BLIND PASS (MARGINULINA-FRIO),27.92968,-97.01096,,,oil_gas,plugged,plug,,,,1952-08,2025-05,12316,0,RRC well layers + Statewide API data,0
+TX,42-007-00811,STATE OF TEXAS UNIT #2,STATE OF TEXAS UNIT,2,"BESCO OPERATING, L.P.",007,Aransas,BLIND PASS (MARGINULINA-FRIO),27.9299,-97.00652,,,gas,plugged,plug,,,,1952-07,2025-05,11890,0,RRC well layers + Statewide API data,0
+TX,42-007-00816,,,2,"HUNT, W. H.",007,Aransas,PUERTO BAY (A-6),27.96679,-97.17737,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00817,,,3,"HUNT, W. H.",007,Aransas,PUERTO BAY (A-6),27.96475,-97.179,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00827,STATE TRACT 96 #7,STATE TRACT 96,7,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FB-A, H,UPPER)",28.08241,-97.15826,,,oil_gas,active,well,,,,2004-10,,11140,0,RRC well layers + Statewide API data,0
+TX,42-007-00833,,,1,CITIES SERVICE OIL CO.,007,Aransas,MUD ISLAND (9950),27.9302,-97.0475,,,gas,active,well,,,,1964-11,,9946,0,RRC well layers + Statewide API data,0
+TX,42-007-00834,STATE 96 #8 U,STATE 96,8 U,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY,S.(FB-A,G,LOWER)",28.08617,-97.16225,,,gas,active,well,,,,1974-05,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00835,ST. TR. 112 #2 U,ST. TR. 112,2 U,LA COASTAL PET. CORP.,007,Aransas,"COPANO BAY, S. (FB-A, J-3)",28.0758,-97.15476,,,oil_gas,plugged,plug,,,,,1984-06,9000,0,RRC well layers + Statewide API data,0
+TX,42-007-00836,STATE OF TEXAS MF 56862 TRACT 97 #4 U,STATE OF TEXAS MF 56862 TRACT 97,4 U,CHEVRON U. S. A. INC.,007,Aransas,"COPANO BAY, S. (FB-A, H,LOWER)",28.08276,-97.15372,28.0822,-97.15438,oil_gas,plugged,plug,,,,1965-01,1992-06,8198,1,RRC well layers + Statewide API data,0
+TX,42-007-00837,STATE TRACT #97 #1,STATE TRACT #97,1,"MIRESCO, INC.",007,Aransas,,28.08612,-97.15474,,,oil_gas,plugged,plug,,,,,,8561,0,RRC well layers + Statewide API data,0
+TX,42-007-00839,NINE MILE POINT FIELD GAS UNIT#5 #1,NINE MILE POINT FIELD GAS UNIT#5,1,EXXON CORP.,007,Aransas,,28.02377,-97.0022,,,gas,active,well,,,,,,11514,0,RRC well layers + Statewide API data,0
+TX,42-007-00842,STATE TRACT 96 #9,STATE TRACT 96,9,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FB-A, H,MIDDLE)",28.0898,-97.15807,,,gas,active,well,,,,1965-03,,8200,0,RRC well layers + Statewide API data,0
+TX,42-007-00845,NINE MILE POINT FIELD CONSOLIDAT #1,NINE MILE POINT FIELD CONSOLIDAT,1,EXXON CORP.,007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.03707,-97.00456,,,gas,plugged,plug,,,,,1984-01,11975,0,RRC well layers + Statewide API data,0
+TX,42-007-00846,"PICKENS, A. C. #1","PICKENS, A. C.",1,"PEARL, BILL H. PRODUCTIONS, INC.",007,Aransas,"GINNY, E. (FLOERKE)",28.0454,-97.23666,,,oil,plugged,plug,,,,1973-07,1993-01,8765,0,RRC well layers + Statewide API data,0
+TX,42-007-00847,STATE OF TEXAS TRACT 120 #1,STATE OF TEXAS TRACT 120,1,"GAS PRODUCING ENTERPRISES, INC.",007,Aransas,,28.07972,-97.0237,,,gas,plugged,plug,,,,,,8503,0,RRC well layers + Statewide API data,0
+TX,42-007-00850,"TATTON, V. H. #13","TATTON, V. H.",13,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.19374,-96.97079,,,oil_gas,active,well,,,,1998-06,,12118,0,RRC well layers + Statewide API data,0
+TX,42-007-00851,,,1 L,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,"COPANO BAY, S. (FB-A, M-9)",28.06078,-97.16817,,,oil,active,well,,,,1965-07,,9782,0,RRC well layers + Statewide API data,0
+TX,42-007-00856,STATE TRACT 94 #2,STATE TRACT 94,2,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FB-B, M- 4)",28.07883,-97.17722,,,oil_gas,active,well,,,,2008-02,,9600,0,RRC well layers + Statewide API data,0
+TX,42-007-00858,ST. CHARLES CO. #31,ST. CHARLES CO.,31,CONTINENTAL OIL COMPANY,007,Aransas,BURGENTINE LAKE (7550),28.26354,-96.88351,,,gas,plugged,plug,,,,1966-02,,10118,0,RRC well layers + Statewide API data,0
+TX,42-007-00859,"TATTON, V.H. #14","TATTON, V.H.",14,PENNZOIL PRODUCING CO.,007,Aransas,WILDCAT,28.19622,-96.96988,,,oil_gas,plugged,plug,,,,1980-03,,11118,0,RRC well layers + Statewide API data,0
+TX,42-007-00860,"TATTON, V.H. #15 U","TATTON, V.H.",15 U,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.19286,-96.97909,,,oil_gas,active,well,,,,1966-03,,12335,0,RRC well layers + Statewide API data,0
+TX,42-007-00861,"TATTON, V. H. #16","TATTON, V. H.",16,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.19366,-96.98296,,,oil_gas,active,well,,,,2006-07,,11118,0,RRC well layers + Statewide API data,0
+TX,42-007-00862,ST. CHARLES CO. #32,ST. CHARLES CO.,32,CONOCO INC.,007,Aransas,"ST. CHARLES, N. (A SAND)",28.22546,-96.89879,,,oil,plugged,plug,,,,1993-06,2001-07,8700,0,RRC well layers + Statewide API data,0
+TX,42-007-00866,,,1,ROYAL OIL & GAS CORP.,007,Aransas,"COPANO BAY, S. (FB-J, M-11)",28.06374,-97.14657,,,gas,plugged,plug,,,,1966-04,,10095,0,RRC well layers + Statewide API data,0
+TX,42-007-00868,,,1,"PICKENS COMPANY, INC., THE",007,Aransas,"MUD FLATS, S. (STARK)",28.03206,-97.22205,,,oil_gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00869,,,1 L,"PICKENS COMPANY, INC., THE",007,Aransas,"MUD FLATS, S. (DUBOSE)",28.03051,-97.21911,,,oil,plugged,plug,,,,1966-04,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00870,STATE TRACT 121 #1,STATE TRACT 121,1,NEUMIN PRODUCTION COMPANY,007,Aransas,"COPANO BAY, S. (FB-A, L-2 SEG 1)",28.0612,-97.16289,,,gas,plugged,plug,,,,,1978-11,10650,0,RRC well layers + Statewide API data,0
+TX,42-007-00871,NINE MILE POINT FIELD CONSOLIDAT #4,NINE MILE POINT FIELD CONSOLIDAT,4,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.02202,-97.01361,,,gas,active,well,,,,1993-09,,16000,0,RRC well layers + Statewide API data,0
+TX,42-007-00872,NINE MILE POINT FIELD CONSOLIDAT #6,NINE MILE POINT FIELD CONSOLIDAT,6,EXXON CORP.,007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.01614,-97.00515,,,gas,plugged,plug,,,,1966-03,1990-09,11520,0,RRC well layers + Statewide API data,0
+TX,42-007-00876,ST. CHARLES CO. #33,ST. CHARLES CO.,33,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., UPPER)",28.21593,-96.92323,,,injection,active,swd,,,,2016-09,,8800,0,RRC well layers + Statewide API data,0
+TX,42-007-00883,STATE TRACT 113 #10,STATE TRACT 113,10,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FB-A, K-2)",28.07515,-97.1591,,,oil_gas,active,well,,,,1994-02,,8150,0,RRC well layers + Statewide API data,0
+TX,42-007-00884,NINE MILE POINT FIELD CONSOLIDAT #2,NINE MILE POINT FIELD CONSOLIDAT,2,EXXON CORP.,007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.03561,-97.01884,,,gas,plugged,plug,,,,,1984-01,12360,0,RRC well layers + Statewide API data,0
+TX,42-007-00885,"TATTON, V. H. #17","TATTON, V. H.",17,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.19276,-96.98193,,,oil_gas,active,well,,,,1994-12,,9230,0,RRC well layers + Statewide API data,0
+TX,42-007-00886,STATE TRACT 175 #1 U,STATE TRACT 175,1 U,TEXACO PRODUCING INC.,007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.01718,-97.01894,,,gas,plugged,plug,,,,,1986-11,11441,0,RRC well layers + Statewide API data,0
+TX,42-007-00887,,,34,,007,Aransas,,28.24033,-96.86739,,,unknown,plugged,plug,,,,,1985-06,10637,0,RRC well layers + Statewide API data,0
+TX,42-007-00888,ST. CHARLES CO. #35,ST. CHARLES CO.,35,CONOCO INC.,007,Aransas,BURGENTINE LAKE (A),28.26111,-96.89224,,,gas,plugged,plug,,,,1987-08,1987-11,10106,0,RRC well layers + Statewide API data,0
+TX,42-007-00889,,,A 1,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,"COPANO BAY, SW. (N-7 FB-II)",28.04353,-97.19549,,,oil_gas,plugged,plug,,,,1968-05,1984-05,9615,0,RRC well layers + Statewide API data,0
+TX,42-007-00890,MODESETT - KENNEDY #3 U,MODESETT - KENNEDY,3 U,MOKEEN OIL COMPANY,007,Aransas,SALT LAKE (A-3),28.07402,-97.07864,,,oil_gas,active,well,,,,1966-10,,8210,0,RRC well layers + Statewide API data,0
+TX,42-007-00891,STATE TRACT 114 #3,STATE TRACT 114,3,CITIES SERVICE COMPANY,007,Aransas,,28.06439,-97.16631,,,gas,plugged,plug,,,,,,10500,0,RRC well layers + Statewide API data,0
+TX,42-007-00894,,,1,MPS PROD. CO.-ZINN PET. CO.,007,Aransas,SHELL POINT (8100),28.1738,-97.01988,,,gas,plugged,plug,,,,1967-11,,8736,0,RRC well layers + Statewide API data,0
+TX,42-007-00895,,,1,AMOCO PRODUCTION COMPANY,007,Aransas,"BURGENTINE LAKE, SW. (7700)",28.24991,-96.92194,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00897,ST. CHARLES CO. #37 U,ST. CHARLES CO.,37 U,CONOCO INC.,007,Aransas,"BURGENTINE LAKE, SW. (A-1-A)",28.24984,-96.91876,,,oil_gas,plugged,plug,,,,,1987-10,7900,0,RRC well layers + Statewide API data,0
+TX,42-007-00898,BANKERS MORTGAGE CO. #A 2,BANKERS MORTGAGE CO.,A 2,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,"COPANO BAY, SW. (L-2)",28.04689,-97.20209,,,oil,plugged,plug,,,,,1984-05,9655,0,RRC well layers + Statewide API data,0
+TX,42-007-00900,ST. CHARLES COMPANY #36,ST. CHARLES COMPANY,36,CONOCO INC.,007,Aransas,"ST. CHARLES (FRIO CONS., UPPER)",28.24873,-96.90539,,,gas,plugged,plug,,,,1989-06,2001-08,8144,0,RRC well layers + Statewide API data,0
+TX,42-007-00901,ST. CHARLES CO. #38 U,ST. CHARLES CO.,38 U,CONTINENTAL OIL COMPANY,007,Aransas,"BURGENTINE LAKE, SW. (A-1)",28.24461,-96.92223,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00904,,,2 U,"J.J.'S CONSULTING FIRM, INC.",007,Aransas,"BURGENTINE LAKE, SW. (7700)",28.24333,-96.92792,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00908,BANKERS MORTGAGE CO. #461 U,BANKERS MORTGAGE CO.,461 U,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,"COPANO BAY, SW. (O-3 SD.)",28.04809,-97.1972,,,gas,plugged,plug,,,,,1984-05,9650,0,RRC well layers + Statewide API data,0
+TX,42-007-00909,,,1 L,"ROWE, W. EARL",007,Aransas,"FULTON BEACH, NW. (E-2)",28.15483,-97.06967,,,gas,active,well,,,,1967-10,,9326,0,RRC well layers + Statewide API data,0
+TX,42-007-00911,,,4,"BURNS, BOBBY M.",007,Aransas,"COPANO BAY, SW. (N-7 FB-II)",28.04227,-97.20116,,,oil_gas,active,well,,,,1967-12,,9409,0,RRC well layers + Statewide API data,0
+TX,42-007-00913,,,1,,007,Aransas,,28.13507,-96.97917,,,unknown,plugged,plug,,,,,2010-12,7997,0,RRC well layers + Statewide API data,0
+TX,42-007-00914,ST. CHARLES CO. #41 L,ST. CHARLES CO.,41 L,CONOCO INC.,007,Aransas,"BURGENTINE LAKE, SW. (A-1-A)",28.25079,-96.91375,,,gas,plugged,plug,,,,,1987-10,8100,0,RRC well layers + Statewide API data,0
+TX,42-007-00915,ST. CHARLES CO. #42,ST. CHARLES CO.,42,CONTINENTAL OIL COMPANY,007,Aransas,"BURGENTINE LAKE, SW. (7700)",28.25051,-96.91912,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00917,BANKERS MORTGAGE #5LC,BANKERS MORTGAGE,5LC,"FOX, HEWITT B., INC.",007,Aransas,,28.0395,-97.20314,,,oil_gas,plugged,plug,,,,,,9455,0,RRC well layers + Statewide API data,0
+TX,42-007-00918,,,A 4,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,"COPANO BAY, SW. (O-4 FB-II)",28.03764,-97.19966,,,gas,active,well,,,,1968-01,,9443,0,RRC well layers + Statewide API data,0
+TX,42-007-00920,BANKERS MORTGAGE CO. #A 5,BANKERS MORTGAGE CO.,A 5,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,"COPANO BAY, SW. (N-5 FB-II)",28.04421,-97.19921,,,oil,plugged,plug,,,,,1984-06,9408,0,RRC well layers + Statewide API data,0
+TX,42-007-00922,STATE T -G- UNIT #1,STATE T -G- UNIT,1,"PI ENERGY, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),27.98338,-97.03422,,,gas,plugged,plug,,,,1968-06,2012-07,12025,0,RRC well layers + Statewide API data,0
+TX,42-007-00923,,,B 1 L,PENNZOIL PRODUCING CO.,007,Aransas,CAVASSO CREEK (FRIO 8300),28.2722,-97.02358,,,oil,active,well,,,,1968-05,,9220,0,RRC well layers + Statewide API data,0
+TX,42-007-00927,,,B 2,PENNZOIL PRODUCING CO.,007,Aransas,"CAVASSO CREEK (FRIO 8300, W)",28.27212,-97.02741,,,gas,active,well,,,,1968-09,,8400,0,RRC well layers + Statewide API data,0
+TX,42-007-00928,,,43 U,CONTINENTAL OIL COMPANY,007,Aransas,BURGENTINE LAKE (7550),28.25348,-96.90058,,,oil,plugged,plug,,,,1968-10,1987-08,7815,0,RRC well layers + Statewide API data,0
+TX,42-007-00929,STATE TRACT 122 #1 U,STATE TRACT 122,1 U,MOORE-MCCORMACK OIL & GAS CORP.,007,Aransas,RATTLESNAKE POINT (L-2),28.0553,-97.15001,,,oil_gas,plugged,plug,,,,,1984-02,10689,0,RRC well layers + Statewide API data,0
+TX,42-007-00933,ST. CHARLES CO. #39,ST. CHARLES CO.,39,CONOCO INC.,007,Aransas,"ST. CHARLES, N. (A SAND)",28.22795,-96.89577,,,oil,plugged,plug,,,,,1994-09,7615,0,RRC well layers + Statewide API data,0
+TX,42-007-00934,BANKERS MORTGAGE CO 65 #1,BANKERS MORTGAGE CO 65,1,"HUNT, WM. HERBERT, TRUST EST.",007,Aransas,"COPANO BAY, SW. (L-2, S.)",28.03603,-97.18883,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-00935,TEXAS STATE TRACT 143 #1,TEXAS STATE TRACT 143,1,GETTY OIL CO.,007,Aransas,,28.05109,-96.99407,,,gas,plugged,plug,,,,,,12030,0,RRC well layers + Statewide API data,0
+TX,42-007-00936,STATE TRACT 213 UNIT H #1,STATE TRACT 213 UNIT H,1,JOHNSON & JOHNSON OIL & GAS CO.,007,Aransas,"ROCKPORT, S. (FRIO 9,700)",27.97354,-97.02874,,,gas,plugged,plug,,,,,1979-03,11872,0,RRC well layers + Statewide API data,0
+TX,42-007-00940,"TATTON, V.H. #18","TATTON, V.H.",18,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.19545,-96.9829,,,oil_gas,active,well,,,,1994-06,,11798,0,RRC well layers + Statewide API data,0
+TX,42-007-00941,ST. CHARLES CO. #47,ST. CHARLES CO.,47,CONTINENTAL OIL COMPANY,007,Aransas,"BURGENTINE LAKE, SW. (7700)",28.2512,-96.91586,,,gas,plugged,plug,,,,,,7802,0,RRC well layers + Statewide API data,0
+TX,42-007-00942,J. C. HEPWORTH UNIT #2,J. C. HEPWORTH UNIT,2,"BELL, KELLY",007,Aransas,ESTES COVE (I-5),27.98242,-97.08908,,,gas,plugged,plug,,,,1969-02,1973-10,9524,0,RRC well layers + Statewide API data,0
+TX,42-007-00945,,,2 L,MIDWEST OIL CORP.,007,Aransas,"BURGENTINE LAKE, SW. (A-1)",28.2476,-96.92434,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-20038,"BROWN, POLLY ET AL #1","BROWN, POLLY ET AL",1,MAGNUM PRODUCING & OPERATING CO.,007,Aransas,,27.97517,-97.08973,,,oil_gas,plugged,plug,,,,,,10555,0,RRC well layers + Statewide API data,0
+TX,42-007-20071,NINE MILE POINT FIELD CONSOLIDAT #3,NINE MILE POINT FIELD CONSOLIDAT,3,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.02479,-97.0189,,,gas,active,well,,,,1995-05,,11780,0,RRC well layers + Statewide API data,0
+TX,42-007-30001,ST. CHARLES CO. #45,ST. CHARLES CO.,45,CONOCO INC.,007,Aransas,BURGENTINE LAKE (A),28.27726,-96.8832,,,oil,plugged,plug,,,,1969-02,1987-09,8070,0,RRC well layers + Statewide API data,0
+TX,42-007-30002,,,1 C,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,"LAMAR (FB-B, B-6)",28.13284,-96.98078,,,gas,plugged,plug,,,,1969-02,,8750,0,RRC well layers + Statewide API data,0
+TX,42-007-30014,,,48 L,CONTINENTAL OIL COMPANY,007,Aransas,BURGENTINE LAKE (A-1 A FB-1),28.27052,-96.8877,,,oil,plugged,plug,,,,,1987-09,7796,0,RRC well layers + Statewide API data,0
+TX,42-007-30014,,,1,,007,Aransas,,27.97179,-96.87622,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30016,,,1 L,"BELL,KELLY-SKELLY-PENNZOIL",007,Aransas,ESTES COVE (J-1),27.97713,-97.09121,,,oil_gas,plugged,plug,,,,1969-06,1981-03,9595,0,RRC well layers + Statewide API data,0
+TX,42-007-30017,ANNIE MULLAN UNIT #1,ANNIE MULLAN UNIT,1,WHITING OIL AND GAS CORPORATION,007,Aransas,ESTES COVE (B-2),27.9742,-97.09549,,,oil_gas,plugged,plug,,,,1992-07,2012-12,8286,0,RRC well layers + Statewide API data,0
+TX,42-007-30018,"PORTERFIELD, L. L. #1","PORTERFIELD, L. L.",1,"OBERLENDER, H.B.",007,Aransas,ARANSAS PASS,27.94316,-97.14527,,,oil,plugged,plug,,,,1969-06,1990-07,7308,0,RRC well layers + Statewide API data,0
+TX,42-007-30020,ST. CHARLES CO. #44,ST. CHARLES CO.,44,CONOCO INC.,007,Aransas,HEADQUARTERS (FRIO M),28.28535,-96.83216,,,gas,plugged,plug,,,,1989-06,1992-09,12000,0,RRC well layers + Statewide API data,0
+TX,42-007-30021,STATE GAS UNIT 186-185 #1,STATE GAS UNIT 186-185,1,GETTY OIL CO.,007,Aransas,"ROCKPORT, S. (FRIO 9,700)",27.99115,-97.01191,,,gas,plugged,plug,,,,1969-00,,10810,0,RRC well layers + Statewide API data,0
+TX,42-007-30022,,,2,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,LAMAR (F-10),28.13465,-96.97843,,,unknown,dry,plug,,,,1969-05,,8577,0,RRC well layers + Statewide API data,0
+TX,42-007-30029,ZARSKY #1,ZARSKY,1,"ZARSKY, JOHN L. ESTATE OF",007,Aransas,"FULTON BEACH, N. (7000)",28.17645,-97.01655,,,gas,plugged,plug,,,,1976-02,1989-12,8481,0,RRC well layers + Statewide API data,0
+TX,42-007-30038,TEXAS STATE TRACT 188 #1,TEXAS STATE TRACT 188,1,"PI ENERGY, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),27.99384,-97.02814,,,gas,plugged,plug,,,,1989-02,2012-07,11788,0,RRC well layers + Statewide API data,0
+TX,42-007-30040,,,1A,,007,Aransas,,27.94097,-96.81066,27.93832,-96.81123,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30040,,,51 L,CONTINENTAL OIL COMPANY,007,Aransas,BURGENTINE LAKE (A-1 A FB-1),28.26402,-96.89409,,,oil,plugged,plug,,,,,1987-11,7800,0,RRC well layers + Statewide API data,0
+TX,42-007-30041,ZARSKY #2,ZARSKY,2,"ZARSKY, JOHN L. ESTATE OF",007,Aransas,"FULTON BEACH, N. (7380)",28.17685,-97.01622,,,gas,plugged,plug,,,,1974-12,1989-12,8200,0,RRC well layers + Statewide API data,0
+TX,42-007-30045,TEXAS STATE TRACT 142 #1,TEXAS STATE TRACT 142,1,TEXACO E & P INC.,007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.05197,-96.98598,,,gas,plugged,plug,,,,1990-01,1992-09,11990,0,RRC well layers + Statewide API data,0
+TX,42-007-30047,ST. CHARLES CO. #49,ST. CHARLES CO.,49,CONTINENTAL OIL COMPANY,007,Aransas,BURGENTINE LAKE (7550),28.27265,-96.88037,,,gas,plugged,plug,,,,1970-01,,7800,0,RRC well layers + Statewide API data,0
+TX,42-007-30051,ST. CHARLES CO. #52,ST. CHARLES CO.,52,HILCORP ENERGY COMPANY,007,Aransas,ST. CHARLES,28.27088,-96.88723,,,unknown,plugged,plug,,,,1980-02,1997-05,2900,0,RRC well layers + Statewide API data,0
+TX,42-007-30052,ST. CHARLES COMPANY #50,ST. CHARLES COMPANY,50,CONOCO INC.,007,Aransas,HEADQUARTERS (FRIO J),28.27667,-96.84753,,,gas,plugged,plug,,,,,1985-03,12016,0,RRC well layers + Statewide API data,0
+TX,42-007-30054,"MCCAMPBELL, W.G. JR.ET AL #2","MCCAMPBELL, W.G. JR.ET AL",2,XTO ENERGY INC.,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.95922,-97.1657,,,oil_gas,plugged,plug,,,,2010-04,2013-05,12100,0,RRC well layers + Statewide API data,0
+TX,42-007-30055,ST. CHARLES COMPANY #53,ST. CHARLES COMPANY,53,CONOCO INC.,007,Aransas,BURGENTINE LAKE (A),28.28587,-96.8759,,,gas,plugged,plug,,,,,1987-09,7930,0,RRC well layers + Statewide API data,0
+TX,42-007-30056,T.S.T. 154 #1A,T.S.T. 154,1A,"LIVE OAK RESERVES, INC.",007,Aransas,,28.04671,-96.99093,28.04597,-96.98983,unknown,permit,well,,,,,,11675,1,RRC well layers + Statewide API data,0
+TX,42-007-30058,STATE TRACT 118 #1,STATE TRACT 118,1,LAMAY CORPORATION,007,Aransas,BARTELL PASS (FRIO M),28.09044,-97.00215,,,gas,plugged,plug,,,,1990-04,2017-10,11830,0,RRC well layers + Statewide API data,0
+TX,42-007-30060,STATE TRACT 95 #1,STATE TRACT 95,1,LAMAY CORPORATION,007,Aransas,BARTELL PASS (FRIO M),28.0962,-96.99543,,,gas,active,well,,,,1992-12,,11478,0,RRC well layers + Statewide API data,0
+TX,42-007-30064,ST. CHARLES CO. #54,ST. CHARLES CO.,54,CONOCO INC.,007,Aransas,BURGENTINE LAKE (A),28.27004,-96.89233,,,oil,plugged,plug,,,,1970-11,1987-08,7800,0,RRC well layers + Statewide API data,0
+TX,42-007-30066,ST. CHARLES CO. #56,ST. CHARLES CO.,56,CONTINENTAL OIL COMPANY,007,Aransas,,28.27949,-96.83721,,,gas,active,well,,,,,,12000,0,RRC well layers + Statewide API data,0
+TX,42-007-30080,ST. CHARLES RANCH CO. #57,ST. CHARLES RANCH CO.,57,CONOCO INC.,007,Aransas,,28.28982,-96.83558,,,gas,plugged,plug,,,,,,12000,0,RRC well layers + Statewide API data,0
+TX,42-007-30083,"SULTENFUSS, H. A. #1","SULTENFUSS, H. A.",1,TIDEWATER MINERALS CORPORATION,007,Aransas,"ESTES COVE (E-1, FAULT BLOCK B)",27.97954,-97.08705,,,oil,active,well,,,,1989-03,,8504,0,RRC well layers + Statewide API data,0
+TX,42-007-30085,TEXAS STATE TRACT 119 #1,TEXAS STATE TRACT 119,1,TEXACO PRODUCING INC.,007,Aransas,BARTELL PASS (FRIO N),28.08669,-97.00982,,,gas,plugged,plug,,,,1986-01,1986-11,10937,0,RRC well layers + Statewide API data,0
+TX,42-007-30097,HEARD-SHELLEY #1,HEARD-SHELLEY,1,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,LAMAR (E-3 SAND),28.13978,-96.99507,,,oil_gas,plugged,plug,,,,1973-02,1986-02,8028,0,RRC well layers + Statewide API data,0
+TX,42-007-30099,HEIST GAS UNIT #2 C,HEIST GAS UNIT,2 C,"PETROLEUM MANAGEMENT, INC.",007,Aransas,"ARANSAS PASS, EAST (A-6)",27.97082,-97.11074,,,gas,plugged,plug,,,,1971-08,1993-07,8336,0,RRC well layers + Statewide API data,0
+TX,42-007-30101,TEXAS STATE TRACT 117 #1,TEXAS STATE TRACT 117,1,GETTY OIL CO.,007,Aransas,BARTELL PASS (FRIO N),28.08772,-96.99876,,,gas,plugged,plug,,,,1972-02,2016-10,11350,0,RRC well layers + Statewide API data,0
+TX,42-007-30106,ST. CHARLES CO. #61,ST. CHARLES CO.,61,CONOCO INC.,007,Aransas,HEADQUARTERS (FRIO 0-3),28.28512,-96.82548,,,oil_gas,plugged,plug,,,,1989-05,1997-06,12000,0,RRC well layers + Statewide API data,0
+TX,42-007-30108,,,1,TEXACO INC.,007,Aransas,ESTES COVE (I-2),27.98479,-97.07892,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30111,STATE OF TEXAS 128 #1,STATE OF TEXAS 128,1,BASS ENTERPRISES PRODUCTION CO.,007,Aransas,,28.04693,-97.14963,,,gas,plugged,plug,,,,,,10835,0,RRC well layers + Statewide API data,0
+TX,42-007-30113,STATE OF TEXAS TRACT 44 #1 U,STATE OF TEXAS TRACT 44,1 U,"GEODYNAMICS OIL & GAS, INC.",007,Aransas,"FULTON BEACH, WEST (I)",28.12737,-97.07328,,,gas,plugged,plug,,,,,1979-01,8521,0,RRC well layers + Statewide API data,0
+TX,42-007-30115,STATE TRACT 66 #1,STATE TRACT 66,1,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,LAMAR (D-1 SAND),28.13719,-96.99943,28.13382,-96.99599,oil_gas,plugged,plug,,,,1976-10,1987-04,10228,1,RRC well layers + Statewide API data,0
+TX,42-007-30116,NINE MILE POINT CONSOLIDATED U. #7,NINE MILE POINT CONSOLIDATED U.,7,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.03134,-97.01772,,,gas,active,well,,,,,,12640,0,RRC well layers + Statewide API data,0
+TX,42-007-30116,,,1,,007,Aransas,,27.95973,-96.86566,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30117,ST. CHARLES CO. #62,ST. CHARLES CO.,62,CONOCO INC.,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.28632,-96.83447,,,gas,plugged,plug,,,,1994-05,2001-10,12000,0,RRC well layers + Statewide API data,0
+TX,42-007-30120,COPANO BAY STATE #78 U,COPANO BAY STATE,78 U,PHILLIPS PETROLEUM COMPANY,007,Aransas,"FULTON BEACH, WEST (H MIDDLE)",28.12546,-97.07604,,,gas,active,well,,,,1974-00,,7872,0,RRC well layers + Statewide API data,0
+TX,42-007-30121,STATE TRACT 13 #1,STATE TRACT 13,1,MITCHELL ENERGY OFFSHORE CORP.,007,Aransas,,28.15182,-96.8598,,,gas,active,well,,,,,,12512,0,RRC well layers + Statewide API data,0
+TX,42-007-30124,STATE TRACT 44 #2,STATE TRACT 44,2,"MYSTERY OIL & GAS, INC.",007,Aransas,"FULTON BEACH, WEST (A-3)",28.12939,-97.07323,,,gas,plugged,plug,,,,1977-02,1997-11,8001,0,RRC well layers + Statewide API data,0
+TX,42-007-30124,,,1,,007,Aransas,,27.91378,-96.96613,,,oil_gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30125,,,1,,007,Aransas,,27.91386,-96.96673,27.91058,-96.96707,oil_gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30125,BARBER GAS UNIT #2,BARBER GAS UNIT,2,"OMEGA ENERGY, LLC",007,Aransas,"ARANSAS PASS, EAST (7630)",27.96842,-97.10705,,,oil_gas,plugged,plug,,,,1979-04,2016-11,9312,0,RRC well layers + Statewide API data,0
+TX,42-007-30126,,,1L,,007,Aransas,,27.91755,-96.95985,,,oil_gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30127,,,1,,007,Aransas,,27.91377,-96.96612,27.91036,-96.96263,oil,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30129,,,1,COASTAL OIL & LAND CORP.,007,Aransas,"MUD FLATS, S. (DUBOSE)",28.03358,-97.21959,,,oil,plugged,plug,,,,1974-03,1982-05,9600,0,RRC well layers + Statewide API data,0
+TX,42-007-30130,,,1,"COX, EDWIN L.",007,Aransas,ESTES COVE (I-5),27.97106,-97.08415,,,oil_gas,active,well,,,,,,10092,0,RRC well layers + Statewide API data,0
+TX,42-007-30136,"SCHNITZ, OLIVIA #1","SCHNITZ, OLIVIA",1,"MAGNUM PRODUCING, LP",007,Aransas,ESTES COVE (F-1 FB-B),27.97754,-97.08757,,,gas,plugged,plug,,,,1998-09,2023-11,13000,0,RRC well layers + Statewide API data,0
+TX,42-007-30137,HEIST GAS UNIT #3,HEIST GAS UNIT,3,"OMEGA ENERGY, LLC",007,Aransas,"ARANSAS PASS, EAST (7370)",27.96949,-97.10273,,,oil_gas,plugged,plug,,,,1992-11,2018-02,8962,0,RRC well layers + Statewide API data,0
+TX,42-007-30141,TEXAS STATE TRACT NO.200 #1,TEXAS STATE TRACT NO.200,1,TEXACO PRODUCING INC.,007,Aransas,"ROCKPORT, S. (FRIO I-7)",27.98894,-97.02372,,,gas,plugged,plug,,,,1984-07,1989-03,11549,0,RRC well layers + Statewide API data,0
+TX,42-007-30142,BAKER GAS UNIT #3,BAKER GAS UNIT,3,"OMEGA ENERGY, LLC",007,Aransas,"ARANSAS PASS, EAST (B-2- 7300)",27.95878,-97.11307,27.95936,-97.11213,oil_gas,plugged,plug,,,,1996-06,2018-04,8262,1,RRC well layers + Statewide API data,0
+TX,42-007-30143,,,1,,007,Aransas,,27.96221,-97.07264,,,gas,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30146,,,1,,007,Aransas,,27.85312,-96.98412,27.84936,-96.99045,oil_gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30146,STATE OF TEXAS TRACT 18 #1,STATE OF TEXAS TRACT 18,1,DAVIS OIL COMPANY,007,Aransas,"FULTON BEACH, NW. (FRIO 6500)",28.15479,-97.06598,,,gas,plugged,plug,,,,,1979-01,7203,0,RRC well layers + Statewide API data,0
+TX,42-007-30147,,,2,,007,Aransas,,27.85307,-96.98417,27.8572,-96.98859,oil_gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30148,ST. CHARLES CO. #58,ST. CHARLES CO.,58,CONOCO INC.,007,Aransas,BURGENTINE LAKE (A-1 7580),28.29113,-96.86179,,,gas,plugged,plug,,,,,1987-09,8700,0,RRC well layers + Statewide API data,0
+TX,42-007-30149,,,4,,007,Aransas,,27.85336,-96.98382,27.85452,-96.97346,unknown,dry,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30152,ST. CHARLES CO. #63,ST. CHARLES CO.,63,CONOCO INC.,007,Aransas,WILDCAT,28.28873,-96.84663,,,unknown,plugged,plug,,,,,1987-08,9360,0,RRC well layers + Statewide API data,0
+TX,42-007-30156,MCCAMPBELL #1,MCCAMPBELL,1,GLOBAL NATURAL RESOURCES CORP.,007,Aransas,,27.96357,-97.17329,,,gas,plugged,plug,,,,,,12500,0,RRC well layers + Statewide API data,0
+TX,42-007-30159,BAKER GAS UNIT #2,BAKER GAS UNIT,2,"PETROLEUM MANAGEMENT, INC.",007,Aransas,,27.9559,-97.11256,,,gas,plugged,plug,,,,,,8962,0,RRC well layers + Statewide API data,0
+TX,42-007-30162,"WERLAND, K. E. #2","WERLAND, K. E.",2,"MISSION RIVER SYSTEMS, INC.",007,Aransas,"MUD FLATS, S. (STARK)",28.0374,-97.2215,,,oil,active,well,,,,1981-09,,9651,0,RRC well layers + Statewide API data,0
+TX,42-007-30168,,,2,,007,Aransas,,27.86349,-96.97883,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30172,STATE TRACT 83 #2,STATE TRACT 83,2,HUNT OIL COMPANY,007,Aransas,,28.12418,-97.01225,,,oil,plugged,plug,,,,,,8550,0,RRC well layers + Statewide API data,0
+TX,42-007-30173,"WERLAND, K. E. #3","WERLAND, K. E.",3,"MISSION RIVER SYSTEMS, INC.",007,Aransas,"MUD FLATS, S. (STARK)",28.03872,-97.22353,,,oil,active,well,,,,1992-12,,9658,0,RRC well layers + Statewide API data,0
+TX,42-007-30174,STATE TRACT 122 #1-A,STATE TRACT 122,1-A,"MOORE MCCORMACK PRODUCTION, INC.",007,Aransas,,28.04949,-97.14832,28.04908,-97.14932,oil_gas,plugged,plug,,,,,,10750,1,RRC well layers + Statewide API data,0
+TX,42-007-30174,,,3,,007,Aransas,,27.86351,-96.97879,27.85887,-96.976,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30175,,,3,,007,Aransas,,27.85336,-96.98382,27.85683,-96.98538,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30176,"BARBER, R.R. #3","BARBER, R.R.",3,"TARE RESOURCES, LLC",007,Aransas,"ARANSAS PASS, EAST (7930)",27.96346,-97.10411,,,oil_gas,active,well,,,,1980-01,,9005,0,RRC well layers + Statewide API data,0
+TX,42-007-30176,,,3,,007,Aransas,,27.85336,-96.98382,27.8519,-96.98849,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30178,ARANSAS UNIT #1,ARANSAS UNIT,1,"PETROLEUM MANAGEMENT, INC.",007,Aransas,"ARANSAS PASS, EAST (B-4)",27.96044,-97.10006,,,gas,plugged,plug,,,,1983-06,1985-01,8990,0,RRC well layers + Statewide API data,0
+TX,42-007-30179,,,1,,007,Aransas,,27.93247,-96.92275,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30180,"BASS BROS. ENTERPRISES, INC. 823 #1","BASS BROS. ENTERPRISES, INC. 823",1,"BESCO OPERATING, L.P.",007,Aransas,WILDCAT,27.91358,-97.00302,,,oil,active,well,,,,1976-07,,11120,0,RRC well layers + Statewide API data,0
+TX,42-007-30181,,,1,HUNT OIL COMPANY,007,Aransas,"GOOSE ISLAND (C SD, LO.)",28.10923,-97.01924,,,unknown,dry,plug,,,,,,9950,0,RRC well layers + Statewide API data,0
+TX,42-007-30181,,,1A,,007,Aransas,,27.88071,-96.93881,27.87838,-96.94051,unknown,dry,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30182,,,1,,007,Aransas,,27.86949,-96.9772,27.8675,-96.97183,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30185,STATE TRACT 173 #1,STATE TRACT 173,1,HOUSTON OIL & MINERALS CORP.,007,Aransas,,28.01746,-97.03583,,,oil,plugged,plug,,,,,,11398,0,RRC well layers + Statewide API data,0
+TX,42-007-30188,STATE TRACT 19 #1 L,STATE TRACT 19,1 L,MITCHELL ENERGY OFFSHORE CORP.,007,Aransas,MESQUITE BAY (FRIO MF-7),28.15731,-96.85017,,,oil_gas,plugged,plug,,,,1978-09,1993-06,13000,0,RRC well layers + Statewide API data,0
+TX,42-007-30189,STATE TRACT 13 #2 L,STATE TRACT 13,2 L,MITCHELL ENERGY CORPORATION,007,Aransas,MESQUITE BAY (FRIO MF-2),28.15513,-96.85589,,,oil_gas,plugged,plug,,,,1976-09,1993-05,12346,0,RRC well layers + Statewide API data,0
+TX,42-007-30191,,,2,,007,Aransas,,27.9182,-96.97451,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30193,STATE TRACT 169 #1,STATE TRACT 169,1,"LAMAR OIL & GAS, INC.",007,Aransas,"NINE MILE POINT, WEST (FRIO G)",28.01719,-97.0361,28.02281,-97.03815,oil,plugged,plug,,,,2000-12,2004-04,11878,1,RRC well layers + Statewide API data,0
+TX,42-007-30194,STATE TRACT 169 #2,STATE TRACT 169,2,HOUSTON OIL & MINERALS CORP.,007,Aransas,,28.02319,-97.03984,28.02983,-97.039,oil_gas,plugged,plug,,,,,,12205,1,RRC well layers + Statewide API data,0
+TX,42-007-30196,,,2,,007,Aransas,,27.94192,-96.92783,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30196,RATTLESNAKE POINT TRACT 123 #1,RATTLESNAKE POINT TRACT 123,1,BASS ENTERPRISES PRODUCTION CO.,007,Aransas,RATTLESNAKE POINT (L-2),28.04938,-97.14723,,,oil,plugged,plug,,,,1976-10,1992-05,9125,0,RRC well layers + Statewide API data,0
+TX,42-007-30198,,,1R,,007,Aransas,,27.89495,-96.99316,27.89948,-96.99278,oil_gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30200,STATE TRACT 105 #1,STATE TRACT 105,1,PETRO-LEWIS CORPORATION,007,Aransas,FULTON BEACH (E-1 SAND),28.09069,-97.08432,,,gas,plugged,plug,,,,,1983-01,8510,0,RRC well layers + Statewide API data,0
+TX,42-007-30202,,,A1,,007,Aransas,,27.93348,-96.90201,27.93408,-96.90295,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30203,,,1,,007,Aransas,,27.94201,-96.90326,,,oil_gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30203,STATE TRACT 170 #1,STATE TRACT 170,1,HOUSTON OIL & MINERALS CORP.,007,Aransas,"NINE MILE POINT, WEST (K-7)",28.02306,-97.03993,28.02385,-97.04392,oil_gas,plugged,plug,,,,1989-10,1992-12,13800,1,RRC well layers + Statewide API data,0
+TX,42-007-30206,,,1,,007,Aransas,,27.98001,-96.84689,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30207,,,1,,007,Aransas,,27.90586,-96.83926,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30210,,,2,,007,Aransas,,27.94188,-96.90322,27.94179,-96.90829,unknown,dry,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30213,STATE TRACT 105 #2,STATE TRACT 105,2,WAINOCO OIL & GAS COMPANY,007,Aransas,"FULTON BEACH, WEST (K-7)",28.0794,-97.08858,28.08083,-97.08965,oil_gas,active,well,,,,,,8900,1,RRC well layers + Statewide API data,0
+TX,42-007-30215,,,3,,007,Aransas,,27.89495,-96.99316,27.89021,-96.99224,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30215,,,1,,007,Aransas,,27.93503,-97.02854,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30215,,,1,,007,Aransas,,27.87412,-96.91632,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30216,,,3,,007,Aransas,,27.91378,-96.96613,27.91699,-96.96612,oil,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30218,STATE TRACT 146 #2,STATE TRACT 146,2,HOUSTON OIL & MINERALS CORP.,007,Aransas,"NINE MILE POINT, WEST (D-4)",28.04926,-97.02409,,,unknown,plugged,plug,,,,,1982-03,11609,0,RRC well layers + Statewide API data,0
+TX,42-007-30218,,,2,,007,Aransas,,27.91558,-96.96284,,,oil_gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30219,,,4L,,007,Aransas,,27.89495,-96.99316,27.8925,-96.98825,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30220,,,5,,007,Aransas,,27.8865,-96.98354,27.89029,-96.98743,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30222,STATE TRACT 18 #1,STATE TRACT 18,1,MITCHELL ENERGY OFFSHORE CORP.,007,Aransas,MESQUITE BAY (FRIO MF-7),28.14792,-96.85145,,,gas,plugged,plug,,,,1978-10,1984-10,11970,0,RRC well layers + Statewide API data,0
+TX,42-007-30224,,,1,,007,Aransas,,27.88922,-96.9994,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30225,STATE TRACT 169 #3,STATE TRACT 169,3,HOUSTON OIL & MINERALS CORP.,007,Aransas,,28.02349,-97.03604,28.0245,-97.03419,oil,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30226,,,1,,007,Aransas,,27.81424,-96.87637,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30226,,,1,,007,Aransas,,27.93881,-96.89785,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30226,STATE TRACT 169 #4,STATE TRACT 169,4,HOUSTON OIL & MINERALS CORP.,007,Aransas,,28.02702,-97.03663,28.03465,-97.03783,oil_gas,active,well,,,,,,12618,1,RRC well layers + Statewide API data,0
+TX,42-007-30233,STATE TRACT 387 #1,STATE TRACT 387,1,SCORE ENERGY COMPANY,007,Aransas,"GOOSE ISLAND,NORTH (R-1)",28.14387,-96.96176,28.14385,-96.96055,gas,active,well,,,,1978-07,,11300,1,RRC well layers + Statewide API data,0
+TX,42-007-30233,,,1,,007,Aransas,,27.80563,-96.94892,27.80554,-96.93874,unknown,dry,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30234,"BAUER-REILLY, ET AL #1","BAUER-REILLY, ET AL",1,ENERGY DEVELOPMENT CORP. - N. J.,007,Aransas,NETTLE (UPPER FRIO),28.31309,-96.81449,,,gas,plugged,plug,,,,,1980-05,11853,0,RRC well layers + Statewide API data,0
+TX,42-007-30236,,,2,,007,Aransas,,27.78039,-96.90108,27.76767,-96.90374,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30242,STATE TRACTS 173-174 GAS UNIT #1,STATE TRACTS 173-174 GAS UNIT,1,HOUSTON OIL & MINERALS CORP.,007,Aransas,"NINE MILE POINT,W.(P-1,SOUTH)",28.01657,-97.0313,,,gas,plugged,plug,,,,1979-01,1981-04,11330,0,RRC well layers + Statewide API data,0
+TX,42-007-30243,,,1,,007,Aransas,,27.9474,-96.80271,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30243,,,2,,007,Aransas,,27.89709,-97.00349,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30247,,,1,,007,Aransas,,27.98096,-96.86347,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30255,,,1,,007,Aransas,,27.8865,-96.98355,27.8828,-96.98974,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30256,,,1,,007,Aransas,,27.84177,-97.01022,27.84165,-97.00226,unknown,dry,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30257,,,1,,007,Aransas,,27.93191,-96.94368,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30258,,,1,,007,Aransas,,27.92464,-96.94669,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30259,,,2,,007,Aransas,,27.93592,-96.80785,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30259,,,2,,007,Aransas,,27.90289,-96.95908,27.90502,-96.96175,unknown,dry,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30262,,,1,,007,Aransas,,27.80457,-96.92305,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30264,,,1,,007,Aransas,,28.01269,-96.83499,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30265,,,1,,007,Aransas,,27.97952,-96.86395,27.98005,-96.86136,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30266,,,1,,007,Aransas,,27.91872,-96.93284,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30266,,,1,,007,Aransas,,27.89892,-96.88849,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30267,,,1,,007,Aransas,,27.94403,-96.93963,27.93687,-96.93938,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30268,,,1,,007,Aransas,,27.91099,-96.9705,27.90596,-96.97075,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30270,,,1,,007,Aransas,,27.88544,-96.97361,27.88425,-96.97929,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30271,,,2,,007,Aransas,,27.94399,-96.93971,27.93472,-96.94569,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30272,,,1,,007,Aransas,,27.92661,-96.95032,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30273,,,1,,007,Aransas,,27.90669,-96.8968,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30273,,,1,,007,Aransas,,27.88775,-96.97246,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30287,,,2,,007,Aransas,,27.90267,-96.93049,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30288,,,1,,007,Aransas,,27.95442,-96.84307,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30300,STATE TRACT 208 #1,STATE TRACT 208,1,DAVIS OIL COMPANY,007,Aransas,"ROCKPORT, S. (FRIO 8,900)",27.96731,-96.99206,,,oil_gas,plugged,plug,,,,,1980-11,10406,0,RRC well layers + Statewide API data,0
+TX,42-007-30301,,,3,,007,Aransas,,27.94098,-96.81066,27.93844,-96.81547,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30315,,,7,,007,Aransas,,27.85658,-96.98045,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30322,,,1,,007,Aransas,,27.84087,-96.96348,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30324,,,1,,007,Aransas,,27.89118,-96.89416,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30336,,,3,,007,Aransas,,27.94764,-96.80309,27.94468,-96.80608,gas,active,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30341,,,8,,007,Aransas,,27.86031,-96.98042,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30369,,,1,,007,Aransas,,27.86357,-96.97935,27.85991,-96.98401,oil_gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30402,,,1,,007,Aransas,,27.86721,-96.95927,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30406,,,1,,007,Aransas,,27.88126,-96.98047,27.88179,-96.9786,unknown,dry,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30410,,,1,,007,Aransas,,27.92022,-96.93182,27.91683,-96.93247,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30413,,,1,,007,Aransas,,27.87959,-96.95533,27.87354,-96.94784,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30414,,,1,,007,Aransas,,27.86722,-96.95925,27.8708,-96.95078,gas,plugged,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30431,,,1WC,,007,Aransas,,27.9176,-96.84421,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30438,,,1,,007,Aransas,,27.95815,-97.07803,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30576,"HARALSON, B. J. ET AL #1","HARALSON, B. J. ET AL",1,WAINOCO OIL & GAS COMPANY,007,Aransas,,28.06491,-97.06818,,,unknown,plugged,plug,,,,,1977-10,,0,RRC well layers + Statewide API data,0
+TX,42-007-30577,OCKER #1,OCKER,1,KILGORE-TURNER PETROLEUM CORP.,007,Aransas,,28.29984,-96.88926,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30578,"SPENCER, E. M. #1","SPENCER, E. M.",1,HOUSTON OIL & MINERALS CORP.,007,Aransas,,28.04929,-97.04436,,,unknown,plugged,plug,,,,,1977-09,,0,RRC well layers + Statewide API data,0
+TX,42-007-30579,WEST NINE MILE POINT GAS UNIT 2 #2,WEST NINE MILE POINT GAS UNIT 2,2,HOUSTON OIL & MINERALS CORP.,007,Aransas,,28.04263,-97.02086,28.03918,-97.03484,gas,plugged,plug,,,,,1978-03,,1,RRC well layers + Statewide API data,0
+TX,42-007-30580,STATE TRACT 240 #2,STATE TRACT 240,2,"COX, EDWIN L. & COX, BERRY R.",007,Aransas,BLIND PASS (FRIO A-7),27.9323,-97.02516,27.93351,-97.02637,oil,plugged,plug,,,,1980-09,1983-06,9432,1,RRC well layers + Statewide API data,0
+TX,42-007-30581,"SELLERS, J. P. #1","SELLERS, J. P.",1,"SOUTHWEST PETROCHEM, INC.",007,Aransas,,28.02294,-97.13179,28.02183,-97.12855,unknown,dry,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30582,I C H #1,I C H,1,"PETROLEUM MANAGEMENT, INC.",007,Aransas,"ARANSAS PASS, EAST (7775)",27.94849,-97.08461,27.95147,-97.08805,unknown,plugged,plug,,,,,1979-05,8986,1,RRC well layers + Statewide API data,0
+TX,42-007-30583,ARANSAS BAY STATE TRACT NO. 168 #1,ARANSAS BAY STATE TRACT NO. 168,1,EXXON CORP.,007,Aransas,,28.02056,-97.03152,,,oil,plugged,plug,,,,,,11487,0,RRC well layers + Statewide API data,0
+TX,42-007-30584,STATE TRACT 169 #4,STATE TRACT 169,4,HOUSTON OIL & MINERALS CORP.,007,Aransas,,28.02059,-97.03531,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30585,"BUCHHOLZ, W.T. #1","BUCHHOLZ, W.T.",1,HUNT OIL COMPANY,007,Aransas,,27.99619,-97.09122,,,unknown,plugged,plug,,,,,1978-02,,0,RRC well layers + Statewide API data,0
+TX,42-007-30587,MCCAMPBELL GAS UNIT #1,MCCAMPBELL GAS UNIT,1,FLOURNOY PRODUCTION CO.,007,Aransas,,27.96031,-97.16061,,,unknown,plugged,plug,,,,,1978-07,,0,RRC well layers + Statewide API data,0
+TX,42-007-30589,STATE TRACT 12 #1,STATE TRACT 12,1,"TR OFFSHORE, LLC",007,Aransas,MESQUITE BAY (FRIO G-1),28.16541,-96.85661,,,oil_gas,active,well,,,,1991-08,,12500,0,RRC well layers + Statewide API data,0
+TX,42-007-30590,STATE TRACT 20 #1,STATE TRACT 20,1,MITCHELL ENERGY OFFSHORE CORP.,007,Aransas,MESQUITE BAY (FRIO I),28.16576,-96.84821,,,gas,plugged,plug,,,,1979-07,1984-10,10900,0,RRC well layers + Statewide API data,0
+TX,42-007-30591,STATE TRACT 25 #1,STATE TRACT 25,1,MITCHELL ENERGY OFFSHORE CORP.,007,Aransas,,28.15294,-96.83433,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30592,STATE TRACT 125 #1,STATE TRACT 125,1,"LAMAR OIL & GAS, INC.",007,Aransas,BARTELL PASS (FRIO M),28.07578,-97.01038,,,oil_gas,active,well,,,,2003-08,,11338,0,RRC well layers + Statewide API data,0
+TX,42-007-30594,STATE TRACT NO. 24 #1,STATE TRACT NO. 24,1,COCKRELL CORP.,007,Aransas,,28.16721,-96.82453,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30595,STATE TRACT NO. 24 #3,STATE TRACT NO. 24,3,COCKRELL CORP.,007,Aransas,,28.16088,-96.83821,28.17239,-96.83156,unknown,plugged,plug,,,,,1978-10,,1,RRC well layers + Statewide API data,0
+TX,42-007-30596,NINE MILE POINT CONSOLIDATED GU #10,NINE MILE POINT CONSOLIDATED GU,10,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.02866,-97.01386,,,gas,active,well,,,,2008-05,,11800,0,RRC well layers + Statewide API data,0
+TX,42-007-30597,NINE MILE POINT FIELD CONS. UNIT #9,NINE MILE POINT FIELD CONS. UNIT,9,EXXON CORP.,007,Aransas,,28.04669,-97.02222,,,gas,plugged,plug,,,,,,8453,0,RRC well layers + Statewide API data,0
+TX,42-007-30598,STATE TRACT 38 #1,STATE TRACT 38,1,MCMORAN PRODUCTION CO.,007,Aransas,FULTON BEACH (7100),28.12852,-97.0191,,,gas,plugged,plug,,,,,1981-07,10843,0,RRC well layers + Statewide API data,0
+TX,42-007-30599,STATE TRACT 221 #1,STATE TRACT 221,1,"PETROLEUM MANAGEMENT, INC.",007,Aransas,,27.94991,-97.10296,,,unknown,plugged,plug,,,,,1978-12,,0,RRC well layers + Statewide API data,0
+TX,42-007-30600,STATE OF TEXAS TRACT 184 #1,STATE OF TEXAS TRACT 184,1,DAVIS OIL COMPANY,007,Aransas,,27.99166,-96.99548,,,unknown,plugged,plug,,,,,1978-12,,0,RRC well layers + Statewide API data,0
+TX,42-007-30604,OCKER #1,OCKER,1,SPG OPERATING COMPANY,007,Aransas,,28.29991,-96.88387,,,unknown,plugged,plug,,,,,1978-11,,0,RRC well layers + Statewide API data,0
+TX,42-007-30605,STATE TRACT 69 #1,STATE TRACT 69,1,MITCHELL ENERGY OFFSHORE CORP.,007,Aransas,,28.13108,-96.97265,,,unknown,plugged,plug,,,,,1979-10,,0,RRC well layers + Statewide API data,0
+TX,42-007-30608,STATE TRACT 80 #1,STATE TRACT 80,1,MCMORAN-TRANSCO EXPL.CO.,007,Aransas,,28.1173,-97.00777,28.11126,-97.00209,unknown,dry,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30609,STATE TRACT 253 SWD #1D,STATE TRACT 253 SWD,1D,COCKRELL OIL CORP.,007,Aransas,NUARC WEST (J-2),27.93546,-97.1147,,,unknown,plugged,plug,,,,,1981-04,,0,RRC well layers + Statewide API data,0
+TX,42-007-30611,STATE TRACT 84 #1,STATE TRACT 84,1,"CAMDEN RESERVES, INC.",007,Aransas,"GOOSE ISLAND (C SD, LO.)",28.12798,-97.00695,,,oil_gas,plugged,plug,,,,2002-01,2011-03,8300,0,RRC well layers + Statewide API data,0
+TX,42-007-30612,ST. CHARLES CO. #65,ST. CHARLES CO.,65,CONTINENTAL OIL COMPANY,007,Aransas,,28.30905,-96.8159,,,gas,plugged,plug,,,,,1979-06,,0,RRC well layers + Statewide API data,0
+TX,42-007-30613,STATE TRACT 78 #1,STATE TRACT 78,1,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,,28.11445,-96.98618,,,gas,plugged,plug,,,,,,11374,0,RRC well layers + Statewide API data,0
+TX,42-007-30614,STATE TRACT 253 #2,STATE TRACT 253,2,COCKRELL OIL CORPORATION,007,Aransas,"NUARC, WEST (J-2)",27.93589,-97.11506,,,unknown,plugged,plug,,,,1979-06,1981-04,12121,0,RRC well layers + Statewide API data,0
+TX,42-007-30616,STATE TRACT 19 #2,STATE TRACT 19,2,MITCHELL ENERGY OFFSHORE CORP.,007,Aransas,,28.15888,-96.83791,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30617,STATE TRACT 40 #1,STATE TRACT 40,1,MCMORAN-TRANSCO EXPL.CO.,007,Aransas,,28.13336,-97.03526,,,unknown,plugged,plug,,,,,1979-09,,0,RRC well layers + Statewide API data,0
+TX,42-007-30618,STATE OF TEXAS TRACT 140 #1,STATE OF TEXAS TRACT 140,1,ENERGY DEVELOPMENT CORP. - N. J.,007,Aransas,,28.05252,-96.97056,,,unknown,plugged,plug,,,,,1979-05,,0,RRC well layers + Statewide API data,0
+TX,42-007-30619,TEXAS STATE TRACT 215 #1,TEXAS STATE TRACT 215,1,"PI ENERGY, INC.",007,Aransas,TALLEY ISLAND (FRIO N-2),27.97439,-97.0425,,,gas,plugged,plug,,,,1987-05,2012-08,12500,0,RRC well layers + Statewide API data,0
+TX,42-007-30620,OCKER RANCH #1,OCKER RANCH,1,CAVALLA ENERGY EXPLORATION CO.,007,Aransas,,28.29119,-96.90719,,,unknown,plugged,plug,,,,,1979-05,,0,RRC well layers + Statewide API data,0
+TX,42-007-30621,STATE TRACT 77 #1,STATE TRACT 77,1,"CORPUS CHRISTI LEASEHOLDS, INC.",007,Aransas,"GOOSE ISLAND, SOUTH (K-2)",28.11436,-96.98332,,,gas,plugged,plug,,,,1979-10,1991-12,10600,0,RRC well layers + Statewide API data,0
+TX,42-007-30623,STATE TRACT 126 #1,STATE TRACT 126,1,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,BARTELL PASS (I-4),28.07568,-97.00668,,,gas,plugged,plug,,,,1983-11,1986-04,11048,0,RRC well layers + Statewide API data,0
+TX,42-007-30624,T.S.T. 196-197 UNIT 1 #1,T.S.T. 196-197 UNIT 1,1,"CREST PETROLEUM, LLC",007,Aransas,ROCKPORT (FRIO M-1),27.9892,-97.04637,,,gas,active,well,,,,1990-02,,11326,0,RRC well layers + Statewide API data,0
+TX,42-007-30625,"WILLIAMS, E. P. #1","WILLIAMS, E. P.",1,KENERGY PETROLEUM CORP.,007,Aransas,,28.07096,-97.21585,,,unknown,plugged,plug,,,,,1980-01,,0,RRC well layers + Statewide API data,0
+TX,42-007-30626,J. T. RASCOE UNIT #1,J. T. RASCOE UNIT,1,"PETROLEUM MANAGEMENT, INC.",007,Aransas,WILDCAT,27.95251,-97.1052,,,unknown,plugged,plug,,,,,1979-12,9854,0,RRC well layers + Statewide API data,0
+TX,42-007-30627,STATE TRACT 84 #2 U,STATE TRACT 84,2 U,"LAMAR OIL & GAS, INC.",007,Aransas,GOOSE ISLAND (7100 -C-),28.12967,-97.00434,,,oil_gas,active,well,,,,1979-11,,7765,0,RRC well layers + Statewide API data,0
+TX,42-007-30628,TEXAS STATE TRACT 196-197 UNIT 2 #1,TEXAS STATE TRACT 196-197 UNIT 2,1,"PI ENERGY, INC.",007,Aransas,TALLEY ISLAND,27.97857,-97.044,,,gas,plugged,plug,,,,1979-12,2012-06,11544,0,RRC well layers + Statewide API data,0
+TX,42-007-30629,STATE TRACT 76 #1,STATE TRACT 76,1,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,,28.11424,-96.97493,,,unknown,plugged,plug,,,,,1979-11,,0,RRC well layers + Statewide API data,0
+TX,42-007-30631,ST. CHARLES CO. #66,ST. CHARLES CO.,66,CONOCO INC.,007,Aransas,BLACKJACK (J 9400),28.22404,-96.85551,,,gas,plugged,plug,,,,1980-05,1990-10,11814,0,RRC well layers + Statewide API data,0
+TX,42-007-30633,"PAINTER, JACK E. #1","PAINTER, JACK E.",1,BUTTES RESOURCES COMPANY,007,Aransas,,28.0559,-97.24024,,,unknown,plugged,plug,,,,,1980-01,,0,RRC well layers + Statewide API data,0
+TX,42-007-30634,N. ARANSAS PASS GAS UNIT #1,N. ARANSAS PASS GAS UNIT,1,INTEGRAL ENERGY CORP.,007,Aransas,,27.92513,-97.12347,,,unknown,plugged,plug,,,,,1980-01,,0,RRC well layers + Statewide API data,0
+TX,42-007-30636,SOUTH ROCKPORT GAS UNIT NO. 1 #1,SOUTH ROCKPORT GAS UNIT NO. 1,1,"PI ENERGY, INC.",007,Aransas,,27.97831,-97.03559,,,gas,plugged,plug,,,,,,11310,0,RRC well layers + Statewide API data,0
+TX,42-007-30638,ROQUETTE #1,ROQUETTE,1,"CHEROKEE ENERGY, INC.",007,Aransas,,28.01317,-97.11731,,,unknown,plugged,plug,,,,,1980-03,,0,RRC well layers + Statewide API data,0
+TX,42-007-30639,PENINSULA DEVELOPMENT CO. #1,PENINSULA DEVELOPMENT CO.,1,"CHEROKEE ENERGY, INC.",007,Aransas,,28.02128,-97.11501,,,unknown,plugged,plug,,,,,1983-03,,0,RRC well layers + Statewide API data,0
+TX,42-007-30641,"TATTON, V. H. #19F","TATTON, V. H.",19F,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.19395,-96.97945,,,oil_gas,active,well,,,,2006-07,,11017,0,RRC well layers + Statewide API data,0
+TX,42-007-30642,STATE TRACT 118 #2,STATE TRACT 118,2,LAMAY CORPORATION,007,Aransas,BARTELL PASS (FRIO G),28.07897,-97.00641,,,gas,active,well,,,,1993-03,,11220,0,RRC well layers + Statewide API data,0
+TX,42-007-30643,STATE TRACT 83 #3 U,STATE TRACT 83,3 U,HUNT OIL COMPANY,007,Aransas,GOOSE ISLAND (7100 -C-),28.12705,-97.01022,,,oil_gas,plugged,plug,,,,1980-09,1996-11,7265,0,RRC well layers + Statewide API data,0
+TX,42-007-30644,STATE TRACT 190 #1,STATE TRACT 190,1,MCMORAN EXPLORATION CO.,007,Aransas,,27.99204,-97.04324,,,gas,plugged,plug,,,,,1980-06,,0,RRC well layers + Statewide API data,0
+TX,42-007-30646,J. T. RASCOE UNIT #1,J. T. RASCOE UNIT,1,"PETROLEUM MANAGEMENT, INC.",007,Aransas,WILDCAT,27.95308,-97.10449,,,unknown,plugged,plug,,,,,1979-11,5610,0,RRC well layers + Statewide API data,0
+TX,42-007-30647,NINE MILE PT FLD CONS. UNIT #11,NINE MILE PT FLD CONS. UNIT,11,EXXON CORP.,007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.02957,-96.99779,,,gas,plugged,plug,,,,1981-05,1990-07,11620,0,RRC well layers + Statewide API data,0
+TX,42-007-30648,TEXAS STATE TRACT 214 #1,TEXAS STATE TRACT 214,1,TEXACO PRODUCING INC.,007,Aransas,TALLEY ISLAND (FRIO M-2),27.97333,-97.0354,,,gas,plugged,plug,,,,1980-08,1989-03,11550,0,RRC well layers + Statewide API data,0
+TX,42-007-30649,STATE TRACT 94 #1,STATE TRACT 94,1,GENESIS PETROLEUM CORPORATION,007,Aransas,,28.10341,-97.00472,,,unknown,plugged,plug,,,,,1980-05,,0,RRC well layers + Statewide API data,0
+TX,42-007-30651,STATE TRACT 79 #1,STATE TRACT 79,1,GENESIS PETROLEUM CORPORATION,007,Aransas,,28.10834,-96.99897,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30654,"STATE TRACT #39, COPANO BAY #1","STATE TRACT #39, COPANO BAY",1,"MARSH, TOM F. INC.",007,Aransas,FULTON BEACH (A-4 MIOCENE),28.12284,-97.0265,,,oil,plugged,plug,,,,1980-05,1981-04,8638,0,RRC well layers + Statewide API data,0
+TX,42-007-30655,STATE TRACT 189 #1,STATE TRACT 189,1,MCMORAN PRODUCTION CO.,007,Aransas,ROCKPORT (8175 C-1 SAND),27.99305,-97.04201,27.99143,-97.03998,unknown,plugged,plug,,,,1980-06,1984-01,11100,1,RRC well layers + Statewide API data,0
+TX,42-007-30656,STATE TRACT 81 #3,STATE TRACT 81,3,HUNT OIL COMPANY,007,Aransas,,28.11564,-97.01523,,,oil_gas,plugged,plug,,,,,,7265,0,RRC well layers + Statewide API data,0
+TX,42-007-30658,JOLIJU #1,JOLIJU,1,"CHEROKEE ENERGY, INC.",007,Aransas,,28.00299,-97.13074,,,unknown,plugged,plug,,,,,1980-12,,0,RRC well layers + Statewide API data,0
+TX,42-007-30659,ST. CHARLES CO. #67,ST. CHARLES CO.,67,CONOCO INC.,007,Aransas,,28.16375,-96.91443,,,unknown,plugged,plug,,,,,1981-02,,0,RRC well layers + Statewide API data,0
+TX,42-007-30660,STATE TRACT 3 #1,STATE TRACT 3,1,ENERGY DEVELOPMENT CORP. - N. J.,007,Aransas,,28.1287,-96.91223,28.13604,-96.91867,gas,plugged,plug,,,,,,10005,1,RRC well layers + Statewide API data,0
+TX,42-007-30661,LONG UNIT #1,LONG UNIT,1,TEXAS CITY REFG. INC.,007,Aransas,,28.02502,-97.10584,,,unknown,plugged,plug,,,,,1980-09,,0,RRC well layers + Statewide API data,0
+TX,42-007-30662,STATE TRACT 191 #1,STATE TRACT 191,1,MCMORAN EXPLORATION CO.,007,Aransas,,27.99131,-97.05117,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-007-30664,TEXAS STATE TRACT 212 #1,TEXAS STATE TRACT 212,1,GETTY OIL CO.,007,Aransas,,27.96865,-97.02189,,,gas,active,well,,,,,,11794,0,RRC well layers + Statewide API data,0
+TX,42-007-30665,STATE TRACT 360 #1,STATE TRACT 360,1,REALITOS ENERGY CORP.,007,Aransas,,28.25012,-96.92827,,,unknown,dry,plug,,,,,,8673,0,RRC well layers + Statewide API data,0
+TX,42-007-30666,STATE TRACT 190 #2,STATE TRACT 190,2,MCMORAN EXPLORATION CO.,007,Aransas,,27.99151,-97.04627,,,unknown,plugged,plug,,,,,1980-09,,0,RRC well layers + Statewide API data,0
+TX,42-007-30667,STATE TRACT 120 #1,STATE TRACT 120,1,WESSELY ENERGY CORPORATION,007,Aransas,,28.05084,-97.18186,28.05497,-97.17569,unknown,plugged,plug,,,,,1981-04,,1,RRC well layers + Statewide API data,0
+TX,42-007-30668,TEXAS STATE TRACT 43 #1,TEXAS STATE TRACT 43,1,GETTY OIL CO.,007,Aransas,,28.12976,-97.06322,,,unknown,plugged,plug,,,,,1981-05,,0,RRC well layers + Statewide API data,0
+TX,42-007-30669,STATE TRACT 68 #1,STATE TRACT 68,1,"CORPUS CHRISTI LEASEHOLDS, INC.",007,Aransas,"GOOSE ISLAND, S. (M-3)",28.11935,-96.97451,28.1222,-96.97939,gas,plugged,plug,,,,1988-08,1991-12,11570,1,RRC well layers + Statewide API data,0
+TX,42-007-30670,"TERRA, STATE TRACT 14 #1","TERRA, STATE TRACT 14",1,"TERRA RESOURCES, INC.",007,Aransas,,28.15897,-97.02717,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30671,"TERRA, STATE TRACT 13 #1","TERRA, STATE TRACT 13",1,"TERRA RESOURCES, INC.",007,Aransas,,28.16278,-97.02365,,,unknown,plugged,plug,,,,,1981-02,,0,RRC well layers + Statewide API data,0
+TX,42-007-30672,NINE MILE PT FLD CONSOL UNIT #12,NINE MILE PT FLD CONSOL UNIT,12,EXXON CORP.,007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.0405,-96.99659,,,gas,plugged,plug,,,,1981-07,1985-09,11806,0,RRC well layers + Statewide API data,0
+TX,42-007-30674,STATE TRACT 121 #1,STATE TRACT 121,1,WESSELY ENERGY CORPORATION,007,Aransas,,28.04625,-97.15844,28.05546,-97.158,unknown,plugged,plug,,,,,1981-02,,1,RRC well layers + Statewide API data,0
+TX,42-007-30677,TEXAS STATE TRACT 213 #1,TEXAS STATE TRACT 213,1,GETTY OIL CO.,007,Aransas,,27.96848,-97.02941,,,unknown,plugged,plug,,,,,1982-03,,0,RRC well layers + Statewide API data,0
+TX,42-007-30678,ADAMS #1,ADAMS,1,RAIDER OIL CORP.,007,Aransas,,28.06478,-97.09512,,,unknown,plugged,plug,,,,,1981-02,,0,RRC well layers + Statewide API data,0
+TX,42-007-30679,HASH-RISIEN #1,HASH-RISIEN,1,"BAXTER, MURPHY H.",007,Aransas,,28.1508,-96.98744,,,unknown,plugged,plug,,,,,1981-04,,0,RRC well layers + Statewide API data,0
+TX,42-007-30680,STATE TRACT 163 #1,STATE TRACT 163,1,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,"NINE MILE POINT, E. (FRIO L-3)",28.02037,-96.98618,,,gas,plugged,plug,,,,1981-04,1985-05,11550,0,RRC well layers + Statewide API data,0
+TX,42-007-30681,TRACT 369 UNIT #1,TRACT 369 UNIT,1,MESA PETROLEUM CO.,007,Aransas,,28.21512,-96.93703,28.21999,-96.95057,unknown,plugged,plug,,,,,1981-07,,1,RRC well layers + Statewide API data,0
+TX,42-007-30683,"TATTON, V. H. #20","TATTON, V. H.",20,PENNZOIL PRODUCING CO.,007,Aransas,,28.19516,-96.95206,,,unknown,plugged,plug,,,,,1982-03,,0,RRC well layers + Statewide API data,0
+TX,42-007-30684,NINE MILE POINT FLD CONS. UNIT #13,NINE MILE POINT FLD CONS. UNIT,13,EXXON CORP.,007,Aransas,,28.0288,-97.00757,,,gas,plugged,plug,,,,,,11600,0,RRC well layers + Statewide API data,0
+TX,42-007-30685,"BAILEY, O.C. & H.T. #1","BAILEY, O.C. & H.T.",1,"CUMMINS & WALKER OIL CO., INC.",007,Aransas,,28.04758,-97.08525,,,unknown,plugged,plug,,,,,1981-05,,0,RRC well layers + Statewide API data,0
+TX,42-007-30686,STATE TRACT 82 #1,STATE TRACT 82,1,CONVEST ENERGY CORPORATION,007,Aransas,,28.11869,-97.01816,,,oil_gas,plugged,plug,,,,,,7551,0,RRC well layers + Statewide API data,0
+TX,42-007-30687,STATE TRACT 94 #1,STATE TRACT 94,1,"CORPUS CHRISTI LEASEHOLDS, INC.",007,Aransas,BARTELL PASS (FRIO K),28.09311,-97.00245,,,gas,plugged,plug,,,,1991-12,1993-07,11365,0,RRC well layers + Statewide API data,0
+TX,42-007-30688,STATE TRACT 382 #1,STATE TRACT 382,1,"MATAGORDA EXPLORATION, INC.",007,Aransas,,28.16688,-96.95673,28.16556,-96.95299,unknown,plugged,plug,,,,,1981-09,,1,RRC well layers + Statewide API data,0
+TX,42-007-30689,STATE TRACT 64 #1,STATE TRACT 64,1,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,"COPANO BAY, S. (M-9)",28.10907,-97.10554,,,gas,plugged,plug,,,,1981-08,1989-08,10818,0,RRC well layers + Statewide API data,0
+TX,42-007-30690,STATE TRACT 84 #3,STATE TRACT 84,3,"LAMAR OIL & GAS, INC.",007,Aransas,GOOSE ISLAND (D-1),28.12979,-97.00468,28.13306,-97.00238,oil,active,well,,,,1981-09,,7950,1,RRC well layers + Statewide API data,0
+TX,42-007-30691,STATE TRACT 102 #1,STATE TRACT 102,1,ANADARKO PRODUCTION COMPANY,007,Aransas,,28.08885,-97.11374,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30692,STATE TRACT 101 #1,STATE TRACT 101,1,ANADARKO PRODUCTION COMPANY,007,Aransas,,28.0865,-97.11879,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30694,STATE TRACT 2 #1,STATE TRACT 2,1,ENERGY DEVELOPMENT CORP. - N. J.,007,Aransas,,28.12873,-96.91216,28.13467,-96.91229,unknown,plugged,plug,,,,,1983-05,,1,RRC well layers + Statewide API data,0
+TX,42-007-30695,STATE TRACT NO. 261 #1,STATE TRACT NO. 261,1,"FARGO TRADING CO., INC.",007,Aransas,,27.92351,-97.0373,,,gas,plugged,plug,,,,,,9320,0,RRC well layers + Statewide API data,0
+TX,42-007-30696,TEXAS STATE TRACT 216 #1,TEXAS STATE TRACT 216,1,TEXACO PRODUCING INC.,007,Aransas,TALLEY ISLAND (FRIO M-1),27.97096,-97.05101,27.97396,-97.05175,gas,plugged,plug,,,,1987-02,1989-03,11660,1,RRC well layers + Statewide API data,0
+TX,42-007-30698,STATE TRACT 125 #2,STATE TRACT 125,2,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,,28.0702,-97.0113,,,unknown,plugged,plug,,,,,1981-10,,0,RRC well layers + Statewide API data,0
+TX,42-007-30699,STATE TRACT 258 #1,STATE TRACT 258,1,LONGHORN OIL&GAS CO.,007,Aransas,,27.92759,-97.06425,,,unknown,plugged,plug,,,,,1982-01,,0,RRC well layers + Statewide API data,0
+TX,42-007-30700,TERRA STATE TRACT 3 #1,TERRA STATE TRACT 3,1,"TERRA RESOURCES, INC.",007,Aransas,,28.1794,-97.02787,,,unknown,plugged,plug,,,,,1981-10,,0,RRC well layers + Statewide API data,0
+TX,42-007-30703,STATE TRACT 120 #1,STATE TRACT 120,1,GENESIS OIL CORP.,007,Aransas,,28.0857,-97.01881,,,unknown,plugged,plug,,,,,1982-01,,0,RRC well layers + Statewide API data,0
+TX,42-007-30707,STATE TRACT 201 #1,STATE TRACT 201,1,"COX, EDWIN L. & COX, BERRY R.",007,Aransas,WILDCAT,27.97754,-97.01311,,,unknown,plugged,plug,,,,,1998-01,11510,0,RRC well layers + Statewide API data,0
+TX,42-007-30708,NINE MILE PT. FLD CONSL. G.U. #15,NINE MILE PT. FLD CONSL. G.U.,15,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.02811,-97.01843,28.02932,-97.0233,gas,active,well,,,,,,12111,1,RRC well layers + Statewide API data,0
+TX,42-007-30709,ST. CHARLES CO. #69,ST. CHARLES CO.,69,CONOCO INC.,007,Aransas,,28.24,-96.84937,,,unknown,plugged,plug,,,,,1982-04,,0,RRC well layers + Statewide API data,0
+TX,42-007-30710,STATE TRACT 195 #1,STATE TRACT 195,1,GENESIS PETROLEUM CORPORATION,007,Aransas,,27.98156,-97.05902,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30712,ST. CHARLES CO. #70,ST. CHARLES CO.,70,CONOCOPHILLIPS COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.2223,-96.86344,,,gas,plugged,plug,,,,1997-07,2004-09,11500,0,RRC well layers + Statewide API data,0
+TX,42-007-30713,PAINTER #1 #1,PAINTER #1,1,INEXCO OIL COMPANY,007,Aransas,,28.05302,-97.23108,,,unknown,plugged,plug,,,,,1982-08,,0,RRC well layers + Statewide API data,0
+TX,42-007-30714,STATE TRACT 94 #2,STATE TRACT 94,2,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,WILDCAT,28.09306,-97.00569,,,unknown,plugged,plug,,,,,1985-10,11350,0,RRC well layers + Statewide API data,0
+TX,42-007-30715,STATE TRACT 260 #1,STATE TRACT 260,1,"DORCHESTER EXPLORATION, INC.",007,Aransas,,27.92755,-97.04888,27.92875,-97.04422,unknown,plugged,plug,,,,,1982-09,,1,RRC well layers + Statewide API data,0
+TX,42-007-30716,STATE TRACT 180 #1,STATE TRACT 180,1,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,"NINE MILE POINT, E. (FRIO J-7)",28.00699,-96.9823,,,gas,plugged,plug,,,,1982-11,1985-05,10418,0,RRC well layers + Statewide API data,0
+TX,42-007-30717,STATE TRACT 38 #1 L,STATE TRACT 38,1 L,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,"GOOSE ISLAND (E-1, W)",28.12869,-97.01729,28.12708,-97.0163,oil,plugged,plug,,,,1982-10,1984-04,9650,1,RRC well layers + Statewide API data,0
+TX,42-007-30718,OCKER BROTHERS #3,OCKER BROTHERS,3,DINERO OIL CORPORATION,007,Aransas,"BURGENTINE LAKE, N. (FRIO B-4)",28.29796,-96.88975,,,gas,plugged,plug,,,,1991-02,1994-02,8550,0,RRC well layers + Statewide API data,0
+TX,42-007-30719,STATE TRACT 91 #2,STATE TRACT 91,2,HUNT OIL COMPANY,007,Aransas,,28.09336,-97.02765,,,unknown,plugged,plug,,,,,1983-03,,0,RRC well layers + Statewide API data,0
+TX,42-007-30722,BAILEY #1,BAILEY,1,"FISHER-WEBB, INC.",007,Aransas,WILDCAT,28.05397,-97.09609,,,unknown,plugged,plug,,,,,1984-08,11000,0,RRC well layers + Statewide API data,0
+TX,42-007-30724,HOLIDAY RESOURCES DRLG. UNIT #1 #1,HOLIDAY RESOURCES DRLG. UNIT #1,1,"CHEROKEE ENERGY, INC.",007,Aransas,,27.99552,-97.12998,,,unknown,plugged,plug,,,,,1983-02,,0,RRC well layers + Statewide API data,0
+TX,42-007-30725,ROUQUETTE #1,ROUQUETTE,1,PLACER OIL CO.,007,Aransas,ROCKPORT (8150),28.04084,-97.10537,,,gas,plugged,plug,,,,1993-01,2008-04,8900,0,RRC well layers + Statewide API data,0
+TX,42-007-30726,STATE TRACT 378 #1,STATE TRACT 378,1,GENESIS PETROLEUM CORPORATION,007,Aransas,,28.18853,-96.94281,28.18738,-96.93939,unknown,plugged,plug,,,,,1983-09,,1,RRC well layers + Statewide API data,0
+TX,42-007-30727,STATE TRACT 179 #1,STATE TRACT 179,1,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,,28.0049,-96.98855,28.00624,-96.98585,unknown,plugged,plug,,,,,1983-07,,1,RRC well layers + Statewide API data,0
+TX,42-007-30728,STATE TRACT 192 UNIT #1,STATE TRACT 192 UNIT,1,MCMORAN EXPLORATION CO.,007,Aransas,,27.99776,-97.07013,27.99137,-97.07148,unknown,dry,plug,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30729,STATE TRACT 163 #2,STATE TRACT 163,2,CORPUS CHRISTI OIL & GAS COMPANY,007,Aransas,WILDCAT,28.02581,-96.9897,,,unknown,plugged,plug,,,,,1985-05,10236,0,RRC well layers + Statewide API data,0
+TX,42-007-30731,ST. CHARLES CO. #72,ST. CHARLES CO.,72,CONOCO INC.,007,Aransas,,28.19825,-96.88247,,,gas,plugged,plug,,,,,,11793,0,RRC well layers + Statewide API data,0
+TX,42-007-30732,ST CHARLES CO. #71,ST CHARLES CO.,71,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.23259,-96.86104,,,gas,active,well,,,,2011-10,,11798,0,RRC well layers + Statewide API data,0
+TX,42-007-30733,STATE TRACT 233 #1,STATE TRACT 233,1,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,WILDCAT,27.95136,-97.00714,,,unknown,plugged,plug,,,,,1984-03,6980,0,RRC well layers + Statewide API data,0
+TX,42-007-30734,OCKER #1,OCKER,1,"DOUGLAS PETROLEUM, INC.",007,Aransas,WILDCAT,28.30328,-96.88128,,,unknown,plugged,plug,,,,,1984-03,8012,0,RRC well layers + Statewide API data,0
+TX,42-007-30736,"BAILEY, TRAVIS #1","BAILEY, TRAVIS",1,CITATION OIL & GAS CORP.,007,Aransas,WILDCAT,28.04475,-97.09196,,,unknown,plugged,plug,,,,,1983-12,9070,0,RRC well layers + Statewide API data,0
+TX,42-007-30737,STATE TRACT 36 #1,STATE TRACT 36,1,"TRICENTROL UNITED STATES, INC.",007,Aransas,WILDCAT,28.14172,-97.03118,,,unknown,plugged,plug,,,,,1984-02,11680,0,RRC well layers + Statewide API data,0
+TX,42-007-30738,F. & S. LAND & CATTLE CO. #1,F. & S. LAND & CATTLE CO.,1,MOSELEY PETROLEUM CORP.,007,Aransas,WILDCAT,28.07663,-97.07616,,,unknown,plugged,plug,,,,,1984-10,10498,0,RRC well layers + Statewide API data,0
+TX,42-007-30739,COPANO BAY STATE #79,COPANO BAY STATE,79,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (LWR G)",28.11858,-97.08044,,,oil_gas,active,well,,,,2008-11,,7940,0,RRC well layers + Statewide API data,0
+TX,42-007-30740,STATE TRACT 68 #1,STATE TRACT 68,1,GOLDKING PRODUCTION COMPANY,007,Aransas,WILDCAT,28.11932,-97.07148,,,unknown,plugged,plug,,,,,1984-06,10080,0,RRC well layers + Statewide API data,0
+TX,42-007-30742,STATE TRACT 231 #2,STATE TRACT 231,2,CORPUS CHRISTI OIL & GAS CO.,007,Aransas,WILDCAT,27.95049,-97.02006,,,unknown,plugged,plug,,,,,1984-04,6658,0,RRC well layers + Statewide API data,0
+TX,42-007-30743,WARREN UNIT #1,WARREN UNIT,1,ANTARES OIL CORPORATION,007,Aransas,LAMAR,28.15639,-96.97736,,,oil,plugged,plug,,,,1984-05,1986-05,7429,0,RRC well layers + Statewide API data,0
+TX,42-007-30744,STATE TRACT 60 #2,STATE TRACT 60,2,NEUMIN PRODUCTION COMPANY,007,Aransas,"COPANO BAY, S. (FB-F, O-4)",28.10856,-97.13354,28.10812,-97.1367,oil_gas,plugged,plug,,,,1984-07,1985-02,9501,1,RRC well layers + Statewide API data,0
+TX,42-007-30745,"STATE TRACT 17, COPANO BAY #1","STATE TRACT 17, COPANO BAY",1,SOUTHPORT EXPLORATION INC.,007,Aransas,,28.15288,-97.05154,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30746,ST. CHARLES CO. #73,ST. CHARLES CO.,73,CONOCO INC.,007,Aransas,,28.24928,-96.86265,,,gas,plugged,plug,,,,,,12000,0,RRC well layers + Statewide API data,0
+TX,42-007-30747,ST. CHARLES CO. #74,ST. CHARLES CO.,74,CONOCO INC.,007,Aransas,BLACKJACK (J 9400),28.23655,-96.86699,,,oil_gas,plugged,plug,,,,1985-12,1987-11,10300,0,RRC well layers + Statewide API data,0
+TX,42-007-30750,STATE TRACT 96-97 UNIT #1,STATE TRACT 96-97 UNIT,1,"DENOVO OIL & GAS, INC.",007,Aransas,"GOOSE ISLAND, SOUTH (FRIO D-5)",28.10336,-96.9865,,,gas,plugged,plug,,,,1984-11,1987-07,11600,0,RRC well layers + Statewide API data,0
+TX,42-007-30752,STATE TRACT 386 #1,STATE TRACT 386,1,EADS OPERATING CO.,007,Aransas,,28.14402,-96.95729,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30753,STATE TRACT 15 #1,STATE TRACT 15,1,"REALM RESOURCES, INC.",007,Aransas,WILDCAT,28.1607,-97.03497,,,unknown,plugged,plug,,,,,1984-10,10525,0,RRC well layers + Statewide API data,0
+TX,42-007-30754,STATE TRACT 387 #2,STATE TRACT 387,2,EADS OPERATING CO.,007,Aransas,,28.14345,-96.96206,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30757,NINE MILE POINTFIELD CONS. #16,NINE MILE POINTFIELD CONS.,16,EXXON CORPORATION,007,Aransas,WILDCAT,28.01679,-97.009,,,unknown,plugged,plug,,,,,1985-02,11780,0,RRC well layers + Statewide API data,0
+TX,42-007-30758,STATE TRACT 81-82 UNIT #2,STATE TRACT 81-82 UNIT,2,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FRIO TX MISS)",28.10104,-97.13586,,,gas,active,well,,,,2006-04,,9678,0,RRC well layers + Statewide API data,0
+TX,42-007-30759,OAKER BROTHERS #1,OAKER BROTHERS,1,"EVANS, JULIAN",007,Aransas,WILDCAT,28.30101,-96.88198,,,unknown,plugged,plug,,,,,1984-12,8410,0,RRC well layers + Statewide API data,0
+TX,42-007-30760,ST. CHARLES CO. #68,ST. CHARLES CO.,68,CONOCO INC.,007,Aransas,WILDCAT,28.28632,-96.83396,,,unknown,plugged,plug,,,,,1985-03,9450,0,RRC well layers + Statewide API data,0
+TX,42-007-30761,"ROUQUETTE, Z. #1","ROUQUETTE, Z.",1,RANCHO RESOURCES CORPORATION,007,Aransas,,28.03408,-97.10089,,,unknown,dry,plug,,,,,,10885,0,RRC well layers + Statewide API data,0
+TX,42-007-30762,"MCFALL, DOROTHY #1","MCFALL, DOROTHY",1,NATIONAL OPERATING CO.,007,Aransas,ARANSAS WILDCAT,27.93146,-97.1477,,,unknown,plugged,plug,,,,,1987-05,9100,0,RRC well layers + Statewide API data,0
+TX,42-007-30764,STATE TRACT 15 #1,STATE TRACT 15,1,GENESIS PETROLEUM CORPORATION,007,Aransas,WILDCAT,28.16054,-97.03773,,,unknown,plugged,plug,,,,,1985-04,7200,0,RRC well layers + Statewide API data,0
+TX,42-007-30765,STATE TRACT 126-129 UNIT #1,STATE TRACT 126-129 UNIT,1,GOLDKING PRODUCTION CO.,007,Aransas,WILDCAT,28.03757,-97.13344,,,unknown,plugged,plug,,,,,1985-05,9275,0,RRC well layers + Statewide API data,0
+TX,42-007-30766,STATE TRACT 40 #1,STATE TRACT 40,1,GENESIS PETROLEUM CORP.,007,Aransas,WILDCAT,28.11847,-97.03753,28.12095,-97.03904,unknown,plugged,plug,,,,,1985-05,5907,1,RRC well layers + Statewide API data,0
+TX,42-007-30767,"MCCAMPBELL, W. G. #3","MCCAMPBELL, W. G.",3,TENNECO OIL CO.,007,Aransas,WILDCAT,27.95213,-97.16616,,,unknown,plugged,plug,,,,,1985-12,12200,0,RRC well layers + Statewide API data,0
+TX,42-007-30768,STATE TRACT 11 #1,STATE TRACT 11,1,GENESIS PETROLEUM CORPORATION,007,Aransas,WILDCAT,28.16494,-97.03086,,,unknown,plugged,plug,,,,,1985-09,7250,0,RRC well layers + Statewide API data,0
+TX,42-007-30769,STATE TRACT 81 #1,STATE TRACT 81,1,STILLWATER PETROLEUM COMPANY,007,Aransas,"GOOSE ISLAND, SE (4300)",28.11226,-97.01159,,,gas,plugged,plug,,,,1985-10,1997-11,8500,0,RRC well layers + Statewide API data,0
+TX,42-007-30770,STATE TRACT 158 #1,STATE TRACT 158,1,TOTAL PETROLEUM INC.,007,Aransas,ARANSAS BAY,28.04355,-96.9552,,,unknown,plugged,plug,,,,,1986-01,,0,RRC well layers + Statewide API data,0
+TX,42-007-30771,STATE TRACT 161 #1,STATE TRACT 161,1,PELTO OIL COMPANY,007,Aransas,"NINE MILE POINT, E. (9850)",28.03281,-96.97023,28.03219,-96.97088,gas,plugged,plug,,,,1987-07,1988-07,11433,1,RRC well layers + Statewide API data,0
+TX,42-007-30772,BAILEY BROTHERS #1,BAILEY BROTHERS,1,HARKINS & COMPANY,007,Aransas,WILDCAT,28.05204,-97.09553,,,unknown,plugged,plug,,,,,1985-11,9350,0,RRC well layers + Statewide API data,0
+TX,42-007-30773,WERLAND #1,WERLAND,1,JMG FINANCIAL CORPORATION,007,Aransas,WILDCAT,28.03812,-97.22861,,,unknown,plugged,plug,,,,,1985-10,3561,0,RRC well layers + Statewide API data,0
+TX,42-007-30774,STATE TRACT 156 #1,STATE TRACT 156,1,PELTO OIL COMPANY,007,Aransas,,28.03489,-96.97408,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30775,STATE TRACT 241 #1,STATE TRACT 241,1,"FARGO TRADING CO., INC.",007,Aransas,,27.93067,-97.03506,27.93291,-97.03484,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30776,PEBBLE BEACH #1,PEBBLE BEACH,1,"GAINCO, INC.",007,Aransas,WILDCAT,28.03438,-97.08292,,,unknown,plugged,plug,,,,,1987-07,9797,0,RRC well layers + Statewide API data,0
+TX,42-007-30777,BEINHORN #1,BEINHORN,1,"CAMERON, PAUL E. JR., INC.",007,Aransas,WILDCAT,27.98483,-97.09623,,,unknown,plugged,plug,,,,,1987-03,8400,0,RRC well layers + Statewide API data,0
+TX,42-007-30778,SEXTON-MULLAN UNIT #1,SEXTON-MULLAN UNIT,1,WHITING OIL AND GAS CORPORATION,007,Aransas,ESTES COVE (E-3),27.97451,-97.09359,,,oil,plugged,plug,,,,1992-07,2013-01,8100,0,RRC well layers + Statewide API data,0
+TX,42-007-30779,ROMAN CATHOLIC CHURCH UNIT #1,ROMAN CATHOLIC CHURCH UNIT,1,STANDARD RESOURCES CORP.,007,Aransas,,27.9809,-97.08391,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30780,NEWBERRY UNIT #1,NEWBERRY UNIT,1,WHITING PETROLEUM CORPORATION,007,Aransas,,27.97099,-97.09719,,,oil_gas,plugged,plug,,,,,,8500,0,RRC well layers + Statewide API data,0
+TX,42-007-30781,WARREN #1,WARREN,1,ABRAXAS PETROLEUM CORPORATION,007,Aransas,WILDCAT,28.1571,-96.97872,,,unknown,plugged,plug,,,,,1988-09,7600,0,RRC well layers + Statewide API data,0
+TX,42-007-30782,C.W. SKIPPER UNIT #1 L,C.W. SKIPPER UNIT,1 L,WHITING OIL AND GAS CORPORATION,007,Aransas,ESTES COVE (C-4),27.96813,-97.09539,,,oil_gas,plugged,plug,,,,1993-02,2013-02,8325,0,RRC well layers + Statewide API data,0
+TX,42-007-30783,GABRIEL #1,GABRIEL,1,MORTIMER EXPLORATION COMPANY,007,Aransas,GABRIEL (GRIMSHAW),28.05222,-97.21089,,,gas,plugged,plug,,,,1989-02,1990-03,9470,0,RRC well layers + Statewide API data,0
+TX,42-007-30784,STATE TRACT 280 #1,STATE TRACT 280,1,TEMA OIL AND GAS COMPANY,007,Aransas,"CONN BROWN HARBOR (FRIO ""D"")",27.90764,-97.13788,27.90424,-97.13335,oil,plugged,plug,,,,1997-08,2013-10,11546,1,RRC well layers + Statewide API data,0
+TX,42-007-30785,STATE TRACT 114 NO. 4 #4,STATE TRACT 114 NO. 4,4,LANGHAM PETROLEUM EXPL. CORP.,007,Aransas,,28.06601,-97.1704,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30786,STRICKHAUSEN ET AL #1,STRICKHAUSEN ET AL,1,"PINTEX OPERATING, INC.",007,Aransas,WILDCAT,28.06817,-97.07083,,,unknown,plugged,plug,,,,,1989-10,7915,0,RRC well layers + Statewide API data,0
+TX,42-007-30787,"PENA, B #1","PENA, B",1,SINCLAIR EXP CO & ERWIN ENG CORP,007,Aransas,WILDCAT,27.93348,-97.1365,,,unknown,plugged,plug,,,,,1989-12,7400,0,RRC well layers + Statewide API data,0
+TX,42-007-30789,ST. CHARLES CO. #75,ST. CHARLES CO.,75,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.20388,-96.90602,28.20045,-96.90445,gas,active,well,,,,2011-05,,11797,1,RRC well layers + Statewide API data,0
+TX,42-007-30790,"ZARSKY, JOHN L. HEIRS #1","ZARSKY, JOHN L. HEIRS",1,VOIGHT OIL COMPANY,007,Aransas,WILDCAT,28.17848,-97.00581,,,unknown,plugged,plug,,,,,1990-09,8512,0,RRC well layers + Statewide API data,0
+TX,42-007-30791,BAXTER GIBSON SIEN #1,BAXTER GIBSON SIEN,1,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.96792,-97.14646,,,gas,active,well,,,,2006-07,,11500,0,RRC well layers + Statewide API data,0
+TX,42-007-30792,NEWBERRY UNIT #2 L,NEWBERRY UNIT,2 L,WHITING OIL AND GAS CORPORATION,007,Aransas,ESTES COVE (C-1),27.97378,-97.09371,,,oil,plugged,plug,,,,1992-10,2013-01,7900,0,RRC well layers + Statewide API data,0
+TX,42-007-30793,STATE TRACT 279 #1,STATE TRACT 279,1,TEMA OIL AND GAS COMPANY,007,Aransas,"STEDMAN ISLAND, N(7600)",27.90773,-97.13766,27.90764,-97.13069,oil_gas,plugged,plug,,,,2004-05,2017-01,8118,1,RRC well layers + Statewide API data,0
+TX,42-007-30794,STATE TRACT 279 #2,STATE TRACT 279,2,TEMA OIL AND GAS COMPANY,007,Aransas,"CONN BROWN HARBOR (FRIO ""D"")",27.90744,-97.13727,,,unknown,plugged,plug,,,,1994-08,2017-01,9273,0,RRC well layers + Statewide API data,0
+TX,42-007-30795,ST. CHARLES RANCH #77,ST. CHARLES RANCH,77,CONOCO INC.,007,Aransas,,28.21035,-96.90106,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30796,"ZARSKY, JOHN L. HEIRS #2","ZARSKY, JOHN L. HEIRS",2,VOIGHT OIL COMPANY,007,Aransas,WILDCAT,28.18155,-97.00694,,,unknown,plugged,plug,,,,,1991-09,10810,0,RRC well layers + Statewide API data,0
+TX,42-007-30798,ROGERS #1,ROGERS,1,CARNES EXPLORATION COMPANY,007,Aransas,,27.93335,-97.15665,,,oil,plugged,plug,,,,,,7519,0,RRC well layers + Statewide API data,0
+TX,42-007-30799,BISHOP #1,BISHOP,1,WAGNER AND BROWN,007,Aransas,WILDCAT,27.9495,-97.13324,,,unknown,plugged,plug,,,,,1992-05,10500,0,RRC well layers + Statewide API data,0
+TX,42-007-30800,,,,,007,Aransas,,28.06002,-97.23316,,,unknown,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30801,STATE TRACT 279 #3,STATE TRACT 279,3,NORTH CENTRAL OIL CORP.,007,Aransas,"CONN BROWN HARBOR (FRIO ""C"")",27.90669,-97.13664,,,unknown,plugged,plug,,,,1992-04,2017-12,9180,0,RRC well layers + Statewide API data,0
+TX,42-007-30802,STATE TRACT 12 #2,STATE TRACT 12,2,"TR OFFSHORE, LLC",007,Aransas,MESQUITE BAY (FRIO E),28.16577,-96.85671,28.16841,-96.86418,oil_gas,active,well,,,,1996-07,,10090,1,RRC well layers + Statewide API data,0
+TX,42-007-30803,STATE TRACT 20 #2,STATE TRACT 20,2,MITCHELL ENERGY CORP.,007,Aransas,MESQUITE BAY (FRIO G-1),28.16587,-96.85671,28.1712,-96.85082,unknown,plugged,plug,,,,,1993-04,10460,1,RRC well layers + Statewide API data,0
+TX,42-007-30804,CITY OF ARANSAS PASS #1SD,CITY OF ARANSAS PASS,1SD,TEMA OIL AND GAS COMPANY,007,Aransas,"CONN BROWN HARBOR (FRIO ""D"")",27.90705,-97.13767,,,unknown,plugged,plug,,,,1994-01,2018-01,3706,0,RRC well layers + Statewide API data,0
+TX,42-007-30805,PORTERFIELD EST. #1,PORTERFIELD EST.,1,"BAXTER, MURPHY H.",007,Aransas,,27.97149,-97.13384,,,gas,plugged,plug,,,,,,11450,0,RRC well layers + Statewide API data,0
+TX,42-007-30806,STATE TRACT 9 #1,STATE TRACT 9,1,"TR OFFSHORE, LLC",007,Aransas,MESQUITE BAY (FRIO G-1),28.16612,-96.85721,28.16471,-96.87307,gas,active,well,,,,1993-10,,11880,1,RRC well layers + Statewide API data,0
+TX,42-007-30807,ST. TRACT 13 #3,ST. TRACT 13,3,MITCHELL ENERGY CORP.,007,Aransas,WILDCAT,28.16588,-96.85706,28.15984,-96.85439,unknown,plugged,plug,,,,,1993-09,10024,1,RRC well layers + Statewide API data,0
+TX,42-007-30808,ST. CHARLES RANCH #78,ST. CHARLES RANCH,78,CONOCO INC.,007,Aransas,WILDCAT,28.22353,-96.89363,,,unknown,plugged,plug,,,,,2001-07,8140,0,RRC well layers + Statewide API data,0
+TX,42-007-30809,ST. CHARLES RANCH #76,ST. CHARLES RANCH,76,CONOCOPHILLIPS COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., UPPER)",28.27171,-96.90082,28.27688,-96.90795,gas,plugged,plug,,,,1997-06,2004-09,9317,1,RRC well layers + Statewide API data,0
+TX,42-007-30810,"TATTON, V. H. #21","TATTON, V. H.",21,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.19183,-96.98097,,,oil_gas,active,well,,,,2006-07,,10926,0,RRC well layers + Statewide API data,0
+TX,42-007-30811,"STATE TRACT 278 ""B"" #2","STATE TRACT 278 ""B""",2,TEMA OIL AND GAS COMPANY,007,Aransas,"STEDMAN ISLAND, N. (7300)",27.91071,-97.13122,,,unknown,plugged,plug,,,,2004-06,2005-02,9995,0,RRC well layers + Statewide API data,0
+TX,42-007-30812,CONN BROWN-STATE B - G SAND UNIT #2781A,CONN BROWN-STATE B - G SAND UNIT,2781A,TEMA OIL AND GAS COMPANY,007,Aransas,"STEDMAN ISLAND, N(7600)",27.91067,-97.13123,,,unknown,plugged,plug,,,,2005-08,2017-01,9795,0,RRC well layers + Statewide API data,0
+TX,42-007-30813,STATE TRACT 279 #4,STATE TRACT 279,4,TEMA OIL AND GAS COMPANY,007,Aransas,"CONN BROWN HARBOR (FRIO ""D"")",27.91075,-97.13121,,,unknown,plugged,plug,,,,1995-04,2010-07,8951,0,RRC well layers + Statewide API data,0
+TX,42-007-30814,"TATTON, V.H. #22 F","TATTON, V.H.",22 F,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.19172,-96.97633,,,oil,active,well,,,,2006-07,,12673,0,RRC well layers + Statewide API data,0
+TX,42-007-30815,NINE MILE PT. FLD. CONSL. UNIT #17,NINE MILE PT. FLD. CONSL. UNIT,17,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.03419,-97.01906,,,gas,active,well,,,,2010-10,,11980,0,RRC well layers + Statewide API data,0
+TX,42-007-30816,STATE TRACT 277 #A 1,STATE TRACT 277,A 1,NORTH CENTRAL OIL CORP.,007,Aransas,,27.91052,-97.13119,,,unknown,active,well,,,,,,10580,0,RRC well layers + Statewide API data,0
+TX,42-007-30817,HEIST OIL UNIT #4,HEIST OIL UNIT,4,"OMEGA ENERGY, LLC",007,Aransas,"ARANSAS PASS, EAST (E-1-2, S.)",27.96693,-97.09958,,,oil,plugged,plug,,,,1995-01,2018-04,8230,0,RRC well layers + Statewide API data,0
+TX,42-007-30818,"MCCAMPBELL, W.G. #5","MCCAMPBELL, W.G.",5,"OWL CREEK PRODUCTION CO., INC.",007,Aransas,WILDCAT,27.95341,-97.16736,,,unknown,plugged,plug,,,,1995-01,2001-11,12500,0,RRC well layers + Statewide API data,0
+TX,42-007-30819,NINE MILE PT. FLD. CONSL UNIT #18,NINE MILE PT. FLD. CONSL UNIT,18,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.03651,-97.01894,28.03238,-97.01417,gas,active,well,,,,,,12085,1,RRC well layers + Statewide API data,0
+TX,42-007-30820,ST. CHARLES CO. #79,ST. CHARLES CO.,79,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., UPPER)",28.27971,-96.91168,28.27834,-96.91004,gas,active,well,,,,2016-09,,11127,1,RRC well layers + Statewide API data,0
+TX,42-007-30821,ST CHARLES #80,ST CHARLES,80,CONOCO INC.,007,Aransas,WILDCAT,28.29112,-96.86182,28.29511,-96.8614,unknown,plugged,plug,,,,,2001-08,14300,1,RRC well layers + Statewide API data,0
+TX,42-007-30822,NINE MILE PT.FLD.CONSL. UNIT #20,NINE MILE PT.FLD.CONSL. UNIT,20,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.02551,-97.01051,,,gas,active,well,,,,,,11507,0,RRC well layers + Statewide API data,0
+TX,42-007-30823,OCKER TRUST #1,OCKER TRUST,1,"DIASU OIL & GAS CO., INC.",007,Aransas,,28.2947,-96.89142,,,gas,plugged,plug,,,,,,8317,0,RRC well layers + Statewide API data,0
+TX,42-007-30824,SPENCER-KENT-CRANE #4A,SPENCER-KENT-CRANE,4A,"WALLIS ENERGY, INC.",007,Aransas,FULTON BEACH (C-1-2-3 SAND),28.09965,-97.04,28.09994,-97.03816,unknown,dry,plug,,,,2009-02,,7816,1,RRC well layers + Statewide API data,0
+TX,42-007-30825,STATE TRACT 13 #4,STATE TRACT 13,4,"TR OFFSHORE, LLC",007,Aransas,MESQUITE BAY (FRIO MF-1),28.15933,-96.85665,,,gas,active,well,,,,1996-10,,11181,0,RRC well layers + Statewide API data,0
+TX,42-007-30826,ARANSAS COUNTY AIRPORT #1,ARANSAS COUNTY AIRPORT,1,"WINN EXPLORATION CO., INC.",007,Aransas,"FULTON BEACH, NE. (FRIO D-1)",28.08255,-97.04861,,,oil_gas,plugged,plug,,,,1997-04,1998-09,10740,0,RRC well layers + Statewide API data,0
+TX,42-007-30827,"ROUQUETTE, ZEPH #1","ROUQUETTE, ZEPH",1,"EXCALIBUR E & P, LLC",007,Aransas,,28.03867,-97.10285,,,gas,plugged,plug,,,,,,10800,0,RRC well layers + Statewide API data,0
+TX,42-007-30828,"ACA ""A"" #1","ACA ""A""",1,"WINN EXPLORATION CO., INC.",007,Aransas,"FULTON BEACH, WEST (K-5)",28.0917,-97.04316,28.08746,-97.03998,gas,plugged,plug,,,,1997-04,1998-09,11437,1,RRC well layers + Statewide API data,0
+TX,42-007-30829,LEDBETTER #1,LEDBETTER,1,RICHMAN PETROLEUM CORP.,007,Aransas,WILDCAT,27.98148,-97.09089,,,unknown,plugged,plug,,,,,1998-08,8904,0,RRC well layers + Statewide API data,0
+TX,42-007-30830,ST. CHARLES RANCH CO. #82,ST. CHARLES RANCH CO.,82,CONOCO INC.,007,Aransas,,28.28935,-96.83555,28.28751,-96.8386,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30831,ST. CHARLES RANCH CO. #83,ST. CHARLES RANCH CO.,83,CONOCO INC.,007,Aransas,WILDCAT,28.20921,-96.89577,28.21224,-96.88661,unknown,plugged,plug,,,,1997-09,2001-07,12120,1,RRC well layers + Statewide API data,0
+TX,42-007-30832,SKC #3,SKC,3,SANCHEZ-O'BRIEN OIL & GAS CORP.,007,Aransas,,28.10254,-97.03253,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30833,FULTON BEACH #6,FULTON BEACH,6,"WESTERN GULF OIL & GAS, LLC",007,Aransas,FULTON BEACH (B-2),28.09956,-97.03447,,,oil_gas,plugged,plug,,,,1998-04,2014-10,8985,0,RRC well layers + Statewide API data,0
+TX,42-007-30834,FULTON BEACH #4,FULTON BEACH,4,"WALLIS ENERGY, INC.",007,Aransas,,28.10574,-97.04205,,,unknown,dry,plug,,,,,,5508,0,RRC well layers + Statewide API data,0
+TX,42-007-30836,FULTON BEACH #5,FULTON BEACH,5,"WINN EXPLORATION CO., INC.",007,Aransas,,28.10682,-97.02696,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30837,HOUSTON ENDOWMENT #1,HOUSTON ENDOWMENT,1,"ESENJAY EXPLORATION, INC",007,Aransas,WILDCAT,28.03072,-97.18084,,,unknown,plugged,plug,,,,1997-12,2001-05,10085,0,RRC well layers + Statewide API data,0
+TX,42-007-30838,HOUSTON ENDOWMENT #2,HOUSTON ENDOWMENT,2,ESENJAY PETROLEUM CORP.,007,Aransas,,28.04728,-97.17935,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30839,"BAILEY, TRAVIS #4","BAILEY, TRAVIS",4,POGO PRODUCING COMPANY LLC,007,Aransas,"ROCKPORT, WEST (-M-, LOWER)",28.04766,-97.09729,,,gas,plugged,plug,,,,2000-04,2009-12,10195,0,RRC well layers + Statewide API data,0
+TX,42-007-30840,HOUSTON ENDOWNMENT #3,HOUSTON ENDOWNMENT,3,"ESENJAY EXPLORATION, INC",007,Aransas,WILDCAT,28.02971,-97.17625,,,unknown,plugged,plug,,,,1998-07,2001-05,10700,0,RRC well layers + Statewide API data,0
+TX,42-007-30841,ST. CHARLES RANCH COMPANY #85,ST. CHARLES RANCH COMPANY,85,CONOCO INC.,007,Aransas,"ST. CHARLES (FRIO CONS., UPPER)",28.28958,-96.83579,28.29682,-96.83767,gas,plugged,plug,,,,1998-11,2000-10,11561,1,RRC well layers + Statewide API data,0
+TX,42-007-30842,ST. CHARLES RANCH CO. #84,ST. CHARLES RANCH CO.,84,CONOCO INC.,007,Aransas,WILDCAT,28.20508,-96.91656,28.19999,-96.91807,unknown,plugged,plug,,,,1999-08,2000-07,12341,1,RRC well layers + Statewide API data,0
+TX,42-007-30843,COPANO BAY #1WD,COPANO BAY,1WD,"LAMAR OIL & GAS, INC.",007,Aransas,COPANO BAY,28.06399,-97.19646,,,injection,active,swd,,,,2016-12,,2015,0,RRC well layers + Statewide API data,0
+TX,42-007-30844,GIBSON/SIEN UNIT #1,GIBSON/SIEN UNIT,1,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.97427,-97.15072,,,gas,active,well,,,,1999-12,,11600,0,RRC well layers + Statewide API data,0
+TX,42-007-30845,STATE TRACT 157 #1,STATE TRACT 157,1,"LAMAR OIL & GAS, INC.",007,Aransas,,28.0465,-96.96641,,,gas,plugged,plug,,,,,,13000,0,RRC well layers + Statewide API data,0
+TX,42-007-30846,GIBSON/SIEN #2A,GIBSON/SIEN,2A,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.96957,-97.16024,27.96798,-97.15787,gas,active,well,,,,2000-06,,11962,1,RRC well layers + Statewide API data,0
+TX,42-007-30847,GRANT #1,GRANT,1,"WINN EXPLORATION CO., INC.",007,Aransas,"MCCAMPBELL (FRIO P, LOWER)",27.98345,-97.12681,27.98401,-97.12663,gas,plugged,plug,,,,2000-09,2002-02,12495,1,RRC well layers + Statewide API data,0
+TX,42-007-30848,"GRANT ""A"" #1","GRANT ""A""",1,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.98197,-97.13497,27.97455,-97.13536,gas,active,well,,,,2007-04,,13733,1,RRC well layers + Statewide API data,0
+TX,42-007-30849,GRANT #2B,GRANT,2B,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.98173,-97.14256,27.9773,-97.14145,gas,active,well,,,,2019-10,,12785,1,RRC well layers + Statewide API data,0
+TX,42-007-30850,STATE TRACT 228 #1,STATE TRACT 228,1,CABOT OIL & GAS CORPORATION,007,Aransas,WILDCAT,27.95285,-97.04291,27.95167,-97.04659,unknown,plugged,plug,,,,2002-08,2018-02,9286,1,RRC well layers + Statewide API data,0
+TX,42-007-30851,DAVIS #1,DAVIS,1,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.97267,-97.13796,27.97159,-97.13594,gas,active,well,,,,2002-04,,11490,1,RRC well layers + Statewide API data,0
+TX,42-007-30852,"GRANT ""C"" #3","GRANT ""C""",3,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.97818,-97.1346,27.97835,-97.13505,gas,active,well,,,,2008-09,,9980,1,RRC well layers + Statewide API data,0
+TX,42-007-30853,"GRANT ""B"" #13","GRANT ""B""",13,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.97661,-97.14185,27.97419,-97.13915,gas,active,well,,,,2007-02,,11976,1,RRC well layers + Statewide API data,0
+TX,42-007-30854,STATE TRACT 163 #1,STATE TRACT 163,1,WALTER OIL & GAS CORPORATION,007,Aransas,WILDCAT,28.02002,-96.98744,,,unknown,plugged,plug,,,,,2003-06,8776,0,RRC well layers + Statewide API data,0
+TX,42-007-30855,STATE TRACT 138 #1,STATE TRACT 138,1,UNITED OIL & MINERALS L. P.,007,Aransas,,28.04963,-96.95793,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30856,"GRANT ""A"" #4","GRANT ""A""",4,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.98469,-97.13166,27.97735,-97.13074,gas,active,well,,,,2006-01,,12623,1,RRC well layers + Statewide API data,0
+TX,42-007-30857,"GRANT ""A"" #5","GRANT ""A""",5,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.98475,-97.13166,27.98319,-97.13013,gas,active,well,,,,2002-05,,11482,1,RRC well layers + Statewide API data,0
+TX,42-007-30858,"GIBSON-SIEN UNIT ""B"" #3","GIBSON-SIEN UNIT ""B""",3,WALTER OIL & GAS CORPORATION,007,Aransas,WILDCAT,27.97561,-97.15827,,,unknown,plugged,plug,,,,,2002-08,12180,0,RRC well layers + Statewide API data,0
+TX,42-007-30859,"GRANT ""D"" #6ST","GRANT ""D""",6ST,WALTER OIL & GAS CORPORATION,007,Aransas,WILDCAT,27.98331,-97.12604,27.97934,-97.12214,unknown,plugged,plug,,,,,2002-08,11277,1,RRC well layers + Statewide API data,0
+TX,42-007-30860,"GIBSON-SIEN ""C"" #4","GIBSON-SIEN ""C""",4,"TEXRON OPERATING, LLC",007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.97004,-97.15922,27.96584,-97.15386,oil_gas,active,well,,,,2015-08,,11766,1,RRC well layers + Statewide API data,0
+TX,42-007-30861,BURKE #1,BURKE,1,CABOT OIL & GAS CORPORATION,007,Aransas,WILDCAT,28.05195,-97.1077,28.04436,-97.1051,unknown,plugged,plug,,,,,2004-04,12615,1,RRC well layers + Statewide API data,0
+TX,42-007-30862,CONN BROWN-STATE B - G SAND UNIT #2821,CONN BROWN-STATE B - G SAND UNIT,2821,TEMA OIL AND GAS COMPANY,007,Aransas,"CONN BROWN HARBOR (FRIO ""D"")",27.90978,-97.13079,,,unknown,plugged,plug,,,,2010-05,2018-01,13618,0,RRC well layers + Statewide API data,0
+TX,42-007-30863,STATE TRACT 281 #1,STATE TRACT 281,1,CABOT OIL & GAS CORPORATION,007,Aransas,,27.91008,-97.13101,,,unknown,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30864,STATE TRACT 18 #1,STATE TRACT 18,1,"APEX OIL & GAS, INC.",007,Aransas,WILDCAT,28.1547,-97.06342,,,unknown,plugged,plug,,,,,2005-06,8924,0,RRC well layers + Statewide API data,0
+TX,42-007-30865,ROCKPORT #1,ROCKPORT,1,"KEBO OIL & GAS, INC.",007,Aransas,"ROCKPORT, WEST (-H-, UPPER)",28.07078,-97.06794,,,gas,plugged,plug,,,,2005-01,2006-12,9000,0,RRC well layers + Statewide API data,0
+TX,42-007-30866,ROARK #1,ROARK,1,CABOT OIL & GAS CORPORATION,007,Aransas,,27.94929,-97.12737,,,oil,plugged,plug,,,,,,8519,0,RRC well layers + Statewide API data,0
+TX,42-007-30867,ROCKPORT #2,ROCKPORT,2,"KEBO OIL & GAS, INC.",007,Aransas,WILDCAT,28.07011,-97.06805,28.07138,-97.06953,unknown,plugged,plug,,,,,2006-12,9050,1,RRC well layers + Statewide API data,0
+TX,42-007-30868,"GRANT ""A"" #7","GRANT ""A""",7,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.97808,-97.13442,27.97521,-97.1333,gas,active,well,,,,2018-09,,10907,1,RRC well layers + Statewide API data,0
+TX,42-007-30869,"GRANT ""A"" #10","GRANT ""A""",10,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.98313,-97.13475,27.97814,-97.13342,gas,active,well,,,,2006-04,,11100,1,RRC well layers + Statewide API data,0
+TX,42-007-30870,"GRANT ""A"" #9","GRANT ""A""",9,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.9832,-97.13496,27.98396,-97.1306,gas,active,well,,,,2006-09,,11189,1,RRC well layers + Statewide API data,0
+TX,42-007-30871,DAVIS GAS UNIT #2,DAVIS GAS UNIT,2,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.96871,-97.13454,27.96818,-97.13669,gas,active,well,,,,2008-02,,11990,1,RRC well layers + Statewide API data,0
+TX,42-007-30872,CAVASSO CREEK -A- #1,CAVASSO CREEK -A-,1,"T-C OIL COMPANY, LLC",007,Aransas,"CAVASSO CREEK (7600, UP.)",28.26833,-97.0143,,,oil_gas,plugged,plug,,,,2013-05,2014-03,8800,0,RRC well layers + Statewide API data,0
+TX,42-007-30873,CAVASSO CREEK -B- #1,CAVASSO CREEK -B-,1,T - C OIL COMPANY,007,Aransas,WILDCAT,28.27459,-97.02101,,,unknown,plugged,plug,,,,,2007-01,8806,0,RRC well layers + Statewide API data,0
+TX,42-007-30874,NINE MILE POINT FIELD CONS. #21,NINE MILE POINT FIELD CONS.,21,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.02859,-97.01815,,,gas,active,well,,,,2006-12,,12500,0,RRC well layers + Statewide API data,0
+TX,42-007-30875,"GRANT ""A"" #12","GRANT ""A""",12,CABOT OIL & GAS CORPORATION,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.9771,-97.13096,27.97383,-97.12968,unknown,plugged,plug,,,,2006-10,2013-02,11159,1,RRC well layers + Statewide API data,0
+TX,42-007-30876,W. K. MORGAN ET AL OIL UNIT #1,W. K. MORGAN ET AL OIL UNIT,1,CABOT OIL & GAS CORPORATION,007,Aransas,,27.96872,-97.1345,,,unknown,dry,plug,,,,,,5300,0,RRC well layers + Statewide API data,0
+TX,42-007-30877,DAVIS GAS UNIT #5,DAVIS GAS UNIT,5,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.9731,-97.13839,27.96944,-97.13777,gas,active,well,,,,2008-10,,12000,1,RRC well layers + Statewide API data,0
+TX,42-007-30878,DAVIS GAS UNIT #3,DAVIS GAS UNIT,3,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.97287,-97.13841,27.96957,-97.13411,gas,active,well,,,,2008-10,,11860,1,RRC well layers + Statewide API data,0
+TX,42-007-30880,STATE TRACT 142-154 #1,STATE TRACT 142-154,1,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (I-7),28.04938,-96.9874,28.04801,-96.986,gas,active,well,,,,2019-08,,11909,1,RRC well layers + Statewide API data,0
+TX,42-007-30881,NINE MILE POINT FIELD CONS. #22,NINE MILE POINT FIELD CONS.,22,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.02763,-97.01231,28.02543,-97.00412,gas,active,well,,,,2007-05,,13000,1,RRC well layers + Statewide API data,0
+TX,42-007-30882,"GRANT ""D"" #8","GRANT ""D""",8,CABOT OIL & GAS CORPORATION,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.98028,-97.12934,27.97812,-97.12213,unknown,plugged,plug,,,,2007-03,2013-02,11345,1,RRC well layers + Statewide API data,0
+TX,42-007-30883,CAVASSO CREEK -D- #1,CAVASSO CREEK -D-,1,T - C OIL COMPANY,007,Aransas,WILDCAT,28.24753,-96.97862,,,unknown,plugged,plug,,,,,2007-04,9134,0,RRC well layers + Statewide API data,0
+TX,42-007-30884,CAVASSO CREEK -C- #1,CAVASSO CREEK -C-,1,T-C OIL COMPANY,007,Aransas,WILDCAT,28.21371,-96.98992,,,unknown,plugged,plug,,,,,2007-03,9050,0,RRC well layers + Statewide API data,0
+TX,42-007-30885,"MCCAMPBELL TRUST, ET AL, ""A"" #1","MCCAMPBELL TRUST, ET AL, ""A""",1,CABOT OIL & GAS CORPORATION,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.97437,-97.1266,27.97404,-97.12679,oil,plugged,plug,,,,2007-04,2013-02,11225,1,RRC well layers + Statewide API data,0
+TX,42-007-30886,"FLINN, ET AL UNIT #1","FLINN, ET AL UNIT",1,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.96532,-97.14544,27.96473,-97.14451,oil_gas,active,well,,,,2012-02,,11329,1,RRC well layers + Statewide API data,0
+TX,42-007-30887,"GRANT ""A"" #14","GRANT ""A""",14,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.9832,-97.13473,27.97502,-97.13696,gas,active,well,,,,2007-07,,13214,1,RRC well layers + Statewide API data,0
+TX,42-007-30888,STATE TRACT 116 #1ST,STATE TRACT 116,1ST,"CARRIZO OIL & GAS, INC.",007,Aransas,WILDCAT,28.06176,-97.18793,28.06431,-97.18643,unknown,plugged,plug,,,,2007-06,2015-07,9778,1,RRC well layers + Statewide API data,0
+TX,42-007-30889,OCKER #1,OCKER,1,T - C OIL COMPANY,007,Aransas,WILDCAT,28.2904,-96.90854,,,unknown,plugged,plug,,,,,2007-07,7830,0,RRC well layers + Statewide API data,0
+TX,42-007-30890,HOUSTON ENDOWMENT INC. #1,HOUSTON ENDOWMENT INC.,1,WHITE OAK OPERATING COMPANY LLC,007,Aransas,"COPANO BAY, S. (FB-A CONS. G-L)",28.04824,-97.19406,,,oil_gas,plugged,plug,,,,2014-06,2015-02,9800,0,RRC well layers + Statewide API data,0
+TX,42-007-30891,"GIBSON & SIEN ""D"" UNIT #6","GIBSON & SIEN ""D"" UNIT",6,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.96408,-97.15531,27.95917,-97.15083,gas,active,well,,,,2008-06,,13611,1,RRC well layers + Statewide API data,0
+TX,42-007-30892,HOUSTON ENDOWMENT #1ST,HOUSTON ENDOWMENT,1ST,"HUGHES, DAN A. COMPANY, L.P.",007,Aransas,WILDCAT,28.02233,-97.19628,28.01993,-97.18828,unknown,plugged,plug,,,,,2007-10,15444,1,RRC well layers + Statewide API data,0
+TX,42-007-30893,GIBSON & SIEN #5,GIBSON & SIEN,5,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.97655,-97.14186,27.97008,-97.14437,gas,active,well,,,,2007-10,,11894,1,RRC well layers + Statewide API data,0
+TX,42-007-30894,GIBSON & SIEN #7,GIBSON & SIEN,7,MILLENNIUM EXPLORATION CO. LLC,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.97425,-97.15077,27.96874,-97.15192,gas,active,well,,,,2008-01,,12590,1,RRC well layers + Statewide API data,0
+TX,42-007-30895,WMCCAMPBELL W.G.HEIRS #1,WMCCAMPBELL W.G.HEIRS,1,CABOT OIL & GAS CORPORATION,007,Aransas,WILDCAT,27.95567,-97.15798,,,unknown,plugged,plug,,,,2008-01,2008-05,11640,0,RRC well layers + Statewide API data,0
+TX,42-007-30896,STATE TRACT 80 #1,STATE TRACT 80,1,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FB-G, 07)",28.10352,-97.12908,28.10175,-97.12968,gas,active,well,,,,2018-12,,10027,1,RRC well layers + Statewide API data,0
+TX,42-007-30897,STATE TRACT 64 #1,STATE TRACT 64,1,"LAMAR OIL & GAS, INC.",007,Aransas,WILDCAT,28.11653,-97.10384,,,unknown,plugged,plug,,,,,2008-03,11000,0,RRC well layers + Statewide API data,0
+TX,42-007-30898,STATE TRACT 62 #1,STATE TRACT 62,1,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FB-G, 03)",28.11224,-97.1168,,,gas,active,well,,,,2017-07,,10050,0,RRC well layers + Statewide API data,0
+TX,42-007-30899,COPANO BAY STATE #81,COPANO BAY STATE,81,"TRYALL, INC",007,Aransas,"FULTON BEACH, WEST (LWR G)",28.12396,-97.08069,28.12395,-97.08076,oil,active,well,,,,2008-09,,8261,1,RRC well layers + Statewide API data,0
+TX,42-007-30900,STATE TRACT 142 GU #2,STATE TRACT 142 GU,2,"EOG RESOURCES, INC.",007,Aransas,,28.051,-96.98912,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-30901,NINE MILE POINT FIELD CONS. #24,NINE MILE POINT FIELD CONS.,24,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),28.02632,-97.01623,28.02636,-97.01586,gas,active,well,,,,,,11990,1,RRC well layers + Statewide API data,0
+TX,42-007-30903,TALLEY ISLAND #1,TALLEY ISLAND,1,"LAMAR OIL & GAS, INC.",007,Aransas,NINE MILE POINT (CONSOL. FLD.),27.99174,-97.02532,,,gas,active,well,,,,2011-08,,13000,0,RRC well layers + Statewide API data,0
+TX,42-007-30904,SEIN #1,SEIN,1,RINCON PETROLEUM CORPORATION,007,Aransas,MCCAMPBELL (DEEP FRIO CONS.),27.9751,-97.17177,27.97928,-97.17217,gas,plugged,plug,,,,2011-06,2014-01,10149,1,RRC well layers + Statewide API data,0
+TX,42-007-30905,STATE TRACT 94 #3,STATE TRACT 94,3,"LAMAR OIL & GAS, INC.",007,Aransas,"COPANO BAY, S. (FB-B-FRIO CONS.)",28.07908,-97.17528,28.07882,-97.17424,gas,active,well,,,,2008-12,,9581,1,RRC well layers + Statewide API data,0
+TX,42-007-30906,SPENCER KENT CRANE #1A,SPENCER KENT CRANE,1A,"WALLIS ENERGY, INC.",007,Aransas,FULTON BEACH (B-3-8),28.11175,-97.03349,,,gas,active,well,,,,2008-11,,8008,0,RRC well layers + Statewide API data,0
+TX,42-007-30907,"KINDER, ET AL #1","KINDER, ET AL",1,"SUEMAUR EXPL. & PROD., LLC",007,Aransas,WILDCAT,27.94008,-97.14744,,,unknown,plugged,plug,,,,,2009-06,16500,0,RRC well layers + Statewide API data,0
+TX,42-007-30908,STATE TRACT 44 UNIT #1,STATE TRACT 44 UNIT,1,MUSTANG E&P LLC,007,Aransas,"ZOLLER (10,000)",28.31625,-96.79489,28.31171,-96.79249,oil_gas,active,well,,,,2012-04,,11772,1,RRC well layers + Statewide API data,0
+TX,42-007-30909,LONE WOLF UNIT #1,LONE WOLF UNIT,1,RINCON PETROLEUM CORPORATION,007,Aransas,"COPANO BAY, S. (FB-B, L-2)",28.04316,-97.18971,28.04117,-97.1824,oil_gas,plugged,plug,,,,2013-08,2015-08,10407,1,RRC well layers + Statewide API data,0
+TX,42-007-30910,KICKING BIRD UNIT #1,KICKING BIRD UNIT,1,"ESENJAY OPERATING, INC.",007,Aransas,WILDCAT,28.0472,-97.17961,,,unknown,plugged,plug,,,,,2009-11,9500,0,RRC well layers + Statewide API data,0
+TX,42-007-30911,STATE TRACT 19 #1,STATE TRACT 19,1,"TR OFFSHORE, LLC",007,Aransas,MESQUITE BAY (FRIO E),28.15569,-96.83364,28.15502,-96.83453,oil,active,well,,,,2010-11,,11583,1,RRC well layers + Statewide API data,0
+TX,42-007-30912,ENCINOS #1,ENCINOS,1,"T-C OIL COMPANY, LLC",007,Aransas,CAVASSO CREEK (8000),28.27981,-97.06495,,,oil_gas,plugged,plug,,,,2012-01,2013-07,8746,0,RRC well layers + Statewide API data,0
+TX,42-007-30913,WERLAND HEIRS #1,WERLAND HEIRS,1,"MOGUL ENERGY INTERNATIONAL, INC.",007,Aransas,MUD FLATS,28.03725,-97.22998,,,unknown,plugged,plug,,,,,2012-01,9574,0,RRC well layers + Statewide API data,0
+TX,42-007-30915,ST. CHARLES CO. #87,ST. CHARLES CO.,87,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.2372,-96.86628,,,gas,active,well,,,,2021-01,,11800,0,RRC well layers + Statewide API data,0
+TX,42-007-30916,ST. CHARLES CO. #90,ST. CHARLES CO.,90,HILCORP ENERGY COMPANY,007,Aransas,ST. CHARLES (B-1),28.24447,-96.84765,28.24368,-96.84856,oil,active,well,,,,2017-06,,9262,1,RRC well layers + Statewide API data,0
+TX,42-007-30917,ST. CHARLES CO. #86,ST. CHARLES CO.,86,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., UPPER)",28.28075,-96.9112,28.27763,-96.90514,gas,active,well,,,,2014-05,,10270,1,RRC well layers + Statewide API data,0
+TX,42-007-30918,STATE TRACT 44 UNIT #2,STATE TRACT 44 UNIT,2,MUSTANG E&P LLC,007,Aransas,"ZOLLER (10,000)",28.31624,-96.79497,28.31358,-96.79187,oil,active,well,,,,2017-03,,11814,1,RRC well layers + Statewide API data,0
+TX,42-007-30919,ST. CHARLES CO. #92,ST. CHARLES CO.,92,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.24515,-96.86666,,,gas,active,well,,,,2018-03,,11625,0,RRC well layers + Statewide API data,0
+TX,42-007-30920,ST. CHARLES CO. #94,ST. CHARLES CO.,94,HILCORP ENERGY COMPANY,007,Aransas,ST. CHARLES (B-1),28.28843,-96.83116,28.2832,-96.82969,gas,active,well,,,,2016-10,,13878,1,RRC well layers + Statewide API data,0
+TX,42-007-30921,ST. CHARLES CO. #99,ST. CHARLES CO.,99,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.27199,-96.89042,28.27222,-96.8887,gas,active,well,,,,2018-10,,10565,1,RRC well layers + Statewide API data,0
+TX,42-007-30922,ST. CHARLES CO. #104,ST. CHARLES CO.,104,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.28351,-96.83587,28.28195,-96.83533,gas,active,well,,,,2021-08,,12579,1,RRC well layers + Statewide API data,0
+TX,42-007-30923,ACA #1,ACA,1,"HURD ENTERPRISES, LTD.",007,Aransas,FULTON BEACH (A-4-6),28.08672,-97.04972,28.08847,-97.05011,unknown,plugged,plug,,,,2015-11,2016-01,8596,1,RRC well layers + Statewide API data,0
+TX,42-007-30924,ST. CHARLES CO. #107,ST. CHARLES CO.,107,HILCORP ENERGY COMPANY,007,Aransas,BURGENTINE LAKE (A),28.27222,-96.8906,28.27034,-96.89352,oil,shut_in,well,,,,2015-10,,7800,1,RRC well layers + Statewide API data,0
+TX,42-007-30925,ST. CHARLES CO. #109,ST. CHARLES CO.,109,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.27703,-96.89081,28.27551,-96.8902,gas,active,well,,,,2020-07,,11066,1,RRC well layers + Statewide API data,0
+TX,42-007-30926,ST. CHARLES CO. #101,ST. CHARLES CO.,101,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., UPPER)",28.20521,-96.86399,28.20237,-96.8669,gas,active,well,,,,2023-07,,9247,1,RRC well layers + Statewide API data,0
+TX,42-007-30927,ST. CHARLES CO. #103,ST. CHARLES CO.,103,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.28345,-96.83143,28.28682,-96.83205,gas,active,well,,,,2018-06,,12975,1,RRC well layers + Statewide API data,0
+TX,42-007-30928,ST. CHARLES CO. #102,ST. CHARLES CO.,102,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., UPPER)",28.25256,-96.86084,28.24532,-96.85704,gas,active,well,,,,2021-01,,9157,1,RRC well layers + Statewide API data,0
+TX,42-007-30929,STATE TRACT 1 #88,STATE TRACT 1,88,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.14647,-96.92777,28.13429,-96.92331,gas,active,well,,,,2017-08,,12669,1,RRC well layers + Statewide API data,0
+TX,42-007-30930,"TATTON, V. H. #23","TATTON, V. H.",23,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.20051,-96.9839,28.19913,-96.98439,gas,active,well,,,,2019-08,,9982,1,RRC well layers + Statewide API data,0
+TX,42-007-30931,"TATTON, V.H. #24","TATTON, V.H.",24,WAGNER OIL COMPANY,007,Aransas,VIRGINIA (FRIO CONS.),28.20009,-96.98086,28.19836,-96.98015,oil,active,well,,,,2023-10,,10771,1,RRC well layers + Statewide API data,0
+TX,42-007-30932,ST. CHARLES CO #117,ST. CHARLES CO,117,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., UPPER)",28.21711,-96.90289,28.20766,-96.90153,gas,active,well,,,,2024-10,,11151,1,RRC well layers + Statewide API data,1
+TX,42-007-30933,T. CHARLES CO. #116,T. CHARLES CO.,116,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS, UPPER)",28.16748,-96.93728,28.16602,-96.92687,unknown,plugged,plug,,,,,2022-09,11490,1,RRC well layers + Statewide API data,0
+TX,42-007-30934,ST. CHARLES CO. #119,ST. CHARLES CO.,119,HILCORP ENERGY COMPANY,007,Aransas,,28.24128,-96.84653,28.23795,-96.85566,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30935,ST. CHARLES CO. #120,ST. CHARLES CO.,120,HILCORP ENERGY COMPANY,007,Aransas,"ST. CHARLES (FRIO CONS., LOWER)",28.2236,-96.8913,28.21171,-96.88445,gas,active,well,,,,2024-07,,8942,1,RRC well layers + Statewide API data,1
+TX,42-007-30937,ST. CHARLES CO. #121,ST. CHARLES CO.,121,HILCORP ENERGY COMPANY,007,Aransas,,28.25251,-96.86067,28.24895,-96.85899,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30938,ST CHARLES CO #122,ST CHARLES CO,122,HILCORP ENERGY COMPANY,007,Aransas,,28.22403,-96.90546,28.2211,-96.90454,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-30939,STATE TRACT 356 #2,STATE TRACT 356,2,HILCORP ENERGY COMPANY,007,Aransas,,28.25162,-96.91107,28.25369,-96.92662,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-007-31253,,,1,,007,Aransas,,27.95924,-97.07316,,,gas,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-31358,,,1,,007,Aransas,,27.9245,-97.0618,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-31687,,,1,,007,Aransas,,27.92722,-97.05455,,,gas,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80035,STATE TRACT 105 #2,STATE TRACT 105,2,PETRO-LEWIS CORPORATION,007,Aransas,"FULTON BEACH, WEST (E-3)",28.08628,-97.09062,28.08681,-97.08489,oil_gas,plugged,plug,,,,1981-06,1983-01,8900,1,RRC well layers + Statewide API data,0
+TX,42-007-80052,,,687 U,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-3),28.11524,-97.07125,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80053,,,689,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-3),28.11343,-97.07352,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80054,,,746,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-3),28.10103,-97.0807,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80055,,,747,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-3),28.09738,-97.08063,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80064,,,688,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-4-6),28.11875,-97.07148,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80066,,,742,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-4-6),28.09695,-97.07627,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80067,,,743,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-4-6),28.10066,-97.07638,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80068,,,744,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,FULTON BEACH (A-4-6),28.10445,-97.0763,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80069,,,684,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-2),28.1075,-97.07024,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80070,,,685,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-2),28.11118,-97.07041,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80071,,,738,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-2),28.10012,-97.07046,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80094,,,681,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-3-8),28.10746,-97.06731,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80096,,,694,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-3-8),28.10728,-97.05933,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80097,,,695,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-3-8),28.11951,-97.06472,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80098,,,696,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-3-8),28.11529,-97.06,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80099,,,698,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-3-8),28.10994,-97.05989,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80100,,,734,SUN EXPLORATION & PRODUCTION CO.,007,Aransas,FULTON BEACH (B-3-8),28.10051,-97.0676,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80118,,,761,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,"FULTON BEACH, WEST (E-1 SAND)",28.09289,-97.0921,,,oil_gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80120,,,1045,SUN EXPL. & PROD. CO.-CORPUS,007,Aransas,"FULTON BEACH, WEST (E-1 SAND)",28.08701,-97.09217,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80139,,,G 10,DUQUESNE NATURAL GAS COMPANY,007,Aransas,SALT LAKE,28.07464,-97.08906,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80154,PORTERFIELD -C- #3,PORTERFIELD -C-,3,"OBERLENDER, H.B.",007,Aransas,ARANSAS PASS (6800),27.94913,-97.14257,,,oil,plugged,plug,,,,,1990-07,6910,0,RRC well layers + Statewide API data,0
+TX,42-007-80165,FULTON BEACH /C SAND/ UNIT #6,FULTON BEACH /C SAND/ UNIT,6,"OMEGA ENERGY, LLC",007,Aransas,FULTON BEACH (C-1-2-3 SAND),28.09778,-97.04836,,,oil_gas,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80178,STATE TRACT 105 #6,STATE TRACT 105,6,INDEPENDENCE DRILLING CORP.,007,Aransas,"FULTON BEACH, W. (E-4 SD. SEG A)",28.08805,-97.08965,,,oil_gas,plugged,plug,,,,,1980-04,9120,0,RRC well layers + Statewide API data,0
+TX,42-007-80181,ST. CHARLES CO. #28,ST. CHARLES CO.,28,CONTINENTAL OIL COMPANY,007,Aransas,HEADQUARTERS (8500),28.27809,-96.84586,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-007-80200,STATE TRACT 105 #5,STATE TRACT 105,5,INDEPENDENCE DRILLING CORP.,007,Aransas,"FULTON BEACH, SW (K-3)",28.09064,-97.08972,,,oil_gas,plugged,plug,,,,,1980-04,9103,0,RRC well layers + Statewide API data,0
+TX,42-007-80207,,,1,FLOURNOY PRODUCTION CO.,007,Aransas,"ROCKPORT, S. (FRIO 8,900)",27.96811,-97.01794,,,oil,plugged,plug,,,,,,10250,0,RRC well layers + Statewide API data,0
+TX,42-007-80215,ST. CHARLES CO. #3,ST. CHARLES CO.,3,HILCORP ENERGY COMPANY,007,Aransas,ST. CHARLES,28.20642,-96.9119,,,gas,active,well,,,,1988-03,,9483,0,RRC well layers + Statewide API data,0
+TX,42-007-80275,"WERLAND, K.E. #1","WERLAND, K.E.",1,"DANSFIELL, W.B.",007,Aransas,MUD FLATS,28.0385,-97.22802,,,oil,plugged,plug,,,,,1988-05,7810,0,RRC well layers + Statewide API data,0
+TX,42-007-80284,,,6,,007,Aransas,,27.93293,-97.15234,,,gas,plugged,plug,,,,,1987-06,7190,0,RRC well layers + Statewide API data,0
+TX,42-007-80285,,,1,,007,Aransas,,27.93649,-97.14911,,,oil,plugged,plug,,,,,1987-07,7141,0,RRC well layers + Statewide API data,0
+TX,42-007-80286,,,1,,007,Aransas,,27.94177,-97.14512,,,oil,plugged,plug,,,,,1987-07,7205,0,RRC well layers + Statewide API data,0
+TX,42-007-80291,STATE TRACT 219 #1,STATE TRACT 219,1,"LAMAR OIL & GAS, INC.",007,Aransas,ESTES COVE (H-2),27.97367,-97.07829,,,gas,active,well,,,,1968-11,,11010,0,RRC well layers + Statewide API data,0
+TX,42-007-80293,,,1,,007,Aransas,,27.94411,-97.15986,,,oil,plugged,plug,,,,,2001-06,7125,0,RRC well layers + Statewide API data,0
+TX,42-007-80294,,,2,,007,Aransas,,27.94261,-97.16099,,,oil,plugged,plug,,,,,2001-07,7125,0,RRC well layers + Statewide API data,0
+TX,42-007-80295,,,2,,007,Aransas,,27.94192,-97.15893,,,oil,plugged,plug,,,,,2001-07,7145,0,RRC well layers + Statewide API data,0
+TX,42-007-80296,,,2,,007,Aransas,,27.93542,-97.15278,,,oil,plugged,plug,,,,,2001-12,7219,0,RRC well layers + Statewide API data,0
+TX,42-007-81578,,,4,,007,Aransas,,28.17352,-97.04358,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0

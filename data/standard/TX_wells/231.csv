@@ -1,0 +1,86 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-231-00148,,,1,,231,Hunt,,33.02231,-96.03995,,,unknown,plugged,plug,,,,,1986-08,2913,0,RRC well layers + Statewide API data,0
+TX,42-231-00154,"MORRISON, W.A. #1","MORRISON, W.A.",1,TALISMAN ENERGY CORP.,231,Hunt,WIELAND,33.01405,-96.0439,,,unknown,plugged,plug,,,,,1987-05,2895,0,RRC well layers + Statewide API data,0
+TX,42-231-00165,,,A 1,,231,Hunt,,33.01788,-96.04736,,,oil,plugged,plug,,,,,1948-10,2800,0,RRC well layers + Statewide API data,0
+TX,42-231-00175,"THOMAS, H.H. #2","THOMAS, H.H.",2,TALISMAN ENERGY CORPORATION,231,Hunt,WIELAND,33.02359,-96.0429,,,unknown,plugged,plug,,,,,1987-05,2876,0,RRC well layers + Statewide API data,0
+TX,42-231-00258,"CHAMBLIS, J. H. #1","CHAMBLIS, J. H.",1,"PETROLEUM SYSTEMS, INC.",231,Hunt,QUINLAN (SMACKOVER),32.9687,-96.09037,,,oil_gas,plugged,plug,,,,1960-08,1991-08,9098,0,RRC well layers + Statewide API data,0
+TX,42-231-00286,"DICKSON, L. S. #1","DICKSON, L. S.",1,"ROWAN, AL",231,Hunt,WILDCAT,33.01804,-96.03983,,,unknown,plugged,plug,,,,,1992-03,1071,0,RRC well layers + Statewide API data,0
+TX,42-231-30024,,,1,,231,Hunt,,33.34992,-95.93853,,,unknown,plugged,plug,,,,,1976-07,8000,0,RRC well layers + Statewide API data,0
+TX,42-231-30192,"BARNETT, W. B. #1A","BARNETT, W. B.",1A,JEFFERSON-WILLIAMS ENERGY CORP.,231,Hunt,,33.17436,-95.95506,,,unknown,plugged,plug,,,,,1977-07,,0,RRC well layers + Statewide API data,0
+TX,42-231-30193,TANKERSLY #1,TANKERSLY,1,TEXAKOMA OIL & GAS,231,Hunt,WILDCAT,32.84384,-96.08626,,,unknown,plugged,plug,,,,,1990-10,,0,RRC well layers + Statewide API data,0
+TX,42-231-30194,"WALLACE, RAFE UNIT #1 #1","WALLACE, RAFE UNIT #1",1,"GEOTEC EXPLORATION, INC.",231,Hunt,,33.07087,-96.00368,,,unknown,plugged,plug,,,,,1979-11,,0,RRC well layers + Statewide API data,0
+TX,42-231-30195,"THOMAS, H. H. #1","THOMAS, H. H.",1,GREENLIGHT ENTERPRISES LLC,231,Hunt,WIELAND,33.02072,-96.04463,,,oil,active,well,,,,1980-05,,2900,0,RRC well layers + Statewide API data,0
+TX,42-231-30196,"CANNON, I. M. UNIT #1","CANNON, I. M. UNIT",1,"CLEMENTS ENERGY, INC.",231,Hunt,,33.19723,-95.94214,,,unknown,plugged,plug,,,,,1980-04,,0,RRC well layers + Statewide API data,0
+TX,42-231-30197,"MITCHELL, MRS. T. #1","MITCHELL, MRS. T.",1,"CLEMENTS ENERGY, INC.",231,Hunt,,33.15891,-95.99061,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
+TX,42-231-30198,"CULLEN, ROY H. #1","CULLEN, ROY H.",1,BASS ENTERPRISES PRODUCTION CO.,231,Hunt,,32.89936,-96.16244,,,unknown,plugged,plug,,,,,1981-08,,0,RRC well layers + Statewide API data,0
+TX,42-231-30199,"REEDY, SARAH ET AL #1","REEDY, SARAH ET AL",1,AMERICAN PETROFINA CO. OF TEX.,231,Hunt,,32.84484,-96.10038,32.85398,-96.09797,unknown,plugged,plug,,,,,1980-11,,1,RRC well layers + Statewide API data,0
+TX,42-231-30200,"MOORE, WILLIAM #1","MOORE, WILLIAM",1,"FOX & HOLLAND, LTD.",231,Hunt,,33.05962,-96.20881,,,unknown,plugged,plug,,,,,1981-01,,0,RRC well layers + Statewide API data,0
+TX,42-231-30201,"DARDEN, ELIZABETH V. #1","DARDEN, ELIZABETH V.",1,"MACHIN, ART & ASSOCIATES, INC.",231,Hunt,CAMPBELL,33.16419,-95.97698,,,oil,plugged,plug,,,,1981-01,1988-04,4490,0,RRC well layers + Statewide API data,0
+TX,42-231-30202,"GROVE, R. C. #1","GROVE, R. C.",1,"SEAGULL INTL. EXP., INC.",231,Hunt,,33.25819,-95.86542,,,unknown,plugged,plug,,,,,1981-03,,0,RRC well layers + Statewide API data,0
+TX,42-231-30203,"MCWHIRTER, OLIN P. #1","MCWHIRTER, OLIN P.",1,"MACHIN, ART & ASSOCIATES, INC.",231,Hunt,,33.16293,-95.97922,,,oil,plugged,plug,,,,,,4456,0,RRC well layers + Statewide API data,0
+TX,42-231-30204,"PAUL, ROY ET AL #1","PAUL, ROY ET AL",1,"TERRA RESOURCES, INC.",231,Hunt,,32.98589,-96.0829,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-231-30205,"WISE, LAURA #1","WISE, LAURA",1,GREENLIGHT ENTERPRISES LLC,231,Hunt,WIELAND,33.0232,-96.04135,,,injection,active,swd,,,,2014-09,,2822,0,RRC well layers + Statewide API data,0
+TX,42-231-30206,"WHITTEN, DR. S. D. #1","WHITTEN, DR. S. D.",1,PALMER PETROLEUM INC.,231,Hunt,,32.96948,-96.05546,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-231-30207,BARROW ESTATE #1,BARROW ESTATE,1,"OMNI-EXPLORATION, INC.",231,Hunt,,32.843,-96.1114,,,unknown,plugged,plug,,,,,1981-08,,0,RRC well layers + Statewide API data,0
+TX,42-231-30208,FLOWERS #1,FLOWERS,1,DEMINEX U. S. OIL CO.,231,Hunt,,32.85622,-96.03433,32.85875,-96.0387,unknown,plugged,plug,,,,,1981-12,,1,RRC well layers + Statewide API data,0
+TX,42-231-30209,WOODY #1,WOODY,1,"AMERICAN CRUDE, INC.",231,Hunt,,33.05592,-96.01442,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30210,"WASSON, R. L. #1R","WASSON, R. L.",1R,"BROWN, H. L., JR.",231,Hunt,WILDCAT,33.34842,-96.00519,,,unknown,plugged,plug,,,,,1996-03,,0,RRC well layers + Statewide API data,0
+TX,42-231-30211,"WALLACE, RAFE #1","WALLACE, RAFE",1,"TEXLAN OIL COMPANY, INC.",231,Hunt,,33.07245,-95.99435,,,unknown,plugged,plug,,,,,1982-01,,0,RRC well layers + Statewide API data,0
+TX,42-231-30212,SMITH-MCDONALD #1,SMITH-MCDONALD,1,"HOUSTON OIL ASSOCIATES, INC.",231,Hunt,,33.0113,-95.97749,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30215,ROBERT L. JORDAN #1,ROBERT L. JORDAN,1,"JORDAN, ROBERT L.,INC.",231,Hunt,,32.85518,-96.21473,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
+TX,42-231-30217,"KURZ, LILLIAN J. #1","KURZ, LILLIAN J.",1,"JORDAN, ROBERT L.,INC.",231,Hunt,,32.88985,-96.27368,,,unknown,plugged,plug,,,,,1983-04,,0,RRC well layers + Statewide API data,0
+TX,42-231-30218,JUNIGER ESTATE UNIT #1,JUNIGER ESTATE UNIT,1,TEXAS GAS EXPLORATION CORP.,231,Hunt,WILDCAT,33.25361,-96.01576,,,unknown,plugged,plug,,,,,1983-07,8200,0,RRC well layers + Statewide API data,0
+TX,42-231-30220,WHITTEN #1,WHITTEN,1,SAMEDAN OIL CORP,231,Hunt,WILDCAT,32.9741,-96.03119,,,unknown,plugged,plug,,,,,1985-01,4712,0,RRC well layers + Statewide API data,0
+TX,42-231-30221,WHITTEN #2,WHITTEN,2,SAMEDAN OIL CORP.,231,Hunt,WILDCAT (ABOVE 5000'),32.97295,-96.03045,,,unknown,plugged,plug,,,,,1985-02,4413,0,RRC well layers + Statewide API data,0
+TX,42-231-30222,"DAVIS, J.H. #1","DAVIS, J.H.",1,THE ANSCHUTE CORP.,231,Hunt,WILDCAT,33.14062,-96.24097,,,unknown,plugged,plug,,,,,1985-03,7000,0,RRC well layers + Statewide API data,0
+TX,42-231-30223,GREENVILLE LAKE & WATER CO. #1,GREENVILLE LAKE & WATER CO.,1,"ROSS, BILL C. - RIPPY, JAMES H.",231,Hunt,WILDCAT,33.02996,-96.03128,,,unknown,plugged,plug,,,,,1985-09,4407,0,RRC well layers + Statewide API data,0
+TX,42-231-30224,"CRAIG, C. W. #1","CRAIG, C. W.",1,"M. C. ENERGY, INC.",231,Hunt,WILDCAT FIELD - CAMPBELL,33.15869,-95.98093,,,unknown,plugged,plug,,,,,1985-12,4497,0,RRC well layers + Statewide API data,0
+TX,42-231-30225,BAKER-THOMAS UNIT #1,BAKER-THOMAS UNIT,1,GREENLIGHT ENTERPRISES LLC,231,Hunt,WIELAND,33.01849,-96.04577,,,oil,active,well,,,,1986-01,,2906,0,RRC well layers + Statewide API data,0
+TX,42-231-30226,"MORGAN, J. B. #1","MORGAN, J. B.",1,SAXTON PETROLEUM CORP.,231,Hunt,WILDCAT,33.03736,-96.04596,,,unknown,plugged,plug,,,,,1986-03,9250,0,RRC well layers + Statewide API data,0
+TX,42-231-30228,"KOONS, W. C. & BARRON, P. #1","KOONS, W. C. & BARRON, P.",1,"WALLACE, GARY",231,Hunt,,33.16428,-95.9784,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30229,"THOMAS, H. H. #1D","THOMAS, H. H.",1D,GREENLIGHT ENTERPRISES LLC,231,Hunt,WIELAND,33.01892,-96.0432,,,injection,active,swd,,,,1987-05,,2850,0,RRC well layers + Statewide API data,0
+TX,42-231-30230,"BICKLEY, D.E. #1","BICKLEY, D.E.",1,WISENBAKER PRODUCTION COMPANY,231,Hunt,WILDCAT,33.19674,-95.97063,,,unknown,plugged,plug,,,,,1987-11,7762,0,RRC well layers + Statewide API data,0
+TX,42-231-30231,ROUTT #1,ROUTT,1,"BROWN, H. L., JR.",231,Hunt,,33.36086,-95.9437,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30232,MOORE #1,MOORE,1,"MURPHY OIL USA, INC.",231,Hunt,WILDCAT,33.29759,-96.10677,,,unknown,plugged,plug,,,,,1990-08,6500,0,RRC well layers + Statewide API data,0
+TX,42-231-30233,"STRICKLAND, D. T. #1","STRICKLAND, D. T.",1,"SPENCE, RALPH OIL CO., INC.",231,Hunt,WILDCAT,33.11076,-95.98954,,,unknown,plugged,plug,,,,,1990-08,4607,0,RRC well layers + Statewide API data,0
+TX,42-231-30234,GRAHAM #1,GRAHAM,1,"CROW, DAVID",231,Hunt,HUMBOLDT (RODESSA),33.16561,-95.97891,,,oil,plugged,plug,,,,1991-12,1999-03,5800,0,RRC well layers + Statewide API data,0
+TX,42-231-30235,"BEAMAN, C B #1","BEAMAN, C B",1,"PETROLEUM SYSTEMS, INC.",231,Hunt,,33.00818,-96.07711,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30236,KELLY UNIT #1,KELLY UNIT,1,"HOMBRE OIL COMPANY, LTD.",231,Hunt,WILDCAT,32.95491,-96.09339,,,unknown,plugged,plug,,,,,1992-04,3020,0,RRC well layers + Statewide API data,0
+TX,42-231-30237,COLONIAL BANK #1,COLONIAL BANK,1,"CROW, DAVID",231,Hunt,CAMPBELL,33.16217,-95.98177,,,oil,plugged,plug,,,,1992-07,1997-05,5800,0,RRC well layers + Statewide API data,0
+TX,42-231-30238,"ZELASNEY, ED #1","ZELASNEY, ED",1,"PETROLEUM SYSTEMS, INC",231,Hunt,WILDCAT,33.00864,-96.07113,,,unknown,plugged,plug,,,,,1992-06,4505,0,RRC well layers + Statewide API data,0
+TX,42-231-30239,WALLACE #1,WALLACE,1,"CROW, DAVID",231,Hunt,HUMBOLDT (RODESSA),33.14974,-95.9857,,,unknown,plugged,plug,,,,,1992-08,5640,0,RRC well layers + Statewide API data,0
+TX,42-231-30240,COLONIAL BANK #2,COLONIAL BANK,2,"CROW, DAVID",231,Hunt,HUMBOLDT (RODESSA),33.16309,-95.98399,,,oil,plugged,plug,,,,1992-08,1997-05,5600,0,RRC well layers + Statewide API data,0
+TX,42-231-30241,"DICKSON, L. S. #1A","DICKSON, L. S.",1A,"TOUCHSTONE ENERGY, INC.",231,Hunt,WILDCAT,33.01899,-96.04289,,,unknown,plugged,plug,,,,,1993-10,5709,0,RRC well layers + Statewide API data,0
+TX,42-231-30242,KOONS #1,KOONS,1,"CROW, DAVID",231,Hunt,HUMBOLDT (RODESSA),33.16917,-95.9784,,,oil,plugged,plug,,,,1992-11,1999-03,5720,0,RRC well layers + Statewide API data,0
+TX,42-231-30243,AETNA #1,AETNA,1,"HOMBRE OIL COMPANY, LTD.",231,Hunt,WILDCAT,33.01276,-96.0342,,,unknown,plugged,plug,,,,,1992-12,3027,0,RRC well layers + Statewide API data,0
+TX,42-231-30244,"WALLACE, W. #1","WALLACE, W.",1,"PETROLEUM SYSTEMS, INC.",231,Hunt,WILDCAT,33.00257,-96.07012,,,unknown,plugged,plug,,,,,1996-05,5700,0,RRC well layers + Statewide API data,0
+TX,42-231-30245,"WALLACE, WAYNE #1","WALLACE, WAYNE",1,"PETROLEUM SYSTEMS, INC.",231,Hunt,,33.00257,-96.06695,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30246,KOONS #2,KOONS,2,"CROW, DAVID",231,Hunt,HUMBOLDT (RODESSA),33.16397,-95.97149,,,unknown,plugged,plug,,,,1993-11,1999-03,4000,0,RRC well layers + Statewide API data,0
+TX,42-231-30247,KIMBELL #1,KIMBELL,1,"CROWN, DAVID",231,Hunt,WILDCAT,33.18604,-95.96047,,,unknown,plugged,plug,,,,,1993-10,5850,0,RRC well layers + Statewide API data,0
+TX,42-231-30248,"RIGHLEY, JAMES #1","RIGHLEY, JAMES",1,"BROWN, H. L., JR.",231,Hunt,WILCAT,33.36286,-95.93568,,,unknown,plugged,plug,,,,,1994-11,7222,0,RRC well layers + Statewide API data,0
+TX,42-231-30249,WEESE #1,WEESE,1,"PHOENIX FUND, INC.",231,Hunt,WILDCAT,32.96663,-96.06579,,,unknown,plugged,plug,,,,,1996-02,4665,0,RRC well layers + Statewide API data,0
+TX,42-231-30250,"GEORGE, DORRIS #1","GEORGE, DORRIS",1,GENESIS PRODUCING CO.,231,Hunt,WILDCAT,33.12595,-95.98706,,,unknown,plugged,plug,,,,,1997-03,4600,0,RRC well layers + Statewide API data,0
+TX,42-231-30251,SAN JACINTO-BARNETT #1,SAN JACINTO-BARNETT,1,"ANDERSON PRODUCING, INC.",231,Hunt,WILDCAT,32.94599,-96.14567,,,unknown,plugged,plug,,,,,1998-11,3300,0,RRC well layers + Statewide API data,0
+TX,42-231-30252,"WALLACE, RAFE #1","WALLACE, RAFE",1,"ANDERSON PRODUCING, INC.",231,Hunt,WILDCAT,33.07269,-96.01287,,,unknown,plugged,plug,,,,,1999-08,3808,0,RRC well layers + Statewide API data,0
+TX,42-231-30253,CLYDE TERRY #1,CLYDE TERRY,1,PALMER PETROLEUM INC.,231,Hunt,WILDCAT,33.0106,-96.05326,,,unknown,plugged,plug,,,,,2003-05,4745,0,RRC well layers + Statewide API data,0
+TX,42-231-30254,TERRY #1,TERRY,1,"HARMAN OPERATING COMPANY, INC.",231,Hunt,WILDCAT,33.0119,-96.05381,,,unknown,plugged,plug,,,,,2003-10,2950,0,RRC well layers + Statewide API data,0
+TX,42-231-30255,GB 037-02 #2,GB 037-02,2,"ATMOS ENERGY CORP., MID-TEX DIV.",231,Hunt,,33.14876,-96.06838,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30256,GB 045-02 #2,GB 045-02,2,"ATMOS ENERGY CORP., MID-TEX DIV.",231,Hunt,,33.11461,-96.13352,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30257,GATLIN BROS #1,GATLIN BROS,1,ROOSTH PRODUCTION CO.,231,Hunt,,33.31685,-96.12083,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30258,G.B. 037-01 #1,G.B. 037-01,1,"ATMOS ENERGY CORP., MID-TEX DIV.",231,Hunt,,33.17228,-96.06674,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30259,SULPHUR RIVER #1,SULPHUR RIVER,1,"PARWEST LAND EXPLORATION, INC.",231,Hunt,WILDCAT,33.31643,-96.1429,,,unknown,plugged,plug,,,,,2010-12,6800,0,RRC well layers + Statewide API data,0
+TX,42-231-30260,WOLFE CITY #1,WOLFE CITY,1,"PARWEST LAND EXPLORATION, INC.",231,Hunt,,33.36778,-96.12002,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30261,O16 #16,O16,16,"ATMOS ENERGY CORP., MID-TEX DIV.",231,Hunt,,33.25481,-95.91624,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30262,O16-2 #2,O16-2,2,"ATMOS ENERGY CORP., MID-TEX DIV.",231,Hunt,,33.28404,-95.93086,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30263,MP 307.1 CP UNIT #1CP #1,MP 307.1 CP UNIT #1CP,1,EXPLORER PIPELINE COMPANY,231,Hunt,,32.98574,-96.19161,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30264,GREENVILLE TF CP UNIT #1CP #1,GREENVILLE TF CP UNIT #1CP,1,EXPLORER PIPELINE COMPANY,231,Hunt,,33.03543,-96.20281,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30265,MP 313.8 CP UNIT#1CP #1,MP 313.8 CP UNIT#1CP,1,EXPLORER PIPELINE COMPANY,231,Hunt,,33.08006,-96.20847,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30266,IVY UNIT #1,IVY UNIT,1,"TEXCEL EXPLORATION, INC.",231,Hunt,CAMPBELL,33.15111,-95.97404,,,unknown,plugged,plug,,,,,2015-03,5300,0,RRC well layers + Statewide API data,0
+TX,42-231-30267,VALVE SITE #37 #1CP,VALVE SITE #37,1CP,PLAINS PIPELINE L.P.,231,Hunt,,33.1963,-96.01709,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30268,MP 317.92 #1,MP 317.92,1,EXPLORER PIPELINE COMPANY,231,Hunt,,33.13785,-96.2174,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30269,O37-20 CP UNIT #1,O37-20 CP UNIT,1,"ATMOS ENERGY CORP., MID-TEX DIV.",231,Hunt,,33.09935,-96.07038,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30270,STROOPE #1,STROOPE,1,GUARDIAN OPERATING LLC,231,Hunt,,33.18294,-95.9632,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-30271,DELEK1 #2,DELEK1,2,"DELEK CRUDE LOGISTICS, LLC",231,Hunt,,33.03479,-96.20236,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-231-80001,"PAUL, P. B. #1","PAUL, P. B.",1,"PETROLEUM SYSTEMS, INC.",231,Hunt,QUINLAN (SMACKOVER),32.97049,-96.07365,,,gas,plugged,plug,,,,1961-03,1991-09,9115,0,RRC well layers + Statewide API data,0
+TX,42-231-80003,"CASTLE, C.M. #1","CASTLE, C.M.",1,TALISMAN ENERGY CORPORATION,231,Hunt,WIELAND,33.02218,-96.04512,,,oil,plugged,plug,,,,1980-04,1990-07,2917,0,RRC well layers + Statewide API data,0
+TX,42-231-80004,"WILLABAY, OTIS #1","WILLABAY, OTIS",1,"MACHIN, ART & ASSOCIATES, INC.",231,Hunt,,33.10092,-95.99502,,,unknown,plugged,plug,,,,,1979-08,,0,RRC well layers + Statewide API data,0

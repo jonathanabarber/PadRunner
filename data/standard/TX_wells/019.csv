@@ -1,0 +1,25 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-019-30192,"RANKIN, B. M. ET AL #1","RANKIN, B. M. ET AL",1,MRT EXPLORATION COMPANY,019,Bandera,,29.79215,-99.33624,,,unknown,plugged,plug,,,,,1978-12,,0,RRC well layers + Statewide API data,0
+TX,42-019-30193,"ANDERSON, F. C. #1","ANDERSON, F. C.",1,DAMSON OIL CORP.,019,Bandera,,29.77824,-99.50014,,,unknown,plugged,plug,,,,,1979-01,,0,RRC well layers + Statewide API data,0
+TX,42-019-30194,"PETTY, O. S., ET UX #1","PETTY, O. S., ET UX",1,MRT EXPLORATION COMPANY,019,Bandera,,29.73004,-99.5663,,,unknown,plugged,plug,,,,,1979-11,,0,RRC well layers + Statewide API data,0
+TX,42-019-30195,"ANDERSON, F. C. #1A","ANDERSON, F. C.",1A,DAMSON OIL CORP.,019,Bandera,,29.77844,-99.50054,,,unknown,plugged,plug,,,,,1979-12,,0,RRC well layers + Statewide API data,0
+TX,42-019-30196,"WALTERS, R. #1","WALTERS, R.",1,CHAPMAN OIL,019,Bandera,,29.86154,-99.1092,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-019-30197,"JOHNSON, LILLIE #2","JOHNSON, LILLIE",2,CONOCO INC.,019,Bandera,,29.7167,-99.32536,,,unknown,plugged,plug,,,,,1982-03,,0,RRC well layers + Statewide API data,0
+TX,42-019-30198,"JOHNSON, LILLIE #1","JOHNSON, LILLIE",1,CONOCO INC.,019,Bandera,,29.71875,-99.32425,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
+TX,42-019-30201,WALTERS R.E. #2,WALTERS R.E.,2,CHAPMAN OIL,019,Bandera,WILDCAT,29.86402,-99.11025,,,unknown,plugged,plug,,,,,1984-01,5975,0,RRC well layers + Statewide API data,0
+TX,42-019-30202,WALTERS FEE #1,WALTERS FEE,1,"WALTERS, R. E.",019,Bandera,WILDCAT,29.87382,-99.14413,,,unknown,plugged,plug,,,,,1985-01,4670,0,RRC well layers + Statewide API data,0
+TX,42-019-30203,GALLANT #1,GALLANT,1,"SCANTECH EXPLORATION, INC.",019,Bandera,,29.82744,-99.22143,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-019-30205,"MONROE, ROBERT #1","MONROE, ROBERT",1,BUSCAR OIL COMPANY,019,Bandera,WILDCAT,29.73761,-99.07892,,,unknown,plugged,plug,,,,,1992-03,1200,0,RRC well layers + Statewide API data,0
+TX,42-019-30206,FEE #1,FEE,1,KINLAW OIL CORP.,019,Bandera,WILDCAT,29.84967,-99.31498,,,unknown,plugged,plug,,,,,1991-06,4700,0,RRC well layers + Statewide API data,0
+TX,42-019-30207,"GALLANT, JAMES A. #1","GALLANT, JAMES A.",1,LEGACY ENERGY SERVICES,019,Bandera,MANZANAS (ELLENBURGER),29.82638,-99.22242,,,oil,active,well,,,,2000-04,,4805,0,RRC well layers + Statewide API data,0
+TX,42-019-30208,"GALLANT, JAMES A. #2","GALLANT, JAMES A.",2,RIO PETROLEUM INC.,019,Bandera,MANZANAS (ELLENBURGER),29.82462,-99.22469,29.8237,-99.22636,unknown,plugged,plug,,,,,2000-10,4573,1,RRC well layers + Statewide API data,0
+TX,42-019-30209,"GALLANT, JAMES A. #3","GALLANT, JAMES A.",3,LEGACY ENERGY SERVICES,019,Bandera,MANZANAS (ELLENBURGER),29.82714,-99.21922,29.82815,-99.22065,oil,shut_in,well,,,,2001-03,,4729,1,RRC well layers + Statewide API data,0
+TX,42-019-30210,"CAMP ""177"" #1","CAMP ""177""",1,"DEVON SFS OPERATING, INC.",019,Bandera,WILDCAT,29.8251,-99.48287,,,unknown,plugged,plug,,,,,2002-05,7425,0,RRC well layers + Statewide API data,0
+TX,42-019-30211,"YAX ""320"" #1","YAX ""320""",1,"DEVON SFS OPERATING, INC.",019,Bandera,,29.78288,-99.35261,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-019-30212,"FOSTER ""75"" #1","FOSTER ""75""",1,"DEVON SFS OPERATING, INC.",019,Bandera,,29.73154,-99.57836,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-019-30213,"DAVIS HORD ""77"" #1","DAVIS HORD ""77""",1,"GULFSTAR PROPERTIES, INC.",019,Bandera,GULFSTAR (CANYON),29.77813,-99.55713,,,oil,plugged,plug,,,,2006-05,2012-04,7785,0,RRC well layers + Statewide API data,0
+TX,42-019-30214,ALTA-CARTER UNIT #1,ALTA-CARTER UNIT,1,"TEPEE PETROLEUM CO., INC.",019,Bandera,WILDCAT,29.80802,-99.05601,29.81044,-99.05618,unknown,plugged,plug,,,,,2005-06,4977,1,RRC well layers + Statewide API data,0
+TX,42-019-30215,STEVENS #1,STEVENS,1,FOUNDATION ENERGY MANAGEMENT LLC,019,Bandera,WILDCAT,29.77647,-99.10406,,,unknown,plugged,plug,,,,2008-04,2013-02,8550,0,RRC well layers + Statewide API data,0
+TX,42-019-30216,CARTER #1,CARTER,1,PATTERSON ENERGY CORPORATION,019,Bandera,BANDERA (ELLENBURGER),29.80766,-99.05603,,,gas,active,well,,,,2008-01,,7150,0,RRC well layers + Statewide API data,0
+TX,42-019-30217,DAVIS HORD 77 #2,DAVIS HORD 77,2,"GULFSTAR PROPERTIES, INC.",019,Bandera,GULFSTAR (CANYON) FIELD,29.7783,-99.55601,,,unknown,plugged,plug,,,,,2012-10,4015,0,RRC well layers + Statewide API data,0
+TX,42-019-30218,TAR CEDAR #1,TAR CEDAR,1,"SOUTH GULF ENTERPRISES, INC.",019,Bandera,WILDCAT,29.72492,-99.43754,29.72705,-99.44186,unknown,plugged,plug,,,,,2018-03,9405,1,RRC well layers + Statewide API data,0

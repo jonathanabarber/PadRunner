@@ -1,0 +1,7 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-141-30003,,,1,,141,El Paso,,31.4723,-106.06447,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-141-30098,STATE 359 #1,STATE 359,1,"CHEVRON, U.S.A., INC.",141,El Paso,WILDAT,31.43152,-105.99564,,,unknown,plugged,plug,,,,,1984-12,13972,0,RRC well layers + Statewide API data,0
+TX,42-141-30099,WILDCAT #126,WILDCAT,126,NAVAJO REFINING CO.,141,El Paso,,31.92998,-106.02185,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-141-30100,"RECTIFIER, C. P. #145CP","RECTIFIER, C. P.",145CP,EL PASO NATURAL GAS COMPANY,141,El Paso,,31.75816,-106.39443,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-141-30101,"RECTIFIER, C. P. #16CP","RECTIFIER, C. P.",16CP,EL PASO NATURAL GAS COMPANY,141,El Paso,,31.79267,-106.52776,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-141-30102,"RECTIFIER, C. P. #35CP","RECTIFIER, C. P.",35CP,EL PASO NATURAL GAS COMPANY,141,El Paso,,31.60011,-106.22378,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0

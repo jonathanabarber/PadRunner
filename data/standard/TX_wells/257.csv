@@ -1,0 +1,333 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+TX,42-257-00100,"WYNNE, A. -B- #6","WYNNE, A. -B-",6,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.54744,-96.12591,,,oil,plugged,plug,,,,1950-07,1993-06,5121,0,RRC well layers + Statewide API data,0
+TX,42-257-00102,"WYNNE, A. -B- #7","WYNNE, A. -B-",7,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.54663,-96.12592,,,oil,plugged,plug,,,,,1998-09,4995,0,RRC well layers + Statewide API data,0
+TX,42-257-00103,"WYNNE, A. -B- #5","WYNNE, A. -B-",5,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.5455,-96.12785,,,oil,plugged,plug,,,,,1998-08,4940,0,RRC well layers + Statewide API data,0
+TX,42-257-00104,"WYNNE, A. -B- #4","WYNNE, A. -B-",4,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.54359,-96.12938,,,oil,plugged,plug,,,,,1998-09,4945,0,RRC well layers + Statewide API data,0
+TX,42-257-00105,"WYNNE, A. -B- #3","WYNNE, A. -B-",3,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.54203,-96.12854,,,oil,plugged,plug,,,,,1998-09,4951,0,RRC well layers + Statewide API data,0
+TX,42-257-00106,"WYNNE, A. -B- #2","WYNNE, A. -B-",2,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.54125,-96.13075,,,oil,plugged,plug,,,,,1998-09,4932,0,RRC well layers + Statewide API data,0
+TX,42-257-00107,"WYNNE, A. -B- #1","WYNNE, A. -B-",1,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.53903,-96.13146,,,oil,plugged,plug,,,,1950-07,1998-08,4995,0,RRC well layers + Statewide API data,0
+TX,42-257-00108,"WYNNE, A. -C- #1","WYNNE, A. -C-",1,FAIR OIL COMPANY,257,Kaufman,WALTER FAIR,32.53863,-96.13292,,,oil,plugged,plug,,,,,1993-06,4965,0,RRC well layers + Statewide API data,0
+TX,42-257-00118,"LUMPKIN, F. E. #1D","LUMPKIN, F. E.",1D,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.52542,-96.13993,,,oil,plugged,plug,,,,1981-07,1985-06,4950,0,RRC well layers + Statewide API data,0
+TX,42-257-00120,"WYNNE, A. #3","WYNNE, A.",3,FAIR OIL COMPANY,257,Kaufman,WALTER FAIR,32.53729,-96.13227,,,oil,plugged,plug,,,,,1993-05,4967,0,RRC well layers + Statewide API data,0
+TX,42-257-00121,"WYNNE, A. ""D"" #1","WYNNE, A. ""D""",1,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.53638,-96.13098,,,oil,plugged,plug,,,,1950-08,1998-08,4189,0,RRC well layers + Statewide API data,0
+TX,42-257-00122,"WYNNE, A. #2","WYNNE, A.",2,FAIR OIL COMPANY,257,Kaufman,WALTER FAIR,32.53488,-96.1324,,,oil,plugged,plug,,,,,1988-04,4988,0,RRC well layers + Statewide API data,0
+TX,42-257-00137,,,1,,257,Kaufman,,32.52126,-96.13665,,,unknown,plugged,plug,,,,,1958-02,3450,0,RRC well layers + Statewide API data,0
+TX,42-257-00138,"PRIDDY, F., ETAL #1","PRIDDY, F., ETAL",1,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.52319,-96.14021,,,oil,plugged,plug,,,,,1998-08,4968,0,RRC well layers + Statewide API data,0
+TX,42-257-00261,"SHAW, NEAL #3","SHAW, NEAL",3,AMBRIT ENERGY CORP.,257,Kaufman,HAM GOSSETT (LEWISVILLE),32.44181,-96.15345,,,oil,plugged,plug,,,,,1998-05,4000,0,RRC well layers + Statewide API data,0
+TX,42-257-00267,"THARP, N. E. #12","THARP, N. E.",12,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT (DEXTER, UP.)",32.43717,-96.1558,,,oil,active,well,,,,1962-11,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00269,KAUFMAN UNIT #103IN,KAUFMAN UNIT,103IN,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (BACON LIME),32.4367,-96.15067,,,injection,active,swd,,,,1996-05,,6160,0,RRC well layers + Statewide API data,0
+TX,42-257-00270,"THARP, N. E. #5A","THARP, N. E.",5A,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT (DEXTER, UP.)",32.43329,-96.15831,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00273,"THARP, N. E. #7 C","THARP, N. E.",7 C,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT (RODESSA, UP.)",32.43391,-96.15558,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00276,KAUFMAN UNIT #2,KAUFMAN UNIT,2,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (BACON LIME),32.43393,-96.15069,,,oil,plugged,plug,,,,,2004-01,6298,0,RRC well layers + Statewide API data,0
+TX,42-257-00289,"WILLIAMSON, WALTER #1","WILLIAMSON, WALTER",1,AMBRIT ENERGY CORP.,257,Kaufman,"HAM GOSSETT, NE. (LSVLE., LO.)",32.44493,-96.13954,,,oil,plugged,plug,,,,,1998-08,3991,0,RRC well layers + Statewide API data,0
+TX,42-257-00290,"WILLIAMSON, WALTER #2","WILLIAMSON, WALTER",2,AMBRIT ENERGY CORP.,257,Kaufman,"HAM GOSSETT, NE. (LSVLE., LO.)",32.44701,-96.13884,,,oil,plugged,plug,,,,,1998-08,3827,0,RRC well layers + Statewide API data,0
+TX,42-257-00314,,,1,,257,Kaufman,,32.39311,-96.14079,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00326,"LEGG, ED. #9","LEGG, ED.",9,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, SOUTHEAST (PALUXY)",32.38953,-96.16224,,,oil,active,well,,,,1964-01,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00327,"LEGG, ED. #1","LEGG, ED.",1,EXXON CORP.,257,Kaufman,HAM GOSSETT (LEWISVILLE SE.),32.38829,-96.15466,,,oil,plugged,plug,,,,,1992-12,3940,0,RRC well layers + Statewide API data,0
+TX,42-257-00328,"LEGG, ED. #8 L","LEGG, ED.",8 L,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, SOUTHEAST (RODESSA)",32.39281,-96.16194,,,oil,active,well,,,,1963-09,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00329,"LEGG, ED. #7","LEGG, ED.",7,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, SOUTHEAST (RODESSA)",32.39013,-96.15875,,,oil,plugged,plug,,,,1978-03,1992-12,6850,0,RRC well layers + Statewide API data,0
+TX,42-257-00334,"GOSSETT, H., SE./PAL/ O.U. NO. 1 #1 U","GOSSETT, H., SE./PAL/ O.U. NO. 1",1 U,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, SOUTHEAST (PALUXY)",32.39464,-96.16017,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00335,"WILLIAMS, C. P. #2","WILLIAMS, C. P.",2,"ROWAN-UNGERECHT, INC.",257,Kaufman,HAM GOSSETT (WILLIAMS LSVLE.),32.39518,-96.154,,,oil,plugged,plug,,,,,1988-07,3260,0,RRC well layers + Statewide API data,0
+TX,42-257-00337,"WILLIAMS, C. P. #1","WILLIAMS, C. P.",1,"ROWAN-UNGERECHT, INC.",257,Kaufman,HAM GOSSETT (WILLIAMS LSVLE.),32.39613,-96.15128,,,oil,plugged,plug,,,,,1988-07,3272,0,RRC well layers + Statewide API data,0
+TX,42-257-00338,"WILLIAMS, C. P. #3","WILLIAMS, C. P.",3,"ROWAN-UNGERECHT, INC.",257,Kaufman,HAM GOSSETT (WILLIAMS LSVLE.),32.39788,-96.15123,,,oil,plugged,plug,,,,,1988-07,3290,0,RRC well layers + Statewide API data,0
+TX,42-257-00341,FLOSSIE GLENN OU #1,FLOSSIE GLENN OU,1,EXXON CORP.,257,Kaufman,WILDCAT,32.40128,-96.14949,,,oil,plugged,plug,,,,1990-01,1994-07,3320,0,RRC well layers + Statewide API data,0
+TX,42-257-00345,"HAM GOSSETT, SE. /ROD./ O. U. 2 #1","HAM GOSSETT, SE. /ROD./ O. U. 2",1,RESERVE OPERATING CORP.,257,Kaufman,"HAM GOSSETT, SOUTHEAST (RODESSA)",32.4056,-96.15307,,,oil,plugged,plug,,,,1964-03,1996-04,6265,0,RRC well layers + Statewide API data,0
+TX,42-257-00346,"WILLIAMS, C. P. #2","WILLIAMS, C. P.",2,EXXON CORP.,257,Kaufman,"HAM GOSSETT, SOUTHEAST (PALUXY)",32.3976,-96.15415,,,oil,plugged,plug,,,,1963-02,1980-05,5165,0,RRC well layers + Statewide API data,0
+TX,42-257-00347,"HENRY, MARY V. #2","HENRY, MARY V.",2,"BASA RESOURCES, INC.",257,Kaufman,,32.40091,-96.15439,,,oil,plugged,plug,,,,,,6242,0,RRC well layers + Statewide API data,0
+TX,42-257-00348,"HAM GOSSETT, SE /ROD/ O. U. 3 #1","HAM GOSSETT, SE /ROD/ O. U. 3",1,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, SOUTHEAST (RODESSA)",32.40425,-96.15642,,,oil,active,well,,,,1987-02,,6230,0,RRC well layers + Statewide API data,0
+TX,42-257-00349,"WILLIAMS, C. P. #1","WILLIAMS, C. P.",1,EXXON CORP.,257,Kaufman,"HAM GOSSETT, SOUTHEAST (RODESSA)",32.39728,-96.15803,,,oil,plugged,plug,,,,1962-11,1980-05,6851,0,RRC well layers + Statewide API data,0
+TX,42-257-00350,"WILLIAMS, C. P. #3","WILLIAMS, C. P.",3,EXXON CORP.,257,Kaufman,"HAM GOSSETT, SOUTHEAST (RODESSA)",32.40088,-96.15938,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00363,"TUGGLE, ANNIE MAE -B- #5","TUGGLE, ANNIE MAE -B-",5,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, EAST",32.41425,-96.15261,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00364,"TUGGLE, ANNIE MAE -B- #6","TUGGLE, ANNIE MAE -B-",6,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, EAST",32.41426,-96.15657,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00365,"TUGGLE, ANNIE MAE -B- #7","TUGGLE, ANNIE MAE -B-",7,HUMBLE OIL & REFINING CO.,257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41457,-96.1669,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00366,"TUGGLE, ANNIE MAE -B- #10","TUGGLE, ANNIE MAE -B-",10,HUMBLE OIL & REFINING CO.,257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41629,-96.16578,,,oil,plugged,plug,,,,,1971-11,4067,0,RRC well layers + Statewide API data,0
+TX,42-257-00368,"TUGGLE, ANNIE MAE -B- #3","TUGGLE, ANNIE MAE -B-",3,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, EAST",32.41594,-96.15439,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00369,"TUGGLE, ANNIE MAE -B- #2","TUGGLE, ANNIE MAE -B-",2,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, EAST",32.41819,-96.15269,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00370,"TUGGLE, ANNIE MAE -B- #4","TUGGLE, ANNIE MAE -B-",4,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, EAST",32.41589,-96.15098,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00371,"FRITZ, ANNA M. #1","FRITZ, ANNA M.",1,EXXON CORP.,257,Kaufman,"HAM GOSSETT, EAST",32.41814,-96.14884,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00372,"FRITZ, ANNA M. #2","FRITZ, ANNA M.",2,EXXON CORP.,257,Kaufman,"HAM GOSSETT, EAST",32.41533,-96.14878,,,oil,plugged,plug,,,,,1984-01,3320,0,RRC well layers + Statewide API data,0
+TX,42-257-00373,"JORDAN, S. J. #1","JORDAN, S. J.",1,EXXON CORP.,257,Kaufman,"HAM GOSSETT, EAST",32.42169,-96.14832,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00374,"JORDAN, S. J. #2","JORDAN, S. J.",2,EXXON CORP.,257,Kaufman,"HAM GOSSETT, EAST",32.42415,-96.14874,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00376,"JORDAN, S. J. #3","JORDAN, S. J.",3,EXXON CORP.,257,Kaufman,"HAM GOSSETT, EAST",32.42677,-96.14872,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00377,"JORDAN, S. J. #4","JORDAN, S. J.",4,EXXON CORP.,257,Kaufman,"HAM GOSSETT, EAST",32.42937,-96.14852,,,oil,plugged,plug,,,,,1984-01,3310,0,RRC well layers + Statewide API data,0
+TX,42-257-00379,"JORDAN, S. J. #5","JORDAN, S. J.",5,EXXON CORP.,257,Kaufman,"HAM GOSSETT, EAST",32.43116,-96.14662,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00384,"TUGGLE, J. M. #2 T","TUGGLE, J. M.",2 T,"TALBERT, EUGENE OPERATING CO,INC",257,Kaufman,HAM GOSSETT (BACON LIME),32.42987,-96.15559,,,oil,plugged,plug,,,,,1996-03,6309,0,RRC well layers + Statewide API data,0
+TX,42-257-00386,"TUGGLE, J. M. #7","TUGGLE, J. M.",7,"SOUTHWEST OPERATING, INC.-TYLER",257,Kaufman,"HAM GOSSETT, EAST",32.42608,-96.15197,,,oil,active,well,,,,1986-08,,3359,0,RRC well layers + Statewide API data,0
+TX,42-257-00388,KAUFMAN UNIT #8,KAUFMAN UNIT,8,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (BACON LIME),32.42524,-96.15511,,,oil,active,well,,,,1969-09,,6310,0,RRC well layers + Statewide API data,0
+TX,42-257-00389,"TUGGLE, J. M. #3","TUGGLE, J. M.",3,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, EAST",32.4258,-96.1553,,,oil,plugged,plug,,,,1982-03,1991-05,3500,0,RRC well layers + Statewide API data,0
+TX,42-257-00390,"TUGGLE, J. M. #6","TUGGLE, J. M.",6,"SOUTHWEST OPERATING, INC.-TYLER",257,Kaufman,"HAM GOSSETT, EAST",32.42352,-96.15199,,,oil,active,well,,,,1986-01,,3353,0,RRC well layers + Statewide API data,0
+TX,42-257-00391,"TUGGLE, J. M. #5","TUGGLE, J. M.",5,"SOUTHWEST OPERATING, INC.-TYLER",257,Kaufman,"HAM GOSSETT, EAST",32.42194,-96.15264,,,oil,plugged,plug,,,,,2002-08,3393,0,RRC well layers + Statewide API data,0
+TX,42-257-00393,"TUGGLE, J. M. #1","TUGGLE, J. M.",1,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT, EAST",32.42191,-96.15495,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00394,KAUFMAN UNIT #102IN,KAUFMAN UNIT,102IN,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (BACON LIME),32.42142,-96.15772,,,injection,active,swd,,,,2011-03,,6996,0,RRC well layers + Statewide API data,0
+TX,42-257-00395,"TUGGLE, ANNIE MAE #2","TUGGLE, ANNIE MAE",2,HUMBLE OIL & REFINING CO.,257,Kaufman,HAM GOSSETT (LEWISVILLE),32.42172,-96.16141,,,oil,plugged,plug,,,,,1969-11,4120,0,RRC well layers + Statewide API data,0
+TX,42-257-00396,"TUGGLE, ANNIE M. ""A"" #4","TUGGLE, ANNIE M. ""A""",4,"HUMPHREY, THOS. D.,OIL PROP.,LTD",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.42409,-96.16104,,,oil,plugged,plug,,,,,1971-04,4100,0,RRC well layers + Statewide API data,0
+TX,42-257-00397,"TUGGLE, ANNIE M. ""A"" #1","TUGGLE, ANNIE M. ""A""",1,"HUMPHREY, THOS. D.,OIL PROP.,LTD",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.42597,-96.16133,,,oil,plugged,plug,,,,,1988-11,6473,0,RRC well layers + Statewide API data,0
+TX,42-257-00398,"TUGGLE, ANNIE MAE -A- #3","TUGGLE, ANNIE MAE -A-",3,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT (RODESSA, UP.)",32.42604,-96.1586,,,oil,active,well,,,,1952-03,,6241,0,RRC well layers + Statewide API data,0
+TX,42-257-00403,,,16,,257,Kaufman,,32.42755,-96.15972,,,unknown,plugged,plug,,,,,1955-06,6232,0,RRC well layers + Statewide API data,0
+TX,42-257-00404,"FRITZ, ANNA M. #7","FRITZ, ANNA M.",7,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (3700),32.42777,-96.16146,,,injection,active,swd,,,,1951-08,,6254,0,RRC well layers + Statewide API data,0
+TX,42-257-00407,"FRITZ, ANNA M. #15","FRITZ, ANNA M.",15,"BASA RESOURCES, INC.",257,Kaufman,"HAM GOSSETT (DEXTER, MI.)",32.42978,-96.15899,,,oil,plugged,plug,,,,,2004-01,4025,0,RRC well layers + Statewide API data,0
+TX,42-257-00410,"FRITZ, ANNA M. #14","FRITZ, ANNA M.",14,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (3700),32.43049,-96.15874,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00413,"FRITZ, ANNA M. #1","FRITZ, ANNA M.",1,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT (GLENROSE, UP.)",32.4319,-96.15774,,,oil,plugged,plug,,,,1958-11,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00414,"FRITZ, ANNA M. #2 C","FRITZ, ANNA M.",2 C,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT (DEXTER, UP.)",32.43138,-96.1577,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00416,"FRITZ, ANNA M. #12","FRITZ, ANNA M.",12,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT (DEXTER, UP.)",32.43231,-96.15952,,,unknown,plugged,plug,,,,1985-09,2003-08,3933,0,RRC well layers + Statewide API data,0
+TX,42-257-00420,"ROMINES, JOE #2","ROMINES, JOE",2,EXXON CORP.,257,Kaufman,HAM GOSSETT (LEWISVILLE 3500),32.42415,-96.16312,,,oil,plugged,plug,,,,,1984-01,4101,0,RRC well layers + Statewide API data,0
+TX,42-257-00421,"HARDY, SARAH, ESTATE #1 S","HARDY, SARAH, ESTATE",1 S,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (3637-3644),32.42291,-96.16312,,,injection,active,swd,,,,1968-01,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00422,"HARDY, SARAH ESTATE #1","HARDY, SARAH ESTATE",1,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.42112,-96.1631,,,injection,active,swd,,,,1987-02,,3752,0,RRC well layers + Statewide API data,0
+TX,42-257-00428,TRINITY UNIVERSITY #1,TRINITY UNIVERSITY,1,EXXON CORP.,257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41453,-96.16906,,,oil,plugged,plug,,,,,1984-05,4100,0,RRC well layers + Statewide API data,0
+TX,42-257-00429,TRINITY UNIVERSITY #3,TRINITY UNIVERSITY,3,EXXON CORP.,257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41282,-96.17128,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-00443,CLARK #1,CLARK,1,TRITON ENERGY LLC,257,Kaufman,SUNLIGHT (WOODBINE),32.42065,-96.23753,,,oil,active,well,,,,1985-02,,3100,0,RRC well layers + Statewide API data,0
+TX,42-257-00448,,,1,,257,Kaufman,,32.41543,-96.20565,,,unknown,plugged,plug,,,,,1984-01,3026,0,RRC well layers + Statewide API data,0
+TX,42-257-00476,"QUATTLEBAUM, M. F. UNIT #1D","QUATTLEBAUM, M. F. UNIT",1D,DALVANT CORPORATION,257,Kaufman,TAWAKONI (SMACKOVER),32.81586,-96.14696,32.81456,-96.14702,injection,plugged,plug,,,,1968-11,1990-03,9798,1,RRC well layers + Statewide API data,0
+TX,42-257-20005,"TUGGLE, J. M. #1A","TUGGLE, J. M.",1A,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT (GLENROSE ""D"")",32.43173,-96.15562,,,oil,active,well,,,,1991-05,,6238,0,RRC well layers + Statewide API data,0
+TX,42-257-20007,"MUSGRAVE UNIT ""A"" #1","MUSGRAVE UNIT ""A""",1,"FOUR STARR PRODUCTION, LLC",257,Kaufman,TAWAKONI (SMACKOVER),32.81222,-96.15233,,,injection,active,swd,,,,1983-07,,9930,0,RRC well layers + Statewide API data,0
+TX,42-257-20009,"HUDDLESTON, OLA O. ET AL #1","HUDDLESTON, OLA O. ET AL",1,"DEL NORTE TECHNOLOGY, INC.",257,Kaufman,WILDCAT,32.38333,-96.07872,,,unknown,plugged,plug,,,,1975-01,1983-10,3950,0,RRC well layers + Statewide API data,0
+TX,42-257-30013,MELTON #1,MELTON,1,"FOUR STARR PRODUCTION, LLC",257,Kaufman,TAWAKONI (SMACKOVER),32.81073,-96.15888,,,oil,active,well,,,,2018-05,,9826,0,RRC well layers + Statewide API data,0
+TX,42-257-30015,,,1,,257,Kaufman,,32.76573,-96.16939,,,unknown,plugged,plug,,,,,1971-07,10100,0,RRC well layers + Statewide API data,0
+TX,42-257-30024,,,2,"MOSBACHER, ROBERT",257,Kaufman,"TAWAKONI, NE (SMACKOVER)",32.82682,-96.13657,,,gas,plugged,plug,,,,1972-08,,9777,0,RRC well layers + Statewide API data,0
+TX,42-257-30045,WILDER-JARVIS #1,WILDER-JARVIS,1,"WILDCO RESOURCES, INC.",257,Kaufman,WILDCAT,32.81597,-96.15035,,,unknown,plugged,plug,,,,,1992-06,7800,0,RRC well layers + Statewide API data,0
+TX,42-257-30192,LC AKIN #1D,LC AKIN,1D,"O'BENCO, INC.",257,Kaufman,"TAWAKONI, SOUTH (SMACKOVER)",32.76679,-96.17662,,,injection,plugged,plug,,,,2013-03,2019-04,4040,0,RRC well layers + Statewide API data,0
+TX,42-257-30193,"HENDRICKS, JESSE E. #1","HENDRICKS, JESSE E.",1,UPHILL CONSULTING LLC,257,Kaufman,PRAIRIEVILLE (WOODBINE),32.47084,-96.13177,,,oil,plugged,plug,,,,1977-09,2007-01,5151,0,RRC well layers + Statewide API data,0
+TX,42-257-30194,"HENDRICKS, JESSE E. #2","HENDRICKS, JESSE E.",2,UPHILL CONSULTING LLC,257,Kaufman,PRAIRIEVILLE (WOODBINE),32.46646,-96.13093,,,injection,active,swd,,,,2023-07,,5151,0,RRC well layers + Statewide API data,0
+TX,42-257-30195,"MCKINNEY, M. & E. #1","MCKINNEY, M. & E.",1,"BRUNER OIL & GAS, INC.",257,Kaufman,,32.52661,-96.16816,,,unknown,plugged,plug,,,,,1978-01,,0,RRC well layers + Statewide API data,0
+TX,42-257-30196,LANE #1,LANE,1,"WIL-MC OIL CORPORATION, THE",257,Kaufman,,32.82017,-96.14679,,,unknown,plugged,plug,,,,,1978-04,,0,RRC well layers + Statewide API data,0
+TX,42-257-30197,"WILLIAMS, C. P. #1A","WILLIAMS, C. P.",1A,SABIO OIL & GAS INC.,257,Kaufman,,32.3975,-96.15246,,,unknown,plugged,plug,,,,,1978-05,,0,RRC well layers + Statewide API data,0
+TX,42-257-30198,BURKE #1,BURKE,1,CHAPMAN OIL,257,Kaufman,,32.36625,-96.13911,,,unknown,plugged,plug,,,,,1978-10,,0,RRC well layers + Statewide API data,0
+TX,42-257-30199,"HENDRICKS, JESSE E. #3","HENDRICKS, JESSE E.",3,TEXAS CITY REFG. INC.,257,Kaufman,,32.47397,-96.13162,,,unknown,plugged,plug,,,,,1978-07,,0,RRC well layers + Statewide API data,0
+TX,42-257-30200,"HENDRICKS, JESSE E. #4","HENDRICKS, JESSE E.",4,TEXAS CITY REFG. INC.,257,Kaufman,,32.47143,-96.13553,,,unknown,plugged,plug,,,,,1978-07,,0,RRC well layers + Statewide API data,0
+TX,42-257-30201,"WATKINS, R. R. #1","WATKINS, R. R.",1,SUPRON ENERGY CORP.,257,Kaufman,,32.42122,-96.17066,32.42177,-96.17578,unknown,plugged,plug,,,,,1978-09,,1,RRC well layers + Statewide API data,0
+TX,42-257-30202,"SHRIRO, HELEN J. #1-A","SHRIRO, HELEN J.",1-A,"HUMPHREY, T.D. JR. & SON",257,Kaufman,,32.4372,-96.14798,,,unknown,plugged,plug,,,,,1979-01,,0,RRC well layers + Statewide API data,0
+TX,42-257-30203,HAMMOND #1,HAMMOND,1,ROCKWOOD OIL & GAS CORP.,257,Kaufman,,32.8234,-96.14455,,,unknown,plugged,plug,,,,,1979-03,,0,RRC well layers + Statewide API data,0
+TX,42-257-30204,"BREWER, W. C. #1","BREWER, W. C.",1,"BROWN, KENNETH L.",257,Kaufman,,32.39627,-96.43334,,,unknown,plugged,plug,,,,,1979-05,,0,RRC well layers + Statewide API data,0
+TX,42-257-30206,"AKIN, LON C. #1","AKIN, LON C.",1,ROYALTY OIL CO.,257,Kaufman,"TAWAKONI, SOUTH (SMACKOVER)",32.76883,-96.17446,,,oil_gas,plugged,plug,,,,1979-11,1995-07,9950,0,RRC well layers + Statewide API data,0
+TX,42-257-30207,LEGG #1,LEGG,1,GIBSON DRLG. CO.,257,Kaufman,,32.37082,-96.1346,,,unknown,plugged,plug,,,,,1979-06,,0,RRC well layers + Statewide API data,0
+TX,42-257-30208,HANDY #1,HANDY,1,FLYNN ENERGY CORP.,257,Kaufman,,32.58082,-96.08097,,,unknown,plugged,plug,,,,,1979-09,,0,RRC well layers + Statewide API data,0
+TX,42-257-30209,"LAYDEN, A. J. #1","LAYDEN, A. J.",1,"LEO INTERNATIONAL, INC.",257,Kaufman,,32.68883,-96.38007,,,unknown,plugged,plug,,,,,1979-09,,0,RRC well layers + Statewide API data,0
+TX,42-257-30211,SMITH #1,SMITH,1,ROYALTY OIL CO.,257,Kaufman,,32.80569,-96.14474,,,unknown,plugged,plug,,,,,1979-12,,0,RRC well layers + Statewide API data,0
+TX,42-257-30212,BELCHER #1,BELCHER,1,SAMEDAN OIL CORPORATION,257,Kaufman,,32.63422,-96.15187,,,unknown,plugged,plug,,,,,1980-02,,0,RRC well layers + Statewide API data,0
+TX,42-257-30213,"MINTON, TROY C. #1","MINTON, TROY C.",1,HUGHES & HUGHES,257,Kaufman,,32.59947,-96.28909,,,unknown,plugged,plug,,,,,1980-02,,0,RRC well layers + Statewide API data,0
+TX,42-257-30214,"BREWER, W. C. #1","BREWER, W. C.",1,DINERO OPERATING COMPANY,257,Kaufman,,32.40997,-96.39229,,,unknown,plugged,plug,,,,,1980-01,,0,RRC well layers + Statewide API data,0
+TX,42-257-30216,"LUMPKIN, F. E. #1","LUMPKIN, F. E.",1,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.52608,-96.13932,,,oil,plugged,plug,,,,1980-05,1998-08,6809,0,RRC well layers + Statewide API data,0
+TX,42-257-30217,"MOODY, KEN #1","MOODY, KEN",1,ROYALTY OIL CO.,257,Kaufman,,32.77204,-96.16486,,,unknown,plugged,plug,,,,,1980-05,,0,RRC well layers + Statewide API data,0
+TX,42-257-30218,"LUMPKIN, F. E. -A- #1","LUMPKIN, F. E. -A-",1,FAIR OIL COMPANY,257,Kaufman,WALTER FAIR (RODESSA),32.52778,-96.14302,,,oil,plugged,plug,,,,1980-08,1993-05,6597,0,RRC well layers + Statewide API data,0
+TX,42-257-30219,"FOGLEMAN, C. J. #1","FOGLEMAN, C. J.",1,"DALLAS EXPLORATION, INC.",257,Kaufman,,32.37567,-96.26564,,,unknown,plugged,plug,,,,,1980-11,,0,RRC well layers + Statewide API data,0
+TX,42-257-30220,"WILLIAMSON, NEWTON #1","WILLIAMSON, NEWTON",1,GLOBAL NATURAL RESOURCES CORP.,257,Kaufman,KEMP (SMACKOVER),32.40627,-96.2401,,,gas,plugged,plug,,,,1980-10,1991-09,9325,0,RRC well layers + Statewide API data,0
+TX,42-257-30222,MOODY-MUSGRAVES UNIT #1,MOODY-MUSGRAVES UNIT,1,"WILDCO RESOURCES, INC.",257,Kaufman,TAWAKONI (SMACKOVER),32.81433,-96.15365,,,oil,plugged,plug,,,,,2013-12,9787,0,RRC well layers + Statewide API data,0
+TX,42-257-30224,"WILDER, BRUCE & JARVIS, BEN #1","WILDER, BRUCE & JARVIS, BEN",1,"WILDCO RESOURCES, INC.",257,Kaufman,,32.81892,-96.141,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30225,COFFMAN #1,COFFMAN,1,ADOBE OIL & GAS CORP.,257,Kaufman,,32.82581,-96.17461,,,unknown,plugged,plug,,,,,1980-11,,0,RRC well layers + Statewide API data,0
+TX,42-257-30226,LUMPKIN-CHURCH UNIT #1,LUMPKIN-CHURCH UNIT,1,"ROWAN, AL",257,Kaufman,WALTER FAIR (RODESSA),32.53092,-96.14191,,,oil,plugged,plug,,,,1980-12,1987-12,6549,0,RRC well layers + Statewide API data,0
+TX,42-257-30227,"WILKERSON, J.W. #1-A","WILKERSON, J.W.",1-A,TERRAPET CORP.,257,Kaufman,,32.55981,-96.12225,,,unknown,plugged,plug,,,,,1981-03,,0,RRC well layers + Statewide API data,0
+TX,42-257-30228,"TERRY, BERTHA ETAL #1","TERRY, BERTHA ETAL",1,"DOW CHEMICAL COMPANY, THE",257,Kaufman,,32.76572,-96.2153,,,unknown,plugged,plug,,,,,1980-11,,0,RRC well layers + Statewide API data,0
+TX,42-257-30229,"RAPHAEL, PAULINE #1","RAPHAEL, PAULINE",1,"TUNE OIL COMPANY, INC.",257,Kaufman,,32.57786,-96.18624,,,unknown,plugged,plug,,,,,1981-05,,0,RRC well layers + Statewide API data,0
+TX,42-257-30230,"TERRY, BERTHA #1A","TERRY, BERTHA",1A,"DOW CHEMICAL COMPANY, THE",257,Kaufman,,32.76606,-96.21624,,,unknown,plugged,plug,,,,,1981-01,,0,RRC well layers + Statewide API data,0
+TX,42-257-30231,"SEAY, GEORGE E. #1","SEAY, GEORGE E.",1,"TUNE OIL COMPANY, INC.",257,Kaufman,,32.46977,-96.22999,,,unknown,plugged,plug,,,,,1981-09,,0,RRC well layers + Statewide API data,0
+TX,42-257-30232,"WILLIAMSON, NEWTON -B- #2","WILLIAMSON, NEWTON -B-",2,"MCFARLANE OIL CO., INC.",257,Kaufman,,32.39588,-96.23847,,,unknown,plugged,plug,,,,,1981-01,,0,RRC well layers + Statewide API data,0
+TX,42-257-30233,HANNA #1,HANNA,1,BASIN OPERATING CO. LTD.,257,Kaufman,,32.42991,-96.21174,,,unknown,plugged,plug,,,,,1981-05,,0,RRC well layers + Statewide API data,0
+TX,42-257-30234,LUMPKIN-SHAW UNIT #1,LUMPKIN-SHAW UNIT,1,"VOIGHT, JOHN & RICHEY, W. E.",257,Kaufman,,32.52497,-96.14519,,,unknown,plugged,plug,,,,,1981-08,,0,RRC well layers + Statewide API data,0
+TX,42-257-30235,"GRIFFITH, ED #1 #1","GRIFFITH, ED #1",1,"FREEDOM EXPLORATION COMPANY,INC.",257,Kaufman,,32.73386,-96.10745,,,unknown,dry,plug,,,,,,9980,0,RRC well layers + Statewide API data,0
+TX,42-257-30236,"FERGUSON, SEARCY M. SR. #1","FERGUSON, SEARCY M. SR.",1,SANCHEZ-O'BRIEN OIL & GAS CORP.,257,Kaufman,,32.66887,-96.49473,,,unknown,plugged,plug,,,,,1981-05,,0,RRC well layers + Statewide API data,0
+TX,42-257-30238,PERKINS UNIT #1,PERKINS UNIT,1,"VOIGHT, JOHN & RICHEY, W. E.",257,Kaufman,,32.51895,-96.14618,,,unknown,plugged,plug,,,,,1981-05,,0,RRC well layers + Statewide API data,0
+TX,42-257-30239,"GORDON, FRANK H. #1","GORDON, FRANK H.",1,GRUY MGMT. SERVICE CO.,257,Kaufman,,32.56678,-96.1199,,,unknown,plugged,plug,,,,,1982-04,,0,RRC well layers + Statewide API data,0
+TX,42-257-30241,"HENDRICKS, JESSE E. ""B"" #1","HENDRICKS, JESSE E. ""B""",1,UPHILL CONSULTING LLC,257,Kaufman,PRAIRIEVILLE (WOODBINE),32.47486,-96.1302,,,oil,active,well,,,,1982-01,,3607,0,RRC well layers + Statewide API data,0
+TX,42-257-30242,"SPENCER, LINDA M. B. #1","SPENCER, LINDA M. B.",1,"GRAHAM EXPLORATION, LTD.",257,Kaufman,,32.5602,-96.10883,,,unknown,plugged,plug,,,,,1982-08,,0,RRC well layers + Statewide API data,0
+TX,42-257-30244,"MCKINNEY, M & E #2","MCKINNEY, M & E",2,"BRUNER OIL & GAS, INC.",257,Kaufman,,32.51964,-96.16868,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
+TX,42-257-30245,"EVANS, RICHARD #1","EVANS, RICHARD",1,"HAWN, R. DEAN INTERESTS",257,Kaufman,,32.37439,-96.25813,,,unknown,dry,plug,,,,,,9360,0,RRC well layers + Statewide API data,0
+TX,42-257-30246,"HILL, JOY ANN #1","HILL, JOY ANN",1,"KILLINGSWORTH, LEE",257,Kaufman,WILDCAT,32.71307,-96.16943,,,unknown,plugged,plug,,,,,1982-08,4842,0,RRC well layers + Statewide API data,0
+TX,42-257-30247,SNYDER-BREWER #1,SNYDER-BREWER,1,"SNYDER, JOHN B.",257,Kaufman,,32.41005,-96.40019,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30248,CURTIS #1,CURTIS,1,INTERNATIONAL OIL & GAS CORP.,257,Kaufman,,32.74992,-96.15403,,,unknown,plugged,plug,,,,,1982-08,,0,RRC well layers + Statewide API data,0
+TX,42-257-30249,"POMYKAL, DAN #1","POMYKAL, DAN",1,"ROWAN, AL",257,Kaufman,,32.4826,-96.1274,,,unknown,plugged,plug,,,,,1982-07,,0,RRC well layers + Statewide API data,0
+TX,42-257-30250,"HENDRICKS, JESSE E. ""B"" #2","HENDRICKS, JESSE E. ""B""",2,UPHILL CONSULTING LLC,257,Kaufman,PRAIRIEVILLE (WOODBINE),32.47913,-96.12898,,,injection,active,swd,,,,2021-04,,3655,0,RRC well layers + Statewide API data,0
+TX,42-257-30251,"JONES, LEONA #1","JONES, LEONA",1,"SPRINGFIELD EXPLORATION, INC.",257,Kaufman,,32.68519,-96.19006,,,unknown,plugged,plug,,,,,1983-08,,0,RRC well layers + Statewide API data,0
+TX,42-257-30252,MALONEY #1,MALONEY,1,FLYNN ENERGY CORP.,257,Kaufman,,32.58717,-96.08985,,,unknown,plugged,plug,,,,,1982-12,,0,RRC well layers + Statewide API data,0
+TX,42-257-30253,"FLEMING, JERALD P. #1","FLEMING, JERALD P.",1,PALMER PETROLEUM INC.,257,Kaufman,,32.44967,-96.145,,,unknown,plugged,plug,,,,,1983-02,,0,RRC well layers + Statewide API data,0
+TX,42-257-30254,WILKERSON ET AL #8301,WILKERSON ET AL,8301,CASCADE PETROLEUM CORPORATION,257,Kaufman,,32.54949,-96.12267,,,unknown,plugged,plug,,,,,1983-05,,0,RRC well layers + Statewide API data,0
+TX,42-257-30255,"BREWER, W.C. #1","BREWER, W.C.",1,"RESOURCE RECONNAISSANCE, INC.",257,Kaufman,WILDCAT,32.40148,-96.40933,,,unknown,plugged,plug,,,,,1986-07,,0,RRC well layers + Statewide API data,0
+TX,42-257-30257,"AKIN, M. #1","AKIN, M.",1,"GLOBE OPERATING COMPANY, INC.",257,Kaufman,,32.75735,-96.17889,,,unknown,plugged,plug,,,,,1983-06,,0,RRC well layers + Statewide API data,0
+TX,42-257-30258,BRIN-MATHIS UNIT #1,BRIN-MATHIS UNIT,1,TEXAS CITY REFG. INC.,257,Kaufman,,32.49115,-96.14547,,,unknown,plugged,plug,,,,,1983-07,,0,RRC well layers + Statewide API data,0
+TX,42-257-30259,"HENDRICKS, JESSE E. #5","HENDRICKS, JESSE E.",5,UPHILL CONSULTING LLC,257,Kaufman,PRAIRIEVILLE (WOODBINE),32.46903,-96.13487,,,oil,active,well,,,,1983-08,,3650,0,RRC well layers + Statewide API data,0
+TX,42-257-30260,DUCKWORTH #1,DUCKWORTH,1,CALTO OIL CO.,257,Kaufman,,32.37576,-96.3527,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
+TX,42-257-30261,HUNT-WYNNE #1,HUNT-WYNNE,1,APD COMPANY,257,Kaufman,WILDCAT,32.55585,-96.16287,,,unknown,plugged,plug,,,,,1983-09,5300,0,RRC well layers + Statewide API data,0
+TX,42-257-30262,"CHANCE, JOHN E. & ASSOCIATES #1","CHANCE, JOHN E. & ASSOCIATES",1,"FARRINGTON ENERGY, INC.",257,Kaufman,WILDCAT,32.52556,-96.10918,,,unknown,plugged,plug,,,,,1983-11,5450,0,RRC well layers + Statewide API data,0
+TX,42-257-30263,"HARGRAVE, T.A. JR. ET AL #1","HARGRAVE, T.A. JR. ET AL",1,"EVERETT, JACK T.",257,Kaufman,WILDCAT,32.497,-96.17979,,,unknown,plugged,plug,,,,,1983-10,5100,0,RRC well layers + Statewide API data,0
+TX,42-257-30264,WALKER #1,WALKER,1,"MARSHALL EXPLORATION, INC.",257,Kaufman,WILDCAT,32.55903,-96.11049,,,unknown,plugged,plug,,,,,1983-10,5400,0,RRC well layers + Statewide API data,0
+TX,42-257-30265,DAVIS #1,DAVIS,1,SHREVEPORT EXPLORATION CO.,257,Kaufman,WILDCAT,32.46066,-96.14161,,,unknown,plugged,plug,,,,,1983-12,4326,0,RRC well layers + Statewide API data,0
+TX,42-257-30266,"ROSEBERRY, E. B. #1","ROSEBERRY, E. B.",1,SHREVEPORT EXPLORATION CO.,257,Kaufman,WILDCAT,32.50783,-96.09716,,,unknown,plugged,plug,,,,,1984-01,5500,0,RRC well layers + Statewide API data,0
+TX,42-257-30267,"CHANCE, JOHN E. & ASSOC. INC. #1","CHANCE, JOHN E. & ASSOC. INC.",1,DESPOT EXPLORATION INC.,257,Kaufman,WALTER FAIR,32.53094,-96.13431,,,unknown,plugged,plug,,,,,1984-03,5016,0,RRC well layers + Statewide API data,0
+TX,42-257-30268,"TUGGLE, A. M. ET AL #1","TUGGLE, A. M. ET AL",1,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41811,-96.16366,,,oil,plugged,plug,,,,1984-02,2001-12,4020,0,RRC well layers + Statewide API data,0
+TX,42-257-30269,DARST UNIT #1,DARST UNIT,1,COBRA OIL & GAS CORPORATION,257,Kaufman,TAWAKONI SOUTH (SMACKOVER),32.77704,-96.16618,,,unknown,plugged,plug,,,,,1984-04,10200,0,RRC well layers + Statewide API data,0
+TX,42-257-30270,DAVIS #1,DAVIS,1,"MILLER, R.A. ENERGY INC.",257,Kaufman,WILDCAT,32.48192,-96.10916,,,unknown,plugged,plug,,,,,1984-05,5400,0,RRC well layers + Statewide API data,0
+TX,42-257-30271,"HENDRICKS, JESSE E. #6","HENDRICKS, JESSE E.",6,"TEXAS CITY REFINING, INC.",257,Kaufman,PRAIRIEVILLE (WOODBINE),32.46769,-96.13859,,,unknown,plugged,plug,,,,,1984-08,3650,0,RRC well layers + Statewide API data,0
+TX,42-257-30272,"MCCORD, W.C. ESTATE #1","MCCORD, W.C. ESTATE",1,SUN EXPLORATION & PRODUCTION CO.,257,Kaufman,WILDCAT,32.70686,-96.18667,,,unknown,plugged,plug,,,,,1984-06,10217,0,RRC well layers + Statewide API data,0
+TX,42-257-30273,MYRICK #1,MYRICK,1,"KASLE ENERGY, INC.",257,Kaufman,WILDCAT,32.42662,-96.13248,,,unknown,plugged,plug,,,,,1984-06,7185,0,RRC well layers + Statewide API data,0
+TX,42-257-30274,MALONEY #2,MALONEY,2,FLYNN ENERGY CORP.,257,Kaufman,WILDCAT,32.58689,-96.08826,,,unknown,plugged,plug,,,,,1984-09,11000,0,RRC well layers + Statewide API data,0
+TX,42-257-30275,FOSTER-MOODY #1,FOSTER-MOODY,1,"BALLARD EXPLORATION COMPANY, INC",257,Kaufman,WILDCAT,32.78835,-96.1712,,,unknown,plugged,plug,,,,,1984-08,9724,0,RRC well layers + Statewide API data,0
+TX,42-257-30276,"KEY, JAMES A. #1","KEY, JAMES A.",1,SHREVEPORT EXPLORATION CO.,257,Kaufman,WILDCAT,32.45678,-96.14678,,,unknown,plugged,plug,,,,,1984-09,4300,0,RRC well layers + Statewide API data,0
+TX,42-257-30277,ALLEN UNIT #1,ALLEN UNIT,1,ORION ENERGY CORPORATION,257,Kaufman,WILDCAT,32.502,-96.13977,,,unknown,plugged,plug,,,,,1984-09,4210,0,RRC well layers + Statewide API data,0
+TX,42-257-30278,STEPHENSON #1,STEPHENSON,1,MAYNARD OIL CO.,257,Kaufman,WILDCAT,32.54935,-96.11858,,,unknown,plugged,plug,,,,,1984-08,5200,0,RRC well layers + Statewide API data,0
+TX,42-257-30279,MYRICK #2,MYRICK,2,"KASLE ENERGY, INC.",257,Kaufman,WILDCAT,32.42657,-96.13342,,,unknown,plugged,plug,,,,,1984-08,836,0,RRC well layers + Statewide API data,0
+TX,42-257-30281,"NORMAN, A.G. #1","NORMAN, A.G.",1,SHREVEPORT EXPLORATION CO.,257,Kaufman,WILDCAT,32.51784,-96.08811,,,unknown,plugged,plug,,,,,1984-09,5500,0,RRC well layers + Statewide API data,0
+TX,42-257-30282,FOSTER-MOODY #1X,FOSTER-MOODY,1X,"BALLARD EXPLORATION COMPANY, INC",257,Kaufman,WILDCAT,32.78884,-96.17065,,,unknown,plugged,plug,,,,,1984-10,9876,0,RRC well layers + Statewide API data,0
+TX,42-257-30283,MALDA HANNA ET AL UNIT #1,MALDA HANNA ET AL UNIT,1,"ROWAN, AL",257,Kaufman,WILDCAT,32.45102,-96.18686,,,unknown,plugged,plug,,,,,1984-09,3938,0,RRC well layers + Statewide API data,0
+TX,42-257-30284,KISER #1,KISER,1,"MILLER, R. A. ENERGY, INC.",257,Kaufman,WILDCAT,32.47599,-96.11764,,,unknown,plugged,plug,,,,,1984-11,3810,0,RRC well layers + Statewide API data,0
+TX,42-257-30285,BRIN ESTATE #1,BRIN ESTATE,1,TXO PRODUCTION CORP.,257,Kaufman,WILDCAT,32.48267,-96.14792,,,unknown,plugged,plug,,,,,1985-06,4260,0,RRC well layers + Statewide API data,0
+TX,42-257-30286,PENN-SMITH #1,PENN-SMITH,1,"PENN RESOURCES, INC.",257,Kaufman,WILDCAT,32.80394,-96.14816,,,unknown,plugged,plug,,,,,1985-04,10000,0,RRC well layers + Statewide API data,0
+TX,42-257-30287,CLAYBROOK #1,CLAYBROOK,1,ALLIANCE OIL&GAS PROGRAM#01-1984,257,Kaufman,HAM GOSSETT (WILLIAMS LSVLE.),32.4182,-96.14645,,,oil,plugged,plug,,,,1984-12,1994-09,3800,0,RRC well layers + Statewide API data,0
+TX,42-257-30291,"TUGGLE, A. M. ET AL #2","TUGGLE, A. M. ET AL",2,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41711,-96.16644,,,oil,active,well,,,,1985-01,,3800,0,RRC well layers + Statewide API data,0
+TX,42-257-30292,HAMITER-JOHNSON #1,HAMITER-JOHNSON,1,SUNLIGHT ENERGY CORP.,257,Kaufman,WILDCAT,32.3597,-96.27344,,,unknown,plugged,plug,,,,,1984-12,3470,0,RRC well layers + Statewide API data,0
+TX,42-257-30293,"HOUSTON, MARY ROBERTS #1","HOUSTON, MARY ROBERTS",1,OUTLINE OIL CORPORATION,257,Kaufman,WILDCAT,32.81785,-96.11198,,,unknown,plugged,plug,,,,,1985-01,5080,0,RRC well layers + Statewide API data,0
+TX,42-257-30294,"DAVIS, R. H. #2","DAVIS, R. H.",2,SHREVEPORT EXPLORATION CO.,257,Kaufman,WILDCAT,32.46175,-96.14756,,,unknown,plugged,plug,,,,,1985-01,4300,0,RRC well layers + Statewide API data,0
+TX,42-257-30296,FLOWERS #1,FLOWERS,1,"SMITH, V. C. SERVICES",257,Kaufman,"HAM GOSSETT, NE. (LSVLE., LO.)",32.44783,-96.1359,,,oil,plugged,plug,,,,1985-03,2018-07,3906,0,RRC well layers + Statewide API data,0
+TX,42-257-30297,"BREWER, W.C. #1A","BREWER, W.C.",1A,DE LOS INTERNATIONAL,257,Kaufman,WILDCAT,32.41023,-96.40093,,,unknown,plugged,plug,,,,,1989-09,2780,0,RRC well layers + Statewide API data,0
+TX,42-257-30298,SHELTON SMK #1,SHELTON SMK,1,SUNLIGHT ENERGY CORP.,257,Kaufman,,32.39808,-96.24323,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30299,"HENDRICKS ""C"" #1","HENDRICKS ""C""",1,TXO PRODUCTION CORP.,257,Kaufman,WILDCAT,32.47661,-96.1346,,,unknown,plugged,plug,,,,,1985-04,4260,0,RRC well layers + Statewide API data,0
+TX,42-257-30300,BAUSCH SMK #1,BAUSCH SMK,1,SUNLIGHT ENERGY CORP.,257,Kaufman,,32.36667,-96.25946,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30301,"WHITAKER, A.D. ESTATE #1","WHITAKER, A.D. ESTATE",1,"KEY PRODUCTION CO., INC.",257,Kaufman,"HAM GOSSETT, EAST",32.41565,-96.14407,,,unknown,plugged,plug,,,,,1985-08,3344,0,RRC well layers + Statewide API data,0
+TX,42-257-30302,LAGOW #1,LAGOW,1,"BURNS, J BROWN OPERATING CO.",257,Kaufman,WILDCAT,32.48568,-96.17782,,,unknown,plugged,plug,,,,,1985-05,3402,0,RRC well layers + Statewide API data,0
+TX,42-257-30303,TRINITY UNIVERSITY #1,TRINITY UNIVERSITY,1,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41433,-96.17004,,,oil,active,well,,,,1985-06,,4033,0,RRC well layers + Statewide API data,0
+TX,42-257-30304,"RUFF, J.H. #1","RUFF, J.H.",1,"ROWAN, AL.",257,Kaufman,HAMM GOSSETT (LEWISVILLE),32.43524,-96.16031,,,unknown,plugged,plug,,,,,1985-05,3450,0,RRC well layers + Statewide API data,0
+TX,42-257-30305,"BREWER, W. C. #2","BREWER, W. C.",2,DE LOS INTERNATIONAL,257,Kaufman,,32.40845,-96.40442,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30306,WALLACE HANNA UNIT #1,WALLACE HANNA UNIT,1,"ROWAN, AL",257,Kaufman,WILDCAT,32.42326,-96.24025,,,unknown,plugged,plug,,,,,1985-06,3528,0,RRC well layers + Statewide API data,0
+TX,42-257-30307,"BUSCH, JAMES H. #1","BUSCH, JAMES H.",1,DE LOS INTERNATIONAL,257,Kaufman,,32.39304,-96.30526,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30308,"JORDAN, VERNON ET AL #1","JORDAN, VERNON ET AL",1,"SOUTHWEST OPERATING, INC.-TYLER",257,Kaufman,HAM GOSSETT (WILLIAMS LSVLE.),32.42689,-96.14913,,,oil,active,well,,,,1985-09,,3400,0,RRC well layers + Statewide API data,0
+TX,42-257-30309,"BREWER, W.C. ""A"" #1","BREWER, W.C. ""A""",1,DE LOS INTERNATIONAL,257,Kaufman,WILDCAT,32.40892,-96.40218,,,unknown,plugged,plug,,,,,1990-08,1600,0,RRC well layers + Statewide API data,0
+TX,42-257-30310,"LUMPKIN, F. E. #1DR","LUMPKIN, F. E.",1DR,"FAIR OIL, LC",257,Kaufman,WALTER FAIR,32.52488,-96.14031,,,unknown,plugged,plug,,,,1985-09,1998-08,4278,0,RRC well layers + Statewide API data,0
+TX,42-257-30311,"MONTGOMERY ""E"" #1","MONTGOMERY ""E""",1,TXO PRODUCTION CORP.,257,Kaufman,WILDCAT,32.4803,-96.11213,,,unknown,plugged,plug,,,,,1985-10,4155,0,RRC well layers + Statewide API data,0
+TX,42-257-30312,COLEMAN UNIT #1,COLEMAN UNIT,1,EAGLE OIL & GAS CO.,257,Kaufman,WILDCAT,32.58912,-96.12316,,,unknown,plugged,plug,,,,,1985-09,4400,0,RRC well layers + Statewide API data,0
+TX,42-257-30313,"FLEMING ""A"" #1","FLEMING ""A""",1,TXO PRODUCTION CORP.,257,Kaufman,,32.44877,-96.14229,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30314,"CALLOWAY, PAT #1","CALLOWAY, PAT",1,"ROWAN, AL",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41596,-96.16864,,,unknown,plugged,plug,,,,,1985-08,4023,0,RRC well layers + Statewide API data,0
+TX,42-257-30315,"WYNNE, ANGUS G. #1","WYNNE, ANGUS G.",1,"ROWAN, AL",257,Kaufman,WILDCAT,32.52904,-96.13175,,,unknown,plugged,plug,,,,,1985-10,4035,0,RRC well layers + Statewide API data,0
+TX,42-257-30316,SCASTA ESTATE #1,SCASTA ESTATE,1,"ROWAN, AL",257,Kaufman,WILDCAT,32.51835,-96.15912,,,unknown,plugged,plug,,,,,1985-10,4139,0,RRC well layers + Statewide API data,0
+TX,42-257-30317,CURRY-BREWER #1,CURRY-BREWER,1,E.T. ENERGY INC.,257,Kaufman,WILDCAT,32.39531,-96.41081,,,unknown,plugged,plug,,,,,1985-11,2631,0,RRC well layers + Statewide API data,0
+TX,42-257-30318,"BOWLING, R. L. UNIT #1","BOWLING, R. L. UNIT",1,SUN EXPLORATION & PRODUCTION CO.,257,Kaufman,WILDCAT,32.80263,-96.17175,,,unknown,plugged,plug,,,,,1986-03,10600,0,RRC well layers + Statewide API data,0
+TX,42-257-30319,BARROW #1,BARROW,1,CRESCENT DRILLING & DEV. INC.,257,Kaufman,WILDCAT,32.83724,-96.1236,,,unknown,plugged,plug,,,,,1986-03,9900,0,RRC well layers + Statewide API data,0
+TX,42-257-30320,CLARK #1SW,CLARK,1SW,"HOUCHIN, O. E. INC.",257,Kaufman,,32.4224,-96.24093,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30321,CLARK #2,CLARK,2,TRITON ENERGY LLC,257,Kaufman,SUNLIGHT (WOODBINE),32.41825,-96.23889,,,oil,plugged,plug,,,,1986-03,2017-10,3137,0,RRC well layers + Statewide API data,0
+TX,42-257-30322,"TUGGLE, A. M. ET AL #3","TUGGLE, A. M. ET AL",3,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41597,-96.16732,,,oil,active,well,,,,1986-04,,4033,0,RRC well layers + Statewide API data,0
+TX,42-257-30323,JORDAN #2,JORDAN,2,KEY PRODUCTION CO.,257,Kaufman,"HAM GOSSETT, EAST",32.42347,-96.14921,,,unknown,plugged,plug,,,,,1986-03,3961,0,RRC well layers + Statewide API data,0
+TX,42-257-30324,CLARK #3,CLARK,3,TRITON ENERGY LLC,257,Kaufman,SUNLIGHT (WOODBINE),32.4223,-96.23798,,,injection,active,swd,,,,2012-06,,3013,0,RRC well layers + Statewide API data,0
+TX,42-257-30325,"TUGGLE, A. M. ET AL #1 B","TUGGLE, A. M. ET AL",1 B,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41454,-96.16736,,,oil,plugged,plug,,,,1986-05,2001-12,3960,0,RRC well layers + Statewide API data,0
+TX,42-257-30326,TRINITY UNIVERSITY #2,TRINITY UNIVERSITY,2,"ROWAN, AL",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41207,-96.16926,,,unknown,plugged,plug,,,,,1986-05,4008,0,RRC well layers + Statewide API data,0
+TX,42-257-30327,POMYKAL NO. 1 #1,POMYKAL NO. 1,1,"GOODGAME, PAUL B.",257,Kaufman,,32.48265,-96.13086,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30328,"RUSSELL ""B"" #1","RUSSELL ""B""",1,PITTS OIL CO.- DALLAS PROD. INC.,257,Kaufman,HAM GOSSETT (WILLIAMS LSVLE),32.40342,-96.1459,,,unknown,plugged,plug,,,,,1986-07,4000,0,RRC well layers + Statewide API data,0
+TX,42-257-30329,DEVLAMING #1,DEVLAMING,1,"POLK & PATTON, INC.",257,Kaufman,WILDCAT,32.41884,-96.2433,,,unknown,plugged,plug,,,,,1986-07,3500,0,RRC well layers + Statewide API data,0
+TX,42-257-30330,"TUGGLE, ANNIE MAE ET AL #1C","TUGGLE, ANNIE MAE ET AL",1C,"ROWAN, AL",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.41583,-96.15688,,,unknown,plugged,plug,,,,,1986-08,3906,0,RRC well layers + Statewide API data,0
+TX,42-257-30331,JESSE E. HENDRICKS OIL UNIT #1,JESSE E. HENDRICKS OIL UNIT,1,"HD OPERATING CO, LLC",257,Kaufman,,32.47839,-96.13232,,,unknown,plugged,plug,,,,1986-09,1988-04,5500,0,RRC well layers + Statewide API data,0
+TX,42-257-30332,THARP #1,THARP,1,"ROWAN, A",257,Kaufman,GOSSETT (LEWISVILLE),32.43965,-96.15064,,,unknown,plugged,plug,,,,,1986-10,4127,0,RRC well layers + Statewide API data,0
+TX,42-257-30333,TRINITY UNIVERSITY #1,TRINITY UNIVERSITY,1,"PITTS OIL CO.-DALLAS PROD., INC.",257,Kaufman,WILDCAT,32.41148,-96.17484,32.41334,-96.17616,unknown,plugged,plug,,,,,1986-10,5600,1,RRC well layers + Statewide API data,0
+TX,42-257-30334,"COURSEY, MAXIE LOUIS #1","COURSEY, MAXIE LOUIS",1,"ROWAN, AL",257,Kaufman,WILDCAT,32.41213,-96.14069,,,unknown,plugged,plug,,,,,1986-11,4024,0,RRC well layers + Statewide API data,0
+TX,42-257-30335,"TUGGLE, A. M. ET AL #1D","TUGGLE, A. M. ET AL",1D,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.42227,-96.16115,,,injection,active,swd,,,,1986-11,,4010,0,RRC well layers + Statewide API data,0
+TX,42-257-30336,"SHRIRO, HELEN J. #1","SHRIRO, HELEN J.",1,PITTS OIL CO-DALLAS PRODUCTION,257,Kaufman,"HAM GOSSETT (PALUXY, LO.)",32.43421,-96.14489,,,unknown,plugged,plug,,,,,1987-03,5206,0,RRC well layers + Statewide API data,0
+TX,42-257-30337,"SHRIRO, HELEN J. ""A"" #1","SHRIRO, HELEN J. ""A""",1,PITTS OIL CO.-DALLAS PROD. INC.,257,Kaufman,,32.43401,-96.14638,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30338,"JORDAN ""A"" #1","JORDAN ""A""",1,"TALBERT, EUGENE OPERATING CO,INC",257,Kaufman,"HAM GOSSETT (PALUXY, LO.)",32.43097,-96.14698,,,oil,plugged,plug,,,,,1995-08,5200,0,RRC well layers + Statewide API data,0
+TX,42-257-30339,MCDOUGALD #1,MCDOUGALD,1,"ROWAN, AL",257,Kaufman,WILDCAT,32.43535,-96.22597,,,unknown,plugged,plug,,,,,1987-05,3568,0,RRC well layers + Statewide API data,0
+TX,42-257-30340,"RUFF, HERMAN #1","RUFF, HERMAN",1,VANNOY & ASSOC. INC,257,Kaufman,HAM GOSSETT (LEWISVILLE),32.43471,-96.16025,,,unknown,plugged,plug,,,,,1987-08,4023,0,RRC well layers + Statewide API data,0
+TX,42-257-30341,IMOGENE PRICE #1,IMOGENE PRICE,1,GLOBAL NATIONAL RESOURCES CORP.,257,Kaufman,WILDCAT,32.79156,-96.19322,,,unknown,plugged,plug,,,,,1987-09,9800,0,RRC well layers + Statewide API data,0
+TX,42-257-30342,"TUGGLE, ANNIE MAE EST. #1","TUGGLE, ANNIE MAE EST.",1,"ROWAN, AL",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.4254,-96.16123,,,oil,plugged,plug,,,,1987-08,2002-10,4025,0,RRC well layers + Statewide API data,0
+TX,42-257-30343,MCPHEARSON ESTATE #1,MCPHEARSON ESTATE,1,"ROWAN, AL",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.4124,-96.16672,,,unknown,plugged,plug,,,,,1987-08,4024,0,RRC well layers + Statewide API data,0
+TX,42-257-30344,"PENN, JOE ET AL #1","PENN, JOE ET AL",1,MOBIL PRODUCING TX & NM INC.,257,Kaufman,WILDCAT,32.63337,-96.34316,,,unknown,plugged,plug,,,,,1988-02,8113,0,RRC well layers + Statewide API data,0
+TX,42-257-30345,"WYNNE, A. ""B"" #9","WYNNE, A. ""B""",9,"FAIR OIL, LC",257,Kaufman,WALTER FAIR (WOODBINE),32.54193,-96.12675,,,unknown,plugged,plug,,,,1987-11,1998-09,4010,0,RRC well layers + Statewide API data,0
+TX,42-257-30346,"FLEMING ""A"" #1","FLEMING ""A""",1,"ROWAN, AL",257,Kaufman,WILDCAT,32.44874,-96.14294,,,unknown,plugged,plug,,,,,1988-03,5212,0,RRC well layers + Statewide API data,0
+TX,42-257-30347,PRATT #1,PRATT,1,"ANDERSON, JAMES K. INC.",257,Kaufman,WILDCAT,32.50507,-96.11307,,,unknown,plugged,plug,,,,,1988-05,5555,0,RRC well layers + Statewide API data,0
+TX,42-257-30348,SMALLWOOD #1,SMALLWOOD,1,TXO PRODUCTION CORP.,257,Kaufman,WILDCAT,32.42822,-96.16622,,,unknown,plugged,plug,,,,,1988-03,10425,0,RRC well layers + Statewide API data,0
+TX,42-257-30349,THARPE-RUTLEDGE #1,THARPE-RUTLEDGE,1,"WARD, CARL & ASSOCIATES, INC.",257,Kaufman,"HAM GOSSETT (GLENROSE A-1, UP)",32.43412,-96.1554,,,oil,plugged,plug,,,,1992-04,1995-02,6500,0,RRC well layers + Statewide API data,0
+TX,42-257-30350,"THARP, N.E. #1","THARP, N.E.",1,"WARD, CARL & ASSOCIATES INC.",257,Kaufman,WILDCAT,32.43857,-96.15737,,,unknown,plugged,plug,,,,,1988-11,7465,0,RRC well layers + Statewide API data,0
+TX,42-257-30351,WILDER & JARVIS #1,WILDER & JARVIS,1,"WILDCO RESOURCES, INC.",257,Kaufman,WILDCAT,32.82492,-96.13622,,,unknown,plugged,plug,,,,,1988-07,9940,0,RRC well layers + Statewide API data,0
+TX,42-257-30352,"LAROE, J.A. #1","LAROE, J.A.",1,BURNEY & HALSTEAD,257,Kaufman,WILDCAT,32.5799,-96.10797,,,unknown,plugged,plug,,,,,1988-10,4402,0,RRC well layers + Statewide API data,0
+TX,42-257-30353,"TUGGLE, A. M. #1","TUGGLE, A. M.",1,"TALBERT, EUGENE OPERATING CO,INC",257,Kaufman,,32.42426,-96.15808,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30354,LAROE #1,LAROE,1,PELTO OIL COMPANY,257,Kaufman,WILDCAT,32.57351,-96.10444,,,unknown,plugged,plug,,,,,1988-10,4422,0,RRC well layers + Statewide API data,0
+TX,42-257-30355,"BALDWIN, JOHN #1","BALDWIN, JOHN",1,GERMANY OIL COMPANY,257,Kaufman,WILDCAT,32.4279,-96.1439,,,unknown,plugged,plug,,,,,1989-09,6400,0,RRC well layers + Statewide API data,0
+TX,42-257-30356,"TUGGLE, J. M. #1","TUGGLE, J. M.",1,GERMANY OIL COMPANY,257,Kaufman,"HAM GOSSETT (RODESSA, UP.)",32.41862,-96.15951,,,unknown,plugged,plug,,,,,1989-07,6400,0,RRC well layers + Statewide API data,0
+TX,42-257-30357,"HARDY, SARAH ESTATE #1","HARDY, SARAH ESTATE",1,"ROWEN, AL",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.42187,-96.16576,,,unknown,plugged,plug,,,,,1989-07,4078,0,RRC well layers + Statewide API data,0
+TX,42-257-30358,"TUGGLE, ANNIE MAE EST. #2","TUGGLE, ANNIE MAE EST.",2,"ROWAN, AL",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.42352,-96.15985,,,unknown,plugged,plug,,,,,1989-09,4097,0,RRC well layers + Statewide API data,0
+TX,42-257-30359,WYNNE-LUMPKIN UNIT #1,WYNNE-LUMPKIN UNIT,1,FAIR OIL COMPANY,257,Kaufman,WALTER FAIR,32.54374,-96.13343,,,oil,plugged,plug,,,,1989-11,1993-06,8005,0,RRC well layers + Statewide API data,0
+TX,42-257-30360,"JORDAN, VERNON ET AL #2","JORDAN, VERNON ET AL",2,"SOUTHWEST OPERATING, INC.-TYLER",257,Kaufman,"HAM GOSSETT, EAST",32.42878,-96.14936,,,injection,active,swd,,,,2009-07,,3913,0,RRC well layers + Statewide API data,0
+TX,42-257-30361,KAUFMAN UNIT #9,KAUFMAN UNIT,9,"HD OPERATING CO, LLC",257,Kaufman,HAM GOSSETT (BACON LIME),32.43098,-96.15495,,,oil,active,well,,,,1990-12,,6560,0,RRC well layers + Statewide API data,0
+TX,42-257-30362,"SMITHERS, ET AL #1","SMITHERS, ET AL",1,"CLAY, JERRY H.",257,Kaufman,"HAM GOSSETT (PALUXY, LO.)",32.44479,-96.14655,,,unknown,plugged,plug,,,,,1990-05,5202,0,RRC well layers + Statewide API data,0
+TX,42-257-30363,"JORDAN, VERNON ET AL #3","JORDAN, VERNON ET AL",3,"SOUTHWEST OPERATING, INC.-TYLER",257,Kaufman,"HAM GOSSETT, EAST",32.43128,-96.14883,,,oil,plugged,plug,,,,1996-03,2010-05,3912,0,RRC well layers + Statewide API data,0
+TX,42-257-30364,HILL #1,HILL,1,SAMEDAN OIL CORPORATION,257,Kaufman,WILDCAT,32.59073,-96.12146,,,unknown,plugged,plug,,,,,1990-06,5605,0,RRC well layers + Statewide API data,0
+TX,42-257-30365,"WYNNE, A. ""D"" #3","WYNNE, A. ""D""",3,"FAIR OIL, LC",257,Kaufman,WALTER FAIR (WOODBINE),32.55138,-96.12538,,,oil,plugged,plug,,,,1990-09,1998-08,4352,0,RRC well layers + Statewide API data,0
+TX,42-257-30366,"HANNA, PAT #1","HANNA, PAT",1,"ROWAN, AL",257,Kaufman,WILDCAT,32.43088,-96.25321,,,unknown,plugged,plug,,,,,1990-09,3565,0,RRC well layers + Statewide API data,0
+TX,42-257-30367,"KELLY, TOM #1","KELLY, TOM",1,EAST TEXAS PIPE,257,Kaufman,WALTER FAIR (WOODBINE),32.55164,-96.12296,,,oil,plugged,plug,,,,1991-02,1998-06,4340,0,RRC well layers + Statewide API data,0
+TX,42-257-30368,"WYNNE, A. ""D"" #4","WYNNE, A. ""D""",4,"FAIR OIL, LC",257,Kaufman,WALTER FAIR (WOODBINE),32.54964,-96.12634,,,oil,plugged,plug,,,,1991-05,1998-08,4360,0,RRC well layers + Statewide API data,0
+TX,42-257-30369,"WYNNE, A. ""G"" #1","WYNNE, A. ""G""",1,FAIR OIL COMPANY,257,Kaufman,WALTER FAIR,32.53057,-96.13647,,,oil,plugged,plug,,,,1991-07,1993-05,5350,0,RRC well layers + Statewide API data,0
+TX,42-257-30370,SPAKES #1,SPAKES,1,"ROWAN, AL",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.44394,-96.14145,,,unknown,plugged,plug,,,,,1991-04,3952,0,RRC well layers + Statewide API data,0
+TX,42-257-30371,TUGGLE-JORDAN UNIT #1,TUGGLE-JORDAN UNIT,1,"SOUTHWEST OPERATING, INC.-TYLER",257,Kaufman,HAM GOSSETT (WILLIAMS LSVLE.),32.42805,-96.15074,,,injection,active,swd,,,,2011-10,,3902,0,RRC well layers + Statewide API data,0
+TX,42-257-30372,"DRUMMOND, ROBERT #1","DRUMMOND, ROBERT",1,AL ROWAN,257,Kaufman,WILDCAT,32.38198,-96.34692,,,unknown,plugged,plug,,,,,1991-08,3500,0,RRC well layers + Statewide API data,0
+TX,42-257-30373,MCDOUGALD #1,MCDOUGALD,1,ORR PRODUCTION COMPANY,257,Kaufman,WILDCAT,32.37203,-96.30436,,,oil,plugged,plug,,,,,1994-09,1027,0,RRC well layers + Statewide API data,0
+TX,42-257-30374,MCDOUGALD #2,MCDOUGALD,2,ORR PRODUCTION CO.,257,Kaufman,WILDCAT,32.37121,-96.30437,,,unknown,plugged,plug,,,,,1994-09,448,0,RRC well layers + Statewide API data,0
+TX,42-257-30375,FICKLING #1,FICKLING,1,BURK ROYALTY CO.,257,Kaufman,WILDCAT,32.45833,-96.13602,,,unknown,plugged,plug,,,,,1993-08,5135,0,RRC well layers + Statewide API data,0
+TX,42-257-30376,"TUGGLE, ANNIE MAE EST. #3","TUGGLE, ANNIE MAE EST.",3,"ROWAN, AL",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.42456,-96.15794,,,oil,plugged,plug,,,,1993-06,2002-09,4086,0,RRC well layers + Statewide API data,0
+TX,42-257-30377,MARTIN #1,MARTIN,1,"THE PICKENS COMPANY, INC.",257,Kaufman,WILDCAT,32.49221,-96.1188,,,unknown,plugged,plug,,,,,1993-08,4205,0,RRC well layers + Statewide API data,0
+TX,42-257-30378,M. CLAYTON UNIT #1,M. CLAYTON UNIT,1,FAIR OIL COMPANY,257,Kaufman,WILDCAT,32.82449,-96.12344,,,unknown,plugged,plug,,,,,1993-09,4900,0,RRC well layers + Statewide API data,0
+TX,42-257-30379,FOX UNIT #1,FOX UNIT,1,"IVY OIL COMPANY, LLC",257,Kaufman,WILDCAT,32.50475,-96.17574,,,unknown,dry,plug,,,,1997-04,,5010,0,RRC well layers + Statewide API data,0
+TX,42-257-30380,GAFFORD #1,GAFFORD,1,"HARLETON OIL & GAS, INC.",257,Kaufman,HAM GOSSETT (LEWISVILLE),32.43782,-96.14612,,,unknown,plugged,plug,,,,,1994-03,3967,0,RRC well layers + Statewide API data,0
+TX,42-257-30381,FOX UNIT #2,FOX UNIT,2,"HOMBRE OIL CO., LD.",257,Kaufman,WILDCAT,32.50398,-96.17423,,,unknown,plugged,plug,,,,,1994-07,5050,0,RRC well layers + Statewide API data,0
+TX,42-257-30382,"DANIEL, B. R. ET AL #1","DANIEL, B. R. ET AL",1,TEXKOMA OIL & GAS CORPORATION,257,Kaufman,WILDCAT PRAIRIEVILLE (WOODBONE),32.48235,-96.13053,,,unknown,plugged,plug,,,,,1994-10,5500,0,RRC well layers + Statewide API data,0
+TX,42-257-30383,WIND RIVER RANCH #1,WIND RIVER RANCH,1,"ROWAN, AL",257,Kaufman,WILDCAT,32.59099,-96.09164,,,unknown,plugged,plug,,,,,1995-02,5558,0,RRC well layers + Statewide API data,0
+TX,42-257-30384,MONTGOMERY #1,MONTGOMERY,1,DALLAS EXPLORATION INC.,257,Kaufman,WILDCAT,32.4856,-96.12012,,,unknown,plugged,plug,,,,,1995-10,5813,0,RRC well layers + Statewide API data,0
+TX,42-257-30385,FOX UNIT #1,FOX UNIT,1,"RICHEY, KELLY E.",257,Kaufman,WILDCAT,32.50405,-96.17607,,,unknown,plugged,plug,,,,,1995-11,5015,0,RRC well layers + Statewide API data,0
+TX,42-257-30386,RECTIFIER #M 58,RECTIFIER,M 58,"KOCH PIPELINE COMPANY, L.P.",257,Kaufman,,32.63726,-96.33054,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30387,GROUND BED M-58 #M 58,GROUND BED M-58,M 58,"KOCH PIPELINE COMPANY, L.P.",257,Kaufman,,32.64548,-96.33392,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30388,"PEARSON, BILLY #1","PEARSON, BILLY",1,"DALLAS PRODUCTION, INC.",257,Kaufman,WILDCAT,32.45321,-96.14871,,,unknown,plugged,plug,,,,,1996-11,4340,0,RRC well layers + Statewide API data,0
+TX,42-257-30389,RECTIFIER #M9 4,RECTIFIER,M9 4,"KOCH REFINING COMPANY, L.P.",257,Kaufman,,32.41029,-96.33662,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30390,RECTIFIER #M8 5,RECTIFIER,M8 5,"KOCH REFINING COMPANY, L.P.",257,Kaufman,,32.70908,-96.33681,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30391,BAILEY UNIT #1,BAILEY UNIT,1,"ANDERSON PRODUCING, INC.",257,Kaufman,WILDCAT,32.45721,-96.22033,,,unknown,plugged,plug,,,,,1997-02,3200,0,RRC well layers + Statewide API data,0
+TX,42-257-30392,GORDON #1,GORDON,1,PATRICK OPERATING CO. INC. (A),257,Kaufman,WILDCAT,32.58436,-96.11501,,,unknown,plugged,plug,,,,,1999-12,4411,0,RRC well layers + Statewide API data,0
+TX,42-257-30393,SHAW UNIT #1,SHAW UNIT,1,"HARPER, WAYNE",257,Kaufman,WILDCAT,32.44295,-96.15333,,,unknown,plugged,plug,,,,,2001-02,4052,0,RRC well layers + Statewide API data,0
+TX,42-257-30394,JOHNSON UNIT #1,JOHNSON UNIT,1,"HARPER, WAYNE",257,Kaufman,WILDCAT,32.44105,-96.15727,,,unknown,plugged,plug,,,,,2001-11,4150,0,RRC well layers + Statewide API data,0
+TX,42-257-30395,GB RJ-66 #66,GB RJ-66,66,TXU FUEL COMPANY,257,Kaufman,,32.8089,-96.12325,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30396,GB O3-3-02 #2,GB O3-3-02,2,TXU LONE STAR PIPELINE,257,Kaufman,,32.70155,-96.31495,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30397,GB O3-3-07 #7,GB O3-3-07,7,TXU LONE STAR PIPELINE,257,Kaufman,,32.63382,-96.31098,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30398,GROOM #1,GROOM,1,"HARPER, WAYNE",257,Kaufman,HAM GOSSETT (WOODBINE),32.4413,-96.14507,,,unknown,plugged,plug,,,,,2002-07,3950,0,RRC well layers + Statewide API data,0
+TX,42-257-30399,BATES #1,BATES,1,EXPLORER PIPELINE COMPANY,257,Kaufman,,32.64324,-96.08775,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30400,GB RR-47 #47,GB RR-47,47,TXU LONE STAR PIPELINE,257,Kaufman,,32.6894,-96.14589,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30401,FOX E. J. #1,FOX E. J.,1,"GRAWARD OPERATING, INC.",257,Kaufman,WILDCAT,32.5668,-96.09919,,,unknown,plugged,plug,,,,,2003-05,5500,0,RRC well layers + Statewide API data,0
+TX,42-257-30402,GB D-25 #25,GB D-25,25,TXU LONE STAR PIPELINE,257,Kaufman,,32.67903,-96.38978,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30403,JORDAN #1,JORDAN,1,"HARPER, WAYNE",257,Kaufman,"HAM GOSSETT, EAST",32.42477,-96.14674,,,unknown,plugged,plug,,,,,2005-06,3950,0,RRC well layers + Statewide API data,0
+TX,42-257-30404,GB D-40 #40,GB D-40,40,ATMOS ENERGY CORPORATION,257,Kaufman,,32.60834,-96.24703,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30405,GB D-20 #20,GB D-20,20,ATMOS PIPELINE - TEXAS,257,Kaufman,,32.57095,-96.1761,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30406,ROOSTH-GENECON #1,ROOSTH-GENECON,1,PEAK ENERGY CORPORATION,257,Kaufman,WILDCAT,32.36156,-96.44437,,,unknown,plugged,plug,,,,,2006-05,704,0,RRC well layers + Statewide API data,0
+TX,42-257-30407,ROOSTH-GENECOV 3 #3,ROOSTH-GENECOV 3,3,PEAK ENERGY CORPORATION,257,Kaufman,WILDCAT,32.36161,-96.42741,,,unknown,plugged,plug,,,,,2006-06,703,0,RRC well layers + Statewide API data,0
+TX,42-257-30408,ROOSTH-GENECOV 2 #2,ROOSTH-GENECOV 2,2,PEAK ENERGY CORPORATION,257,Kaufman,WILDCAT,32.3616,-96.43583,,,unknown,plugged,plug,,,,,2006-07,703,0,RRC well layers + Statewide API data,0
+TX,42-257-30409,ESPERANZA #1,ESPERANZA,1,"XPLORE OPERATING, LLC",257,Kaufman,WALTER FAIR,32.52865,-96.13672,,,unknown,plugged,plug,,,,,2010-04,5500,0,RRC well layers + Statewide API data,0
+TX,42-257-30410,D-42 #1,D-42,1,"ATMOS ENERGY CORP., MID-TEX DIV.",257,Kaufman,,32.63708,-96.30598,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30411,DD-05 #1,DD-05,1,"ATMOS ENERGY CORP., MID-TEX DIV.",257,Kaufman,,32.76155,-96.49398,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30412,"HENRY, M.V. #3","HENRY, M.V.",3,"BASA RESOURCES, INC.",257,Kaufman,"HAM GOSSETT (PALUXY,LO.)",32.40088,-96.15263,,,unknown,plugged,plug,,,,,2012-01,5120,0,RRC well layers + Statewide API data,0
+TX,42-257-30413,DAVIS #1,DAVIS,1,"BASA RESOURCES, INC.",257,Kaufman,WILDCAT,32.48999,-96.14037,,,unknown,plugged,plug,,,,,2012-02,4282,0,RRC well layers + Statewide API data,0
+TX,42-257-30414,AKIN #1,AKIN,1,BEVERLY HILLBILLY OPERATING LLC,257,Kaufman,,32.76847,-96.17565,32.7686,-96.17573,oil,plugged,plug,,,,,,10001,1,RRC well layers + Statewide API data,0
+TX,42-257-30415,03-3-01 #1,03-3-01,1,"ATMOS ENERGY CORP., MID-TEX DIV.",257,Kaufman,,32.74381,-96.31731,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30416,KEY #1,KEY,1,"SUNLAND PRODUCTION COMPANY, INC.",257,Kaufman,WILDCAT,32.44538,-96.14006,,,unknown,plugged,plug,,,,,2013-03,4000,0,RRC well layers + Statewide API data,0
+TX,42-257-30417,D-44 #D044,D-44,D044,ATMOS PIPELINE - TEXAS,257,Kaufman,,32.65399,-96.33782,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30418,O29-20 #292,O29-20,292,ATMOS PIPELINE - TEXAS,257,Kaufman,,32.59224,-96.4266,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30419,D17-03 #D170,D17-03,D170,ATMOS PIPELINE - TEXAS,257,Kaufman,,32.80695,-96.48298,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30420,D #20,D,20,"ATMOS ENERGY CORP., MID-TEX DIV.",257,Kaufman,,32.57192,-96.17568,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30421,"WILLIAMS, C.P. #5","WILLIAMS, C.P.",5,"HD OPERATING CO, LLC",257,Kaufman,"HAM GOSSETT (PALUXY, LO.)",32.39735,-96.15929,,,oil,active,well,,,,2013-10,,5200,0,RRC well layers + Statewide API data,0
+TX,42-257-30422,DD #9,DD,9,"ATMOS ENERGY CORP., MID-TEX DIV.",257,Kaufman,,32.77535,-96.35144,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30423,DD #4,DD,4,"ATMOS ENERGY CORP., MID-TEX DIV.",257,Kaufman,,32.76818,-96.4525,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30424,MP 286.17 CP UNIT #1CP #1,MP 286.17 CP UNIT #1CP,1,EXPLORER PIPELINE COMPANY,257,Kaufman,,32.69744,-96.11181,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30425,MP 294.14 CP UNIT #1CP #1,MP 294.14 CP UNIT #1CP,1,EXPLORER PIPELINE COMPANY,257,Kaufman,,32.80178,-96.16314,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30426,MP 283.25 CP UNIT #1CP #1,MP 283.25 CP UNIT #1CP,1,EXPLORER PIPELINE COMPANY,257,Kaufman,,32.65725,-96.10038,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30427,BRYANT OIL UNIT #1,BRYANT OIL UNIT,1,"O'BENCO, INC.",257,Kaufman,"TAWAKONI, SOUTH (SMACKOVER)",32.77022,-96.17247,32.77074,-96.17083,unknown,plugged,plug,,,,2015-04,2019-04,10037,1,RRC well layers + Statewide API data,0
+TX,42-257-30429,CRAIG AKIN UNIT #1,CRAIG AKIN UNIT,1,"O'BENCO, INC.",257,Kaufman,,32.76835,-96.17565,32.76425,-96.18281,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-257-30430,S15 FM 1388 CP #1,S15 FM 1388 CP,1,ENTERPRISE PRODUCTS OPERATINGLLC,257,Kaufman,,32.50385,-96.33631,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30431,SEAWAY MP 252.39 #1CP,SEAWAY MP 252.39,1CP,ENTERPRISE PRODUCTS OPERATINGLLC,257,Kaufman,,32.40991,-96.33707,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30432,DAVIS #1,DAVIS,1,"DOUGHTIE OPERATING COMPANY, LLC",257,Kaufman,WILDCAT,32.41382,-96.31638,,,unknown,plugged,plug,,,,,2018-07,8900,0,RRC well layers + Statewide API data,0
+TX,42-257-30433,PRIDDY 'A' #1,PRIDDY 'A',1,"MACHIN & ASSOCIATES, INC.",257,Kaufman,WALTER FAIR,32.52339,-96.14011,,,oil,plugged,plug,,,,2019-03,2024-12,5279,0,RRC well layers + Statewide API data,0
+TX,42-257-30434,MP 280.34 #1,MP 280.34,1,EXPLORER PIPELINE COMPANY,257,Kaufman,,32.62241,-96.08297,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30435,MP 282.21 #1,MP 282.21,1,EXPLORER PIPELINE COMPANY,257,Kaufman,,32.6434,-96.09419,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30436,DAVIS #1,DAVIS,1,WALKER OPERATING COMPANY,257,Kaufman,,32.53347,-96.2526,32.53346,-96.2526,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30437,CLEMMO #1,CLEMMO,1,WALKER OPERATING COMPANY,257,Kaufman,,32.47798,-96.19821,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30438,CLEMMO #2,CLEMMO,2,WALKER OPERATING COMPANY,257,Kaufman,,32.47534,-96.19821,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30439,DAVIS #2,DAVIS,2,WALKER OPERATING COMPANY,257,Kaufman,"HAM GOSSETT (PALUXY, LO.)",32.52915,-96.24807,,,unknown,plugged,plug,,,,,2022-12,4750,0,RRC well layers + Statewide API data,0
+TX,42-257-30440,DAVIS #3,DAVIS,3,WALKER OPERATING COMPANY,257,Kaufman,,32.52913,-96.24782,32.52914,-96.24783,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30442,JEFF #1,JEFF,1,WALKER OPERATING COMPANY,257,Kaufman,HAM GOSSETT (LEWISVILLE),32.53281,-96.25148,,,unknown,plugged,plug,,,,,2023-01,3150,0,RRC well layers + Statewide API data,0
+TX,42-257-30443,S1-262.67 #1,S1-262.67,1,ENTERPRISE PRODUCTS TEXAS OP LLC,257,Kaufman,,32.55884,-96.33389,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30444,S1-270 #1,S1-270,1,ENTERPRISE PRODUCTS TEXAS OP LLC,257,Kaufman,,32.6653,-96.33801,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30445,PRAIRIE SMOKE #1,PRAIRIE SMOKE,1,"MUD CREEK OPERATING, LLC",257,Kaufman,PRAIRIEVILLE (WOODBINE),32.45566,-96.15324,,,unknown,plugged,plug,,,,,2023-11,3750,0,RRC well layers + Statewide API data,0
+TX,42-257-30446,D-40 #1,D-40,1,ATMOS PIPELINE - TEXAS,257,Kaufman,,32.60771,-96.24566,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30447,D-42 #1,D-42,1,ATMOS PIPELINE - TEXAS,257,Kaufman,,32.6373,-96.30653,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30448,BROWN #1,BROWN,1,GUARDIAN OPERATING LLC,257,Kaufman,,32.80058,-96.14856,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-30449,S1-MP 269.215 #1,S1-MP 269.215,1,ENTERPRISE PRODUCTS OPERATINGLLC,257,Kaufman,,32.65307,-96.33823,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-80001,"TUGGLE, J. M. #9 #3","TUGGLE, J. M. #9",3,"HUMPHREY, THOS.D. OIL PROP.,INC.",257,Kaufman,HAM GOSSETT (BACON LIME),32.42779,-96.15553,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-80005,"GLENN, FLOSSIE #1","GLENN, FLOSSIE",1,"ROWAN-UNGERECHT, INC.",257,Kaufman,HAM GOSSETT (WILLIAMS LSVLE.),32.39891,-96.14947,,,oil,plugged,plug,,,,1958-08,1988-07,3320,0,RRC well layers + Statewide API data,0
+TX,42-257-80019,"SHRIRO, HELEN J. #1B","SHRIRO, HELEN J.",1B,"HUMPHREY, T.D. JR. & SON",257,Kaufman,,32.4366,-96.1483,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-257-80027,BATEMAN #1,BATEMAN,1,"ALTUS L.S., INC.",257,Kaufman,,32.41149,-96.31671,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
