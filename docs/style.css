@@ -258,6 +258,7 @@ body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 #rpCsv .ico,#rpPhotos .ico{color:var(--accent)} .btn:disabled{opacity:.45}
 .center{text-align:center}
 #sheet.peek .wsub,#sheet.peek .wtitle~*{visibility:hidden}
+#sheet.peek .wtitle{font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* Legend = full-width footer under the map (Google's logo/terms sit on the map edge just above, as their terms require) */
 :root{--legh:46px}
 #map{bottom:var(--legh)}
