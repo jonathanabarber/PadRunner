@@ -340,7 +340,7 @@ def run():
                 check(n329 > 5000, f"[{mode}] zoomed into Midland Co. loads its older wells ({n329})")
                 check(page.evaluate("window.__nwf.S.filters.hide.plug") is True, f"[{mode}] plugged wells hidden by default")
                 page.fill("#q", "hutt"); page.wait_for_selector(".awres .item.lease", timeout=6000)
-                check("all texas leases" in page.inner_text("#results").lower(), f"[{mode}] search lists matching leases statewide")
+                check("all leases" in page.inner_text("#results").lower(), f"[{mode}] search lists matching leases statewide")
                 page.click(".awres .item.lease >> nth=0"); page.wait_for_timeout(800)
                 check(page.evaluate("document.querySelector('#sheet').classList.contains('open')"), f"[{mode}] tapping a lease opens it")
                 page.screenshot(path=f"{SHOTS}/lease_{mode}.png")

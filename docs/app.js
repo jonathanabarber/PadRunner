@@ -196,20 +196,30 @@ async function awSearchIdx(prefix) {
   const pr = fetch(`data/s/${encodeURIComponent(prefix)}.json`).then(r => r.ok ? r.json() : []).catch(() => []);
   AW.sIdx.set(prefix, pr); return pr;
 }
+const wnHint = q => { const m = q.match(/#\s*([A-Za-z0-9-]+)\s*$/); return m ? m[1] : ''; };
 async function awSearch(q) {
+  q = q.replace(/#\s*[A-Za-z0-9-]+\s*$/, ' ');                     // "#2H" is a well number, not part of the lease name
   const toks = q.toUpperCase().match(/[A-Z0-9]+/g) || []; const main = toks.filter(t => t.length >= 2 && /^[A-Z]/.test(t)).sort((a, b) => b.length - a.length)[0];
   if (!main) return [];
   const list = await awSearchIdx(main.slice(0, 2));
   const words = n => n.toUpperCase().match(/[A-Z0-9]+/g) || [];
-  return list.filter(e => { const ws = words(e[0]); return toks.every(t => ws.some(x => x.startsWith(t))); });
+  const hits = n => { const ws = words(n); return toks.filter(t => ws.some(x => x.startsWith(t))).length; };
+  const exact = list.filter(e => hits(e[0]) === toks.length);
+  if (exact.length || toks.length < 3) return exact;
+  // Nothing exact: allow one word off (e.g. "PP" vs "AP") as long as the main word matches
+  const close = list.filter(e => words(e[0]).some(x => x.startsWith(main)) && hits(e[0]) >= toks.length - 1);
+  close.close = true; return close;
 }
-async function openLease(name, key) {
+async function openLease(name, key, wn) {
   const ws = (await awLoad(key)).filter(w => w.lease === name);
   const sc = SC_OF[key.slice(0, 2)] || '42', cc = key.slice(2);
   const pw = permitWells.filter(w => w.lease === name && apiKey(w.api).startsWith(sc + cc));
   const all = pw.concat(ws);
   if (!all.length) return toast('No wells found for that name');
   if (all.length === 1) return selectWell(all[0].sid, true);
+  const nz = x => String(x || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+  const one = wn && all.filter(w => nz(w.well_no) === nz(wn));
+  if (one && one.length === 1) return selectWell(one[0].sid, true);
   const b = AW.idx && AW.idx[key];
   showWellList(`${name}`, `${all.length} wells · ${b ? b[6] : cc} Co.${key.startsWith('TX') ? '' : ', ' + key.slice(0, 2)} · tap the one you want`, all, true);
 }
@@ -1064,7 +1074,7 @@ function search(q) {
       const dist = e => myPos ? miles(myPos.lat, myPos.lon, e[3], e[4]) : 0;
       L.sort((a, b) => (dist(a) - dist(b)) || (b[6] - a[6]));
       const box = document.createElement('div'); box.className = 'awres';
-      if (L.length) box.innerHTML = `<div class="sechead">All Texas leases</div>` + L.slice(0, 30).map(e => `<button class="item lease" data-lease="${esc(e[0])}" data-key="${e[1]}"><span class="sw" style="background:${e[6] ? '#fff' : COLORS.plug}"></span>
+      if (L.length) box.innerHTML = `<div class="sechead">${list.close ? 'Close matches' : 'All leases'}</div>` + L.slice(0, 30).map(e => `<button class="item lease" data-lease="${esc(e[0])}" data-key="${e[1]}"><span class="sw" style="background:${e[6] ? '#fff' : COLORS.plug}"></span>
         <span class="main"><div class="t">${esc(e[0])}</div><div class="s">${esc(e[5] || '')} · ${esc(cn(e[1]))}</div></span>
         <span class="r">${e[2]} well${e[2] === 1 ? '' : 's'}${e[6] !== e[2] ? `<br><small>${e[6]} active</small>` : ''}${myPos ? '<br>' + fmtMi(dist(e)) : ''}</span></button>`).join('')
         + (L.length > 30 ? `<div class="empty">${L.length - 30} more leases · keep typing</div>` : '');
@@ -1072,7 +1082,7 @@ function search(q) {
       if (!box.innerHTML) return;
       const emp = out.querySelector('.empty'); if (emp && /No matching|No matches/.test(emp.textContent)) emp.remove();
       out.appendChild(box);
-      box.querySelectorAll('.item.lease').forEach(b => b.onclick = () => { out.classList.add('hidden'); $('#q').blur(); openLease(b.dataset.lease, b.dataset.key); });
+      box.querySelectorAll('.item.lease').forEach(b => b.onclick = () => { out.classList.add('hidden'); $('#q').blur(); openLease(b.dataset.lease, b.dataset.key, wnHint(keep)); });
     });
   }
 }
