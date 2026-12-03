@@ -633,7 +633,7 @@ OK,35-037-00635,Horseman #25-1A,Horseman,25-1A,GIBSON LES,037,Creek,,35.659642,-
 OK,35-037-00636,YAHOLA #1,YAHOLA,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.652959,-96.32634,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-00637,VENEL #2,VENEL,2,OTC/OCC NOT ASSIGNED,037,Creek,,35.651178,-96.39527,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-00638,VENEL #1,VENEL,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.647552,-96.38861,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-00639,Horseman #25-3,Horseman,25-3,GIBSON LES,037,Creek,,35.655697,-96.422297,,,oil_gas,drilling,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
+OK,35-037-00639,Horseman #25-3,Horseman,25-3,GIBSON LES,037,Creek,,35.655697,-96.422297,,,oil_gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-00640,ADELINE #1,ADELINE,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.6403,-96.39749,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-00641,S LEVEN #1,S LEVEN,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.645734,-96.38637,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-00642,JOE ABRAHAM #2,JOE ABRAHAM,2,BILLINGSLEA F R ESTATE,037,Creek,,35.65843,-96.39749,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -5326,7 +5326,7 @@ OK,35-037-05585,MCGUIRE MARCUS #1,MCGUIRE MARCUS,1,LAMAMCO DRILLING COMPANY,037,
 OK,35-037-05586,SOLINA LAND #1,SOLINA LAND,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.070214,-96.09527,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-05587,LAND WILLIE #2,LAND WILLIE,2,OTC/OCC NOT ASSIGNED,037,Creek,,36.070214,-96.094154,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-05588,COOPER BOB #2,COOPER BOB,2,OTC/OCC NOT ASSIGNED,037,Creek,,36.029257,-96.183593,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-05589,BEILY DARRISAW #5-DD,BEILY DARRISAW,5-DD,MAGNOLIA PETROLEUM LTD,037,,,35.978929,-96.61668,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-05589,BEILY DARRISAW #5-DD,BEILY DARRISAW,5-DD,MAGNOLIA PETROLEUM LTD,037,,,35.978929,-96.61668,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-05590,B. DERRISAW #6,B. DERRISAW,6,OAKLAND PETROLEUM OPERATING CO INC,037,Creek,,35.97525,-96.615389,,,swd,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-05591,BEELY DARRISAW #7,BEELY DARRISAW,7,OTC/OCC NOT ASSIGNED,037,Creek,,35.974306,-96.615417,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-05592,DERRISAW B #9,DERRISAW B,9,OTC/OCC NOT ASSIGNED,037,Creek,,35.975303,-96.61222,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -9600,7 +9600,7 @@ OK,35-037-10215,BARTLETT #6,BARTLETT,6,THOMAS E L,037,Creek,,36.038009,-96.39273
 OK,35-037-10216,KOCH #5,KOCH,5,THOMAS E L,037,Creek,,36.039822,-96.392733,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10217,KOCH #1,KOCH,1,EARL OIL INC,037,Creek,,36.039822,-96.388269,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10218,KOCH #2,KOCH,2,EARL OIL INC,037,Creek,,36.039822,-96.390501,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-10219,KOCH #4,KOCH,4,EARL OIL INC,037,Creek,,36.041635,-96.394965,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-10219,KOCH (SE MANFORD SU) #4,KOCH (SE MANFORD SU),4,EARL OIL INC,037,Creek,,36.041635,-96.394965,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10220,RAMEY (RAMEY 1) #2,RAMEY (RAMEY 1),2,THOMAS OIL COMPANY LLC,037,Creek,,36.110444,-96.557642,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10221,RAMEY #3,RAMEY,3,THOMAS OIL COMPANY LLC,037,Creek,,36.110443,-96.559876,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10222,RAMEY #4,RAMEY,4,THOMAS OIL COMPANY LLC,037,Creek,,36.10863,-96.559876,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -9999,10 +9999,10 @@ OK,35-037-10622,ARRINGTON #1,ARRINGTON,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.0434
 OK,35-037-10623,ATKINS ALICE #1,ATKINS ALICE,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.040725,-96.376022,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10624,WEST LOUISE #1,WEST LOUISE,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.04163,-96.383834,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10625,SURBER #2,SURBER,2,CARTLEDGE & CARTLEDGE OIL COMPANY INC,037,Creek,,36.044222,-96.381683,,,swd,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-10626,KING JNO #2,KING JNO,2,OTC/OCC NOT ASSIGNED,037,Creek,,36.03257,-96.397197,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-10626,JOHN KING #2,JOHN KING,2,OTC/OCC NOT ASSIGNED,037,Creek,,36.03257,-96.397197,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10627,WOODFORK LULU #1,WOODFORK LULU,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.039822,-96.390501,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-10628,WOODFORK #1,WOODFORK,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.045261,-96.388269,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-10629,JONES BENJ #1,JONES BENJ,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.03257,-96.394965,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-10628,WOODFORK #1,WOODFORK,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.045261,-96.388269,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-10629,BENJAMIN JONES #1,BENJAMIN JONES,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.03257,-96.394965,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10630,DILL-CENTRAL CO #1,DILL-CENTRAL CO,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.036196,-96.397197,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10631,TURNER #1,TURNER,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.039822,-96.397197,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-10632,SYLVESTER FIELDS #1,SYLVESTER FIELDS,1,STATE FUND PLUGGING,037,Creek,,36.039821,-96.403892,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -10689,7 +10689,7 @@ OK,35-037-11323,SHELLEY #1,SHELLEY,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.996152,-
 OK,35-037-11324,JONES WILLIAM #2,JONES WILLIAM,2,OTC/OCC NOT ASSIGNED,037,Creek,,35.990713,-96.611106,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11325,HAMILTON GERTRUDE #1,HAMILTON GERTRUDE,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.990713,-96.617798,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11326,SULLOLY JONES #7,SULLOLY JONES,7,UMBERHAM OIL COMPANY INC,037,Creek,,35.997965,-96.606644,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-11327,JONES S #8,JONES S,8,UMBERHAM OIL COMPANY INC,037,Creek,,35.996875,-96.605272,,,other,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-11327,S JONES (JONES S) #8,S JONES (JONES S),8,UMBERHAM OIL COMPANY INC,037,Creek,,35.996875,-96.605272,,,other,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11328,SULLOLY JONES #9,SULLOLY JONES,9,UMBERHAM OIL COMPANY INC,037,Creek,,35.999778,-96.602183,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11329,ERVIN TOM O #1,ERVIN TOM O,1,C N OPERATING COMPANY,037,Creek,,35.990944,-96.589083,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11330,WHEELER F M #12,WHEELER F M,12,OTC/OCC NOT ASSIGNED,037,Creek,,35.998222,-96.593222,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -11188,14 +11188,14 @@ OK,35-037-11847,SPOCOGEE E #5,SPOCOGEE E,5,OTC/OCC NOT ASSIGNED,037,Creek,,36.03
 OK,35-037-11848,MILLS GLENN SD #13-B,MILLS GLENN SD,13-B,OTC/OCC NOT ASSIGNED,037,Creek,,36.032093,-96.078556,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11849,MILLS GLENN SD #15,MILLS GLENN SD,15,OTC/OCC NOT ASSIGNED,037,Creek,,36.033,-96.068512,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11850,MILLS GLENN SD #16,MILLS GLENN SD,16,OTC/OCC NOT ASSIGNED,037,Creek,,36.032094,-96.072976,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-11851,MILLS GLENN SD #16B,MILLS GLENN SD,16B,OTC/OCC NOT ASSIGNED,037,Creek,,36.032093,-96.076324,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-11851,MILLS GLENN SU #16B,MILLS GLENN SU,16B,OTC/OCC NOT ASSIGNED,037,Creek,,36.032093,-96.076324,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11852,MILLS GLENN SD #17,MILLS GLENN SD,17,OTC/OCC NOT ASSIGNED,037,Creek,,36.033,-96.07744,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11853,MILLS GLENN SD #18,MILLS GLENN SD,18,OTC/OCC NOT ASSIGNED,037,Creek,,36.032999,-96.081904,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11854,MILLS GLENN SD #24,MILLS GLENN SD,24,OTC/OCC NOT ASSIGNED,037,Creek,,36.036626,-96.072976,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-11855,MILLS GLENN SD #15W,MILLS GLENN SD,15W,OTC/OCC NOT ASSIGNED,037,Creek,,36.034813,-96.070744,,,other,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-11855,MILLS GLENN SU #15W,MILLS GLENN SU,15W,OTC/OCC NOT ASSIGNED,037,Creek,,36.034813,-96.070744,,,other,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11856,MILLS GLENN SD #26,MILLS GLENN SD,26,OTC/OCC NOT ASSIGNED,037,Creek,,36.035719,-96.081904,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11857,MILLS GLENN SD #25,MILLS GLENN SD,25,OTC/OCC NOT ASSIGNED,037,Creek,,36.035719,-96.07744,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-11858,MILLS GLENN SD #17W,MILLS GLENN SD,17W,OTC/OCC NOT ASSIGNED,037,Creek,,36.034812,-96.079672,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-11858,MILLS GLENN SU #17W,MILLS GLENN SU,17W,OTC/OCC NOT ASSIGNED,037,Creek,,36.034812,-96.079672,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11859,MILLS GLENN SD #18W,MILLS GLENN SD,18W,OTC/OCC NOT ASSIGNED,037,Creek,,36.032092,-96.08302,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11860,MILLS GLENN SD #19,MILLS GLENN SD,19,OTC/OCC NOT ASSIGNED,037,Creek,,36.033907,-96.068512,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11861,MILLS UNIT #31,MILLS UNIT,31,OTC/OCC NOT ASSIGNED,037,Creek,,36.039345,-96.076324,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -11203,14 +11203,14 @@ OK,35-037-11862,MILLS GLENN SD #19-W,MILLS GLENN SD,19-W,OTC/OCC NOT ASSIGNED,03
 OK,35-037-11863,MILLS GLENN SD #20,MILLS GLENN SD,20,OTC/OCC NOT ASSIGNED,037,Creek,,36.033906,-96.072976,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11864,MILLS GLENN SAND UT #20-W,MILLS GLENN SAND UT,20-W,OTC/OCC NOT ASSIGNED,037,Creek,,36.038438,-96.075208,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11865,MILLS GLENN SD #29W,MILLS GLENN SD,29W,OTC/OCC NOT ASSIGNED,037,Creek,,36.038438,-96.075208,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-11866,MILLS GLENN SD #21W,MILLS GLENN SD,21W,OTC/OCC NOT ASSIGNED,037,Creek,,36.034812,-96.079672,,,other,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-11866,MILLS GLENN SU #21W,MILLS GLENN SU,21W,OTC/OCC NOT ASSIGNED,037,Creek,,36.034812,-96.079672,,,other,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11867,MILLS GLENN SD #21,MILLS GLENN SD,21,OTC/OCC NOT ASSIGNED,037,Creek,,36.033906,-96.07744,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11868,MILLS GLENN SD #21-B,MILLS GLENN SD,21-B,OTC/OCC NOT ASSIGNED,037,Creek,,36.033906,-96.078556,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-11869,MILLS GLENN SD #22W,MILLS GLENN SD,22W,OTC/OCC NOT ASSIGNED,037,Creek,,36.033905,-96.08302,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-11869,MILLS GLENN SU #22W,MILLS GLENN SU,22W,OTC/OCC NOT ASSIGNED,037,Creek,,36.033905,-96.08302,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11870,MILLS GLENN SU #22,MILLS GLENN SU,22,OTC/OCC NOT ASSIGNED,037,Creek,,36.033906,-96.081904,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11871,MILLS GLENN SD #23W,MILLS GLENN SD,23W,OTC/OCC NOT ASSIGNED,037,Creek,,36.034813,-96.070744,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11872,MILLS GLENN SD #24A,MILLS GLENN SD,24A,OTC/OCC NOT ASSIGNED,037,Creek,,36.034813,-96.070744,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-11873,MILLS GLENN SD #24W,MILLS GLENN SD,24W,OTC/OCC NOT ASSIGNED,037,Creek,,36.034813,-96.075208,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-11873,MILLS GLENN SU #24W,MILLS GLENN SU,24W,OTC/OCC NOT ASSIGNED,037,Creek,,36.034813,-96.075208,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11874,MILLS GLENN SD #25W,MILLS GLENN SD,25W,OTC/OCC NOT ASSIGNED,037,Creek,,36.034812,-96.079672,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11875,GLENN SAND UNIT #26-A,GLENN SAND UNIT,26-A,FAIR OIL COMPANY,037,Creek,,36.035718,-96.08302,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-11876,MILLS GLENN SD #26W,MILLS GLENN SD,26W,OTC/OCC NOT ASSIGNED,037,Creek,,36.035718,-96.08302,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -14181,9 +14181,9 @@ OK,35-037-15002,WINANGER #1,WINANGER,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.946451
 OK,35-037-15003,PINEHILL L #1,PINEHILL L,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.947358,-96.37267,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15004,HARJO FRED #1,HARJO FRED,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.953707,-96.39384,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15005,WINN URCEIL #1,WINN URCEIL,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.950081,-96.3983,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-15006,WINN V #1,WINN V,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.946455,-96.40276,,,gas,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-15006,V WINN #1,V WINN,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.946455,-96.40276,,,gas,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15007,WINN VALLEY #2,WINN VALLEY,2,OTC/OCC NOT ASSIGNED,037,Creek,,35.946455,-96.3983,,,gas,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-15008,WINN VELLEY #3,WINN VELLEY,3,OTC/OCC NOT ASSIGNED,037,Creek,,35.95008,-96.40276,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-15008,VALLEY WINN #3,VALLEY WINN,3,OTC/OCC NOT ASSIGNED,037,Creek,,35.95008,-96.40276,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15009,CANTERBURY #1,CANTERBURY,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.949174,-96.40387,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15010,BAKER MATT #1,BAKER MATT,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.943735,-96.40164,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15011,STONE Q H #1,STONE Q H,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.934671,-96.39273,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -14324,7 +14324,7 @@ OK,35-037-15150,WACOCHE I #8,WACOCHE I,8,OTC/OCC NOT ASSIGNED,037,Creek,,36.027,
 OK,35-037-15151,WACOCHE I #9,WACOCHE I,9,OTC/OCC NOT ASSIGNED,037,Creek,,36.025188,-96.586589,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15152,WACOCHE ISAAC #10,WACOCHE ISAAC,10,OTC/OCC NOT ASSIGNED,037,Creek,,36.026094,-96.587704,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15153,WACOCHE ISAAC #11,WACOCHE ISAAC,11,OTC/OCC NOT ASSIGNED,037,Creek,,36.028813,-96.586589,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-15154,WACOCHE J #1,WACOCHE J,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.017935,-96.595515,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-15154,J WACOCHE #1,J WACOCHE,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.017935,-96.595515,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15155,WACOCHE JIMMIE #7,WACOCHE JIMMIE,7,OTC/OCC NOT ASSIGNED,037,Creek,,36.019748,-96.593283,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15156,WACOCHE JAMES #8,WACOCHE JAMES,8,OTC/OCC NOT ASSIGNED,037,Creek,,36.019749,-96.584357,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15157,J. WACOCHE #9,J. WACOCHE,9,OAKLAND PETROLEUM OPERATING CO INC,037,Creek,,36.017981,-96.584751,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -14428,7 +14428,7 @@ OK,35-037-15261,SPARKS #1,SPARKS,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.948951,-96
 OK,35-037-15262,SPARKS #2,SPARKS,2,OTC/OCC NOT ASSIGNED,037,Creek,,35.948951,-96.18996,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15263,SPARKS F M #3,SPARKS F M,3,OTC/OCC NOT ASSIGNED,037,Creek,,35.949858,-96.19052,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15264,BERRYHILL MAYBE #1,BERRYHILL MAYBE,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.949859,-96.17881,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-15265,MCCAULEY H A #1,MCCAULEY H A,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.945326,-96.18996,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-15265,H A MCCAULEY #1,H A MCCAULEY,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.945326,-96.18996,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15266,MCCAULEY H A #2,MCCAULEY H A,2,OTC/OCC NOT ASSIGNED,037,Creek,,35.947138,-96.18996,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15267,#3,,3,OTC/OCC NOT ASSIGNED,037,Creek,,35.946232,-96.18996,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-15268,MCCAULEY H A #4,MCCAULEY H A,4,OTC/OCC NOT ASSIGNED,037,Creek,,35.947139,-96.18884,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -15379,7 +15379,7 @@ OK,35-037-16243,YAHOLA E #37,YAHOLA E,37,OTC/OCC NOT ASSIGNED,037,Creek,,36.0523
 OK,35-037-16244,YAHOLA E #38,YAHOLA E,38,OTC/OCC NOT ASSIGNED,037,Creek,,36.059633,-96.595519,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-16245,YAHOLA E #39,YAHOLA E,39,OTC/OCC NOT ASSIGNED,037,Creek,,36.054194,-96.593287,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-16246,E. YAHOLA #40,E. YAHOLA,40,CIMARRON RIVER OPERATING CO,037,Creek,,36.05472,-96.59642,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-16247,RIVERBED A #3,RIVERBED A,3,CIMARRON RIVER OPERATING CO,037,Creek,,36.054195,-96.591054,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-16247,"RIVERBED ""A"" #3","RIVERBED ""A""",3,CIMARRON RIVER OPERATING CO,037,Creek,,36.054195,-96.591054,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-16250,E. YAHOLA #1-A,E. YAHOLA,1-A,CIMARRON RIVER OPERATING CO,037,Creek,,36.046943,-96.591054,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-16251,YAHOLA ELIZA #2-A,YAHOLA ELIZA,2-A,OTC/OCC NOT ASSIGNED,037,Creek,,36.050569,-96.591054,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-16252,CIMARRON RIVER BED #3,CIMARRON RIVER BED,3,OTC/OCC NOT ASSIGNED,037,Creek,,36.05782,-96.593287,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -15714,8 +15714,8 @@ OK,35-037-16590,SHERRILL GRACIE #4,SHERRILL GRACIE,4,OTC/OCC NOT ASSIGNED,037,Cr
 OK,35-037-16591,ALLOT TAYLOR #1,ALLOT TAYLOR,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.070346,-96.138702,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-16592,ADAMS #1,ADAMS,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.045039,-96.174354,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-16593,BRUNER #1,BRUNER,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.045602,-96.177807,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-16594,GRAYSON LELAH #2,GRAYSON LELAH,2,OTC/OCC NOT ASSIGNED,037,Creek,,36.032348,-96.179934,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-16595,CHARLES PARKER #01,CHARLES PARKER,01,CHEVRON USA INC,037,Creek,,36.032968,-96.18217,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-16594,LELAH GRAYSON #2,LELAH GRAYSON,2,OTC/OCC NOT ASSIGNED,037,Creek,,36.032348,-96.179934,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-16595,CHARLES PARKER #1,CHARLES PARKER,1,CHEVRON USA INC,037,Creek,,36.032968,-96.18217,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-16596,JACOB ANDERSON (KIEFER UNIT 8-33) #33,JACOB ANDERSON (KIEFER UNIT 8-33),33,OTC/OCC NOT ASSIGNED,037,Creek,,35.968534,-96.047352,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-16597,E BERRYHILL SOUTH (KIEFER UNIT 26-53G) #53,E BERRYHILL SOUTH (KIEFER UNIT 26-53G),53,OTC/OCC NOT ASSIGNED,037,Creek,,35.964908,-96.045122,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-16598,E BERRYHILL SOUTH (KIEFER UNIT 26-55) #55,E BERRYHILL SOUTH (KIEFER UNIT 26-55),55,OTC/OCC NOT ASSIGNED,037,Creek,,35.964908,-96.047352,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -18638,7 +18638,7 @@ OK,35-037-19694,CANFIELD #1,CANFIELD,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.929149
 OK,35-037-19695,CROW MOLLIE #2,CROW MOLLIE,2,OTC/OCC NOT ASSIGNED,037,Creek,,35.922803,-96.27128,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-19696,CANFIELD #1,CANFIELD,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.927336,-96.26571,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-19697,CUMSEY #2,CUMSEY,2,OTC/OCC NOT ASSIGNED,037,Creek,,35.929554,-96.28921,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-19698,SELF #3,SELF,3,MATHERLY ELAINE,037,Creek,,35.916477,-96.29468,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-19698,SELF #3,SELF,3,MATHERLY ELAINE,037,Creek,,35.916477,-96.29468,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-19699,SELF #5,SELF,5,OTC/OCC NOT ASSIGNED,037,Creek,,35.918291,-96.28577,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-19700,SELF #6,SELF,6,PLAINS OIL & GAS,037,Creek,,35.918421,-96.287709,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-19701,SELF #7,SELF,7,PLAINS OIL & GAS,037,Creek,,35.91667,-96.29221,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -19144,7 +19144,7 @@ OK,35-037-20310,KIEFER UNIT #26-59,KIEFER UNIT,26-59,DEXXON INC,037,Creek,,35.96
 OK,35-037-20311,KIEFER UNIT #33-40,KIEFER UNIT,33-40,DEXXON INC,037,Creek,,35.960989,-96.036196,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-20312,WILLIAMS & ALLEN #9,WILLIAMS & ALLEN,9,OTC/OCC NOT ASSIGNED,037,Creek,,35.847869,-96.34527,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-20313,A L MC INTOSH #20,A L MC INTOSH,20,"GREAT HORNED OWLS, LLC",037,Creek,,35.979005,-96.56097,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-20314,SAM KEYS-2 #11,SAM KEYS-2,11,SNR OPERATING LLC,037,Creek,,35.928219,-96.58102,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-20314,SAM KEYS-2 #11,SAM KEYS-2,11,SNR OPERATING LLC,037,Creek,,35.928475,-96.581675,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-20316,SAM KEYS TRACT 2 #W-5,SAM KEYS TRACT 2,W-5,SNR OPERATING LLC,037,Creek,,35.923234,-96.57879,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-20317,S. KEYS TR 2 #W-6,S. KEYS TR 2,W-6,SNR OPERATING LLC,037,Creek,,35.923687,-96.57544,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-20318,YARHOLA #WSW-1,YARHOLA,WSW-1,REDDY OIL & GAS CORPORATION,037,Creek,,35.971725,-96.586054,,,water_supply,active,ws,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -20058,7 +20058,7 @@ OK,35-037-21312,SPENCER #1,SPENCER,1,GLIMP OIL COMPANY,037,Creek,,35.994452,-96.
 OK,35-037-21314,SELLERS(KATY SHANNON) #1,SELLERS(KATY SHANNON),1,BAUGH ALLAN L,037,Creek,,35.963595,-96.55316,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21315,L 4 KING 2 #4,L 4 KING 2,4,WHITEHEAD PRODUCTION CO INC,037,Creek,,35.990872,-96.439536,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21317,THOMPSON #3,THOMPSON,3,GASKINS WILLIAM,037,Creek,,35.741611,-96.199722,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-21318,SRU TRACT 1 #9,SRU TRACT 1,9,"GREAT HORNED OWLS, LLC",037,Creek,,35.935018,-96.57712,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-21318,SRU TRACT 1 #9,SRU TRACT 1,9,"GREAT HORNED OWLS, LLC",037,Creek,,35.935571,-96.57712,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21319,MANDLER #1,MANDLER,1,STATE FUND PLUGGING,037,Creek,,35.984009,-96.41947,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21320,POLECAT CREEK RED FORK SD UNIT #3414,POLECAT CREEK RED FORK SD UNIT,3414,MIDNIGHT ENERGY OPERATING LLC,037,Creek,,35.909611,-96.24064,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21321,POLECAT CREEK RED FORK SD UNIT #3411,POLECAT CREEK RED FORK SD UNIT,3411,MIDNIGHT ENERGY OPERATING LLC,037,Creek,,35.91369,-96.24231,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -20106,7 +20106,7 @@ OK,35-037-21366,KELLY #5,KELLY,5,BRACKSIECK MARVIN L,037,Creek,,35.949176,-96.40
 OK,35-037-21367,SCOTT #1,SCOTT,1,"E3 OIL & GAS, LLC",037,Creek,,35.991271,-96.290085,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21368,CHURCHILL (MINNIE C HORN) #1-B,CHURCHILL (MINNIE C HORN),1-B,MIXON OIL COMPANY,037,Creek,,35.988985,-96.0518,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21369,MCSOUD #3-2,MCSOUD,3-2,KISKA OIL COMPANY,037,Creek,,35.915118,-96.287994,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-21370,YOUNG #2,YOUNG,2,PINNACLE EXPLORATION & PRODUCTION CO,037,Creek,,35.919238,-96.071295,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-21370,YOUNG #2,YOUNG,2,PINNACLE EXPLORATION & PRODUCTION CO,037,Creek,,35.919238,-96.071295,,,gas,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21371,WILSON #7,WILSON,7,WHITEHEAD PRODUCTION CO INC,037,Creek,,35.99812,-96.443978,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21372,SOUTH GLENN UNIT 2 #30,SOUTH GLENN UNIT 2,30,UPLANDS RESOURCES INC,037,Creek,,35.92657,-96.05371,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21373,MCBURNEY #1,MCBURNEY,1,KRUMME OIL COMPANY LLP,037,Creek,,35.875972,-96.231722,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -20337,7 +20337,7 @@ OK,35-037-21623,ROSSANDER #1,ROSSANDER,1,KRUMME OIL COMPANY LLP,037,Creek,,35.97
 OK,35-037-21625,TRAVIS #7,TRAVIS,7,OTC/OCC NOT ASSIGNED,037,Creek,,36.126392,-96.408889,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21627,SINA CROW #3-A,SINA CROW,3-A,OAKLAND PETROLEUM OPERATING CO INC,037,Creek,,36.067267,-96.587381,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21628,PINE #12,PINE,12,WHITEHEAD PRODUCTION CO INC,037,Creek,,36.01625,-96.443978,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-21629,STRASSLE #1,STRASSLE,1,MORTON BROS A PARTNERSHIP,037,Creek,,35.912895,-96.48854,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-21629,STRASSLE #1,STRASSLE,1,MORTON BROS A PARTNERSHIP,037,Creek,,35.912895,-96.48854,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21630,BILL #1,BILL,1,MAYBERRY DONAL R,037,Creek,,35.796199,-96.477543,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21637,BETHESDA #4,BETHESDA,4,OTC/OCC NOT ASSIGNED,037,Creek,,35.86364,-96.125225,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21638,JOHNNY JACOBS #5,JOHNNY JACOBS,5,OAKLAND PETROLEUM OPERATING CO INC,037,Creek,,36.027275,-96.550249,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -20466,7 +20466,7 @@ OK,35-037-21778,JOHNSON #1,JOHNSON,1,CHIEF WELL SERVICE INC,037,Creek,,35.938746
 OK,35-037-21779,GILBERT #1,GILBERT,1,KRUMME OIL COMPANY LLP,037,Creek,,35.843278,-96.232722,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21780,L JACKSON #15,L JACKSON,15,PETCO ENERGY CORPORATION,037,Creek,,35.949092,-96.55093,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21781,L JACKSON #16,L JACKSON,16,PETCO ENERGY CORPORATION,037,Creek,,35.9511,-96.5519,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-21783,R.S. LITCHFIELD #70,R.S. LITCHFIELD,70,"GREAT HORNED OWLS, LLC",037,Creek,,35.939098,-96.573217,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-21783,R.S. LITCHFIELD #70,R.S. LITCHFIELD,70,"GREAT HORNED OWLS, LLC",037,Creek,,35.939337,-96.574441,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21784,FOLEY #1,FOLEY,1,OAKLAND PETROLEUM OPERATING CO INC,037,Creek,,35.981649,-96.60218,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21785,QUAPAW #1,QUAPAW,1,PETROLEUM WASTE RECOVERY INC,037,Creek,,36.10279,-96.55923,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21786,GOTEL JACOBS #6,GOTEL JACOBS,6,OAKLAND PETROLEUM OPERATING CO INC,037,Creek,,36.02698,-96.550466,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -20527,7 +20527,7 @@ OK,35-037-21858,BUTLER #1,BUTLER,1,STAMFORD ENERGY COMPANY INC,037,Creek,,35.903
 OK,35-037-21859,BUTLER #2,BUTLER,2,STAMFORD ENERGY COMPANY INC,037,Creek,,35.901657,-96.10973,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21860,R.S. LITCHFIELD #73,R.S. LITCHFIELD,73,"GREAT HORNED OWLS, LLC",037,Creek,,35.940911,-96.569873,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21861,R.S. LITCHFIELD #74,R.S. LITCHFIELD,74,CONTANGO RESOURCES LLC,037,Creek,,35.942723,-96.57433,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-21862,R S LITCHFIELD #75,R S LITCHFIELD,75,CONTANGO RESOURCES LLC,037,Creek,,35.939551,-96.57322,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-21862,R S LITCHFIELD #75,R S LITCHFIELD,75,CONTANGO RESOURCES LLC,037,Creek,,35.939921,-96.573821,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21863,LESLIE-ROY S SMITH #9,LESLIE-ROY S SMITH,9,CATLETT R K & R W ANDERSON,037,Creek,,35.909032,-96.16544,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21864,GIRDNER #1-A,GIRDNER,1-A,ELLIOTT GERALD & BENNY HUFFT,037,Creek,,35.905283,-96.10973,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21865,WM BERRYHILL #100,WM BERRYHILL,100,OTC/OCC NOT ASSIGNED,037,Creek,,35.958487,-96.05456,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -20599,7 +20599,7 @@ OK,35-037-21937,WGSU TR 4 #4,WGSU TR 4,4,PINNACLE EXPLORATION & PRODUCTION CO,03
 OK,35-037-21938,BRUNER #2,BRUNER,2,"SIX ""E"" TRADING COMPANY",037,Creek,,35.96461,-96.09247,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21939,COGEE WEST #34,COGEE WEST,34,"GREAT HORNED OWLS, LLC",037,Creek,,35.945443,-96.57768,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21940,R.S. LITCHFIELD #79,R.S. LITCHFIELD,79,CONTANGO RESOURCES LLC,037,Creek,,35.944683,-96.572767,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-21942,R.S. LITCHFIELD #81,R.S. LITCHFIELD,81,ATLANTIC RICHFIELD COMPANY,037,Creek,,35.942724,-96.56764,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-21942,R.S. LITCHFIELD #81,R.S. LITCHFIELD,81,ATLANTIC RICHFIELD COMPANY,037,Creek,,35.94284,-96.568048,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21943,R.S. LITCHFIELD #82,R.S. LITCHFIELD,82,"GREAT HORNED OWLS, LLC",037,Creek,,35.94091,-96.578789,,,other,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21944,R.S. LITCHFIELD #83,R.S. LITCHFIELD,83,CONTANGO RESOURCES LLC,037,Creek,,35.942724,-96.56653,,,other,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-21945,R S LITCHFIELD #84,R S LITCHFIELD,84,"GREAT HORNED OWLS, LLC",037,Creek,,35.94227,-96.57266,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -20727,7 +20727,7 @@ OK,35-037-22081,DONALD HARJO #2,DONALD HARJO,2,AZAR MARSHA,037,Creek,,35.69994,-
 OK,35-037-22082,SCOTT-OGLESBY #2-48,SCOTT-OGLESBY,2-48,KLO LLC,037,Creek,,35.894861,-96.57625,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-22083,JOBE COLE #9,JOBE COLE,9,"GREAT HORNED OWLS, LLC",037,Creek,,35.956796,-96.56264,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-22084,COGEE WEST #38,COGEE WEST,38,"GREAT HORNED OWLS, LLC",037,Creek,,35.945672,-96.575968,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-22085,R S LITCHFIELD #88,R S LITCHFIELD,88,"GREAT HORNED OWLS, LLC",037,Creek,,35.941817,-96.56876,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-22085,R S LITCHFIELD #88,R S LITCHFIELD,88,"GREAT HORNED OWLS, LLC",037,Creek,,35.942172,-96.56876,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-22086,HUGHES-RICKNER #5,HUGHES-RICKNER,5,OAKLAND PETROLEUM OPERATING CO INC,037,Creek,,36.022885,-96.553558,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-22087,KOCHEL-BARTLESVILLE #TR 5-16,KOCHEL-BARTLESVILLE,TR 5-16,CONTANGO RESOURCES LLC,037,Creek,,35.99037,-96.56543,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-22088,"WOODY ""C"" #1","WOODY ""C""",1,CHANSE PETROLEUM CORPORATION,037,Creek,,36.062054,-96.422013,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -23797,7 +23797,7 @@ OK,35-037-25923,MARY #3-A,MARY,3-A,TOWER ENERGY CORPORATION,037,Creek,,35.928851
 OK,35-037-25924,MCGRAW #3,MCGRAW,3,OTC/OCC NOT ASSIGNED,037,Creek,,36.025213,-96.573225,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-25925,PINE #2,PINE,2,LONGHORN ESTATES & CATTLE CO. LLC,037,Creek,,35.990874,-96.410556,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-25926,WHITEHEAD #2,WHITEHEAD,2,LONGHORN ESTATES & CATTLE CO. LLC,037,Creek,,35.989061,-96.417248,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-25927,TAYLOR #1,TAYLOR,1,E D H OPERATING COMPANY,037,Creek,,36.071253,-96.382419,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-25927,TAYLOR #1,TAYLOR,1,E D H OPERATING COMPANY,037,Creek,,36.071253,-96.382419,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-25928,HUDGINS #1,HUDGINS,1,OTC/OCC NOT ASSIGNED,037,Creek,,36.052175,-96.129805,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-25929,"LEADER ""B"" #1","LEADER ""B""",1,GLIMP OIL COMPANY LLC,037,Creek,,35.96907,-96.5242,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-25930,GRACE #11,GRACE,11,HOLLOWAY DAVID A,037,Creek,,35.945405,-96.213844,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -24744,7 +24744,7 @@ OK,35-037-27202,FULTON E #2,FULTON E,2,PILOT ENERGY CORPORATION,037,Creek,,35.91
 OK,35-037-27203,SOUTH OLIVE #1-20,SOUTH OLIVE,1-20,K SPENCER LLC,037,Creek,,36.018324,-96.488877,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-27204,EVANS #A-2,EVANS,A-2,CHANSE PETROLEUM CORPORATION,037,Creek,,36.101463,-96.38827,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-27205,WHITE #1,WHITE,1,CRUSTORE DEVELOPMENT LLC,037,Creek,,35.781897,-96.395534,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-27206,CHISHOLM 12-1 #1,CHISHOLM 12-1,1,HOUSECO PETROLEUM INC,037,Creek,,35.978162,-96.34594,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-27206,CHISHOLM #12-1,CHISHOLM,12-1,HOUSECO PETROLEUM INC,037,Creek,,35.978162,-96.34594,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-27208,HOSKINS DESTEIGUER #2-A,HOSKINS DESTEIGUER,2-A,DEXXON INC,037,Creek,,36.026033,-96.040164,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-27209,HALL #1,HALL,1,XANADU EXPLORATION COMPANY,037,Creek,,35.888551,-96.59095,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-27210,GROOM #1,GROOM,1,SOPAC EXPLORATION INC,037,Creek,,35.736556,-96.359833,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -26852,7 +26852,7 @@ OK,35-037-30572,DOUGLAS #4,DOUGLAS,4,OTC/OCC NOT ASSIGNED,037,Creek,,35.918924,-
 OK,35-037-30581,FOLEY #1,FOLEY,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.932794,-96.29468,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-30583,ELLA JONES #40,ELLA JONES,40,CONTANGO RESOURCES LLC,037,Creek,,35.977144,-96.59662,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-30594,JULIE WICKHAM #1,JULIE WICKHAM,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.84695,-96.50869,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-30595,SULLOLY JONES #6,SULLOLY JONES,6,UMBERHAM OIL COMPANY INC,037,Creek,,35.9966,-96.6095,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-30595,SULLOLY JONES (S. JONES 6) #6,SULLOLY JONES (S. JONES 6),6,UMBERHAM OIL COMPANY INC,037,Creek,,35.9966,-96.6095,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-30596,MCBURNEY #1,MCBURNEY,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.872234,-96.23298,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-30597,KING #1,KING,1,BIG FOUR PETROLEUM COMPANY,037,Creek,,35.785336,-96.38417,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-30598,HODGE (HODGES 1) #1,HODGE (HODGES 1),1,SELLERS DONALD J,037,Creek,,35.725501,-96.4642,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -27487,7 +27487,7 @@ OK,35-037-35564,RHODES M #1,RHODES M,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.926036
 OK,35-037-35565,RHODES M #4,RHODES M,4,OTC/OCC NOT ASSIGNED,037,Creek,,35.926036,-96.079652,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-35566,THOMAS #1,THOMAS,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.924223,-96.072966,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-35567,WOOD #1,WOOD,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.918784,-96.079652,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-35568,YOUNG #1-A,YOUNG,1-A,RONGEY IRA E,037,Creek,,35.920101,-96.070595,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-35568,YOUNG #1-A,YOUNG,1-A,RONGEY IRA E,037,Creek,,35.920583,-96.070596,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-35569,FEE #1,FEE,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.905489,-96.080949,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-35570,CRIDER #1-A,CRIDER,1-A,OTC/OCC NOT ASSIGNED,037,Creek,,35.911532,-96.07965,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-35571,FEE #1,FEE,1,OTC/OCC NOT ASSIGNED,037,Creek,,35.911532,-96.07965,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -29034,7 +29034,7 @@ OK,35-037-37190,OILTON UNIT WATERFLOOD #1A,OILTON UNIT WATERFLOOD,1A,NOBLE RESOU
 OK,35-037-37191,BEAMS J #10,BEAMS J,10,OTC/OCC NOT ASSIGNED,037,Creek,,35.944619,-96.077428,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37192,BEAMS (WGSU 14-1) #1,BEAMS (WGSU 14-1),1,OTC/OCC NOT ASSIGNED,037,Creek,,35.947791,-96.07966,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37193,WGSU (JACOB BEAMS 2) TR. #14-2,WGSU (JACOB BEAMS 2) TR.,14-2,PINNACLE EXPLORATION & PRODUCTION CO,037,Creek,,35.950511,-96.076313,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-37194,BEAMS #3,BEAMS,3,OTC/OCC NOT ASSIGNED,037,Creek,,35.947791,-96.079657,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-37194,BEAMS (WEST GLENN SU 14-3) #3,BEAMS (WEST GLENN SU 14-3),3,OTC/OCC NOT ASSIGNED,037,Creek,,35.947791,-96.079657,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37195,BEAMS J #4,BEAMS J,4,OTC/OCC NOT ASSIGNED,037,Creek,,35.947791,-96.079657,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37196,BEAMS #5,BEAMS,5,OTC/OCC NOT ASSIGNED,037,Creek,,35.947791,-96.079657,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37197,BEAMS #6,BEAMS,6,OTC/OCC NOT ASSIGNED,037,Creek,,35.947791,-96.079657,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -29044,9 +29044,8 @@ OK,35-037-37202,BEAMS #11,BEAMS,11,OTC/OCC NOT ASSIGNED,037,Creek,,35.947791,-96
 OK,35-037-37203,BEAMS #12,BEAMS,12,OTC/OCC NOT ASSIGNED,037,Creek,,35.947791,-96.079657,,,gas,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37204,HOOD #12,HOOD,12,OTC/OCC NOT ASSIGNED,037,Creek,,35.955043,-96.079657,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37205,HOOD (W GLENN SU TR 7-13) #13,HOOD (W GLENN SU TR 7-13),13,OTC/OCC NOT ASSIGNED,037,Creek,,35.955043,-96.079657,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-37206,CHISHOLM #12-1,CHISHOLM,12-1,ARROW PRODUCTION COMPANY,037,Creek,,35.979975,-96.34594,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37207,HOOD R L #15,HOOD R L,15,OTC/OCC NOT ASSIGNED,037,Creek,,35.955043,-96.079657,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-037-37208,HOOD #16,HOOD,16,OTC/OCC NOT ASSIGNED,037,Creek,,35.955043,-96.079657,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-037-37208,HOOD (WEST GLENN SU 7-16) #16,HOOD (WEST GLENN SU 7-16),16,OTC/OCC NOT ASSIGNED,037,Creek,,35.955043,-96.079657,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37209,HOOD (W GLENN SU TR 7-17) #17,HOOD (W GLENN SU TR 7-17),17,OTC/OCC NOT ASSIGNED,037,Creek,,35.955043,-96.079657,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37210,HOOD (WGSU TR 7-18) #18,HOOD (WGSU TR 7-18),18,OTC/OCC NOT ASSIGNED,037,Creek,,35.955043,-96.079657,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-037-37211,BERRYHILL T (KIEFER UNIT 35-6) #6,BERRYHILL T (KIEFER UNIT 35-6),6,OTC/OCC NOT ASSIGNED,037,Creek,,35.955044,-96.070739,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0

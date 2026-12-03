@@ -222,7 +222,7 @@ OK,35-015-00221,Heldermon 10_15_22-12N-11W #1HXX,Heldermon 10_15_22-12N-11W,1HXX
 OK,35-015-00222,Bingham 4_34_27-12N-11W #2HXX,Bingham 4_34_27-12N-11W,2HXX,DEVON ENERGY PRODUCTION COMPANY LP,015,Caddo,,35.537382,-98.35835,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-015-00223,Bingham 4_34_27-12N-11W #1HXX,Bingham 4_34_27-12N-11W,1HXX,DEVON ENERGY PRODUCTION COMPANY LP,015,Caddo,,35.537382,-98.358451,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-015-00224,Dorsey 1111 #1HMC,Dorsey 1111,1HMC,TAMWORTH RESOURCES LLC,015,Caddo,,35.405765,-98.386189,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
-OK,35-015-00225,BIG RED FEDERAL #1-5-9XHW,BIG RED FEDERAL,1-5-9XHW,CONTINENTAL RESOURCES INC,015,Caddo,,35.204491,-98.169794,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-015-00225,BIG RED FEDERAL #1-5-9XHW,BIG RED FEDERAL,1-5-9XHW,CONTINENTAL RESOURCES INC,015,Caddo,,35.204491,-98.169794,,,oil_gas,plugged,plug,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-00226,OTTO WRAY #1,OTTO WRAY,1,OXY USA INC,015,Caddo,,35.019194,-98.476806,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-00227,OSWALD #1,OSWALD,1,OTC/OCC NOT ASSIGNED,015,Caddo,,34.997435,-98.479005,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-00228,MCCULLOUGH #1,MCCULLOUGH,1,OTC/OCC NOT ASSIGNED,015,Caddo,,34.99924,-98.481217,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -275,7 +275,7 @@ OK,35-015-00278,THORNTON #A-1,THORNTON,A-1,ACE HIGH ENERGY LLC,015,Caddo,,34.964
 OK,35-015-00279,RIGNEY-R-WADE (S. RIGNEY) #10,RIGNEY-R-WADE (S. RIGNEY),10,CEMOIL INC,015,Caddo,,34.919083,-98.099722,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-00280,SURBECK H #1,SURBECK H,1,OTC/OCC NOT ASSIGNED,015,Caddo,,34.930031,-98.128518,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-00281,Rizzuto 1011 6-7-18 #2CHX,Rizzuto 1011 6-7-18,2CHX,WARWICK-JUPITER LLC,015,Caddo,,35.376562,-98.400308,,,swd,permit,swd,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
-OK,35-015-00282,BIG RED FEDERAL #1R-5-9XHW,BIG RED FEDERAL,1R-5-9XHW,CONTINENTAL RESOURCES INC,015,Caddo,,35.204491,-98.169669,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-015-00282,BIG RED FEDERAL #1R-5-9XHW,BIG RED FEDERAL,1R-5-9XHW,CONTINENTAL RESOURCES INC,015,Caddo,,35.204491,-98.169669,,,oil_gas,plugged,plug,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-00283,SURBECK H C #1,SURBECK H C,1,OTC/OCC NOT ASSIGNED,015,Caddo,,34.930484,-98.127968,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-00284,SURBECK H C #2,SURBECK H C,2,OTC/OCC NOT ASSIGNED,015,Caddo,,34.930484,-98.13127,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-00285,RAY & EDWARDS #1,RAY & EDWARDS,1,OTC/OCC NOT ASSIGNED,015,Caddo,,34.931844,-98.132922,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1379,7 +1379,7 @@ OK,35-015-20918,COFFEEN #1,COFFEEN,1,HUNT ENERGY CORPORATION,015,Caddo,,35.36721
 OK,35-015-20919,KEITH #1-33,KEITH,1-33,HELMERICH & PAYNE INC,015,Caddo,,35.215453,-98.470094,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-20921,KING #1,KING,1,STAGHORN PETROLEUM II LLC,015,Caddo,,35.282092,-98.460718,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-20922,ELSWICK #1-20,ELSWICK,1-20,SOUTHPORT EXPLORATION INC,015,Caddo,,35.323779,-98.49607,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-015-20923,FRANK (FRANK 1) #1-25,FRANK (FRANK 1),1-25,AVALANCHE OIL & GAS LLC,015,Caddo,,35.48242,-98.315847,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-015-20923,FRANK (FRANK 1) #1-25,FRANK (FRANK 1),1-25,"3 BARS OIL & GAS, INC.",015,Caddo,,35.48242,-98.315847,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-20924,"CALDWELL UNIT ""A"" #1","CALDWELL UNIT ""A""",1,BCE-MACH III LLC,015,Caddo,,35.33229,-98.155227,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-20925,BRUMMELL #1-9,BRUMMELL,1-9,AN-SON CORP,015,Caddo,,35.272742,-98.151438,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-20926,BENNY LINDLEY #1,BENNY LINDLEY,1,OTC/OCC NOT ASSIGNED,015,Caddo,,35.448897,-98.361304,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -3807,7 +3807,7 @@ OK,35-015-35285,DAY #3,DAY,3,HONDO OIL & GAS COMPANY,015,Caddo,,34.94824,-98.168
 OK,35-015-35286,DAY #4,DAY,4,HONDO OIL & GAS COMPANY,015,Caddo,,34.94824,-98.170395,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-35287,DAY #1,DAY,1,HONDO OIL & GAS COMPANY,015,Caddo,,34.945982,-98.16814,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-35288,BRISCOE #3,BRISCOE,3,MINK OIL COMPANY,015,Caddo,,34.955492,-98.177001,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-015-35289,MINNIE V HENRY #3,MINNIE V HENRY,3,REAL PRODUCTION MANAGEMENT LLC,015,Caddo,,34.955444,-98.175222,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-015-35289,MINNIE V HENRY #3,MINNIE V HENRY,3,"DIVINE ENERGY, LLC",015,Caddo,,34.955444,-98.175222,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-35290,BRISCOE #2,BRISCOE,2,MARTIN PRODUCTION CORPORATION,015,Caddo,,34.950194,-98.177639,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-35291,HENRY #2,HENRY,2,"DIVINE ENERGY, LLC",015,Caddo,,34.953722,-98.17525,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-015-35292,V B HENRY ETAL #1,V B HENRY ETAL,1,BOLIN C W,015,Caddo,,34.95368,-98.163789,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0

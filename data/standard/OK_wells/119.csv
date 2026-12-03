@@ -292,7 +292,7 @@ OK,35-119-00294,LOVELL BROS TRUST #1,LOVELL BROS TRUST,1,OTC/OCC NOT ASSIGNED,11
 OK,35-119-00295,STOCKTON #1,STOCKTON,1,OTC/OCC NOT ASSIGNED,119,Payne,,35.992539,-96.96084,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00296,ANDERSON #1,ANDERSON,1,NONDORF OIL & GAS INC,119,Payne,,35.951056,-96.969611,,,gas,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00297,EATON #2,EATON,2,WESSEL OIL AND GAS,119,Payne,,36.077714,-96.840266,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-119-00298,Moffat #1-34,Moffat,1-34,LANCE RUFFEL OIL & GAS LLC,119,Payne,,35.986402,-97.085707,,,oil_gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-119-00298,Moffat #1-34,Moffat,1-34,LANCE RUFFEL OIL & GAS LLC,119,Payne,,35.986402,-97.085707,,,oil_gas,drilling,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
 OK,35-119-00299,MULLENDORE TRUST #1,MULLENDORE TRUST,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.073959,-97.1395,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00300,HEAVENER #1,HEAVENER,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.033944,-96.784639,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00301,THOMAS E BERRY #1,THOMAS E BERRY,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.086704,-97.08814,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1641,7 +1641,7 @@ OK,35-119-02136,SIMPSON G D #1,SIMPSON G D,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.
 OK,35-119-02137,STIMPSON G D #2,STIMPSON G D,2,OTC/OCC NOT ASSIGNED,119,Payne,,36.044953,-97.1395,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-02141,COLUMBIA #7,COLUMBIA,7,OTC/OCC NOT ASSIGNED,119,Payne,,36.035889,-97.1328,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-02142,COLUMBIA #8,COLUMBIA,8,CHESAPEAKE OPERATING LLC,119,Payne,,36.035917,-97.133056,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-119-02143,R.W. GRAY #1,R.W. GRAY,1,G & C PETROLEUM INC,119,Payne,,36.031656,-97.137124,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-119-02143,RAMSEY UNIT (R.W. GRAY 1) #3-1,RAMSEY UNIT (R.W. GRAY 1),3-1,G & C PETROLEUM INC,119,Payne,,36.031656,-97.137124,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-02144,GRAY R W #2,GRAY R W,2,CHESAPEAKE OPERATING LLC,119,Payne,,36.032472,-97.135194,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-02145,RAMSEY UNIT (JAS.RAMSEY #2) #1-2,RAMSEY UNIT (JAS.RAMSEY #2),1-2,G & C PETROLEUM INC,119,Payne,,36.038919,-97.139338,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-02146,RAMSEY JAMES #8,RAMSEY JAMES,8,OTC/OCC NOT ASSIGNED,119,Payne,,36.04314,-97.13726,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -3368,10 +3368,10 @@ OK,35-119-03930,STATE LAND #1,STATE LAND,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.03
 OK,35-119-03931,PATTERSON #1,PATTERSON,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.040528,-96.787583,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03932,HARRIS-PATTERSO #1,HARRIS-PATTERSO,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.042972,-96.789139,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03934,BRYANT #1-A,BRYANT,1-A,OTC/OCC NOT ASSIGNED,119,Payne,,36.043083,-96.809028,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-119-03935,TULL V M #1,TULL V M,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.043111,-96.806722,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-119-03936,TULL V M #2,TULL V M,2,OTC/OCC NOT ASSIGNED,119,Payne,,36.041333,-96.806972,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-119-03935,V M TULL #1,V M TULL,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.043111,-96.806722,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-119-03936,V M TULL #2,V M TULL,2,OTC/OCC NOT ASSIGNED,119,Payne,,36.041333,-96.806972,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03937,NAUBANN #1,NAUBANN,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.034111,-96.804639,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-119-03938,RATHBURN M #1,RATHBURN M,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.030639,-96.80225,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-119-03938,M RATHBURN #1,M RATHBURN,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.030639,-96.80225,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03939,RAMSEY #1,RAMSEY,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.035944,-96.8025,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03940,JOHNSTON C E #1,JOHNSTON C E,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.016194,-96.818139,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03941,JOHNSTON #2,JOHNSTON,2,OTC/OCC NOT ASSIGNED,119,Payne,,36.017944,-96.818028,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
