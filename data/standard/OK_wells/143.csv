@@ -517,7 +517,7 @@ OK,35-143-00531,LEE #1,LEE,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.864377,-95.97850
 OK,35-143-00532,LEE #2,LEE,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.86619,-95.978501,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00533,LEE #3,LEE,3,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.864377,-95.978501,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00534,MCCOY #2,MCCOY,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.86619,-95.978501,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-143-00535,SHORT FRANK #1,SHORT FRANK,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.856673,-95.962355,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-00535,SHORT FRANK #1,SHORT FRANK,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.856673,-95.962355,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00536,HARRY ROY #2,HARRY ROY,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.858031,-95.97739,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00537,BROWN #1,BROWN,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.86303,-95.953457,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00538,FOUQUET FRANK #1,FOUQUET FRANK,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.868922,-95.955127,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -904,7 +904,7 @@ OK,35-143-00923,HILLTOP RED FOR #P-1,HILLTOP RED FOR,P-1,OTC/OCC NOT ASSIGNED,14
 OK,35-143-00924,HILLTOP RED FORK UNIT #23-W,HILLTOP RED FORK UNIT,23-W,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.954826,-95.979003,,,other,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00925,GRIFFITH S L #1,GRIFFITH S L,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.945761,-95.987921,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00926,R CALLAHAN #14,R CALLAHAN,14,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.945762,-95.977888,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-143-00927,HILLTOP RED FORK #M-12,HILLTOP RED FORK,M-12,T BAR M ENERGY RESOURCES LLC,143,Tulsa,,35.956484,-95.98102,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-00927,HILLTOP RED FORK #M-12,HILLTOP RED FORK,M-12,T BAR M ENERGY RESOURCES LLC,143,Tulsa,,35.956279,-95.98102,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00928,HILLTOP REDFORK #M-9,HILLTOP REDFORK,M-9,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.956639,-95.983462,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00929,GRACIE I BERRYHILL #32,GRACIE I BERRYHILL,32,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.945762,-95.979003,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00930,HILLTOP RED FORK UNIT #M-8,HILLTOP RED FORK UNIT,M-8,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.958452,-95.983462,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -3869,9 +3869,9 @@ OK,35-143-03970,RAGEN JEN #1,RAGEN JEN,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.1049
 OK,35-143-03972,STORM BERTHA #1,STORM BERTHA,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.095849,-96.19786,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-03973,BROTTON #1,BROTTON,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.095799,-96.21796,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-03974,WOODS A #1,WOODS A,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.098518,-96.22355,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-143-03975,HYDEN #1,HYDEN,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.098467,-96.22913,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-143-03976,HYDEN #2,HYDEN,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.094841,-96.23024,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-143-03977,HYDEN #3,HYDEN,3,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.094841,-96.23248,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-03975,HYDEN #1,HYDEN,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.09705,-96.231883,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-03976,HYDEN #2,HYDEN,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.094782,-96.234172,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-03977,HYDEN #3,HYDEN,3,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.096287,-96.232878,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-03978,HYDEN #4,HYDEN,4,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.09756,-96.23359,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-03979,HYDEN #5,HYDEN,5,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.093935,-96.23359,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-03980,HYDEN #6,HYDEN,6,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.102999,-96.23359,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -10613,7 +10613,7 @@ OK,35-143-22244,WOLFE #4,WOLFE,4,BURNS-MITCHELL INC,143,Tulsa,,36.416944,-95.842
 OK,35-143-22246,SKI 2-9 #2,SKI 2-9,2,GAZALSKI RICHARD S dba SKI ENERGY,143,Tulsa,,35.884556,-95.83375,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-22247,JACKSON #1,JACKSON,1,JACKSON A J,143,Tulsa,,36.028902,-95.782768,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-22249,STATE #2,STATE,2,KING SAM A - OUT OF BUSINESS CIRCA 1985,143,Tulsa,,36.316276,-95.95314,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-143-22250,GILBERT #1,GILBERT,1,WESTFALL-GOODEN RESERVES LLC,143,Tulsa,,36.075857,-96.22243,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-22250,GILBERT #1,GILBERT,1,WESTFALL-GOODEN RESERVES LLC,143,Tulsa,,36.076643,-96.222523,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-22251,BAUMGARTEN #3,BAUMGARTEN,3,DEAD FERN RESOURCES INC,143,Tulsa,,36.284408,-95.99571,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-22252,WLSON #2,WLSON,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.368416,-95.885367,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-22254,SALLEE #18A,SALLEE,18A,OAK ENERGY LTD,143,Tulsa,,36.374309,-95.87361,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -12740,6 +12740,7 @@ OK,35-143-76838,Unknown-Sallee #2,Unknown-Sallee,2,OTC/OCC NOT ASSIGNED,143,Tuls
 OK,35-143-76839,UNKNOWN #2,UNKNOWN,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.251379,-95.936141,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-76840,UNKNOWN #3,UNKNOWN,3,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.249971,-95.935541,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-76841,UNKNOWN #4,UNKNOWN,4,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.250652,-95.937233,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-76842,UNKNOWN #1,UNKNOWN,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.147751,-96.223935,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-85830,CAMPBELL RANCH #3A,CAMPBELL RANCH,3A,PARISH PETROLEUM COMPANY,143,,,36.124315,-95.995759,,,injection,inactive,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-96277,EAST GLENN SAND UNIT #4-28,EAST GLENN SAND UNIT,4-28,REDDY OIL & GAS CORPORATION,143,Tulsa,,35.949731,-96.022834,,,swd,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-96968,ELIJAH CORBRAY #W-1,ELIJAH CORBRAY,W-1,REDDY OIL & GAS CORPORATION,143,Tulsa,,35.955695,-96.024767,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
