@@ -290,3 +290,13 @@ body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .sw.jobst.assigned{background:#fbc02d}.sw.jobst.enroute{background:#4fc3f7}.sw.jobst.onsite{background:#66bb6a}.sw.jobst.done{background:#6b7785}
 .item .note1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:60vw;font-style:italic}
 textarea.text{width:100%;font:inherit;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:9px 10px;resize:vertical}
+/* My states */
+.stlist{display:flex;flex-direction:column;gap:2px;margin-top:6px}
+.strow{display:flex;align-items:center;gap:12px;padding:10px 4px;border-bottom:1px solid rgba(255,255,255,.06);font-size:16px}
+.strow:last-child{border-bottom:0}
+.strow input{width:20px;height:20px;accent-color:var(--accent);margin:0}
+.strow small{margin-left:auto;color:var(--muted);font-size:12px}
+.stban{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(var(--legh) + 64px);z-index:6;display:flex;align-items:center;gap:10px;white-space:nowrap;
+  background:rgba(22,42,64,.95);color:#fff;padding:7px 8px 7px 14px;border-radius:20px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.stban .on{background:var(--accent);color:#fff;border:0;border-radius:14px;padding:5px 12px;font-weight:600;font-size:13px}
+.stban .x{background:none;border:0;color:#9fb3c8;font-size:15px;padding:2px 6px}

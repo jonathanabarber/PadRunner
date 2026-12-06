@@ -75,6 +75,11 @@ def main():
             json.dump({"v": 2, "st": st, "c": cc, "sc": rows[0]["api"][:2], "n": cname, "L": list(L), "O": list(O), "F": list(F),
                        "S": STATUSES, "T": TYPES, "r": out}, f, separators=(",", ":"))
         las = [x[1] / 1e5 for x in out]; los = [x[2] / 1e5 for x in out]
+        # county box for "which files to load": ignore stray mis-located wells far from the county,
+        # otherwise one bad coordinate makes the box cover half the state and nothing loads there
+        mla, mlo = sorted(las)[len(las) // 2], sorted(los)[len(los) // 2]
+        keep = [(a_, o_) for a_, o_ in zip(las, los) if abs(a_ - mla) < 0.7 and abs(o_ - mlo) < 0.85] or list(zip(las, los))
+        las, los = [k_[0] for k_ in keep], [k_[1] for k_ in keep]
         index[key] = [round(min(las), 4), round(min(los), 4), round(max(las), 4), round(max(los), 4), len(out),
                       sum(1 for x in out if x[3] != "p"), cname, st]
         for nm, (n, la, lo, op, live) in leases.items():

@@ -21,6 +21,34 @@ function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } ca
 S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
+// ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
+const APP_VER = 31;
+const STATES = {TX: 'Texas', NM: 'New Mexico', OK: 'Oklahoma', LA: 'Louisiana', ND: 'North Dakota', MT: 'Montana'};
+const NEAR = {TX: ['NM', 'OK', 'LA'], NM: ['TX', 'OK'], OK: ['TX', 'NM'], LA: ['TX'], ND: ['MT'], MT: ['ND']};
+const ST_LIST = Object.keys(STATES);
+// Rough outlines [lat, lon] - good to a few miles, plenty for "which state" and "within 200 mi of the line"
+const POLY = {
+  TX: [[31.78,-106.63],[32,-106.62],[32,-103.06],[36.5,-103.04],[36.5,-100],[34.56,-100],[34.2,-99.2],[33.9,-97.9],[33.75,-96.6],[33.85,-95.5],[33.64,-94.48],[33.55,-94.04],[31.99,-94.04],[31,-93.55],[29.7,-93.84],[29.35,-94.7],[28.5,-96.5],[27.8,-97.2],[26.9,-97.4],[25.95,-97.15],[26.06,-97.6],[26.2,-98.3],[26.6,-99.1],[27.5,-99.5],[28.3,-100.3],[29.1,-100.8],[29.77,-101.4],[29.75,-102.4],[29,-103.1],[29.3,-103.9],[29.6,-104.5],[30.4,-104.7],[30.75,-105],[31.4,-106.2]],
+  NM: [[37,-109.05],[37,-103],[36.5,-103.04],[32,-103.06],[32,-106.62],[31.78,-106.53],[31.78,-108.21],[31.33,-108.21],[31.33,-109.05]],
+  OK: [[37,-103],[37,-94.62],[36.5,-94.62],[35.4,-94.43],[34.5,-94.45],[33.64,-94.48],[33.85,-95.5],[33.75,-96.6],[33.9,-97.9],[34.2,-99.2],[34.56,-100],[36.5,-100],[36.5,-103.04]],
+  LA: [[33.02,-94.04],[33,-91.17],[32.3,-90.95],[31,-91.6],[31,-89.73],[30.18,-89.6],[29.2,-89],[29.1,-90.3],[29.5,-92],[29.7,-93.84],[31,-93.55],[31.99,-94.04]],
+  ND: [[49,-104.05],[49,-97.23],[47.9,-97],[45.94,-96.56],[45.94,-104.05]],
+  MT: [[49,-116.05],[49,-104.05],[45,-104.04],[45,-111.05],[44.5,-111.05],[44.47,-112.8],[44.4,-113.3],[45.6,-114],[46.6,-114.5],[47.6,-115.7],[48,-116.05]]};
+function inPoly(la, lo, P) { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const [ya, xa] = P[i], [yb, xb] = P[j]; if ((ya > la) !== (yb > la) && lo < (xb - xa) * (la - ya) / (yb - ya) + xa) c = !c; } return c; }
+function stateAt(la, lo) { for (const k of ST_LIST) if (inPoly(la, lo, POLY[k])) return k; return null; }
+function milesToState(la, lo, st) {          // 0 if inside, else miles to the nearest edge
+  const P = POLY[st]; if (inPoly(la, lo, P)) return 0;
+  const kx = 69 * Math.cos(la * Math.PI / 180), ky = 69; let best = 1e9;
+  for (let i = 0, j = P.length - 1; i < P.length; j = i++) {
+    const ax = (P[j][1] - lo) * kx, ay = (P[j][0] - la) * ky, bx = (P[i][1] - lo) * kx, by = (P[i][0] - la) * ky;
+    const dx = bx - ax, dy = by - ay, t = Math.max(0, Math.min(1, -(ax * dx + ay * dy) / (dx * dx + dy * dy || 1)));
+    best = Math.min(best, Math.hypot(ax + t * dx, ay + t * dy));
+  }
+  return best;
+}
+const hasData = st => AW.sources ? !!AW.sources[st] : ['TX', 'OK', 'ND'].includes(st);
+const stateOn = st => !S.states || !STATES[st] || S.states.includes(st);
+
 let wells = [], permitWells = [], byId = new Map(), generated = null;
 let myPos = null, selectedId = null, histRange = 30, savedTab = 'wells';
 
@@ -81,7 +109,7 @@ async function loadData(manual) {
     permitWells = d.rows.map(row => { const w = {}; d.fields.forEach((f, i) => w[f] = row[i]); w.sid = String(w.status_no || w.id); return w; });
     AW.permitApis = new Set(permitWells.map(w => apiKey(w.api)).filter(Boolean));
     AW.loaded.forEach((ws, key) => AW.loaded.set(key, ws.filter(w => !AW.permitApis.has(apiKey(w.api)))));
-    wells = permitWells.concat(...AW.loaded.values());
+    wells = (stateOn('TX') ? permitWells : []).concat(...AW.loaded.values());
     byId = new Map(wells.map(w => [w.sid, w]));
     if (!AW.idx) awInit();
     fillFilterOptions();
@@ -158,16 +186,19 @@ function awLoad(key) {
 let awTimer = 0, awMoveT = 0;
 function onMapMoved() { renderMeta(); clearTimeout(awMoveT); awMoveT = setTimeout(awUpdate, 250); }
 // zoomed-out overview: one faint dot per ~2.5 mi cell that has active wells (precomputed world coords)
-let ovPts = null;
+let ovPts = null, ovSt = null;
 function ovWorld() {
   if (ovPts || !AW.ov) return ovPts; const c = AW.ov.cell, g = AW.ov.g; ovPts = new Float32Array(g.length * 3);
-  g.forEach(([i, j, n], k) => { const la = i * c, lo = j * c, sn = Math.sin(la * Math.PI / 180); ovPts[k * 3] = (lo + 180) / 360 * 256; ovPts[k * 3 + 1] = (0.5 - Math.log((1 + sn) / (1 - sn)) / (4 * Math.PI)) * 256; ovPts[k * 3 + 2] = n; });
+  ovSt = new Uint8Array(g.length);
+  g.forEach(([i, j, n], k) => { const la = i * c, lo = j * c, sn = Math.sin(la * Math.PI / 180); ovPts[k * 3] = (lo + 180) / 360 * 256; ovPts[k * 3 + 1] = (0.5 - Math.log((1 + sn) / (1 - sn)) / (4 * Math.PI)) * 256; ovPts[k * 3 + 2] = n; ovSt[k] = ST_LIST.indexOf(stateAt(la, lo)) + 1; });
   return ovPts;
 }
 function drawOverview(cx, sc, ox, oy, cw, ch) {
   const P = ovWorld(); if (!P || S.filters.hide.well) return;
   const r = sc > 1500 ? 1.6 : 1.1, paths = [new Path2D(), new Path2D(), new Path2D()];
+  const off = S.states ? ST_LIST.map(st => !stateOn(st)) : null;
   for (let k = 0; k < P.length; k += 3) {
+    if (off && ovSt[k / 3] && off[ovSt[k / 3] - 1]) continue;
     const x = P[k] * sc - ox, y = P[k + 1] * sc - oy; if (x < -4 || y < -4 || x > cw + 4 || y > ch + 4) continue;
     const b = P[k + 2] > 40 ? 2 : P[k + 2] > 8 ? 1 : 0; paths[b].moveTo(x + r, y); paths[b].arc(x, y, r, 0, 6.2832);
   }
@@ -176,7 +207,7 @@ function drawOverview(cx, sc, ox, oy, cw, ch) {
 function awMerge() {   // permits + loaded counties -> one list the map, search and cards use
   clearTimeout(awTimer);
   awTimer = setTimeout(() => {
-    wells = permitWells.concat(...AW.loaded.values());
+    wells = (stateOn('TX') ? permitWells : []).concat(...AW.loaded.values());
     byId = new Map(wells.map(w => [w.sid, w]));
     MapView.setWells(wells);
   }, 60);
@@ -185,7 +216,7 @@ function awUpdate() {
   if (!AW.idx || !MapView.bounds) return;
   const v = MapView.bounds(); if (!v || v.z < AW_ZOOM) return;
   const pad = 0.15, want = [];
-  for (const [key, b] of Object.entries(AW.idx)) if (b[0] - pad < v.n && b[2] + pad > v.s && b[1] - pad < v.e && b[3] + pad > v.w) want.push(key);
+  for (const [key, b] of Object.entries(AW.idx)) if (stateOn(b[7]) && b[0] - pad < v.n && b[2] + pad > v.s && b[1] - pad < v.e && b[3] + pad > v.w) want.push(key);
   if (want.length > 14) return;     // still too wide; wait for a closer zoom
   want.forEach(cc => { AW.used = AW.used.filter(x => x !== cc); AW.used.push(cc); awLoad(cc); });
   while (AW.used.length > 12) { const old = AW.used.shift(); if (!want.includes(old)) { AW.loaded.delete(old); awMerge(); } }
@@ -201,7 +232,7 @@ async function awSearch(q) {
   q = q.replace(/#\s*[A-Za-z0-9-]+\s*$/, ' ');                     // "#2H" is a well number, not part of the lease name
   const toks = q.toUpperCase().match(/[A-Z0-9]+/g) || []; const main = toks.filter(t => t.length >= 2 && /^[A-Z]/.test(t)).sort((a, b) => b.length - a.length)[0];
   if (!main) return [];
-  const list = await awSearchIdx(main.slice(0, 2));
+  const list = (await awSearchIdx(main.slice(0, 2))).filter(e => stateOn(e[1].slice(0, 2)));
   const words = n => n.toUpperCase().match(/[A-Z0-9]+/g) || [];
   const hits = n => { const ws = words(n); return toks.filter(t => ws.some(x => x.startsWith(t))).length; };
   const exact = list.filter(e => hits(e[0]) === toks.length);
@@ -317,6 +348,7 @@ function viewStates() {
   return [...st];
 }
 function renderMeta() {
+  stateBanner();
   const el = $('#updated'), vs = viewStates();
   let src = null;
   if (!vs) src = generated ? {name: 'TX RRC', updated: generated} : null;           // before the county index loads
@@ -1392,6 +1424,75 @@ function openFromHash() { const m = location.hash.match(/^#w=(.+)$/); if (!m) re
   if (/^A\d{10}$/.test(id) && !byId.has(id)) { awLoad(cKey(id.slice(1))).then(() => { if (byId.has(id) || wellById(id)) selectWell(id, true); }); return; }
   if (wellById(id)) selectWell(id, true); }
 
+// ------------------------------------------------------------ my states: apply, banner, first-run welcome, settings, dev tools
+function applyStates() {
+  for (const key of [...AW.loaded.keys()]) if (!stateOn(key.slice(0, 2))) AW.loaded.delete(key);
+  AW.used = AW.used.filter(k => AW.loaded.has(k) || AW.pending.has(k));
+  wells = (stateOn('TX') ? permitWells : []).concat(...AW.loaded.values()); byId = new Map(wells.map(w => [w.sid, w]));
+  MapView.setWells(wells); awUpdate(); MapView.refresh(); renderMyStates(); stateBanner();
+}
+let banSoonT = 0;
+function stateBanner() {
+  const el = $('#stBan'); if (!el) return;
+  let st = null; const v = S.states && MapView.bounds && MapView.bounds();
+  if (v && v.z >= 7) st = stateAt((v.n + v.s) / 2, (v.e + v.w) / 2);
+  const dis = S.stDismiss || {}; let html = '';
+  if (st && !dis[st]) {
+    if (!hasData(st)) html = `<span>${STATES[st]} wells coming soon</span><button class="x" data-x="${st}" aria-label="Dismiss">✕</button>`;
+    else if (!stateOn(st)) html = `<span>${STATES[st]} wells are off</span><button class="on" data-on="${st}">Turn on</button><button class="x" data-x="${st}" aria-label="Dismiss">✕</button>`;
+  }
+  if (el.dataset.st === (html ? st : '')) return;
+  el.dataset.st = html ? st : ''; el.innerHTML = html; el.classList.toggle('hidden', !html);
+  clearTimeout(banSoonT);
+  if (html && !hasData(st)) banSoonT = setTimeout(() => { S.stDismiss = Object.assign(S.stDismiss || {}, {[st]: 1}); save(); el.classList.add('hidden'); el.dataset.st = ''; }, 6000);   // "coming soon" shows once
+}
+function stRows(order, checked) {
+  return order.map(st => `<label class="strow"><input type="checkbox" value="${st}"${checked.includes(st) ? ' checked' : ''}><span>${STATES[st]}</span>${hasData(st) ? '' : '<small>coming soon</small>'}</label>`).join('');
+}
+async function welcome() {
+  const foot = '<p class="muted" style="font-size:13px;margin:12px 0 0">You can add states anytime in More → My states. Your states update with new wells automatically.</p>';
+  openForm({title: 'Welcome to PadRunner 👋', save: 'Looks good',
+    html: `<p id="wcMsg">Finding where you are…</p><div id="wcList" class="stlist"></div>${foot}`,
+    onOpen: () => $('#formCancel').classList.add('hidden'),
+    onSave: b => {
+      const pick = [...b.querySelectorAll('#wcList input:checked')].map(i => i.value);
+      if (!pick.length) { toast('Pick at least one state'); return false; }
+      S.states = pick; S.onboarded = 1; save(); $('#formCancel').classList.remove('hidden'); applyStates();
+      toast('Loading wells for ' + pick.filter(hasData).map(k => STATES[k]).join(', '));
+    }});
+  const p = S.devPos || await getOrigin();
+  const home = p ? stateAt(p.lat, p.lon) : null;
+  const order = home ? [home, ...NEAR[home], ...ST_LIST.filter(k => k !== home && !NEAR[home].includes(k))] : ST_LIST;
+  const near = p ? ST_LIST.filter(k => milesToState(p.lat, p.lon, k) <= 200) : [];
+  const msg = $('#wcMsg'), list = $('#wcList'); if (!msg) return;
+  msg.innerHTML = home ? (hasData(home) ? `Looks like you're in <b>${STATES[home]}</b>. We'll load wells for:` : `Looks like you're in <b>${STATES[home]}</b>. Wells there are coming soon. Pick the states you work in:`)
+    : 'Which states do you work in?';
+  list.innerHTML = stRows(order, near);
+  if (p && S.devPos) MapView.focus(p.lat, p.lon, 9);
+}
+function renderMyStates() {
+  const el = $('#myStates'); if (!el) return;
+  el.innerHTML = stRows(ST_LIST, S.states || ST_LIST);
+  el.onchange = e => {
+    const pick = [...el.querySelectorAll('input:checked')].map(i => i.value);
+    if (!pick.length) { e.target.checked = true; return toast('Keep at least one state'); }
+    S.states = pick; if (S.stDismiss) delete S.stDismiss[e.target.value]; save(); applyStates();
+  };
+}
+const DEV_SPOTS = {'': 'Real GPS', 'Midland, TX': [31.99, -102.08], 'Wichita Falls, TX': [33.91, -98.49], 'Williston, ND': [48.15, -103.62], 'Oklahoma City, OK': [35.47, -97.52], 'Hobbs, NM': [32.70, -103.14], 'Shreveport, LA': [32.52, -93.75], 'Sidney, MT': [47.72, -104.16]};
+function wireDev() {
+  const ver = $('#verTap'); if (!ver) return; ver.textContent = 'PadRunner v' + APP_VER;
+  let taps = 0, tT = 0;
+  const show = () => $('#devCard').classList.toggle('hidden', !S.dev);
+  ver.onclick = () => { taps++; clearTimeout(tT); tT = setTimeout(() => taps = 0, 2500); if (taps >= 5) { taps = 0; S.dev = 1; save(); show(); toast('Developer tools on'); } };
+  $('#devPos').innerHTML = Object.entries(DEV_SPOTS).map(([k, v]) => `<option value="${esc(k)}">${k ? "Pretend I'm in " + esc(k) : 'Real GPS'}</option>`).join('');
+  const cur = S.devPos ? Object.keys(DEV_SPOTS).find(k => DEV_SPOTS[k] && DEV_SPOTS[k][0] === S.devPos.lat) : ''; $('#devPos').value = cur || '';
+  $('#devPos').onchange = e => { const v = DEV_SPOTS[e.target.value]; S.devPos = v ? {lat: v[0], lon: v[1]} : null; save(); if (v) { MapView.focus(v[0], v[1], 9); showView('map'); } toast(v ? 'Pretending: ' + e.target.value : 'Using real GPS'); };
+  $('#devWelcome').onclick = () => { delete S.states; delete S.onboarded; delete S.stDismiss; save(); applyStates(); showView('map'); welcome(); };
+  $('#devOff').onclick = () => { S.dev = 0; S.devPos = null; save(); show(); toast('Developer tools hidden'); };
+  show();
+}
+
 // ------------------------------------------------------------ wiring
 function wire() {
   $$('.tabs button').forEach(b => b.onclick = () => showView(b.dataset.view));
@@ -1428,6 +1529,12 @@ function wire() {
   $('#rateOverride').oninput = e => { const v = parseFloat(e.target.value); S.rateOverride = v > 0 ? v : null; save(); renderDrives(); };
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
   renderPlaces(); $('#addPlace').onclick = () => addPlaceFlow();
+  renderMyStates(); wireDev();
+  $('#stBan').onclick = e => {
+    const on = e.target.closest('[data-on]'), x = e.target.closest('[data-x]');
+    if (on) { const st = on.dataset.on; S.states = [...new Set([...(S.states || []), st])]; save(); applyStates(); toast(STATES[st] + ' wells on'); }
+    if (x) { S.stDismiss = Object.assign(S.stDismiss || {}, {[x.dataset.x]: 1}); save(); $('#stBan').classList.add('hidden'); $('#stBan').dataset.st = ''; }
+  };
   $('#autoArrive').checked = S.autoArrive !== false; $('#autoArrive').onchange = e => { S.autoArrive = e.target.checked; save(); };
   $('#clearHist').onclick = () => openForm({title: 'Clear visit history?', html: `<p class="muted">Removes all ${S.history.length} visits from this phone. Drive logs and saved wells stay.</p>`, save: 'Clear',
     onSave: () => { S.history = []; save(); renderHistory(); toast('History cleared'); }});
@@ -1473,7 +1580,8 @@ if (!hasKey) { $('#zinBtn').classList.remove('hidden'); $('#zoutBtn').classList.
 if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
+if (!S.onboarded && !navigator.webdriver) setTimeout(welcome, 600);   // first open: pick states from GPS
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 window.PR = {$, $$, esc, S, save, openForm, toast, selectWell, wellById, title, hasGPS, showView, MapView, share};   // helpers for team-ui.js
-window.__nwf = {S, AW, viewStates, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, AW, welcome, applyStates, stateAt, milesToState, stateBanner, viewStates, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();

@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
-<link rel="stylesheet" href="style.css?v=30">
+<link rel="stylesheet" href="style.css?v=31">
 <script src="config.js"></script>
 </head>
 <body>
@@ -49,6 +49,7 @@
         <button data-k="orphan"><i class="c-orphan"></i>Orphan</button><button data-k="ws"><i class="c-ws"></i>Water</button><button data-k="oth"><i class="c-oth"></i>Other</button><button data-k="plug"><i class="c-plug"></i>Plugged</button>
       </div>
             <div id="updated" class="updated"></div>
+            <div id="stBan" class="stban hidden"></div>
       <div id="demoTag" class="demotag hidden">Demo · made-up wells · plain map (satellite needs Google key)</div>
     </section>
 
@@ -86,6 +87,11 @@
       <div class="list padded">
         <div class="card hidden" id="teamCard"></div>
         <div class="card">
+          <h3>My states</h3>
+          <p class="muted">Wells load only for the states you pick, which keeps the map quick. New wells update automatically.</p>
+          <div id="myStates" class="stlist"></div>
+        </div>
+        <div class="card">
           <h3>Data</h3>
           <p id="dataInfo" class="muted"></p>
           <p class="muted">Source: Railroad Commission of Texas daily drilling permit file. Coordinates converted from NAD27 to GPS (WGS84). Locations come from the permit plat; always confirm on the satellite view.</p>
@@ -122,6 +128,13 @@
           <h3>Navigation app</h3>
           <div class="seg" id="navApp"><button data-v="google" class="on">Google Maps</button><button data-v="waze">Waze</button><button data-v="apple">Apple Maps</button></div>
         </div>
+        <div class="card hidden" id="devCard">
+          <h3>Developer</h3>
+          <p class="muted">Test the new-user experience. Replay welcome keeps your saved wells and drive log.</p>
+          <select id="devPos" class="text"></select>
+          <div class="row" style="margin-top:10px"><button id="devWelcome" class="btn primary">Replay welcome</button><button id="devOff" class="btn">Hide developer tools</button></div>
+        </div>
+        <p id="verTap" class="muted center" style="font-size:12px;margin:14px 0 24px;user-select:none"></p>
       </div>
     </section>
   </main>
@@ -178,7 +191,7 @@
   <div id="viewer" class="viewer hidden"><img id="viewerImg" alt="Fuel receipt"><button class="iconbtn round" id="viewerClose" aria-label="Close">✕</button></div>
   <div id="toast" class="toast"></div>
 </div>
-<script src="app.js?v=30"></script>
-  <script src="team-ui.js?v=30"></script>
+<script src="app.js?v=31"></script>
+  <script src="team-ui.js?v=31"></script>
 </body>
 </html>
