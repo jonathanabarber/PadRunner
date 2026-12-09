@@ -1,0 +1,30 @@
+name: Utah wells (nightly)
+on:
+  schedule: [{ cron: "39 14 * * *" }]     # ~8:39 AM Central, after UGRC's nightly rebuild from DOGM
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
+jobs:
+  ut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download UT DOGM wells (free UGRC feature service, ~21 pages)
+        run: |
+          L=https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/viewAGRC_WellData_Surf/FeatureServer/0
+          python ingest/arcgis_dump.py $L ut_raw/wells.json 2000
+          curl -sSfL -A "PadRunner (github.com/jonathanabarber/PadRunner)" -o ut_raw/layer.json "$L?f=json" || true
+      - name: Standard well table + app files
+        run: |
+          python ingest/std_ut.py ut_raw/wells.json
+          python ingest/build_app.py
+      - name: Save changes
+        run: |
+          git config user.name padrunner-bot; git config user.email actions@users.noreply.github.com
+          git add -A data/standard docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Utah wells $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done

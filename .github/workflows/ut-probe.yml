@@ -4,32 +4,25 @@ permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: |
+          L=https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/viewAGRC_WellData_Surf/FeatureServer/0
+          python ingest/arcgis_dump.py $L ut_raw/wells.json 2000 2>&1 | grep -v "^  [0-9]*/"
+          curl -sSfL -o ut_raw/layer.json "$L?f=json"
+          python ingest/std_ut.py ut_raw/wells.json && cat data/standard/UT_wells.meta.json
+      - name: Stats
+        run: |
           python - <<'PY'
-          import json, urllib.request, urllib.parse, datetime
-          def g(u, **p):
-              q = u + "?" + urllib.parse.urlencode(dict(p, f="json"))
-              try: return json.load(urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": "PadRunner (github.com/jonathanabarber/PadRunner)"}), timeout=120))
-              except Exception as e: return {"ERR": str(e)}
-          L = "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/viewAGRC_WellData_Surf/FeatureServer/0"
-          m = g(L); print("name", m.get("name"), "maxRec", m.get("maxRecordCount"), "edit", m.get("editingInfo"), m.get("ERR") or m.get("error"))
-          print("fields", [(f["name"], f["type"].replace("esriFieldType", "")) for f in m.get("fields") or []])
-          print("count", g(L + "/query", where="1=1", returnCountOnly="true"))
-          for f in (g(L + "/query", where="1=1", outFields="*", resultRecordCount=2, outSR=4269).get("features") or []): print("sample", f)
-          for f in m.get("fields") or []:
-              n = f["name"]
-              if f["type"] == "esriFieldTypeDate":
-                  st = g(L + "/query", where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": n, "outStatisticFieldName": "mx"}]))
-                  try: v = list(st["features"][0]["attributes"].values())[0]; print("max", n, v and datetime.datetime.utcfromtimestamp(v / 1000))
-                  except Exception: print("max", n, str(st)[:150])
-              elif f["type"] == "esriFieldTypeString" and any(k in n.lower() for k in ("stat", "type", "dir", "slant", "county", "conf")):
-                  st = g(L + "/query", where="1=1", groupByFieldsForStatistics=n, outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": n, "outStatisticFieldName": "n"}]))
-                  if "features" in st:
-                      rows = [tuple({k.upper(): v for k, v in x["attributes"].items()}.get(k) for k in (n.upper(), "N")) for x in st["features"]]
-                      print("codes", n, len(rows), sorted(rows, key=lambda t: -(t[1] or 0))[:40])
-                  else: print("codes", n, str(st)[:150])
+          import glob, csv, collections
+          rows = [r for p in glob.glob("data/standard/UT_wells/*.csv") for r in csv.DictReader(open(p))]
+          C = collections.Counter
+          print("rows", len(rows), "counties", len({r["county_code"] for r in rows}), "dup", sum(n - 1 for n in C(r["api"] for r in rows).values() if n > 1))
+          print("status", C(r["status"] for r in rows).most_common()); print("type", C(r["type"] for r in rows).most_common()); print("kind", C(r["kind"] for r in rows).most_common())
+          print("recent", C(r["recent"] for r in rows), "horiz", C(r["horizontal"] for r in rows), "comp", sum(1 for r in rows if r["completion_date"]))
+          print("names", [(r["name"], r["lease"], r["well_no"], r["field"], r["county"]) for r in rows[100:104]])
+          print("drilling", [(r["api"], r["name"], r["operator"]) for r in rows if r["status"] == "drilling"][:5])
           PY
