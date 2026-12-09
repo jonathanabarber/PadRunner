@@ -22,7 +22,7 @@ import csv, os, datetime as dt
 COLUMNS = ["state", "api", "name", "lease", "well_no", "operator", "county_code", "county", "field", "lat", "lon",
            "bh_lat", "bh_lon", "type", "status", "kind", "permit_no", "permit_date", "spud_date", "completion_date",
            "plug_date", "td", "horizontal", "source", "recent"]
-STATE_CODE = {"TX": "42", "ND": "33", "OK": "35", "CA": "04", "MT": "25", "NM": "30", "LA": "17", "PA": "37", "WV": "47", "OH": "34", "KS": "15", "UT": "43", "AK": "50", "IL": "12", "NY": "31", "MI": "21", "KY": "16"}
+STATE_CODE = {"TX": "42", "ND": "33", "OK": "35", "CA": "04", "MT": "25", "NM": "30", "LA": "17", "PA": "37", "WV": "47", "OH": "34", "KS": "15", "UT": "43", "AK": "50", "IL": "12", "NY": "31", "MI": "21", "KY": "16", "FL": "09", "SD": "40"}
 TYPES = ["oil", "gas", "oil_gas", "injection", "swd", "water_supply", "cathodic", "storage", "service", "test", "other", "unknown"]
 STATUSES = ["permit", "drilling", "active", "shut_in", "inactive", "temp_abandoned", "plugged", "dry", "confidential", "unknown"]
 
