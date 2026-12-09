@@ -1,0 +1,38 @@
+name: TEMP Wyoming probe (delete before merge)
+on: { push: { branches: [add-wyoming] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: WSGS copy of WOGCC wells
+        run: |
+          python - <<'PY'
+          import json, urllib.request, urllib.parse, datetime
+          def g(u, **p):
+              q = u + "?" + urllib.parse.urlencode(dict(p, f="json"))
+              try: return json.load(urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": "PadRunner (github.com/jonathanabarber/PadRunner)"}), timeout=120))
+              except Exception as e: return {"ERR": str(e)}
+          L = "https://portal.wsgs.wyo.gov/ags/rest/services/OilGas/SDE_All_WOGCCWells/FeatureServer/5"
+          m = g(L); print("name", m.get("name"), "maxRec", m.get("maxRecordCount"), "desc", (m.get("description") or "")[:300], m.get("ERR") or m.get("error"))
+          print("fields", [(f["name"], f["type"].replace("esriFieldType", "")) for f in m.get("fields") or []])
+          print("count", g(L + "/query", where="1=1", returnCountOnly="true"))
+          for f in (g(L + "/query", where="1=1", outFields="*", resultRecordCount=2, outSR=4269).get("features") or []): print("sample", f)
+          for f in m.get("fields") or []:
+              n = f["name"]
+              if f["type"] == "esriFieldTypeDate" or any(k in n.upper() for k in ("DATE", "SPUD", "COMPL", "APD")):
+                  st = g(L + "/query", where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": n, "outStatisticFieldName": "mx"}]))
+                  try:
+                      v = list(st["features"][0]["attributes"].values())[0]
+                      print("max", n, datetime.datetime.utcfromtimestamp(v / 1000) if isinstance(v, (int, float)) and v > 1e11 else v)
+                  except Exception: print("max", n, str(st)[:150])
+          PY
+      - name: WOGCC site
+        run: |
+          for u in https://wogcc.wyo.gov https://wogcc.wyo.gov/data-explorer https://wogcc.wyo.gov/public-resources/data-downloads; do
+            echo "== $u"; curl -sSL -m 60 -A "PadRunner (github.com/jonathanabarber/PadRunner)" -o p.html -w "HTTP %{http_code} %{size_download}\n" "$u"
+            grep -oiE 'href="[^"]*"' p.html | grep -iE "download|zip|csv|xls|well|data|gis|api" | sort -u | head -30
+          done
