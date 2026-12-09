@@ -1,0 +1,575 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+CA,04-103-00001,Goff 1D,Goff,1D,,103,Tehama,Red Bank Creek Gas (ABD),40.130157,-122.209305,,,gas,plugged,plug,,,1964-07-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00002,Johnson 1,Johnson,1,,103,Tehama,Malton-Black Butte Gas,39.809341,-122.239517,,,other,dry,plug,,,1966-04-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00003,Johnson 3,Johnson,3,,103,Tehama,Malton-Black Butte Gas,39.80933,-122.240135,,,other,dry,plug,,,1966-11-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00004,Nellie P. Walker Unit 1,Nellie P. Walker Unit,1,,103,Tehama,Rice Creek Gas,39.837742,-122.145355,,,gas,plugged,plug,,,1964-02-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00005,E-T Malton Unit 6 1,E-T Malton Unit 6,1,,103,Tehama,Malton-Black Butte Gas,39.802025,-122.229324,,,gas,active,well,,,1966-11-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00006,Tucker-Gay 1,Tucker-Gay,1,,103,Tehama,Kirkwood Gas,39.86705,-122.183502,,,gas,plugged,plug,,,1964-05-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00007,Universal 91-32 1,Universal 91-32,1,,103,Tehama,Any Field,39.974365,-122.446091,,,other,dry,plug,,,1967-03-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00008,Corning Community 1-E,Corning Community,1-E,,103,Tehama,Corning Gas (ABD),39.961571,-122.15593,,,gas,plugged,plug,,,1960-03-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00009,Flood 1,Flood,1,,103,Tehama,Corning Gas (ABD),39.934059,-122.160599,,,other,dry,plug,,,1935-04-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00010,Texaco-Corning Community 6A 1,Texaco-Corning Community 6A,1,,103,Tehama,Corning Gas (ABD),39.955349,-122.174492,,,other,dry,plug,,,1962-11-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00011,Buttes-Corning 2,Buttes-Corning,2,,103,Tehama,Corning Gas (ABD),39.945839,-122.160988,,,gas,plugged,plug,,,1954-12-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00012,Corning Community 1,Corning Community,1,,103,Tehama,Corning Gas (ABD),39.960938,-122.155907,,,gas,plugged,plug,,,1949-06-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00013,Corning Community 1A,Corning Community,1A,,103,Tehama,Corning Gas (ABD),39.964588,-122.155853,,,gas,plugged,plug,,,1949-07-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00014,Corning Community 1-B,Corning Community,1-B,,103,Tehama,Corning Gas (ABD),39.960808,-122.160439,,,other,dry,plug,,,1950-04-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00015,Corning Community 1-D,Corning Community,1-D,,103,Tehama,Corning Gas (ABD),39.963287,-122.1586,,,gas,plugged,plug,,,1950-06-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00016,Corning Community 1-F,Corning Community,1-F,,103,Tehama,Corning Gas (ABD),39.96209,-122.155952,,,gas,plugged,plug,,,1960-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00018,Corning Community 2-B,Corning Community,2-B,,103,Tehama,Corning Gas (ABD),39.947281,-122.160667,,,gas,plugged,plug,,,1950-09-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00019,Corning Community 2-C,Corning Community,2-C,,103,Tehama,Corning Gas (ABD),39.938618,-122.160278,,,gas,plugged,plug,,,1950-09-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00020,Corning Community 2-A,Corning Community,2-A,,103,Tehama,Corning Gas (ABD),39.940189,-122.150856,,,other,dry,plug,,,1950-05-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00021,Corning Community 3-B,Corning Community,3-B,,103,Tehama,Corning Gas (ABD),39.970898,-122.15892,,,gas,plugged,plug,,,1950-09-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00022,Corning Community 3-1,Corning Community,3-1,,103,Tehama,Corning Gas (ABD),39.968048,-122.155403,,,gas,plugged,plug,,,1949-07-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00023,Buttes-Corning 1,Buttes-Corning,1,,103,Tehama,Corning Gas (ABD),39.930439,-122.159233,,,other,dry,plug,,,1954-11-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00024,Russell 1,Russell,1,,103,Tehama,Corning Gas (ABD),39.946949,-122.155937,,,gas,plugged,plug,,,1946-05-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00025,Russell 2,Russell,2,,103,Tehama,Corning Gas (ABD),39.947178,-122.158684,,,gas,plugged,plug,,,1961-03-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00026,Saldubehere 1,Saldubehere,1,,103,Tehama,Corning Gas (ABD),39.955669,-122.155731,,,gas,plugged,plug,,,1944-05-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00027,Smith-Russell 1,Smith-Russell,1,,103,Tehama,Corning Gas (ABD),39.941448,-122.157677,,,gas,plugged,plug,,,1953-03-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00028,Corning Community 8-A,Corning Community,8-A,,103,Tehama,"Corning, South, Gas",39.89344,-122.140587,,,gas,plugged,plug,,,1951-02-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00029,Corning Community 8-B,Corning Community,8-B,,103,Tehama,"Corning, South, Gas",39.90115,-122.140038,,,other,dry,plug,,,1955-08-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00030,Corning Community 8-C,Corning Community,8-C,,103,Tehama,"Corning, South, Gas",39.899849,-122.14006,,,other,dry,plug,,,1956-05-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00031,Saldubehere 1-2,Saldubehere,1-2,,103,Tehama,"Corning, South, Gas",39.900082,-122.142799,,,gas,plugged,plug,,,1957-05-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00032,Saldubehere A-4,Saldubehere,A-4,,103,Tehama,"Corning, South, Gas",39.903912,-122.14566,,,other,dry,plug,,,1959-08-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00033,Saldubehere A-5,Saldubehere,A-5,,103,Tehama,"Corning, South, Gas",39.894321,-122.149437,,,gas,plugged,plug,,,1959-09-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00034,Saldubehere-Buttes A,Saldubehere-Buttes,A,,103,Tehama,"Corning, South, Gas",39.899799,-122.142601,,,gas,plugged,plug,,,1950-12-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00035,Ewers-Mooney 1,Ewers-Mooney,1,,103,Tehama,"Corning, South, Gas",39.905159,-122.152908,,,other,dry,plug,,,1934-08-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00036,Morris 1-5,Morris,1-5,,103,Tehama,Kirkwood Gas,39.876659,-122.23011,,,other,dry,plug,,,1961-07-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00037,Feusi 1,Feusi,1,,103,Tehama,Kirkwood Gas,39.873508,-122.20459,,,gas,plugged,plug,,,1961-09-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00038,Junkin 1,Junkin,1,,103,Tehama,Kirkwood Gas,39.874298,-122.220589,,,gas,plugged,plug,,,1960-07-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00039,Junkin Unit 2,Junkin Unit,2,,103,Tehama,Kirkwood Gas,39.87384,-122.212433,,,gas,plugged,plug,,,1961-09-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00040,Morgan 2,Morgan,2,,103,Tehama,Kirkwood Gas,39.867939,-122.218819,,,gas,plugged,plug,,,1960-05-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00041,Morgan 3,Morgan,3,,103,Tehama,Kirkwood Gas,39.868038,-122.228142,,,gas,plugged,plug,,,1960-07-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00042,Morgan 4,Morgan,4,,103,Tehama,Kirkwood Gas,39.860107,-122.219551,,,gas,plugged,plug,,,1962-05-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00043,Morgan 5,Morgan,5,,103,Tehama,Kirkwood Gas,39.86314,-122.226173,,,other,dry,plug,,,1963-05-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00044,Morgan 6,Morgan,6,,103,Tehama,Kirkwood Gas,39.867859,-122.203041,,,other,dry,plug,,,1963-05-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00045,Roberts 1,Roberts,1,,103,Tehama,Kirkwood Gas,39.86145,-122.212196,,,gas,plugged,plug,,,1961-07-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00046,R.H.L. Brackenbury et al 1,R.H.L. Brackenbury et al,1,,103,Tehama,Kirkwood Gas,39.852879,-122.219368,,,gas,plugged,plug,,,1962-07-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00047,R.H.L. Brackenbury et al 2,R.H.L. Brackenbury et al,2,,103,Tehama,Kirkwood Gas,39.845428,-122.220047,,,gas,plugged,plug,,,1962-08-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00048,R.H.L. Brackenbury et al 3,R.H.L. Brackenbury et al,3,,103,Tehama,Kirkwood Gas,39.845776,-122.211182,,,other,plugged,plug,,,1962-09-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00049,R.H.L. Brackenbury et al 4,R.H.L. Brackenbury et al,4,,103,Tehama,Kirkwood Gas,39.845379,-122.23011,,,gas,plugged,plug,,,1962-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00051,Elizabeth J. Roberts et al 1,Elizabeth J. Roberts et al,1,,103,Tehama,Kirkwood Gas,39.858631,-122.202156,,,other,dry,plug,,,1959-10-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00052,J.W. Morgan 1,J.W. Morgan,1,,103,Tehama,Kirkwood Gas,39.866108,-122.214279,,,gas,plugged,plug,,,1958-11-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00053,Morgan 5,Morgan,5,,103,Tehama,Kirkwood Gas,39.869938,-122.214348,,,other,dry,plug,,,1962-06-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00054,Morris 2,Morris,2,,103,Tehama,Kirkwood Gas,39.87468,-122.225693,,,other,dry,plug,,,1963-12-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00055,Emile 1,Emile,1,,103,Tehama,Kirkwood Gas,39.867291,-122.19326,,,other,dry,plug,,,1962-05-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00056,Cecil S. Church 1,Cecil S. Church,1,,103,Tehama,Kirkwood Gas,39.87431,-122.193062,,,other,dry,plug,,,1961-12-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00058,Tucker-Gay 2,Tucker-Gay,2,,103,Tehama,Kirkwood Gas,39.859821,-122.192947,,,other,dry,plug,,,1965-04-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00060,Bithell Estate Unit 1,Bithell Estate Unit,1,,103,Tehama,Rice Creek Gas,39.866409,-122.144959,,,gas,plugged,plug,,,1965-11-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00061,Victor 26-7,Victor,26-7,,103,Tehama,Rice Creek Gas,39.86005,-122.1371,,,other,dry,plug,,,1959-09-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00062,Orland Community 4-1,Orland Community,4-1,,103,Tehama,Rice Creek Gas,39.830158,-122.136215,,,other,dry,plug,,,1952-08-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00063,Superior-Lepp 1,Superior-Lepp,1,,103,Tehama,Rice Creek Gas,39.816189,-122.173645,,,gas,plugged,plug,,,1966-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00064,Superior-Zimmerman A 1,Superior-Zimmerman A,1,,103,Tehama,Rice Creek Gas,39.831116,-122.174057,,,gas,plugged,plug,,,1966-08-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00065,Kirkland Farms 1,Kirkland Farms,1,,103,Tehama,Rice Creek Gas,39.822861,-122.143929,,,other,dry,plug,,,1965-04-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00066,E.P. Porter 1,E.P. Porter,1,,103,Tehama,Rice Creek Gas,39.82336,-122.172455,,,gas,plugged,plug,,,1965-05-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00067,George S. Reid Unit 1,George S. Reid Unit,1,,103,Tehama,Rice Creek Gas,39.844311,-122.146034,,,gas,inactive,well,,,1963-04-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00068,George S. Reid Unit 2,George S. Reid Unit,2,,103,Tehama,Rice Creek Gas,39.852226,-122.145653,,,gas,active,well,,,1965-03-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00069,George S. Reid Unit 4,George S. Reid Unit,4,,103,Tehama,Rice Creek Gas,39.851807,-122.154762,,,gas,inactive,well,,,1965-05-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00070,George S. Reid Unit 3,George S. Reid Unit,3,,103,Tehama,Rice Creek Gas,39.84536,-122.155426,,,other,dry,plug,,,1965-06-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00071,Victor Estate Unit 1 1,Victor Estate Unit 1,1,,103,Tehama,Rice Creek Gas,39.844593,-122.137047,,,gas,active,well,,,1964-02-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00072,Victor Estate Unit 1 2,Victor Estate Unit 1,2,,103,Tehama,Rice Creek Gas,39.851933,-122.136147,,,gas,active,well,,,1964-03-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00073,Victor Estate Unit 1 3,Victor Estate Unit 1,3,,103,Tehama,Rice Creek Gas,39.837254,-122.136429,,,gas,active,well,,,1964-04-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00074,Victor Ranch 1,Victor Ranch,1,,103,Tehama,Rice Creek Gas,39.837212,-122.126946,,,gas,plugged,plug,,,1964-05-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00075,Victor Ranch 2,Victor Ranch,2,,103,Tehama,Rice Creek Gas,39.851719,-122.127007,,,gas,inactive,well,,,1964-09-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00076,Victor Ranch 3,Victor Ranch,3,,103,Tehama,Rice Creek Gas,39.844505,-122.127235,,,other,dry,plug,,,1965-04-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00077,Victor Ranch 4,Victor Ranch,4,,103,Tehama,Rice Creek Gas,39.858978,-122.136375,,,gas,inactive,well,,,1965-05-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00078,Victor Ranch 5,Victor Ranch,5,,103,Tehama,Rice Creek Gas,39.859001,-122.146149,,,gas,active,well,,,1965-06-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00079,Victor Ranch 6,Victor Ranch,6,,103,Tehama,Rice Creek Gas,39.859112,-122.126686,,,other,dry,plug,,,1965-10-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00080,Nellie P. Walker Unit 2,Nellie P. Walker Unit,2,,103,Tehama,Rice Creek Gas,39.830212,-122.145538,,,gas,plugged,plug,,,1964-04-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00081,Nellie P. Walker Unit 3,Nellie P. Walker Unit,3,,103,Tehama,Rice Creek Gas,39.830204,-122.15509,,,gas,plugged,plug,,,1965-03-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00082,De Cow 1-19,De Cow,1-19,,103,Tehama,Rice Creek Gas,39.832901,-122.135941,,,gas,plugged,plug,,,1964-11-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00083,Norcutt 1,Norcutt,1,,103,Tehama,Any Field,40.018829,-122.230064,,,other,dry,plug,,,1960-10-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00084,Red Bluff Unit 1 1,Red Bluff Unit 1,1,,103,Tehama,Any Field,40.190586,-122.283234,,,other,dry,plug,,,1965-07-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00085,Corning Community 9-A,Corning Community,9-A,,103,Tehama,Any Field,39.873829,-122.128555,,,other,dry,plug,,,1958-09-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00086,Green-Red Hills 1,Green-Red Hills,1,,103,Tehama,Any Field,39.845768,-122.26622,,,other,dry,plug,,,1961-08-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00087,Victor 21-21,Victor,21-21,,103,Tehama,"Rice Creek, East, Gas",39.840099,-122.09977,,,other,dry,plug,,,1959-10-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00088,Rancho Capay Unit 4 1,Rancho Capay Unit 4,1,,103,Tehama,"Rice Creek, East, Gas",39.814301,-122.088081,,,other,dry,plug,,,1964-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00089,Pacific Unitarian School 1,Pacific Unitarian School,1,,103,Tehama,"Rice Creek, East, Gas",39.817451,-122.110626,,,other,dry,plug,,,1960-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00090,Raymo Alberico et ux 1,Raymo Alberico et ux,1,,103,Tehama,Any Field,39.825569,-122.123505,,,other,dry,plug,,,1958-10-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00091,Orland Community 2 1,Orland Community 2,1,,103,Tehama,Any Field,39.804939,-122.126549,,,other,dry,plug,,,1950-12-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00092,Rancho Capay Unit 3 1,Rancho Capay Unit 3,1,,103,Tehama,Any Field,39.798073,-122.096863,,,other,dry,plug,,,1963-04-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00093,Moda B 44-34,Moda B,44-34,,103,Tehama,Any Field,39.80563,-122.075867,,,other,dry,plug,,,1959-10-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00094,Corning Community 9-2,Corning Community,9-2,,103,Tehama,Any Field,39.880829,-122.155197,,,other,dry,plug,,,1964-10-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00095,Franwin-Merchants 1,Franwin-Merchants,1,,103,Tehama,Kirkwood Gas,39.846539,-122.239471,,,other,dry,plug,,,1965-09-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00096,Victor 33-17,Victor,33-17,,103,Tehama,Any Field,39.85186,-122.118309,,,other,dry,plug,,,1959-05-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00097,Hall Unit 1,Hall Unit,1,,103,Tehama,Kirkwood Gas,39.83773,-122.236504,,,other,dry,plug,,,1966-10-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00098,Christian Unit 1-20,Christian Unit,1-20,,103,Tehama,Malton-Black Butte Gas,39.830189,-122.219841,,,other,dry,plug,,,1966-05-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00099,J.H. Christian 1,J.H. Christian,1,,103,Tehama,Malton-Black Butte Gas,39.838329,-122.220551,,,other,dry,plug,,,1962-09-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00100,Dietz 1,Dietz,1,,103,Tehama,Malton-Black Butte Gas,39.830078,-122.193993,,,other,dry,plug,,,1963-09-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00101,E.I. Dunlop 1,E.I. Dunlop,1,,103,Tehama,Any Field,39.83086,-122.183334,,,other,dry,plug,,,1965-12-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00102,Porter-Poncia Unit 1,Porter-Poncia Unit,1,,103,Tehama,Rice Creek Gas,39.816391,-122.183281,,,other,dry,plug,,,1965-12-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00103,Johnson 2,Johnson,2,,103,Tehama,Malton-Black Butte Gas,39.809498,-122.2481,,,other,dry,plug,,,1966-07-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00104,"Lease by Orland Oil Synd., Ltd. 1","Lease by Orland Oil Synd., Ltd.",1,,103,Tehama,Malton-Black Butte Gas,39.812611,-122.25119,,,other,dry,plug,,,1930-03-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00105,Bryan 1,Bryan,1,,103,Tehama,Malton-Black Butte Gas,39.807171,-122.201241,,,other,dry,plug,,,1957-07-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00106,Dolan 1,Dolan,1,,103,Tehama,Malton-Black Butte Gas,39.807339,-122.204346,,,other,dry,plug,,,1944-01-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00107,Dolan 8,Dolan,8,,103,Tehama,Malton-Black Butte Gas,39.8074,-122.211426,,,gas,plugged,plug,,,1958-06-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00109,J.I. McClintock 1,J.I. McClintock,1,,103,Tehama,Any Field,39.80888,-122.15551,,,other,dry,plug,,,1959-08-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00110,Arthur M. Hall 1,Arthur M. Hall,1,,103,Tehama,Any Field,39.839767,-122.323471,,,other,dry,plug,,,1958-08-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00111,Black Butte 1,Black Butte,1,,103,Tehama,Malton-Black Butte Gas,39.809998,-122.27533,,,other,dry,plug,,,1964-05-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00112,Johnson-Weidemeir 1,Johnson-Weidemeir,1,,103,Tehama,Malton-Black Butte Gas,39.809998,-122.284958,,,other,dry,plug,,,1966-05-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00113,Tiger 1,Tiger,1,,103,Tehama,Any Field,39.876606,-122.592361,,,other,dry,plug,,,1945-11-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00114,Vina Core Hole 1,Vina Core Hole,1,,103,Tehama,Any Field,39.93121,-122.024689,,,test,plugged,plug,,,1959-10-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00115,Dorn 1,Dorn,1,,103,Tehama,Any Field,39.90123,-122.008766,,,other,dry,plug,,,1962-07-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00116,Dorn 1,Dorn,1,,103,Tehama,Any Field,39.893791,-121.989937,,,other,dry,plug,,,1956-09-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00117,Wilkens 1,Wilkens,1,,103,Tehama,Any Field,39.954739,-122.107437,,,other,dry,plug,,,1964-10-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00118,Jewett Creek Unit 1 1,Jewett Creek Unit 1,1,,103,Tehama,Any Field,39.9203,-122.128632,,,other,dry,plug,,,1962-10-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00119,Capital Co. C 1,Capital Co. C,1,,103,Tehama,Any Field,39.94738,-122.248344,,,other,dry,plug,,,1963-12-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00120,Mills Unit 1,Mills Unit,1,,103,Tehama,Any Field,39.928497,-122.210121,,,other,dry,plug,,,1962-02-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00121,Terminal 1,Terminal,1,,103,Tehama,Any Field,39.91716,-122.220108,,,other,dry,plug,,,1958-07-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00122,Corning Community 8-D,Corning Community,8-D,,103,Tehama,Any Field,39.907391,-122.161438,,,other,dry,plug,,,1961-06-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00123,Wico-Blackburn 1,Wico-Blackburn,1,,103,Tehama,Any Field,39.91029,-122.169975,,,other,dry,plug,,,1962-11-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00124,D.L. Williams 1,D.L. Williams,1,,103,Tehama,Any Field,39.895767,-122.230438,,,other,dry,plug,,,1960-11-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00125,Saldubehere 2,Saldubehere,2,,103,Tehama,Any Field,39.886581,-122.162079,,,other,dry,plug,,,1946-06-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00126,F-M 1,F-M,1,,103,Tehama,Any Field,39.892849,-122.252464,,,other,dry,plug,,,1965-03-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00127,Kittridge 1,Kittridge,1,,103,Tehama,Any Field,39.948647,-122.44574,,,other,dry,plug,,,1957-06-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00128,"Lease by Crockett Drilling Synd., Inc. 1","Lease by Crockett Drilling Synd., Inc.",1,,103,Tehama,Any Field,39.928108,-122.444443,,,other,inactive,well,,,1929-03-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00129,"Lease by Crockett Drilling Synd., Inc. 3","Lease by Crockett Drilling Synd., Inc.",3,,103,Tehama,Any Field,39.929642,-122.446625,,,other,dry,plug,,,1931-07-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00130,C.E. Flournoy et ux 1,C.E. Flournoy et ux,1,,103,Tehama,Any Field,39.950428,-122.372993,,,other,dry,plug,,,1957-06-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00131,C.E. Flournoy et ux 1-A,C.E. Flournoy et ux,1-A,,103,Tehama,Any Field,39.950237,-122.369949,,,other,dry,plug,,,1957-06-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00132,Tracy-Williams 1,Tracy-Williams,1,,103,Tehama,Any Field,39.88958,-122.169716,,,other,dry,plug,,,1964-08-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00133,Marker 3,Marker,3,,103,Tehama,Any Field,39.916935,-122.416039,,,other,dry,plug,,,1949-08-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00134,Ira Orem 3,Ira Orem,3,,103,Tehama,Any Field,39.910416,-122.492844,,,other,dry,plug,,,1952-10-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00135,Ellen E. Ward 1,Ellen E. Ward,1,,103,Tehama,Any Field,40.03257,-122.054047,,,other,dry,plug,,,1960-08-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00136,William Harvey 1,William Harvey,1,,103,Tehama,Any Field,40.024918,-122.106819,,,other,dry,plug,,,1956-09-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00137,Ward 1-13,Ward,1-13,,103,Tehama,Any Field,40.024929,-122.034721,,,other,dry,plug,,,1962-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00138,Transamerica Development Co. 1,Transamerica Development Co.,1,,103,Tehama,Any Field,40.047157,-122.166275,,,other,dry,plug,,,1964-09-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00139,Arneberg 1,Arneberg,1,,103,Tehama,Any Field,40.001766,-122.239555,,,other,dry,plug,,,1964-04-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00140,Gallatin 1,Gallatin,1,,103,Tehama,Any Field,39.989517,-122.162964,,,other,dry,plug,,,1944-03-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00141,Gallatin 1A,Gallatin,1A,,103,Tehama,Any Field,39.989429,-122.16507,,,other,dry,plug,,,1944-06-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00142,Gallatin 1-26,Gallatin,1-26,,103,Tehama,Any Field,39.999969,-122.164993,,,other,dry,plug,,,1961-03-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00143,Williams-Clark Unit 1,Williams-Clark Unit,1,,103,Tehama,Any Field,39.983578,-122.240555,,,other,dry,plug,,,1962-12-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00144,McCulloch Sunray Anchordoguy 1,McCulloch Sunray Anchordoguy,1,,103,Tehama,Any Field,40.037518,-122.351456,,,other,dry,plug,,,1961-01-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00145,Lease by Los Chicos Oil Co. 1,Lease by Los Chicos Oil Co.,1,,103,Tehama,Any Field,39.993366,-122.293633,,,other,dry,plug,,,1932-06-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00146,Lease by Marker Foundation Inc. 1,Lease by Marker Foundation Inc.,1,,103,Tehama,Any Field,39.975899,-122.473671,,,other,dry,plug,,,1928-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00147,Marker 1,Marker,1,,103,Tehama,Any Field,39.994839,-122.432022,,,other,dry,plug,,,1949-07-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00148,Thomas Unit A 1,Thomas Unit A,1,,103,Tehama,Any Field,39.976429,-122.258392,,,other,dry,plug,,,1957-06-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00149,Lyon Cattle Co. 1,Lyon Cattle Co.,1,,103,Tehama,Any Field,40.072102,-122.031479,,,other,dry,plug,,,1958-07-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00150,Hancock Shell-Anchordoguy 1,Hancock Shell-Anchordoguy,1,,103,Tehama,Any Field,40.103893,-122.16925,,,other,dry,plug,,,1958-08-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00151,Cox 1,Cox,1,,103,Tehama,Any Field,40.08614,-122.176613,,,other,dry,plug,,,1956-09-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00152,Zocher 1,Zocher,1,,103,Tehama,Any Field,40.07777,-122.181976,,,other,dry,plug,,,1961-12-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00153,"Lease by Paul F. McKenzie, Opr. 37","Lease by Paul F. McKenzie, Opr.",37,,103,Tehama,Any Field,40.057907,-122.224541,,,other,dry,plug,,,1963-12-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00154,Lease by Tehama County Oil Co. 1,Lease by Tehama County Oil Co.,1,,103,Tehama,Any Field,40.087776,-122.265594,,,other,dry,plug,,,1922-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00155,McCullock-Sunray Capital Co. E 1,McCullock-Sunray Capital Co. E,1,,103,Tehama,Any Field,40.075108,-122.310059,,,other,dry,plug,,,1961-10-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00156,Harris 1,Harris,1,,103,Tehama,Any Field,40.090076,-122.393845,,,other,dry,plug,,,1960-07-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00157,McCulloch-Sunray Stevenson 1,McCulloch-Sunray Stevenson,1,,103,Tehama,Any Field,40.096256,-122.378548,,,other,dry,plug,,,1959-12-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00158,Henry Edwards 1,Henry Edwards,1,,103,Tehama,Any Field,40.202827,-122.138939,,,other,dry,plug,,,1962-01-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00159,Cone Ranch 1,Cone Ranch,1,,103,Tehama,Any Field,40.178223,-122.124092,,,other,dry,plug,,,1954-10-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00160,William S. Keeler 1,William S. Keeler,1,,103,Tehama,Any Field,40.15976,-122.092773,,,other,dry,plug,,,1964-05-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00161,Diamond National 1,Diamond National,1,,103,Tehama,Any Field,40.203983,-122.191696,,,other,dry,plug,,,1963-09-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00162,Mabel L. Vestal et al 1,Mabel L. Vestal et al,1,,103,Tehama,Any Field,40.159027,-122.196724,,,other,dry,plug,,,1962-06-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00163,Von Rotz 1,Von Rotz,1,,103,Tehama,Any Field,40.146328,-122.228119,,,other,dry,plug,,,1963-05-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00164,"J.F. Nielsen, et al 1","J.F. Nielsen, et al",1,,103,Tehama,Any Field,40.227718,-122.318001,,,other,dry,plug,,,1960-08-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00165,R.E. Pendelton 1,R.E. Pendelton,1,,103,Tehama,Any Field,40.224056,-122.34716,,,other,dry,plug,,,1960-10-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00166,O.M. Latten et al 1,O.M. Latten et al,1,,103,Tehama,Any Field,40.211327,-122.356766,,,other,dry,plug,,,1961-03-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00167,Monterey-Callaghan 1,Monterey-Callaghan,1,,103,Tehama,Any Field,40.177807,-122.30851,,,other,dry,plug,,,1955-03-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00168,Stoute 1,Stoute,1,,103,Tehama,Any Field,40.147926,-122.365173,,,other,dry,plug,,,1962-03-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00169,Owens Ranch 1,Owens Ranch,1,,103,Tehama,Any Field,40.177074,-122.423859,,,other,dry,plug,,,1962-08-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00170,Brush Creek 1,Brush Creek,1,,103,Tehama,Any Field,40.159508,-122.466797,,,other,dry,plug,,,1946-04-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00171,Teco 1,Teco,1,,103,Tehama,Any Field,40.167328,-122.472237,,,other,dry,plug,,,1946-09-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00172,Lyon Cattle Co. 2,Lyon Cattle Co.,2,,103,Tehama,Any Field,40.080177,-122.066261,,,other,dry,plug,,,1960-05-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00173,McKenzie 1-14,McKenzie,1-14,,103,Tehama,Any Field,40.278198,-122.066338,,,other,dry,plug,,,1963-03-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00174,Walbridge 1,Walbridge,1,,103,Tehama,Any Field,40.240276,-122.105919,,,other,dry,plug,,,1942-09-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00175,Walbridge 1-A,Walbridge,1-A,,103,Tehama,Any Field,40.240177,-122.106934,,,other,dry,plug,,,1942-10-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00176,Ida Copper Wahl 1,Ida Copper Wahl,1,,103,Tehama,Any Field,40.287136,-122.225487,,,other,dry,plug,,,1960-09-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00177,Vestal 1,Vestal,1,,103,Tehama,Any Field,40.237026,-122.227432,,,other,dry,plug,,,1961-10-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00178,Stoner 1,Stoner,1,,103,Tehama,Any Field,40.315586,-122.276154,,,other,dry,plug,,,1950-09-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00179,Cassidy 1,Cassidy,1,,103,Tehama,Any Field,40.289078,-122.270203,,,other,dry,plug,,,1950-08-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00180,Lease by Tuscan Oil Co. 1,Lease by Tuscan Oil Co.,1,,103,Tehama,Any Field,40.244019,-122.26006,,,other,dry,plug,,,1920-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00181,Robie Capehart 1,Robie Capehart,1,,103,Tehama,Any Field,40.277287,-122.510437,,,other,dry,plug,,,1953-02-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00182,D. Knoch 3,D. Knoch,3,,103,Tehama,Any Field,40.274246,-122.537682,,,other,dry,plug,,,1952-12-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00183,A.H. Durrer 1,A.H. Durrer,1,,103,Tehama,Any Field,40.269146,-122.555351,,,other,dry,plug,,,1952-11-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00184,Wing 1-17,Wing,1-17,,103,Tehama,Any Field,40.361778,-122.108925,,,other,dry,plug,,,1963-04-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00185,Western Gulf U.S.L. 1,Western Gulf U.S.L.,1,,103,Tehama,Any Field,40.355778,-122.145477,,,other,dry,plug,,,1954-09-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00186,Jelly Bend 18-8,Jelly Bend,18-8,,103,Tehama,Any Field,40.379288,-122.116615,,,other,dry,plug,,,1944-08-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00187,"Joseph L. Price, et ux 1","Joseph L. Price, et ux",1,,103,Tehama,Any Field,40.326565,-122.268211,,,other,dry,plug,,,1960-11-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00188,Corning Community 1-C,Corning Community,1-C,,103,Tehama,Corning Gas (ABD),39.960938,-122.151192,,,other,dry,plug,,,1950-05-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00189,Davies 1,Davies,1,,103,Tehama,Any Field,39.916878,-122.43261,,,other,dry,plug,,,1960-06-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00191,Johnson 2,Johnson,2,,103,Tehama,Malton-Black Butte Gas,39.813499,-122.249847,,,other,dry,plug,,,1937-06-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00192,Corning Community 3-C,Corning Community,3-C,,103,Tehama,Corning Gas (ABD),39.977039,-122.161491,,,other,dry,plug,,,1950-10-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00193,"Calvin C. Baccala, et al 1","Calvin C. Baccala, et al",1,,103,Tehama,Any Field,39.90044,-121.871529,,,other,dry,plug,,,1957-11-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00194,Victor Ranch 7,Victor Ranch,7,,103,Tehama,"Rice Creek, East, Gas",39.837471,-122.097008,,,other,dry,plug,,,1966-08-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00195,Saldubehere A-3,Saldubehere,A-3,,103,Tehama,"Corning, South, Gas",39.885448,-122.142235,,,other,dry,plug,,,1958-10-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00196,E-T Malton Unit 5 1,E-T Malton Unit 5,1,,103,Tehama,Malton-Black Butte Gas,39.801773,-122.221817,,,gas,inactive,well,,,1966-03-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00197,Dolan 1,Dolan,1,,103,Tehama,Malton-Black Butte Gas,39.801769,-122.211281,,,gas,inactive,well,,,1965-05-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00198,Dolan 2,Dolan,2,,103,Tehama,Malton-Black Butte Gas,39.808537,-122.220573,,,gas,inactive,well,,,1965-11-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-00199,Dolan 3,Dolan,3,,103,Tehama,Malton-Black Butte Gas,39.815598,-122.220573,,,gas,inactive,well,,,1966-05-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20001,"Aaron I. Stockton, et al 1","Aaron I. Stockton, et al",1,,103,Tehama,Any Field,39.82235,-122.128807,,,other,dry,plug,,,1967-01-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20002,Corning Community 3 1,Corning Community 3,1,,103,Tehama,Corning Gas (ABD),39.969868,-122.158012,,,other,dry,plug,,,1967-02-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20003,Buttes-Printy 1,Buttes-Printy,1,,103,Tehama,Any Field,39.91927,-122.156929,,,other,dry,plug,,,1967-03-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20004,Johnson Unit 4,Johnson Unit,4,,103,Tehama,Malton-Black Butte Gas,39.801708,-122.242844,,,other,inactive,well,,,1967-05-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20005,Victor Estate Unit 2 1,Victor Estate Unit 2,1,,103,Tehama,Rice Creek Gas,39.859371,-122.154594,,,other,dry,plug,,,1967-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20006,Bithell Estate-Caginia 1,Bithell Estate-Caginia,1,,103,Tehama,Rice Creek Gas,39.872711,-122.144356,,,gas,plugged,plug,,,1967-08-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20007,Johnson 5,Johnson,5,,103,Tehama,Malton-Black Butte Gas,39.80249,-122.251534,,,other,dry,plug,,,1967-08-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20008,Bates Estate 1,Bates Estate,1,,103,Tehama,Rice Creek Gas,39.868721,-122.13739,,,other,dry,plug,,,1967-08-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20009,Victor Ranch 8,Victor Ranch,8,,103,Tehama,Rice Creek Gas,39.855808,-122.122536,,,other,dry,plug,,,1967-08-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20010,Junkin Unit 3,Junkin Unit,3,,103,Tehama,Kirkwood Gas,39.872257,-122.212318,,,other,dry,plug,,,1967-09-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20011,Salvagno 1,Salvagno,1,,103,Tehama,Malton-Black Butte Gas,39.8083,-122.228798,,,gas,plugged,plug,,,1967-09-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20012,Heller's Orchard Inc. 1,Heller's Orchard Inc.,1,,103,Tehama,Any Field,39.910877,-122.229958,,,other,dry,plug,,,1967-10-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20013,Sessions 1,Sessions,1,,103,Tehama,Rice Creek Gas,39.830471,-122.164368,,,other,dry,plug,,,1967-11-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20014,Superior Hoffman 1,Superior Hoffman,1,,103,Tehama,Rice Creek Gas,39.837952,-122.173935,,,other,dry,plug,,,1967-11-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20015,Sage Unit 1-21,Sage Unit,1-21,,103,Tehama,Malton-Black Butte Gas,39.833427,-122.209618,,,gas,inactive,well,,,1967-11-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20016,Alpine Unit 1-28,Alpine Unit,1-28,,103,Tehama,Malton-Black Butte Gas,39.825432,-122.210709,,,gas,inactive,well,,,1967-11-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20017,Buttes-Russell 1-1,Buttes-Russell,1-1,,103,Tehama,Corning Gas (ABD),39.96032,-122.148682,,,other,dry,plug,,,1967-12-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20018,J.D. Ashmore Unit 1,J.D. Ashmore Unit,1,,103,Tehama,Any Field,39.87397,-122.164291,,,other,dry,plug,,,1968-03-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20019,B.E. Plott 1,B.E. Plott,1,,103,Tehama,Any Field,39.91618,-122.043182,,,other,dry,plug,,,1968-04-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20020,Alpine Unit 2-28,Alpine Unit,2-28,,103,Tehama,Malton-Black Butte Gas,39.818779,-122.212067,,,gas,plugged,plug,,,1968-06-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20021,Sage Unit 2-21,Sage Unit,2-21,,103,Tehama,Malton-Black Butte Gas,39.83934,-122.210213,,,gas,plugged,plug,,,1968-07-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20022,Dolan 4,Dolan,4,,103,Tehama,Malton-Black Butte Gas,39.815937,-122.22937,,,gas,inactive,well,,,1968-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20023,Sunray DX-Carrick Unit 1-A,Sunray DX-Carrick Unit,1-A,,103,Tehama,Any Field,39.898819,-122.211853,,,other,dry,plug,,,1968-07-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20024,Sage Unit 3-21,Sage Unit,3-21,,103,Tehama,Malton-Black Butte Gas,39.834023,-122.202942,,,gas,active,well,,,1968-08-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20025,Sage Unit 1-33,Sage Unit,1-33,,103,Tehama,Malton-Black Butte Gas,39.812256,-122.212311,,,gas,active,well,,,1968-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20026,Dolan 5,Dolan,5,,103,Tehama,Malton-Black Butte Gas,39.823681,-122.229126,,,other,dry,plug,,,1969-07-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20027,Sage Unit 4-21,Sage Unit,4-21,,103,Tehama,Malton-Black Butte Gas,39.8344,-122.203148,,,gas,plugged,plug,,,1968-08-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20028,Aloha-Buttes 1,Aloha-Buttes,1,,103,Tehama,"Corning, South, Gas",39.888336,-122.146355,,,gas,plugged,plug,,,1968-09-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20029,Hotchkiss USL 1,Hotchkiss USL,1,,103,Tehama,Any Field,40.369766,-122.127968,,,other,dry,plug,,,1969-03-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20030,Wing 2-17,Wing,2-17,,103,Tehama,Any Field,40.360767,-122.106323,,,other,dry,plug,,,1969-05-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20031,Morgan 7,Morgan,7,,103,Tehama,Kirkwood Gas,39.860138,-122.220673,,,gas,plugged,plug,,,1969-06-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20032,Johnson Unit 6,Johnson Unit,6,,103,Tehama,Malton-Black Butte Gas,39.801746,-122.247658,,,gas,active,well,,,1969-05-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20033,Sage Unit 5-21,Sage Unit,5-21,,103,Tehama,Malton-Black Butte Gas,39.840488,-122.203285,,,gas,plugged,plug,,,1969-07-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20034,Alpine Unit 3-28,Alpine Unit,3-28,,103,Tehama,Malton-Black Butte Gas,39.825291,-122.203217,,,gas,plugged,plug,,,1969-08-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20035,Alpine Unit 4-28,Alpine Unit,4-28,,103,Tehama,Malton-Black Butte Gas,39.819294,-122.203186,,,gas,inactive,well,,,1969-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20036,Boone et al 1,Boone et al,1,,103,Tehama,Any Field,39.80146,-122.136002,,,other,dry,plug,,,1969-08-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20037,R.H.L. Brackenbury et al 5,R.H.L. Brackenbury et al,5,,103,Tehama,Kirkwood Gas,39.84676,-122.198906,,,gas,plugged,plug,,,1969-09-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20038,R.H.L. Brackenbury et al 6,R.H.L. Brackenbury et al,6,,103,Tehama,Kirkwood Gas,39.85281,-122.220108,,,other,dry,plug,,,1969-10-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20039,Houghton 1,Houghton,1,,103,Tehama,Malton-Black Butte Gas,39.815918,-122.260933,,,other,dry,plug,,,1969-10-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20040,Sheldon 1,Sheldon,1,,103,Tehama,Any Field,40.025681,-122.17189,,,other,dry,plug,,,1969-11-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20041,Alpine-Jobe 1,Alpine-Jobe,1,,103,Tehama,Any Field,39.925461,-122.229774,,,other,dry,plug,,,1969-11-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20042,Alpine-Victor Ranch 1,Alpine-Victor Ranch,1,,103,Tehama,Any Field,39.83939,-122.110321,,,other,dry,plug,,,1969-11-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20043,Red Bluff Developers 1,Red Bluff Developers,1,,103,Tehama,Any Field,40.103409,-122.230179,,,other,dry,plug,,,1969-11-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20044,Giambroni 1,Giambroni,1,,103,Tehama,Any Field,40.094799,-122.194458,,,other,dry,plug,,,1969-12-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20045,Rogers 1,Rogers,1,,103,Tehama,Any Field,39.936028,-122.187073,,,other,dry,plug,,,1969-12-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20047,R.H.L. Brackenbury et al 8,R.H.L. Brackenbury et al,8,,103,Tehama,Kirkwood Gas,39.852928,-122.201965,,,other,dry,plug,,,1970-08-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20048,R.H.L. Brackenbury et al 7,R.H.L. Brackenbury et al,7,,103,Tehama,Kirkwood Gas,39.846909,-122.203445,,,other,dry,plug,,,1970-08-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20049,Ladd-Superior-Zimmerman A 2,Ladd-Superior-Zimmerman A,2,,103,Tehama,Rice Creek Gas,39.830952,-122.176254,,,gas,plugged,plug,,,1970-10-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20050,R.H.L. Brackenbury et al 7A,R.H.L. Brackenbury et al,7A,,103,Tehama,Kirkwood Gas,39.84634,-122.203239,,,gas,plugged,plug,,,1970-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20051,George S. Reid Unit 5,George S. Reid Unit,5,,103,Tehama,Rice Creek Gas,39.8465,-122.148697,,,other,dry,plug,,,1970-10-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20052,Sage Unit 1-22,Sage Unit,1-22,,103,Tehama,Malton-Black Butte Gas,39.839531,-122.196121,,,other,dry,plug,,,1970-09-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20053,Brackenbury 1,Brackenbury,1,,103,Tehama,Rice Creek Gas,39.823231,-122.164375,,,other,dry,plug,,,1970-11-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20054,Pellizzari 1,Pellizzari,1,,103,Tehama,Rice Creek Gas,39.80899,-122.174088,,,other,dry,plug,,,1970-11-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20055,Mobil-Houghton 1,Mobil-Houghton,1,,103,Tehama,Malton-Black Butte Gas,39.816818,-122.265991,,,gas,plugged,plug,,,1971-06-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20056,Tuscan Springs A-1,Tuscan Springs,A-1,,103,Tehama,Any Field,40.221935,-122.104858,,,other,dry,plug,,,1971-09-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20057,Tuscan Springs B-1,Tuscan Springs,B-1,,103,Tehama,Any Field,40.228771,-122.142242,,,other,dry,plug,,,1971-09-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20058,Tuscan Springs B-2,Tuscan Springs,B-2,,103,Tehama,Any Field,40.219913,-122.144226,,,other,dry,plug,,,1972-01-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20059,Safford Unit 1-1,Safford Unit,1-1,,103,Tehama,Any Field,39.89555,-122.073814,,,other,dry,plug,,,1972-03-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20060,Nellie P. Walker Unit 4,Nellie P. Walker Unit,4,,103,Tehama,Rice Creek Gas,39.830219,-122.142738,,,other,dry,plug,,,1972-06-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20061,Mobil-G.R.I.S. 1,Mobil-G.R.I.S.,1,,103,Tehama,Malton-Black Butte Gas,39.816177,-122.27169,,,gas,plugged,plug,,,1972-09-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20062,Conoco-Beck 1-11,Conoco-Beck,1-11,,103,Tehama,Any Field,39.947308,-122.286171,,,other,dry,plug,,,1973-06-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20063,Johnson B-1,Johnson,B-1,,103,Tehama,Malton-Black Butte Gas,39.809811,-122.29483,,,other,dry,plug,,,1973-05-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20064,Mobil-Cps 2,Mobil-Cps,2,,103,Tehama,Malton-Black Butte Gas,39.809689,-122.271782,,,other,dry,plug,,,1973-06-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20065,Unit 1 27,Unit 1,27,,103,Tehama,Malton-Black Butte Gas,39.824409,-122.194359,,,gas,plugged,plug,,,1973-09-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20066,Unit 2 27,Unit 2,27,,103,Tehama,Malton-Black Butte Gas,39.817371,-122.194061,,,other,dry,plug,,,1973-09-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20067,R.H.L. Brackenbury et al 9,R.H.L. Brackenbury et al,9,,103,Tehama,Kirkwood Gas,39.852188,-122.207657,,,other,dry,plug,,,1973-09-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20069,M.E. Peterschick 1,M.E. Peterschick,1,,103,Tehama,Any Field,40.04155,-122.168945,,,other,dry,plug,,,1973-10-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20070,Merle Ham et al 1,Merle Ham et al,1,,103,Tehama,Any Field,39.826778,-122.435303,,,other,dry,plug,,,1974-08-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20071,Black Butte 27-1,Black Butte,27-1,,103,Tehama,Malton-Black Butte Gas,39.81731,-122.294708,,,gas,plugged,plug,,,1975-07-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20072,Quandt 1,Quandt,1,,103,Tehama,Corning Gas (ABD),39.95639,-122.165512,,,other,dry,plug,,,1975-10-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20073,Evison 11-18,Evison,11-18,,103,Tehama,Any Field,39.941269,-122.139839,,,other,dry,plug,,,1975-10-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20074,D.L. Williams 1,D.L. Williams,1,,103,Tehama,Any Field,39.9021,-122.266998,,,other,dry,plug,,,1975-11-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20075,Evison 38X 12,Evison 38X,12,,103,Tehama,Corning Gas (ABD),39.943039,-122.154808,,,other,dry,plug,,,1975-12-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20076,Hanson 1,Hanson,1,,103,Tehama,Any Field,39.874401,-122.153366,,,other,dry,plug,,,1975-12-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20077,Hamon 1,Hamon,1,,103,Tehama,Any Field,39.880829,-122.145439,,,other,dry,plug,,,1976-03-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20078,Michels et al 1,Michels et al,1,,103,Tehama,Any Field,39.974525,-122.47226,,,other,dry,plug,,,1976-06-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20079,Gordon C. Hall et al 1,Gordon C. Hall et al,1,,103,Tehama,Any Field,39.880219,-122.329704,,,other,dry,plug,,,1976-09-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20080,Alpine Unit 28 5,Alpine Unit 28,5,,103,Tehama,Malton-Black Butte Gas,39.821899,-122.207703,,,gas,plugged,plug,,,1977-02-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20081,Dolan-Salvagno Unit 1,Dolan-Salvagno Unit,1,,103,Tehama,Malton-Black Butte Gas,39.812199,-122.225449,,,gas,plugged,plug,,,1977-02-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20082,Sage Unit 6-21,Sage Unit,6-21,,103,Tehama,Malton-Black Butte Gas,39.837078,-122.2061,,,gas,plugged,plug,,,1977-03-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20083,Alpine Unit 6-28,Alpine Unit,6-28,,103,Tehama,Malton-Black Butte Gas,39.816158,-122.207008,,,gas,plugged,plug,,,1977-03-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20084,Black Butte 27-2,Black Butte,27-2,,103,Tehama,Malton-Black Butte Gas,39.82412,-122.294571,,,gas,plugged,plug,,,1977-06-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20085,Black Butte 34-1,Black Butte,34-1,,103,Tehama,Malton-Black Butte Gas,39.809818,-122.294022,,,gas,plugged,plug,,,1977-06-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20087,Black Butte 22-2,Black Butte,22-2,,103,Tehama,Any Field,39.831509,-122.294441,,,gas,plugged,plug,,,1977-07-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20088,Turner Wilson 1,Turner Wilson,1,,103,Tehama,Any Field,39.815952,-122.118645,,,other,dry,plug,,,1977-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20089,Dow-E.B. Clough 1-12,Dow-E.B. Clough,1-12,,103,Tehama,Any Field,40.039551,-122.044197,,,other,dry,plug,,,1977-08-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20092,Black Butte 10-1,Black Butte,10-1,,103,Tehama,Any Field,39.861191,-122.294083,,,other,dry,plug,,,1978-05-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20093,Black Butte 34-2,Black Butte,34-2,,103,Tehama,Malton-Black Butte Gas,39.803349,-122.294495,,,gas,plugged,plug,,,1977-07-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20094,Black Butte 13-1,Black Butte,13-1,,103,Tehama,Any Field,39.853199,-122.26635,,,other,dry,plug,,,1977-10-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20095,Leininger 1,Leininger,1,,103,Tehama,Any Field,40.01759,-122.043579,,,other,dry,plug,,,1978-07-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20096,Rice Ranch 1,Rice Ranch,1,,103,Tehama,Any Field,39.817799,-122.135674,,,other,dry,plug,,,1978-08-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20097,Studybaker 1,Studybaker,1,,103,Tehama,Any Field,39.801868,-122.192795,,,other,dry,plug,,,1978-10-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20098,NRC-Bettencourt 1,NRC-Bettencourt,1,,103,Tehama,"Rice Creek, East, Gas",39.819672,-122.102745,,,gas,plugged,plug,,,1978-10-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20099,Transamerica 1-13,Transamerica,1-13,,103,Tehama,Any Field,39.93021,-122.256523,,,other,dry,plug,,,1978-11-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20100,L.J. Flournoy 1,L.J. Flournoy,1,,103,Tehama,Any Field,39.935806,-122.399719,,,other,dry,plug,,,1978-11-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20101,Studybaker 2,Studybaker,2,,103,Tehama,Malton-Black Butte Gas,39.808762,-122.193031,,,other,dry,plug,,,1978-11-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20102,McKenzie 1,McKenzie,1,,103,Tehama,Any Field,40.255119,-122.088585,,,other,dry,plug,,,1978-12-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20103,Black Butte 27-3,Black Butte,27-3,,103,Tehama,Malton-Black Butte Gas,39.817108,-122.297562,,,gas,plugged,plug,,,1979-07-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20104,Houghton 1,Houghton,1,,103,Tehama,Malton-Black Butte Gas,39.82399,-122.279404,,,gas,plugged,plug,,,1979-06-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20105,Hall 1,Hall,1,,103,Tehama,Any Field,39.840729,-122.32563,,,gas,plugged,plug,,,1979-06-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20109,Vilche 2-5,Vilche,2-5,,103,Tehama,Any Field,40.225044,-122.338165,,,other,dry,plug,,,1979-10-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20110,Call 1-21,Call,1-21,,103,Tehama,Any Field,40.00095,-122.0877,,,other,dry,plug,,,1979-11-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20111,Clough 1-14,Clough,1-14,,103,Tehama,Any Field,40.026421,-122.060966,,,other,dry,plug,,,1979-11-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20112,Griffin 1-10,Griffin,1-10,,103,Tehama,Kirkwood Gas,39.8596,-122.184242,,,other,dry,plug,,,1980-03-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20113,Pucek-Butler 1,Pucek-Butler,1,,103,Tehama,Any Field,39.807873,-122.078491,,,other,dry,plug,,,1980-04-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20115,Nareco-Slade 1,Nareco-Slade,1,,103,Tehama,"Rice Creek, East, Gas",39.829018,-122.10363,,,gas,inactive,well,,,1980-11-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20116,Tenneco Fox 1-34,Tenneco Fox,1-34,,103,Tehama,Rancho Capay Gas,39.801071,-122.078323,,,gas,plugged,plug,,,1980-12-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20117,E-T Malton Unit 5 2,E-T Malton Unit 5,2,,103,Tehama,Malton-Black Butte Gas,39.80471,-122.217026,,,gas,active,well,,,1981-11-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20118,Anchordoguy 1,Anchordoguy,1,,103,Tehama,Any Field,40.100754,-122.20462,,,other,dry,plug,,,1981-08-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20119,Saldubehere 2,Saldubehere,2,,103,Tehama,Corning Gas (ABD),39.958309,-122.155823,,,gas,plugged,plug,,,1982-06-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20120,OPI-Bettencourt Unit 2,OPI-Bettencourt Unit,2,,103,Tehama,"Rice Creek, East, Gas",39.823166,-122.109001,,,gas,inactive,well,,,1981-11-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20121,Blanchard 1,Blanchard,1,,103,Tehama,Any Field,39.855572,-122.174911,,,other,dry,plug,,,1981-10-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20123,Parker Addition 1,Parker Addition,1,,103,Tehama,Any Field,39.85162,-122.163467,,,other,dry,plug,,,1981-11-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20124,Houghton 2,Houghton,2,,103,Tehama,Malton-Black Butte Gas,39.825039,-122.28199,,,other,dry,plug,,,1981-10-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20126,Alvares 1,Alvares,1,,103,Tehama,Any Field,39.962608,-122.398178,,,other,dry,plug,,,1982-01-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20127,Taylor-Glover 28-1,Taylor-Glover,28-1,,103,Tehama,"Rice Creek, East, Gas",39.825607,-122.094101,,,gas,active,well,,,1982-01-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20128,Williams 1-5,Williams,1-5,,103,Tehama,Kirkwood Gas,39.884094,-122.230423,,,other,plugged,plug,,,1982-03-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20129,Tolle 27-1,Tolle,27-1,,103,Tehama,Rice Creek Gas,39.820477,-122.178947,,,gas,inactive,well,,,1982-02-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20132,Tenneco-Booth 1-31,Tenneco-Booth,1-31,,103,Tehama,Any Field,39.807301,-122.123512,,,other,dry,plug,,,1982-07-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20133,Bettencourt Unit 3,Bettencourt Unit,3,,103,Tehama,"Rice Creek, East, Gas",39.816002,-122.103989,,,other,dry,plug,,,1982-07-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20134,Greene Unit 1,Greene Unit,1,,103,Tehama,Any Field,39.828091,-122.113159,,,other,dry,plug,,,1982-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20135,Burt 1,Burt,1,,103,Tehama,Any Field,39.909065,-122.537216,,,other,dry,plug,,,1982-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20136,Weber 21-1,Weber,21-1,,103,Tehama,"Rice Creek, East, Gas",39.829197,-122.094185,,,gas,active,well,,,1982-11-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20137,Ruiz 1,Ruiz,1,,103,Tehama,Any Field,39.885731,-122.219566,,,other,dry,plug,,,1982-09-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20138,Morrissey 1,Morrissey,1,,103,Tehama,Any Field,39.888668,-122.238342,,,other,dry,plug,,,1982-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20142,Sutfin 1-24,Sutfin,1-24,,103,Tehama,Any Field,40.013336,-122.26535,,,other,dry,plug,,,1983-06-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20143,Transamerica 1,Transamerica,1,,103,Tehama,Any Field,39.909508,-122.204498,,,other,dry,plug,,,1983-05-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20144,Studybaker 1,Studybaker,1,,103,Tehama,Kirkwood Gas,39.84528,-122.187286,,,gas,plugged,plug,,,1983-04-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20145,Bettencourt Unit 4,Bettencourt Unit,4,,103,Tehama,"Rice Creek, East, Gas",39.825588,-122.098747,,,gas,inactive,well,,,1983-02-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20146,Machado 1,Machado,1,,103,Tehama,"Rice Creek, East, Gas",39.838512,-122.107414,,,gas,plugged,plug,,,1983-03-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20147,Cowley 36-1,Cowley,36-1,,103,Tehama,"Corning, South, Gas",39.89505,-122.14418,,,gas,plugged,plug,,,1983-04-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20148,Starr King School 28-1,Starr King School,28-1,,103,Tehama,"Rice Creek, East, Gas",39.82058,-122.093277,,,gas,plugged,plug,,,1983-05-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20149,Barnes-Holmes 29-1,Barnes-Holmes,29-1,,103,Tehama,"Rice Creek, East, Gas",39.821121,-122.114227,,,gas,plugged,plug,,,1983-07-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20150,Woodrow Wilson 1-34,Woodrow Wilson,1-34,,103,Tehama,Any Field,40.062458,-122.195557,,,other,dry,plug,,,1983-09-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20151,Johnson 30-1,Johnson,30-1,,103,Tehama,Malton-Black Butte Gas,39.813911,-122.235947,,,gas,plugged,plug,,,1983-09-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20152,Dolan 7,Dolan,7,,103,Tehama,Malton-Black Butte Gas,39.806057,-122.215157,,,gas,inactive,well,,,1983-10-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20153,Sears et al 20-1,Sears et al,20-1,,103,Tehama,Malton-Black Butte Gas,39.827908,-122.216911,,,gas,inactive,well,,,1983-09-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20154,Black Butte 27-1X,Black Butte,27-1X,,103,Tehama,Any Field,39.817623,-122.294365,,,other,dry,plug,,,1983-10-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20155,Wilson 1,Wilson,1,,103,Tehama,"Rice Creek, East, Gas",39.83062,-122.10936,,,gas,plugged,plug,,,1983-10-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20156,Dolan 6,Dolan,6,,103,Tehama,Malton-Black Butte Gas,39.806286,-122.224548,,,gas,active,well,,,1983-10-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20157,Brackenbury et al 10,Brackenbury et al,10,,103,Tehama,Kirkwood Gas,39.84557,-122.208191,,,other,dry,plug,,,1984-03-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20158,Cowley 25-1,Cowley,25-1,,103,Tehama,"Corning, South, Gas",39.903839,-122.146782,,,other,dry,plug,,,1983-10-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20159,Alpine Unit 7-28,Alpine Unit,7-28,,103,Tehama,Malton-Black Butte Gas,39.822227,-122.21254,,,gas,active,well,,,1983-10-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20160,Tehama Bend 27-1,Tehama Bend,27-1,,103,Tehama,Any Field,39.82246,-122.082588,,,other,dry,plug,,,1984-01-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20161,Houghton 3,Houghton,3,,103,Tehama,Malton-Black Butte Gas,39.823219,-122.279442,,,gas,plugged,plug,,,1983-10-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20162,Porter 27-1,Porter,27-1,,103,Tehama,Rice Creek Gas,39.817135,-122.179718,,,gas,plugged,plug,,,1984-03-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20163,Dolan 10,Dolan,10,,103,Tehama,Malton-Black Butte Gas,39.826885,-122.223167,,,gas,inactive,well,,,1984-09-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20164,Dolan 11,Dolan,11,,103,Tehama,Malton-Black Butte Gas,39.82391,-122.216896,,,gas,active,well,,,1984-03-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20165,Johnson Unit 7,Johnson Unit,7,,103,Tehama,Malton-Black Butte Gas,39.803406,-122.254036,,,gas,active,well,,,1984-05-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20166,Johnson Unit 8,Johnson Unit,8,,103,Tehama,Malton-Black Butte Gas,39.806461,-122.241852,,,other,dry,plug,,,1984-05-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20167,Dolan 9,Dolan,9,,103,Tehama,Malton-Black Butte Gas,39.821991,-122.222298,,,gas,plugged,plug,,,1984-05-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20168,Salvagno 2,Salvagno,2,,103,Tehama,Malton-Black Butte Gas,39.80637,-122.231956,,,other,dry,plug,,,1984-05-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20169,Victor Ranch 9,Victor Ranch,9,,103,Tehama,"Rice Creek, East, Gas",39.836163,-122.094643,,,gas,inactive,well,,,1984-06-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20170,Eastby 36-1,Eastby,36-1,,103,Tehama,Malton-Black Butte Gas,39.808929,-122.252861,,,gas,plugged,plug,,,1985-01-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20171,Brackenbury et al 11,Brackenbury et al,11,,103,Tehama,Kirkwood Gas,39.843472,-122.205101,,,gas,plugged,plug,,,1984-08-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20172,Sage Unit 7-21,Sage Unit,7-21,,103,Tehama,Malton-Black Butte Gas,39.832851,-122.215317,,,gas,active,well,,,1984-08-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20173,Zimmerman 1-22,Zimmerman,1-22,,103,Tehama,Malton-Black Butte Gas,39.837261,-122.187218,,,other,dry,plug,,,1984-11-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20174,Dietz 22-1,Dietz,22-1,,103,Tehama,Malton-Black Butte Gas,39.827671,-122.197021,,,gas,plugged,plug,,,1984-11-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20175,Weber 21-2,Weber,21-2,,103,Tehama,"Rice Creek, East, Gas",39.829376,-122.094185,,,gas,inactive,well,,,1984-12-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20176,Tolle 27-2,Tolle,27-2,,103,Tehama,Rice Creek Gas,39.824703,-122.180099,,,gas,inactive,well,,,1985-05-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20177,America Devco 1,America Devco,1,,103,Tehama,Any Field,39.864017,-122.322922,,,other,dry,plug,,,1985-05-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20179,Sage Unit 8-21,Sage Unit,8-21,,103,Tehama,Malton-Black Butte Gas,39.82896,-122.204521,,,gas,plugged,plug,,,1985-05-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20180,Victor Ranch 10,Victor Ranch,10,,103,Tehama,"Rice Creek, East, Gas",39.843102,-122.090996,,,gas,active,well,,,1985-08-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20181,D.R. Machado A-1,D.R. Machado,A-1,,103,Tehama,"Rice Creek, East, Gas",39.854813,-122.085358,,,other,dry,plug,,,1985-08-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20182,Johnson Unit 9,Johnson Unit,9,,103,Tehama,Malton-Black Butte Gas,39.80526,-122.252716,,,gas,inactive,well,,,1985-07-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20183,R.H.L. Brackenbury et al 12,R.H.L. Brackenbury et al,12,,103,Tehama,Kirkwood Gas,39.84388,-122.225899,,,other,dry,plug,,,1985-09-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20184,Sears 20-2,Sears,20-2,,103,Tehama,Malton-Black Butte Gas,39.832371,-122.230789,,,gas,plugged,plug,,,1985-10-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20186,O'Connell 1-36,O'Connell,1-36,,103,Tehama,Any Field,39.806221,-122.159264,,,other,dry,plug,,,1986-04-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20189,Victor 63-16,Victor,63-16,,103,Tehama,"Rice Creek, East, Gas",39.851265,-122.088623,,,gas,active,well,,,1986-12-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20190,Fed. Land Bank 1-36,Fed. Land Bank,1-36,,103,Tehama,Any Field,39.811649,-122.141556,,,other,dry,plug,,,1987-01-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20191,Victor 28-17,Victor,28-17,,103,Tehama,Any Field,39.84148,-122.119888,,,other,dry,plug,,,1987-06-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20192,Soares 12-1,Soares,12-1,,103,Tehama,Rice Creek Gas,39.864609,-122.149246,,,other,dry,plug,,,1987-07-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20193,Johnson 31-1,Johnson,31-1,,103,Tehama,Malton-Black Butte Gas,39.809231,-122.238525,,,gas,inactive,well,,,1987-08-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20195,Silva 1-35,Silva,1-35,,103,Tehama,Rice Creek Gas,39.81197,-122.167526,,,gas,inactive,well,,,1987-09-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20196,Houghton 1-23,Houghton,1-23,,103,Tehama,Malton-Black Butte Gas,39.828114,-122.280045,,,gas,plugged,plug,,,1988-06-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20197,Studybaker 33-1,Studybaker,33-1,,103,Tehama,Malton-Black Butte Gas,39.812241,-122.199051,,,gas,plugged,plug,,,1988-05-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20198,Owens 1-15,Owens,1-15,,103,Tehama,Any Field,40.01469,-122.079025,,,other,dry,plug,,,1988-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20199,Victor Ranch 11,Victor Ranch,11,,103,Tehama,"Rice Creek, East, Gas",39.842758,-122.091629,,,gas,active,well,,,1988-06-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20200,Hoffman 23-1,Hoffman,23-1,,103,Tehama,Rice Creek Gas,39.834961,-122.169868,,,gas,plugged,plug,,,1988-06-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20201,Johnson 30-2,Johnson,30-2,,103,Tehama,Malton-Black Butte Gas,39.819019,-122.239723,,,gas,plugged,plug,,,1989-06-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20202,Simplot 1-26,Simplot,1-26,,103,Tehama,Rice Creek Gas,39.816624,-122.167946,,,gas,inactive,well,,,1989-05-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20203,Foor 31-1,Foor,31-1,,103,Tehama,Any Field,39.884811,-122.022125,,,other,dry,plug,,,1989-06-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20204,Dunlop 26-1,Dunlop,26-1,,103,Tehama,Rice Creek Gas,39.819145,-122.168663,,,gas,plugged,plug,,,1989-11-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20205,Johnson Unit 10,Johnson Unit,10,,103,Tehama,Malton-Black Butte Gas,39.800583,-122.257866,,,gas,active,well,,,1990-03-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20206,Houghton 2-23,Houghton,2-23,,103,Tehama,Any Field,39.83741,-122.281837,,,gas,plugged,plug,,,1990-04-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20207,Bithell Estates 1-1,Bithell Estates,1-1,,103,Tehama,Rice Creek Gas,39.875931,-122.146019,,,gas,plugged,plug,,,1990-05-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20208,Dillion-Woodward 1-22,Dillion-Woodward,1-22,,103,Tehama,Any Field,39.831272,-122.073624,,,other,dry,plug,,,1990-08-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20209,Bithell-Estate Unit 2-12,Bithell-Estate Unit,2-12,,103,Tehama,Rice Creek Gas,39.868889,-122.145851,,,gas,plugged,plug,,,1990-09-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20210,R.H.L. Brackenbury 14,R.H.L. Brackenbury,14,,103,Tehama,Kirkwood Gas,39.85379,-122.212677,,,gas,plugged,plug,,,1990-09-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20211,IPG 1-11,IPG,1-11,,103,Tehama,Any Field,39.865288,-122.278,,,other,dry,plug,,,1990-09-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20212,Singer-Meyers 1-4,Singer-Meyers,1-4,,103,Tehama,Kirkwood Gas,39.87693,-122.211479,,,other,dry,plug,,,1990-10-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20213,Simpson-Timber 1-22,Simpson-Timber,1-22,,103,Tehama,Any Field,39.837589,-122.29496,,,other,dry,plug,,,1991-08-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20214,R.H.L. Brackenbury 13,R.H.L. Brackenbury,13,,103,Tehama,Kirkwood Gas,39.84531,-122.229851,,,gas,plugged,plug,,,1991-09-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20215,Alberico 30-1,Alberico,30-1,,103,Tehama,Any Field,39.825668,-122.130226,,,gas,plugged,plug,,,1991-09-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20216,Ursula Zimmerman 1-24,Ursula Zimmerman,1-24,,103,Tehama,Rice Creek Gas,39.837761,-122.147224,,,gas,active,well,,,1991-12-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20217,Griffin 10-1,Griffin,10-1,,103,Tehama,Kirkwood Gas,39.863541,-122.179276,,,gas,plugged,plug,,,1992-02-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20218,Porter 27-1,Porter,27-1,,103,Tehama,Malton-Black Butte Gas,39.819225,-122.187393,,,gas,inactive,well,,,1992-06-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20219,Quarre 30-1,Quarre,30-1,,103,Tehama,Any Field,39.81987,-122.135246,,,other,dry,plug,,,1992-11-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20220,N.L. & F. 1-25,N.L. & F.,1-25,,103,Tehama,Rice Creek Gas,39.817719,-122.159027,,,gas,plugged,plug,,,1993-02-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20221,Victor Ranch 12,Victor Ranch,12,,103,Tehama,"Rice Creek, East, Gas",39.847313,-122.086945,,,gas,active,well,,,1993-07-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20222,Victor Ranch 13,Victor Ranch,13,,103,Tehama,"Rice Creek, East, Gas",39.847542,-122.093521,,,gas,active,well,,,1993-10-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20223,Victor Ranch 14,Victor Ranch,14,,103,Tehama,"Rice Creek, East, Gas",39.837971,-122.088829,,,other,dry,plug,,,1993-10-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20224,E-T Malton Unit 6 2,E-T Malton Unit 6,2,,103,Tehama,Malton-Black Butte Gas,39.800251,-122.231377,,,other,dry,plug,,,1995-04-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20225,Griffin 10-2,Griffin,10-2,,103,Tehama,Kirkwood Gas,39.861649,-122.182388,,,other,dry,plug,,,1995-06-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20226,Silva 2-35,Silva,2-35,,103,Tehama,Any Field,39.804211,-122.163986,,,other,dry,plug,,,1996-05-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20227,Houghton 1-26,Houghton,1-26,,103,Tehama,Malton-Black Butte Gas,39.826996,-122.28228,,,gas,plugged,plug,,,1996-06-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20228,McClure 1,McClure,1,,103,Tehama,Any Field,40.12875,-122.365852,,,gas,plugged,plug,,,1998-11-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20229,McClure 2-7,McClure,2-7,,103,Tehama,Any Field,40.128796,-122.365822,,,gas,plugged,plug,,,1998-12-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20230,South Corning 1-36,South Corning,1-36,,103,Tehama,"Corning, South, Gas",39.892948,-122.1464,,,gas,plugged,plug,,,1999-04-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20231,McClure 3-7,McClure,3-7,,103,Tehama,Any Field,40.128853,-122.365791,,,gas,plugged,plug,,,1999-01-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20233,Tchaikovsky 1,Tchaikovsky,1,,103,Tehama,Malton-Black Butte Gas,39.811409,-122.190567,,,gas,plugged,plug,,,1999-04-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20234,Ravel 1,Ravel,1,,103,Tehama,Any Field,39.806244,-122.118393,,,other,dry,plug,,,1999-04-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20235,Mantis 1,Mantis,1,,103,Tehama,Kirkwood Gas,39.841484,-122.244507,,,gas,plugged,plug,,,1999-06-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20236,Elektra 1,Elektra,1,,103,Tehama,Malton-Black Butte Gas,39.817764,-122.24543,,,gas,inactive,well,,,1999-05-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20237,McClure 4-7,McClure,4-7,,103,Tehama,Any Field,40.129139,-122.365486,,,gas,plugged,plug,,,1999-05-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20238,Domino 1,Domino,1,,103,Tehama,Kirkwood Gas,39.848911,-122.239853,,,gas,inactive,well,,,1999-06-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20239,Houghton 26-1,Houghton,26-1,,103,Tehama,Malton-Black Butte Gas,39.819859,-122.276649,,,gas,plugged,plug,,,1999-06-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20240,Meggan 1,Meggan,1,,103,Tehama,Any Field,39.842365,-122.258118,,,other,dry,plug,,,1999-07-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20241,Houghton 24-1,Houghton,24-1,,103,Tehama,Malton-Black Butte Gas,39.833916,-122.268059,,,gas,plugged,plug,,,1999-06-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20242,Houghton 25-1,Houghton,25-1,,103,Tehama,Malton-Black Butte Gas,39.814064,-122.25856,,,gas,inactive,well,,,1999-07-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20243,Eastby 36-2,Eastby,36-2,,103,Tehama,Malton-Black Butte Gas,39.811405,-122.266273,,,gas,active,well,,,1999-07-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20244,Greer 1-15,Greer,1-15,,103,Tehama,Any Field,40.190174,-122.308563,,,gas,plugged,plug,,,1999-07-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20245,McClure 1-6,McClure,1-6,,103,Tehama,Any Field,40.139095,-122.363869,,,gas,plugged,plug,,,1999-08-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20246,Psylocke 1,Psylocke,1,,103,Tehama,Kirkwood Gas,39.836628,-122.243996,,,gas,plugged,plug,,,1999-08-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20247,Kymaera 1,Kymaera,1,,103,Tehama,Malton-Black Butte Gas,39.821239,-122.246933,,,gas,plugged,plug,,,1999-08-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20248,Johnson 35-1,Johnson,35-1,,103,Tehama,Malton-Black Butte Gas,39.813023,-122.289673,,,gas,plugged,plug,,,1999-09-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20249,Phoenix 1,Phoenix,1,,103,Tehama,Malton-Black Butte Gas,39.822048,-122.238968,,,gas,inactive,well,,,1999-09-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20250,Johnson 35-3,Johnson,35-3,,103,Tehama,Malton-Black Butte Gas,39.804974,-122.28923,,,gas,plugged,plug,,,1999-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20251,Johnson 35-2,Johnson,35-2,,103,Tehama,Malton-Black Butte Gas,39.802601,-122.28096,,,gas,plugged,plug,,,1999-09-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20252,Bengard 1-27,Bengard,1-27,,103,Tehama,Any Field,40.083134,-122.40892,,,gas,inactive,well,,,1999-09-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20253,Daughters of the Dragon 1,Daughters of the Dragon,1,,103,Tehama,Malton-Black Butte Gas,39.813423,-122.249939,,,gas,inactive,well,,,1999-12-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20254,Bengard 1-4,Bengard,1-4,,103,Tehama,Any Field,40.051674,-122.429497,,,gas,plugged,plug,,,1999-10-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20255,Reed 2-11,Reed,2-11,,103,Tehama,Any Field,40.201412,-122.282989,,,gas,plugged,plug,,,1999-12-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20256,McClure 1-5,McClure,1-5,,103,Tehama,Any Field,40.134281,-122.345581,,,gas,plugged,plug,,,2000-01-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20257,Plymire Road 2,Plymire Road,2,,103,Tehama,Any Field,40.19429,-122.280937,,,gas,plugged,plug,,,2000-03-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20258,Victor Ranch 1-20,Victor Ranch,1-20,,103,Tehama,"Rice Creek, East, Gas",39.834518,-122.10955,,,gas,inactive,well,,,2000-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20259,Hayman 1-12,Hayman,1-12,,103,Tehama,Any Field,40.127327,-122.269928,,,gas,plugged,plug,,,2000-05-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20260,Ben Sale 1-9,Ben Sale,1-9,,103,Tehama,Any Field,40.205158,-122.318359,,,gas,plugged,plug,,,2000-05-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20261,Bengard 2-27,Bengard,2-27,,103,Tehama,Any Field,40.080708,-122.420273,,,gas,plugged,plug,,,2000-05-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20262,Victor Ranch 2-21,Victor Ranch,2-21,,103,Tehama,"Rice Creek, East, Gas",39.835236,-122.089973,,,gas,inactive,well,,,2000-07-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20263,Albertson 1-21,Albertson,1-21,,103,Tehama,Any Field,40.264072,-122.315224,,,gas,plugged,plug,,,2000-07-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20264,Wilson 2-20,Wilson,2-20,,103,Tehama,"Rice Creek, East, Gas",39.830608,-122.109268,,,gas,plugged,plug,,,2000-07-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20265,Victor Ranch 2-8,Victor Ranch,2-8,,103,Tehama,Rice Creek Gas,39.86512,-122.11805,,,gas,inactive,well,,,2000-08-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20266,Victor Ranch 1-8,Victor Ranch,1-8,,103,Tehama,Rice Creek Gas,39.864548,-122.107384,,,gas,inactive,well,,,2000-09-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20267,Bengard 3-27,Bengard,3-27,,103,Tehama,Any Field,40.081917,-122.413651,,,gas,plugged,plug,,,2000-09-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20268,Brown Sugar 1-6,Brown Sugar,1-6,,103,Tehama,Kirkwood Gas,39.876591,-122.246811,,,gas,plugged,plug,,,2000-09-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20269,Satisfaction 2-6,Satisfaction,2-6,,103,Tehama,Any Field,39.880379,-122.239372,,,gas,plugged,plug,,,2000-10-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20270,Victor Ranch 2-20,Victor Ranch,2-20,,103,Tehama,"Rice Creek, East, Gas",39.834915,-122.104996,,,gas,inactive,well,,,2000-12-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20272,Jack Flash 1-32,Jack Flash,1-32,,103,Tehama,Kirkwood Gas,39.884289,-122.230545,,,gas,plugged,plug,,,2001-06-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20274,Larzabal 1-12,Larzabal,1-12,,103,Tehama,Any Field,40.11792,-122.384811,,,gas,plugged,plug,,,2001-05-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20275,Bengard 4-27,Bengard,4-27,,103,Tehama,Any Field,40.077042,-122.408997,,,gas,plugged,plug,,,2001-05-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20276,McClure 2-6,McClure,2-6,,103,Tehama,Any Field,40.142635,-122.369179,,,gas,plugged,plug,,,2001-09-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20277,McClure 5-7,McClure,5-7,,103,Tehama,Any Field,40.127998,-122.364883,,,gas,plugged,plug,,,2002-07-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20279,Victor Ranch 1-9,Victor Ranch,1-9,,103,Tehama,Rice Creek Gas,39.865505,-122.101173,,,gas,active,well,,,2001-08-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20280,Victor Ranch 1-7,Victor Ranch,1-7,,103,Tehama,Rice Creek Gas,39.867939,-122.125595,,,gas,active,well,,,2001-08-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20281,Victor Ranch 4-8,Victor Ranch,4-8,,103,Tehama,Rice Creek Gas,39.857037,-122.116318,,,gas,inactive,well,,,2001-08-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20282,Tumbling Dice 1-6,Tumbling Dice,1-6,,103,Tehama,Kirkwood Gas,39.872498,-122.238586,,,other,dry,plug,,,2003-08-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20284,Silva 3A-35,Silva,3A-35,,103,Tehama,Rice Creek Gas,39.811779,-122.160225,,,gas,plugged,plug,,,2001-10-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20285,Maria 24-1,Maria,24-1,,103,Tehama,Rice Creek Gas,39.833988,-122.147247,,,gas,active,well,,,2001-12-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20286,R.S. 1,R.S.,1,,103,Tehama,Any Field,40.003727,-122.14566,,,gas,plugged,plug,,,2002-01-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20287,Victor Ranch 2-7,Victor Ranch,2-7,,103,Tehama,Rice Creek Gas,39.866631,-122.130539,,,gas,active,well,,,2002-01-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20288,Victor Ranch 5-8,Victor Ranch,5-8,,103,Tehama,Rice Creek Gas,39.867481,-122.121513,,,gas,active,well,,,2002-02-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20289,Layla 1-7,Layla,1-7,,103,Tehama,Rice Creek Gas,39.865761,-122.13826,,,gas,plugged,plug,,,2002-05-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20290,Great Ulysses 1-36,Great Ulysses,1-36,,103,Tehama,"Corning, South, Gas",39.892391,-122.141846,,,gas,plugged,plug,,,2002-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20291,Spoonful 1-1,Spoonful,1-1,,103,Tehama,Rice Creek Gas,39.871384,-122.147102,,,gas,plugged,plug,,,2002-08-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20292,Strange Brew 1-31,Strange Brew,1-31,,103,Tehama,"Corning, South, Gas",39.89064,-122.138115,,,gas,plugged,plug,,,2002-04-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20293,Porter 26-2,Porter,26-2,,103,Tehama,Rice Creek Gas,39.825951,-122.1763,,,gas,inactive,well,,,2002-04-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20294,Leal 22-1,Leal,22-1,,103,Tehama,Malton-Black Butte Gas,39.840996,-122.186829,,,gas,inactive,well,,,2002-05-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20295,Feel Free 1-2,Feel Free,1-2,,103,Tehama,Any Field,39.877998,-122.160973,,,gas,plugged,plug,,,2002-06-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20296,Brave Ulysses 1-36A,Brave Ulysses,1-36A,,103,Tehama,"Corning, South, Gas",39.892437,-122.141922,,,gas,plugged,plug,,,2002-06-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20297,Layla 1-1,Layla,1-1,,103,Tehama,Rice Creek Gas,39.871979,-122.141518,,,gas,plugged,plug,,,2002-08-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20298,Victor Ranch 1-22,Victor Ranch,1-22,,103,Tehama,"Rice Creek, East, Gas",39.829079,-122.081917,,,gas,active,well,,,2002-11-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20299,Strange Brew 2-30,Strange Brew,2-30,,103,Tehama,"Corning, South, Gas",39.899948,-122.139252,,,gas,plugged,plug,,,2003-02-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20300,Strange Brew 4-30,Strange Brew,4-30,,103,Tehama,"Corning, South, Gas",39.899914,-122.139175,,,gas,plugged,plug,,,2003-03-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20301,Quarre 30-2,Quarre,30-2,,103,Tehama,Any Field,39.821022,-122.136154,,,gas,plugged,plug,,,2003-05-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20302,Klingenberg 23-1,Klingenberg,23-1,,103,Tehama,Rice Creek Gas,39.827213,-122.16011,,,gas,plugged,plug,,,2003-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20303,NL&F 26-1,NL&F,26-1,,103,Tehama,Rice Creek Gas,39.823685,-122.164536,,,gas,active,well,,,2003-06-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20305,Bell Bottom Blues 2-36,Bell Bottom Blues,2-36,,103,Tehama,"Corning, South, Gas",39.89257,-122.149719,,,gas,plugged,plug,,,2003-06-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20306,Black Pearl 1-6,Black Pearl,1-6,,103,Tehama,Any Field,39.875786,-122.138779,,,gas,plugged,plug,,,2003-06-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20307,Strange Brew 3-30,Strange Brew,3-30,,103,Tehama,"Corning, South, Gas",39.904709,-122.126625,,,gas,plugged,plug,,,2003-08-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20308,Victor Ranch 18-6,Victor Ranch,18-6,,103,Tehama,Rice Creek Gas,39.854038,-122.130196,,,gas,active,well,,,2003-08-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20309,Victor Estate 19-4,Victor Estate,19-4,,103,Tehama,Rice Creek Gas,39.834915,-122.13987,,,gas,active,well,,,2003-09-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20310,Maria 24-2,Maria,24-2,,103,Tehama,Rice Creek Gas,39.833954,-122.147423,,,swd,inactive,swd,,,2003-09-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20311,DeCou 24-1,DeCou,24-1,,103,Tehama,Rice Creek Gas,39.835785,-122.143364,,,gas,active,well,,,2003-12-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20312,George S. Reid Unit 6,George S. Reid Unit,6,,103,Tehama,Rice Creek Gas,39.84853,-122.148926,,,gas,inactive,well,,,2004-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20313,George S. Reid Unit 7,George S. Reid Unit,7,,103,Tehama,Rice Creek Gas,39.844723,-122.140633,,,gas,inactive,well,,,2004-01-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20314,Strange Brew 5-30,Strange Brew,5-30,,103,Tehama,"Corning, South, Gas",39.904884,-122.126602,,,gas,plugged,plug,,,2004-05-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20315,George S. Reid Unit 11,George S. Reid Unit,11,,103,Tehama,Rice Creek Gas,39.848476,-122.149139,,,gas,inactive,well,,,2004-04-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20316,George S. Reid Unit 8,George S. Reid Unit,8,,103,Tehama,Rice Creek Gas,39.854824,-122.149597,,,gas,plugged,plug,,,2004-04-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20317,Victor Ranch 18-8,Victor Ranch,18-8,,103,Tehama,Rice Creek Gas,39.851498,-122.131744,,,gas,inactive,well,,,2004-06-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20318,George S. Reid Unit 9,George S. Reid Unit,9,,103,Tehama,Rice Creek Gas,39.854408,-122.141556,,,gas,inactive,well,,,2004-05-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20319,George S. Reid Unit 10,George S. Reid Unit,10,,103,Tehama,Rice Creek Gas,39.848858,-122.154846,,,gas,active,well,,,2004-05-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20320,Victor Ranch 19-5,Victor Ranch,19-5,,103,Tehama,Rice Creek Gas,39.839672,-122.123932,,,gas,active,well,,,2004-07-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20321,Victor Estate 18-10,Victor Estate,18-10,,103,Tehama,Rice Creek Gas,39.848278,-122.140015,,,gas,inactive,well,,,2004-05-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20322,Bignami-DeCou 19-1,Bignami-DeCou,19-1,,103,Tehama,Rice Creek Gas,39.832901,-122.131294,,,gas,plugged,plug,,,2004-06-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20323,Victor Ranch 18-7,Victor Ranch,18-7,,103,Tehama,Rice Creek Gas,39.849766,-122.124199,,,gas,active,well,,,2004-06-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20324,Victor Estate 18-9,Victor Estate,18-9,,103,Tehama,Rice Creek Gas,39.841209,-122.135887,,,gas,active,well,,,2004-07-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20325,Victor Ranch 7-8,Victor Ranch,7-8,,103,Tehama,Rice Creek Gas,39.862843,-122.130028,,,gas,inactive,well,,,2004-07-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20326,Victor Ranch 12-9,Victor Ranch,12-9,,103,Tehama,Rice Creek Gas,39.861141,-122.143295,,,gas,active,well,,,2004-08-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20327,Victor Ranch 7-9,Victor Ranch,7-9,,103,Tehama,Rice Creek Gas,39.860947,-122.133995,,,gas,inactive,well,,,2004-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20328,Victor Ranch 7-7,Victor Ranch,7-7,,103,Tehama,Rice Creek Gas,39.859413,-122.139908,,,gas,inactive,well,,,2004-08-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20329,Victor Ranch 18-11,Victor Ranch,18-11,,103,Tehama,Rice Creek Gas,39.852325,-122.123611,,,gas,active,well,,,2004-09-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20331,Swanson 22-1,Swanson,22-1,,103,Tehama,Malton-Black Butte Gas,39.832809,-122.188141,,,gas,inactive,well,,,2004-09-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20332,Houghton 26-1,Houghton,26-1,,103,Tehama,Malton-Black Butte Gas,39.818268,-122.28286,,,gas,plugged,plug,,,2004-09-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20333,Victor Ranch 7-15,Victor Ranch,7-15,,103,Tehama,Rice Creek Gas,39.86414,-122.133278,,,gas,active,well,,,2004-09-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20334,Victor Ranch 12-10,Victor Ranch,12-10,,103,Tehama,Rice Creek Gas,39.86306,-122.142647,,,gas,active,well,,,2004-09-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20335,Victor Ranch 7-14,Victor Ranch,7-14,,103,Tehama,Rice Creek Gas,39.862308,-122.13974,,,gas,active,well,,,2004-10-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20336,Victor Ranch 12-11,Victor Ranch,12-11,,103,Tehama,Rice Creek Gas,39.856327,-122.14476,,,gas,inactive,well,,,2004-10-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20337,Golden Ring 1-12,Golden Ring,1-12,,103,Tehama,Rice Creek Gas,39.865303,-122.141899,,,gas,plugged,plug,,,2005-05-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20338,Merrill 31-1,Merrill,31-1,,103,Tehama,Malton-Black Butte Gas,39.79987,-122.239258,,,gas,active,well,,,2005-07-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20339,Johnson Unit 11,Johnson Unit,11,,103,Tehama,Malton-Black Butte Gas,39.804577,-122.25,,,gas,inactive,well,,,2005-07-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20340,Golden Ring 2-12,Golden Ring,2-12,,103,Tehama,Rice Creek Gas,39.865345,-122.141922,,,gas,plugged,plug,,,2005-07-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20341,Death Star 1,Death Star,1,,103,Tehama,Any Field,39.798161,-122.087296,,,gas,plugged,plug,,,2005-06-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20342,Coyote Creek 1,Coyote Creek,1,,103,Tehama,Any Field,40.081982,-122.169289,,,other,dry,plug,,,2005-07-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20343,Victor Ranch 7-16,Victor Ranch,7-16,,103,Tehama,Rice Creek Gas,39.8643,-122.14048,,,gas,active,well,,,2005-07-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20344,Victor Ranch 12-16,Victor Ranch,12-16,,103,Tehama,Rice Creek Gas,39.86438,-122.143341,,,gas,active,well,,,2005-07-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20345,Lay Down Sally 1-7,Lay Down Sally,1-7,,103,Tehama,Rice Creek Gas,39.86562,-122.138611,,,gas,plugged,plug,,,2005-08-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20346,Victor Ranch 7-11,Victor Ranch,7-11,,103,Tehama,Rice Creek Gas,39.864384,-122.136528,,,gas,active,well,,,2005-08-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20347,Victor Ranch 12-15,Victor Ranch,12-15,,103,Tehama,Rice Creek Gas,39.864319,-122.145966,,,gas,active,well,,,2005-08-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20348,Victor Ranch 7-12,Victor Ranch,7-12,,103,Tehama,Rice Creek Gas,39.863976,-122.130295,,,gas,active,well,,,2005-09-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20349,Victor Ranch 7-19,Victor Ranch,7-19,,103,Tehama,Rice Creek Gas,39.864143,-122.126144,,,gas,plugged,plug,,,2005-10-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20350,Victor Estate 18-12,Victor Estate,18-12,,103,Tehama,Rice Creek Gas,39.847618,-122.136421,,,gas,inactive,well,,,2005-09-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20351,Victor Ranch 12-16A,Victor Ranch,12-16A,,103,Tehama,Rice Creek Gas,39.864384,-122.143234,,,gas,inactive,well,,,2005-09-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20352,Victor Ranch 7-16A,Victor Ranch,7-16A,,103,Tehama,Rice Creek Gas,39.864296,-122.14035,,,gas,inactive,well,,,2005-09-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20353,Victor Ranch 7-21,Victor Ranch,7-21,,103,Tehama,Rice Creek Gas,39.864399,-122.136726,,,gas,active,well,,,2005-10-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20354,McClure Ranch 1-1,McClure Ranch,1-1,,103,Tehama,Any Field,40.135288,-122.37381,,,gas,plugged,plug,,,2005-11-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20355,Red Bluff Ranch 1-16,Red Bluff Ranch,1-16,,103,Tehama,Any Field,40.188164,-122.317169,,,gas,plugged,plug,,,2005-12-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20356,Plymire 4-14,Plymire,4-14,,103,Tehama,Any Field,40.196945,-122.277725,,,gas,plugged,plug,,,2005-11-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20357,Victor Estate 18-16,Victor Estate,18-16,,103,Tehama,Rice Creek Gas,39.85199,-122.139381,,,gas,inactive,well,,,2005-10-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20358,Victor Ranch 7-18,Victor Ranch,7-18,,103,Tehama,Rice Creek Gas,39.858456,-122.131653,,,gas,inactive,well,,,2005-11-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20359,Victor Ranch 12-17,Victor Ranch,12-17,,103,Tehama,Rice Creek Gas,39.86441,-122.14212,,,gas,inactive,well,,,2005-11-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20360,Victor Estate 18-13,Victor Estate,18-13,,103,Tehama,Rice Creek Gas,39.842548,-122.133194,,,gas,inactive,well,,,2006-11-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20361,Victor Ranch 12-12,Victor Ranch,12-12,,103,Tehama,Rice Creek Gas,39.855949,-122.141708,,,gas,inactive,well,,,2005-12-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20362,George S. Reid Unit 14,George S. Reid Unit,14,,103,Tehama,Rice Creek Gas,39.847839,-122.144188,,,gas,inactive,well,,,2005-12-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20363,Victor Ranch 7-10,Victor Ranch,7-10,,103,Tehama,Rice Creek Gas,39.857182,-122.138535,,,gas,inactive,well,,,2006-12-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20364,Merrill 31-2,Merrill,31-2,,103,Tehama,Malton-Black Butte Gas,39.799915,-122.239182,,,gas,plugged,plug,,,2006-01-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20365,Victor Estate 19-7,Victor Estate,19-7,,103,Tehama,Rice Creek Gas,39.83556,-122.135727,,,gas,active,well,,,2006-01-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20366,Victor Ranch 8-16,Victor Ranch,8-16,,103,Tehama,"Rice Creek, East, Gas",39.851658,-122.089989,,,gas,active,well,,,2006-01-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20367,Houghton 25-2,Houghton,25-2,,103,Tehama,Malton-Black Butte Gas,39.813332,-122.25618,,,gas,active,well,,,2006-02-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20368,Victor Ranch 9-16,Victor Ranch,9-16,,103,Tehama,"Rice Creek, East, Gas",39.85165,-122.089905,,,gas,active,well,,,2006-02-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20369,Zimmerman 22-2,Zimmerman,22-2,,103,Tehama,Malton-Black Butte Gas,39.834709,-122.184372,,,gas,inactive,well,,,2006-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20370,Ridge 1-15,Ridge,1-15,,103,Tehama,Kirkwood Gas,39.84222,-122.189873,,,gas,inactive,well,,,2006-06-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20371,Patterson 27-1,Patterson,27-1,,103,Tehama,Malton-Black Butte Gas,39.820122,-122.193016,,,gas,inactive,well,,,2006-06-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20372,Alston 23-2,Alston,23-2,,103,Tehama,Rice Creek Gas,39.836273,-122.173553,,,gas,inactive,well,,,2006-07-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20373,Zimmerman 2-24,Zimmerman,2-24,,103,Tehama,Rice Creek Gas,39.84063,-122.152405,,,gas,plugged,plug,,,2006-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20374,Van Doorn 23-1,Van Doorn,23-1,,103,Tehama,Rice Creek Gas,39.837826,-122.164558,,,gas,plugged,plug,,,2006-08-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20375,Drum Unit 1,Drum Unit,1,,103,Tehama,Rice Creek Gas,39.830811,-122.138657,,,gas,active,well,,,2006-09-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20376,George S. Reid Unit 13,George S. Reid Unit,13,,103,Tehama,Rice Creek Gas,39.851555,-122.149536,,,gas,active,well,,,2006-09-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20377,George S. Reid Unit 15,George S. Reid Unit,15,,103,Tehama,Rice Creek Gas,39.849373,-122.151711,,,gas,active,well,,,2006-09-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20378,Johnson Unit 12,Johnson Unit,12,,103,Tehama,Malton-Black Butte Gas,39.800381,-122.25042,,,gas,inactive,well,,,2006-10-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20379,Van Doorn 14-1,Van Doorn,14-1,,103,Tehama,Any Field,39.853493,-122.165489,,,gas,plugged,plug,,,2006-10-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20380,George S. Reid Unit 12,George S. Reid Unit,12,,103,Tehama,Rice Creek Gas,39.846622,-122.151833,,,gas,active,well,,,2006-10-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20381,Victor Estate 19-6,Victor Estate,19-6,,103,Tehama,Rice Creek Gas,39.838974,-122.132515,,,gas,active,well,,,2006-10-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20382,Victor Ranch 12-14,Victor Ranch,12-14,,103,Tehama,Rice Creek Gas,39.861694,-122.147141,,,gas,plugged,plug,,,2006-11-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20383,Victor Ranch 7-17,Victor Ranch,7-17,,103,Tehama,Rice Creek Gas,39.855869,-122.133934,,,gas,active,well,,,2006-12-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20384,DeCou 24-2,DeCou,24-2,,103,Tehama,Rice Creek Gas,39.840557,-122.145592,,,gas,inactive,well,,,2006-12-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20385,Victor Ranch 18-14,Victor Ranch,18-14,,103,Tehama,Rice Creek Gas,39.854588,-122.12574,,,gas,active,well,,,2006-12-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20386,DeCou 24-3,DeCou,24-3,,103,Tehama,Rice Creek Gas,39.833279,-122.141129,,,gas,inactive,well,,,2007-01-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20387,Victor Ranch 18-15,Victor Ranch,18-15,,103,Tehama,Rice Creek Gas,39.842606,-122.133202,,,gas,active,well,,,2008-06-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20388,Bad Love 1-30,Bad Love,1-30,,103,Tehama,"Corning, South, Gas",39.912682,-122.127007,,,gas,plugged,plug,,,2007-03-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20389,Blind Faith 1-30,Blind Faith,1-30,,103,Tehama,"Corning, South, Gas",39.912682,-122.127068,,,gas,plugged,plug,,,2007-04-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20390,Godfrey 1-5,Godfrey,1-5,,103,Tehama,Rice Creek Gas,39.870243,-122.121124,,,gas,active,well,,,2007-05-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20391,Victor Ranch 6-8,Victor Ranch,6-8,,103,Tehama,Rice Creek Gas,39.867535,-122.112137,,,gas,plugged,plug,,,2007-04-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20392,Crosscut Saw 1-12,Crosscut Saw,1-12,,103,Tehama,Rice Creek Gas,39.868191,-122.148224,,,gas,plugged,plug,,,2007-08-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20393,Johnson 13,Johnson,13,,103,Tehama,Malton-Black Butte Gas,39.802757,-122.243141,,,gas,active,well,,,2008-04-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20394,Houghton 3-23,Houghton,3-23,,103,Tehama,Any Field,39.832905,-122.285172,,,gas,plugged,plug,,,2008-05-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20395,Victor Estate 18-17,Victor Estate,18-17,,103,Tehama,Rice Creek Gas,39.841248,-122.135826,,,gas,active,well,,,2008-05-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20396,VBC 1,VBC,1,,103,Tehama,Malton-Black Butte Gas,39.839401,-122.228775,,,gas,active,well,,,2008-05-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20397,Santa Clara 1,Santa Clara,1,,103,Tehama,Malton-Black Butte Gas,39.799072,-122.214699,,,gas,inactive,well,,,2008-06-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20398,George S. Reid Unit 16,George S. Reid Unit,16,,103,Tehama,Rice Creek Gas,39.847786,-122.14418,,,gas,inactive,well,,,2008-09-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20399,Violet 1-35,Violet,1-35,,103,Tehama,Rice Creek Gas,39.808113,-122.160629,,,gas,plugged,plug,,,2008-10-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20400,VBC 2,VBC,2,,103,Tehama,Malton-Black Butte Gas,39.832802,-122.231544,,,gas,active,well,,,2008-11-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20401,Esteve 1-11,Esteve,1-11,,103,Tehama,Any Field,39.957413,-122.276115,,,gas,plugged,plug,,,2009-03-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20402,Victor Ranch 3-9,Victor Ranch,3-9,,103,Tehama,Rice Creek Gas,39.861713,-122.094818,,,gas,active,well,,,2010-06-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20403,SR 32-1,SR,32-1,,103,Tehama,Malton-Black Butte Gas,39.7995,-122.228386,,,other,dry,plug,,,2010-06-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20404,Porter 23-4,Porter,23-4,,103,Tehama,Rice Creek Gas,39.825886,-122.176315,,,gas,inactive,well,,,2010-09-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20405,Porter 26-3,Porter,26-3,,103,Tehama,Rice Creek Gas,39.826027,-122.176315,,,gas,inactive,well,,,2010-08-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20406,Ashbury 1,Ashbury,1,,103,Tehama,"Rice Creek, East, Gas",39.840424,-122.100563,,,other,dry,plug,,,2010-09-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20407,Pedro 1,Pedro,1,,103,Tehama,Any Field,39.8512,-122.364998,,,gas,plugged,plug,,,2011-06-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20408,VBC 3,VBC,3,,103,Tehama,Malton-Black Butte Gas,39.834484,-122.223839,,,gas,active,well,,,2011-09-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-103-20409,Victor Ranch 3-20,Victor Ranch,3-20,,103,Tehama,"Rice Creek, East, Gas",39.834896,-122.105103,,,gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0

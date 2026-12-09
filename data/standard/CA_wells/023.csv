@@ -1,0 +1,197 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+CA,04-023-00001,Holmes-Eureka 5,Holmes-Eureka,5,,023,Humboldt,Tompkins Hill Gas,40.630619,-124.145561,,,gas,active,well,,,1964-07-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00002,Holmes-Eureka 13,Holmes-Eureka,13,,023,Humboldt,Tompkins Hill Gas,40.629524,-124.138763,,,gas,plugged,plug,,,1965-09-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00003,Fortuna (NCT-1) 1,Fortuna (NCT-1),1,,023,Humboldt,Tompkins Hill Gas,40.635555,-124.154182,,,gas,inactive,well,,,1966-10-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00004,Leon Oro Blanco GB-1,Leon Oro Blanco,GB-1,,023,Humboldt,Grizzly Bluff Gas,40.550385,-124.194046,,,other,dry,plug,,,1963-11-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00005,Leon Oro Blanco GB-2,Leon Oro Blanco,GB-2,,023,Humboldt,Grizzly Bluff Gas,40.549732,-124.185646,,,other,dry,plug,,,1964-04-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00006,Leon Oro Blanco GB-3,Leon Oro Blanco,GB-3,,023,Humboldt,Grizzly Bluff Gas,40.550365,-124.180435,,,other,dry,plug,,,1964-08-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00007,Table Bluff Unit 1 1,Table Bluff Unit 1,1,,023,Humboldt,Any Field,40.656288,-124.220421,,,other,dry,plug,,,1962-12-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00008,Caesar 1,Caesar,1,,023,Humboldt,Petrolia,40.376396,-124.287292,,,oil_gas,plugged,plug,,,1954-07-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00009,"Lease by Cape Mendocino Oil Co., Inc. 1","Lease by Cape Mendocino Oil Co., Inc.",1,,023,Humboldt,Petrolia,40.355255,-124.295837,,,other,dry,plug,,,1933-10-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00010,"Lease by Cape Mendocino Oil Co., Inc. 2","Lease by Cape Mendocino Oil Co., Inc.",2,,023,Humboldt,Petrolia,40.373466,-124.293175,,,other,dry,plug,,,1936-03-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00011,West Coast 1,West Coast,1,,023,Humboldt,Petrolia,40.375942,-124.290833,,,oil_gas,plugged,plug,,,1953-08-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00013,"Lease by Yatura Petro., Inc. 1","Lease by Yatura Petro., Inc.",1,,023,Humboldt,Petrolia,40.373577,-124.291939,,,other,dry,plug,,,1946-09-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00014,Bo-Peep 1,Bo-Peep,1,,023,Humboldt,Petrolia,40.373497,-124.293564,,,other,dry,plug,,,1965-09-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00015,Eel River 1-26,Eel River,1-26,,023,Humboldt,Any Field,40.608372,-124.272125,,,other,dry,plug,,,1963-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00016,Christensen 1,Christensen,1,,023,Humboldt,Table Bluff Gas (ABD),40.670341,-124.232117,,,other,dry,plug,,,1960-07-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00017,Niles-Quinn 1,Niles-Quinn,1,,023,Humboldt,Table Bluff Gas (ABD),40.681538,-124.253883,,,other,dry,plug,,,1961-06-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00018,Anderson 1,Anderson,1,,023,Humboldt,Table Bluff Gas (ABD),40.675758,-124.241249,,,other,dry,plug,,,1961-08-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00019,Leon Oro Blanco T-1,Leon Oro Blanco,T-1,,023,Humboldt,Table Bluff Gas (ABD),40.667271,-124.21949,,,other,dry,plug,,,1960-04-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00020,Leon Oro Blanco T-2,Leon Oro Blanco,T-2,,023,Humboldt,Table Bluff Gas (ABD),40.667809,-124.227196,,,gas,plugged,plug,,,1960-06-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00021,Leon Oro Blanco T-3,Leon Oro Blanco,T-3,,023,Humboldt,Table Bluff Gas (ABD),40.672791,-124.236687,,,gas,plugged,plug,,,1960-08-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00022,Leon Oro Blanco T-4,Leon Oro Blanco,T-4,,023,Humboldt,Table Bluff Gas (ABD),40.688457,-124.257423,,,gas,plugged,plug,,,1960-10-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00023,Leon Oro Blanco T-5,Leon Oro Blanco,T-5,,023,Humboldt,Table Bluff Gas (ABD),40.693058,-124.267792,,,other,dry,plug,,,1960-12-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00024,Leon Oro Blanco T-6,Leon Oro Blanco,T-6,,023,Humboldt,Table Bluff Gas (ABD),40.680248,-124.248283,,,other,dry,plug,,,1961-05-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00025,Leon Oro Blanco T-7,Leon Oro Blanco,T-7,,023,Humboldt,Table Bluff Gas (ABD),40.684479,-124.259239,,,gas,plugged,plug,,,1961-07-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00026,Leon Oro Blanco T-8,Leon Oro Blanco,T-8,,023,Humboldt,Table Bluff Gas (ABD),40.671741,-124.237572,,,gas,plugged,plug,,,1961-10-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00027,Lease by Salmon Creek Oil Co. 1,Lease by Salmon Creek Oil Co.,1,,023,Humboldt,Tompkins Hill Gas,40.63998,-124.172318,,,other,dry,plug,,,1948-09-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00028,Eureka 3,Eureka,3,,023,Humboldt,Tompkins Hill Gas,40.62841,-124.186073,,,gas,plugged,plug,,,1939-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00029,Tompkins Hill Unit Plan 5,Tompkins Hill Unit Plan,5,,023,Humboldt,Tompkins Hill Gas,40.628372,-124.178001,,,gas,active,well,,,1964-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00030,Tompkins Hill Unit Plan 2,Tompkins Hill Unit Plan,2,,023,Humboldt,Tompkins Hill Gas,40.628891,-124.175636,,,gas,active,well,,,1936-02-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00031,Holmes-Eureka 1,Holmes-Eureka,1,,023,Humboldt,Tompkins Hill Gas,40.628151,-124.166344,,,gas,active,well,,,1939-12-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00032,Holmes-Eureka 2,Holmes-Eureka,2,,023,Humboldt,Tompkins Hill Gas,40.629616,-124.160179,,,gas,inactive,well,,,1942-08-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00033,Holmes-Eureka 3,Holmes-Eureka,3,,023,Humboldt,Tompkins Hill Gas,40.627838,-124.162659,,,gas,active,well,,,1946-06-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00034,Holmes-Eureka 4,Holmes-Eureka,4,,023,Humboldt,Tompkins Hill Gas,40.629223,-124.156662,,,gas,active,well,,,1949-01-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00035,Holmes-Eureka 6,Holmes-Eureka,6,,023,Humboldt,Tompkins Hill Gas,40.621582,-124.132286,,,gas,plugged,plug,,,1951-09-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00036,Holmes-Eureka 7,Holmes-Eureka,7,,023,Humboldt,Tompkins Hill Gas,40.625534,-124.141846,,,gas,plugged,plug,,,1952-10-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00037,Holmes-Eureka 8,Holmes-Eureka,8,,023,Humboldt,Tompkins Hill Gas,40.623562,-124.150688,,,other,plugged,plug,,,1957-07-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00038,Holmes-Eureka 9,Holmes-Eureka,9,,023,Humboldt,Tompkins Hill Gas,40.628288,-124.171021,,,gas,active,well,,,1962-08-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00039,Holmes-Eureka 9X,Holmes-Eureka,9X,,023,Humboldt,Tompkins Hill Gas,40.628242,-124.172318,,,other,dry,plug,,,1962-08-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00040,Holmes-Eureka 10,Holmes-Eureka,10,,023,Humboldt,Tompkins Hill Gas,40.629517,-124.149673,,,gas,inactive,well,,,1963-08-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00041,Holmes-Eureka 11,Holmes-Eureka,11,,023,Humboldt,Tompkins Hill Gas,40.632996,-124.152298,,,gas,inactive,well,,,1964-07-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00042,Holmes-Eureka 12,Holmes-Eureka,12,,023,Humboldt,Tompkins Hill Gas,40.626644,-124.156822,,,gas,inactive,well,,,1964-08-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00043,Holmes-Eureka 15,Holmes-Eureka,15,,023,Humboldt,Tompkins Hill Gas,40.63308,-124.157959,,,gas,inactive,well,,,1965-09-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00044,Holmes-Eureka 14,Holmes-Eureka,14,,023,Humboldt,Tompkins Hill Gas,40.632896,-124.148056,,,gas,inactive,well,,,1965-07-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00045,Holmes-Eureka 16,Holmes-Eureka,16,,023,Humboldt,Tompkins Hill Gas,40.634331,-124.16272,,,gas,inactive,well,,,1966-08-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00046,Little A 1,Little A,1,,023,Humboldt,Tompkins Hill Gas,40.630592,-124.127983,,,gas,plugged,plug,,,1952-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00047,Lease by Schaufele & Reynolds 1,Lease by Schaufele & Reynolds,1,,023,Humboldt,Any Field,40.2421,-124.131943,,,other,dry,plug,,,1928-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00048,Edmonston 4,Edmonston,4,,023,Humboldt,Any Field,40.34874,-124.225182,,,other,dry,plug,,,1935-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00049,Graham 1,Graham,1,,023,Humboldt,Any Field,40.357765,-124.340225,,,other,dry,plug,,,1954-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00050,Lease by Ernest C. Matthews 1,Lease by Ernest C. Matthews,1,,023,Humboldt,Any Field,40.347305,-124.343124,,,other,dry,plug,,,1929-02-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00051,Daisy Cook 1,Daisy Cook,1,,023,Humboldt,Any Field,40.346157,-124.294212,,,other,dry,plug,,,1937-04-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00052,Zanone 1,Zanone,1,,023,Humboldt,Any Field,40.380238,-124.36367,,,other,dry,plug,,,1953-10-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00053,Lease by H. M. Anthony & W.C. Werle 1,Lease by H. M. Anthony & W.C. Werle,1,,023,Humboldt,Any Field,40.395023,-124.363525,,,other,dry,plug,,,1936-04-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00054,Etter 1,Etter,1,,023,Humboldt,Any Field,40.248302,-124.136696,,,other,dry,plug,,,1949-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00055,Hindley 1,Hindley,1,,023,Humboldt,Any Field,40.248898,-124.134056,,,other,dry,plug,,,1950-07-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00056,Roscoe 1,Roscoe,1,,023,Humboldt,Any Field,40.25584,-124.172691,,,other,dry,plug,,,1950-06-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00057,Unspecified 2,Unspecified,2,,023,Humboldt,Any Field,40.246422,-124.135445,,,other,inactive,well,,,1926-08-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00058,Unspecified 3,Unspecified,3,,023,Humboldt,Any Field,40.246441,-124.133957,,,other,dry,plug,,,1936-09-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00059,Lease by Humboldt Oil Co. 2,Lease by Humboldt Oil Co.,2,,023,Humboldt,Any Field,40.319828,-124.228394,,,other,dry,plug,,,1919-10-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00060,Unspecified 1,Unspecified,1,,023,Humboldt,Any Field,40.246403,-124.136932,,,other,dry,plug,,,1921-03-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00061,Clark 1,Clark,1,,023,Humboldt,Any Field,40.309387,-124.294533,,,other,dry,plug,,,1937-05-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00062,Petroly 1,Petroly,1,,023,Humboldt,Any Field,40.322819,-124.330071,,,other,dry,plug,,,1952-05-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00063,Mathews 1,Mathews,1,,023,Humboldt,Any Field,40.315048,-124.280678,,,other,dry,plug,,,1960-02-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00065,Lease by Schaufele & Reynolds 1,Lease by Schaufele & Reynolds,1,,023,Humboldt,Any Field,40.234093,-124.135612,,,other,dry,plug,,,1931-06-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00066,Lease by Humboldt Oil Co. 1,Lease by Humboldt Oil Co.,1,,023,Humboldt,Any Field,40.095104,-123.879334,,,other,dry,plug,,,1921-08-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00067,Sproul Creek 1,Sproul Creek,1,,023,Humboldt,Any Field,40.069145,-123.830307,,,other,dry,plug,,,1938-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00068,"Lease by M. B. Daly, Jr. 1","Lease by M. B. Daly, Jr.",1,,023,Humboldt,Any Field,40.49913,-123.921387,,,other,dry,plug,,,1941-01-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00069,Van Duzen 1,Van Duzen,1,,023,Humboldt,Any Field,40.501148,-123.992058,,,other,dry,plug,,,1962-04-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00070,Mohawk-Hammond 1,Mohawk-Hammond,1,,023,Humboldt,Any Field,40.465153,-123.925621,,,other,dry,plug,,,1953-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00071,Anderson 1,Anderson,1,,023,Humboldt,Any Field,40.564045,-124.083519,,,other,dry,plug,,,1946-11-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00072,Holmes Eureka (NCT-2) 1,Holmes Eureka (NCT-2),1,,023,Humboldt,Any Field,40.573647,-124.067604,,,other,dry,plug,,,1952-07-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00073,Walker 1,Walker,1,,023,Humboldt,Any Field,40.378227,-124.324234,,,other,dry,plug,,,1953-08-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00074,Rocha 1,Rocha,1,,023,Humboldt,Any Field,40.558613,-124.191498,,,other,dry,plug,,,1953-08-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00075,Alton Unit 1,Alton Unit,1,,023,Humboldt,Any Field,40.541985,-124.127159,,,other,dry,plug,,,1961-10-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00076,Silva 1,Silva,1,,023,Humboldt,Any Field,40.551964,-124.253502,,,other,dry,plug,,,1962-06-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00077,Van Cleve 1,Van Cleve,1,,023,Humboldt,Any Field,40.541073,-124.238663,,,other,dry,plug,,,1963-09-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00078,Mitchell-Dorr 1,Mitchell-Dorr,1,,023,Humboldt,Any Field,40.659233,-124.167984,,,other,dry,plug,,,1944-03-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00080,Vicenus-Edwards Unit 1,Vicenus-Edwards Unit,1,,023,Humboldt,Tompkins Hill Gas,40.625851,-124.21286,,,other,dry,plug,,,1961-11-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00081,Eureka (NCT-1) 4,Eureka (NCT-1),4,,023,Humboldt,Any Field,40.618053,-124.173698,,,other,dry,plug,,,1957-08-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00082,Eureka 1,Eureka,1,,023,Humboldt,Table Bluff Gas (ABD),40.66914,-124.237129,,,other,dry,plug,,,1934-11-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00083,McCloskey 1,McCloskey,1,,023,Humboldt,Any Field,40.636871,-124.267212,,,other,dry,plug,,,1962-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00084,Sunset-Signal Eel River Unit 1 1,Sunset-Signal Eel River Unit 1,1,,023,Humboldt,Any Field,40.610401,-124.246719,,,other,dry,plug,,,1956-07-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00085,Lease by Walter W. Eich 1,Lease by Walter W. Eich,1,,023,Humboldt,Any Field,40.723511,-124.195839,,,other,dry,plug,,,1935-08-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00086,Lease by Walter W. Eich 2,Lease by Walter W. Eich,2,,023,Humboldt,Any Field,40.72374,-124.196579,,,other,dry,plug,,,1936-04-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00087,Duff Unit 1,Duff Unit,1,,023,Humboldt,Any Field,40.709309,-124.182037,,,other,dry,plug,,,1953-07-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00088,Lease by Eureka Oil Co. 1,Lease by Eureka Oil Co.,1,,023,Humboldt,Any Field,40.710869,-124.197166,,,other,dry,plug,,,1926-04-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00089,Lease by Walter W. Eich 3,Lease by Walter W. Eich,3,,023,Humboldt,Any Field,40.721439,-124.195152,,,other,dry,plug,,,1936-08-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00090,Buhne 1,Buhne,1,,023,Humboldt,Any Field,40.727539,-124.204834,,,other,dry,plug,,,1934-10-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00091,Leon Oro Blanco T-9,Leon Oro Blanco,T-9,,023,Humboldt,Any Field,40.696678,-124.274574,,,other,dry,plug,,,1962-06-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00092,Quinn 1,Quinn,1,,023,Humboldt,Table Bluff Gas (ABD),40.685848,-124.248772,,,gas,plugged,plug,,,1955-08-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00093,Bliven 1,Bliven,1,,023,Humboldt,Any Field,40.965828,-124.038277,,,other,dry,plug,,,1949-02-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00095,Chambers 1,Chambers,1,,023,Humboldt,Petrolia,40.373535,-124.292374,,,other,dry,plug,,,1953-12-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00096,Leon Oro Blanco H-1,Leon Oro Blanco,H-1,,023,Humboldt,Any Field,40.568375,-124.083855,,,other,dry,plug,,,1962-10-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00097,Woods Well 1,Woods Well,1,,023,Humboldt,Petrolia,40.373577,-124.291161,,,oil_gas,plugged,plug,,,1964-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00098,Edmonston 6,Edmonston,6,,023,Humboldt,Any Field,40.348709,-124.224739,,,other,dry,plug,,,1935-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00099,Edmonston 5,Edmonston,5,,023,Humboldt,Any Field,40.34903,-124.224068,,,other,dry,plug,,,1935-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00100,Edmonston 2,Edmonston,2,,023,Humboldt,Any Field,40.349079,-124.224945,,,other,dry,plug,,,1935-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00101,Edmonston 3,Edmonston,3,,023,Humboldt,Any Field,40.349049,-124.224548,,,other,dry,plug,,,1935-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00102,Edmonston 1,Edmonston,1,,023,Humboldt,Any Field,40.349068,-124.225471,,,other,dry,plug,,,1934-09-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00103,Core Hole L-3,Core Hole,L-3,,023,Humboldt,Any Field,40.729469,-124.207291,,,test,plugged,plug,,,1976-08-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00104,Core Hole L-8,Core Hole,L-8,,023,Humboldt,Any Field,40.728069,-124.204544,,,test,plugged,plug,,,1976-12-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00105,Sand Spit C.H. 1,Sand Spit C.H.,1,,023,Humboldt,Any Field,40.702618,-124.27121,,,other,dry,plug,,,1935-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00695,Craig Well 1,Craig Well,1,,023,Humboldt,Any Field,40.357346,-124.250877,,,gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-00696,Mike's Unknown 1,Mike's Unknown,1,,023,Humboldt,Petrolia,40.376629,-124.289795,,,oil_gas,inactive,well,,,1909-07-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20001,Eddy 1,Eddy,1,,023,Humboldt,Tompkins Hill Gas,40.632881,-124.148018,,,gas,plugged,plug,,,1967-10-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20002,Holmes-Eureka 18,Holmes-Eureka,18,,023,Humboldt,Tompkins Hill Gas,40.628613,-124.166534,,,gas,active,well,,,1967-09-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20003,Holmes-Eureka 17,Holmes-Eureka,17,,023,Humboldt,Tompkins Hill Gas,40.628574,-124.166618,,,gas,active,well,,,1967-09-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20005,"S.O.-Lloyd,Lytel 32","S.O.-Lloyd,Lytel",32,,023,Humboldt,Any Field,40.329948,-124.28698,,,other,dry,plug,,,1968-05-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20006,Bo-Peep 2,Bo-Peep,2,,023,Humboldt,Petrolia,40.371696,-124.292198,,,other,dry,plug,,,1968-10-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20007,Bo-Peep 3,Bo-Peep,3,,023,Humboldt,Petrolia,40.377316,-124.292091,,,oil_gas,plugged,plug,,,1969-04-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20008,Edwards Vicenus 1,Edwards Vicenus,1,,023,Humboldt,Tompkins Hill Gas,40.62693,-124.199249,,,gas,plugged,plug,,,1977-10-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20009,Fortuna 2,Fortuna,2,,023,Humboldt,Tompkins Hill Gas,40.636059,-124.169121,,,gas,inactive,well,,,1970-08-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20010,Tompkins Hill Unit Plan 6,Tompkins Hill Unit Plan,6,,023,Humboldt,Tompkins Hill Gas,40.621773,-124.170692,,,other,dry,plug,,,1970-09-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20011,"P. Brauner, et al 1","P. Brauner, et al",1,,023,Humboldt,Any Field,40.71133,-124.201149,,,other,dry,plug,,,1970-10-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20012,Holmes-Eureka 19,Holmes-Eureka,19,,023,Humboldt,Tompkins Hill Gas,40.627693,-124.162132,,,gas,active,well,,,1970-10-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20013,Vicenus 1,Vicenus,1,,023,Humboldt,Grizzly Bluff Gas,40.550144,-124.18264,,,other,dry,plug,,,1971-04-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20014,Holmes-Eureka 21,Holmes-Eureka,21,,023,Humboldt,Tompkins Hill Gas,40.63224,-124.161659,,,gas,active,well,,,1971-08-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20015,Holmes-Eureka 22,Holmes-Eureka,22,,023,Humboldt,Tompkins Hill Gas,40.623421,-124.15062,,,gas,inactive,well,,,1971-09-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20016,Holmes-Eureka 20,Holmes-Eureka,20,,023,Humboldt,Tompkins Hill Gas,40.633411,-124.167702,,,gas,active,well,,,1971-08-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20017,Holmes-Eureka 23,Holmes-Eureka,23,,023,Humboldt,Tompkins Hill Gas,40.629158,-124.156563,,,gas,active,well,,,1971-10-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20018,Hauck 1,Hauck,1,,023,Humboldt,Any Field,40.549084,-124.148201,,,other,dry,plug,,,1971-12-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20019,Eel River 1-25,Eel River,1-25,,023,Humboldt,Any Field,40.610519,-124.251045,,,other,dry,plug,,,1972-08-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20020,Chambers 1,Chambers,1,,023,Humboldt,Petrolia,40.373196,-124.292961,,,other,dry,plug,,,1974-08-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20021,Simpson Timber 1,Simpson Timber,1,,023,Humboldt,Any Field,40.797657,-124.202827,,,other,dry,plug,,,1975-07-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20022,Alton 1,Alton,1,,023,Humboldt,Any Field,40.544456,-124.152374,,,other,dry,plug,,,1976-09-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20023,Velma 1,Velma,1,,023,Humboldt,Any Field,40.102276,-123.898964,,,other,dry,plug,,,1976-08-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20024,13X 13,13X,13,,023,Humboldt,Any Field,40.902508,-124.139069,,,other,dry,plug,,,1977-03-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20025,Eddy 2,Eddy,2,,023,Humboldt,Tompkins Hill Gas,40.629314,-124.138672,,,gas,active,well,,,1977-10-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20026,Holmes-Eureka 24,Holmes-Eureka,24,,023,Humboldt,Tompkins Hill Gas,40.628624,-124.16642,,,gas,inactive,well,,,1977-12-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20027,Hidden Valley 1,Hidden Valley,1,,023,Humboldt,Petrolia,40.37405,-124.291534,,,oil_gas,plugged,plug,,,1978-01-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20028,Ferreira 24X-18,Ferreira,24X-18,,023,Humboldt,Any Field,40.89872,-124.114464,,,other,dry,plug,,,1978-06-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20029,Edwards Vicenus 2,Edwards Vicenus,2,,023,Humboldt,Any Field,40.620762,-124.198166,,,other,dry,plug,,,1978-06-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20030,Edwards Vicenus 3,Edwards Vicenus,3,,023,Humboldt,Tompkins Hill Gas,40.626442,-124.200226,,,gas,plugged,plug,,,1978-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20031,Sulpetro Dorris 1,Sulpetro Dorris,1,,023,Humboldt,Any Field,40.550884,-124.115318,,,other,dry,plug,,,1979-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20033,WCC 14,WCC,14,,023,Humboldt,Any Field,40.72493,-124.215149,,,other,dry,plug,,,1979-10-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20036,WCC 2,WCC,2,,023,Humboldt,Any Field,40.737259,-124.215004,,,other,dry,plug,,,1979-10-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20037,WCC 3,WCC,3,,023,Humboldt,Any Field,40.732517,-124.21505,,,other,dry,plug,,,1979-11-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20038,Guthrie-Neilsen 1-20,Guthrie-Neilsen,1-20,,023,Humboldt,Any Field,40.54565,-124.31179,,,other,dry,plug,,,1980-06-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20039,WCC 12,WCC,12,,023,Humboldt,Any Field,40.723469,-124.2211,,,other,dry,plug,,,1979-12-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20040,WCC 14-A,WCC,14-A,,023,Humboldt,Any Field,40.724888,-124.214424,,,other,dry,plug,,,1979-10-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20041,WCC 18,WCC,18,,023,Humboldt,Any Field,40.71563,-124.213341,,,other,dry,plug,,,1980-02-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20042,WCC 6,WCC,6,,023,Humboldt,Any Field,40.728489,-124.208809,,,other,dry,plug,,,1980-03-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20043,WCC 5,WCC,5,,023,Humboldt,Any Field,40.732227,-124.217712,,,other,dry,plug,,,1980-03-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20044,WCC 24,WCC,24,,023,Humboldt,Tompkins Hill Gas,40.628784,-124.153694,,,other,dry,plug,,,1980-04-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20045,WCC 23,WCC,23,,023,Humboldt,Tompkins Hill Gas,40.628483,-124.155319,,,other,dry,plug,,,1980-05-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20046,WCC 22,WCC,22,,023,Humboldt,Tompkins Hill Gas,40.628494,-124.155754,,,other,dry,plug,,,1980-04-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20047,WCC 21,WCC,21,,023,Humboldt,Tompkins Hill Gas,40.629433,-124.158012,,,other,dry,plug,,,1980-05-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20048,WCC 10,WCC,10,,023,Humboldt,Any Field,40.74049,-124.213379,,,other,dry,plug,,,1980-04-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20049,WCC 4,WCC,4,,023,Humboldt,Any Field,40.736816,-124.220116,,,other,dry,plug,,,1980-05-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20050,WCC 7,WCC,7,,023,Humboldt,Any Field,40.742889,-124.207985,,,other,dry,plug,,,1980-06-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20051,WCC 8,WCC,8,,023,Humboldt,Any Field,40.742901,-124.208664,,,other,dry,plug,,,1980-05-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20052,WCC 27,WCC,27,,023,Humboldt,Tompkins Hill Gas,40.629833,-124.151825,,,other,dry,plug,,,1980-05-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20053,Holmes-Eureka 25,Holmes-Eureka,25,,023,Humboldt,Tompkins Hill Gas,40.62899,-124.175323,,,gas,active,well,,,1980-08-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20054,WCC 9,WCC,9,,023,Humboldt,Any Field,40.74263,-124.209152,,,other,dry,plug,,,1980-06-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20055,WCC 11,WCC,11,,023,Humboldt,Any Field,40.741428,-124.210381,,,other,dry,plug,,,1980-07-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20056,Holmes-Eureka 26,Holmes-Eureka,26,,023,Humboldt,Tompkins Hill Gas,40.636047,-124.169121,,,gas,inactive,well,,,1980-09-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20059,Whitchurch 1,Whitchurch,1,,023,Humboldt,Petrolia,40.37476,-124.293083,,,other,dry,plug,,,1981-06-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20060,Hartville et al 1-5,Hartville et al,1-5,,023,Humboldt,Any Field,40.590591,-124.314102,,,other,dry,plug,,,1981-09-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20061,Argo-WCO-Fidjeland 1,Argo-WCO-Fidjeland,1,,023,Humboldt,Tompkins Hill Gas,40.629181,-124.199348,,,other,dry,plug,,,1981-06-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20063,Whitchurch 2,Whitchurch,2,,023,Humboldt,Petrolia,40.37545,-124.291473,,,other,dry,plug,,,1981-07-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20064,Scilacci-Dungan 1,Scilacci-Dungan,1,,023,Humboldt,Any Field,40.61092,-124.265297,,,other,dry,plug,,,1981-07-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20065,Whitchurch 1A,Whitchurch,1A,,023,Humboldt,Petrolia,40.37582,-124.290771,,,oil_gas,plugged,plug,,,1981-07-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20066,Fearrein et al 1,Fearrein et al,1,,023,Humboldt,Grizzly Bluff Gas,40.550102,-124.181953,,,gas,plugged,plug,,,1981-10-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20067,Humboldt Associates-Stapp 1,Humboldt Associates-Stapp,1,,023,Humboldt,Any Field,40.648102,-124.196686,,,other,dry,plug,,,1982-05-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20069,Tompkins Hill Unit 7,Tompkins Hill Unit,7,,023,Humboldt,Tompkins Hill Gas,40.633618,-124.180534,,,gas,active,well,,,1982-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20070,Tompkins Hill Unit 8,Tompkins Hill Unit,8,,023,Humboldt,Tompkins Hill Gas,40.633678,-124.180794,,,gas,active,well,,,1982-08-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20071,Fortuna 3,Fortuna,3,,023,Humboldt,Tompkins Hill Gas,40.636093,-124.169136,,,gas,inactive,well,,,1982-09-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20073,Tompkins Hill Unit 9,Tompkins Hill Unit,9,,023,Humboldt,Tompkins Hill Gas,40.633595,-124.18058,,,gas,inactive,well,,,1982-10-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20074,Pacific Lumber 19-1,Pacific Lumber,19-1,,023,Humboldt,Any Field,40.621082,-124.103073,,,other,dry,plug,,,1983-09-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20075,Tompkins Hill Unit 10,Tompkins Hill Unit,10,,023,Humboldt,Tompkins Hill Gas,40.633644,-124.180611,,,gas,active,well,,,1984-08-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20076,Tompkins Hill Unit 11,Tompkins Hill Unit,11,,023,Humboldt,Tompkins Hill Gas,40.628361,-124.178047,,,gas,active,well,,,1984-10-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20077,Fortuna 4,Fortuna,4,,023,Humboldt,Tompkins Hill Gas,40.635727,-124.154114,,,gas,active,well,,,1987-08-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20078,Eddy 3,Eddy,3,,023,Humboldt,Tompkins Hill Gas,40.633034,-124.14798,,,gas,inactive,well,,,1987-08-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20079,Holmes-Eureka 27,Holmes-Eureka,27,,023,Humboldt,Tompkins Hill Gas,40.624977,-124.14167,,,gas,active,well,,,1989-06-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20080,Bennett-Lorenzen 1,Bennett-Lorenzen,1,,023,Humboldt,Any Field,40.655281,-124.224991,,,other,dry,plug,,,1990-01-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20081,Christiansen 1-15,Christiansen,1-15,,023,Humboldt,Grizzly Bluff Gas,40.549706,-124.162155,,,gas,plugged,plug,,,1989-11-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20082,Christiansen 2-15,Christiansen,2-15,,023,Humboldt,Grizzly Bluff Gas,40.549934,-124.168053,,,gas,plugged,plug,,,1990-10-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20083,Hauck 2-14,Hauck,2-14,,023,Humboldt,Any Field,40.549046,-124.15168,,,other,dry,plug,,,1990-04-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20084,R.S. Brown 1-18,R.S. Brown,1-18,,023,Humboldt,Any Field,40.560833,-124.334297,,,gas,plugged,plug,,,1990-09-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20085,Table Bluff 1-6,Table Bluff,1-6,,023,Humboldt,Table Bluff Gas (ABD),40.668152,-124.227791,,,other,dry,plug,,,1990-11-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20086,Walker 1-15,Walker,1-15,,023,Humboldt,Grizzly Bluff Gas,40.553745,-124.177635,,,gas,plugged,plug,,,1990-11-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20088,Holmes-Eureka 28,Holmes-Eureka,28,,023,Humboldt,Tompkins Hill Gas,40.628677,-124.166519,,,gas,active,well,,,1995-10-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20089,Holmes-Eureka 29,Holmes-Eureka,29,,023,Humboldt,Tompkins Hill Gas,40.624851,-124.141624,,,gas,inactive,well,,,1995-12-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20090,Holmes-Eureka 30,Holmes-Eureka,30,,023,Humboldt,Tompkins Hill Gas,40.623405,-124.150665,,,gas,inactive,well,,,1996-01-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20091,Christiansen 1R-15,Christiansen,1R-15,,023,Humboldt,Grizzly Bluff Gas,40.549587,-124.162659,,,gas,active,well,,,2003-08-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20092,Christiansen 2-1,Christiansen,2-1,,023,Humboldt,Grizzly Bluff Gas,40.550049,-124.167969,,,gas,active,well,,,2003-06-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20093,Christiansen 1-1,Christiansen,1-1,,023,Humboldt,Grizzly Bluff Gas,40.549938,-124.168106,,,gas,active,well,,,2003-10-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20094,Christiansen 2-4,Christiansen,2-4,,023,Humboldt,Grizzly Bluff Gas,40.550041,-124.168114,,,gas,active,well,,,2003-07-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20095,Vicenus 1-1,Vicenus,1-1,,023,Humboldt,Grizzly Bluff Gas,40.550491,-124.180931,,,gas,active,well,,,2003-09-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20096,Vicenus 1-2,Vicenus,1-2,,023,Humboldt,Grizzly Bluff Gas,40.550659,-124.180771,,,gas,active,well,,,2003-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20097,Christiansen 3-2,Christiansen,3-2,,023,Humboldt,Grizzly Bluff Gas,40.552177,-124.186295,,,gas,active,well,,,2003-10-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20098,Christiansen 3-1,Christiansen,3-1,,023,Humboldt,Grizzly Bluff Gas,40.552135,-124.186157,,,gas,active,well,,,2003-10-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20099,Christiansen 2-2,Christiansen,2-2,,023,Humboldt,Grizzly Bluff Gas,40.549992,-124.168114,,,gas,active,well,,,2003-11-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20103,Vicenus 1-3,Vicenus,1-3,,023,Humboldt,Grizzly Bluff Gas,40.550503,-124.180862,,,gas,active,well,,,2006-07-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20104,Christiansen 3-15,Christiansen,3-15,,023,Humboldt,Grizzly Bluff Gas,40.54966,-124.162674,,,gas,active,well,,,2006-06-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20105,GB 5,GB,5,,023,Humboldt,Grizzly Bluff Gas,40.550713,-124.180672,,,gas,active,well,,,2007-12-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-023-20106,GB 4,GB,4,,023,Humboldt,Grizzly Bluff Gas,40.550499,-124.193901,,,gas,active,well,,,2008-01-27,,,,0,CalGEM WellSTAR (All Wells),0

@@ -1,0 +1,670 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+CA,04-013-00001,Amerada-Honegger 1-34,Amerada-Honegger,1-34,,013,Contra Costa,Any Field,37.979622,-121.626038,,,other,dry,plug,,,1966-11-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00002,Superior-Coelho & Sons 2,Superior-Coelho & Sons,2,,013,Contra Costa,Any Field,37.865925,-121.662651,,,other,dry,plug,,,1966-12-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00003,Coelho & Sons 1,Coelho & Sons,1,,013,Contra Costa,Any Field,37.864227,-121.655045,,,other,dry,plug,,,1966-09-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00004,Bradford Community 8,Bradford Community,8,,013,Contra Costa,Rio Vista Gas,38.080658,-121.663277,,,other,dry,plug,,,1966-07-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00005,Tract 8 8-4,Tract 8,8-4,,013,Contra Costa,Dutch Slough Gas,37.987442,-121.671097,,,gas,plugged,plug,,,1967-01-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00006,Elworthy 1,Elworthy,1,,013,Contra Costa,Any Field,37.796028,-121.998154,,,other,dry,plug,,,1966-09-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00007,TA Development Co. 4,TA Development Co.,4,,013,Contra Costa,Dutch Slough Gas,38.001785,-121.654495,,,gas,plugged,plug,,,1964-09-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00008,Bethel Unit 1 1,Bethel Unit 1,1,,013,Contra Costa,Dutch Slough Gas,38.021603,-121.657051,,,gas,plugged,plug,,,1964-09-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00009,Davis-Venturini 1,Davis-Venturini,1,,013,Contra Costa,Brentwood,37.940613,-121.740456,,,oil_gas,plugged,plug,,,1963-02-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00010,Romiti 1-25,Romiti,1-25,,013,Contra Costa,River Break Gas,37.993443,-121.710548,,,other,dry,plug,,,1965-07-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00011,Tract 7 7-1,Tract 7,7-1,,013,Contra Costa,Dutch Slough Gas,37.992889,-121.661469,,,gas,plugged,plug,,,1966-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00012,Tract 1 1-4,Tract 1,1-4,,013,Contra Costa,Dutch Slough Gas,38.025978,-121.666344,,,gas,inactive,well,,,1964-07-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00013,Biancalana 1,Biancalana,1,,013,Contra Costa,River Break Gas,37.989304,-121.706429,,,other,dry,plug,,,1966-08-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00014,Ginochio 12,Ginochio,12,,013,Contra Costa,Brentwood,37.9384,-121.742958,,,oil_gas,plugged,plug,,,1966-11-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00015,Ridell 43-10,Ridell,43-10,,013,Contra Costa,Brentwood,37.942493,-121.739479,,,oil_gas,plugged,plug,,,1963-02-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00016,Ginochio-Shellenberger 42-9,Ginochio-Shellenberger,42-9,,013,Contra Costa,Brentwood,37.941414,-121.752144,,,oil_gas,plugged,plug,,,1963-08-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00017,Concord Unit 2 1,Concord Unit 2,1,,013,Contra Costa,Concord Gas (ABD),38.00835,-122.031761,,,gas,plugged,plug,,,1964-04-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00018,Ward 37-10,Ward,37-10,,013,Contra Costa,Brentwood,37.943302,-121.743301,,,oil_gas,plugged,plug,,,1964-06-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00019,"Lease by Reabold California, LLC 41-17","Lease by Reabold California, LLC",41-17,,013,Contra Costa,Brentwood,37.938713,-121.779457,,,gas,plugged,plug,,,1963-10-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00020,Ginochio 2,Ginochio,2,,013,Contra Costa,Brentwood,37.937862,-121.748878,,,oil_gas,plugged,plug,,,1963-01-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00021,Tom Davis et al 2,Tom Davis et al,2,,013,Contra Costa,Brentwood,37.927475,-121.734695,,,other,dry,plug,,,1963-04-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00022,Tom Davis et al 3,Tom Davis et al,3,,013,Contra Costa,Brentwood,37.935581,-121.737747,,,oil_gas,plugged,plug,,,1963-08-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00023,Ginochio 32-17,Ginochio,32-17,,013,Contra Costa,Brentwood,37.936832,-121.781708,,,oil_gas,plugged,plug,,,1964-02-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00024,Ginochio 51-17,Ginochio,51-17,,013,Contra Costa,Brentwood,37.938725,-121.777023,,,oil_gas,plugged,plug,,,1963-09-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00025,Ginochio 85-17,Ginochio,85-17,,013,Contra Costa,Brentwood,37.931435,-121.770195,,,other,dry,plug,,,1963-10-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00026,Arata 42-10,Arata,42-10,,013,Contra Costa,Brentwood,37.945019,-121.739723,,,oil_gas,plugged,plug,,,1963-03-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00027,Arata 44-10,Arata,44-10,,013,Contra Costa,Brentwood,37.946163,-121.739563,,,oil_gas,plugged,plug,,,1963-10-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00028,Bonde-Bloomfield 2-15,Bonde-Bloomfield,2-15,,013,Contra Costa,Brentwood,37.937382,-121.737236,,,oil_gas,plugged,plug,,,1963-06-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00029,Napolitano 4,Napolitano,4,,013,Contra Costa,Brentwood,37.966583,-121.744682,,,gas,plugged,plug,,,1963-11-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00030,Continente 1-10,Continente,1-10,,013,Contra Costa,Brentwood,37.952209,-121.745781,,,gas,plugged,plug,,,1962-11-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00031,Continente 2-3,Continente,2-3,,013,Contra Costa,Brentwood,37.967442,-121.733482,,,other,dry,plug,,,1964-09-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00032,Dempsey 3-3,Dempsey,3-3,,013,Contra Costa,Brentwood,37.957642,-121.748215,,,other,dry,plug,,,1963-06-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00033,Bonde-Bloomfield 21-15,Bonde-Bloomfield,21-15,,013,Contra Costa,Brentwood,37.938683,-121.736504,,,oil_gas,plugged,plug,,,1963-08-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00034,Enea-Capital 2-8,Enea-Capital,2-8,,013,Contra Costa,Brentwood,37.951553,-121.773567,,,gas,plugged,plug,,,1964-07-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00035,Garaventa 12-10,Garaventa,12-10,,013,Contra Costa,Brentwood,37.948242,-121.747719,,,oil_gas,plugged,plug,,,1963-10-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00036,Garaventa 14-10,Garaventa,14-10,,013,Contra Costa,Brentwood,37.949402,-121.749168,,,gas,plugged,plug,,,1963-11-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00037,Ginochio 1-16,Ginochio,1-16,,013,Contra Costa,Brentwood,37.938503,-121.761337,,,oil_gas,plugged,plug,,,1963-05-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00038,Ginochio 2-9,Ginochio,2-9,,013,Contra Costa,Brentwood,37.952633,-121.755447,,,gas,plugged,plug,,,1962-06-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00039,Ginochio 21-9,Ginochio,21-9,,013,Contra Costa,Brentwood,37.949123,-121.752228,,,oil_gas,plugged,plug,,,1964-04-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00040,Ginochio-Shellenberger 2-16,Ginochio-Shellenberger,2-16,,013,Contra Costa,Brentwood,37.937935,-121.752968,,,swd,plugged,plug,,,1962-12-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00041,Ginochio-Shellenberger 4-9,Ginochio-Shellenberger,4-9,,013,Contra Costa,Brentwood,37.945251,-121.755165,,,oil_gas,plugged,plug,,,1962-07-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00042,Ginochio-Shellenberger 21-16,Ginochio-Shellenberger,21-16,,013,Contra Costa,Brentwood,37.938541,-121.758102,,,other,dry,plug,,,1963-07-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00043,Ginochio-Shellenberger 22-16,Ginochio-Shellenberger,22-16,,013,Contra Costa,Brentwood,37.936844,-121.751984,,,oil_gas,plugged,plug,,,1963-09-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00044,Ginochio-Shellenberger 41-9,Ginochio-Shellenberger,41-9,,013,Contra Costa,Brentwood,37.942642,-121.754234,,,oil_gas,plugged,plug,,,1963-03-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00045,Ginochio-Shellenberger 43-9,Ginochio-Shellenberger,43-9,,013,Contra Costa,Brentwood,37.945675,-121.752357,,,oil_gas,plugged,plug,,,1963-12-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00046,Heidorn 1,Heidorn,1,,013,Contra Costa,Brentwood,37.966564,-121.755096,,,other,dry,plug,,,1944-05-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00047,Heidorn 2-4,Heidorn,2-4,,013,Contra Costa,Brentwood,37.963173,-121.758453,,,other,dry,plug,,,1961-09-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00048,Heidorn 4-4,Heidorn,4-4,,013,Contra Costa,Brentwood,37.954765,-121.757111,,,oil_gas,plugged,plug,,,1962-05-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00049,Heidorn 21-4,Heidorn,21-4,,013,Contra Costa,Brentwood,37.96759,-121.752708,,,other,dry,plug,,,1964-03-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00050,Lea 41-10,Lea,41-10,,013,Contra Costa,Brentwood,37.944382,-121.733864,,,other,dry,plug,,,1963-01-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00051,Maggiora-Capital Co. 11-10,Maggiora-Capital Co.,11-10,,013,Contra Costa,Brentwood,37.948082,-121.744446,,,oil_gas,plugged,plug,,,1963-08-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00052,Maggiora-Capital Co. 13-10,Maggiora-Capital Co.,13-10,,013,Contra Costa,Brentwood,37.948322,-121.744827,,,other,plugged,plug,,,1963-11-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00053,Maggiora-Capital Co. 33X-10,Maggiora-Capital Co.,33X-10,,013,Contra Costa,Brentwood,37.949684,-121.745583,,,oil_gas,plugged,plug,,,1966-05-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00054,Maggiora-Capital Co. 43X-10,Maggiora-Capital Co.,43X-10,,013,Contra Costa,Brentwood,37.949692,-121.743202,,,other,dry,plug,,,1965-12-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00055,Prewett 3-5,Prewett,3-5,,013,Contra Costa,Brentwood,37.955933,-121.780235,,,other,dry,plug,,,1963-10-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00056,Prewett 4-5,Prewett,4-5,,013,Contra Costa,Brentwood,37.956024,-121.774193,,,oil_gas,plugged,plug,,,1964-05-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00057,Qvale 3-8,Qvale,3-8,,013,Contra Costa,Brentwood,37.944115,-121.782677,,,other,dry,plug,,,1962-12-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00058,Qvale 2,Qvale,2,,013,Contra Costa,Brentwood,37.940433,-121.779663,,,gas,plugged,plug,,,1964-01-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00059,Qvale 41-8,Qvale,41-8,,013,Contra Costa,Brentwood,37.941254,-121.776344,,,other,dry,plug,,,1963-11-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00060,Ridell 4-10,Ridell,4-10,,013,Contra Costa,Brentwood,37.941364,-121.737946,,,oil_gas,plugged,plug,,,1962-12-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00061,Sullenger 4-8,Sullenger,4-8,,013,Contra Costa,Brentwood,37.944424,-121.770515,,,oil_gas,plugged,plug,,,1963-10-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00062,Sullenger 31-9,Sullenger,31-9,,013,Contra Costa,Brentwood,37.942364,-121.766396,,,other,dry,plug,,,1963-08-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00064,Sullenger 33-9,Sullenger,33-9,,013,Contra Costa,Brentwood,37.941124,-121.763794,,,other,dry,plug,,,1964-04-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00065,Sullenger 42-8,Sullenger,42-8,,013,Contra Costa,Brentwood,37.944012,-121.774597,,,oil_gas,plugged,plug,,,1964-01-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00066,Ward 3-10,Ward,3-10,,013,Contra Costa,Brentwood,37.944843,-121.746101,,,oil_gas,plugged,plug,,,1962-09-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00067,Williamson 1-9,Williamson,1-9,,013,Contra Costa,Brentwood,37.950634,-121.764297,,,other,dry,plug,,,1962-10-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00068,Williamson 11-9,Williamson,11-9,,013,Contra Costa,Brentwood,37.947823,-121.764297,,,other,dry,plug,,,1962-12-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00069,Ward 31-10,Ward,31-10,,013,Contra Costa,Brentwood,37.941242,-121.743477,,,oil_gas,plugged,plug,,,1963-01-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00070,Ward 32-10,Ward,32-10,,013,Contra Costa,Brentwood,37.940674,-121.748665,,,oil_gas,plugged,plug,,,1963-05-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00071,Ward 34-10,Ward,34-10,,013,Contra Costa,Brentwood,37.945854,-121.749207,,,gas,plugged,plug,,,1963-11-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00072,Ward 35-10,Ward,35-10,,013,Contra Costa,Brentwood,37.946003,-121.743088,,,oil_gas,plugged,plug,,,1964-03-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00073,Williamson 3-9,Williamson,3-9,,013,Contra Costa,Brentwood,37.944935,-121.766983,,,oil_gas,plugged,plug,,,1963-06-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00074,Davis-Venturini 2,Davis-Venturini,2,,013,Contra Costa,Brentwood,37.940205,-121.741096,,,oil_gas,plugged,plug,,,1965-12-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00075,Ginochio 1,Ginochio,1,,013,Contra Costa,Brentwood,37.937103,-121.745979,,,oil_gas,plugged,plug,,,1962-07-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00076,Ginochio 3,Ginochio,3,,013,Contra Costa,Brentwood,37.938461,-121.740746,,,other,plugged,plug,,,1963-01-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00077,Ginochio 4,Ginochio,4,,013,Contra Costa,Brentwood,37.938931,-121.746956,,,oil_gas,plugged,plug,,,1963-07-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00078,Ginochio 5,Ginochio,5,,013,Contra Costa,Brentwood,37.937027,-121.739891,,,oil_gas,plugged,plug,,,1963-07-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00079,Ginochio 6,Ginochio,6,,013,Contra Costa,Brentwood,37.93866,-121.742775,,,oil_gas,plugged,plug,,,1963-08-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00080,Ginochio 7,Ginochio,7,,013,Contra Costa,Brentwood,37.93605,-121.738899,,,oil_gas,plugged,plug,,,1963-10-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00081,Ginochio 8,Ginochio,8,,013,Contra Costa,Brentwood,37.938347,-121.749695,,,oil_gas,plugged,plug,,,1964-01-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00082,Ginochio 9,Ginochio,9,,013,Contra Costa,Brentwood,37.937599,-121.740036,,,oil_gas,plugged,plug,,,1964-11-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00083,Ginochio 10,Ginochio,10,,013,Contra Costa,Brentwood,37.936733,-121.749718,,,oil_gas,plugged,plug,,,1965-03-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00084,Ginochio 11,Ginochio,11,,013,Contra Costa,Brentwood,37.935585,-121.745728,,,oil_gas,plugged,plug,,,1965-10-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00085,Ward 38-10,Ward,38-10,,013,Contra Costa,Brentwood,37.943272,-121.747688,,,oil_gas,plugged,plug,,,1964-07-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00086,Ward 36-10,Ward,36-10,,013,Contra Costa,Brentwood,37.941063,-121.746407,,,oil_gas,plugged,plug,,,1964-06-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00087,"Hans Nielsen, et ux 1","Hans Nielsen, et ux",1,,013,Contra Costa,Any Field,37.778946,-121.863556,,,other,dry,plug,,,1966-05-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00088,Conway-Conti 1,Conway-Conti,1,,013,Contra Costa,Concord Gas (ABD),38.010929,-122.035751,,,other,dry,plug,,,1965-05-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00089,Naval Weapon Station 1,Naval Weapon Station,1,,013,Contra Costa,Concord Gas (ABD),38.003101,-122.024452,,,gas,plugged,plug,,,1964-11-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00090,Boylan 1,Boylan,1,,013,Contra Costa,Concord Gas (ABD),38.003262,-122.026543,,,gas,plugged,plug,,,1962-11-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00091,Hoffman et al 1,Hoffman et al,1,,013,Contra Costa,Concord Gas (ABD),38.00161,-122.026085,,,other,dry,plug,,,1963-01-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00092,Boylan 2,Boylan,2,,013,Contra Costa,Concord Gas (ABD),38.004353,-122.029205,,,gas,plugged,plug,,,1963-01-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00094,Concord Unit 2 2,Concord Unit 2,2,,013,Contra Costa,Concord Gas (ABD),38.001869,-122.038651,,,other,dry,plug,,,1964-12-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00095,Glencourt Homes 1,Glencourt Homes,1,,013,Contra Costa,Concord Gas (ABD),38.007832,-122.024155,,,other,dry,plug,,,1963-05-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00096,Tract 2 2-1,Tract 2,2-1,,013,Contra Costa,Dutch Slough Gas,38.014774,-121.668755,,,gas,inactive,well,,,1964-01-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00097,Tract 2 2-2,Tract 2,2-2,,013,Contra Costa,Dutch Slough Gas,38.018692,-121.672646,,,gas,plugged,plug,,,1964-04-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00098,TA Development Co. 1,TA Development Co.,1,,013,Contra Costa,Dutch Slough Gas,38.008801,-121.654221,,,gas,plugged,plug,,,1964-02-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00099,TA Development Co. 2,TA Development Co.,2,,013,Contra Costa,Dutch Slough Gas,38.005062,-121.654457,,,gas,plugged,plug,,,1964-04-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00100,TA Development Co. 3,TA Development Co.,3,,013,Contra Costa,Dutch Slough Gas,38.00788,-121.649227,,,gas,plugged,plug,,,1964-06-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00101,TA Development Co. 5,TA Development Co.,5,,013,Contra Costa,Dutch Slough Gas,37.997601,-121.653278,,,gas,plugged,plug,,,1964-11-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00102,TA Development Co. 6,TA Development Co.,6,,013,Contra Costa,Dutch Slough Gas,37.9939,-121.654617,,,gas,plugged,plug,,,1964-12-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00103,Transamerica 28-1,Transamerica,28-1,,013,Contra Costa,Dutch Slough Gas,37.986664,-121.658073,,,other,dry,plug,,,1964-04-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00104,Tract 9 9-1,Tract 9,9-1,,013,Contra Costa,Dutch Slough Gas,37.989101,-121.666313,,,gas,plugged,plug,,,1965-09-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00105,Tract 8 8-1,Tract 8,8-1,,013,Contra Costa,Dutch Slough Gas,37.993874,-121.670197,,,gas,plugged,plug,,,1964-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00106,Tract 8 8-2,Tract 8,8-2,,013,Contra Costa,Dutch Slough Gas,37.987442,-121.67057,,,gas,plugged,plug,,,1964-08-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00107,Tract 10 10-1,Tract 10,10-1,,013,Contra Costa,Dutch Slough Gas,37.983753,-121.666,,,gas,plugged,plug,,,1964-09-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00108,Tract 10 10-3,Tract 10,10-3,,013,Contra Costa,Dutch Slough Gas,37.976383,-121.657684,,,gas,plugged,plug,,,1964-12-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00109,Oakley Unit Four 2,Oakley Unit Four,2,,013,Contra Costa,Dutch Slough Gas,37.976475,-121.663147,,,gas,plugged,plug,,,1964-10-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00110,Tract 8 8-3,Tract 8,8-3,,013,Contra Costa,Dutch Slough Gas,37.994404,-121.675781,,,gas,plugged,plug,,,1964-09-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00111,Tract 4 4-1,Tract 4,4-1,,013,Contra Costa,Dutch Slough Gas,38.003941,-121.670883,,,gas,plugged,plug,,,1964-09-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00112,Tract 4 4-2,Tract 4,4-2,,013,Contra Costa,Dutch Slough Gas,38.009338,-121.674927,,,gas,plugged,plug,,,1964-10-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00113,Tract 4 4-3,Tract 4,4-3,,013,Contra Costa,Dutch Slough Gas,37.99926,-121.671455,,,gas,plugged,plug,,,1965-03-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00114,Tract 5 5-4,Tract 5,5-4,,013,Contra Costa,Dutch Slough Gas,37.997402,-121.666458,,,gas,plugged,plug,,,1964-06-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00115,Tract 5 5-5,Tract 5,5-5,,013,Contra Costa,Dutch Slough Gas,37.992039,-121.666603,,,gas,plugged,plug,,,1964-10-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00116,Tract 6 6-1,Tract 6,6-1,,013,Contra Costa,Dutch Slough Gas,38.00568,-121.66011,,,gas,plugged,plug,,,1966-10-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00117,Tract 3 3-1,Tract 3,3-1,,013,Contra Costa,Dutch Slough Gas,38.010689,-121.665352,,,gas,plugged,plug,,,1963-09-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00118,Tract 3 3-2,Tract 3,3-2,,013,Contra Costa,Dutch Slough Gas,38.006355,-121.664185,,,gas,plugged,plug,,,1963-11-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00119,Tract 3 3-3,Tract 3,3-3,,013,Contra Costa,Dutch Slough Gas,38.00153,-121.66703,,,gas,plugged,plug,,,1964-09-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00120,Tract 3 3-6,Tract 3,3-6,,013,Contra Costa,Dutch Slough Gas,38.010605,-121.663879,,,gas,plugged,plug,,,1966-05-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00121,Tract 1 1-1,Tract 1,1-1,,013,Contra Costa,Dutch Slough Gas,38.017902,-121.661865,,,gas,inactive,well,,,1964-03-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00122,Delta Properties 3,Delta Properties,3,,013,Contra Costa,Dutch Slough Gas,38.020161,-121.659752,,,gas,plugged,plug,,,1964-06-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00123,Tract 1 1-5,Tract 1,1-5,,013,Contra Costa,Dutch Slough Gas,38.015175,-121.657097,,,gas,inactive,well,,,1964-11-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00124,Tract 1 1-2,Tract 1,1-2,,013,Contra Costa,Dutch Slough Gas,38.019859,-121.665787,,,gas,plugged,plug,,,1964-05-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00125,Baldwin-Soite 1,Baldwin-Soite,1,,013,Contra Costa,Los Medanos Gas,38.019951,-121.992645,,,other,dry,plug,,,1951-12-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00126,S.O. Co. - C.W.S. 1,S.O. Co. - C.W.S.,1,,013,Contra Costa,Los Medanos Gas,38.01651,-122.028763,,,gas,plugged,plug,,,1963-01-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00127,McCulloch Soite 1,McCulloch Soite,1,,013,Contra Costa,Los Medanos Gas,38.022041,-121.995056,,,other,dry,plug,,,1961-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00128,McCulloch Soite 2,McCulloch Soite,2,,013,Contra Costa,Los Medanos Gas,38.019699,-121.995613,,,gas,plugged,plug,,,1961-09-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00129,Clyde 2,Clyde,2,,013,Contra Costa,Los Medanos Gas,38.023102,-122.026581,,,other,dry,plug,,,1961-12-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00130,Danno 1,Danno,1,,013,Contra Costa,Los Medanos Gas,38.034512,-122.012131,,,other,dry,plug,,,1958-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00131,Duarte 1-17,Duarte,1-17,,013,Contra Costa,Los Medanos Gas,38.02256,-122.004089,,,storage,plugged,plug,,,1960-12-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00132,Duarte 2-17,Duarte,2-17,,013,Contra Costa,Los Medanos Gas,38.019699,-121.999496,,,storage,plugged,plug,,,1961-08-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00133,Ginochio 1-18,Ginochio,1-18,,013,Contra Costa,Los Medanos Gas,38.025379,-122.00798,,,gas,plugged,plug,,,1958-04-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00134,Ginochio 2-7,Ginochio,2-7,,013,Contra Costa,Los Medanos Gas,38.030022,-122.018623,,,gas,plugged,plug,,,1959-11-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00135,Ginochio 3-7,Ginochio,3-7,,013,Contra Costa,Los Medanos Gas,38.02634,-122.011581,,,test,active,well,,,1961-12-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00136,California Water Service 1,California Water Service,1,,013,Contra Costa,Los Medanos Gas,38.020672,-122.029793,,,other,dry,plug,,,1962-05-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00137,C.C.C.W.D. 1,C.C.C.W.D.,1,,013,Contra Costa,Los Medanos Gas,38.013832,-122.040253,,,gas,plugged,plug,,,1962-03-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00138,Avon Unit 1,Avon Unit,1,,013,Contra Costa,Los Medanos Gas,38.029831,-122.042023,,,gas,plugged,plug,,,1961-10-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00139,Avon 2-1,Avon,2-1,,013,Contra Costa,Los Medanos Gas,38.022511,-122.050545,,,gas,plugged,plug,,,1962-09-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00140,Nevis Unit Perry 1,Nevis Unit Perry,1,,013,Contra Costa,Los Medanos Gas,38.018772,-121.99836,,,gas,plugged,plug,,,1961-07-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00141,Nevis Unit Perry 2,Nevis Unit Perry,2,,013,Contra Costa,Los Medanos Gas,38.01828,-121.997505,,,gas,plugged,plug,,,1961-10-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00142,Nevis Unit Perry 3,Nevis Unit Perry,3,,013,Contra Costa,Los Medanos Gas,38.01614,-121.998512,,,gas,plugged,plug,,,1962-06-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00143,Clyde Co. 1,Clyde Co.,1,,013,Contra Costa,Los Medanos Gas,38.03138,-122.030426,,,other,dry,plug,,,1958-12-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00144,Stoeckle 1,Stoeckle,1,,013,Contra Costa,Los Medanos Gas,38.0382,-122.032272,,,other,dry,plug,,,1958-10-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00145,Keller Estate 1,Keller Estate,1,,013,Contra Costa,Mulligan Hill Gas (ABD),37.986782,-121.950279,,,other,dry,plug,,,1959-12-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00146,Chaves 1,Chaves,1,,013,Contra Costa,Mulligan Hill Gas (ABD),37.974312,-121.937904,,,gas,plugged,plug,,,1962-07-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00147,Keller Estate 1,Keller Estate,1,,013,Contra Costa,Mulligan Hill Gas (ABD),37.978642,-121.933311,,,gas,plugged,plug,,,1961-10-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00148,Keller 1,Keller,1,,013,Contra Costa,Mulligan Hill Gas (ABD),37.983971,-121.93618,,,other,dry,plug,,,1943-06-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00149,Machado 1,Machado,1,,013,Contra Costa,Oakley Gas (ABD),37.984074,-121.683884,,,gas,plugged,plug,,,1962-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00150,Oakley Unit B 1,Oakley Unit B,1,,013,Contra Costa,Oakley Gas (ABD),37.979553,-121.680183,,,gas,plugged,plug,,,1962-09-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00151,Oakley Unit One 2,Oakley Unit One,2,,013,Contra Costa,Oakley Gas (ABD),37.994602,-121.685455,,,other,dry,plug,,,1964-08-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00152,RVGU 35,RVGU,35,,013,Contra Costa,Rio Vista Gas,38.08881,-121.669014,,,gas,plugged,plug,,,1941-08-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00153,RVGU 36,RVGU,36,,013,Contra Costa,Rio Vista Gas,38.092434,-121.662262,,,gas,inactive,well,,,1941-12-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00154,RVGU 123,RVGU,123,,013,Contra Costa,Rio Vista Gas,38.092098,-121.665062,,,gas,inactive,well,,,1945-08-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00155,RVGU 37,RVGU,37,,013,Contra Costa,Rio Vista Gas,38.08807,-121.658066,,,gas,inactive,well,,,1945-10-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00156,RVGU 38,RVGU,38,,013,Contra Costa,Rio Vista Gas,38.090389,-121.668045,,,gas,plugged,plug,,,1947-12-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00157,RVGU 39,RVGU,39,,013,Contra Costa,Rio Vista Gas,38.08646,-121.675697,,,gas,plugged,plug,,,1951-08-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00158,RVGU 59,RVGU,59,,013,Contra Costa,Rio Vista Gas,38.080559,-121.645592,,,gas,plugged,plug,,,1955-04-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00159,RVGU 65,RVGU,65,,013,Contra Costa,Rio Vista Gas,38.077351,-121.659966,,,gas,plugged,plug,,,1945-11-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00160,RVGU 66,RVGU,66,,013,Contra Costa,Rio Vista Gas,38.06855,-121.656548,,,gas,plugged,plug,,,1957-02-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00161,RVGU 67,RVGU,67,,013,Contra Costa,Rio Vista Gas,38.073494,-121.654961,,,gas,inactive,well,,,1962-07-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00162,RVGU 68,RVGU,68,,013,Contra Costa,Rio Vista Gas,38.082581,-121.652977,,,gas,inactive,well,,,1962-07-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00163,KCY-Floto-Mickle 1-25,KCY-Floto-Mickle,1-25,,013,Contra Costa,Rio Vista Gas,38.071739,-121.588051,,,other,dry,plug,,,1959-06-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00164,C.L. Floto 2-A,C.L. Floto,2-A,,013,Contra Costa,Rio Vista Gas,38.074268,-121.645935,,,other,dry,plug,,,1955-04-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00165,C.L. Floto 3,C.L. Floto,3,,013,Contra Costa,Rio Vista Gas,38.079037,-121.624123,,,other,dry,plug,,,1957-10-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00166,Jordan Unit 2,Jordan Unit,2,,013,Contra Costa,Rio Vista Gas,38.078609,-121.662834,,,other,dry,plug,,,1945-11-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00167,Jordan Unit 3,Jordan Unit,3,,013,Contra Costa,Rio Vista Gas,38.079998,-121.660492,,,gas,plugged,plug,,,1957-04-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00168,Productive Properties 1,Productive Properties,1,,013,Contra Costa,Rio Vista Gas,38.096485,-121.621582,,,other,dry,plug,,,1941-08-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00169,Productive Properties 2,Productive Properties,2,,013,Contra Costa,Rio Vista Gas,38.081764,-121.643814,,,other,dry,plug,,,1944-01-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00170,Dal Porto-Shell 1,Dal Porto-Shell,1,,013,Contra Costa,River Break Gas,38.004242,-121.720032,,,other,dry,plug,,,1965-03-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00171,Sesnon-Gulf 1,Sesnon-Gulf,1,,013,Contra Costa,River Break Gas,38.004803,-121.709076,,,gas,plugged,plug,,,1964-12-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00172,Sesnon-Gulf 3,Sesnon-Gulf,3,,013,Contra Costa,River Break Gas,37.999313,-121.705757,,,other,dry,plug,,,1966-06-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00173,Sesnon 1,Sesnon,1,,013,Contra Costa,River Break Gas,38.001221,-121.700706,,,other,dry,plug,,,1949-12-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00174,Union-T.A.D. 1,Union-T.A.D.,1,,013,Contra Costa,River Break Gas,38.002613,-121.711128,,,gas,plugged,plug,,,1965-11-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00175,Dal Porto-Shell 2,Dal Porto-Shell,2,,013,Contra Costa,River Break Gas,37.998524,-121.711403,,,other,dry,plug,,,1965-10-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00176,Faria 1,Faria,1,,013,Contra Costa,Willow Pass Gas (ABD),38.006062,-121.983582,,,other,dry,plug,,,1943-07-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00177,Cal-Bay 2,Cal-Bay,2,,013,Contra Costa,Willow Pass Gas (ABD),38.00893,-121.979851,,,gas,plugged,plug,,,1965-06-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00178,Faria Unit 1,Faria Unit,1,,013,Contra Costa,Willow Pass Gas (ABD),38.009781,-121.980263,,,gas,plugged,plug,,,1959-05-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00179,Faria Unit 2,Faria Unit,2,,013,Contra Costa,Willow Pass Gas (ABD),38.007603,-121.9776,,,gas,plugged,plug,,,1959-07-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00180,Faria Unit 3,Faria Unit,3,,013,Contra Costa,Willow Pass Gas (ABD),38.00938,-121.979904,,,gas,plugged,plug,,,1959-07-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00181,Faria Unit-Alvernaz 1,Faria Unit-Alvernaz,1,,013,Contra Costa,Willow Pass Gas (ABD),38.00877,-121.975151,,,other,dry,plug,,,1959-09-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00182,Neustaedter 1,Neustaedter,1,,013,Contra Costa,Willow Pass Gas (ABD),38.021172,-121.986313,,,gas,plugged,plug,,,1959-08-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00183,Neustaedter 2,Neustaedter,2,,013,Contra Costa,Willow Pass Gas (ABD),38.020641,-121.98616,,,gas,plugged,plug,,,1962-06-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00184,Nevis Unit 1,Nevis Unit,1,,013,Contra Costa,Willow Pass Gas (ABD),38.01236,-121.982819,,,other,dry,plug,,,1959-07-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00185,Nevis Unit 2,Nevis Unit,2,,013,Contra Costa,Willow Pass Gas (ABD),38.016441,-121.987022,,,other,dry,plug,,,1960-06-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00186,Nevis Unit 3,Nevis Unit,3,,013,Contra Costa,Willow Pass Gas (ABD),38.018063,-121.984825,,,other,dry,plug,,,1960-07-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00187,Buttes-Costa 1,Buttes-Costa,1,,013,Contra Costa,Any Field,37.798386,-122.008385,,,other,dry,plug,,,1956-09-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00188,Buttes-Otto 1,Buttes-Otto,1,,013,Contra Costa,Any Field,37.801678,-122.010941,,,other,dry,plug,,,1956-06-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00189,Las Trampas Unit A 2,Las Trampas Unit A,2,,013,Contra Costa,Any Field,37.834236,-122.042343,,,other,dry,plug,,,1964-06-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00190,Las Trampas Unit A 1,Las Trampas Unit A,1,,013,Contra Costa,Any Field,37.829105,-122.041122,,,other,dry,plug,,,1963-06-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00191,Buttes-Wiedemann 1,Buttes-Wiedemann,1,,013,Contra Costa,Any Field,37.766918,-121.957939,,,other,dry,plug,,,1955-09-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00193,Sattler 1,Sattler,1,,013,Contra Costa,Any Field,37.967861,-121.975899,,,other,dry,plug,,,1963-02-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00194,Morris 1,Morris,1,,013,Contra Costa,Any Field,37.900326,-122.086037,,,other,dry,plug,,,1941-04-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00195,Old Flood 1,Old Flood,1,,013,Contra Costa,Any Field,37.893215,-122.149986,,,other,dry,plug,,,1901-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00196,Oursan Community 1,Oursan Community,1,,013,Contra Costa,Any Field,37.959774,-122.23642,,,other,dry,plug,,,1943-10-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00197,East Bay 1,East Bay,1,,013,Contra Costa,Any Field,37.927845,-122.141228,,,other,dry,plug,,,1944-11-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00198,Lease by Juliette S. Harding Oil Co. 1,Lease by Juliette S. Harding Oil Co.,1,,013,Contra Costa,Any Field,37.931892,-121.846657,,,other,dry,plug,,,1916-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00199,Vlach Unit 1,Vlach Unit,1,,013,Contra Costa,Los Medanos Gas,38.026772,-121.995979,,,other,dry,plug,,,1961-04-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00200,Alves 1,Alves,1,,013,Contra Costa,Any Field,38.018459,-121.953499,,,other,dry,plug,,,1964-09-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00201,Collier 1,Collier,1,,013,Contra Costa,Any Field,38.011574,-122.228516,,,other,dry,plug,,,1965-06-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00202,Naval Weapon Station 2,Naval Weapon Station,2,,013,Contra Costa,Any Field,37.998482,-122.002625,,,other,dry,plug,,,1965-04-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00204,Keller 1,Keller,1,,013,Contra Costa,Any Field,37.998051,-121.957054,,,other,dry,plug,,,1960-06-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00205,Contra Costa County 1,Contra Costa County,1,,013,Contra Costa,Any Field,37.999603,-122.053566,,,other,dry,plug,,,1963-09-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00206,Wand 1,Wand,1,,013,Contra Costa,Any Field,38.001141,-121.934731,,,other,dry,plug,,,1963-10-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00207,Keller 2,Keller,2,,013,Contra Costa,Any Field,37.993042,-121.958519,,,other,dry,plug,,,1961-05-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00208,Keller 3,Keller,3,,013,Contra Costa,Any Field,37.99728,-121.958374,,,other,dry,plug,,,1962-05-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00209,Concord Owners 1,Concord Owners,1,,013,Contra Costa,Any Field,37.991814,-122.004089,,,other,dry,plug,,,1962-05-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00210,Naval Weapon Station 3,Naval Weapon Station,3,,013,Contra Costa,Any Field,37.994602,-122.003792,,,other,dry,plug,,,1965-07-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00211,Baptist Church 1,Baptist Church,1,,013,Contra Costa,Any Field,37.985931,-122.025597,,,other,dry,plug,,,1965-11-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00212,Baker et al 2,Baker et al,2,,013,Contra Costa,Any Field,38.037922,-122.066048,,,other,dry,plug,,,1962-06-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00213,Baker et al 1,Baker et al,1,,013,Contra Costa,Any Field,38.040722,-122.056442,,,other,dry,plug,,,1962-03-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00214,Almond 2,Almond,2,,013,Contra Costa,Any Field,37.980061,-122.129158,,,other,dry,plug,,,1950-03-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00215,Almond 1,Almond,1,,013,Contra Costa,Any Field,37.978012,-122.131042,,,other,dry,plug,,,1945-03-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00217,Almond 6,Almond,6,,013,Contra Costa,Any Field,37.979961,-122.125069,,,other,dry,plug,,,1954-09-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00218,Almond 5,Almond,5,,013,Contra Costa,Any Field,37.979313,-122.125168,,,other,dry,plug,,,1954-06-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00219,Almond 3,Almond,3,,013,Contra Costa,Any Field,37.976963,-122.132988,,,other,dry,plug,,,1950-06-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00220,Almond 4,Almond,4,,013,Contra Costa,Any Field,37.977531,-122.127663,,,other,dry,plug,,,1951-09-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00221,Fernandez Community 1,Fernandez Community,1,,013,Contra Costa,Any Field,38.005932,-122.20005,,,other,dry,plug,,,1948-09-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00224,Bethel Island Community 1,Bethel Island Community,1,,013,Contra Costa,Dutch Slough Gas,38.037109,-121.650726,,,other,dry,plug,,,1942-04-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00225,Don 1,Don,1,,013,Contra Costa,Any Field,37.946415,-122.30265,,,other,dry,plug,,,1965-11-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00226,Sproule 1-2,Sproule,1-2,,013,Contra Costa,Any Field,37.871075,-121.608925,,,other,dry,plug,,,1965-03-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00227,Pagano 2-4,Pagano,2-4,,013,Contra Costa,Any Field,37.877834,-121.642853,,,other,dry,plug,,,1964-04-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00228,Core Hole 1,Core Hole,1,,013,Contra Costa,Any Field,37.859116,-121.647041,,,test,plugged,plug,,,1947-07-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00229,Core Hole 2,Core Hole,2,,013,Contra Costa,Any Field,37.861378,-121.64386,,,test,plugged,plug,,,1947-08-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00230,Core Hole 3,Core Hole,3,,013,Contra Costa,Any Field,37.865467,-121.644836,,,test,plugged,plug,,,1947-08-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00231,Sproule 1,Sproule,1,,013,Contra Costa,Any Field,37.854565,-121.611313,,,other,dry,plug,,,1964-09-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00232,Sproule 1,Sproule,1,,013,Contra Costa,Any Field,37.845486,-121.612343,,,other,dry,plug,,,1949-12-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00233,Richfield-Locke 1,Richfield-Locke,1,,013,Contra Costa,Any Field,37.838997,-121.611771,,,other,dry,plug,,,1963-02-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00234,Louis Souza 1,Louis Souza,1,,013,Contra Costa,Any Field,37.827145,-121.68174,,,other,dry,plug,,,1957-11-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00235,Sacco-N.E.C.K. Souza 1,Sacco-N.E.C.K. Souza,1,,013,Contra Costa,Any Field,37.850895,-121.668823,,,other,dry,plug,,,1963-05-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00236,ROCO-Hannum Trust 1,ROCO-Hannum Trust,1,,013,Contra Costa,Any Field,37.826527,-121.610374,,,other,dry,plug,,,1963-01-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00237,Hannum Trust 1,Hannum Trust,1,,013,Contra Costa,Any Field,37.821316,-121.620094,,,other,dry,plug,,,1964-01-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00238,Hannum Trust 2,Hannum Trust,2,,013,Contra Costa,Any Field,37.818756,-121.620338,,,other,dry,plug,,,1964-02-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00239,ROCO-Hannum Trust 2,ROCO-Hannum Trust,2,,013,Contra Costa,Any Field,37.820408,-121.617111,,,other,dry,plug,,,1963-05-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00240,E.C. Rasmussen 1,E.C. Rasmussen,1,,013,Contra Costa,Any Field,37.774475,-121.863174,,,other,dry,plug,,,1939-11-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00241,Nissen 1,Nissen,1,,013,Contra Costa,Any Field,37.789627,-121.705894,,,other,dry,plug,,,1963-08-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00242,Gumpert 1,Gumpert,1,,013,Contra Costa,Any Field,37.761356,-121.894821,,,other,dry,plug,,,1964-10-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00243,Ginochio 1-3,Ginochio,1-3,,013,Contra Costa,Any Field,37.965492,-121.856636,,,other,dry,plug,,,1963-08-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00244,Ginochio 2-2,Ginochio,2-2,,013,Contra Costa,Any Field,37.965794,-121.827408,,,other,dry,plug,,,1963-04-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00245,Ginochio 4-4,Ginochio,4-4,,013,Contra Costa,Any Field,37.959751,-121.862541,,,other,dry,plug,,,1964-01-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00246,Cabeen-Southport 1,Cabeen-Southport,1,,013,Contra Costa,Any Field,37.957504,-121.880249,,,other,dry,plug,,,1966-02-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00247,Elworthy 1,Elworthy,1,,013,Contra Costa,Any Field,37.967121,-121.908821,,,other,dry,plug,,,1962-10-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00248,Ginochio 4-11,Ginochio,4-11,,013,Contra Costa,Any Field,37.941929,-121.826263,,,other,dry,plug,,,1964-06-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00249,Higgins 1-12,Higgins,1-12,,013,Contra Costa,Any Field,37.950294,-121.819595,,,other,dry,plug,,,1964-04-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00250,Cunha 1-1,Cunha,1-1,,013,Contra Costa,Any Field,37.966621,-121.706314,,,other,dry,plug,,,1963-09-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00251,Prewett 3-1,Prewett,3-1,,013,Contra Costa,Any Field,37.955574,-121.707352,,,other,dry,plug,,,1963-03-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00252,Carpenter 1,Carpenter,1,,013,Contra Costa,River Break Gas,37.967861,-121.726852,,,other,dry,plug,,,1963-12-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00253,Prewett Gas Unit 1,Prewett Gas Unit,1,,013,Contra Costa,Any Field,37.962765,-121.802254,,,other,dry,plug,,,1963-10-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00254,Myrvin C. Carey 1,Myrvin C. Carey,1,,013,Contra Costa,Any Field,37.950443,-121.792107,,,other,dry,plug,,,1962-11-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00255,Maggiore 1-11,Maggiore,1-11,,013,Contra Costa,River Break Gas,37.952744,-121.725685,,,other,dry,plug,,,1963-07-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00256,Ridell 3-11,Ridell,3-11,,013,Contra Costa,River Break Gas,37.941372,-121.725021,,,other,dry,plug,,,1963-09-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00257,L & W 2-14,L & W,2-14,,013,Contra Costa,Any Field,37.936752,-121.718567,,,other,dry,plug,,,1962-11-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00258,Gursky 2-18,Gursky,2-18,,013,Contra Costa,Any Field,37.934254,-121.794334,,,other,dry,plug,,,1964-05-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00259,Lease by Atlas Dev. Co. 1,Lease by Atlas Dev. Co.,1,,013,Contra Costa,Any Field,37.914795,-121.826981,,,other,dry,plug,,,1918-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00260,Tom Davis et al 1,Tom Davis et al,1,,013,Contra Costa,Any Field,37.934704,-121.729233,,,other,dry,plug,,,1962-09-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00261,Castello 2-23,Castello,2-23,,013,Contra Costa,Any Field,37.923985,-121.715813,,,other,dry,plug,,,1963-01-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00262,Ackerman 28-2,Ackerman,28-2,,013,Contra Costa,Any Field,37.898895,-121.765305,,,other,dry,plug,,,1964-04-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00263,Ackerman 28-1,Ackerman,28-1,,013,Contra Costa,Any Field,37.910126,-121.751762,,,other,dry,plug,,,1963-12-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00264,Bartells 1,Bartells,1,,013,Contra Costa,Any Field,37.965961,-121.656296,,,other,dry,plug,,,1963-10-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00265,Oakley Unit Five 1,Oakley Unit Five,1,,013,Contra Costa,Knightsen Gas (ABD),37.968403,-121.664291,,,other,dry,plug,,,1965-09-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00266,Murphy 1,Murphy,1,,013,Contra Costa,Knightsen Gas (ABD),37.965485,-121.667381,,,other,dry,plug,,,1963-03-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00267,Shell-Enos 1,Shell-Enos,1,,013,Contra Costa,"Brentwood, East, Gas",37.941963,-121.662376,,,other,dry,plug,,,1966-05-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00268,Hellman 4-18,Hellman,4-18,,013,Contra Costa,Any Field,37.928833,-121.681274,,,other,dry,plug,,,1963-04-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00269,Wallace 1,Wallace,1,,013,Contra Costa,Any Field,37.905365,-121.659874,,,other,dry,plug,,,1950-03-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00270,Bloomfield et al 1,Bloomfield et al,1,,013,Contra Costa,Any Field,37.910713,-121.65992,,,other,dry,plug,,,1966-08-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00271,Brentwood Farms 1,Brentwood Farms,1,,013,Contra Costa,Any Field,37.899265,-121.686142,,,other,dry,plug,,,1948-06-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00272,"Edna H. Thomas, et al 1","Edna H. Thomas, et al",1,,013,Contra Costa,Any Field,37.973892,-121.881638,,,other,dry,plug,,,1966-01-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00273,Dalton Farms 1,Dalton Farms,1,,013,Contra Costa,Any Field,37.922703,-121.582092,,,other,dry,plug,,,1963-06-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00274,Woodward Island Unit 20-1,Woodward Island Unit,20-1,,013,Contra Costa,Any Field,37.922985,-121.560982,,,other,dry,plug,,,1966-09-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00275,Brown's Island Unit 1,Brown's Island Unit,1,,013,Contra Costa,Any Field,38.035671,-121.881287,,,other,dry,plug,,,1963-12-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00276,Shell-Winger 1-26,Shell-Winger,1-26,,013,Contra Costa,River Break Gas,37.984772,-121.729942,,,other,dry,plug,,,1966-04-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00277,Shell-Continente 1-27,Shell-Continente,1-27,,013,Contra Costa,Any Field,37.995811,-121.746597,,,other,dry,plug,,,1966-08-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00278,Antioch Unit A 1,Antioch Unit A,1,,013,Contra Costa,Any Field,37.988804,-121.757904,,,other,dry,plug,,,1962-12-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00279,Brazos-Canada 1,Brazos-Canada,1,,013,Contra Costa,Any Field,37.969704,-121.754044,,,other,dry,plug,,,1966-06-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00280,Canada 4-33,Canada,4-33,,013,Contra Costa,Any Field,37.973213,-121.758682,,,other,dry,plug,,,1963-01-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00281,Canada Community 1,Canada Community,1,,013,Contra Costa,Any Field,37.970123,-121.750397,,,other,dry,plug,,,1950-11-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00282,Neaves Mateas 1,Neaves Mateas,1,,013,Contra Costa,Any Field,37.977501,-121.749596,,,other,dry,plug,,,1964-08-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00283,Trico-Signal 1,Trico-Signal,1,,013,Contra Costa,Dutch Slough Gas,38.044411,-121.646523,,,other,dry,plug,,,1943-06-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00284,Union-Signal Bethel Unit 3 1,Union-Signal Bethel Unit 3,1,,013,Contra Costa,Dutch Slough Gas,38.03083,-121.667732,,,other,dry,plug,,,1964-10-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00285,Delta Properties 6,Delta Properties,6,,013,Contra Costa,Any Field,38.053787,-121.679253,,,other,dry,plug,,,1966-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00286,Diamond Properties 1,Diamond Properties,1,,013,Contra Costa,Dutch Slough Gas,38.028973,-121.650307,,,other,dry,plug,,,1966-06-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00287,Core Hole 1,Core Hole,1,,013,Contra Costa,Any Field,38.037109,-121.626991,,,test,plugged,plug,,,1951-05-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00288,Rawlings Unit 1,Rawlings Unit,1,,013,Contra Costa,Any Field,38.041451,-121.632896,,,other,dry,plug,,,1966-04-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00289,KCY-McCulloch Delta Unit 2,KCY-McCulloch Delta Unit,2,,013,Contra Costa,Any Field,38.023941,-121.596611,,,other,dry,plug,,,1960-10-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00290,Intex-South Penn Delta Propert 1,Intex-South Penn Delta Propert,1,,013,Contra Costa,Any Field,38.035362,-121.690285,,,other,dry,plug,,,1959-05-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00291,Amerada-Signal Delta Unit 3 1,Amerada-Signal Delta Unit 3,1,,013,Contra Costa,Any Field,38.025501,-121.594315,,,other,dry,plug,,,1964-11-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00292,Porter Sesnon 2,Porter Sesnon,2,,013,Contra Costa,Any Field,38.007004,-121.694054,,,other,dry,plug,,,1964-07-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00293,Emerson 1,Emerson,1,,013,Contra Costa,Any Field,38.007343,-121.683655,,,other,dry,plug,,,1964-11-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00294,Amerada T. A. Dev. Co. 33-1X,Amerada T. A. Dev. Co.,33-1X,,013,Contra Costa,Any Field,38.007233,-121.636375,,,other,dry,plug,,,1965-08-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00295,Del Barba 1-36,Del Barba,1-36,,013,Contra Costa,Any Field,37.981861,-121.712097,,,other,dry,plug,,,1964-07-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00296,McCulloch-KCL Franks Tract 1,McCulloch-KCL Franks Tract,1,,013,Contra Costa,Any Field,38.026951,-121.592705,,,other,dry,plug,,,1960-08-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00297,Dutra 1,Dutra,1,,013,Contra Costa,Any Field,37.998592,-121.618774,,,other,dry,plug,,,1962-05-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00298,Amerada-Baldocchi et al 1,Amerada-Baldocchi et al,1,,013,Contra Costa,Any Field,37.979603,-121.598221,,,other,dry,plug,,,1965-03-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00299,Galli et al 1,Galli et al,1,,013,Contra Costa,Any Field,37.99147,-121.587334,,,other,dry,plug,,,1966-08-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00300,Delta Unit 3 2,Delta Unit 3,2,,013,Contra Costa,Any Field,38.01844,-121.589424,,,other,dry,plug,,,1965-11-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00301,Delta Unit 1 1,Delta Unit 1,1,,013,Contra Costa,Any Field,38.029407,-121.584442,,,other,dry,plug,,,1958-05-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00302,Sesnon-Gulf 2,Sesnon-Gulf,2,,013,Contra Costa,River Break Gas,38.004791,-121.708527,,,swd,plugged,plug,,,1965-04-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00303,Porter Sesnon 1,Porter Sesnon,1,,013,Contra Costa,River Break Gas,37.996712,-121.701279,,,other,dry,plug,,,1963-07-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00304,Lease by Orinda Petro. Co. 1,Lease by Orinda Petro. Co.,1,,013,Contra Costa,Any Field,37.883186,-122.212547,,,other,dry,plug,,,1930-01-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00305,Webb Tract 2,Webb Tract,2,,013,Contra Costa,Any Field,38.060661,-121.624344,,,other,dry,plug,,,1952-06-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00306,Webb Tract 1,Webb Tract,1,,013,Contra Costa,Any Field,38.063278,-121.612526,,,other,dry,plug,,,1960-11-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00307,Webb Tract 1,Webb Tract,1,,013,Contra Costa,Any Field,38.064861,-121.596977,,,other,dry,plug,,,1961-04-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00309,Trollman 1,Trollman,1,,013,Contra Costa,Any Field,37.959072,-122.294083,,,other,dry,plug,,,1966-11-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00310,Lease by William Edwards 1,Lease by William Edwards,1,,013,Contra Costa,Any Field,37.977413,-122.12886,,,gas,inactive,well,,,1924-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00601,Unknown Conductor 2007-1,Unknown Conductor,2007-1,,013,Contra Costa,Brentwood,37.946655,-121.738052,,,oil_gas,plugged,plug,,,2007-05-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-00608,WWD 1,WWD,1,,013,Contra Costa,Any Field,38.013062,-121.743813,,,other,dry,plug,,,1955-08-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20001,Dutra-Newbury Unit 1,Dutra-Newbury Unit,1,,013,Contra Costa,Any Field,38.010281,-121.615097,,,other,dry,plug,,,1967-01-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20002,N.L. & F. 1,N.L. & F.,1,,013,Contra Costa,Any Field,37.937664,-121.801178,,,other,dry,plug,,,1967-03-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20003,Winger 1,Winger,1,,013,Contra Costa,River Break Gas,37.985931,-121.732048,,,gas,plugged,plug,,,1967-05-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20004,Williamson 3-4,Williamson,3-4,,013,Contra Costa,Brentwood,37.957165,-121.764542,,,other,dry,plug,,,1967-06-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20005,Ginochio 22-9,Ginochio,22-9,,013,Contra Costa,Brentwood,37.949265,-121.757874,,,gas,plugged,plug,,,1967-07-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20006,N.L. & F. 2,N.L. & F.,2,,013,Contra Costa,Any Field,37.934132,-121.808044,,,other,dry,plug,,,1967-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20007,Cloverleaf Farms 1,Cloverleaf Farms,1,,013,Contra Costa,Any Field,38.029812,-121.677895,,,other,dry,plug,,,1967-08-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20008,Transamerica-Maggiora 1,Transamerica-Maggiora,1,,013,Contra Costa,Brentwood,37.947456,-121.739662,,,oil_gas,plugged,plug,,,1967-07-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20009,Buttes-Baldocchi 1,Buttes-Baldocchi,1,,013,Contra Costa,Any Field,37.973232,-121.617393,,,other,dry,plug,,,1967-07-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20010,Dal Porto 1,Dal Porto,1,,013,Contra Costa,River Break Gas,38.002251,-121.717484,,,gas,plugged,plug,,,1967-08-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20011,Duarte 1,Duarte,1,,013,Contra Costa,River Break Gas,37.995682,-121.724045,,,gas,plugged,plug,,,1967-09-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20012,Andrade 1,Andrade,1,,013,Contra Costa,Brentwood,37.946632,-121.737968,,,oil_gas,plugged,plug,,,1967-12-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20013,Andrade 2,Andrade,2,,013,Contra Costa,Brentwood,37.944256,-121.740082,,,oil_gas,plugged,plug,,,1967-10-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20014,Amerada-Honegger 1,Amerada-Honegger,1,,013,Contra Costa,Any Field,37.981972,-121.647362,,,other,dry,plug,,,1967-10-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20015,Heaney 1,Heaney,1,,013,Contra Costa,River Break Gas,37.985043,-121.734482,,,other,dry,plug,,,1967-11-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20016,Turner 1,Turner,1,,013,Contra Costa,River Break Gas,37.996853,-121.718262,,,gas,plugged,plug,,,1967-12-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20017,Sumpf-Standard-Armstrong 1,Sumpf-Standard-Armstrong,1,,013,Contra Costa,Any Field,37.750099,-121.836494,,,other,dry,plug,,,1967-12-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20018,Cardoza 1,Cardoza,1,,013,Contra Costa,Any Field,37.783398,-121.776878,,,other,dry,plug,,,1967-12-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20019,Ginochio 13,Ginochio,13,,013,Contra Costa,Brentwood,37.936783,-121.74276,,,oil_gas,plugged,plug,,,1968-03-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20020,Transamerica-Maggiora 2,Transamerica-Maggiora,2,,013,Contra Costa,Brentwood,37.947472,-121.739418,,,oil_gas,plugged,plug,,,1968-03-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20021,Ginochio 14,Ginochio,14,,013,Contra Costa,Brentwood,37.939449,-121.748054,,,oil_gas,plugged,plug,,,1968-04-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20022,Romiti 1,Romiti,1,,013,Contra Costa,River Break Gas,37.992821,-121.715813,,,gas,plugged,plug,,,1968-04-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20023,Sakata 1,Sakata,1,,013,Contra Costa,Any Field,37.890034,-121.637962,,,other,dry,plug,,,1968-05-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20024,Wiedemann and Kaplan 2,Wiedemann and Kaplan,2,,013,Contra Costa,Any Field,37.733688,-121.978592,,,other,dry,plug,,,1968-06-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20025,Perry 1,Perry,1,,013,Contra Costa,Any Field,37.858166,-121.624733,,,other,dry,plug,,,1968-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20026,Transamerica 1,Transamerica,1,,013,Contra Costa,Brentwood,37.963013,-121.742508,,,gas,plugged,plug,,,1968-02-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20027,Massoni-Demartini 1,Massoni-Demartini,1,,013,Contra Costa,River Break Gas,37.987572,-121.721405,,,gas,plugged,plug,,,1968-05-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20028,Ridell Unit 1,Ridell Unit,1,,013,Contra Costa,Brentwood,37.940231,-121.736038,,,other,dry,plug,,,1968-06-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20029,Williamson 31-4,Williamson,31-4,,013,Contra Costa,Brentwood,37.960274,-121.764626,,,oil_gas,plugged,plug,,,1968-06-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20030,Del Barba 1,Del Barba,1,,013,Contra Costa,River Break Gas,37.984341,-121.720215,,,gas,plugged,plug,,,1968-06-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20031,Buttes-Transamerica 1,Buttes-Transamerica,1,,013,Contra Costa,Sand Mound Slough Gas (ABD),37.990791,-121.635941,,,other,dry,plug,,,1968-07-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20032,Andrade 3,Andrade,3,,013,Contra Costa,Brentwood,37.946629,-121.737778,,,oil_gas,plugged,plug,,,1968-07-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20033,Union-Transamerica 1,Union-Transamerica,1,,013,Contra Costa,River Break Gas,38.005901,-121.717407,,,gas,plugged,plug,,,1968-08-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20034,Marshall 1,Marshall,1,,013,Contra Costa,Mulligan Hill Gas (ABD),37.971901,-121.928551,,,gas,plugged,plug,,,1968-08-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20035,U-O Prewett 1,U-O Prewett,1,,013,Contra Costa,Brentwood,37.964283,-121.776093,,,other,dry,plug,,,1968-08-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20036,Duarte 2-35,Duarte,2-35,,013,Contra Costa,Any Field,37.978142,-121.721085,,,other,dry,plug,,,1968-08-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20037,U.S.G. Honegger Unit 1,U.S.G. Honegger Unit,1,,013,Contra Costa,Any Field,38.030872,-121.638931,,,other,dry,plug,,,1968-09-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20038,R. Carlisle 1,R. Carlisle,1,,013,Contra Costa,Brentwood,37.947643,-121.736748,,,other,dry,plug,,,1968-10-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20039,Cooper 1,Cooper,1,,013,Contra Costa,Any Field,37.969532,-121.912086,,,other,dry,plug,,,1968-09-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20040,Higgins 1,Higgins,1,,013,Contra Costa,Any Field,37.953224,-121.80822,,,other,dry,plug,,,1968-09-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20041,Capital Co. A 1,Capital Co. A,1,,013,Contra Costa,Any Field,38.040321,-121.637985,,,other,dry,plug,,,1968-12-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20042,Williamson 32-4,Williamson,32-4,,013,Contra Costa,Brentwood,37.959034,-121.766624,,,oil_gas,plugged,plug,,,1977-09-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20043,Bethlehem 1,Bethlehem,1,,013,Contra Costa,Pinole Point (ABD),37.999293,-122.340232,,,gas,plugged,plug,,,1969-01-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20044,"Marsten, et al 1","Marsten, et al",1,,013,Contra Costa,Any Field,37.985394,-122.260689,,,other,dry,plug,,,1969-04-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20045,Andrade 4,Andrade,4,,013,Contra Costa,Brentwood,37.945656,-121.737785,,,oil_gas,plugged,plug,,,1969-03-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20046,Central Valley Farms 1,Central Valley Farms,1,,013,Contra Costa,Rio Vista Gas,38.087948,-121.598625,,,other,dry,plug,,,1969-04-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20047,Buttes-Transamerica 2,Buttes-Transamerica,2,,013,Contra Costa,Sand Mound Slough Gas (ABD),37.999832,-121.634026,,,other,dry,plug,,,1969-04-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20048,Du Pont 1,Du Pont,1,,013,Contra Costa,Any Field,38.006592,-121.734016,,,other,dry,plug,,,1969-04-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20049,Ackerman 1,Ackerman,1,,013,Contra Costa,Any Field,37.899162,-121.755775,,,other,dry,plug,,,1969-07-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20050,Bethlehem 2-R,Bethlehem,2-R,,013,Contra Costa,Pinole Point (ABD),37.99904,-122.340087,,,oil_gas,plugged,plug,,,1969-06-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20051,Sullenger 1,Sullenger,1,,013,Contra Costa,Brentwood,37.945885,-121.770683,,,oil_gas,plugged,plug,,,1969-06-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20052,Caldeira 1,Caldeira,1,,013,Contra Costa,Los Medanos Gas,38.03949,-122.001823,,,other,dry,plug,,,1969-08-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20053,Williamson 1,Williamson,1,,013,Contra Costa,Brentwood,37.945873,-121.760689,,,other,dry,plug,,,1969-07-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20054,Nelson 1,Nelson,1,,013,Contra Costa,Any Field,37.865734,-121.674332,,,other,dry,plug,,,1969-08-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20055,Harrington 1,Harrington,1,,013,Contra Costa,Any Field,38.013882,-121.623756,,,other,dry,plug,,,1969-08-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20056,Ridell 1,Ridell,1,,013,Contra Costa,Brentwood,37.943043,-121.735947,,,oil_gas,plugged,plug,,,1969-10-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20057,Du Pont 2,Du Pont,2,,013,Contra Costa,Any Field,38.012611,-121.741562,,,other,dry,plug,,,1969-10-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20058,Sesnon 1,Sesnon,1,,013,Contra Costa,River Break Gas,38.005253,-121.697014,,,other,dry,plug,,,1969-11-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20059,Machado 1,Machado,1,,013,Contra Costa,Oakley Gas (ABD),37.984531,-121.682602,,,other,dry,plug,,,1969-12-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20060,Knightsen 1,Knightsen,1,,013,Contra Costa,Knightsen Gas (ABD),37.955772,-121.665771,,,other,dry,plug,,,1970-04-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20061,G.Y. Frederick 1,G.Y. Frederick,1,,013,Contra Costa,Any Field,37.907352,-121.673187,,,other,dry,plug,,,1970-07-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20062,Avon A 1,Avon A,1,,013,Contra Costa,Any Field,38.028313,-122.062965,,,other,dry,plug,,,1971-05-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20063,Chase-Edgington 1,Chase-Edgington,1,,013,Contra Costa,"Brentwood, East, Gas",37.945503,-121.677132,,,other,dry,plug,,,1970-11-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20064,Thomas 1,Thomas,1,,013,Contra Costa,Any Field,37.980221,-121.898979,,,other,dry,plug,,,1970-12-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20065,Williamson 2,Williamson,2,,013,Contra Costa,Brentwood,37.963531,-121.761131,,,other,dry,plug,,,1971-01-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20066,Ennis 1,Ennis,1,,013,Contra Costa,Any Field,37.928593,-121.809944,,,other,dry,plug,,,1971-02-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20067,La Sell 1,La Sell,1,,013,Contra Costa,Any Field,37.964401,-122.157448,,,other,dry,plug,,,1971-02-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20068,Williamson 33-4,Williamson,33-4,,013,Contra Costa,Brentwood,37.959263,-121.765518,,,oil_gas,plugged,plug,,,1971-03-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20069,La Sell 2,La Sell,2,,013,Contra Costa,Any Field,37.958012,-122.158669,,,other,dry,plug,,,1971-04-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20070,Santucci et al 1,Santucci et al,1,,013,Contra Costa,Any Field,37.986454,-121.598755,,,other,dry,plug,,,1971-06-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20071,Union-Steffensen 1,Union-Steffensen,1,,013,Contra Costa,Dutch Slough Gas,38.032356,-121.660919,,,gas,plugged,plug,,,1971-08-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20072,Withers 1,Withers,1,,013,Contra Costa,Any Field,37.968922,-122.158836,,,other,dry,plug,,,1971-08-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20073,Honegger 1,Honegger,1,,013,Contra Costa,Any Field,38.030663,-121.641197,,,other,dry,plug,,,1971-09-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20074,Halbouty-Reserve Webb Tract Un 1,Halbouty-Reserve Webb Tract Un,1,,013,Contra Costa,Rio Vista Gas,38.085171,-121.610725,,,other,dry,plug,,,1971-10-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20075,Palm Tract 1,Palm Tract,1,,013,Contra Costa,Any Field,37.959435,-121.586411,,,other,dry,plug,,,1971-11-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20077,J.P. Mori 1,J.P. Mori,1,,013,Contra Costa,Any Field,37.987881,-121.702156,,,other,dry,plug,,,1972-10-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20078,Port Chicago 1,Port Chicago,1,,013,Contra Costa,Los Medanos Gas,38.035011,-122.034676,,,other,dry,plug,,,1971-12-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20079,Sullenger 2,Sullenger,2,,013,Contra Costa,Brentwood,37.945522,-121.773239,,,oil_gas,plugged,plug,,,1971-12-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20080,Scopesi 1-8,Scopesi,1-8,,013,Contra Costa,Dutch Slough Gas,38.036163,-121.662628,,,gas,plugged,plug,,,1971-12-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20081,Souza 1,Souza,1,,013,Contra Costa,Any Field,37.903275,-121.640373,,,other,dry,plug,,,1971-12-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20082,Tract 1 1-7,Tract 1,1-7,,013,Contra Costa,Dutch Slough Gas,38.016983,-121.661087,,,gas,inactive,well,,,1972-01-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20083,Qvale 1,Qvale,1,,013,Contra Costa,Brentwood,37.940643,-121.784767,,,gas,plugged,plug,,,1972-01-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20084,Felmont Oil Corp. 1,Felmont Oil Corp.,1,,013,Contra Costa,Knightsen Gas (ABD),37.962353,-121.674797,,,gas,plugged,plug,,,1972-04-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20085,Ginochio 15,Ginochio,15,,013,Contra Costa,Brentwood,37.937031,-121.745003,,,oil_gas,plugged,plug,,,1972-06-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20086,Coakley 1,Coakley,1,,013,Contra Costa,Any Field,37.969223,-122.147659,,,other,dry,plug,,,1973-07-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20087,Marsh Creek Unit 1,Marsh Creek Unit,1,,013,Contra Costa,"Oakley, South, Gas",37.951794,-121.698982,,,gas,plugged,plug,,,1972-10-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20088,Montara-Avon B 1,Montara-Avon B,1,,013,Contra Costa,Any Field,38.032242,-122.054749,,,other,dry,plug,,,1972-11-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20089,Gumpert A 1,Gumpert A,1,,013,Contra Costa,Any Field,37.775738,-121.897652,,,other,dry,plug,,,1972-12-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20090,Severin A 1,Severin A,1,,013,Contra Costa,Dutch Slough Gas,38.033508,-121.643089,,,gas,plugged,plug,,,1972-11-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20091,Bourroughs-Cloverleaf 1,Bourroughs-Cloverleaf,1,,013,Contra Costa,Dutch Slough Gas,38.045498,-121.666115,,,gas,plugged,plug,,,1972-12-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20092,Marsh Creek Unit B 1,Marsh Creek Unit B,1,,013,Contra Costa,Any Field,37.957474,-121.698975,,,other,dry,plug,,,1972-12-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20093,Los Medanos 4-B,Los Medanos,4-B,,013,Contra Costa,Los Medanos Gas,38.025452,-122.007195,,,storage,plugged,plug,,,1973-07-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20094,Dutra 1,Dutra,1,,013,Contra Costa,Any Field,37.890724,-121.689056,,,other,dry,plug,,,1973-10-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20095,C-H-K Unit 1,C-H-K Unit,1,,013,Contra Costa,Knightsen Gas (ABD),37.966042,-121.672386,,,other,dry,plug,,,1973-12-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20096,Honegger 1,Honegger,1,,013,Contra Costa,Any Field,37.981953,-121.698524,,,other,dry,plug,,,1973-10-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20097,Marsh Creek Unit 2,Marsh Creek Unit,2,,013,Contra Costa,"Oakley, South, Gas",37.951763,-121.699623,,,gas,plugged,plug,,,1973-10-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20098,Deeairie 1,Deeairie,1,,013,Contra Costa,Any Field,37.976093,-122.16478,,,other,dry,plug,,,1974-09-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20099,Cowell Foundation 1-26,Cowell Foundation,1-26,,013,Contra Costa,Any Field,37.897694,-121.728226,,,other,dry,plug,,,1974-09-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20100,Dow-Termo Ward 39,Dow-Termo Ward,39,,013,Contra Costa,Brentwood,37.941982,-121.744026,,,oil_gas,plugged,plug,,,1975-05-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20101,Nichols Unit 1,Nichols Unit,1,,013,Contra Costa,Any Field,38.035309,-121.986496,,,other,dry,plug,,,1975-08-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20102,Narducci 1,Narducci,1,,013,Contra Costa,River Break Gas,37.991451,-121.725159,,,gas,plugged,plug,,,1975-11-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20103,Continente 1,Continente,1,,013,Contra Costa,River Break Gas,37.973824,-121.733208,,,gas,plugged,plug,,,1975-09-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20105,Ginochio 16,Ginochio,16,,013,Contra Costa,Brentwood,37.938347,-121.744461,,,oil_gas,plugged,plug,,,1976-01-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20106,Rosa 1,Rosa,1,,013,Contra Costa,Any Field,37.905704,-121.619774,,,other,dry,plug,,,1976-06-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20107,Napolitano 2,Napolitano,2,,013,Contra Costa,Brentwood,37.968132,-121.739883,,,other,dry,plug,,,1976-07-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20108,Napolitano 3,Napolitano,3,,013,Contra Costa,Brentwood,37.968182,-121.737823,,,other,dry,plug,,,1976-06-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20109,Vierra 1,Vierra,1,,013,Contra Costa,Any Field,37.857346,-121.649872,,,other,dry,plug,,,1976-06-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20110,Diamond Properties 1,Diamond Properties,1,,013,Contra Costa,Dutch Slough Gas,38.02462,-121.64389,,,other,dry,plug,,,1976-09-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20111,Dutra-Newbury 1,Dutra-Newbury,1,,013,Contra Costa,Any Field,38.011501,-121.608543,,,other,dry,plug,,,1976-11-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20112,Dutra 1,Dutra,1,,013,Contra Costa,Any Field,37.878197,-121.682564,,,other,dry,plug,,,1977-04-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20113,Dal Porto 2,Dal Porto,2,,013,Contra Costa,River Break Gas,37.999443,-121.713715,,,gas,plugged,plug,,,1977-03-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20114,McLeod 444-7,McLeod,444-7,,013,Contra Costa,"Brentwood, East, Gas",37.940231,-121.678337,,,gas,plugged,plug,,,1978-02-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20115,Los Medanos 3-A,Los Medanos,3-A,,013,Contra Costa,Los Medanos Gas,38.02655,-122.011383,,,storage,active,oth,,,1977-10-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20116,Nunn 1,Nunn,1,,013,Contra Costa,Any Field,37.951721,-121.682625,,,other,dry,plug,,,1977-12-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20117,Neustaedter 3,Neustaedter,3,,013,Contra Costa,Willow Pass Gas (ABD),38.022396,-121.987328,,,gas,plugged,plug,,,1977-10-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20118,Arrighi 1,Arrighi,1,,013,Contra Costa,Any Field,38.011433,-121.597267,,,other,dry,plug,,,1977-11-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20119,Keller 1,Keller,1,,013,Contra Costa,Mulligan Hill Gas (ABD),37.977711,-121.936684,,,gas,plugged,plug,,,1978-02-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20120,Elsworthy 1,Elsworthy,1,,013,Contra Costa,Any Field,37.966541,-121.925583,,,other,dry,plug,,,1978-04-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20121,Los Medanos 15-C,Los Medanos,15-C,,013,Contra Costa,Los Medanos Gas,38.022694,-122.003876,,,test,active,well,,,1977-12-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20122,S & S Farms 1,S & S Farms,1,,013,Contra Costa,Any Field,37.928455,-121.636703,,,other,dry,plug,,,1978-01-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20123,Los Medanos 9-C,Los Medanos,9-C,,013,Contra Costa,Los Medanos Gas,38.023022,-122.004255,,,storage,active,oth,,,1978-02-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20124,Andrade 5,Andrade,5,,013,Contra Costa,Brentwood,37.944256,-121.740471,,,oil_gas,plugged,plug,,,1978-04-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20125,Dal Porto-Transamerica 3,Dal Porto-Transamerica,3,,013,Contra Costa,River Break Gas,38.005821,-121.717995,,,gas,plugged,plug,,,1978-01-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20126,Vierra Cruz 1,Vierra Cruz,1,,013,Contra Costa,River Break Gas,37.997242,-121.721237,,,gas,plugged,plug,,,1978-03-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20127,Vierra Cruz 2,Vierra Cruz,2,,013,Contra Costa,River Break Gas,37.994892,-121.721306,,,gas,plugged,plug,,,1978-04-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20128,Los Medanos 11-C,Los Medanos,11-C,,013,Contra Costa,Los Medanos Gas,38.022873,-122.003777,,,storage,active,oth,,,1978-03-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20129,Danielson-Moore 1-30,Danielson-Moore,1-30,,013,Contra Costa,Any Field,37.816788,-121.580063,,,other,dry,plug,,,1978-04-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20130,Los Medanos 7-C,Los Medanos,7-C,,013,Contra Costa,Los Medanos Gas,38.023251,-122.004856,,,storage,active,oth,,,1978-05-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20131,Los Medanos 10-C,Los Medanos,10-C,,013,Contra Costa,Los Medanos Gas,38.022938,-122.004021,,,storage,active,oth,,,1978-07-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20132,Nunn 21-17,Nunn,21-17,,013,Contra Costa,"Brentwood, East, Gas",37.940754,-121.678391,,,gas,plugged,plug,,,1978-08-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20133,Los Medanos 16-D,Los Medanos,16-D,,013,Contra Costa,Los Medanos Gas,38.022095,-122.000969,,,storage,active,oth,,,1978-09-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20134,Audrey Smith 1,Audrey Smith,1,,013,Contra Costa,River Break Gas,37.981213,-121.728638,,,gas,plugged,plug,,,1980-08-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20135,Los Medanos 18-D,Los Medanos,18-D,,013,Contra Costa,Los Medanos Gas,38.021767,-122.000992,,,storage,plugged,plug,,,1978-10-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20136,Los Medanos 17-D,Los Medanos,17-D,,013,Contra Costa,Los Medanos Gas,38.02198,-122.001124,,,storage,active,oth,,,1979-01-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20137,Bonnickson 48-7,Bonnickson,48-7,,013,Contra Costa,"Brentwood, East, Gas",37.939972,-121.686836,,,gas,plugged,plug,,,1978-11-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20138,Los Medanos 2-A,Los Medanos,2-A,,013,Contra Costa,Los Medanos Gas,38.02667,-122.011197,,,storage,active,oth,,,1978-11-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20139,Calplans-Taylor Slough 1,Calplans-Taylor Slough,1,,013,Contra Costa,Sand Mound Slough Gas (ABD),38.005203,-121.632378,,,gas,plugged,plug,,,1979-08-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20140,Los Medanos 6-B,Los Medanos,6-B,,013,Contra Costa,Los Medanos Gas,38.02512,-122.007431,,,storage,active,oth,,,1978-12-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20141,Davis 52-18,Davis,52-18,,013,Contra Costa,"Brentwood, East, Gas",37.940022,-121.686455,,,other,dry,plug,,,1979-01-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20142,Calplans-New Love 1,Calplans-New Love,1,,013,Contra Costa,Any Field,37.997143,-121.750359,,,other,dry,plug,,,1979-10-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20143,Bloomfield 1,Bloomfield,1,,013,Contra Costa,Any Field,37.946423,-121.622856,,,other,dry,plug,,,1979-03-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20144,Los Medanos 5-B,Los Medanos,5-B,,013,Contra Costa,Los Medanos Gas,38.025328,-122.007388,,,storage,inactive,oth,,,1979-03-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20145,Los Medanos 8-C,Los Medanos,8-C,,013,Contra Costa,Los Medanos Gas,38.023117,-122.004486,,,storage,plugged,plug,,,1979-04-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20146,Stenzel 71X-17,Stenzel,71X-17,,013,Contra Costa,"Brentwood, East, Gas",37.935364,-121.663094,,,gas,plugged,plug,,,1979-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20147,Dallas et al 1-6,Dallas et al,1-6,,013,Contra Costa,Any Field,37.955254,-121.798004,,,other,dry,plug,,,1979-08-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20149,Regester 1,Regester,1,,013,Contra Costa,Any Field,37.970112,-121.69239,,,other,dry,plug,,,1979-09-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20150,Oil Canyon 1,Oil Canyon,1,,013,Contra Costa,Any Field,37.945702,-121.883606,,,other,dry,plug,,,1979-11-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20152,Oil Canyon 3,Oil Canyon,3,,013,Contra Costa,Any Field,37.935822,-121.831436,,,other,dry,plug,,,1979-11-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20153,NGC-Nunn 1,NGC-Nunn,1,,013,Contra Costa,"Brentwood, East, Gas",37.944611,-121.682991,,,gas,inactive,well,,,1979-12-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20154,Tosco 1,Tosco,1,,013,Contra Costa,Any Field,38.032501,-122.073296,,,other,dry,plug,,,1980-01-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20155,Tosco 2,Tosco,2,,013,Contra Costa,Any Field,38.009811,-122.060074,,,other,dry,plug,,,1980-02-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20156,Western-Enos-Nunn 1,Western-Enos-Nunn,1,,013,Contra Costa,"Brentwood, East, Gas",37.940884,-121.665283,,,gas,plugged,plug,,,1980-03-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20157,Western-Murphy-et al 1,Western-Murphy-et al,1,,013,Contra Costa,Knightsen Gas (ABD),37.962582,-121.666603,,,gas,plugged,plug,,,1980-02-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20158,Ames 33X-16,Ames,33X-16,,013,Contra Costa,"Brentwood, East, Gas",37.937565,-121.655083,,,gas,plugged,plug,,,1980-03-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20159,Vaquero 1,Vaquero,1,,013,Contra Costa,Any Field,37.816807,-121.730171,,,other,dry,plug,,,1980-05-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20161,Galli 1,Galli,1,,013,Contra Costa,Any Field,38.00259,-121.598976,,,other,dry,plug,,,1980-09-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20162,Baldocchi 1,Baldocchi,1,,013,Contra Costa,Any Field,37.970402,-121.604393,,,other,dry,plug,,,1980-09-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20163,Arata 1-25,Arata,1-25,,013,Contra Costa,Any Field,37.901424,-121.697777,,,other,dry,plug,,,1980-10-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20164,Avon Unit 2,Avon Unit,2,,013,Contra Costa,Los Medanos Gas,38.02906,-122.041962,,,other,dry,plug,,,1980-11-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20165,McLeod 77-7,McLeod,77-7,,013,Contra Costa,"Brentwood, East, Gas",37.942451,-121.681877,,,gas,plugged,plug,,,1980-11-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20166,Perry 1,Perry,1,,013,Contra Costa,Los Medanos Gas,38.03384,-121.995224,,,gas,plugged,plug,,,1980-10-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20167,Dianda 1,Dianda,1,,013,Contra Costa,Any Field,37.942013,-121.707077,,,other,dry,plug,,,1981-11-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20168,NGC-Nunn 2,NGC-Nunn,2,,013,Contra Costa,"Brentwood, East, Gas",37.944637,-121.682419,,,gas,inactive,well,,,1980-12-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20169,Loo 1,Loo,1,,013,Contra Costa,Oakley Gas (ABD),37.982933,-121.690071,,,gas,plugged,plug,,,1981-02-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20170,West Bixler 1,West Bixler,1,,013,Contra Costa,Any Field,37.960552,-121.641541,,,other,dry,plug,,,1981-03-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20171,Western-Cerri-Mass 1,Western-Cerri-Mass,1,,013,Contra Costa,Any Field,37.957314,-121.63517,,,other,dry,plug,,,1981-12-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20174,Prewett 1,Prewett,1,,013,Contra Costa,"Brentwood, East, Gas",37.941963,-121.667442,,,gas,plugged,plug,,,1981-08-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20175,Faria 1,Faria,1,,013,Contra Costa,Willow Pass Gas (ABD),38.004982,-121.972855,,,gas,plugged,plug,,,1981-06-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20176,Stolich 1,Stolich,1,,013,Contra Costa,Any Field,37.947796,-121.684654,,,other,dry,plug,,,1981-07-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20177,Calplans-Taylor Slough 6,Calplans-Taylor Slough,6,,013,Contra Costa,Sand Mound Slough Gas (ABD),38.000442,-121.629204,,,gas,plugged,plug,,,1981-06-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20178,NGC-Stenzel 1,NGC-Stenzel,1,,013,Contra Costa,Any Field,37.893444,-121.660851,,,other,dry,plug,,,1981-06-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20180,Vierra A 1,Vierra A,1,,013,Contra Costa,Any Field,37.860016,-121.648941,,,other,dry,plug,,,1981-09-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20181,Fairview 2-1,Fairview,2-1,,013,Contra Costa,Any Field,37.958485,-121.720314,,,other,dry,plug,,,1981-08-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20182,Faria 2,Faria,2,,013,Contra Costa,Willow Pass Gas (ABD),38.004982,-121.973259,,,gas,plugged,plug,,,1981-07-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20183,Transamerica 58,Transamerica,58,,013,Contra Costa,Any Field,37.969662,-121.721466,,,other,dry,plug,,,1981-07-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20184,Transamerica 1-27,Transamerica,1-27,,013,Contra Costa,Any Field,37.989902,-121.630425,,,other,dry,plug,,,1981-09-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20185,Whitevale Co. Inc 1-32,Whitevale Co. Inc,1-32,,013,Contra Costa,Any Field,37.969982,-121.661583,,,other,dry,plug,,,1982-01-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20186,Western-Duarte 1,Western-Duarte,1,,013,Contra Costa,River Break Gas,37.981983,-121.719772,,,other,dry,plug,,,1982-05-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20187,Transamerica 2,Transamerica,2,,013,Contra Costa,Brentwood,37.963234,-121.745026,,,other,dry,plug,,,1982-05-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20188,Sandhill 1,Sandhill,1,,013,Contra Costa,River Break Gas,37.945885,-121.731476,,,other,dry,plug,,,1982-06-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20189,Calplans-Taylor Slough 3,Calplans-Taylor Slough,3,,013,Contra Costa,Sand Mound Slough Gas (ABD),37.998192,-121.628441,,,other,dry,plug,,,1982-05-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20190,Nunnally 1,Nunnally,1,,013,Contra Costa,Oakley Gas (ABD),37.978432,-121.694595,,,gas,plugged,plug,,,1983-01-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20191,Williamson 1,Williamson,1,,013,Contra Costa,Any Field,37.997162,-121.693932,,,other,dry,plug,,,1983-06-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20192,WCO-BCM 2,WCO-BCM,2,,013,Contra Costa,Any Field,37.960804,-121.625961,,,other,dry,plug,,,1982-07-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20193,Baldocchi 1,Baldocchi,1,,013,Contra Costa,Any Field,37.974754,-121.61013,,,other,dry,plug,,,1982-07-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20194,Felker-Strass 1-18,Felker-Strass,1-18,,013,Contra Costa,Any Field,37.931824,-121.684792,,,other,dry,plug,,,1982-08-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20195,Stolich 7-1,Stolich,7-1,,013,Contra Costa,"Oakley, South, Gas",37.949749,-121.690063,,,gas,plugged,plug,,,1982-10-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20196,Hayes 1,Hayes,1,,013,Contra Costa,Any Field,37.956554,-121.586624,,,other,dry,plug,,,1982-12-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20197,Prewett 5-5,Prewett,5-5,,013,Contra Costa,Brentwood,37.958893,-121.769936,,,oil_gas,plugged,plug,,,1983-06-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20198,Marsh Creek Unit 2,Marsh Creek Unit,2,,013,Contra Costa,"Oakley, South, Gas",37.949322,-121.691116,,,gas,plugged,plug,,,1983-04-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20199,Tosco 3,Tosco,3,,013,Contra Costa,Any Field,38.009892,-122.057465,,,other,dry,plug,,,1982-12-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20200,Western-Berg 1-34,Western-Berg,1-34,,013,Contra Costa,River Break Gas,37.981804,-121.733109,,,other,dry,plug,,,1983-02-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20201,Western-Napolitano 1-35,Western-Napolitano,1-35,,013,Contra Costa,River Break Gas,37.970753,-121.730904,,,other,dry,plug,,,1983-01-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20202,NGC-Dell'Antico 1,NGC-Dell'Antico,1,,013,Contra Costa,River Break Gas,37.993542,-121.703606,,,gas,plugged,plug,,,1983-04-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20203,NGC-McKinney 1,NGC-McKinney,1,,013,Contra Costa,River Break Gas,37.977123,-121.732048,,,gas,plugged,plug,,,1983-03-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20204,Stolich 35X-7,Stolich,35X-7,,013,Contra Costa,"Oakley, South, Gas",37.946629,-121.690018,,,gas,plugged,plug,,,1983-04-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20205,NGC-Cesa 1,NGC-Cesa,1,,013,Contra Costa,"Oakley, South, Gas",37.957336,-121.698463,,,gas,plugged,plug,,,1983-04-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20206,Stolich 7-2,Stolich,7-2,,013,Contra Costa,"Oakley, South, Gas",37.948486,-121.689453,,,gas,plugged,plug,,,1983-04-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20207,Stolich 7-3,Stolich,7-3,,013,Contra Costa,"Brentwood, East, Gas",37.944561,-121.685493,,,gas,plugged,plug,,,1983-05-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20208,NGC-Nunn 3,NGC-Nunn,3,,013,Contra Costa,"Oakley, South, Gas",37.955044,-121.68988,,,gas,plugged,plug,,,1983-05-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20209,Calplans-Taylor Slough 4,Calplans-Taylor Slough,4,,013,Contra Costa,Sand Mound Slough Gas (ABD),38.004822,-121.631996,,,gas,plugged,plug,,,1983-05-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20210,Loo 2,Loo,2,,013,Contra Costa,Oakley Gas (ABD),37.98299,-121.690903,,,gas,plugged,plug,,,1983-07-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20211,Tri-Valley-Massoni 1,Tri-Valley-Massoni,1,,013,Contra Costa,Any Field,37.978092,-121.647415,,,other,dry,plug,,,1983-08-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20212,Williamson 1,Williamson,1,,013,Contra Costa,Brentwood,37.946232,-121.763794,,,other,dry,plug,,,1983-08-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20213,Neely 1,Neely,1,,013,Contra Costa,Los Medanos Gas,38.026661,-121.988213,,,gas,inactive,well,,,1983-09-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20216,Unit Six 1,Unit Six,1,,013,Contra Costa,Any Field,37.972382,-121.689446,,,other,dry,plug,,,1983-10-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20217,Bigelow 1-27,Bigelow,1-27,,013,Contra Costa,Any Field,37.899055,-121.629379,,,other,dry,plug,,,1983-11-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20218,Porter Estates 25-1,Porter Estates,25-1,,013,Contra Costa,River Break Gas,37.996033,-121.704926,,,other,dry,plug,,,1983-12-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20219,Bonnickson 37-7,Bonnickson,37-7,,013,Contra Costa,"Oakley, South, Gas",37.943253,-121.689545,,,gas,plugged,plug,,,1984-01-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20220,Marsh Creek Unit 3,Marsh Creek Unit,3,,013,Contra Costa,"Oakley, South, Gas",37.951324,-121.691048,,,gas,plugged,plug,,,1984-05-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20221,Delta Properties 1,Delta Properties,1,,013,Contra Costa,Any Field,38.05368,-121.679314,,,other,dry,plug,,,1984-01-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20222,Keller Estate 1,Keller Estate,1,,013,Contra Costa,Mulligan Hill Gas (ABD),37.983841,-121.942314,,,other,dry,plug,,,1984-02-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20223,NGC-Kysh 1,NGC-Kysh,1,,013,Contra Costa,"Oakley, South, Gas",37.955292,-121.691826,,,gas,plugged,plug,,,1984-03-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20224,Stolich 7-4,Stolich,7-4,,013,Contra Costa,"Oakley, South, Gas",37.953274,-121.688683,,,gas,plugged,plug,,,1984-02-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20225,Bartels 1-32,Bartels,1-32,,013,Contra Costa,Any Field,37.970123,-121.663002,,,other,dry,plug,,,1984-03-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20226,Williamson 2,Williamson,2,,013,Contra Costa,Brentwood,37.953262,-121.767868,,,oil_gas,plugged,plug,,,1984-03-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20227,Neely 2,Neely,2,,013,Contra Costa,Los Medanos Gas,38.031395,-121.991226,,,gas,inactive,well,,,1984-03-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20228,Nomeco-Pitau 1,Nomeco-Pitau,1,,013,Contra Costa,Any Field,37.910084,-121.645912,,,other,dry,plug,,,1984-03-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20229,Shriner 16-1,Shriner,16-1,,013,Contra Costa,Willow Pass Gas (ABD),38.024403,-121.98703,,,gas,plugged,plug,,,1984-04-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20230,S & S Farms 12-1,S & S Farms,12-1,,013,Contra Costa,Any Field,37.952225,-121.706841,,,other,dry,plug,,,1984-04-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20231,NGC-Phillips-Christensen 1,NGC-Phillips-Christensen,1,,013,Contra Costa,Any Field,37.878475,-121.660126,,,other,dry,plug,,,1984-05-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20232,Marsh Creek Unit 4,Marsh Creek Unit,4,,013,Contra Costa,"Oakley, South, Gas",37.951809,-121.69133,,,gas,plugged,plug,,,1984-07-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20233,Emerson Dairy 1,Emerson Dairy,1,,013,Contra Costa,Any Field,38.000744,-121.679024,,,other,dry,plug,,,1984-06-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20235,Prewett 5-6,Prewett,5-6,,013,Contra Costa,Brentwood,37.954704,-121.769905,,,oil_gas,plugged,plug,,,1984-10-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20237,Arkoma-Sherman 1,Arkoma-Sherman,1,,013,Contra Costa,Any Field,37.975952,-121.707626,,,other,dry,plug,,,1984-08-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20239,Prewett-Lamport 1-1,Prewett-Lamport,1-1,,013,Contra Costa,"Oakley, South, Gas",37.957924,-121.705353,,,gas,plugged,plug,,,1984-09-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20240,Williamson 3,Williamson,3,,013,Contra Costa,Brentwood,37.953953,-121.768791,,,oil_gas,plugged,plug,,,1984-10-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20241,Baldocchi 16-1,Baldocchi,16-1,,013,Contra Costa,Any Field,37.936436,-121.650352,,,other,dry,plug,,,1984-12-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20242,NGC-Carlisle 1,NGC-Carlisle,1,,013,Contra Costa,Any Field,37.946373,-121.720802,,,other,dry,plug,,,1984-12-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20243,Big Break 1-25,Big Break,1-25,,013,Contra Costa,River Break Gas,37.994663,-121.701431,,,gas,plugged,plug,,,1985-03-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20244,Seeno-Scott 1,Seeno-Scott,1,,013,Contra Costa,Willow Pass Gas (ABD),38.020977,-121.971474,,,gas,plugged,plug,,,1985-06-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20245,Bacchini 1,Bacchini,1,,013,Contra Costa,Oakley Gas (ABD),37.976582,-121.682487,,,gas,plugged,plug,,,1985-04-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20246,Brentwood Townsite 1,Brentwood Townsite,1,,013,Contra Costa,"Oakley, South, Gas",37.939022,-121.693542,,,gas,plugged,plug,,,1985-04-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20247,Little Jess 1,Little Jess,1,,013,Contra Costa,Any Field,37.973053,-121.642021,,,other,dry,plug,,,1985-04-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20248,Bloomfield 1-11,Bloomfield,1-11,,013,Contra Costa,Bixler Gas (ABD),37.944824,-121.611839,,,gas,plugged,plug,,,1985-07-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20249,Big Break 2-25,Big Break,2-25,,013,Contra Costa,River Break Gas,37.994934,-121.698586,,,oil_gas,plugged,plug,,,1987-03-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20250,Williamson 4,Williamson,4,,013,Contra Costa,Brentwood,37.954082,-121.768074,,,oil_gas,plugged,plug,,,1985-08-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20252,Williamson 34-4,Williamson,34-4,,013,Contra Costa,Brentwood,37.954594,-121.768791,,,oil_gas,plugged,plug,,,1985-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20253,NGC-Ghiggeri 1,NGC-Ghiggeri,1,,013,Contra Costa,Any Field,37.937942,-121.701591,,,other,dry,plug,,,1985-09-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20254,Transamerica Fee 23-22,Transamerica Fee,23-22,,013,Contra Costa,Sand Mound Slough Gas (ABD),38.002354,-121.630898,,,gas,plugged,plug,,,1985-09-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20255,Webb Tract 1,Webb Tract,1,,013,Contra Costa,Rio Vista Gas,38.07637,-121.602615,,,other,dry,plug,,,1985-10-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20257,Loo 3,Loo,3,,013,Contra Costa,Oakley Gas (ABD),37.982632,-121.690453,,,gas,plugged,plug,,,1985-11-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20258,Tosco 1,Tosco,1,,013,Contra Costa,Any Field,38.007961,-122.052765,,,other,dry,plug,,,1985-12-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20259,Seeno-Scott 2,Seeno-Scott,2,,013,Contra Costa,Willow Pass Gas (ABD),38.013462,-121.973015,,,other,dry,plug,,,1985-12-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20260,Domingo 25-1,Domingo,25-1,,013,Contra Costa,River Break Gas,37.990883,-121.698524,,,other,dry,plug,,,1986-01-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20261,Shriner 16-3,Shriner,16-3,,013,Contra Costa,Willow Pass Gas (ABD),38.024971,-121.981461,,,gas,plugged,plug,,,1986-03-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20262,Geddes 1,Geddes,1,,013,Contra Costa,Any Field,37.968174,-121.680435,,,other,dry,plug,,,1986-05-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20263,Tosco 2,Tosco,2,,013,Contra Costa,Los Medanos Gas,38.0285,-122.036392,,,other,dry,plug,,,1986-07-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20264,Enea 1,Enea,1,,013,Contra Costa,Brentwood,37.953892,-121.770203,,,oil_gas,plugged,plug,,,1986-08-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20265,Enea 2,Enea,2,,013,Contra Costa,Brentwood,37.951862,-121.770203,,,oil_gas,plugged,plug,,,1986-11-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20266,Enos 1-10,Enos,1-10,,013,Contra Costa,Any Field,37.952133,-121.632744,,,other,dry,plug,,,1986-12-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20267,NGC-Harris 1-5,NGC-Harris,1-5,,013,Contra Costa,Knightsen Gas (ABD),37.968342,-121.676514,,,gas,plugged,plug,,,1986-12-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20268,Ginochio 1,Ginochio,1,,013,Contra Costa,Brentwood,37.938084,-121.773376,,,oil_gas,plugged,plug,,,1987-03-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20269,Capital-Enea 3,Capital-Enea,3,,013,Contra Costa,Brentwood,37.951351,-121.769829,,,oil_gas,plugged,plug,,,1987-04-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20270,Calplans-Taylor Slough 5,Calplans-Taylor Slough,5,,013,Contra Costa,Any Field,38.011623,-121.631424,,,other,dry,plug,,,1987-03-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20271,Ginochio 2,Ginochio,2,,013,Contra Costa,Brentwood,37.938885,-121.770699,,,oil_gas,plugged,plug,,,1987-07-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20272,Miracle Fee 26-9,Miracle Fee,26-9,,013,Contra Costa,Any Field,37.943981,-121.656937,,,other,dry,plug,,,1987-12-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20273,Knightsen 1,Knightsen,1,,013,Contra Costa,Any Field,37.962383,-121.655937,,,other,dry,plug,,,1987-11-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20274,Seeno-Scott 3,Seeno-Scott,3,,013,Contra Costa,Willow Pass Gas (ABD),38.021084,-121.971428,,,gas,plugged,plug,,,1988-01-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20275,Seeno 1,Seeno,1,,013,Contra Costa,Any Field,37.935093,-121.718483,,,gas,plugged,plug,,,1988-01-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20276,Hayes 1-7,Hayes,1-7,,013,Contra Costa,Any Field,37.941612,-121.583733,,,other,dry,plug,,,1988-02-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20277,Nunn-Continente 1,Nunn-Continente,1,,013,Contra Costa,River Break Gas,37.974586,-121.735825,,,gas,plugged,plug,,,1988-04-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20278,Knowles Fee 11-16,Knowles Fee,11-16,,013,Contra Costa,"Brentwood, East, Gas",37.939335,-121.657303,,,other,dry,plug,,,1988-05-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20279,Marsh Creek Unit 1,Marsh Creek Unit,1,,013,Contra Costa,Any Field,37.929382,-121.683846,,,other,dry,plug,,,1988-04-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20280,Martin 1,Martin,1,,013,Contra Costa,River Break Gas,37.956413,-121.727463,,,other,plugged,plug,,,1988-06-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20281,Bartels 1-32,Bartels,1-32,,013,Contra Costa,Any Field,37.971653,-121.659744,,,other,dry,plug,,,1988-07-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20282,Culbertson 1,Culbertson,1,,013,Contra Costa,Willow Pass Gas (ABD),38.015369,-121.966431,,,other,dry,plug,,,1988-07-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20283,Big Break 3-25,Big Break,3-25,,013,Contra Costa,River Break Gas,37.996628,-121.698555,,,oil_gas,plugged,plug,,,1988-07-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20284,Knightsen 1-5,Knightsen,1-5,,013,Contra Costa,Knightsen Gas (ABD),37.961205,-121.672585,,,gas,plugged,plug,,,1988-09-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20285,Brentwood Townsite 1,Brentwood Townsite,1,,013,Contra Costa,"Oakley, South, Gas",37.939514,-121.692863,,,gas,plugged,plug,,,1988-09-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20286,Fleet-Rogers 1,Fleet-Rogers,1,,013,Contra Costa,Any Field,37.985043,-121.742523,,,other,dry,plug,,,1989-01-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20287,Fleet-Oak Hill Park 1-18,Fleet-Oak Hill Park,1-18,,013,Contra Costa,Any Field,37.938644,-121.788033,,,other,dry,plug,,,1989-03-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20288,Shaffer 2-1,Shaffer,2-1,,013,Contra Costa,Any Field,37.954704,-121.721985,,,other,dry,plug,,,1989-10-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20289,Sunset-Sleeter 1-3,Sunset-Sleeter,1-3,,013,Contra Costa,River Break Gas,37.957771,-121.729874,,,gas,plugged,plug,,,1989-06-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20290,Scopesi 2,Scopesi,2,,013,Contra Costa,Dutch Slough Gas,38.037651,-121.660553,,,gas,plugged,plug,,,1989-07-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20291,Deer Valley 1-20,Deer Valley,1-20,,013,Contra Costa,Any Field,37.922104,-121.779137,,,other,dry,plug,,,1989-08-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20292,Enea-Capitol 4,Enea-Capitol,4,,013,Contra Costa,Brentwood,37.953953,-121.77327,,,oil_gas,plugged,plug,,,1989-07-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20293,Seeno-Scott 4,Seeno-Scott,4,,013,Contra Costa,Willow Pass Gas (ABD),38.021259,-121.974411,,,gas,plugged,plug,,,1989-09-20,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20294,Big Break 1-24,Big Break,1-24,,013,Contra Costa,River Break Gas,38.000031,-121.700882,,,gas,plugged,plug,,,1989-09-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20295,Los Medanos 19-D,Los Medanos,19-D,,013,Contra Costa,Los Medanos Gas,38.02151,-122.001124,,,storage,active,oth,,,1990-05-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20296,Chevron-Culbertson 2,Chevron-Culbertson,2,,013,Contra Costa,Willow Pass Gas (ABD),38.015739,-121.963364,,,gas,plugged,plug,,,1990-07-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20297,Los Medanos 20-D,Los Medanos,20-D,,013,Contra Costa,Los Medanos Gas,38.021967,-122.000723,,,storage,active,oth,,,1990-06-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20298,Los Medanos 14-C,Los Medanos,14-C,,013,Contra Costa,Los Medanos Gas,38.022759,-122.004066,,,storage,active,oth,,,1990-06-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20299,Los Medanos 13-C,Los Medanos,13-C,,013,Contra Costa,Los Medanos Gas,38.022821,-122.004259,,,storage,active,oth,,,1990-07-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20300,Martins-Severin 2,Martins-Severin,2,,013,Contra Costa,Dutch Slough Gas,38.038921,-121.640785,,,gas,plugged,plug,,,1990-07-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20301,Geddes-Knightsen 1,Geddes-Knightsen,1,,013,Contra Costa,Any Field,37.964249,-121.681946,,,other,dry,plug,,,1990-08-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20302,Chevron-Culbertson 3,Chevron-Culbertson,3,,013,Contra Costa,Willow Pass Gas (ABD),38.015739,-121.96402,,,gas,plugged,plug,,,1990-09-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20303,Bedford Properties 1,Bedford Properties,1,,013,Contra Costa,Rio Vista Gas,38.062489,-121.637634,,,other,dry,plug,,,1990-10-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20304,Mirror 1-16,Mirror,1-16,,013,Contra Costa,Any Field,37.933582,-121.64946,,,other,dry,plug,,,1991-02-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20306,Big Break 2-24,Big Break,2-24,,013,Contra Costa,River Break Gas,37.998592,-121.706688,,,gas,plugged,plug,,,1991-02-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20307,Los Medanos 12-C,Los Medanos,12-C,,013,Contra Costa,Los Medanos Gas,38.022888,-122.004468,,,storage,active,oth,,,1991-04-15,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20308,Los Medanos 21-D,Los Medanos,21-D,,013,Contra Costa,Los Medanos Gas,38.021643,-122.001227,,,storage,active,oth,,,1991-05-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20309,Martins-Severin 3,Martins-Severin,3,,013,Contra Costa,Dutch Slough Gas,38.038959,-121.6409,,,gas,plugged,plug,,,1991-05-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20310,Arnaudo 18-1,Arnaudo,18-1,,013,Contra Costa,Any Field,37.938423,-121.576935,,,other,dry,plug,,,1991-06-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20311,Duarte 1,Duarte,1,,013,Contra Costa,Any Field,37.980392,-121.704636,,,other,dry,plug,,,1991-10-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20313,Hart 2,Hart,2,,013,Contra Costa,River Break Gas,37.957031,-121.729881,,,gas,plugged,plug,,,1992-08-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20314,Cecchini 1-32,Cecchini,1-32,,013,Contra Costa,Knightsen Gas (ABD),37.971092,-121.671631,,,other,dry,plug,,,1993-03-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20315,Balfour Unit 1-18,Balfour Unit,1-18,,013,Contra Costa,Any Field,37.926582,-121.687332,,,other,dry,plug,,,1993-04-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20316,Bloomfield 2-11,Bloomfield,2-11,,013,Contra Costa,Bixler Gas (ABD),37.952232,-121.61348,,,gas,plugged,plug,,,1993-04-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20317,Gas Unit D 1-11,Gas Unit D,1-11,,013,Contra Costa,River Break Gas,37.953602,-121.732063,,,gas,plugged,plug,,,1993-05-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20318,Foley-Mass 2-1,Foley-Mass,2-1,,013,Contra Costa,Bixler Gas (ABD),37.955605,-121.609344,,,gas,plugged,plug,,,1993-06-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20319,RDR-Martins-Severin 9-1,RDR-Martins-Severin,9-1,,013,Contra Costa,Dutch Slough Gas,38.0396,-121.65155,,,other,dry,plug,,,1993-08-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20320,Mirror 16-58X,Mirror,16-58X,,013,Contra Costa,Any Field,37.925945,-121.648766,,,gas,plugged,plug,,,1993-08-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20321,Martins-Severin 4,Martins-Severin,4,,013,Contra Costa,Dutch Slough Gas,38.045761,-121.652695,,,gas,plugged,plug,,,1993-09-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20322,Cerri-Bettencourt 1-3,Cerri-Bettencourt,1-3,,013,Contra Costa,Any Field,37.954872,-121.625755,,,other,dry,plug,,,1993-08-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20323,Transamerica 3,Transamerica,3,,013,Contra Costa,Brentwood,37.962124,-121.741142,,,other,dry,plug,,,1993-09-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20324,McLeod 1-10,McLeod,1-10,,013,Contra Costa,Any Field,37.941425,-121.637543,,,other,dry,plug,,,1993-09-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20325,East Mirror 16-88X,East Mirror,16-88X,,013,Contra Costa,Any Field,37.925896,-121.642426,,,gas,plugged,plug,,,1993-11-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20326,Taylor Slough 1,Taylor Slough,1,,013,Contra Costa,Dutch Slough Gas,38.031445,-121.657372,,,gas,plugged,plug,,,1994-09-24,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20327,Holeman 1-10,Holeman,1-10,,013,Contra Costa,Any Field,37.947704,-121.634651,,,other,dry,plug,,,1994-09-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20328,Webb Tract 1,Webb Tract,1,,013,Contra Costa,Rio Vista Gas,38.056141,-121.638901,,,gas,plugged,plug,,,1994-10-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20329,Gilbert 1-32,Gilbert,1-32,,013,Contra Costa,Rio Vista Gas,38.067951,-121.673775,,,other,dry,plug,,,1994-12-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20330,Burroughs 6-2,Burroughs,6-2,,013,Contra Costa,Dutch Slough Gas,38.001095,-121.65947,,,gas,inactive,well,,,1995-05-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20331,RDR DP 1,RDR DP,1,,013,Contra Costa,Any Field,38.042541,-121.686478,,,other,dry,plug,,,1995-04-28,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20332,Veale 3-4,Veale,3-4,,013,Contra Costa,Any Field,37.956104,-121.630341,,,other,dry,plug,,,1995-07-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20333,Laird-Bradford 1,Laird-Bradford,1,,013,Contra Costa,Rio Vista Gas,38.059769,-121.650795,,,gas,plugged,plug,,,1995-08-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20334,Martins-Severin 5,Martins-Severin,5,,013,Contra Costa,Dutch Slough Gas,38.04504,-121.641327,,,gas,plugged,plug,,,1995-08-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20335,Mirror 2-16,Mirror,2-16,,013,Contra Costa,"Brentwood, East, Gas",37.933323,-121.656197,,,gas,plugged,plug,,,1995-11-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20336,TA 1-28,TA,1-28,,013,Contra Costa,Dutch Slough Gas,37.986664,-121.646805,,,gas,plugged,plug,,,1996-07-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20337,Sunset-Castello 1-11D,Sunset-Castello,1-11D,,013,Contra Costa,River Break Gas,37.946365,-121.732094,,,gas,plugged,plug,,,1996-08-29,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20338,Sciortino 1-7,Sciortino,1-7,,013,Contra Costa,"Oakley, South, Gas",37.947918,-121.690872,,,gas,plugged,plug,,,1996-11-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20339,Sunset-Nunn 1-10D,Sunset-Nunn,1-10D,,013,Contra Costa,Brentwood,37.950874,-121.738655,,,oil_gas,plugged,plug,,,1997-02-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20340,Sunset-Graham 1-10D,Sunset-Graham,1-10D,,013,Contra Costa,Brentwood,37.952152,-121.750267,,,gas,plugged,plug,,,1997-03-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20341,Webb Tract 2,Webb Tract,2,,013,Contra Costa,Rio Vista Gas,38.05611,-121.639,,,gas,plugged,plug,,,1997-07-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20342,TA 2-28,TA,2-28,,013,Contra Costa,Dutch Slough Gas,37.99342,-121.648521,,,other,dry,plug,,,1997-08-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20343,Darby Lynn 1,Darby Lynn,1,,013,Contra Costa,Dutch Slough Gas,38.045547,-121.657074,,,gas,plugged,plug,,,1997-08-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20344,Martins-Severin 6,Martins-Severin,6,,013,Contra Costa,Dutch Slough Gas,38.044739,-121.641289,,,gas,plugged,plug,,,1997-06-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20345,MSDP 1,MSDP,1,,013,Contra Costa,Dutch Slough Gas,38.037918,-121.647949,,,gas,plugged,plug,,,1997-06-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20346,Bloomfield 1A,Bloomfield,1A,,013,Contra Costa,Bixler Gas (ABD),37.943951,-121.612,,,gas,plugged,plug,,,1997-12-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20347,Giannotti 1,Giannotti,1,,013,Contra Costa,Any Field,37.973614,-121.607895,,,other,dry,plug,,,1998-10-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20348,Geo Petro 1-14,Geo Petro,1-14,,013,Contra Costa,Los Medanos Gas,38.023571,-122.045219,,,gas,plugged,plug,,,1998-11-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20349,Sunset Cabo 1-11,Sunset Cabo,1-11,,013,Contra Costa,River Break Gas,37.946716,-121.732117,,,gas,plugged,plug,,,1998-11-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20350,Merganser 1,Merganser,1,,013,Contra Costa,Rio Vista Gas,38.085056,-121.604523,,,other,dry,plug,,,1999-03-22,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20353,Stayin Alive 1,Stayin Alive,1,,013,Contra Costa,Knightsen Gas (ABD),37.961296,-121.668175,,,other,dry,plug,,,1999-07-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20354,Slowinski 1,Slowinski,1,,013,Contra Costa,Any Field,37.977013,-121.667175,,,other,dry,plug,,,1999-08-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20356,RDR Talia 1,RDR Talia,1,,013,Contra Costa,Any Field,38.02953,-121.711021,,,other,dry,plug,,,1999-11-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20357,Keller 1-36,Keller,1-36,,013,Contra Costa,Mulligan Hill Gas (ABD),37.978516,-121.931839,,,gas,plugged,plug,,,2000-05-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20358,Transamerica 1-28,Transamerica,1-28,,013,Contra Costa,Dutch Slough Gas,37.994896,-121.642319,,,gas,plugged,plug,,,2000-06-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20359,Disco Inferno 1,Disco Inferno,1,,013,Contra Costa,Any Field,37.953583,-121.706032,,,gas,plugged,plug,,,2001-01-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20361,Bixler 1-14,Bixler,1-14,,013,Contra Costa,Any Field,37.935177,-121.61557,,,gas,plugged,plug,,,2004-12-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20362,Banshee 1-7,Banshee,1-7,,013,Contra Costa,Los Medanos Gas,38.027729,-122.019897,,,gas,inactive,well,,,2004-11-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20363,R.D. Reedy 1,R.D. Reedy,1,,013,Contra Costa,Dutch Slough Gas,38.049179,-121.661629,,,gas,inactive,well,,,2004-11-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20364,Ginochio 3,Ginochio,3,,013,Contra Costa,Brentwood,37.937664,-121.770119,,,oil_gas,plugged,plug,,,2005-10-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20365,R.D. Reedy 2,R.D. Reedy,2,,013,Contra Costa,Dutch Slough Gas,38.048611,-121.655396,,,gas,inactive,well,,,2005-10-14,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20366,TA 3-28,TA,3-28,,013,Contra Costa,Dutch Slough Gas,37.986736,-121.646744,,,gas,plugged,plug,,,2005-12-27,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20367,R.D. Reedy 3,R.D. Reedy,3,,013,Contra Costa,Dutch Slough Gas,38.049118,-121.661644,,,gas,inactive,well,,,2005-11-10,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20368,R.D. Reedy 4,R.D. Reedy,4,,013,Contra Costa,Dutch Slough Gas,38.048767,-121.66156,,,gas,inactive,well,,,2006-04-13,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20369,Hayes Family 1,Hayes Family,1,,013,Contra Costa,Any Field,37.950294,-121.590141,,,gas,plugged,plug,,,2006-10-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20370,R.D. Reedy 5,R.D. Reedy,5,,013,Contra Costa,Dutch Slough Gas,38.054024,-121.666794,,,other,dry,plug,,,2006-12-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20371,Tract 2 2-3,Tract 2,2-3,,013,Contra Costa,Dutch Slough Gas,38.01511,-121.668556,,,gas,inactive,well,,,2007-06-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20372,Tract 10 4,Tract 10,4,,013,Contra Costa,Dutch Slough Gas,37.983746,-121.665527,,,gas,plugged,plug,,,2007-06-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20373,Los Medanos 1-A,Los Medanos,1-A,,013,Contra Costa,Los Medanos Gas,38.026253,-122.011421,,,storage,plugged,plug,,,2007-11-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20374,Scopesi 3,Scopesi,3,,013,Contra Costa,Dutch Slough Gas,38.040409,-121.661942,,,gas,inactive,well,,,2007-12-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20375,Palm Tract 1,Palm Tract,1,,013,Contra Costa,Any Field,37.951969,-121.59272,,,gas,plugged,plug,,,2008-07-19,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20376,RVGU 269,RVGU,269,,013,Contra Costa,Rio Vista Gas,38.073402,-121.653587,,,gas,inactive,well,,,2008-08-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20377,Jordan 9,Jordan,9,,013,Contra Costa,Rio Vista Gas,38.073402,-121.653648,,,gas,inactive,well,,,2008-09-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20378,Jordan 8,Jordan,8,,013,Contra Costa,Rio Vista Gas,38.073429,-121.653648,,,gas,inactive,well,,,2008-09-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20379,Burcio-Mori 1-6,Burcio-Mori,1-6,,013,Contra Costa,Any Field,37.965279,-121.687416,,,gas,plugged,plug,,,2009-03-30,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20380,Shea-Dividend 1-8,Shea-Dividend,1-8,,013,Contra Costa,Brentwood,37.948799,-121.783546,,,oil_gas,plugged,plug,,,2013-04-25,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20381,Unknown 1,Unknown,1,,013,Contra Costa,Any Field,37.94928,-122.295219,,,other,dry,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20384,Venturini-Ginochio 3,Venturini-Ginochio,3,,013,Contra Costa,Brentwood,37.939077,-121.770766,,,oil_gas,active,well,,,2018-08-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20385,Venturini-Ginochio 4,Venturini-Ginochio,4,,013,Contra Costa,Brentwood,37.939119,-121.770835,,,oil_gas,active,well,,,2018-12-21,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20386,Venturini-Ginochio 6,Venturini-Ginochio,6,,013,Contra Costa,Brentwood,37.939051,-121.770661,,,oil_gas,inactive,well,,,2019-12-07,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-013-20387,Los Medanos 23B,Los Medanos,23B,,013,Contra Costa,Los Medanos Gas,38.025556,-122.007264,,,storage,permit,oth,,,2024-12-07,,,,0,CalGEM WellSTAR (All Wells),1
+CA,04-013-20388,Los Medanos 22-D,Los Medanos,22-D,,013,Contra Costa,Los Medanos Gas,38.021797,-122.001167,,,storage,permit,oth,,,,,,,0,CalGEM WellSTAR (All Wells),1
