@@ -1,7 +1,7 @@
 """PadRunner standard well table: every state's converter writes these columns
 (data/standard/<STATE>_<source>.csv); build_app.py turns them into the files the app loads.
 
-state            TX, ND, OK, CA, MT, NM, LA, ...
+state            TX, ND, OK, CA, MT, NM, LA, PA, ...
 api              SS-CCC-UUUUU  (state code, county code, unique number)
 name             display name as the state shows it (lease + well no)
 lease, well_no   lease/unit name and well number (well_no may be empty when the state gives one combined name)
@@ -22,7 +22,7 @@ import csv, os, datetime as dt
 COLUMNS = ["state", "api", "name", "lease", "well_no", "operator", "county_code", "county", "field", "lat", "lon",
            "bh_lat", "bh_lon", "type", "status", "kind", "permit_no", "permit_date", "spud_date", "completion_date",
            "plug_date", "td", "horizontal", "source", "recent"]
-STATE_CODE = {"TX": "42", "ND": "33", "OK": "35", "CA": "04", "MT": "25", "NM": "30", "LA": "17"}
+STATE_CODE = {"TX": "42", "ND": "33", "OK": "35", "CA": "04", "MT": "25", "NM": "30", "LA": "17", "PA": "37"}
 TYPES = ["oil", "gas", "oil_gas", "injection", "swd", "water_supply", "cathodic", "storage", "service", "test", "other", "unknown"]
 STATUSES = ["permit", "drilling", "active", "shut_in", "inactive", "temp_abandoned", "plugged", "dry", "confidential", "unknown"]
 
