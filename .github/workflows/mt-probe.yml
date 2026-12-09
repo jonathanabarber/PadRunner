@@ -28,7 +28,7 @@ jobs:
           cd p; pip install -q pyshp
           python - <<'PY'
           import zipfile, glob, io, csv, re, collections, shapefile
-          for z in glob.glob("*.zip"):
+          for z in ["Wells.zip"]:
               Z = zipfile.ZipFile(z); print("=====", z)
               for i in Z.infolist():
                   print("  ", i.filename, i.file_size, i.date_time)
@@ -40,9 +40,16 @@ jobs:
                       iso = re.findall(r"\b(20\d\d)-(\d\d)-\d\d", t); print("     iso", sorted(collections.Counter(a for a, b in iso).items())[-4:])
                   if n.endswith(".dbf"):
                       Z.extract(i, "x")
-                      r = shapefile.Reader(dbf=open("x/" + i.filename, "rb"))
+                      r = shapefile.Reader(dbf=open("x/" + i.filename, "rb"), encoding="latin-1")
                       flds = [f[0] for f in r.fields[1:]]; print("  -- dbf", i.filename, len(r), flds)
                       recs = r.records(); print("     first", list(recs[0])); print("     last", list(recs[-1]))
+                      ci = flds.index("Completed"); print("     completed sample", [x[ci] for x in recs[-5:]])
+                      import datetime
+                      def pd(v):
+                          v = str(v).strip(); m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", v)
+                          return (m[3], m[1].zfill(2)) if m else (v[:4], v[4:6]) if v[:4].isdigit() else None
+                      ys = collections.Counter(pd(x[ci])[0] for x in recs if pd(x[ci])); print("     completed years", sorted(ys.items())[-4:])
+                      print("     2026 completions by month", sorted(collections.Counter(pd(x[ci]) for x in recs if pd(x[ci]) and pd(x[ci])[0] == "2026").items()))
                       for k, f in enumerate(flds):
                           vals = [x[k] for x in recs]
                           dates = [v for v in vals if hasattr(v, "year")]
