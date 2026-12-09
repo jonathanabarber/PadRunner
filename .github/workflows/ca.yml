@@ -1,0 +1,40 @@
+name: California wells (nightly)
+on:
+  schedule: [{ cron: "41 11 * * *" }]     # ~5:41 AM Central, after CalGEM rebuilds its table (~09:30 UTC)
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
+jobs:
+  ca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download CalGEM all wells (free, daily)
+        run: |
+          mkdir -p ca_raw
+          ITEM=https://gis.conservation.ca.gov/portal/sharing/rest/content/items/0d30c4d9ac8f4f84a53a145e7d68eb6b
+          HUB="https://gis-cnra.hub.arcgis.com/api/download/v1/items/ef53080fdf894761858dd1728610b9a0/csv?layers=0"
+          curl -sSfL --retry 3 --retry-delay 20 -A "Mozilla/5.0 PadRunner" -o ca_raw/item.json "$ITEM?f=json" || rm -f ca_raw/item.json
+          if curl -sSfLR --retry 4 --retry-delay 30 -A "Mozilla/5.0 PadRunner" -o ca_raw/AllWells_table.zip "$ITEM/data" && python -c "import zipfile,sys; sys.exit(not zipfile.is_zipfile('ca_raw/AllWells_table.zip'))"; then
+            echo "FILE=ca_raw/AllWells_table.zip" >> "$GITHUB_ENV"
+          else
+            echo "::warning::CalGEM portal download failed - using the ArcGIS Hub copy"
+            rm -f ca_raw/AllWells_table.zip ca_raw/item.json
+            curl -sSfLR --retry 4 --retry-delay 60 -A "Mozilla/5.0 PadRunner" -o ca_raw/wells.csv "$HUB"
+            echo "FILE=ca_raw/wells.csv" >> "$GITHUB_ENV"
+          fi
+          ls -la ca_raw
+      - name: Standard well table + app files
+        run: |
+          python ingest/std_ca.py "$FILE"
+          python ingest/build_app.py
+      - name: Save changes
+        run: |
+          git config user.name padrunner-bot; git config user.email actions@users.noreply.github.com
+          git add -A data/standard docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "California wells $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done
