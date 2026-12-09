@@ -1,12 +1,25 @@
-"""Montana Board of Oil and Gas Conservation wells (free map service) -> data/standard/MT_wells/ (one CSV per county)
-Input: mt_raw/wells.json from mt_download.py. Fields used: apiwellnumber (14 digits, 25CCCUUUUU....), wellname
-("Lease  Number", two spaces), companyname, status, type, completed (MM/DD/YYYY), dtd (total depth), productionfield,
-reg_field; geometry is NAD83 lon/lat. There is no spud or permit date in this service.
-The service has no "last updated" stamp, so the app's freshness label shows when the well data last changed:
-a hash of the download is kept in MT_wells.meta.json and the time only moves when the hash does."""
-import hashlib, json, os, re, sys, datetime as dt
+"""Montana Board of Oil and Gas Conservation wells -> data/standard/MT_wells/ (one CSV per county)
+Main input: the Board's GIS well file (free, rebuilt about monthly; NAD83 lon/lat points):
+  https://bogfiles.dnrc.mt.gov/GISData/WellSurface/Wells.zip   (wells.shp/.dbf)
+Fallback input: mt_raw/wells.json from mt_download.py (the Board's ArcGIS map service, same fields, refreshed less often).
+Fields used: API_WellNo (14 digits, 25CCCUUUUU....), Well_Nm ("Lease  Number", two spaces), CoName, Status, Type,
+Completed (MM/DD/YYYY), DTD (total depth), Prod_Field, Reg_Field. There is no spud or permit date in either.
+Freshness: Wells.zip -> its server time (curl -R); map service -> when the data last changed (hash kept in the meta)."""
+import glob, hashlib, json, os, re, sys, tempfile, zipfile, datetime as dt
 sys.path.insert(0, os.path.dirname(__file__))
 from std import write_split, kind_of, recent
+from shp_points import read_points
+
+DBF_KEYS = {"API_WellNo": "apiwellnumber", "CoName": "companyname", "Well_Nm": "wellname", "Status": "status", "Type": "type",
+            "Completed": "completed", "DTD": "dtd", "Prod_Field": "productionfield", "Reg_Field": "reg_field"}
+
+def read_zip(path):
+    """Wells.zip -> same feature list as mt_download.py ({"a": attrs with map-service names, "x": lon, "y": lat})."""
+    with tempfile.TemporaryDirectory() as td:
+        with zipfile.ZipFile(path) as z: z.extractall(td)
+        shp = [p for p in glob.glob(td + "/**/*.shp", recursive=True) if os.path.basename(p).lower() == "wells.shp"]
+        _, pts = read_points(shp[0])
+    return [{"a": {DBF_KEYS.get(k, k): v for k, v in r.items()}, "x": x, "y": y} for x, y, r in pts]
 
 COUNTY = {"001": "Beaverhead", "003": "Big Horn", "005": "Blaine", "007": "Broadwater", "009": "Carbon", "011": "Carter",
           "013": "Cascade", "015": "Chouteau", "017": "Custer", "019": "Daniels", "021": "Dawson", "023": "Deer Lodge",
@@ -63,26 +76,29 @@ def convert(feats):
         kind = kind_of(t, st, False, name)
         if st == "unknown" and kind == "well": kind = "oth"     # old records with no status: "Other" (off by default)
         comp = mdy(a.get("completed"))
-        td = a.get("dtd")
-        td = str(int(td)) if isinstance(td, (int, float)) and td > 0 else ""
+        try: td = int(float(a.get("dtd") or 0))
+        except (TypeError, ValueError): td = 0
+        td = str(td) if td > 0 else ""
         cc = api[2:5]
         rows.append(dict(state="MT", api=f"{api[:2]}-{cc}-{api[5:10]}", name=name, lease=lease, well_no=wn,
             operator=clean(a.get("companyname")), county_code=cc, county=COUNTY.get(cc, cc),
             field=clean(a.get("productionfield")) or clean(a.get("reg_field")), lat=round(la, 6), lon=round(lo, 6),
             type=t, status=st, kind=kind, completion_date=comp, td=td,
-            horizontal=1 if re.search(r"\d+H\d*$", wn.upper().replace(" ", "")) else 0,
+            horizontal=1 if wn.upper().replace(" ", "").endswith("H") else 0,
             source="Montana Board of Oil & Gas Conservation", recent=1 if st in ("permit", "drilling") else recent(comp)))
     return rows, skipped
 
-def main(path="mt_raw/wells.json", out="data/standard/MT_wells"):
-    feats = json.load(open(path))
+def main(path="mt_raw/Wells.zip", out="data/standard/MT_wells"):
+    is_zip = zipfile.is_zipfile(path)
+    feats = read_zip(path) if is_zip else json.load(open(path))
     rows, skipped = convert(feats)
     if len(rows) < 1000:
         sys.exit(f"MT wells: only {len(rows)} rows from {path} - refusing to overwrite")
-    h = hashlib.sha1(json.dumps(sorted(json.dumps(f["a"], sort_keys=True) + f"{f['x']},{f['y']}" for f in feats)).encode()).hexdigest()
+    h = hashlib.sha1(json.dumps(sorted(json.dumps(f["a"], sort_keys=True, default=str) + f"{f['x']},{f['y']}" for f in feats)).encode()).hexdigest()
     try: old = json.load(open(out + ".meta.json"))
     except Exception: old = {}
-    upd = old["updated"] if old.get("hash") == h else dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
+    if is_zip: upd = dt.datetime.fromtimestamp(os.path.getmtime(path), dt.timezone.utc).isoformat(timespec="minutes")
+    else: upd = old["updated"] if old.get("hash") == h else dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
     json.dump({"state": "MT", "name": "MT Board of O&G", "updated": upd, "hash": h}, open(out + ".meta.json", "w"))
     print(f"MT wells: {write_split(rows, out)} rows -> {out} (skipped {skipped}; data {'unchanged' if upd == old.get('updated') else 'changed'})", file=sys.stderr)
 

@@ -6,53 +6,32 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Find file links
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Main path (Wells.zip)
         run: |
-          for p in https://bogwebfiles.dnrc.mt.gov/GISData/ https://bogwebfiles.dnrc.mt.gov/Reporting/; do
-            echo "== $p"; curl -sSL -A "Mozilla/5.0" "$p" | grep -oiE 'href="[^"]+\.(zip|pdf)"' | sort -u
-          done
-      - name: Download candidates
+          mkdir -p mt_raw
+          curl -sSfLR --retry 4 -A "Mozilla/5.0 PadRunner" -o mt_raw/Wells.zip https://bogfiles.dnrc.mt.gov/GISData/WellSurface/Wells.zip
+          python ingest/std_mt.py mt_raw/Wells.zip data/standard/MT_wells
+          cat data/standard/MT_wells.meta.json; echo
+      - name: Fallback path (map service)
         run: |
-          mkdir -p p && cd p
-          for path in GISData/WellSurface/Wells.zip Reporting/Wells/MT_CompleteWellList.zip Reporting/MonthlyUpdates/MT_MonthlyUpdate.zip; do
-            f=$(basename $path); ok=
-            for url in "https://bogfiles.dnrc.mt.gov/$path" "https://bogfiles.dnrc.mt.gov//$(echo $path | sed 's#/#%5C#g')"; do
-              echo "== $url"; curl -sSLR -D hdr.txt -A "Mozilla/5.0" -o "$f" "$url"; grep -iE "^HTTP|last-modified|content-length" hdr.txt
-              if unzip -l "$f" >/dev/null 2>&1; then unzip -l "$f" | head -15; ok=1; break; fi
-            done
-            [ -z "$ok" ] && rm -f "$f"
-          done
-          ls -la
-      - name: Inspect
+          python ingest/mt_download.py mt_raw/wells.json
+          python ingest/std_mt.py mt_raw/wells.json /tmp/MT_fallback
+      - name: Stats
         run: |
-          cd p; pip install -q pyshp
           python - <<'PY'
-          import zipfile, glob, io, csv, re, collections, shapefile
-          for z in ["Wells.zip"]:
-              Z = zipfile.ZipFile(z); print("=====", z)
-              for i in Z.infolist():
-                  print("  ", i.filename, i.file_size, i.date_time)
-              for i in Z.infolist():
-                  n = i.filename.lower()
-                  if n.endswith((".csv", ".txt")):
-                      t = Z.read(i).decode("latin-1"); lines = t.splitlines(); print("  --", i.filename, len(lines), "lines"); print("\n".join("     " + l[:400] for l in lines[:4]))
-                      ds = re.findall(r"\b(\d{1,2})/(\d{1,2})/(20\d\d)\b", t); ys = collections.Counter(d[2] for d in ds); print("     years", sorted(ys.items())[-4:])
-                      iso = re.findall(r"\b(20\d\d)-(\d\d)-\d\d", t); print("     iso", sorted(collections.Counter(a for a, b in iso).items())[-4:])
-                  if n.endswith(".dbf"):
-                      Z.extract(i, "x")
-                      r = shapefile.Reader(dbf=open("x/" + i.filename, "rb"), encoding="latin-1")
-                      flds = [f[0] for f in r.fields[1:]]; print("  -- dbf", i.filename, len(r), flds)
-                      recs = r.records(); print("     first", list(recs[0])); print("     last", list(recs[-1]))
-                      ci = flds.index("Completed"); print("     completed sample", [x[ci] for x in recs[-5:]])
-                      import datetime
-                      def pd(v):
-                          v = str(v).strip(); m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", v)
-                          return (m[3], m[1].zfill(2)) if m else (v[:4], v[4:6]) if v[:4].isdigit() else None
-                      ys = collections.Counter(pd(x[ci])[0] for x in recs if pd(x[ci])); print("     completed years", sorted(ys.items())[-4:])
-                      print("     2026 completions by month", sorted(collections.Counter(pd(x[ci]) for x in recs if pd(x[ci]) and pd(x[ci])[0] == "2026").items()))
-                      for k, f in enumerate(flds):
-                          vals = [x[k] for x in recs]
-                          dates = [v for v in vals if hasattr(v, "year")]
-                          if dates: print("     date field", f, "max", max(dates), "n2026", sum(1 for d in dates if d.year == 2026))
-                          elif isinstance(vals[0], str) and len(set(vals)) < 60: print("     codes", f, collections.Counter(vals).most_common(40))
+          import glob, csv, collections
+          rows = [r for p in glob.glob("data/standard/MT_wells/*.csv") for r in csv.DictReader(open(p, encoding="utf-8"))]
+          C = collections.Counter
+          print("rows", len(rows), "counties", len({r["county_code"] for r in rows}), "unmapped", C(r["county_code"] for r in rows if r["county"] == r["county_code"]))
+          print("lat", min(float(r["lat"]) for r in rows), max(float(r["lat"]) for r in rows), "lon", min(float(r["lon"]) for r in rows), max(float(r["lon"]) for r in rows))
+          print("status", C(r["status"] for r in rows).most_common()); print("kind", C(r["kind"] for r in rows).most_common())
+          print("recent", C(r["recent"] for r in rows), "horiz", C(r["horizontal"] for r in rows), "td", sum(1 for r in rows if r["td"]))
+          print("newest", sorted((r["completion_date"], r["api"], r["name"], r["operator"]) for r in rows if r["completion_date"])[-5:])
+          print("accents", [r["name"] for r in rows if any(ord(c) > 127 for c in r["name"])][:5])
+          print("spudded", [(r["api"], r["name"], r["county"]) for r in rows if r["status"] == "drilling"][:6])
           PY
+      - run: python tests/test_mt.py | tail -2
+      - run: python ingest/build_app.py 2>&1 | tail -3
