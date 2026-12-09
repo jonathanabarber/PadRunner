@@ -1,0 +1,32 @@
+name: TEMP Tier 2 probe (delete before merge)
+on: { push: { branches: [tier2] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          python tools/probe_layer.py \
+            AR=https://gis.arkansas.gov/arcgis/rest/services/FEATURESERVICES/Utilities/FeatureServer/5 \
+            IN=https://gisdata.in.gov/server/rest/services/Hosted/OilAndGasWells/FeatureServer/0 \
+            VA=https://energy.virginia.gov/gis/rest/services/DGO/DGO_wellsAGOL/MapServer \
+            VA2=https://www.energy.virginia.gov/gis/rest/services/VGOB/DGO_wells_VGOB/MapServer \
+            MI=https://gisagoegle.state.mi.us/arcgis/rest/services/EGLE/GrmdOpenData/MapServer \
+            KY=https://kgs.uky.edu/arcgis/rest/services/KYOilGas/KYOilGasWells_SZ_OneLayer/MapServer/0 \
+            IL=https://maps.isgs.illinois.edu/arcgis/rest/services/ILOIL/Wells/MapServer/8 \
+            MS=https://gis.mississippi.edu/server/rest/services/UtilityTelecom/MS_Oil_n_Gas_Board_Wells_July_2025/MapServer/0
+      - name: NY CSV
+        run: |
+          curl -sSL -m 120 -A "PadRunner (github.com/jonathanabarber/PadRunner)" "https://data.ny.gov/api/views/szye-wmt3/rows.csv?accessType=DOWNLOAD" -o ny.csv -D h.txt; grep -iE "^HTTP|last-modified|content-length" h.txt; wc -l ny.csv; head -3 ny.csv
+          python -c "
+          import csv, collections; r = list(csv.DictReader(open('ny.csv'))); C = collections.Counter
+          print('cols', list(r[0].keys()))
+          for c in r[0]:
+              if any(k in c.lower() for k in ('status', 'type', 'slant', 'direction')): print('codes', c, C(x[c] for x in r).most_common(30))
+          for c in r[0]:
+              if 'date' in c.lower(): v = sorted(x[c][:10] for x in r if x[c]); print('dates', c, v[-2:] if v else None)
+          "
