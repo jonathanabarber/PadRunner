@@ -4,33 +4,39 @@ permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Codes
+      - run: time python ingest/arcgis_dump.py https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OC/MapServer/0 la_raw/wells.json 1000 2>&1 | grep -v "^  [0-9]*/"
+      - run: python ingest/std_la.py la_raw/wells.json && cat data/standard/LA_wells.meta.json
+      - name: Stats
         run: |
           python - <<'PY'
-          import json, urllib.request, urllib.parse, datetime
-          L = "https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OC/MapServer/0"
-          def g(**p):
-              q = L + "/query?" + urllib.parse.urlencode(dict(p, f="json"))
-              try: return json.load(urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": "Mozilla/5.0 PadRunner"}), timeout=180))
-              except Exception as e: return {"ERR": str(e)}
-          def grp(*flds):
-              st = g(where="1=1", groupByFieldsForStatistics=",".join(flds), outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": "OBJECTID", "outStatisticFieldName": "n"}]))
-              if "features" not in st: return st
-              out = []
-              for x in st["features"]:
-                  a = {k.upper(): v for k, v in x["attributes"].items()}
-                  out.append(tuple(a.get(k.upper()) for k in flds) + (a.get("N"),))
-              return sorted(out, key=lambda t: -(t[-1] or 0))
-          for f in [("LEGEND", "LEGEND_DESC"), ("WELL_STATUS_CODE",), ("PRODUCT_TYPE_CODE",), ("ORPHANED_FLAG",), ("ORPHAN_STATUS_CODE",), ("DIRWELL",), ("WELL_CLASS_TYPE_CODE",), ("OPERATION_TYPE_CODE",), ("CLASSIFICATION",), ("LW_REC_STATUS",)]:
-              r = grp(*f); print("codes", f, len(r) if isinstance(r, list) else "", str(r)[:4000])
-          for d in ("PERMIT_DATE", "SPUD_DATE", "ORIGINAL_COMPLETION_DATE", "WELL_STATUS_DATE", "GIS_UPD_DATE", "EFFECTIVE_DATE"):
-              st = g(where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": d, "outStatisticFieldName": "mx"}, {"statisticType": "count", "onStatisticField": d, "outStatisticFieldName": "n"}]))
-              try: a = {k.lower(): v for k, v in st["features"][0]["attributes"].items()}; print("date", d, datetime.datetime.utcfromtimestamp(a["mx"] / 1000), "n", a["n"])
-              except Exception: print("date", d, str(st)[:200])
-          print("null api", g(where="API_NUM IS NULL", returnCountOnly="true"), "null lat", g(where="SURFACE_LAT_DEC_DEG IS NULL OR SURFACE_LAT_DEC_DEG = 0", returnCountOnly="true"))
-          print("recent permits", [ (x["attributes"]["API_NUM"], x["attributes"]["WELL_NAME"], x["attributes"]["WELL_NUM"], x["attributes"]["LEGEND_DESC"], x["attributes"]["DIRWELL"]) for x in g(where="PERMIT_DATE > DATE '2026-10-01'", outFields="API_NUM,WELL_NAME,WELL_NUM,LEGEND_DESC,DIRWELL", resultRecordCount=8).get("features", [])])
+          import glob, csv, collections, json
+          rows = [r for p in glob.glob("data/standard/LA_wells/*.csv") for r in csv.DictReader(open(p))]
+          C = collections.Counter
+          print("rows", len(rows), "parishes", len({r["county_code"] for r in rows}), sorted(C((r["county_code"], r["county"]) for r in rows).items())[:70])
+          print("status", C(r["status"] for r in rows).most_common()); print("type", C(r["type"] for r in rows).most_common()); print("kind", C(r["kind"] for r in rows).most_common())
+          print("recent", C(r["recent"] for r in rows), "horiz", C(r["horizontal"] for r in rows), "td", sum(1 for r in rows if r["td"]), "spud", sum(1 for r in rows if r["spud_date"]), "serial", sum(1 for r in rows if r["permit_no"]))
+          print("newest spuds", sorted((r["spud_date"], r["api"], r["name"], r["operator"], r["status"], r["horizontal"]) for r in rows if r["spud_date"])[-6:])
+          print("drilling", [(r["api"], r["name"], r["spud_date"], r["horizontal"]) for r in rows if r["status"] == "drilling"][:6])
+          print("unknown types", C((r["status"], r["type"]) for r in rows if r["type"] == "unknown").most_common(8))
+          raw = json.load(open("la_raw/wells.json"))
+          from collections import Counter
+          print("unmapped legends", [(d, n) for d, n in Counter(f["a"].get("LEGEND_DESC") for f in raw).most_common() if d and not any(d.upper().startswith(p) for p, _ in __import__("sys").modules.setdefault("x", __import__("importlib").import_module("ingest.std_la") if False else None) or [])][:0])
           PY
+          python - <<'PY'
+          import json, sys, collections
+          sys.path.insert(0, "ingest"); import std_la
+          raw = json.load(open("la_raw/wells.json"))
+          C = collections.Counter(f["a"].get("LEGEND_DESC") or "" for f in raw)
+          print("legend -> mapping (top 60):")
+          for d, n in C.most_common(200):
+              u = " ".join(d.split()).upper()
+              if u.startswith(std_la.DROP): continue
+              st, t, o = std_la.classify(u)
+              if st == "unknown" or t in ("unknown", "other"): print("  ", n, repr(u), "->", st, t, o)
+          PY
+      - run: python ingest/build_app.py 2>&1 | tail -2

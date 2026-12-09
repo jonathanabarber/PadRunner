@@ -1,0 +1,27 @@
+name: Louisiana wells (nightly)
+on:
+  schedule: [{ cron: "29 12 * * *" }]     # ~6:29 AM Central, after SONRIS's ~4 AM Central GIS rebuild
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
+jobs:
+  la:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download LA SONRIS wells (free map service, ~250 pages)
+        run: python ingest/arcgis_dump.py https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OC/MapServer/0 la_raw/wells.json 1000
+      - name: Standard well table + app files
+        run: |
+          python ingest/std_la.py la_raw/wells.json
+          python ingest/build_app.py
+      - name: Save changes
+        run: |
+          git config user.name padrunner-bot; git config user.email actions@users.noreply.github.com
+          git add -A data/standard docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Louisiana wells $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done
