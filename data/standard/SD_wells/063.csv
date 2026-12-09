@@ -1,0 +1,738 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+SD,40-063-05001,Northern Ordinance 1 Government,Northern Ordinance 1 Government,,Northern Ordinance Inc.,063,Harding,,45.214689,-103.898086,,,other,dry,plug,3a,1944-06-14,1944-04-27,,1944-10-16,,0,South Dakota DANR,0
+SD,40-063-05002,Amerada 1 USA Holland,Amerada 1 USA Holland,,Amerada Petroleum Co.,063,Harding,,45.272647,-103.913485,,,other,dry,plug,209,1956-11-30,1956-12-01,,1956-12-11,,0,South Dakota DANR,0
+SD,40-063-05003,Texaco 1 Government Saterdal,Texaco 1 Government Saterdal,,Texaco Inc.,063,Harding,,45.280148,-103.342079,,,other,dry,plug,334,1963-01-03,1963-01-27,,1963-02-28,,0,South Dakota DANR,0
+SD,40-063-05004,Amerada 2 Short Pine Hills,Amerada 2 Short Pine Hills,,Amerada Petroleum Co.,063,Harding,,45.312737,-103.918622,,,other,dry,plug,123,1955-05-20,1955-05-31,,1955-06-11,,0,South Dakota DANR,0
+SD,40-063-05005,Amerada 1 Short Pine Hills,Amerada 1 Short Pine Hills,,Amerada Petroleum Co.,063,Harding,,45.337832,-103.927614,,,other,dry,plug,108,1954-08-06,1954-08-10,,1954-08-23,,0,South Dakota DANR,0
+SD,40-063-05006,Amerada 1 State A,Amerada 1 State A,,Amerada Petroleum Co.,063,Harding,,45.384645,-103.937845,,,other,dry,plug,110,1954-08-30,1954-08-30,,1954-09-13,,0,South Dakota DANR,0
+SD,40-063-05007,Amerada 1 USA Ellis Tract,Amerada 1 USA Ellis Tract,,Amerada Petroleum Co.,063,Harding,,45.416931,-103.938185,,,other,dry,plug,187,1956-05-25,1956-05-31,,1956-07-10,,0,South Dakota DANR,0
+SD,40-063-05008,Richfield 1 State A,Richfield 1 State A,,Richfield Oil Corp.,063,Harding,,45.437784,-103.641584,,,other,dry,plug,120,1955-02-07,1955-02-09,,1955-04-04,,0,South Dakota DANR,0
+SD,40-063-05009,Northern Ordinance 1 State,Northern Ordinance 1 State,,Northern Ordinance Inc.,063,Harding,,45.460334,-103.953544,,,other,dry,plug,3b,1943-09-10,1943-09-10,,1943-11-17,,0,South Dakota DANR,0
+SD,40-063-05010,Jones 1 State,Jones 1 State,,C. W. Jones,063,Harding,,45.482545,-103.963775,,,other,dry,plug,345,1963-09-26,1963-10-12,,1963-10-17,,0,South Dakota DANR,0
+SD,40-063-05012,Texaco 1 State A,Texaco 1 State A,,Texaco Inc.,063,Harding,,45.48565,-103.599395,,,other,dry,plug,313,1961-04-27,1961-04-26,,1961-06-15,,0,South Dakota DANR,0
+SD,40-063-05013,Shell 41-23 State,Shell 41-23 State,,Shell Oil Co.,063,Harding,,45.514647,-103.09736,,,other,dry,plug,224,1957-03-14,1957-03-20,,1957-05-01,,0,South Dakota DANR,0
+SD,40-063-05014,Hunt 1 State C,Hunt 1 State C,,Hunt Oil Co.,063,Harding,,45.515244,-103.969096,,,other,dry,plug,122,1955-05-13,1955-05-10,,1955-06-16,,0,South Dakota DANR,0
+SD,40-063-05015,Shell 32-31B Niemi,Shell 32-31B Niemi,,Shell Oil Co.,063,Harding,,45.65545,-103.55377,,,other,dry,plug,270,1959-02-27,1959-06-27,,1959-09-01,,0,South Dakota DANR,0
+SD,40-063-05016,Shell 32-27 Government,Shell 32-27 Government,,Shell Oil Co.,063,Harding,,45.670073,-103.491552,,,other,dry,plug,208,1956-11-17,1956-11-19,,1957-01-10,,0,South Dakota DANR,0
+SD,40-063-05017,Signal-Gulf 1 Olson,Signal-Gulf 1 Olson,,Signal Drilling and Exploration Inc.,063,Harding,,45.68754,-103.224817,,,other,dry,plug,280,1959-08-07,1959-08-11,,1959-09-21,,0,South Dakota DANR,0
+SD,40-063-05018,Shell 12-17B Johnson,Shell 12-17B Johnson,,Shell Oil Co.,063,Harding,,45.699101,-103.543383,,,other,dry,plug,294,1959-10-24,1959-10-23,,1959-11-20,,0,South Dakota DANR,0
+SD,40-063-05020,Shell 32-11A Seppala,Shell 32-11A Seppala,,Continental Resources Inc.,063,Harding,,45.713179,-103.593818,,,oil,plugged,plug,290,1959-09-02,1959-10-29,,1984-09-27,,0,South Dakota DANR,0
+SD,40-063-05021,SBRRU 12-11A,SBRRU,12-11A,Continental Resources Inc.,063,Harding,,45.713737,-103.6048,,,oil,active,well,1884,2008-10-01,2008-10-02,,,,0,South Dakota DANR,0
+SD,40-063-05022,Hunt 1 Peterson,Hunt 1 Peterson,,William H. Hunt Trust Estate,063,Harding,,45.717022,-103.809824,,,other,dry,plug,82,1953-06-15,1953-06-13,,1953-08-21,,0,South Dakota DANR,0
+SD,40-063-05023,Shell 34-2A Haivala SBRRU,Shell 34-2A Haivala SBRRU,,Continental Resources Inc.,063,Harding,,45.721221,-103.594177,,,injection,shut_in,swd,302,1960-01-19,1960-01-18,,,,0,South Dakota DANR,0
+SD,40-063-05024,Carter 1 Hendricks,Carter 1 Hendricks,,Carter Oil Co.,063,Harding,,45.727931,-103.72798,,,other,dry,plug,72,1952-12-23,1952-12-31,,1953-05-26,,0,South Dakota DANR,0
+SD,40-063-05025,Mid-America Minerals 1 Gardner,Mid-America Minerals 1 Gardner,,Mid-America Minerals Inc.,063,Harding,,45.727902,-103.707209,,,other,dry,plug,286,1959-09-02,1959-09-05,,1959-10-09,,0,South Dakota DANR,0
+SD,40-063-05026,Carter 1-A Hendricks,Carter 1-A Hendricks,,Carter Oil Co.,063,Harding,,45.728193,-103.728012,,,other,dry,plug,72-b,1953-12-23,1953-06-08,,1953-08-10,,0,South Dakota DANR,0
+SD,40-063-05027,Shell 12-3B Brown,Shell 12-3B Brown,,Shell Oil Co.,063,Harding,,45.727969,-103.501971,,,other,dry,plug,285,1959-08-28,1959-09-02,,1959-10-14,,0,South Dakota DANR,0
+SD,40-063-05028,Koch 34-31 WBRRU,Koch 34-31 WBRRU,,Continental Resources Inc.,063,Harding,,45.735096,-103.673134,,,swd,plugged,plug,1219,1982-07-29,1982-08-09,,1990-07-12,,0,South Dakota DANR,0
+SD,40-063-05029,Shell 32-32 Travers,Shell 32-32 Travers,,Shell Oil Co.,063,Harding,,45.742388,-103.652913,,,other,dry,plug,288,1959-09-02,1959-11-23,,1961-03-24,,0,South Dakota DANR,0
+SD,40-063-05030,SBRRU 14-28,SBRRU,14-28,Continental Resources Inc.,063,Harding,,45.749266,-103.642599,,,oil,shut_in,well,269,1959-02-27,1959-03-01,,,,0,South Dakota DANR,0
+SD,40-063-05031,Shell 34-29 Johnson,Shell 34-29 Johnson,,Continental Resources Inc.,063,Harding,,45.749571,-103.653015,,,oil,plugged,plug,289,1959-09-02,1959-10-10,,1961-03-19,,0,South Dakota DANR,0
+SD,40-063-05032,Shell 12-28 State,Shell 12-28 State,,Shell Oil Co.,063,Harding,,45.75676,-103.642076,,,other,dry,plug,298,1959-12-10,1959-12-20,,1960-01-22,,0,South Dakota DANR,0
+SD,40-063-05033,Shell Carter 1 Clarkson Hansen,Shell Carter 1 Clarkson Hansen,,Shell Oil Co.,063,Harding,,45.760323,-103.75132,,,other,dry,plug,119,1955-02-01,1955-02-06,,1955-04-05,,0,South Dakota DANR,0
+SD,40-063-05034,Ohio Oil 1 Evenson,Ohio Oil 1 Evenson,,The Ohio Oil Co.,063,Harding,,45.760567,-104.014365,,,other,dry,plug,185,1956-05-09,1956-05-16,,1956-07-08,,0,South Dakota DANR,0
+SD,40-063-05035,Clarkson Schlaikjer 1 Clarkson,Clarkson Schlaikjer 1 Clarkson,,A. L. Schlaikjer,063,Harding,,45.764251,-103.71298,,,other,dry,plug,306,1960-05-06,1960-05-09,,1960-07-07,,0,South Dakota DANR,0
+SD,40-063-05036,Clarkson Schlaikjer 1 Government,Clarkson Schlaikjer 1 Government,,A. L. Schlaikjer,063,Harding,,45.77126,-103.719164,,,oil,plugged,plug,262,1958-08-07,1958-09-01,,1975-06-23,,0,South Dakota DANR,0
+SD,40-063-05037,WBRRU 32-23H,WBRRU,32-23H,Continental Resources Inc.,063,Harding,,45.771442,-103.714135,,,oil,active,well,1759,2005-07-29,2005-08-24,,,,0,South Dakota DANR,0
+SD,40-063-05038,Shell 12-20 State BRRU,Shell 12-20 State BRRU,,Continental Resources Inc.,063,Harding,,45.771291,-103.662949,,,oil,plugged,plug,296,1959-12-08,1959-12-11,,1991-07-12,,0,South Dakota DANR,0
+SD,40-063-05039,Mid America 3-16 State BRRU,Mid America 3-16 State BRRU,,Continental Resources Inc.,063,Harding,,45.778041,-103.632301,,,oil,active,well,1751,2005-06-07,2005-06-05,,,,0,South Dakota DANR,0
+SD,40-063-05040,Shell 14-15 State BRRU,Shell 14-15 State BRRU,,Continental Resources Inc.,063,Harding,,45.778159,-103.622434,,,injection,plugged,plug,300,1960-01-11,1960-01-07,,1990-04-18,,0,South Dakota DANR,0
+SD,40-063-05041,Shell 14-17 State,Shell 14-17 State,,Continental Resources Inc.,063,Harding,,45.778869,-103.663415,,,oil,plugged,plug,279,1959-07-06,1959-08-16,,1978-08-25,,0,South Dakota DANR,0
+SD,40-063-05042,BRRU 14-16H,BRRU,14-16H,Continental Resources Inc.,063,Harding,,45.778467,-103.64227,,,oil,shut_in,well,1853,2008-01-15,2008-02-05,,,,0,South Dakota DANR,0
+SD,40-063-05043,Mid America 1-17 State,Mid America 1-17 State,,Continental Resources Inc.,063,Harding,,45.781928,-103.648046,,,oil,plugged,plug,259,1958-06-07,1958-08-15,,1994-01-24,,0,South Dakota DANR,0
+SD,40-063-05044,Shell 32-16 State BRRU,Shell 32-16 State BRRU,,Continental Resources Inc.,063,Harding,,45.785718,-103.632348,,,oil,active,well,101,1954-01-26,1954-01-31,,,,0,South Dakota DANR,0
+SD,40-063-05045,Shell 32-17 Graves,Shell 32-17 Graves,,Continental Resources Inc.,063,Harding,,45.78591,-103.652454,,,oil,plugged,plug,214,1957-01-12,1957-05-01,,1960-09-01,,0,South Dakota DANR,0
+SD,40-063-05046,Mid America 2-16 State BRRU,Mid America 2-16 State BRRU,,Continental Resources Inc.,063,Harding,,45.785708,-103.642675,,,injection,plugged,plug,274,1959-05-18,1959-05-16,,2025-12-15,,0,South Dakota DANR,0
+SD,40-063-05048,Carter Argo 1 State,Carter Argo 1 State,,Carter Oil Co.,063,Harding,,45.785811,-103.725475,,,other,dry,plug,293,1959-09-24,1959-09-25,,1960-09-24,,0,South Dakota DANR,0
+SD,40-063-05049,Koch 32-17R Graves,Koch 32-17R Graves,,Continental Resources Inc.,063,Harding,,45.785927,-103.653454,,,oil,plugged,plug,275,1959-05-27,1959-05-29,,1978-08-25,,0,South Dakota DANR,0
+SD,40-063-05050,Shell 32-17D State,Shell 32-17D State,,Shell Oil Co.,063,Harding,,45.785325,-103.527933,,,other,dry,plug,299,1959-12-21,1959-12-29,,1960-03-02,,0,South Dakota DANR,0
+SD,40-063-05051,BRRU 12-17H,BRRU,12-17H,Continental Resources Inc.,063,Harding,,45.786027,-103.66339,,,oil,active,well,1812,2006-12-20,2007-07-29,,,,0,South Dakota DANR,0
+SD,40-063-05052,BRRU 34-9 (Discovery Well),BRRU 34-9 (Discovery Well),,Continental Resources Inc.,063,Harding,,45.792924,-103.632263,,,oil,plugged,plug,89,1953-08-07,1953-08-27,,2014-11-10,,0,South Dakota DANR,0
+SD,40-063-05053,BRRU State 14-9,BRRU State,14-9,Continental Resources Inc.,063,Harding,,45.792826,-103.642296,,,oil,active,well,1762,2005-08-25,2006-04-11,,,,0,South Dakota DANR,0
+SD,40-063-05054,Shell 32-9 State BRRU,Shell 32-9 State BRRU,,Continental Resources Inc.,063,Harding,,45.799717,-103.632669,,,oil,plugged,plug,283,1959-08-10,1959-09-24,,1980-02-27,,0,South Dakota DANR,0
+SD,40-063-05055,Shell 32-8 State BRRU,Shell 32-8 State BRRU,,Continental Resources Inc.,063,Harding,,45.800068,-103.652354,,,oil,plugged,plug,282,1959-08-10,1959-10-04,,1993-07-29,,0,South Dakota DANR,0
+SD,40-063-05056,Shell 14-4 Johnson,Shell 14-4 Johnson,,Shell Oil Co.,063,Harding,,45.80725,-103.146327,,,other,dry,plug,215,1957-01-12,1957-01-20,,1957-03-19,,0,South Dakota DANR,0
+SD,40-063-05057,Phillips 1 Thune,Phillips 1 Thune,,Continental Resources Inc.,063,Harding,,45.807417,-103.653072,,,oil,active,well,335,1963-04-23,1963-04-29,,,,0,South Dakota DANR,0
+SD,40-063-05058,Phillips 2 Thune,Phillips 2 Thune,,Prima Exploration Inc.,063,Harding,,45.807464,-103.66325,,,oil,plugged,plug,339,1963-08-07,1963-08-13,,2002-10-22,,0,South Dakota DANR,0
+SD,40-063-05059,State Clarkson 14-4,State Clarkson,14-4,Continental Resources Inc.,063,Harding,,45.807616,-103.643138,,,oil,active,well,1851,2008-01-11,2008-03-10,,,,0,South Dakota DANR,0
+SD,40-063-05060,Zapata 32-4 Clarkson,Zapata 32-4 Clarkson,,Pennzoil Co.,063,Harding,,45.814933,-103.633195,,,other,dry,plug,336,1963-06-10,1963-06-16,,1963-07-10,,0,South Dakota DANR,0
+SD,40-063-05061,Cardinal Sun Clarkson 1 STATE,Cardinal Sun Clarkson 1 STATE,,Cardinal Petroleum Co.,063,Harding,,45.814646,-103.683965,,,oil,plugged,plug,304,1960-03-18,1960-03-24,,1968-06-01,,0,South Dakota DANR,0
+SD,40-063-05062,Shell 12-35F State,Shell 12-35F State,,Shell Oil Co.,063,Harding,,45.829222,-103.601552,,,other,dry,plug,295,1959-12-02,1959-11-29,,1959-12-29,,0,South Dakota DANR,0
+SD,40-063-05063,Sun 1 Gregg Government,Sun 1 Gregg Government,,Sun Oil Co.,063,Harding,,45.854587,-103.508514,,,other,dry,plug,170,1955-11-12,1955-12-07,,1956-02-22,,0,South Dakota DANR,0
+SD,40-063-05064,Cardinal 1 Travers,Cardinal 1 Travers,,Cardinal Petroleum Co.,063,Harding,,45.865171,-103.523888,,,other,dry,plug,292,1959-09-10,1959-09-14,,1959-11-05,,0,South Dakota DANR,0
+SD,40-063-05065,Mule Creek Oil 1-1116 State,Mule Creek Oil 1-1116 State,,"Mule Creek Oil Co., Inc.",063,Harding,,45.87607,-103.766952,,,other,dry,plug,358,1964-02-25,1964-03-26,,1964-06-14,,0,South Dakota DANR,0
+SD,40-063-05067,Stanolind 1 Clark,Stanolind 1 Clark,,Stanolind Oil and Gas Co.,063,Harding,,45.890522,-103.833651,,,other,dry,plug,103,1954-03-29,1954-04-09,,1954-06-11,,0,South Dakota DANR,0
+SD,40-063-05068,Mobil F21-9-G Willet,Mobil F21-9-G Willet,,Mobil Producing Co.,063,Harding,,45.891113,-104.008848,,,other,dry,plug,231,1957-05-03,1957-05-15,,1957-06-23,,0,South Dakota DANR,0
+SD,40-063-05069,Signal 1 State,Signal 1 State,,Signal Drilling and Exploration Inc.,063,Harding,,45.908569,-103.812769,,,other,dry,plug,310,1960-10-28,1960-11-02,,1960-12-06,,0,South Dakota DANR,0
+SD,40-063-05070,Phillips 1 Njos A,Phillips 1 Njos A,,Phillips Petroleum Co.,063,Harding,,45.916343,-103.74658,,,other,dry,plug,357,1964-02-10,1964-02-20,,1964-04-15,,0,South Dakota DANR,0
+SD,40-063-05121,Pennzoil 32-10A Tilus SBRRU,Pennzoil 32-10A Tilus SBRRU,,Continental Resources Inc.,063,Harding,,45.713591,-103.615577,,,injection,shut_in,swd,407,1965-11-18,1965-11-21,,,,0,South Dakota DANR,0
+SD,40-063-05122,Gulf 1 Custer Federal,Gulf 1 Custer Federal,,Gulf Oil Corp.,063,Harding,,45.258124,-104.035229,,,other,dry,plug,387,1965-05-12,1965-05-23,,1965-05-31,,0,South Dakota DANR,0
+SD,40-063-05123,Sinclair 1 White,Sinclair 1 White,,Sinclair Oil and Gas Co.,063,Harding,,45.22181,-103.250736,,,other,dry,plug,410,1966-02-23,1966-03-01,,1966-04-10,,0,South Dakota DANR,0
+SD,40-063-05124,SBRRU 14-11A,SBRRU,14-11A,Continental Resources Inc.,063,Harding,,45.706176,-103.604744,,,oil,active,well,1763,2005-08-31,2005-09-14,,,,0,South Dakota DANR,0
+SD,40-063-05125,Pennzoil 12-8 Graves,Pennzoil 12-8 Graves,,Continental Resources Inc.,063,Harding,,45.799861,-103.663829,,,oil,plugged,plug,400,1965-09-02,1965-09-22,,1988-03-22,,0,South Dakota DANR,0
+SD,40-063-05126,"Kennedy and Miller 1, 2","Kennedy and Miller 1,",2,Kennedy and Miller Co.,063,Harding,,45.659145,-103.99525,,,other,dry,plug,H32-3,1932-09-08,1932-08-03,,1932-10-01,,0,South Dakota DANR,0
+SD,40-063-05127,Miller 1,Miller,1,"From USGS Files, Newcastle",063,Harding,,45.550643,-103.979406,,,other,dry,plug,H37-1,,1937-01-01,,,,0,South Dakota DANR,0
+SD,40-063-05128,State Royalty 1 State,State Royalty 1 State,,State Royalty Petroleum Co.,063,Harding,,45.48215,-103.964207,,,other,dry,plug,H40-5,,1939-09-02,,1940-02-05,,0,South Dakota DANR,0
+SD,40-063-05129,Gas Development 1 Government Lelivelt,Gas Development 1 Government Lelivelt,,Bulldog Oil and Gas Co.,063,Harding,,45.880551,-103.799437,,,other,dry,plug,H28-2,,1928-08-03,,1928-12-01,,0,South Dakota DANR,0
+SD,40-063-05130,White MDU 1,White MDU,1,J. Egerer,063,Harding,,45.886889,-103.802493,,,other,dry,plug,H28-3,,,,,,0,South Dakota DANR,0
+SD,40-063-20001,Miami 1 Painters,Miami 1 Painters,,Miami Oil Producers Inc.,063,Harding,,45.753267,-103.833835,,,other,dry,plug,424,1967-07-03,1967-07-04,,1967-07-23,,0,South Dakota DANR,0
+SD,40-063-20002,Champlin 1 Clarkson,Champlin 1 Clarkson,,Champlin Petroleum Co.,063,Harding,,45.771175,-103.7359,,,oil,plugged,plug,433,1968-05-23,1968-06-07,,1969-06-17,,0,South Dakota DANR,0
+SD,40-063-20003,Harrison 16-1 McBride State,Harrison 16-1 McBride State,,S. G. Harrison,063,Harding,,45.258274,-103.887698,,,other,dry,plug,435,1968-07-16,1968-07-16,,1968-07-23,,0,South Dakota DANR,0
+SD,40-063-20004,Harrison 1 Fox,Harrison 1 Fox,,S. G. Harrison,063,Harding,,45.341549,-103.632094,,,other,dry,plug,436,1968-07-16,1968-07-26,,1968-07-31,,0,South Dakota DANR,0
+SD,40-063-20005,Harrison 16-1 State 20-6,Harrison 16-1 State,20-6,S. G. Harrison,063,Harding,,45.691717,-103.398444,,,other,dry,plug,437,1968-07-16,1968-08-02,,1968-08-06,,0,South Dakota DANR,0
+SD,40-063-20006,Christensen and Wheatley 1 Junek,Christensen and Wheatley 1 Junek,,C. L. Christensen Jr. and T. F. Wheatley,063,Harding,,45.244074,-103.525626,,,other,dry,plug,441,1968-08-14,1968-08-12,,1968-08-16,,0,South Dakota DANR,0
+SD,40-063-20008,Consolidated Oil 8-22-3-2 Federal,Consolidated Oil 8-22-3-2 Federal,,Consolidated Oil and Gas Inc.,063,Harding,,45.890547,-103.777374,,,other,dry,plug,444,1968-08-30,1968-09-06,,1968-09-29,,0,South Dakota DANR,0
+SD,40-063-20009,Consolidated Oil 33-23-3-13 Njos,Consolidated Oil 33-23-3-13 Njos,,Consolidated Oil and Gas Inc.,063,Harding,,45.908576,-103.766948,,,other,dry,plug,451,1964-08-04,1964-10-04,,1968-11-03,,0,South Dakota DANR,0
+SD,40-063-20010,Harrison 1 Ludlow Grazing Assoc. A,Harrison 1 Ludlow Grazing Assoc. A,,S. G. Harrison,063,Harding,,45.616046,-103.358313,,,other,dry,plug,461,1968-12-06,1968-12-12,,1968-12-21,,0,South Dakota DANR,0
+SD,40-063-20011,Murfin and Harrison 1 Truman,Murfin and Harrison 1 Truman,,Murfin Drilling Co. and S. G. Harrison,063,Harding,,45.305434,-103.66272,,,other,dry,plug,462,1968-12-06,1969-01-08,,1969-01-12,,0,South Dakota DANR,0
+SD,40-063-20012,Murfin 1 State,Murfin 1 State,,Murfin Drilling Co.,063,Harding,,45.500065,-103.938353,,,other,dry,plug,467,1968-12-31,1968-12-27,,1969-02-07,,0,South Dakota DANR,0
+SD,40-063-20013,Murfin and Harrison 1 Davis,Murfin and Harrison 1 Davis,,Murfin Drilling Co. and S. G. Harrison,063,Harding,,45.359453,-103.948048,,,other,dry,plug,468,1968-12-31,1969-01-15,,1969-01-20,,0,South Dakota DANR,0
+SD,40-063-20014,Murfin 1 Johnson-Lund,Murfin 1 Johnson-Lund,,Murfin Drilling Co.,063,Harding,,45.239946,-103.929478,,,other,dry,plug,469,1969-01-10,1969-02-02,,1969-02-06,,0,South Dakota DANR,0
+SD,40-063-20015,Southern Minerals 1-8 Orwick,Southern Minerals 1-8 Orwick,,Southern Minerals Corp.,063,Harding,,45.276331,-103.652572,,,other,dry,plug,473,1969-04-24,1969-04-24,,1969-04-29,,0,South Dakota DANR,0
+SD,40-063-20016,Union Oil 1 State 217,Union Oil 1 State,217,Union Oil Co. of California,063,Harding,,45.215013,-103.33199,,,other,dry,plug,502,1969-08-11,1969-08-19,,1969-09-24,,0,South Dakota DANR,0
+SD,40-063-20017,Union Oil 1 USA 664,Union Oil 1 USA,664,Union Oil Co. of California,063,Harding,,45.232898,-103.902233,,,other,dry,plug,503,1969-08-11,1969-08-11,,1969-08-16,,0,South Dakota DANR,0
+SD,40-063-20018,Harrison 1 Hollister,Harrison 1 Hollister,,S. G. Harrison,063,Harding,,45.22946,-103.484734,,,other,dry,plug,504,1969-08-25,1969-09-15,,1969-09-20,,0,South Dakota DANR,0
+SD,40-063-20019,Harrison 1 Cather Clanton,Harrison 1 Cather Clanton,,S. G. Harrison,063,Harding,,45.330857,-103.596362,,,other,dry,plug,509,1969-09-19,1969-09-23,,1969-09-27,,0,South Dakota DANR,0
+SD,40-063-20020,Southern Minerals 1-11 Burke,Southern Minerals 1-11 Burke,,Southern Minerals Corp.,063,Harding,,45.269145,-103.673043,,,other,dry,plug,510,1969-09-24,1969-09-25,,1969-09-28,,0,South Dakota DANR,0
+SD,40-063-20021,Harrison 2 Cather Clanton,Harrison 2 Cather Clanton,,S. G. Harrison,063,Harding,,45.327145,-103.469295,,,other,dry,plug,512,1969-09-26,1969-09-28,,1969-10-01,,0,South Dakota DANR,0
+SD,40-063-20022,Murfin Miller 1 Catron,Murfin Miller 1 Catron,,Murfin Drilling Co. and Shelley-Miller,063,Harding,,45.52901,-103.984766,,,other,dry,plug,514,1969-10-01,1969-09-04,,1969-10-09,,0,South Dakota DANR,0
+SD,40-063-20023,Harrison 1 Van Horn,Harrison 1 Van Horn,,S. G. Harrison,063,Harding,,45.272957,-103.585851,,,other,dry,plug,518,1969-10-09,1969-10-13,,1969-10-15,,0,South Dakota DANR,0
+SD,40-063-20024,Occidental 1 Norreg Government,Occidental 1 Norreg Government,,Occidental Petroleum Corp.,063,Harding,,45.846958,-103.492973,,,other,dry,plug,519,1969-10-13,1969-10-11,,1969-11-12,,0,South Dakota DANR,0
+SD,40-063-20025,Harrison 1 Blair,Harrison 1 Blair,,S. G. Harrison,063,Harding,,45.619533,-103.650129,,,other,dry,plug,520,1969-10-14,1969-10-19,,1969-10-24,,0,South Dakota DANR,0
+SD,40-063-20026,Harrison 1 Norris Grain,Harrison 1 Norris Grain,,S. G. Harrison,063,Harding,,45.648352,-103.404314,,,other,dry,plug,521,1969-10-24,1969-10-28,,1969-11-05,,0,South Dakota DANR,0
+SD,40-063-20027,Harrison 1 Bullington Federal,Harrison 1 Bullington Federal,,S. G. Harrison,063,Harding,,45.301555,-103.606564,,,other,dry,plug,532,1969-10-31,1969-11-05,,1969-11-09,,0,South Dakota DANR,0
+SD,40-063-20029,Harrison 1 Matson,Harrison 1 Matson,,S. G. Harrison,063,Harding,,45.352559,-103.551131,,,other,dry,plug,535,1969-11-07,1969-11-10,,1969-11-19,,0,South Dakota DANR,0
+SD,40-063-20030,Consolidated Oil 1-21 Federal,Consolidated Oil 1-21 Federal,,Consolidated Oil and Gas Inc.,063,Harding,,45.857947,-103.7664,,,other,dry,plug,544,1969-11-20,1969-12-04,,1970-01-21,,0,South Dakota DANR,0
+SD,40-063-20031,Ladd 1 Laflin,Ladd 1 Laflin,,Ladd Petroleum Corp.,063,Harding,,45.456682,-103.219905,,,other,dry,plug,547,1969-12-17,1970-01-10,,1970-02-05,,0,South Dakota DANR,0
+SD,40-063-20032,Harrison 1 Junek,Harrison 1 Junek,,S. G. Harrison,063,Harding,,45.229781,-103.53066,,,other,dry,plug,549,1969-12-22,1970-01-20,,1970-01-26,,0,South Dakota DANR,0
+SD,40-063-20033,Harrison 1-36 State 15-4,Harrison 1-36 State,15-4,S. G. Harrison,063,Harding,,45.218504,-103.570706,,,other,dry,plug,551,1970-01-28,1970-02-04,,1970-02-09,,0,South Dakota DANR,0
+SD,40-063-20034,Cardinal 1 Arithson,Cardinal 1 Arithson,,Cardinal Petroleum Co.,063,Harding,,45.941702,-103.643324,,,other,dry,plug,563,1970-06-22,1970-06-29,,1970-08-07,,0,South Dakota DANR,0
+SD,40-063-20035,Placid 17-16 State,Placid 17-16 State,,Placid Oil Co.,063,Harding,,45.431493,-103.40491,,,other,dry,plug,587,1970-08-17,1970-08-17,,1970-08-21,,0,South Dakota DANR,0
+SD,40-063-20036,Harrison 1-25 Matchett Federal,Harrison 1-25 Matchett Federal,,S. G. Harrison,063,Harding,,45.229343,-103.816016,,,other,dry,plug,588,1970-08-19,1970-08-24,,1970-08-29,,0,South Dakota DANR,0
+SD,40-063-20037,Placid 15-13 State,Placid 15-13 State,,Placid Oil Co.,063,Harding,,45.431113,-103.502044,,,other,dry,plug,589,1970-08-24,1970-08-22,,1970-08-27,,0,South Dakota DANR,0
+SD,40-063-20038,Placid 30-13 Van Horn,Placid 30-13 Van Horn,,Placid Oil Co.,063,Harding,,45.40263,-103.564012,,,other,dry,plug,590,1970-08-27,1970-08-28,,1970-09-01,,0,South Dakota DANR,0
+SD,40-063-20039,Harrison 1-10 State16-2,Harrison 1-10,State16-2,S. G. Harrison,063,Harding,,45.369918,-103.861973,,,other,dry,plug,591,1970-08-28,1970-09-02,,1970-09-07,,0,South Dakota DANR,0
+SD,40-063-20040,Placid 27-4 State,Placid 27-4 State,,Placid Oil Co.,063,Harding,,45.499853,-103.502629,,,other,dry,plug,592,1970-09-01,1970-09-01,,1970-09-05,,0,South Dakota DANR,0
+SD,40-063-20041,Placid 28-3 Schuck,Placid 28-3 Schuck,,Placid Oil Co.,063,Harding,,45.326978,-103.398357,,,other,dry,plug,593,1970-09-04,1970-09-06,,1970-09-10,,0,South Dakota DANR,0
+SD,40-063-20042,Placid 23-16 Orwick,Placid 23-16 Orwick,,Placid Oil Co.,063,Harding,,45.244054,-103.347683,,,other,dry,plug,596,1970-09-18,1970-09-10,,1970-09-14,,0,South Dakota DANR,0
+SD,40-063-20043,Depco 42-27 Federal,Depco 42-27 Federal,,Journey Operating LLC,063,Harding,,45.841816,-103.481654,,,swd,plugged,plug,615,1970-12-01,1970-12-15,,2003-12-05,,0,South Dakota DANR,0
+SD,40-063-20044,Harrison 1-16 State 15-5,Harrison 1-16 State,15-5,S. G. Harrison,063,Harding,,45.269245,-103.510208,,,other,dry,plug,616,1970-12-03,1970-12-04,,1970-12-07,,0,South Dakota DANR,0
+SD,40-063-20045,Harrison 1 Johnson and Sons,Harrison 1 Johnson and Sons,,S. G. Harrison,063,Harding,,45.218574,-103.546029,,,other,dry,plug,619,1970-12-15,1970-12-18,,1970-12-23,,0,South Dakota DANR,0
+SD,40-063-20046,Schlaikjer 1 Painter,Schlaikjer 1 Painter,,A. L. Schlaikjer Jr.,063,Harding,,45.811912,-103.875239,,,other,dry,plug,634,1971-07-14,1971-08-30,,1971-09-04,,0,South Dakota DANR,0
+SD,40-063-20048,Texaco 1 White,Texaco 1 White,,Texaco Inc.,063,Harding,,45.286749,-103.271112,,,other,dry,plug,639,1971-09-09,1971-09-09,,1971-09-15,,0,South Dakota DANR,0
+SD,40-063-20049,DEPCO 23-22 Gruse Federal,DEPCO 23-22 Gruse Federal,,DEPCO Inc.,063,Harding,,45.680876,-103.496763,,,other,dry,plug,645,1971-09-28,1971-10-11,,1971-11-09,,0,South Dakota DANR,0
+SD,40-063-20050,Hunt 1 USA,Hunt 1 USA,,L. Hunt,063,Harding,,45.713278,-103.619614,,,other,dry,plug,648,1971-11-30,1971-12-14,,1971-12-20,,0,South Dakota DANR,0
+SD,40-063-20051,Hunt 1 Travers,Hunt 1 Travers,,L. Hunt,063,Harding,,45.760409,-103.668495,,,other,dry,plug,649,1971-11-30,1971-12-06,,1971-12-12,,0,South Dakota DANR,0
+SD,40-063-20052,Hunt 1 USA Chilcoat,Hunt 1 USA Chilcoat,,L. Hunt,063,Harding,,45.800181,-103.715094,,,other,dry,plug,650,1971-11-30,1971-12-21,,1971-12-31,,0,South Dakota DANR,0
+SD,40-063-20053,DEPCO 41-5 Janvrin,DEPCO 41-5 Janvrin,,DEPCO Inc.,063,Harding,,45.904762,-103.526586,,,other,dry,plug,653,1971-12-17,1971-12-22,,1972-01-27,,0,South Dakota DANR,0
+SD,40-063-20054,Harrison 1 Mayble Noyce Counts,Harrison 1 Mayble Noyce Counts,,S. G. Harrison,063,Harding,,45.233006,-103.575669,,,other,dry,plug,654,1971-12-29,1972-01-05,,1972-01-09,,0,South Dakota DANR,0
+SD,40-063-20056,Phillips 1 B Thomas WSW,Phillips 1 B Thomas WSW,,Continental Resources Inc.,063,Harding,,45.825355,-103.662735,,,water_supply,active,ws,659,1972-05-02,1972-06-03,,,,0,South Dakota DANR,0
+SD,40-063-20057,Murfin 1-23 State,Murfin 1-23 State,,Murfin Drilling Co.,063,Harding,,45.503782,-103.963792,,,other,dry,plug,661,1972-06-27,1972-07-15,,1973-09-14,,0,South Dakota DANR,0
+SD,40-063-20058,Harrison 1-11 State 15-3,Harrison 1-11 State,15-3,S. G. Harrison,063,Harding,,45.276449,-103.71888,,,other,dry,plug,662,1972-06-30,1972-07-09,,1972-07-13,,0,South Dakota DANR,0
+SD,40-063-20059,Harrison 1 Brengle,Harrison 1 Brengle,,S. G. Harrison,063,Harding,,45.630228,-103.425002,,,other,dry,plug,663,1972-07-14,1972-07-21,,1972-07-26,,0,South Dakota DANR,0
+SD,40-063-20060,Harrison 1 Smith,Harrison 1 Smith,,S. G. Harrison,063,Harding,,45.659332,-103.481187,,,other,dry,plug,664,1972-07-26,1972-07-28,,1972-08-03,,0,South Dakota DANR,0
+SD,40-063-20061,Harrison 2 Blair,Harrison 2 Blair,,S. G. Harrison,063,Harding,,45.637548,-103.676621,,,other,dry,plug,669,1972-08-04,1972-08-14,,1972-08-18,,0,South Dakota DANR,0
+SD,40-063-20062,Murfin 2-11 State,Murfin 2-11 State,,Murfin Drilling Co.,063,Harding,,45.276703,-103.724225,,,other,dry,plug,670,1972-08-16,1972-08-09,,1973-09-13,,0,South Dakota DANR,0
+SD,40-063-20063,Quadrant 33-28 Buckley,Quadrant 33-28 Buckley,,Wellstar Corp.,063,Harding,,45.926722,-103.632608,,,oil,plugged,plug,675,1972-10-19,1972-11-16,,1995-10-13,,0,South Dakota DANR,0
+SD,40-063-20064,Luff 41-22 Otterness,Luff 41-22 Otterness,,Luff Exploration Co.,063,Harding,,45.943394,-103.482643,,,oil,active,well,1714,2004-09-21,2004-09-25,,,,0,South Dakota DANR,0
+SD,40-063-20065,Montana-Dakota 31X-1 State,Montana-Dakota 31X-1 State,,Montana-Dakota Utilities Co.,063,Harding,,45.469908,-103.943249,,,other,dry,plug,681,1973-05-16,1973-06-14,,1973-06-22,,0,South Dakota DANR,0
+SD,40-063-20066,Luff 33-20 Ferkingstad,Luff 33-20 Ferkingstad,,Luff Exploration Co.,063,Harding,,45.940509,-103.528151,,,oil,active,well,1693,2003-05-08,2003-06-03,,,,0,South Dakota DANR,0
+SD,40-063-20067,Anadarko 1A Kloyda,Anadarko 1A Kloyda,,Anadarko Production Co.,063,Harding,,45.763759,-103.218651,,,other,dry,plug,683,1973-06-14,1973-06-06,,1973-07-05,,0,South Dakota DANR,0
+SD,40-063-20068,McCutchin 1-16 Placid State,McCutchin 1-16 Placid State,,Sands Oil Co.,063,Harding,,45.269234,-103.770571,,,gas,plugged,plug,890,1978-09-29,1978-09-28,,2020-09-16,,0,South Dakota DANR,0
+SD,40-063-20069,Harrison 1 Norris Grain A,Harrison 1 Norris Grain A,,S. G. Harrison,063,Harding,,45.662667,-103.434567,,,other,dry,plug,688,1973-06-26,1973-07-03,,1973-07-07,,0,South Dakota DANR,0
+SD,40-063-20070,Harrison 1 Neilo Oja,Harrison 1 Neilo Oja,,S. G. Harrison,063,Harding,,45.601834,-103.624741,,,other,dry,plug,689,1973-07-12,1973-07-13,,1973-07-17,,0,South Dakota DANR,0
+SD,40-063-20071,Thune A-1,Thune,A-1,Continental Resources Inc.,063,Harding,,45.829913,-103.672753,,,oil,active,well,1724,2005-03-16,2005-05-09,,,,0,South Dakota DANR,0
+SD,40-063-20072,Luff 1-6 Travers,Luff 1-6 Travers,,Luff Exploration Co.,063,Harding,,45.894123,-103.547884,,,oil,active,well,1732,2005-04-18,2005-05-07,,,,0,South Dakota DANR,0
+SD,40-063-20073,Luff-Hanover 1-7 Kalisiak,Luff-Hanover 1-7 Kalisiak,,Luff Exploration Co.,063,Harding,,45.888858,-103.433437,,,other,dry,plug,694,1973-11-14,1973-11-04,,1973-12-04,,0,South Dakota DANR,0
+SD,40-063-20074,Luff-Hanover 1-7 Travers,Luff-Hanover 1-7 Travers,,Luff Exploration Co.,063,Harding,,45.890102,-103.549475,,,other,dry,plug,695,1973-12-26,1974-01-28,,1974-02-20,,0,South Dakota DANR,0
+SD,40-063-20075,Luff-Hanover 1-7A Travers,Luff-Hanover 1-7A Travers,,Luff Exploration Co.,063,Harding,,45.890107,-103.548519,,,oil,active,well,697,1974-05-13,1974-05-12,,,,0,South Dakota DANR,0
+SD,40-063-20076,Luff-Hanover 1-23 Brown,Luff-Hanover 1-23 Brown,,Luff Exploration Co.,063,Harding,,45.771347,-103.461498,,,other,dry,plug,700,1974-06-17,1974-06-19,,1974-07-13,,0,South Dakota DANR,0
+SD,40-063-20078,Harrison 1-27 State 19-4,Harrison 1-27 State,19-4,S. G. Harrison,063,Harding,,45.58336,-103.614829,,,other,dry,plug,702,1974-07-29,1974-08-01,,1974-08-06,,0,South Dakota DANR,0
+SD,40-063-20079,Harrison 1-3 State 15-3,Harrison 1-3 State,15-3,S. G. Harrison,063,Harding,,45.294448,-103.739969,,,other,dry,plug,703,1974-08-02,1974-08-08,,1974-08-15,,0,South Dakota DANR,0
+SD,40-063-20080,Gulf 1 State Cave Hills,Gulf 1 State Cave Hills,,Citation Oil and Gas Corp.,063,Harding,,45.699324,-103.505602,,,oil,active,well,704,1974-09-17,1974-12-19,,,,0,South Dakota DANR,0
+SD,40-063-20081,Cardinal Timberline 41-17 Shell,Cardinal Timberline 41-17 Shell,,Cardinal Drilling Corp. and Timberline Oil Co.,063,Harding,,45.788417,-103.771922,,,other,dry,plug,710,1974-09-27,1974-10-19,,1974-11-24,,0,South Dakota DANR,0
+SD,40-063-20082,DEPCO 22-24 Travers,DEPCO 22-24 Travers,,DEPCO Inc.,063,Harding,,45.858352,-103.575319,,,oil,plugged,plug,712,1974-10-16,1974-11-10,,1987-12-11,,0,South Dakota DANR,0
+SD,40-063-20083,Harrison 1-21 Homer Truman State,Harrison 1-21 Homer Truman State,,Sands Oil Co.,063,Harding,,45.255105,-103.765216,,,gas,plugged,plug,897,1978-11-01,1978-11-01,,2020-09-17,,0,South Dakota DANR,0
+SD,40-063-20084,Luff 1-27 Miller,Luff 1-27 Miller,,Luff Exploration Co.,063,Harding,,45.928518,-103.36378,,,injection,active,swd,1843,2007-08-20,2007-10-10,,,,0,South Dakota DANR,0
+SD,40-063-20085,AMAX 2-28 Hansen,AMAX 2-28 Hansen,,AMAX Petroleum Co.,063,Harding,,45.760421,-103.751591,,,oil,plugged,plug,719,1975-03-17,1975-04-05,,1976-10-19,,0,South Dakota DANR,0
+SD,40-063-20086,Luff-Hanover 1-5 Janvrin,Luff-Hanover 1-5 Janvrin,,Luff Exploration Co.,063,Harding,,45.905289,-103.535089,,,oil,plugged,plug,720,1975-03-24,1975-04-10,,1982-05-06,,0,South Dakota DANR,0
+SD,40-063-20087,Gulf 1 Johnson Fee,Gulf 1 Johnson Fee,,Gulf Oil Corp.,063,Harding,,45.697101,-103.471133,,,other,dry,plug,721,1975-04-23,1975-06-05,,1975-08-06,,0,South Dakota DANR,0
+SD,40-063-20088,Harrison 1 Leger,Harrison 1 Leger,,S. G. Harrison,063,Harding,,45.316145,-103.72454,,,other,dry,plug,727,1975-06-30,1975-07-26,,1975-07-29,,0,South Dakota DANR,0
+SD,40-063-20089,Harrison 2 Homer Truman,Harrison 2 Homer Truman,,Sands Oil Co.,063,Harding,,45.25513,-103.76661,,,gas,plugged,plug,728,1975-06-30,1975-07-11,,2020-09-15,,0,South Dakota DANR,0
+SD,40-063-20090,Koch 14-2A Tilus SBRRU,Koch 14-2A Tilus SBRRU,,Continental Resources Inc.,063,Harding,,45.720803,-103.604445,,,oil,active,well,731,1975-07-22,1975-07-17,,,,0,South Dakota DANR,0
+SD,40-063-20091,Helmerich and Payne 1-31 Federal,Helmerich and Payne 1-31 Federal,,Helmerich and Payne Inc.,063,Harding,,45.919466,-103.79286,,,other,dry,plug,732,1975-08-12,1975-10-29,,1975-12-01,,0,South Dakota DANR,0
+SD,40-063-20092,Haivala 32-33,Haivala,32-33,Continental Resources Inc.,063,Harding,,45.74224,-103.632548,,,other,dry,plug,733-a,1975-08-22,1975-09-03,,1975-10-08,,0,South Dakota DANR,0
+SD,40-063-20093,Gulf 1 Clarkson,Gulf 1 Clarkson,,Gulf Oil Corp.,063,Harding,,45.799893,-103.570342,,,other,dry,plug,737,1975-10-15,1975-11-01,,1975-12-10,,0,South Dakota DANR,0
+SD,40-063-20094,SBRRU 32-33A,SBRRU,32-33A,Continental Resources Inc.,063,Harding,,45.742478,-103.632847,,,swd,active,swd,733-b,1975-10-20,1975-10-15,,,,0,South Dakota DANR,0
+SD,40-063-20095,Luff-Hanover 1-7 Nygaard,Luff-Hanover 1-7 Nygaard,,Luff Exploration Co.,063,Harding,,45.87921,-103.296234,,,other,dry,plug,738,1975-10-20,1975-11-15,,1975-12-09,,0,South Dakota DANR,0
+SD,40-063-20096,Webb 11-13 Jasper State,Webb 11-13 Jasper State,,Webb Resources Inc.,063,Harding,,45.619112,-103.235104,,,other,dry,plug,746,1976-02-23,1976-02-29,,1976-04-26,,0,South Dakota DANR,0
+SD,40-063-20097,Smokey 24-19 Gruber,Smokey 24-19 Gruber,,Smokey Oil Co.,063,Harding,,45.937906,-103.182769,,,other,dry,plug,751,1976-03-31,1976-04-13,,1976-05-26,,0,South Dakota DANR,0
+SD,40-063-20098,Harrison 2 Leger,Harrison 2 Leger,,S. G. Harrison,063,Harding,,45.305288,-103.72458,,,other,dry,plug,752,1976-05-27,1976-06-12,,1976-06-16,,0,South Dakota DANR,0
+SD,40-063-20099,Petroleum Inc. 1 State,Petroleum Inc. 1 State,,Petroleum Inc.,063,Harding,,45.941672,-103.690891,,,other,dry,plug,753,1976-06-02,1976-06-09,,1976-07-11,,0,South Dakota DANR,0
+SD,40-063-20100,Koch 34-3 Tilus SBRRU,Koch 34-3 Tilus SBRRU,,Continental Resources Inc.,063,Harding,,45.7206,-103.614987,,,oil,plugged,plug,755,1976-06-07,1976-07-13,,1986-05-15,,0,South Dakota DANR,0
+SD,40-063-20101,Koch 14-34 SBRRU,Koch 14-34 SBRRU,,Continental Resources Inc.,063,Harding,,45.735037,-103.622309,,,oil,shut_in,well,756,1976-06-17,1976-07-31,,,,0,South Dakota DANR,0
+SD,40-063-20102,Petroleum Inc. 1-23 Feist,Petroleum Inc. 1-23 Feist,,Petroleum Inc.,063,Harding,,45.85893,-103.467209,,,other,dry,plug,758,1976-07-14,1975-08-06,,1976-09-04,,0,South Dakota DANR,0
+SD,40-063-20103,Luff 1-19 Dworshak,Luff 1-19 Dworshak,,Luff Exploration Co.,063,Harding,,45.9433,-103.431756,,,oil,plugged,plug,764,1976-09-07,1976-09-30,,1995-11-17,,0,South Dakota DANR,0
+SD,40-063-20104,Marmik 1 Stearns,Marmik 1 Stearns,,Marmik Oil Co.,063,Harding,,45.904914,-103.648619,,,other,dry,plug,766,1976-11-02,1976-12-07,,1977-01-15,,0,South Dakota DANR,0
+SD,40-063-20105,SBRRU 34-11,SBRRU,34-11,Continental Resources Inc.,063,Harding,,45.7063,-103.593872,,,oil,active,well,767,1976-09-27,1976-09-27,,,,0,South Dakota DANR,0
+SD,40-063-20106,Webb 27-10 Cenex Federal,Webb 27-10 Cenex Federal,,Webb Resources Inc.,063,Harding,,45.579682,-103.492,,,other,dry,plug,768,1976-09-28,1976-09-26,,1977-06-06,,0,South Dakota DANR,0
+SD,40-063-20107,Gulf 1-16 Johnson State,Gulf 1-16 Johnson State,,Cenex Inc.,063,Harding,,45.692685,-103.517508,,,oil,plugged,plug,769,1976-09-29,1976-10-12,,1979-10-05,,0,South Dakota DANR,0
+SD,40-063-20109,Webb 11-11 Lyons Cenex,Webb 11-11 Lyons Cenex,,Cenex Inc.,063,Harding,,45.623028,-103.476357,,,other,dry,plug,771,1976-10-14,1976-10-22,,1976-11-11,,0,South Dakota DANR,0
+SD,40-063-20110,Koch 12-3 State SBRRU,Koch 12-3 State SBRRU,,Continental Resources Inc.,063,Harding,,45.72781,-103.625233,,,injection,plugged,plug,772,1976-10-14,1976-10-22,,1993-07-22,,0,South Dakota DANR,0
+SD,40-063-20111,Gulf 1 Denzin,Gulf 1 Denzin,,Gulf Oil Corp.,063,Harding,,45.705935,-103.239852,,,other,dry,plug,773,1976-10-14,1976-11-13,,1976-12-12,,0,South Dakota DANR,0
+SD,40-063-20112,Wyoming Resources 34-24 Travers,Wyoming Resources 34-24 Travers,,Luff Exploration Co.,063,Harding,,45.850734,-103.567857,,,oil,active,well,1540,1993-08-27,1993-09-12,,,,0,South Dakota DANR,0
+SD,40-063-20113,Webb 20-6 Cenex Federal,Webb 20-6 Cenex Federal,,Cenex Inc.,063,Harding,,45.684475,-103.414611,,,other,dry,plug,777,1976-11-10,1976-12-27,,1977-01-20,,0,South Dakota DANR,0
+SD,40-063-20114,SBRRU 32-3H,SBRRU,32-3H,Continental Resources Inc.,063,Harding,,45.727983,-103.615187,,,oil,active,well,1802,2006-11-22,2007-04-30,,,,0,South Dakota DANR,0
+SD,40-063-20115,Webb 22-6 Cenex State,Webb 22-6 Cenex State,,Cenex Inc.,063,Harding,,45.597479,-103.250465,,,other,dry,plug,780,1976-11-30,1976-11-29,,1976-12-22,,0,South Dakota DANR,0
+SD,40-063-20117,Koch 14-3E SBRRU,Koch 14-3E SBRRU,,Continental Resources Inc.,063,Harding,,45.722667,-103.622742,,,oil,shut_in,well,782,1977-02-20,1977-01-19,,,,0,South Dakota DANR,0
+SD,40-063-20118,Gulf 1 Giannonatti,Gulf 1 Giannonatti,,Gulf Oil Corp.,063,Harding,,45.745064,-103.291011,,,other,dry,plug,783,1976-12-02,1976-12-17,,1977-01-16,,0,South Dakota DANR,0
+SD,40-063-20119,Koch 21-33E Haivala Travers SBRRU,Koch 21-33E Haivala Travers SBRRU,,Continental Resources Inc.,063,Harding,,45.745261,-103.638765,,,injection,plugged,plug,784,1976-12-13,1976-12-14,,2004-02-03,,0,South Dakota DANR,0
+SD,40-063-20120,SBRRU 14-12,SBRRU,14-12,Continental Resources Inc.,063,Harding,,45.706296,-103.583812,,,oil,active,well,1784,2006-06-16,2007-04-04,,,,0,South Dakota DANR,0
+SD,40-063-20121,Kirkwood 11-25 Federal WBRRU,Kirkwood 11-25 Federal WBRRU,,Continental Resources Inc.,063,Harding,,45.760466,-103.704634,,,injection,active,swd,787,1977-01-04,1977-05-06,,,,0,South Dakota DANR,0
+SD,40-063-20122,Webb 26-5 Cenex Well,Webb 26-5 Cenex Well,,Citation Oil and Gas Corp.,063,Harding,,45.671884,-103.482692,,,oil,plugged,plug,788,1969-07-19,1977-01-25,,2021-07-02,,0,South Dakota DANR,0
+SD,40-063-20123,Thune Federal 6-5,Thune Federal,6-5,Continental Resources Inc.,063,Harding,,45.814695,-103.659498,,,oil,active,well,1721,2005-03-16,2005-05-20,,,,0,South Dakota DANR,0
+SD,40-063-20124,Luff 2-6 Travers Ranch,Luff 2-6 Travers Ranch,,Luff Exploration Co.,063,Harding,,45.896005,-103.545355,,,swd,active,swd,,1976-11-13,1976-11-12,,,,0,South Dakota DANR,0
+SD,40-063-20125,Koch 34-33 Haivala SBRRU,Koch 34-33 Haivala SBRRU,,Continental Resources Inc.,063,Harding,,45.735021,-103.631663,,,injection,plugged,plug,790,1977-02-28,1977-02-24,,1996-11-03,,0,South Dakota DANR,0
+SD,40-063-20126,Webb 30-8 Njos Janvrin,Webb 30-8 Njos Janvrin,,Webb Resources Inc.,063,Harding,,45.930675,-103.544838,,,other,dry,plug,791,1977-03-18,1977-04-30,,1977-06-14,,0,South Dakota DANR,0
+SD,40-063-20127,SBRRU 32-14E,SBRRU,32-14E,Continental Resources Inc.,063,Harding,,45.700143,-103.592453,,,oil,active,well,1803,2006-11-22,2007-04-18,,,,0,South Dakota DANR,0
+SD,40-063-20128,Koch 12-2 Haivala Federal SBRRU,Koch 12-2 Haivala Federal SBRRU,,Continental Resources Inc.,063,Harding,,45.727696,-103.604654,,,injection,plugged,plug,793,1977-03-24,1977-03-18,,1996-11-06,,0,South Dakota DANR,0
+SD,40-063-20129,Koch 12-13 Seppala SBRRU,Koch 12-13 Seppala SBRRU,,Continental Resources Inc.,063,Harding,,45.69876,-103.584395,,,injection,plugged,plug,794,1977-04-13,1977-04-12,,1996-11-09,,0,South Dakota DANR,0
+SD,40-063-20130,Koch 12-12 Seppala SBRRU,Koch 12-12 Seppala SBRRU,,Continental Resources Inc.,063,Harding,,45.713558,-103.583799,,,swd,active,swd,795,1977-04-25,1977-05-22,,,,0,South Dakota DANR,0
+SD,40-063-20131,Houston Oil and Minerals 11-20 Hoyman,Houston Oil and Minerals 11-20 Hoyman,,Houston Oil and Minerals Corp.,063,Harding,,45.861717,-103.787566,,,oil,plugged,plug,796,1977-04-27,1977-05-01,,1979-10-15,,0,South Dakota DANR,0
+SD,40-063-20132,SBRRU 32-13H,SBRRU,32-13H,Continental Resources Inc.,063,Harding,,45.699172,-103.574146,,,oil,shut_in,well,1800,2006-11-17,2007-05-27,,,,0,South Dakota DANR,0
+SD,40-063-20133,Petroleum Inc. 1 Toft,Petroleum Inc. 1 Toft,,Petroleum Inc.,063,Harding,,45.828575,-103.401669,,,other,dry,plug,798,1977-05-31,1977-08-07,,1977-08-31,,0,South Dakota DANR,0
+SD,40-063-20134,SBRRU 14-1H,SBRRU,14-1H,Continental Resources Inc.,063,Harding,,45.720508,-103.584208,,,oil,active,well,1794,2006-10-12,2006-11-04,,,,0,South Dakota DANR,0
+SD,40-063-20135,Houston Oil and Minerals 31-1 Johnson Federal,Houston Oil and Minerals 31-1 Johnson Federal,,Houston Oil and Minerals Corp.,063,Harding,,45.905495,-103.817208,,,oil,plugged,plug,800,1977-06-21,1977-07-28,,1979-10-19,,0,South Dakota DANR,0
+SD,40-063-20136,Houston Oil and Minerals 13-23,Houston Oil and Minerals,13-23,Houston Oil and Minerals Corp.,063,Harding,,45.941241,-103.84914,,,oil,plugged,plug,801,1977-06-24,1977-06-23,,1979-10-09,,0,South Dakota DANR,0
+SD,40-063-20137,SBRRU 34-28H,SBRRU,34-28H,Continental Resources Inc.,063,Harding,,45.75002,-103.6323,,,oil,shut_in,well,1815,2007-01-22,2007-07-21,,,,0,South Dakota DANR,0
+SD,40-063-20138,Koch 32-2E Haivala,Koch 32-2E Haivala,,Continental Resources Inc.,063,Harding,,45.728964,-103.593973,,,injection,plugged,plug,803,1977-06-29,1977-08-19,,1985-02-01,,0,South Dakota DANR,0
+SD,40-063-20139,Webb 27-9 Niemi,Webb 27-9 Niemi,,Webb Resources Inc.,063,Harding,,45.666538,-103.486388,,,other,dry,plug,804,1977-06-30,1977-08-24,,1977-09-17,,0,South Dakota DANR,0
+SD,40-063-20140,Koch 34-12 Seppala,Koch 34-12 Seppala,,Continental Resources Inc.,063,Harding,,45.706266,-103.573532,,,oil,plugged,plug,805,1977-07-06,1977-09-07,,1986-05-17,,0,South Dakota DANR,0
+SD,40-063-20141,Luff 1-30H Dworshak,Luff 1-30H Dworshak,,Luff Exploration Co.,063,Harding,,45.925358,-103.420986,,,oil,plugged,plug,1681,2002-05-17,2002-06-29,,2015-08-11,,0,South Dakota DANR,0
+SD,40-063-20142,Koch 32-12A Seppala,Koch 32-12A Seppala,,Continental Resources Inc.,063,Harding,,45.713706,-103.573251,,,oil,plugged,plug,808,1977-07-20,1977-07-28,,1992-02-17,,0,South Dakota DANR,0
+SD,40-063-20143,Cenex State 36-10,Cenex State,36-10,LiSooey Operating LLC,063,Harding,,45.738626,-103.446179,,,swd,active,swd,1963,2010-02-26,2010-04-23,,,,0,South Dakota DANR,0
+SD,40-063-20144,Petroleum Inc. 1-F Arithson,Petroleum Inc. 1-F Arithson,,Whiting Petroleum Corp.,063,Harding,,45.940818,-103.675717,,,oil,plugged,plug,810,1977-08-31,1977-09-04,,2003-01-16,,0,South Dakota DANR,0
+SD,40-063-20145,Swanson 1-32H,Swanson,1-32H,Luff Exploration Co.,063,Harding,,45.910334,-103.409041,,,injection,active,swd,1706,2004-03-26,2004-05-13,,,,0,South Dakota DANR,0
+SD,40-063-20146,Kirkwood 14-24 Federal WBRRU,Kirkwood 14-24 Federal WBRRU,,Continental Resources Inc.,063,Harding,,45.764475,-103.70504,,,oil,plugged,plug,812,1977-08-23,1977-09-12,,2012-10-20,,0,South Dakota DANR,0
+SD,40-063-20147,Luff-Hanover 1-25 Erickson,Luff-Hanover 1-25 Erickson,,Luff Exploration Co.,063,Harding,,45.933908,-103.452229,,,swd,active,swd,813,1977-09-06,1977-09-19,,,,0,South Dakota DANR,0
+SD,40-063-20149,Webb 20-10 Cenex Hafner,Webb 20-10 Cenex Hafner,,Cenex Inc.,063,Harding,,45.768581,-103.404909,,,other,dry,plug,815,1977-09-12,1977-09-19,,1977-10-21,,0,South Dakota DANR,0
+SD,40-063-20150,SBRRU 14-7H,SBRRU,14-7H,Continental Resources Inc.,063,Harding,,45.706351,-103.563195,,,oil,active,well,1799,2006-10-12,2007-03-24,,,,0,South Dakota DANR,0
+SD,40-063-20151,Houston Oil and Minerals 13-25 State,Houston Oil and Minerals 13-25 State,,Houston Oil and Minerals Corp.,063,Harding,,45.926684,-103.827771,,,other,dry,plug,817,1977-09-21,,,1977-10-20,,0,South Dakota DANR,0
+SD,40-063-20152,Luff-Hanover 1-11 Feist,Luff-Hanover 1-11 Feist,,Luff Exploration Co.,063,Harding,,45.889445,-103.461227,,,oil,plugged,plug,820,1977-09-23,1977-10-19,,1992-09-23,,0,South Dakota DANR,0
+SD,40-063-20153,Kirkwood 43-23 Clarkson,Kirkwood 43-23 Clarkson,,Continental Resources Inc.,063,Harding,,45.767868,-103.709971,,,water_supply,active,ws,821,1977-09-30,1977-10-11,,,,0,South Dakota DANR,0
+SD,40-063-20154,Webb 8-2 Anderson,Webb 8-2 Anderson,,Webb Resources Inc.,063,Harding,,45.803519,-103.405031,,,oil,plugged,plug,822,1977-10-05,1977-10-21,,1979-05-03,,0,South Dakota DANR,0
+SD,40-063-20155,Alpar 1-12 Clarkson,Alpar 1-12 Clarkson,,Alpar Resources Inc.,063,Harding,,45.79244,-103.569979,,,oil,plugged,plug,823,1977-10-14,1978-01-13,,1986-06-23,,0,South Dakota DANR,0
+SD,40-063-20156,Koch 12-18 Seppala SBRRU,Koch 12-18 Seppala SBRRU,,Continental Resources Inc.,063,Harding,,45.699143,-103.563214,,,injection,shut_in,swd,824,1977-10-14,1977-11-09,,,,0,South Dakota DANR,0
+SD,40-063-20157,Webb 7-9 Cenex Turbiville,Webb 7-9 Cenex Turbiville,,Citation Oil and Gas Corp.,063,Harding,,45.709845,-103.424987,,,oil,plugged,plug,825,1977-10-14,1977-10-22,,2024-07-29,,0,South Dakota DANR,0
+SD,40-063-20158,Houston Oil and Minerals 12-12 State,Houston Oil and Minerals 12-12 State,,Continental Resources Inc.,063,Harding,,45.800201,-103.704794,,,oil,plugged,plug,826,1977-10-19,1977-10-23,,1986-03-28,,0,South Dakota DANR,0
+SD,40-063-20159,McCutchin 1-17 Heikkila,McCutchin 1-17 Heikkila,,"Clark Blake Production, LLC",063,Harding,,45.354092,-103.911111,,,gas,active,well,827,1977-10-25,1977-11-10,,,,0,South Dakota DANR,0
+SD,40-063-20162,Luff 1-34A Foust,Luff 1-34A Foust,,Luff Exploration Co.,063,Harding,,45.916697,-103.490741,,,other,dry,plug,1577,1995-10-16,1995-10-19,,1995-11-15,,0,South Dakota DANR,0
+SD,40-063-20163,Webb 22-9 Cenex Johnson,Webb 22-9 Cenex Johnson,,Cenex Inc.,063,Harding,,45.680922,-103.488886,,,oil,plugged,plug,833,1977-11-08,1977-11-22,,1987-10-21,,0,South Dakota DANR,0
+SD,40-063-20164,McCutchin 1-15 Harrison State,McCutchin 1-15 Harrison State,,J. A. McCutchin Jr.,063,Harding,,45.353254,-103.869947,,,other,dry,plug,835,1977-11-29,1977-11-29,,1977-12-17,,0,South Dakota DANR,0
+SD,40-063-20165,McCutchin 1-5 Harrison State,McCutchin 1-5 Harrison State,,"Clark Blake Production, LLC",063,Harding,,45.379518,-103.906888,,,gas,active,well,836,1977-11-29,1977-12-03,,,,0,South Dakota DANR,0
+SD,40-063-20166,Webb 19-12 Niemi,Webb 19-12 Niemi,,Webb Resources Inc.,063,Harding,,45.680943,-103.563536,,,other,dry,plug,838,1977-12-19,1977-12-26,,1978-08-31,,0,South Dakota DANR,0
+SD,40-063-20167,McCutchin 1-8 State,McCutchin 1-8 State,,"Clark Blake Production, LLC",063,Harding,,45.370614,-103.913723,,,gas,active,well,839,1977-12-20,1978-06-13,,,,0,South Dakota DANR,0
+SD,40-063-20168,Heikkila 1-20,Heikkila,1-20,"Clark Blake Production, LLC",063,Harding,,45.340487,-103.911116,,,gas,active,well,840,1978-01-03,1978-01-03,,,,0,South Dakota DANR,0
+SD,40-063-20169,Hillard 1 Stearns,Hillard 1 Stearns,,Hillard Oil and Gas Inc.,063,Harding,,45.932402,-103.668809,,,other,dry,plug,843,1978-01-04,1978-01-31,,1978-03-18,,0,South Dakota DANR,0
+SD,40-063-20171,WBRRU Federal 34-25H,WBRRU Federal,34-25H,Continental Resources Inc.,063,Harding,,45.749644,-103.694958,,,oil,active,well,1767,2005-09-19,2005-11-08,,,,0,South Dakota DANR,0
+SD,40-063-20172,Webb 6-6 Cenex Brown,Webb 6-6 Cenex Brown,,Webb Resources Inc.,063,Harding,,45.727935,-103.435416,,,oil,plugged,plug,847,1978-02-06,1978-02-04,,1979-04-27,,0,South Dakota DANR,0
+SD,40-063-20173,Amerax 1-8 Federal,Amerax 1-8 Federal,,Amerax Inc.,063,Harding,,45.87915,-103.647842,,,other,dry,plug,848,1978-01-30,1978-04-12,,1978-05-14,,0,South Dakota DANR,0
+SD,40-063-20174,Koch 44-5 Federal SBRRU,Koch 44-5 Federal SBRRU,,Continental Resources Inc.,063,Harding,,45.720922,-103.652306,,,oil,plugged,plug,849,1978-01-30,1978-03-05,,2006-06-14,,0,South Dakota DANR,0
+SD,40-063-20177,McCutchin 1-18 Harrison State,McCutchin 1-18 Harrison State,,J. A. McCutchin Jr.,063,Harding,,45.432466,-103.932693,,,other,dry,plug,852,1978-02-09,1978-05-30,,1982-08-08,,0,South Dakota DANR,0
+SD,40-063-20180,Webb 25-14 Brown,Webb 25-14 Brown,,Cenex Inc.,063,Harding,,45.749441,-103.451886,,,swd,plugged,plug,855,1978-03-08,1978-03-09,,1993-11-04,,0,South Dakota DANR,0
+SD,40-063-20181,Koch 1 Cundy,Koch 1 Cundy,,Continental Resources Inc.,063,Harding,,45.606773,-103.971834,,,other,dry,plug,856,1978-03-16,1978-03-19,,1978-03-31,,0,South Dakota DANR,0
+SD,40-063-20182,Luff 1-29 Nygaard,Luff 1-29 Nygaard,,Luff Exploration Co.,063,Harding,,45.92893,-103.282006,,,other,dry,plug,857,1978-03-21,1978-04-23,,1978-05-19,,0,South Dakota DANR,0
+SD,40-063-20183,Webb 25-6 Sharpe,Webb 25-6 Sharpe,,Webb Resources Inc.,063,Harding,,45.58327,-103.455447,,,other,dry,plug,858,1978-03-21,1978-06-10,,1978-07-12,,0,South Dakota DANR,0
+SD,40-063-20184,WBRRU 14-31H,WBRRU,14-31H,Continental Resources Inc.,063,Harding,,45.735119,-103.682743,,,oil,active,well,1716,2004-12-14,2005-02-07,,,,0,South Dakota DANR,0
+SD,40-063-20185,BRRU 12-18H,BRRU,12-18H,Continental Resources Inc.,063,Harding,,45.787018,-103.684615,,,oil,shut_in,well,1841,2007-07-25,2007-09-26,,,,0,South Dakota DANR,0
+SD,40-063-20186,McCutchin 1-18 Heikkila,McCutchin 1-18 Heikkila,,"Clark Blake Production, LLC",063,Harding,,45.346823,-103.922453,,,gas,active,well,867,1978-05-10,1978-05-15,,,,0,South Dakota DANR,0
+SD,40-063-20187,Koch 24-4 Federal SBRRU,Koch 24-4 Federal SBRRU,,Continental Resources Inc.,063,Harding,,45.722175,-103.640693,,,oil,plugged,plug,868,1978-06-08,1978-06-18,,2001-07-19,,0,South Dakota DANR,0
+SD,40-063-20188,Luff 24-36 State,Luff 24-36 State,,Luff Exploration Co.,063,Harding,,45.909628,-103.45336,,,other,dry,plug,870,1978-06-30,1978-06-30,,1978-07-22,,0,South Dakota DANR,0
+SD,40-063-20189,Koch 32-36 State WBRRU,Koch 32-36 State WBRRU,,Continental Resources Inc.,063,Harding,,45.742373,-103.693969,,,water_supply,active,ws,871,1978-06-30,1978-07-13,,,,0,South Dakota DANR,0
+SD,40-063-20190,Heikkila 1-7,Heikkila,1-7,"Clark Blake Production, LLC",063,Harding,,45.361304,-103.921439,,,gas,active,well,872,1978-06-30,1978-06-23,,,,0,South Dakota DANR,0
+SD,40-063-20191,Woods Petroleum 1-20 Johnson State,Woods Petroleum 1-20 Johnson State,,Woods Petroleum Co.,063,Harding,,45.775182,-103.523176,,,swd,plugged,plug,873,1978-07-05,1978-07-16,,1982-07-16,,0,South Dakota DANR,0
+SD,40-063-20192,McCutchin 1-21 Heikkila,McCutchin 1-21 Heikkila,,"Clark Blake Production, LLC",063,Harding,,45.341537,-103.892816,,,gas,active,well,874,1978-07-10,1978-07-10,,,,0,South Dakota DANR,0
+SD,40-063-20193,WBRRU 34-36H,WBRRU,34-36H,Continental Resources Inc.,063,Harding,,45.735153,-103.694139,,,oil,shut_in,well,1796,2006-10-12,2007-05-19,,,,0,South Dakota DANR,0
+SD,40-063-20194,McCutchin 1-19 Olsen,McCutchin 1-19 Olsen,,"Clark Blake Production, LLC",063,Harding,,45.33233,-103.922827,,,gas,active,well,878,1978-07-24,1978-07-16,,,,0,South Dakota DANR,0
+SD,40-063-20195,McCutchin 1-16 Forest State,McCutchin 1-16 Forest State,,"Clark Blake Production, LLC",063,Harding,,45.352573,-103.892067,,,gas,active,well,879,1978-07-24,1978-07-25,,,,0,South Dakota DANR,0
+SD,40-063-20196,Kirkwood 12-31 Federal WBRRU,Kirkwood 12-31 Federal WBRRU,,Continental Resources Inc.,063,Harding,,45.742095,-103.683552,,,injection,active,swd,880,1978-07-24,1978-10-30,,,,0,South Dakota DANR,0
+SD,40-063-20197,McCutchin 1-28 Heikkila,McCutchin 1-28 Heikkila,,Nearburg Producing Co.,063,Harding,,45.325161,-103.890457,,,gas,plugged,plug,881,1978-08-01,1978-08-01,,1999-09-25,,0,South Dakota DANR,0
+SD,40-063-20200,Marmik Roberts and Murphy 1-26 State,Marmik Roberts and Murphy 1-26 State,,Marmik Oil Co. and Roberts and Murphy Inc.,063,Harding,,45.585136,-103.971846,,,other,dry,plug,885,1978-08-24,1978-10-28,,1978-11-03,,0,South Dakota DANR,0
+SD,40-063-20201,Marmik Roberts and Murphy 1-21 State,Marmik Roberts and Murphy 1-21 State,,Marmik Oil Co. and Roberts and Murphy Inc.,063,Harding,,45.339871,-103.523076,,,other,dry,plug,886,1978-08-24,1978-11-04,,1978-11-09,,0,South Dakota DANR,0
+SD,40-063-20202,Koch 11-8 Gardner Niemi SBRRU,Koch 11-8 Gardner Niemi SBRRU,,Continental Resources Inc.,063,Harding,,45.716923,-103.665391,,,oil,plugged,plug,887,1978-09-05,1978-09-09,,1995-03-01,,0,South Dakota DANR,0
+SD,40-063-20203,Koch 12-36 State WBRRU,Koch 12-36 State WBRRU,,Continental Resources Inc.,063,Harding,,45.742184,-103.704626,,,injection,temp_abandoned,swd,891,1978-10-02,1978-10-01,,,,0,South Dakota DANR,0
+SD,40-063-20204,Luff 1-2 Fiest,Luff 1-2 Fiest,,Luff Exploration Co.,063,Harding,,45.899603,-103.46872,,,other,dry,plug,892,1978-10-10,1978-10-11,,1978-11-06,,0,South Dakota DANR,0
+SD,40-063-20205,Koch 11-4 State Federal SBRRU,Koch 11-4 State Federal SBRRU,,Continental Resources Inc.,063,Harding,,45.731349,-103.645789,,,oil,plugged,plug,893,1978-10-11,1978-10-25,,2002-04-18,,0,South Dakota DANR,0
+SD,40-063-20206,McCutchin 3-1 Harrison State,McCutchin 3-1 Harrison State,,J. A. McCutchin Jr.,063,Harding,,45.289224,-103.747336,,,other,dry,plug,894,1978-10-18,1978-10-10,,1982-08-11,,0,South Dakota DANR,0
+SD,40-063-20207,McCutchin 5-1 Turbiville,McCutchin 5-1 Turbiville,,J. A. McCutchin Jr.,063,Harding,,45.289104,-103.78309,,,other,dry,plug,895,1978-10-18,1978-10-18,,1982-08-11,,0,South Dakota DANR,0
+SD,40-063-20208,Luff 1-24 Knaus,Luff 1-24 Knaus,,Luff Exploration Co.,063,Harding,,45.764854,-103.457298,,,oil,plugged,plug,896,1978-10-23,1978-11-18,,2005-08-25,,0,South Dakota DANR,0
+SD,40-063-20209,Koch 32-20 State Federal Rockroth,Koch 32-20 State Federal Rockroth,,Continental Resources Inc.,063,Harding,,45.684843,-103.656402,,,oil,plugged,plug,899,1978-11-15,1978-11-25,,1992-02-14,,0,South Dakota DANR,0
+SD,40-063-20210,Luff 1-6 Gunderson,Luff 1-6 Gunderson,,Luff Exploration Co.,063,Harding,,45.901227,-103.559906,,,other,dry,plug,904,1978-12-13,1978-12-17,,1979-01-08,,0,South Dakota DANR,0
+SD,40-063-20211,Luff 2-24 Brown,Luff 2-24 Brown,,Luff Exploration Co.,063,Harding,,45.763376,-103.440472,,,other,dry,plug,905,1979-01-10,1979-01-21,,1979-02-18,,0,South Dakota DANR,0
+SD,40-063-20212,Luff 1-32 Janvrin,Luff 1-32 Janvrin,,Luff Exploration Co.,063,Harding,,45.912797,-103.521881,,,oil,plugged,plug,906,1979-01-30,1979-02-24,,1998-08-18,,0,South Dakota DANR,0
+SD,40-063-20213,Davis 1 Turbiville,Davis 1 Turbiville,,Davis Oil Co.,063,Harding,,45.640659,-103.953584,,,other,dry,plug,911,1979-05-08,1979-05-17,,1979-06-14,,0,South Dakota DANR,0
+SD,40-063-20214,Graves 12-13H,Graves,12-13H,Continental Resources Inc.,063,Harding,,45.785657,-103.704469,,,oil,active,well,1790,2006-08-17,2007-02-18,,,,0,South Dakota DANR,0
+SD,40-063-20215,Kirkwood 33-36 State,Kirkwood 33-36 State,,W. C. Kirkwood,063,Harding,,45.651856,-103.573862,,,other,dry,plug,916,1979-06-08,1979-09-18,,1979-10-13,,0,South Dakota DANR,0
+SD,40-063-20216,Kirkwood 14-3 Ladd,Kirkwood 14-3 Ladd,,W. C. Kirkwood,063,Harding,,45.807441,-103.746245,,,other,dry,plug,917,1979-06-08,1979-08-16,,1979-09-15,,0,South Dakota DANR,0
+SD,40-063-20217,WBRRU 12-6H,WBRRU,12-6H,Continental Resources Inc.,063,Harding,,45.727803,-103.686824,,,oil,active,well,1758,2005-07-29,2005-07-31,,,,0,South Dakota DANR,0
+SD,40-063-20218,McCutchin 1-14 Fox,McCutchin 1-14 Fox,,J. A. McCutchin Jr.,063,Harding,,45.260036,-103.726895,,,gas,plugged,plug,920,1979-06-08,1979-06-14,,1982-08-11,,0,South Dakota DANR,0
+SD,40-063-20219,McCutchin 1-18 Truman,McCutchin 1-18 Truman,,Fulco Resources Company,063,Harding,,45.26928,-103.796026,,,other,dry,plug,923,1979-06-26,1979-06-28,,1982-08-09,,0,South Dakota DANR,0
+SD,40-063-20220,McCutchin 2-16 Harrison State,McCutchin 2-16 Harrison State,,Sands Oil Co.,063,Harding,,45.260113,-103.757644,,,gas,plugged,plug,924,1979-07-20,1979-07-11,,2020-09-16,,0,South Dakota DANR,0
+SD,40-063-20221,Luff 1-34 Stearns,Luff 1-34 Stearns,,Luff Exploration Co.,063,Harding,,45.911315,-103.616565,,,oil,plugged,plug,925,1979-07-20,1979-08-09,,1986-09-16,,0,South Dakota DANR,0
+SD,40-063-20222,McCutchin 1-17 Truman,McCutchin 1-17 Truman,,J. A. McCutchin Jr.,063,Harding,,45.260289,-103.778031,,,gas,plugged,plug,926,1979-07-24,1979-07-24,,1983-11-07,,0,South Dakota DANR,0
+SD,40-063-20223,McCutchin 1-31 Harrison State,McCutchin 1-31 Harrison State,,"Clark Blake Production, LLC",063,Harding,,45.390016,-103.918157,,,gas,active,well,927,1979-08-03,1979-08-03,,,,0,South Dakota DANR,0
+SD,40-063-20224,McCutchin 1-9 Harrison State,McCutchin 1-9 Harrison State,,Nearburg Producing Co.,063,Harding,,45.368419,-103.888568,,,gas,plugged,plug,929,1979-08-10,1979-08-10,,1999-09-25,,0,South Dakota DANR,0
+SD,40-063-20225,McCutchin 1A-15 State,McCutchin 1A-15 State,,J. A. McCutchin Jr.,063,Harding,,45.353236,-103.870376,,,other,dry,plug,930,1979-08-30,1979-08-20,,1982-08-08,,0,South Dakota DANR,0
+SD,40-063-20226,Crazy Horse 24-1 Oleson,Crazy Horse 24-1 Oleson,,Crazy Horse Exploration Inc.,063,Harding,,45.334184,-103.937927,,,other,dry,plug,938,1979-10-03,1979-10-14,,1992-01-20,,0,South Dakota DANR,0
+SD,40-063-20227,Harrison 1-22 Federal,Harrison 1-22 Federal,,Sands Oil Co.,063,Harding,,45.252485,-103.747074,,,gas,plugged,plug,940,1979-10-16,1979-12-12,,2020-09-24,,0,South Dakota DANR,0
+SD,40-063-20228,Inland 1-32 State,Inland 1-32 State,,Inland Oil and Gas Corp.,063,Harding,,45.399731,-103.90957,,,gas,plugged,plug,941,1979-10-22,1979-10-28,,1981-07-21,,0,South Dakota DANR,0
+SD,40-063-20229,Inland 1-30 Holcomb State,Inland 1-30 Holcomb State,,Inland Oil and Gas Corp.,063,Harding,,45.411484,-103.926966,,,gas,plugged,plug,942,1979-10-22,1979-11-04,,1999-10-13,,0,South Dakota DANR,0
+SD,40-063-20230,Phillips 8-6 Serles A,Phillips 8-6 Serles A,,Continental Resources Inc.,063,Harding,,45.813648,-103.670929,,,oil,active,well,947,1979-10-29,1979-12-05,,,,0,South Dakota DANR,0
+SD,40-063-20231,DEPCO 22-13 Travers,DEPCO 22-13 Travers,,DEPCO Inc.,063,Harding,,45.87223,-103.577805,,,other,dry,plug,956,1979-12-14,1980-01-04,,1980-01-30,,0,South Dakota DANR,0
+SD,40-063-20232,Kirkwood 21-23 Federal WBRRU,Kirkwood 21-23 Federal WBRRU,,Continental Resources Inc.,063,Harding,,45.774569,-103.720293,,,oil,active,well,958,1979-12-26,1980-03-13,,,,0,South Dakota DANR,0
+SD,40-063-20233,Koch 14-8 Graves Federal BRRU,Koch 14-8 Graves Federal BRRU,,Continental Resources Inc.,063,Harding,,45.792998,-103.662772,,,injection,shut_in,swd,961,1980-01-16,1980-01-17,,,,0,South Dakota DANR,0
+SD,40-063-20234,BRRU 34-8H,BRRU,34-8H,Continental Resources Inc.,063,Harding,,45.792994,-103.653059,,,oil,active,well,1795,2006-10-12,2006-10-25,,,,0,South Dakota DANR,0
+SD,40-063-20235,Koch 32-17 BRRU,Koch 32-17 BRRU,,Continental Resources Inc.,063,Harding,,45.785729,-103.651776,,,injection,shut_in,swd,963,1980-01-16,1980-03-02,,,,0,South Dakota DANR,0
+SD,40-063-20236,Mosbacher Pruet 27-1 Clarkson,Mosbacher Pruet 27-1 Clarkson,,Citation Oil and Gas Corp.,063,Harding,,45.753534,-103.735708,,,oil,plugged,plug,965,1980-02-19,1980-03-18,,2018-12-18,,0,South Dakota DANR,0
+SD,40-063-20237,Sohio 11-8 Brown,Sohio 11-8 Brown,,Sohio Petroleum Co.,063,Harding,,45.713749,-103.465257,,,other,dry,plug,966,1980-02-26,1980-03-13,,1980-04-08,,0,South Dakota DANR,0
+SD,40-063-20238,Kirkwood 11-25 Brown,Kirkwood 11-25 Brown,,Luff Exploration Co.,063,Harding,,45.760189,-103.456631,,,oil,plugged,plug,969,1980-04-04,1980-04-18,,1997-09-16,,0,South Dakota DANR,0
+SD,40-063-20239,Koch 34-17 BRRU,Koch 34-17 BRRU,,Continental Resources Inc.,063,Harding,,45.779933,-103.652752,,,injection,plugged,plug,973,1980-04-24,1980-05-07,,1990-04-04,,0,South Dakota DANR,0
+SD,40-063-20240,BRRU 12-9H,BRRU,12-9H,Continental Resources Inc.,063,Harding,,45.801449,-103.642695,,,oil,shut_in,well,1817,2007-01-22,2007-09-11,,,,0,South Dakota DANR,0
+SD,40-063-20241,Luff 1-19 Njos,Luff 1-19 Njos,,Luff Exploration Co.,063,Harding,,45.942256,-103.548968,,,oil,plugged,plug,978,1980-05-02,1980-05-18,,2006-01-11,,0,South Dakota DANR,0
+SD,40-063-20242,Koch 14-17 BRRU,Koch 14-17 BRRU,,Continental Resources Inc.,063,Harding,,45.778879,-103.662644,,,oil,plugged,plug,980,1980-05-07,1980-06-03,,2006-07-17,,0,South Dakota DANR,0
+SD,40-063-20243,Hawks 6-1 State,Hawks 6-1 State,,Burton Hawks Inc.,063,Harding,,45.287225,-103.429291,,,other,dry,plug,983,1980-05-15,1980-05-24,,1980-05-28,,0,South Dakota DANR,0
+SD,40-063-20244,Hawks 17-1 State,Hawks 17-1 State,,Hawks Industries Inc.,063,Harding,,45.258247,-103.408592,,,gas,plugged,plug,984,1980-05-15,1980-05-15,,1996-08-20,,0,South Dakota DANR,0
+SD,40-063-20245,Hawks 28-1 Goodrich,Hawks 28-1 Goodrich,,Burton Hawks Inc.,063,Harding,,45.236629,-103.398474,,,other,dry,plug,985,1980-05-15,1980-05-20,,1980-05-25,,0,South Dakota DANR,0
+SD,40-063-20246,Clarkson 26-1H,Clarkson,26-1H,Citation Oil and Gas Corp.,063,Harding,,45.753083,-103.725287,,,oil,temp_abandoned,well,2013,2012-07-11,2012-08-30,,,,0,South Dakota DANR,0
+SD,40-063-20247,Kirkwood 13-15 Johnson,Kirkwood 13-15 Johnson,,Luff Exploration Co.,063,Harding,,45.695708,-103.502438,,,oil,plugged,plug,990,1980-07-10,1980-07-09,,2005-08-31,,0,South Dakota DANR,0
+SD,40-063-20248,SBRRU Travers 34-32,SBRRU Travers,34-32,Continental Resources Inc.,063,Harding,,45.735094,-103.652964,,,swd,active,swd,1003,1980-07-25,1980-08-12,,,,0,South Dakota DANR,0
+SD,40-063-20249,Harrison 1-4 Leger,Harrison 1-4 Leger,,S. G. Harrison,063,Harding,,45.289148,-103.759984,,,other,dry,plug,1005,1980-08-08,1980-08-23,,1982-09-24,,0,South Dakota DANR,0
+SD,40-063-20250,Harrison 1-8 Homer Truman,Harrison 1-8 Homer Truman,,Sam G. Harrison,063,Harding,,45.27574,-103.775374,,,gas,plugged,plug,1006,1980-08-04,1980-08-25,,1982-10-18,,0,South Dakota DANR,0
+SD,40-063-20251,Harrison 1-9 Beck,Harrison 1-9 Beck,,Sands Oil Co.,063,Harding,,45.276473,-103.765334,,,gas,plugged,plug,1007,1980-08-04,1980-08-26,,2020-09-16,,0,South Dakota DANR,0
+SD,40-063-20253,Harrison 1-15 Leger,Harrison 1-15 Leger,,"Clark Blake Production, LLC",063,Harding,,45.265651,-103.749798,,,gas,shut_in,well,1009,1980-08-04,1980-08-24,,,,0,South Dakota DANR,0
+SD,40-063-20254,Harrison 3-21 Homer Truman,Harrison 3-21 Homer Truman,,Sands Oil Co.,063,Harding,,45.250301,-103.760027,,,gas,plugged,plug,1010,1980-08-04,1980-08-28,,2020-09-17,,0,South Dakota DANR,0
+SD,40-063-20255,Harrison 1-6 State,Harrison 1-6 State,,"Clark Blake Production, LLC",063,Harding,,45.373697,-103.930052,,,gas,active,well,1011,1980-08-11,1980-08-21,,,,0,South Dakota DANR,0
+SD,40-063-20256,Harrison 1-20 Carver Heikkila,Harrison 1-20 Carver Heikkila,,"Clark Blake Production, LLC",063,Harding,,45.331947,-103.901582,,,gas,active,well,1012,1980-08-11,1980-08-17,,,,0,South Dakota DANR,0
+SD,40-063-20257,Harrison 1-31 State,Harrison 1-31 State,,Inland Oil and Gas Corp.,063,Harding,,45.398486,-103.930761,,,gas,plugged,plug,1013,1980-08-11,1980-08-19,,1999-10-13,,0,South Dakota DANR,0
+SD,40-063-20258,Harrison 2-9 Beck,Harrison 2-9 Beck,,"Clark Blake Production, LLC",063,Harding,,45.272845,-103.759337,,,gas,shut_in,well,1015,1980-08-28,1980-08-30,,,,0,South Dakota DANR,0
+SD,40-063-20259,Murfin 1-1-17 State,Murfin 1-1-17 State,,"Remuda Energy Development, LLC",063,Harding,,45.466877,-103.951183,,,gas,plugged,plug,1017,1980-09-02,1980-11-12,,2018-10-24,,0,South Dakota DANR,0
+SD,40-063-20260,Murfin 1-12-17 State,Murfin 1-12-17 State,,"Remuda Energy Development, LLC",063,Harding,,45.45572,-103.948372,,,gas,plugged,plug,1018,1980-09-02,1980-11-07,,2018-10-24,,0,South Dakota DANR,0
+SD,40-063-20261,Mosbacher 34-1 Clarkson,Mosbacher 34-1 Clarkson,,Mosbacher Production Co.,063,Harding,,45.745602,-103.730719,,,other,dry,plug,1019,1980-09-02,1980-10-14,,1980-11-18,,0,South Dakota DANR,0
+SD,40-063-20262,Apache 27-2 Clarkson,Apache 27-2 Clarkson,,Citation Oil and Gas Corp.,063,Harding,,45.758447,-103.740818,,,oil,active,well,1020,1980-09-03,1980-09-13,,,,0,South Dakota DANR,0
+SD,40-063-20263,McCutchin 1-17 Mapco Federal,McCutchin 1-17 Mapco Federal,,J. A. McCutchin Jr.,063,Harding,,45.259717,-103.900343,,,other,dry,plug,1021,1980-09-03,1980-11-23,,1984-07-11,,0,South Dakota DANR,0
+SD,40-063-20264,BRRU 12-15H,BRRU,12-15H,Continental Resources Inc.,063,Harding,,45.785851,-103.621748,,,oil,active,well,1808,2006-12-08,2007-02-08,,,,0,South Dakota DANR,0
+SD,40-063-20266,Koch 32-21 BRRU,Koch 32-21 BRRU,,Continental Resources Inc.,063,Harding,,45.771196,-103.632395,,,injection,plugged,plug,1034,1980-10-02,1981-01-08,,1991-04-24,,0,South Dakota DANR,0
+SD,40-063-20267,BRRU 32-20H,BRRU,32-20H,Continental Resources Inc.,063,Harding,,45.771256,-103.650669,,,oil,active,well,1816,2007-01-22,2007-08-17,,,,0,South Dakota DANR,0
+SD,40-063-20268,Koch 14-10 BRRU,Koch 14-10 BRRU,,Continental Resources Inc.,063,Harding,,45.792951,-103.621287,,,injection,plugged,plug,1036,1980-10-02,1980-12-04,,2006-07-11,,0,South Dakota DANR,0
+SD,40-063-20270,Koch 12-21 BRRU,Koch 12-21 BRRU,,Continental Resources Inc.,063,Harding,,45.771209,-103.639885,,,oil,shut_in,well,1038,1980-10-02,1980-12-11,,,,0,South Dakota DANR,0
+SD,40-063-20271,Sage 1-24 Federal,Sage 1-24 Federal,,Sage Energy Co.,063,Harding,,45.252903,-103.818426,,,other,dry,plug,1041,1980-11-20,1980-11-28,,1986-09-05,,0,South Dakota DANR,0
+SD,40-063-20272,Sage 1-26 Federal,Sage 1-26 Federal,,Sage Energy Co.,063,Harding,,45.231202,-103.849084,,,other,dry,plug,1042,1980-11-20,1981-06-23,,1986-09-05,,0,South Dakota DANR,0
+SD,40-063-20273,Double Eagle 1-2 State,Double Eagle 1-2 State,,Double Eagle Petroleum and Mining Co.,063,Harding,,45.471216,-103.968988,,,other,dry,plug,1046,1980-10-19,1980-11-13,,1982-09-01,,0,South Dakota DANR,0
+SD,40-063-20274,Double Eagle 1-3 State,Double Eagle 1-3 State,,Double Eagle Petroleum and Mining Co.,063,Harding,,45.462208,-103.992048,,,other,dry,plug,1047,1980-10-29,1980-11-17,,1982-09-01,,0,South Dakota DANR,0
+SD,40-063-20275,Double Eagle 1-26 State,Double Eagle 1-26 State,,Double Eagle Petroleum and Mining Co.,063,Harding,,45.491083,-103.961342,,,other,dry,plug,1048,1980-10-29,1980-11-15,,1982-09-01,,0,South Dakota DANR,0
+SD,40-063-20276,Luff 1-30 Janvrin,Luff 1-30 Janvrin,,Luff Exploration Co.,063,Harding,,45.922964,-103.559952,,,oil,plugged,plug,1053,1980-12-04,1980-12-07,,1989-11-09,,0,South Dakota DANR,0
+SD,40-063-20277,Kirkwood 12-20 Arithson,Kirkwood 12-20 Arithson,,Kirkwood Oil and Gas Co.,063,Harding,,45.943419,-103.663794,,,oil,plugged,plug,1059,1981-01-13,1981-06-25,,1988-01-12,,0,South Dakota DANR,0
+SD,40-063-20278,Koch 32-9 State Federal SBRRU,Koch 32-9 State Federal SBRRU,,Continental Resources Inc.,063,Harding,,45.713672,-103.635493,,,oil,shut_in,well,1061,1981-02-23,1981-02-02,,,,0,South Dakota DANR,0
+SD,40-063-20279,Koch 33-9 BRRU,Koch 33-9 BRRU,,Continental Resources Inc.,063,Harding,,45.798211,-103.632277,,,swd,plugged,plug,1062,1981-02-13,1981-01-31,,2001-11-26,,0,South Dakota DANR,0
+SD,40-063-20280,Luff 1-3 Stearns,Luff 1-3 Stearns,,Luff Exploration Co.,063,Harding,,45.904954,-103.62215,,,other,dry,plug,1064,1981-02-13,1981-02-05,,1981-02-28,,0,South Dakota DANR,0
+SD,40-063-20281,Koch 34-20 BRRU,Koch 34-20 BRRU,,Continental Resources Inc.,063,Harding,,45.764023,-103.651661,,,oil,shut_in,well,1066,1981-03-04,1981-02-25,,,,0,South Dakota DANR,0
+SD,40-063-20282,Koch 14-21 BRRU,Koch 14-21 BRRU,,Continental Resources Inc.,063,Harding,,45.765091,-103.643088,,,oil,plugged,plug,1067,1981-03-04,1981-04-08,,1997-07-18,,0,South Dakota DANR,0
+SD,40-063-20283,Koch 33-15 BRRU,Koch 33-15 BRRU,,Continental Resources Inc.,063,Harding,,45.782643,-103.611691,,,injection,plugged,plug,1068,1981-03-18,1981-03-18,,2025-01-05,,0,South Dakota DANR,0
+SD,40-063-20284,Ranger 14-17 State,Ranger 14-17 State,,Ranger Oil Co.,063,Harding,,45.518977,-103.416915,,,oil,plugged,plug,1071,1981-11-03,1981-04-30,,1988-01-15,,0,South Dakota DANR,0
+SD,40-063-20285,Luff 1-10 Stearns,Luff 1-10 Stearns,,Luff Exploration Co.,063,Harding,,45.881906,-103.608184,,,other,dry,plug,1072,1981-04-03,1981-04-04,,1981-04-26,,0,South Dakota DANR,0
+SD,40-063-20288,SBRRU 32-16H-3,SBRRU,32-16H-3,Continental Resources Inc.,063,Harding,,45.699137,-103.634552,,,oil,active,well,1883,2008-09-23,2008-10-20,,,,0,South Dakota DANR,0
+SD,40-063-20289,Koch 14-20 BRRU,Koch 14-20 BRRU,,Continental Resources Inc.,063,Harding,,45.764149,-103.66032,,,injection,temp_abandoned,swd,1083,1981-05-05,1981-06-17,,,,0,South Dakota DANR,0
+SD,40-063-20290,Black Hawk A-1 Slone,Black Hawk A-1 Slone,,Black Hawk Resources Corp.,063,Harding,,45.821317,-103.36528,,,other,dry,plug,1085,1981-05-27,1982-01-05,,1982-02-02,,0,South Dakota DANR,0
+SD,40-063-20292,Patrick 1-25 State,Patrick 1-25 State,,"Clark Blake Production, LLC",063,Harding,,45.403791,-103.937425,,,gas,active,well,1087,1981-05-28,1981-07-02,,,,0,South Dakota DANR,0
+SD,40-063-20293,Patrick 2-36 STATE,Patrick 2-36 STATE,,Patrick Petroleum Corp.,063,Harding,,45.391572,-103.937458,,,other,dry,plug,1088,1981-05-28,1981-06-18,,1983-09-08,,0,South Dakota DANR,0
+SD,40-063-20294,BRRU 34-21H,BRRU,34-21H,Continental Resources Inc.,063,Harding,,45.765004,-103.63507,,,oil,shut_in,well,1768,2005-09-26,2006-06-19,,,,0,South Dakota DANR,0
+SD,40-063-20297,McCutchin 2-6 State,McCutchin 2-6 State,,"Clark Blake Production, LLC",063,Harding,,45.384569,-103.926816,,,gas,active,well,1099,1981-06-24,1981-07-03,,,,0,South Dakota DANR,0
+SD,40-063-20298,McCutchin 2-17 Heikkila,McCutchin 2-17 Heikkila,,"Clark Blake Production, LLC",063,Harding,,45.347253,-103.900398,,,gas,active,well,1100,1981-06-24,1981-06-25,,,,0,South Dakota DANR,0
+SD,40-063-20299,McCutchin 2-18 Olson,McCutchin 2-18 Olson,,"Clark Blake Production, LLC",063,Harding,,45.354031,-103.930315,,,gas,active,well,1101,1981-06-24,1981-06-27,,,,0,South Dakota DANR,0
+SD,40-063-20300,Koch 34-18 BRRU,Koch 34-18 BRRU,,Continental Resources Inc.,063,Harding,,45.778509,-103.673742,,,injection,plugged,plug,1102,1981-07-09,1981-07-05,,1991-07-31,,0,South Dakota DANR,0
+SD,40-063-20301,Harrison 1-7 Davis Holcomb,Harrison 1-7 Davis Holcomb,,"Clark Blake Production, LLC",063,Harding,,45.368053,-103.928842,,,gas,active,well,1107,1981-07-13,1981-07-28,,,,0,South Dakota DANR,0
+SD,40-063-20302,McCutchin 2-15 Fox,McCutchin 2-15 Fox,,Sands Oil Co.,063,Harding,,45.258456,-103.739833,,,gas,plugged,plug,1108,1981-07-15,1981-07-17,,2019-09-20,,0,South Dakota DANR,0
+SD,40-063-20303,McCutchin 2-32 State,McCutchin 2-32 State,,Nearburg Producing Co.,063,Harding,,45.3882,-103.901016,,,gas,plugged,plug,1109,1981-07-15,1981-07-19,,1999-09-25,,0,South Dakota DANR,0
+SD,40-063-20304,McCutchin 2-5 State,McCutchin 2-5 State,,"Clark Blake Production, LLC",063,Harding,,45.375446,-103.901196,,,gas,active,well,1110,1981-07-13,1981-07-24,,,,0,South Dakota DANR,0
+SD,40-063-20305,McCutchin 2-19 Heikkila-Carver,McCutchin 2-19 Heikkila-Carver,,"Clark Blake Production, LLC",063,Harding,,45.341299,-103.926022,,,gas,active,well,1111,1981-07-15,1981-06-29,,,,0,South Dakota DANR,0
+SD,40-063-20306,McCutchin 2-8 Heikkila,McCutchin 2-8 Heikkila,,"Clark Blake Production, LLC",063,Harding,,45.360745,-103.902631,,,gas,active,well,1112,1981-07-16,1981-07-13,,,,0,South Dakota DANR,0
+SD,40-063-20307,McCutchin 2-21 Federal,McCutchin 2-21 Federal,,"Clark Blake Production, LLC",063,Harding,,45.332597,-103.880787,,,gas,active,well,1113,1981-07-13,1981-08-13,,,,0,South Dakota DANR,0
+SD,40-063-20308,McCutchin 2-16 Federal,McCutchin 2-16 Federal,,Nearburg Producing Co.,063,Harding,,45.345048,-103.882575,,,gas,plugged,plug,1114,1981-07-13,1981-08-16,,2002-09-09,,0,South Dakota DANR,0
+SD,40-063-20309,Inland 1-1 State,Inland 1-1 State,,Inland Oil and Gas Corp.,063,Harding,,45.374039,-103.937853,,,other,dry,plug,1115,1981-07-21,1981-07-30,,1986-05-08,,0,South Dakota DANR,0
+SD,40-063-20310,Inland 1-32A State,Inland 1-32A State,,Inland Oil and Gas Corp.,063,Harding,,45.400212,-103.910294,,,other,dry,plug,1116,1981-07-21,1981-07-21,,1983-08-31,,0,South Dakota DANR,0
+SD,40-063-20311,McCutchin 1-10 State,McCutchin 1-10 State,,Sands Oil Co.,063,Harding,,45.273444,-103.750003,,,gas,plugged,plug,1117,1981-07-22,1981-08-01,,2019-09-20,,0,South Dakota DANR,0
+SD,40-063-20312,Koch 14-22 BRRU,Koch 14-22 BRRU,,Continental Resources Inc.,063,Harding,,45.764002,-103.623931,,,injection,plugged,plug,1118,1981-07-22,1981-08-12,,2001-03-13,,0,South Dakota DANR,0
+SD,40-063-20313,Koch 32-18 BRRU,Koch 32-18 BRRU,,Continental Resources Inc.,063,Harding,,45.78611,-103.67379,,,injection,shut_in,swd,1122,1981-07-29,1981-10-08,,,,0,South Dakota DANR,0
+SD,40-063-20314,BRRU 34-7H,BRRU,34-7H,Continental Resources Inc.,063,Harding,,45.793016,-103.673752,,,oil,shut_in,well,1805,2006-12-01,2007-01-14,,,,0,South Dakota DANR,0
+SD,40-063-20315,Koch 14-18 BRRU,Koch 14-18 BRRU,,Continental Resources Inc.,063,Harding,,45.778943,-103.683925,,,oil,plugged,plug,1124,1981-07-29,1981-12-26,,2006-06-29,,0,South Dakota DANR,0
+SD,40-063-20316,BRRU 34-19H,BRRU,34-19H,Continental Resources Inc.,063,Harding,,45.764103,-103.673644,,,oil,shut_in,well,1783,2006-06-16,2006-09-11,,,,0,South Dakota DANR,0
+SD,40-063-20317,Koch 32-19 BRRU,Koch 32-19 BRRU,,Continental Resources Inc.,063,Harding,,45.771311,-103.673595,,,injection,plugged,plug,1126,1981-07-29,1981-09-20,,2001-06-04,,0,South Dakota DANR,0
+SD,40-063-20318,Energetics 40-20 Orwick,Energetics 40-20 Orwick,,Energetics Inc.,063,Harding,,45.245781,-103.655168,,,other,dry,plug,1142,1981-08-10,1981-08-18,,1981-08-25,,0,South Dakota DANR,0
+SD,40-063-20319,Energetics 10-15 Fox,Energetics 10-15 Fox,,Energetics Inc.,063,Harding,,45.267296,-103.380396,,,other,dry,plug,1143,1981-08-03,1981-08-27,,1981-09-02,,0,South Dakota DANR,0
+SD,40-063-20320,Energetics 30-30 Clanton,Energetics 30-30 Clanton,,Energetics Inc.,063,Harding,,45.318098,-103.441067,,,other,dry,plug,1144,1981-08-10,1981-09-03,,1981-09-08,,0,South Dakota DANR,0
+SD,40-063-20322,Energetics 10-35 State,Energetics 10-35 State,,Energetics Inc.,063,Harding,,45.223646,-103.35983,,,other,dry,plug,1165,1981-09-15,1981-09-15,,1981-09-21,,0,South Dakota DANR,0
+SD,40-063-20323,Luff 1-15 Sawmill Canyon,Luff 1-15 Sawmill Canyon,,Luff Exploration Co.,063,Harding,,45.867554,-103.500012,,,oil,plugged,plug,1166,1981-09-15,1981-10-08,,1986-06-19,,0,South Dakota DANR,0
+SD,40-063-20327,Koch 32-7 BRRU,Koch 32-7 BRRU,,Continental Resources Inc.,063,Harding,,45.79986,-103.673641,,,oil,shut_in,well,1172,1981-10-01,1981-10-28,,,,0,South Dakota DANR,0
+SD,40-063-20331,Inland 1-22 State,Inland 1-22 State,,Inland Oil and Gas Corp.,063,Harding,,45.338017,-103.871592,,,other,dry,plug,1176,1981-10-22,1981-11-02,,2020-08-29,,0,South Dakota DANR,0
+SD,40-063-20332,Inland 1-33 Collins,Inland 1-33 Collins,,"Clark Blake Production, LLC",063,Harding,,45.310241,-103.888493,,,gas,active,well,1177,1981-10-22,1981-10-31,,,,0,South Dakota DANR,0
+SD,40-063-20333,Lester 12-4 Carver Federal,Lester 12-4 Carver Federal,,Lester Oil Co.,063,Harding,,45.274399,-103.818823,,,other,dry,plug,1180,1981-10-27,1981-11-30,,1982-12-14,,0,South Dakota DANR,0
+SD,40-063-20334,Jayhawk 1 Vroman,Jayhawk 1 Vroman,,Jayhawk Exploration Inc.,063,Harding,,45.352117,-103.301989,,,other,dry,plug,1182,1981-11-09,1981-11-07,,1981-12-04,,0,South Dakota DANR,0
+SD,40-063-20336,WBRRU 43-23BH,WBRRU,43-23BH,Continental Resources Inc.,063,Harding,,45.766377,-103.70985,,,oil,active,well,1717,2004-12-14,2005-03-18,,,,0,South Dakota DANR,0
+SD,40-063-20337,Trigg 1 Miller Federal,Trigg 1 Miller Federal,,J. H. Trigg,063,Harding,,45.941325,-103.895603,,,other,dry,plug,1187,1981-12-31,1981-12-30,,1983-12-22,,0,South Dakota DANR,0
+SD,40-063-20339,McCutchin 1-29 Hoke Federal,McCutchin 1-29 Hoke Federal,,J. A. McCutchin Jr.,063,Harding,,45.239791,-103.913131,,,other,dry,plug,1193,1982-01-27,1982-02-01,,1983-11-06,,0,South Dakota DANR,0
+SD,40-063-20340,Koch 32-6 WBRRU,Koch 32-6 WBRRU,,Continental Resources Inc.,063,Harding,,45.728316,-103.67713,,,injection,active,swd,1196,1982-02-09,1982-02-17,,,,0,South Dakota DANR,0
+SD,40-063-20341,Luff O-20 Stearns,Luff O-20 Stearns,,Luff Exploration Co.,063,Harding,,45.850957,-103.653744,,,oil,plugged,plug,1200,1982-03-29,1982-05-08,,2019-07-25,,0,South Dakota DANR,0
+SD,40-063-20342,Universal Resources 1-27 Holland Federal,Universal Resources 1-27 Holland Federal,,Universal Resources Corp.,063,Harding,,45.925037,-103.856977,,,other,dry,plug,1202,1982-04-07,1982-04-29,,1984-07-20,,0,South Dakota DANR,0
+SD,40-063-20343,Universal Resources 1-35 Eustis Federal,Universal Resources 1-35 Eustis Federal,,Universal Resources Corp.,063,Harding,,45.910446,-103.846595,,,other,dry,plug,1203,1982-04-07,1982-05-08,,1984-07-19,,0,South Dakota DANR,0
+SD,40-063-20344,H and M Oil 1-7 Nordic State,H and M Oil 1-7 Nordic State,,"H and M Oil Producers, Inc.",063,Harding,,45.281836,-103.441661,,,other,dry,plug,1204,1982-04-07,1982-04-22,,1983-02-23,,0,South Dakota DANR,0
+SD,40-063-20345,H and M Oil 1-20B Nordic State,H and M Oil 1-20B Nordic State,,"H and M Oil Producers, Inc.",063,Harding,,45.252856,-103.543437,,,other,dry,plug,1205,1982-04-07,1982-05-01,,1983-03-24,,0,South Dakota DANR,0
+SD,40-063-20347,H and M Oil Nordic 1-32 Clanton,H and M Oil Nordic 1-32 Clanton,,H and M Oil Producers Inc.,063,Harding,,45.303694,-103.532983,,,other,dry,plug,1207,1982-04-22,1982-05-06,,1983-11-08,,0,South Dakota DANR,0
+SD,40-063-20349,Crazy Horse 4-1 State,Crazy Horse 4-1 State,,Bowers Oil and Gas Exploration Inc.,063,Harding,,45.381085,-103.892855,,,other,dry,plug,1210,1982-05-13,1982-06-04,,1986-11-14,,0,South Dakota DANR,0
+SD,40-063-20350,WBRRU 42-26H,WBRRU,42-26H,Continental Resources Inc.,063,Harding,,45.757259,-103.710465,,,oil,active,well,1813,2007-01-05,2007-08-28,,,,0,South Dakota DANR,0
+SD,40-063-20351,Nordic 1-6 Fox Federal,Nordic 1-6 Fox Federal,,Nordic Petroleum Inc.,063,Harding,,45.294626,-103.441679,,,other,dry,plug,1212,1982-06-01,1982-07-02,,1982-07-21,,0,South Dakota DANR,0
+SD,40-063-20352,Luff B-29 Sohio State,Luff B-29 Sohio State,,Luff Exploration Co.,063,Harding,,45.846029,-103.651271,,,oil,plugged,plug,1643,1999-08-13,1999-09-30,,2013-10-10,,0,South Dakota DANR,0
+SD,40-063-20353,Abraxas 1-827 Federal,Abraxas 1-827 Federal,,Journey Operating LLC,063,Harding,,45.841841,-103.48165,,,oil,plugged,plug,1214,1982-06-21,1983-12-13,,2003-11-25,,0,South Dakota DANR,0
+SD,40-063-20354,Inexo 1-35 Dean,Inexo 1-35 Dean,,Inexo Oil Co.,063,Harding,,45.572439,-103.358537,,,other,dry,plug,1218,1982-07-29,1982-08-06,,1982-08-26,,0,South Dakota DANR,0
+SD,40-063-20355,McCutchin 1-12 Davis,McCutchin 1-12 Davis,,J. A. McCutchin Jr.,063,Harding,,45.359719,-103.938661,,,other,dry,plug,1221,1982-08-20,1982-08-21,,1983-09-03,,0,South Dakota DANR,0
+SD,40-063-20356,BOG 2-33 Davis Federal,BOG 2-33 Davis Federal,,"Clark Blake Production, LLC",063,Harding,,45.301826,-103.879896,,,gas,active,well,1533,1992-12-14,1992-12-18,,,,0,South Dakota DANR,0
+SD,40-063-20357,Black Hawk 22-29 Cox,Black Hawk 22-29 Cox,,Black Hawk Resources Corp.,063,Harding,,45.925102,-104.02206,,,other,dry,plug,1225,1982-09-01,1982-09-08,,1982-09-18,,0,South Dakota DANR,0
+SD,40-063-20358,Harrison 2-29 Federal,Harrison 2-29 Federal,,"Clark Blake Production, LLC",063,Harding,,45.326781,-103.913633,,,gas,active,well,1227,1982-09-13,1982-09-20,,,,0,South Dakota DANR,0
+SD,40-063-20359,Thune B 1-30,Thune B,1-30,Continental Resources Inc.,063,Harding,,45.845469,-103.668701,,,oil,active,well,1850,2007-11-28,2008-01-10,,,,0,South Dakota DANR,0
+SD,40-063-20360,Thomas B-1-R,Thomas,B-1-R,Continental Resources Inc.,063,Harding,,45.832089,-103.659235,,,injection,active,swd,1725,2005-03-16,2005-04-18,,,,0,South Dakota DANR,0
+SD,40-063-20362,Inland 1-29 Federal,Inland 1-29 Federal,,"Clark Blake Production, LLC",063,Harding,,45.319747,-103.898522,,,gas,shut_in,well,1244,1982-10-19,1982-10-27,,,,0,South Dakota DANR,0
+SD,40-063-20363,Jayhawk 1-34 State,Jayhawk 1-34 State,,Jayhawk Exploration Inc.,063,Harding,,45.398848,-103.363563,,,other,dry,plug,1245,1982-10-29,1982-11-05,,1982-11-23,,0,South Dakota DANR,0
+SD,40-063-20364,Bowers 1-5 BCJ Johnson,Bowers 1-5 BCJ Johnson,,"Clark Blake Production, LLC",063,Harding,,45.297819,-103.911402,,,gas,active,well,1248,1982-11-03,1982-11-04,,,,0,South Dakota DANR,0
+SD,40-063-20365,Bowers 1-6 BCJ Johnson,Bowers 1-6 BCJ Johnson,,Bowers Oil and Gas Exploration Inc.,063,Harding,,45.297874,-103.925561,,,other,dry,plug,1249,1982-11-03,1982-11-15,,1983-09-13,,0,South Dakota DANR,0
+SD,40-063-20366,Bowers 2-30 BH Holcomb,Bowers 2-30 BH Holcomb,,"Clark Blake Production, LLC",063,Harding,,45.404233,-103.925019,,,gas,active,well,1250,1982-11-03,1982-11-08,,,,0,South Dakota DANR,0
+SD,40-063-20367,WBRRU 33-6H,WBRRU,33-6H,Continental Resources Inc.,063,Harding,,45.7241,-103.675375,,,oil,active,well,1849,2007-10-24,2008-01-20,,,,0,South Dakota DANR,0
+SD,40-063-20368,Luff A-19 Stearns,Luff A-19 Stearns,,Luff Exploration Co.,063,Harding,,45.859989,-103.66979,,,oil,plugged,plug,1252,1982-11-23,1982-11-28,,2005-03-10,,0,South Dakota DANR,0
+SD,40-063-20370,43-29A-H Brown,43-29A-H Brown,,Continental Resources Inc.,063,Harding,,45.840017,-103.650083,,,oil,active,well,1722,2005-03-16,2005-03-30,,,,0,South Dakota DANR,0
+SD,40-063-20374,Bowers 2-5 BCJ Johnson,Bowers 2-5 BCJ Johnson,,"Clark Blake Production, LLC",063,Harding,,45.290821,-103.903309,,,gas,active,well,1269,1983-05-13,1983-06-09,,,,0,South Dakota DANR,0
+SD,40-063-20375,Bowers 2-6 BCJ Federal,Bowers 2-6 BCJ Federal,,Bowers Oil and Gas Exploration Inc.,063,Harding,,45.290445,-103.919261,,,other,dry,plug,1270,1983-05-13,1983-06-19,,1986-11-06,,0,South Dakota DANR,0
+SD,40-063-20376,Bowers 4-32 BH Holcomb,Bowers 4-32 BH Holcomb,,"Clark Blake Production, LLC",063,Harding,,45.395409,-103.911921,,,gas,shut_in,well,1271,1983-05-13,1983-06-14,,,,0,South Dakota DANR,0
+SD,40-063-20377,SBRRU 31-15H,SBRRU,31-15H,Continental Resources Inc.,063,Harding,,45.702738,-103.614843,,,oil,active,well,1807,2006-12-08,2007-06-07,,,,0,South Dakota DANR,0
+SD,40-063-20378,SBRRU 34-1H,SBRRU,34-1H,Continental Resources Inc.,063,Harding,,45.721393,-103.571942,,,oil,active,well,1811,2006-12-20,2007-07-01,,,,0,South Dakota DANR,0
+SD,40-063-20379,14-28 Clarkson Federal,14-28 Clarkson Federal,,Continental Resources Inc.,063,Harding,,45.837876,-103.642753,,,oil,shut_in,well,1277,1983-06-20,1983-07-08,,,,0,South Dakota DANR,0
+SD,40-063-20380,Luff F-20 Stearns,Luff F-20 Stearns,,Luff Exploration Co.,063,Harding,,45.856941,-103.659239,,,oil,plugged,plug,1278,1983-06-27,1983-07-02,,2019-08-14,,0,South Dakota DANR,0
+SD,40-063-20381,Barrett 11-33 State,Barrett 11-33 State,,Barrett Energy Corp.,063,Harding,,45.832788,-103.14573,,,other,dry,plug,1279,1983-07-11,1983-07-20,,1983-08-24,,0,South Dakota DANR,0
+SD,40-063-20382,Bowers 1-8 BCJ Johnson,Bowers 1-8 BCJ Johnson,,Bowers Oil and Gas Exploration Inc.,063,Harding,,45.283006,-103.909644,,,other,dry,plug,1281,1983-08-23,1983-10-11,,1983-10-13,,0,South Dakota DANR,0
+SD,40-063-20385,Koch 34-1 Hansen State,Koch 34-1 Hansen State,,Continental Resources Inc.,063,Harding,,45.895516,-103.692307,,,oil,plugged,plug,1284,1983-09-09,1983-09-27,,2018-07-24,,0,South Dakota DANR,0
+SD,40-063-20386,Phillips 3 Thune C,Phillips 3 Thune C,,Prima Exploration Inc.,063,Harding,,45.81466,-103.647875,,,oil,plugged,plug,1285,1983-09-13,1983-10-09,,2002-10-18,,0,South Dakota DANR,0
+SD,40-063-20387,Koch 11-28 State SBRRU,Koch 11-28 State SBRRU,,Continental Resources Inc.,063,Harding,,45.758622,-103.642621,,,injection,temp_abandoned,swd,1286,1983-10-05,1983-10-26,,,,0,South Dakota DANR,0
+SD,40-063-20389,Fuller Canyon 1-9H Federal,Fuller Canyon 1-9H Federal,,Murex Petroleum Corp.,063,Harding,,45.89146,-103.504075,,,oil,shut_in,well,1726,2005-03-28,2005-06-12,,,,0,South Dakota DANR,0
+SD,40-063-20390,Bowers 1-11 BS Catron,Bowers 1-11 BS Catron,,Bowers Oil and Gas Exploration Inc.,063,Harding,,45.381684,-103.704771,,,other,dry,plug,1292,1983-11-01,1983-11-03,,1984-07-13,,0,South Dakota DANR,0
+SD,40-063-20391,Luff M-17 Stearns,Luff M-17 Stearns,,Luff Exploration Co.,063,Harding,,45.865471,-103.661817,,,oil,plugged,plug,1944,2009-06-19,2009-07-13,,2019-09-12,,0,South Dakota DANR,0
+SD,40-063-20392,Williams 1-23 Stearns,Williams 1-23 Stearns,,Williams Co.,063,Harding,,45.9393,-103.721192,,,other,dry,plug,1294,1983-11-17,1984-01-19,,1984-02-11,,0,South Dakota DANR,0
+SD,40-063-20394,Bellwether 1-24 Kalisiak,Bellwether 1-24 Kalisiak,,Bellwether Exploration Co.,063,Harding,,45.861542,-103.45682,,,other,dry,plug,1296,1983-12-02,1983-12-21,,1984-01-12,,0,South Dakota DANR,0
+SD,40-063-20395,Koch 24-13 Thune,Koch 24-13 Thune,,Continental Resources Inc.,063,Harding,,45.865991,-103.699585,,,oil,plugged,plug,1298,1984-01-17,1984-01-20,,1986-11-19,,0,South Dakota DANR,0
+SD,40-063-20396,Koch 11-16A State,Koch 11-16A State,,Continental Resources Inc.,063,Harding,,45.875279,-103.764834,,,oil,active,well,1299,1984-02-06,1984-03-15,,,,0,South Dakota DANR,0
+SD,40-063-20397,Njos 34-10,Njos,34-10,Murex Petroleum Corp.,063,Harding,,45.879819,-103.735299,,,swd,plugged,plug,1769,2005-10-17,2006-05-31,,2022-06-09,,0,South Dakota DANR,0
+SD,40-063-20398,Koch 43-3 Njos,Koch 43-3 Njos,,Continental Resources Inc.,063,Harding,,45.897825,-103.731229,,,oil,plugged,plug,1309,1984-03-07,1984-06-30,,1989-07-12,,0,South Dakota DANR,0
+SD,40-063-20400,SBRRU 12-29H,SBRRU,12-29H,Continental Resources Inc.,063,Harding,,45.756858,-103.663352,,,oil,active,well,1779,2006-06-09,2006-10-11,,,,0,South Dakota DANR,0
+SD,40-063-20401,Koch 34-34 SBRRU,Koch 34-34 SBRRU,,Continental Resources Inc.,063,Harding,,45.735441,-103.611346,,,injection,shut_in,swd,1317,1984-05-18,1984-05-25,,,,0,South Dakota DANR,0
+SD,40-063-20402,Abraxas 30-44 Stearns,Abraxas 30-44 Stearns,,Citation Oil and Gas Corp.,063,Harding,,45.923188,-103.668824,,,oil,active,well,1389,1985-10-07,1985-10-16,,,,0,South Dakota DANR,0
+SD,40-063-20403,Koch 12-14 SBRRU,Koch 12-14 SBRRU,,Continental Resources Inc.,063,Harding,,45.698947,-103.605144,,,injection,shut_in,swd,1321,1984-06-07,1984-06-14,,,,0,South Dakota DANR,0
+SD,40-063-20404,Hilliard 2 Stearns,Hilliard 2 Stearns,,Merit Energy Co.,063,Harding,,45.933968,-103.678086,,,oil,plugged,plug,1322,1984-06-11,1984-06-27,,1999-08-07,,0,South Dakota DANR,0
+SD,40-063-20405,Koch 12-7 SBRRU,Koch 12-7 SBRRU,,Continental Resources Inc.,063,Harding,,45.713489,-103.563921,,,injection,plugged,plug,1323,1984-06-25,1984-08-04,,1996-11-12,,0,South Dakota DANR,0
+SD,40-063-20407,Luff I-18 Stearns WIW,Luff I-18 Stearns WIW,,Luff Exploration Co.,063,Harding,,45.868075,-103.670037,,,injection,active,swd,1943,2009-06-19,2009-07-06,,,,0,South Dakota DANR,0
+SD,40-063-20408,Luff P-3 Stearns,Luff P-3 Stearns,,Luff Exploration Co.,063,Harding,,45.893637,-103.607212,,,other,dry,plug,1328,1984-08-08,1984-09-12,,1984-10-02,,0,South Dakota DANR,0
+SD,40-063-20409,Koch 14-29 SBRRU,Koch 14-29 SBRRU,,Continental Resources Inc.,063,Harding,,45.749544,-103.663589,,,oil,plugged,plug,1329,1984-08-08,1984-09-02,,2000-05-31,,0,South Dakota DANR,0
+SD,40-063-20410,Koch 12-34 SBRRU,Koch 12-34 SBRRU,,Continental Resources Inc.,063,Harding,,45.742315,-103.621145,,,oil,active,well,1333,1984-09-04,1984-09-28,,,,0,South Dakota DANR,0
+SD,40-063-20412,Koch 14-6E SBRRU,Koch 14-6E SBRRU,,Continental Resources Inc.,063,Harding,,45.72084,-103.563154,,,injection,plugged,plug,1335,1984-09-21,1984-10-17,,1990-07-24,,0,South Dakota DANR,0
+SD,40-063-20413,Koch 32-29 SBRRU,Koch 32-29 SBRRU,,Continental Resources Inc.,063,Harding,,45.756781,-103.652516,,,oil,active,well,1336,1984-09-21,1984-11-27,,,,0,South Dakota DANR,0
+SD,40-063-20414,Koch 34-16 State,Koch 34-16 State,,Continental Resources Inc.,063,Harding,,45.866042,-103.755443,,,oil,shut_in,well,1337,1984-09-21,1984-10-09,,,,0,South Dakota DANR,0
+SD,40-063-20415,Luff M-21H Stearns,Luff M-21H Stearns,,Luff Exploration Co.,063,Harding,,45.850868,-103.64279,,,swd,temp_abandoned,swd,1669,2001-05-01,2001-07-11,,,,0,South Dakota DANR,0
+SD,40-063-20416,Koch 31-28 SBRRU,Koch 31-28 SBRRU,,Continental Resources Inc.,063,Harding,,45.75863,-103.632323,,,injection,plugged,plug,1339,1984-10-09,1984-12-17,,1993-10-21,,0,South Dakota DANR,0
+SD,40-063-20417,Koch 14-22 Gunderson,Koch 14-22 Gunderson,,Continental Resources Inc.,063,Harding,,45.850827,-103.746273,,,other,dry,plug,1340,1984-10-09,1984-10-27,,1984-11-15,,0,South Dakota DANR,0
+SD,40-063-20418,Koch 42-26 Gunderson,Koch 42-26 Gunderson,,Continental Resources Inc.,063,Harding,,45.843851,-103.711795,,,other,dry,plug,1341,1984-10-09,1984-12-10,,1984-12-31,,0,South Dakota DANR,0
+SD,40-063-20419,Apache 13-22 Clarkson,Apache 13-22 Clarkson,,Citation Oil and Gas Corp.,063,Harding,,45.764167,-103.743906,,,oil,active,well,1342,1984-10-24,1984-11-15,,,,0,South Dakota DANR,0
+SD,40-063-20421,Cenergy 41-26 Cenergy-Kirkwood State,Cenergy 41-26 Cenergy-Kirkwood State,,Luff Exploration Co.,063,Harding,,45.760228,-103.461833,,,oil,plugged,plug,1344,1984-10-24,1984-11-02,,2005-08-18,,0,South Dakota DANR,0
+SD,40-063-20422,Cenergy 44-9 Kirkwood Johnson,Cenergy 44-9 Kirkwood Johnson,,Cenergy Exploration Co.,063,Harding,,45.706198,-103.507258,,,other,dry,plug,1345,1984-10-24,1984-11-25,,1984-12-19,,0,South Dakota DANR,0
+SD,40-063-20423,Total 1-36 Harding West State,Total 1-36 Harding West State,,Energen Resources MAQ Inc.,063,Harding,,45.912205,-103.704822,,,other,dry,plug,1346,1984-10-24,1984-11-19,,1984-12-10,,0,South Dakota DANR,0
+SD,40-063-20424,Koch 21-20 BRRU,Koch 21-20 BRRU,,Continental Resources Inc.,063,Harding,,45.773729,-103.658306,,,injection,plugged,plug,1347,1984-10-20,1984-11-07,,2025-12-23,,0,South Dakota DANR,0
+SD,40-063-20425,Koch 31-18 Piekkola,Koch 31-18 Piekkola,,Continental Resources Inc.,063,Harding,,45.701783,-103.553649,,,oil,plugged,plug,1348,1984-11-05,1984-11-23,,1986-10-21,,0,South Dakota DANR,0
+SD,40-063-20426,Petroleum Inc. 1 Stearns,Petroleum Inc. 1 Stearns,,Petroleum Inc.,063,Harding,,45.897262,-103.675665,,,other,dry,plug,1349,1984-11-27,1984-12-01,,1984-12-24,,0,South Dakota DANR,0
+SD,40-063-20427,SBRRU 14-35H,SBRRU,14-35H,Continental Resources Inc.,063,Harding,,45.735043,-103.602363,,,oil,active,well,1809,2006-12-08,2007-06-19,,,,0,South Dakota DANR,0
+SD,40-063-20428,Koch 12-1 SBRRU,Koch 12-1 SBRRU,,Continental Resources Inc.,063,Harding,,45.727824,-103.583881,,,injection,plugged,plug,1351,1984-11-30,1985-01-09,,1991-07-19,,0,South Dakota DANR,0
+SD,40-063-20429,WBRRU 11-7H,WBRRU,11-7H,Continental Resources Inc.,063,Harding,,45.716074,-103.684474,,,oil,shut_in,well,1852,2008-01-15,2008-03-29,,,,0,South Dakota DANR,0
+SD,40-063-20430,Mosbacher 1-1 Federal,Mosbacher 1-1 Federal,,Mosbacher Production Co.,063,Harding,,45.811372,-103.456247,,,other,dry,plug,1359,1985-01-04,1984-12-31,,1985-01-21,,0,South Dakota DANR,0
+SD,40-063-20431,Harper 15-22 Olson,Harper 15-22 Olson,,Citation Oil and Gas Corp.,063,Harding,,45.764083,-103.735624,,,injection,active,swd,1360,1985-01-07,1985-01-07,,,,0,South Dakota DANR,0
+SD,40-063-20432,Total 1-10 Fuller Canyon Federal,Total 1-10 Fuller Canyon Federal,,Murex Petroleum Corp.,063,Harding,,45.884281,-103.494811,,,swd,active,swd,1361,1985-01-08,1985-04-17,,,,0,South Dakota DANR,0
+SD,40-063-20433,Koch 23-29 SBRRU,Koch 23-29 SBRRU,,Continental Resources Inc.,063,Harding,,45.752646,-103.658116,,,injection,plugged,plug,1363,1985-01-25,1985-01-28,,2001-07-19,,0,South Dakota DANR,0
+SD,40-063-20434,Apache 9-21 Clarkson,Apache 9-21 Clarkson,,Citation Oil and Gas Corp.,063,Harding,,45.767746,-103.751207,,,oil,active,well,1364,1985-01-25,1985-01-29,,,,0,South Dakota DANR,0
+SD,40-063-20435,Harper 6-21 Clarkson,Harper 6-21 Clarkson,,Citation Oil and Gas Corp.,063,Harding,,45.772951,-103.761709,,,injection,plugged,plug,1605,1996-10-21,1996-11-22,,2024-08-15,,0,South Dakota DANR,0
+SD,40-063-20436,Total 1-14 Custer Federal,Total 1-14 Custer Federal,,Energen Resources MAQ Inc.,063,Harding,,45.87492,-103.475501,,,other,dry,plug,1374,1985-05-28,1985-06-28,,1985-07-23,,0,South Dakota DANR,0
+SD,40-063-20437,12-35H SBRRU,12-35H SBRRU,,Continental Resources Inc.,063,Harding,,45.74229,-103.60129,,,oil,active,well,1797,2006-10-12,2006-11-30,,,,0,South Dakota DANR,0
+SD,40-063-20438,14-16H State,14-16H State,,Citation Oil and Gas Corp.,063,Harding,,45.77887,-103.761576,,,oil,active,well,2012,2012-07-11,2012-08-25,,,,0,South Dakota DANR,0
+SD,40-063-20439,Koch 33-12 SBRRU,Koch 33-12 SBRRU,,Continental Resources Inc.,063,Harding,,45.708891,-103.574008,,,oil,shut_in,well,1379,1985-06-26,1985-06-30,,,,0,South Dakota DANR,0
+SD,40-063-20440,Koch 42-11 SBRRU,Koch 42-11 SBRRU,,Continental Resources Inc.,063,Harding,,45.712962,-103.589967,,,injection,shut_in,swd,1380,1985-07-12,1985-07-17,,,,0,South Dakota DANR,0
+SD,40-063-20441,Koch 32-34 SBRRU,Koch 32-34 SBRRU,,Continental Resources Inc.,063,Harding,,45.742282,-103.61161,,,oil,shut_in,well,1383,1985-08-01,1985-08-06,,,,0,South Dakota DANR,0
+SD,40-063-20442,Inland 1-28 Federal,Inland 1-28 Federal,,Inland Oil and Gas Corp.,063,Harding,,45.319491,-103.884908,,,gas,plugged,plug,1385,1985-08-28,1985-09-13,,1999-10-13,,0,South Dakota DANR,0
+SD,40-063-20443,Inland 1-30 Oleson Federal,Inland 1-30 Oleson Federal,,"Clark Blake Production, LLC",063,Harding,,45.317983,-103.921244,,,gas,active,well,1386,1985-08-28,1985-09-18,,,,0,South Dakota DANR,0
+SD,40-063-20444,Inland 1-32 Federal,Inland 1-32 Federal,,"Clark Blake Production, LLC",063,Harding,,45.310671,-103.910717,,,gas,active,well,1387,1985-08-28,1985-09-24,,,,0,South Dakota DANR,0
+SD,40-063-20445,SBRRU 34-27H,SBRRU,34-27H,Continental Resources Inc.,063,Harding,,45.74953,-103.611547,,,oil,shut_in,well,1798,2006-10-12,2006-11-16,,,,0,South Dakota DANR,0
+SD,40-063-20446,Total 1-16 Custer Federal,Total 1-16 Custer Federal,,Total Petroleum Inc.,063,Harding,,45.873648,-103.501635,,,other,dry,plug,1391,1985-11-01,1985-11-07,,1985-12-11,,0,South Dakota DANR,0
+SD,40-063-20447,Citation 44-16H State,Citation 44-16H State,,Citation Oil and Gas Corp.,063,Harding,,45.778598,-103.753712,,,injection,temp_abandoned,swd,1604,1996-10-21,1996-11-05,,,,0,South Dakota DANR,0
+SD,40-063-20448,Abraxas 32-11 Buckley,Abraxas 32-11 Buckley,,Abraxas Petroleum Corp.,063,Harding,,45.919446,-103.663678,,,other,dry,plug,1397,1985-11-22,1985-11-30,,1986-01-09,,0,South Dakota DANR,0
+SD,40-063-20449,Abraxas 2-33 State,Abraxas 2-33 State,,Abraxas Petroleum Corp.,063,Harding,,45.722655,-103.469622,,,other,dry,plug,1399,1985-12-20,1986-01-15,,1986-02-06,,0,South Dakota DANR,0
+SD,40-063-20450,Bowers 1-8 BOG Lei,Bowers 1-8 BOG Lei,,Bowers Oil and Gas Exploration Inc.,063,Harding,,45.27508,-103.412206,,,other,dry,plug,1404,1986-06-30,1986-08-28,,1986-09-02,,0,South Dakota DANR,0
+SD,40-063-20453,McCutchin 3-16 State,McCutchin 3-16 State,,Sands Oil Co.,063,Harding,,45.267347,-103.757716,,,gas,plugged,plug,1412,1986-11-14,1986-11-14,,2018-11-15,,0,South Dakota DANR,0
+SD,40-063-20454,McCutchin 4-16 State,McCutchin 4-16 State,,Sands Oil Co.,063,Harding,,45.25981,-103.767717,,,gas,plugged,plug,1413,1986-11-14,1986-11-18,,2018-11-15,,0,South Dakota DANR,0
+SD,40-063-20455,Nearburg 3-17 Heikkila,Nearburg 3-17 Heikkila,,"Clark Blake Production, LLC",063,Harding,,45.353619,-103.900857,,,gas,active,well,1422,1987-04-30,1987-07-11,,,,0,South Dakota DANR,0
+SD,40-063-20456,Nearburg 2-7 Davis,Nearburg 2-7 Davis,,"Clark Blake Production, LLC",063,Harding,,45.361754,-103.930276,,,gas,active,well,1423,1987-04-30,1987-07-15,,,,0,South Dakota DANR,0
+SD,40-063-20457,Nearburg 2-20 Heikkila,Nearburg 2-20 Heikkila,,"Clark Blake Production, LLC",063,Harding,,45.339964,-103.900247,,,gas,active,well,1424,1987-04-30,1987-07-18,,,,0,South Dakota DANR,0
+SD,40-063-20458,Nearburg 4-18 Heikkila,Nearburg 4-18 Heikkila,,"Clark Blake Production, LLC",063,Harding,,45.346815,-103.929822,,,gas,active,well,1425,1987-05-28,1987-07-20,,,,0,South Dakota DANR,0
+SD,40-063-20460,Apache 6-22 Clarkson WBBRRU,Apache 6-22 Clarkson WBBRRU,,Citation Oil and Gas Corp.,063,Harding,,45.77246,-103.742498,,,injection,active,swd,1429,1987-08-12,1987-08-29,,,,0,South Dakota DANR,0
+SD,40-063-20461,Inland 3-6 State,Inland 3-6 State,,"Clark Blake Production, LLC",063,Harding,,45.373609,-103.921822,,,gas,active,well,1433,1987-11-05,1987-11-18,,,,0,South Dakota DANR,0
+SD,40-063-20462,Inland 3-7 Heikkila,Inland 3-7 Heikkila,,"Clark Blake Production, LLC",063,Harding,,45.367354,-103.921568,,,gas,active,well,1434,1987-11-05,1987-11-12,,,,0,South Dakota DANR,0
+SD,40-063-20463,SBRRU 32-30H,SBRRU,32-30H,Continental Resources Inc.,063,Harding,,45.757823,-103.672393,,,oil,active,well,1753,2005-06-07,2005-06-27,,,,0,South Dakota DANR,0
+SD,40-063-20464,SBRRU 14-26H,SBRRU,14-26H,Continental Resources Inc.,063,Harding,,45.74952,-103.601306,,,oil,active,well,1752,2005-06-07,2005-07-11,,,,0,South Dakota DANR,0
+SD,40-063-20465,Koch 12-24 WBRRU,Koch 12-24 WBRRU,,Continental Resources Inc.,063,Harding,,45.772246,-103.703736,,,injection,active,swd,1446,1988-06-08,1988-07-08,,,,0,South Dakota DANR,0
+SD,40-063-20466,Koch 12-30 SBRRU,Koch 12-30 SBRRU,,Continental Resources Inc.,063,Harding,,45.757197,-103.684009,,,oil,active,well,1447,1988-06-14,1988-09-18,,,,0,South Dakota DANR,0
+SD,40-063-20467,Koch 32-35 SBRRU,Koch 32-35 SBRRU,,Continental Resources Inc.,063,Harding,,45.742288,-103.590943,,,injection,shut_in,swd,1448,1988-06-14,1988-08-13,,,,0,South Dakota DANR,0
+SD,40-063-20468,SBRRU 33-3H,SBRRU,33-3H,Continental Resources Inc.,063,Harding,,45.723245,-103.613529,,,oil,active,well,1757,2005-07-29,2005-08-14,,,,0,South Dakota DANR,0
+SD,40-063-20469,Koch 14-30 SBRRU,Koch 14-30 SBRRU,,Continental Resources Inc.,063,Harding,,45.749882,-103.683815,,,injection,active,swd,1484,1989-08-04,1989-11-04,,,,0,South Dakota DANR,0
+SD,40-063-20470,Koch 34-30 SBRRU,Koch 34-30 SBRRU,,Continental Resources Inc.,063,Harding,,45.749476,-103.673673,,,injection,shut_in,swd,1453,1988-06-14,1988-07-27,,,,0,South Dakota DANR,0
+SD,40-063-20471,WBRRU 32-36AH,WBRRU,32-36AH,Continental Resources Inc.,063,Harding,,45.743277,-103.693063,,,oil,active,well,1766,2005-09-19,2006-02-19,,,,0,South Dakota DANR,0
+SD,40-063-20472,Sands 1-27 Federal,Sands 1-27 Federal,,Sands Oil Co.,063,Harding,,45.230895,-103.747201,,,gas,plugged,plug,1550,1994-04-22,1994-05-17,,2020-09-24,,0,South Dakota DANR,0
+SD,40-063-20473,Sands 1-28 Federal,Sands 1-28 Federal,,Sands Oil Co.,063,Harding,,45.238493,-103.757602,,,gas,plugged,plug,1551,1994-04-22,1994-05-20,,2020-09-24,,0,South Dakota DANR,0
+SD,40-063-20474,Joyce Miller 1-PH,Joyce Miller,1-PH,Luff Exploration Co.,063,Harding,,45.917289,-103.415273,,,injection,active,swd,1694,2003-06-05,2003-06-17,,,,0,South Dakota DANR,0
+SD,40-063-20475,Meridian 14-30 Eat Buffalo Federal,Meridian 14-30 Eat Buffalo Federal,,Meridian Oil Co.,063,Harding,,45.749059,-103.560784,,,other,dry,plug,1462,1988-11-07,1988-12-16,,1989-02-16,,0,South Dakota DANR,0
+SD,40-063-20477,SBRRU 34-26H,SBRRU,34-26H,Continental Resources Inc.,063,Harding,,45.75066,-103.590894,,,oil,active,well,1770,2005-11-16,2006-05-01,,,,0,South Dakota DANR,0
+SD,40-063-20478,Koch 32-1 Smolniker WBRRU,Koch 32-1 Smolniker WBRRU,,Continental Resources Inc.,063,Harding,,45.729352,-103.694954,,,water_supply,active,ws,1467,1989-03-07,1989-04-14,,,,0,South Dakota DANR,0
+SD,40-063-20479,Koch 23-23 WBRRU,Koch 23-23 WBRRU,,Continental Resources Inc.,063,Harding,,45.767721,-103.71998,,,injection,active,swd,1478,1989-08-04,1989-11-22,,,,0,South Dakota DANR,0
+SD,40-063-20480,Koch 32-25 WBRRU,Koch 32-25 WBRRU,,Continental Resources Inc.,063,Harding,,45.756841,-103.694347,,,oil,plugged,plug,1479,1989-08-04,1989-10-13,,2012-10-05,,0,South Dakota DANR,0
+SD,40-063-20481,Koch 14-19 BRRU,Koch 14-19 BRRU,,Continental Resources Inc.,063,Harding,,45.764085,-103.684015,,,injection,shut_in,swd,1480,1989-08-04,1989-09-07,,,,0,South Dakota DANR,0
+SD,40-063-20483,Koch 14-27 SBRRU,Koch 14-27 SBRRU,,Continental Resources Inc.,063,Harding,,45.749831,-103.621961,,,injection,shut_in,swd,1482,1989-08-04,1989-09-25,,,,0,South Dakota DANR,0
+SD,40-063-20484,SBRRU 34-35H,SBRRU,34-35H,Continental Resources Inc.,063,Harding,,45.735038,-103.590907,,,oil,active,well,1718,2004-12-14,2005-03-02,,,,0,South Dakota DANR,0
+SD,40-063-20485,Pawnee 1P Milo Downing,Pawnee 1P Milo Downing,,Pawnee Oil Corp.,063,Harding,,45.912165,-103.420949,,,other,dry,plug,1509,1991-03-13,1991-04-10,,1991-04-29,,0,South Dakota DANR,0
+SD,40-063-20486,Graves Federal 34-24H,Graves Federal,34-24H,Continental Resources Inc.,063,Harding,,45.764068,-103.694349,,,oil,active,well,1774,2006-03-24,2006-05-23,,,,0,South Dakota DANR,0
+SD,40-063-20487,Koch 12-26 SBRRU,Koch 12-26 SBRRU,,Continental Resources Inc.,063,Harding,,45.756753,-103.602353,,,injection,shut_in,swd,1491,1989-12-21,1990-01-10,,,,0,South Dakota DANR,0
+SD,40-063-20488,Avalon 15-22 Stearns,Avalon 15-22 Stearns,,Avalon Energy,063,Harding,,45.937375,-103.734173,,,other,dry,plug,1493,1990-05-31,1990-06-02,,1990-06-24,,0,South Dakota DANR,0
+SD,40-063-20489,Cenex 14-21 Harding Co.,Cenex 14-21 Harding Co.,,Cenex Inc.,063,Harding,,45.937577,-103.761778,,,other,dry,plug,1496,1990-07-26,1990-08-01,,1990-08-30,,0,South Dakota DANR,0
+SD,40-063-20490,Koch 33-36 WBRRU,Koch 33-36 WBRRU,,Continental Resources Inc.,063,Harding,,45.741482,-103.692658,,,swd,active,swd,1508,1991-03-13,1991-04-02,,,,0,South Dakota DANR,0
+SD,40-063-20491,Koch 23-25 WBRRU,Koch 23-25 WBRRU,,Continental Resources Inc.,063,Harding,,45.753831,-103.702098,,,oil,plugged,plug,1514,1991-07-10,1991-08-05,,2012-10-02,,0,South Dakota DANR,0
+SD,40-063-20492,Koch 23-17 BRRU,Koch 23-17 BRRU,,Continental Resources Inc.,063,Harding,,45.782332,-103.656682,,,swd,active,swd,1515,1991-07-10,1991-09-12,,,,0,South Dakota DANR,0
+SD,40-063-20493,Koch 43-20 BRRU,Koch 43-20 BRRU,,Continental Resources Inc.,063,Harding,,45.767791,-103.645917,,,injection,plugged,plug,1516,1991-07-10,1991-09-29,,2012-10-26,,0,South Dakota DANR,0
+SD,40-063-20494,Koch 41-34 SBRRU,Koch 41-34 SBRRU,,Continental Resources Inc.,063,Harding,,45.745932,-103.606412,,,injection,shut_in,swd,1517,1991-07-10,1991-07-18,,,,0,South Dakota DANR,0
+SD,40-063-20495,Koch 32-1 SBRRU,Koch 32-1 SBRRU,,Continental Resources Inc.,063,Harding,,45.727804,-103.573427,,,injection,shut_in,swd,1522,1991-08-19,1991-08-22,,,,0,South Dakota DANR,0
+SD,40-063-20497,SBRRU 32-12A,SBRRU,32-12A,Continental Resources Inc.,063,Harding,,45.715417,-103.572868,,,oil,active,well,1750,2005-06-07,2005-07-21,,,,0,South Dakota DANR,0
+SD,40-063-20498,BOG 1-3 Davis Federal,BOG 1-3 Davis Federal,,"Clark Blake Production, LLC",063,Harding,,45.292094,-103.872528,,,gas,active,well,1532,1992-12-14,1992-12-21,,,,0,South Dakota DANR,0
+SD,40-063-20499,BOG 2-4 Davis Federal,BOG 2-4 Davis Federal,,"Clark Blake Production, LLC",063,Harding,,45.290785,-103.885256,,,gas,active,well,1554,1994-05-27,1994-05-31,,,,0,South Dakota DANR,0
+SD,40-063-20501,3-27H Clarkson,3-27H Clarkson,,Citation Oil and Gas Corp.,063,Harding,,45.76135,-103.738426,,,oil,temp_abandoned,well,1987,2011-03-08,2011-06-22,,,,0,South Dakota DANR,0
+SD,40-063-20502,8-27H Clarkson,8-27H Clarkson,,Citation Oil and Gas Corp.,063,Harding,,45.758125,-103.731686,,,injection,active,swd,1937,2009-04-28,2010-07-19,,,,0,South Dakota DANR,0
+SD,40-063-20503,BOG 1-4 Davis Federal,BOG 1-4 Davis Federal,,"Clark Blake Production, LLC",063,Harding,,45.294471,-103.893028,,,gas,active,well,1552,1994-05-10,1994-05-24,,,,0,South Dakota DANR,0
+SD,40-063-20504,BOG 1-9 Davis Federal,BOG 1-9 Davis Federal,,"Clark Blake Production, LLC",063,Harding,,45.283578,-103.886101,,,gas,active,well,1553,1994-05-10,1994-10-31,,,,0,South Dakota DANR,0
+SD,40-063-20505,Apache 12-22H WBBRRU,Apache 12-22H WBBRRU,,Citation Oil and Gas Corp.,063,Harding,,45.76796,-103.74327,,,oil,active,well,1558,1994-08-22,1994-09-25,,,,0,South Dakota DANR,0
+SD,40-063-20506,Apache 2-26H WBBRRU,Apache 2-26H WBBRRU,,Citation Oil and Gas Corp.,063,Harding,,45.755743,-103.724487,,,injection,temp_abandoned,swd,1559,1994-08-22,1994-11-06,,,,0,South Dakota DANR,0
+SD,40-063-20507,Cenex 7-19 Harding Co.,Cenex 7-19 Harding Co.,,Cenex Inc.,063,Harding,,45.943861,-103.798684,,,other,dry,plug,1563,1995-01-10,1995-01-27,,1995-02-20,,0,South Dakota DANR,0
+SD,40-063-20509,Sands 1-22 Federal,Sands 1-22 Federal,,Sands Oil Co.,063,Harding,,45.253445,-103.870091,,,gas,plugged,plug,1565,1995-02-06,1995-02-27,,2020-09-22,,0,South Dakota DANR,0
+SD,40-063-20510,Sands 1-23 Federal,Sands 1-23 Federal,,Sands Oil Co.,063,Harding,,45.252909,-103.848164,,,gas,plugged,plug,1566,1995-02-06,1995-04-06,,2020-09-21,,0,South Dakota DANR,0
+SD,40-063-20511,Sands 1-24 Federal,Sands 1-24 Federal,,Sands Oil Co.,063,Harding,,45.253602,-103.828848,,,gas,plugged,plug,1567,1995-02-06,1995-05-24,,2020-09-21,,0,South Dakota DANR,0
+SD,40-063-20514,Wyoming Resources 1-25 Travers State,Wyoming Resources 1-25 Travers State,,Wyoming Resources Corp.,063,Harding,,45.847545,-103.570331,,,other,dry,plug,1570,1995-02-21,1995-04-07,,1995-05-07,,0,South Dakota DANR,0
+SD,40-063-20515,BOG 2-9 Federal,BOG 2-9 Federal,,"Clark Blake Production, LLC",063,Harding,,45.275977,-103.883819,,,gas,active,well,1571,1995-03-28,1995-07-07,,,,0,South Dakota DANR,0
+SD,40-063-20516,BOG 1-16 State,BOG 1-16 State,,Bowers Oil and Gas Exploration Inc.,063,Harding,,45.26449,-103.887184,,,other,dry,plug,1572,1995-03-28,1996-07-09,,1996-10-11,,0,South Dakota DANR,0
+SD,40-063-20518,American 5-1 Burghduff,American 5-1 Burghduff,,American Exploration Co.,063,Harding,,45.807242,-103.39979,,,other,dry,plug,1574,1995-09-19,1995-09-26,,1995-10-25,,0,South Dakota DANR,0
+SD,40-063-20519,Heikkila Ranch 1-10,Heikkila Ranch,1-10,"Clark Blake Production, LLC",063,Harding,,45.28181,-103.86995,,,gas,shut_in,well,1575,1995-09-26,1995-09-28,,,,0,South Dakota DANR,0
+SD,40-063-20520,Meridian 41-27H Niemi,Meridian 41-27H Niemi,,Merit Energy Co.,063,Harding,,45.674176,-103.486018,,,oil,plugged,plug,1576,1995-09-28,1995-10-29,,1998-12-08,,0,South Dakota DANR,0
+SD,40-063-20521,Sands 1-15A Nelson,Sands 1-15A Nelson,,"Clark Blake Production, LLC",063,Harding,,45.269629,-103.863109,,,gas,shut_in,well,1578,1995-10-25,1995-11-21,,,,0,South Dakota DANR,0
+SD,40-063-20522,Sands 1-26A Federal,Sands 1-26A Federal,,Sands Oil Co.,063,Harding,,45.231456,-103.848534,,,gas,plugged,plug,1579,1995-10-25,1995-12-05,,2020-09-23,,0,South Dakota DANR,0
+SD,40-063-20523,Meridian 14-15H State,Meridian 14-15H State,,Murex Petroleum Corp.,063,Harding,,45.865583,-103.745325,,,oil,shut_in,well,1580,1995-11-01,1995-12-03,,,,0,South Dakota DANR,0
+SD,40-063-20525,CRI 1-11H J.J. Ranch,CRI 1-11H J.J. Ranch,,Continental Resources Inc.,063,Harding,,45.80514,-103.603336,,,other,dry,plug,1582,1995-11-20,1995-11-25,,1997-05-12,,0,South Dakota DANR,0
+SD,40-063-20526,Luff 1 Downing,Luff 1 Downing,,Luff Exploration Co.,063,Harding,,45.893031,-103.428124,,,oil,active,well,1819,2007-02-21,2007-04-09,,,,0,South Dakota DANR,0
+SD,40-063-20527,BOG 1-33 Federal,BOG 1-33 Federal,,Bowers Oil and Gas Exploration Inc.,063,Harding,,45.218015,-103.75744,,,other,dry,plug,1591,1996-05-24,1996-07-03,,1996-10-12,,0,South Dakota DANR,0
+SD,40-063-20529,Samedan 41-5H Tedrow,Samedan 41-5H Tedrow,,Samedan Oil Corp.,063,Harding,,45.818777,-103.771404,,,other,dry,plug,1594,1996-06-18,1996-07-12,,1997-09-03,,0,South Dakota DANR,0
+SD,40-063-20531,Berry 2-35 State,Berry 2-35 State,,"Remuda Energy Development, LLC",063,Harding,,45.474809,-103.958662,,,gas,plugged,plug,1596,1996-07-25,1996-09-11,,2018-10-24,,0,South Dakota DANR,0
+SD,40-063-20532,23-25H WBRRU/23-30H SBRRU,23-25H WBRRU/23-30H SBRRU,,Continental Resources Inc.,063,Harding,,45.754548,-103.698398,,,injection,active,swd,1597,1996-09-10,1996-09-11,,,,0,South Dakota DANR,0
+SD,40-063-20533,BRRU 31-8H,BRRU,31-8H,Continental Resources Inc.,063,Harding,,45.803879,-103.650476,,,oil,active,well,2029,2013-04-12,2013-05-14,,,,0,South Dakota DANR,0
+SD,40-063-20534,41-27H SBRRU/44-22H BRRU,41-27H SBRRU/44-22H BRRU,,Continental Resources Inc.,063,Harding,,45.761904,-103.606161,,,oil,active,well,1599,1996-09-10,1996-11-16,,,,0,South Dakota DANR,0
+SD,40-063-20535,SBRRU24-36H,SBRRU24-36H,,Continental Resources Inc.,063,Harding,,45.734545,-103.577073,,,oil,active,well,1600,1996-09-10,1997-03-02,,,,0,South Dakota DANR,0
+SD,40-063-20536,Luff M-20H Stearns,Luff M-20H Stearns,,Luff Exploration Co.,063,Harding,,45.851552,-103.66257,,,injection,active,swd,1603,1996-10-18,1996-11-15,,,,0,South Dakota DANR,0
+SD,40-063-20537,Johnson Ranch 1-19FH,Johnson Ranch,1-19FH,Continental Resources Inc.,063,Harding,,45.774809,-103.549615,,,oil,plugged,plug,1607,1996-12-05,1997-01-19,,2002-07-11,,0,South Dakota DANR,0
+SD,40-063-20539,Summit HZ 2-21 Oja,Summit HZ 2-21 Oja,,Summit Resources Inc.,063,Harding,,45.601035,-103.635727,,,other,dry,plug,1612,1997-03-21,1997-03-25,,1997-04-16,,0,South Dakota DANR,0
+SD,40-063-20542,13-24R Price,13-24R Price,,Spyglass Cedar Creek LP,063,Harding,,45.59065,-103.583887,,,gas,plugged,plug,1780,2006-06-09,2006-07-26,,2021-05-20,,0,South Dakota DANR,0
+SD,40-063-20545,Summit 13-17H State,Summit 13-17H State,,Summit Resources Inc.,063,Harding,,45.518232,-103.42124,,,oil,plugged,plug,1620,1997-08-05,1997-08-10,,1999-08-02,,0,South Dakota DANR,0
+SD,40-063-20546,CRI 44-4H SBRRU,CRI 44-4H SBRRU,,Continental Resources Inc.,063,Harding,,45.719632,-103.632526,,,injection,shut_in,swd,1621,1997-08-07,1997-08-08,,,,0,South Dakota DANR,0
+SD,40-063-20547,BOG 1-33 Butler,BOG 1-33 Butler,,Bowers Oil and Gas Exploration Inc.,063,Harding,,45.736158,-103.633151,,,water_supply,active,ws,1624,1997-08-28,1997-09-20,,,,0,South Dakota DANR,0
+SD,40-063-20548,Heikkila 2-10,Heikkila,2-10,"Clark Blake Production, LLC",063,Harding,,45.276433,-103.862266,,,gas,shut_in,well,1625,1997-08-28,1997-09-11,,,,0,South Dakota DANR,0
+SD,40-063-20549,Sands 1-14 Nelson Federal,Sands 1-14 Nelson Federal,,Sands Oil Co.,063,Harding,,45.269145,-103.851247,,,gas,plugged,plug,1626,1997-08-28,1997-09-03,,2020-09-17,,0,South Dakota DANR,0
+SD,40-063-20550,Table Mountain 1-7FH,Table Mountain,1-7FH,Continental Resources Inc.,063,Harding,,45.878929,-103.684658,,,oil,active,well,1629,1997-08-29,1997-09-10,,,,0,South Dakota DANR,0
+SD,40-063-20551,Sands 2-14 Federal,Sands 2-14 Federal,,Sands Oil Co.,063,Harding,,45.258342,-103.841781,,,gas,plugged,plug,1638,1998-07-08,1998-07-24,,2020-09-18,,0,South Dakota DANR,0
+SD,40-063-20552,CRI 23-26H-2 SBRRU,CRI 23-26H-2 SBRRU,,Continental Resources Inc.,063,Harding,,45.752144,-103.596236,,,oil,temp_abandoned,well,1791,2006-08-17,2006-12-16,,,,0,South Dakota DANR,0
+SD,40-063-20553,CRI 12-22H BRRU,CRI 12-22H BRRU,,Continental Resources Inc.,063,Harding,,45.772097,-103.622849,,,oil,active,well,1645,1999-08-30,1999-10-01,,,,0,South Dakota DANR,0
+SD,40-063-20554,Luff K-5H Travers,Luff K-5H Travers,,Luff Exploration Co.,063,Harding,,45.896942,-103.535429,,,oil,active,well,1652,2000-08-18,2000-10-03,,,,0,South Dakota DANR,0
+SD,40-063-20555,BOG 2-16 State,BOG 2-16 State,,"Clark Blake Production, LLC",063,Harding,,45.270108,-103.878085,,,gas,active,well,1648,2000-06-28,2000-07-24,,,,0,South Dakota DANR,0
+SD,40-063-20556,BOG 2-32 Federal,BOG 2-32 Federal,,"Clark Blake Production, LLC",063,Harding,,45.303717,-103.90036,,,gas,active,well,1649,2000-07-18,2000-07-31,,,,0,South Dakota DANR,0
+SD,40-063-20557,CRI 1-1 Johnson,CRI 1-1 Johnson,,Continental Resources Inc.,063,Harding,,45.722126,-103.571132,,,other,dry,plug,1650,2000-08-03,2000-10-21,,2001-12-03,,0,South Dakota DANR,0
+SD,40-063-20558,CRI 32-4H SBRRU,CRI 32-4H SBRRU,,Continental Resources Inc.,063,Harding,,45.727993,-103.637023,,,oil,active,well,1653,2000-08-18,2001-04-20,,,,0,South Dakota DANR,0
+SD,40-063-20559,CRI 42-28H SBRRU,CRI 42-28H SBRRU,,Continental Resources Inc.,063,Harding,,45.756345,-103.627887,,,oil,active,well,1657,2000-10-30,2000-11-19,,,,0,South Dakota DANR,0
+SD,40-063-20560,CRI 32-21H BRRU,CRI 32-21H BRRU,,Continental Resources Inc.,063,Harding,,45.772991,-103.634766,,,injection,shut_in,swd,1659,2000-11-29,2001-01-28,,,,0,South Dakota DANR,0
+SD,40-063-20561,CRI 14-22R BRRU,CRI 14-22R BRRU,,Continental Resources Inc.,063,Harding,,45.763646,-103.624095,,,injection,plugged,plug,1660,2000-11-29,2000-12-26,,2017-06-05,,0,South Dakota DANR,0
+SD,40-063-20564,Delta 4-1 State,Delta 4-1 State,,Delta Petroleum Corp.,063,Harding,,45.296147,-103.645341,,,other,dry,plug,1664,2001-04-03,2001-05-09,,2003-10-16,,0,South Dakota DANR,0
+SD,40-063-20565,Delta 9-1 Clanton,Delta 9-1 Clanton,,Delta Petroleum Corp.,063,Harding,,45.274693,-103.634717,,,other,dry,plug,1665,2001-04-03,2001-05-15,,2003-10-16,,0,South Dakota DANR,0
+SD,40-063-20566,Delta 32-1 State,Delta 32-1 State,,Delta Petroleum Corp.,063,Harding,,45.303607,-103.655137,,,other,dry,plug,1666,2001-04-03,2001-05-03,,2003-10-16,,0,South Dakota DANR,0
+SD,40-063-20567,Delta 33-1 Nelson,Delta 33-1 Nelson,,Delta Petroleum Corp.,063,Harding,,45.31015,-103.646346,,,other,dry,plug,1667,2001-04-03,2001-04-26,,2003-10-16,,0,South Dakota DANR,0
+SD,40-063-20568,Travers N-5H,Travers,N-5H,Luff Exploration Co.,063,Harding,,45.895286,-103.536695,,,oil,active,well,1668,2001-04-23,2001-05-04,,,,0,South Dakota DANR,0
+SD,40-063-20569,Sands 2-15 Federal,Sands 2-15 Federal,,Sands Oil Co.,063,Harding,,45.260771,-103.857118,,,gas,plugged,plug,1699,2003-08-27,2003-10-23,,2020-09-18,,0,South Dakota DANR,0
+SD,40-063-20570,Sands 2-23 Federal,Sands 2-23 Federal,,Sands Oil Co.,063,Harding,,45.247201,-103.836629,,,gas,plugged,plug,1700,2003-08-27,2003-10-23,,2020-09-21,,0,South Dakota DANR,0
+SD,40-063-20571,Sands 2-24 Federal,Sands 2-24 Federal,,Sands Oil Co.,063,Harding,,45.246902,-103.82327,,,gas,plugged,plug,1701,2003-08-27,2005-10-25,,2020-09-22,,0,South Dakota DANR,0
+SD,40-063-20572,CRI 1-14H Graves,CRI 1-14H Graves,,Continental Resources Inc.,063,Harding,,45.790332,-103.708629,,,oil,active,well,1684,2002-09-27,2002-10-04,,,,0,South Dakota DANR,0
+SD,40-063-20573,14-4 Gilbert,14-4 Gilbert,,EnCana Energy Resources Inc.,063,Harding,,45.547047,-103.640856,,,other,dry,plug,1685,2002-09-27,2002-11-01,,2002-12-09,,0,South Dakota DANR,0
+SD,40-063-20577,EHSRRU F-6H,EHSRRU,F-6H,Luff Exploration Co.,063,Harding,,45.902914,-103.429873,,,oil,active,well,1695,2003-06-17,2003-10-16,,,,0,South Dakota DANR,0
+SD,40-063-20578,Heikkila 5-18,Heikkila,5-18,"Clark Blake Production, LLC",063,Harding,,45.353589,-103.920727,,,gas,shut_in,well,1703,2004-01-07,2004-02-14,,,,0,South Dakota DANR,0
+SD,40-063-20579,EHSRRU C-8H,EHSRRU,C-8H,Luff Exploration Co.,063,Harding,,45.889135,-103.410536,,,oil,active,well,1705,2004-03-26,2004-04-06,,,,0,South Dakota DANR,0
+SD,40-063-20580,Abrahamson P-19H,Abrahamson,P-19H,Luff Exploration Co.,063,Harding,,45.938446,-103.419193,,,other,dry,plug,1708,2004-04-19,2004-05-03,,2004-05-25,,0,South Dakota DANR,0
+SD,40-063-20581,Stearns H-18H,Stearns,H-18H,Luff Exploration Co.,063,Harding,,45.873896,-103.666927,,,oil,plugged,plug,1945,2009-06-19,2009-06-25,,2019-10-03,,0,South Dakota DANR,0
+SD,40-063-20582,Janvrin I-32H,Janvrin,I-32H,Luff Exploration Co.,063,Harding,,45.911701,-103.524077,,,oil,active,well,1711,2004-06-23,2004-06-23,,,,0,South Dakota DANR,0
+SD,40-063-20583,Clarkson E-28H,Clarkson,E-28H,Luff Exploration Co.,063,Harding,,45.844023,-103.643191,,,injection,active,swd,1719,2005-01-27,2005-04-09,,,,0,South Dakota DANR,0
+SD,40-063-20584,Johnson C-9H,Johnson,C-9H,Luff Exploration Co.,063,Harding,,45.889565,-103.391708,,,oil,active,well,1720,2005-01-27,2005-02-26,,,,0,South Dakota DANR,0
+SD,40-063-20585,State 14-36,State,14-36,Fidelity Exploration and Production Co.,063,Harding,,45.64839,-103.460857,,,other,dry,plug,1727,2005-04-05,2005-09-16,,2008-12-20,,0,South Dakota DANR,0
+SD,40-063-20586,State 44-18,State,44-18,Fidelity Exploration and Production Co.,063,Harding,,45.518252,-103.425042,,,other,dry,plug,1728,2005-04-05,2005-10-13,,2008-12-21,,0,South Dakota DANR,0
+SD,40-063-20587,Gilbert 14-20,Gilbert,14-20,Fidelity Exploration and Production Co.,063,Harding,,45.503757,-103.542669,,,oil,plugged,plug,1729,2005-04-14,2005-11-01,,2008-12-21,,0,South Dakota DANR,0
+SD,40-063-20588,Brown E-29H,Brown,E-29H,Luff Exploration Co.,063,Harding,,45.844979,-103.665513,,,oil,active,well,1946,2009-06-29,2009-08-02,,,,0,South Dakota DANR,0
+SD,40-063-20589,BOG 1-34 Fee,BOG 1-34 Fee,,Bowers Oil and Gas Exploration Inc.,063,Harding,,45.565923,-103.979916,,,other,dry,plug,1731,2005-04-18,2005-06-07,,2006-01-06,,0,South Dakota DANR,0
+SD,40-063-20590,Njos J-19H,Njos,J-19H,Luff Exploration Co.,063,Harding,,45.942667,-103.549374,,,oil,active,well,1739,2005-05-23,2005-05-24,,,,0,South Dakota DANR,0
+SD,40-063-20592,Sands 1-25 Federal,Sands 1-25 Federal,,Sands Oil Co.,063,Harding,,45.239343,-103.828906,,,gas,plugged,plug,1744,2005-06-01,2005-10-25,,2020-09-23,,0,South Dakota DANR,0
+SD,40-063-20593,Sands 2-28 Federal,Sands 2-28 Federal,,Sands Oil Co.,063,Harding,,45.231665,-103.767281,,,other,dry,plug,1745,2005-06-01,2005-11-10,,2007-09-25,,0,South Dakota DANR,0
+SD,40-063-20594,Sands 1-32 Federal,Sands 1-32 Federal,,Sands Oil Co.,063,Harding,,45.224129,-103.777481,,,other,dry,plug,1746,2005-06-01,2005-11-10,,2007-09-25,,0,South Dakota DANR,0
+SD,40-063-20597,Janvrin A-29H,Janvrin,A-29H,Luff Exploration Co.,063,Harding,,45.934941,-103.525274,,,injection,active,swd,1749,2005-06-07,2005-06-28,,,,0,South Dakota DANR,0
+SD,40-063-20598,Nygaard 41-32H,Nygaard,41-32H,Continental Resources Inc.,063,Harding,,45.919833,-103.275849,,,oil,plugged,plug,1756,2005-06-16,2005-09-26,,2012-09-20,,0,South Dakota DANR,0
+SD,40-063-20599,CBRRU 44-6H,CBRRU,44-6H,Continental Resources Inc.,063,Harding,,45.808312,-103.67084,,,injection,active,swd,1760,2005-08-23,2005-10-23,,,,0,South Dakota DANR,0
+SD,40-063-20600,CBRRU 34-31H,CBRRU,34-31H,Continental Resources Inc.,063,Harding,,45.820718,-103.672317,,,oil,active,well,1761,2005-08-23,2005-08-29,,,,0,South Dakota DANR,0
+SD,40-063-20601,CBRRU 42-6H,CBRRU,42-6H,Continental Resources Inc.,063,Harding,,45.815385,-103.671096,,,injection,active,swd,1765,2005-09-01,2005-12-16,,,,0,South Dakota DANR,0
+SD,40-063-20602,Gold Point State 21-1,Gold Point State,21-1,Spyglass Cedar Creek LP,063,Harding,,45.513742,-103.890542,,,other,dry,plug,1773,2006-03-06,2006-03-10,,2006-03-13,,0,South Dakota DANR,0
+SD,40-063-20603,Johnson N-4H,Johnson,N-4H,Luff Exploration Co.,063,Harding,,45.895588,-103.388923,,,injection,active,swd,1999,2011-06-20,2011-10-22,,,,0,South Dakota DANR,0
+SD,40-063-20604,Gold Point State 32-1,Gold Point State,32-1,Spyglass Cedar Creek LP,063,Harding,,45.571527,-103.911382,,,gas,plugged,plug,1778,2006-05-11,2006-12-02,,2021-05-21,,0,South Dakota DANR,0
+SD,40-063-20605,4-16 State,4-16 State,,Spyglass Cedar Creek LP,063,Harding,,45.616275,-103.646211,,,gas,plugged,plug,1781,2006-06-09,2006-09-04,,2021-05-21,,0,South Dakota DANR,0
+SD,40-063-20606,BOG 2-3 Federal,BOG 2-3 Federal,,"Clark Blake Production, LLC",063,Harding,,45.287258,-103.864795,,,gas,active,well,1785,2006-06-27,2006-12-06,,,,0,South Dakota DANR,0
+SD,40-063-20607,EHSRRU N-5H,EHSRRU,N-5H,Luff Exploration Co.,063,Harding,,45.89462,-103.411336,,,injection,active,swd,1952,2009-09-23,2009-10-08,,,,0,South Dakota DANR,0
+SD,40-063-20609,10-27 State,10-27 State,,Spyglass Cedar Creek LP,063,Harding,,45.578934,-103.614417,,,gas,plugged,plug,1789,2006-07-24,2006-08-10,,2021-05-18,,0,South Dakota DANR,0
+SD,40-063-20611,3-30 State,3-30 State,,Spyglass Cedar Creek LP,063,Harding,,45.500214,-103.681266,,,gas,plugged,plug,1793,2006-11-22,2006-11-28,,2021-05-10,,0,South Dakota DANR,0
+SD,40-063-20612,Abrahamson I-21H,Abrahamson,I-21H,Luff Exploration Co.,063,Harding,,45.94282,-103.380149,,,oil,active,well,1801,2006-11-22,2007-04-08,,,,0,South Dakota DANR,0
+SD,40-063-20613,Janvrin L-28H,Janvrin,L-28H,Luff Exploration Co.,063,Harding,,45.927827,-103.517607,,,oil,active,well,1804,2006-12-01,2007-05-22,,,,0,South Dakota DANR,0
+SD,40-063-20614,State 4-35,State,4-35,"Rushmore Resources, LLC",063,Harding,,45.48483,-103.603174,,,gas,shut_in,well,2098,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20615,Johnson I-9H,Johnson,I-9H,Luff Exploration Co.,063,Harding,,45.88341,-103.381082,,,oil,active,well,1818,2007-02-20,2007-03-08,,,,0,South Dakota DANR,0
+SD,40-063-20618,SBRRU 44-14RH,SBRRU,44-14RH,Continental Resources Inc.,063,Harding,,45.692572,-103.590122,,,oil,active,well,1875,2008-05-07,2008-09-20,,,,0,South Dakota DANR,0
+SD,40-063-20619,Laurel Foust F-4H,Laurel Foust,F-4H,Luff Exploration Co.,063,Harding,,45.902697,-103.511665,,,oil,active,well,1824,2007-04-26,2007-07-05,,,,0,South Dakota DANR,0
+SD,40-063-20620,Spyglass 16-24 Hett,Spyglass 16-24 Hett,,Spyglass Cedar Creek LP,063,Harding,,45.504262,-103.691105,,,gas,plugged,plug,1825,2007-04-26,2007-05-04,,2021-05-11,,0,South Dakota DANR,0
+SD,40-063-20621,Peterson 6-5,Peterson,6-5,Spyglass Cedar Creek LP,063,Harding,,45.46764,-103.660958,,,gas,plugged,plug,1826,2007-04-26,2007-05-22,,2020-10-19,,0,South Dakota DANR,0
+SD,40-063-20622,Gilbert 10-9,Gilbert,10-9,Spyglass Cedar Creek LP,063,Harding,,45.449049,-103.635931,,,gas,plugged,plug,1827,2007-05-08,2007-05-15,,2023-07-11,,0,South Dakota DANR,0
+SD,40-063-20623,Gilbert State 3-16,Gilbert State,3-16,"Rushmore Resources, LLC",063,Harding,,45.440513,-103.64299,,,gas,shut_in,well,2094,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20624,Gilbert 5-26,Gilbert,5-26,"Rushmore Resources, LLC",063,Harding,,45.496583,-103.603685,,,gas,shut_in,well,2102,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20625,Miller Ranch F-4H,Miller Ranch,F-4H,Luff Exploration Co.,063,Harding,,45.902119,-103.387776,,,oil,active,well,1830,2007-05-18,2007-06-17,,,,0,South Dakota DANR,0
+SD,40-063-20626,State F-29H,State,F-29H,Luff Exploration Co.,063,Harding,,45.930912,-103.411487,,,oil,active,well,1831,2007-05-18,2007-07-26,,,,0,South Dakota DANR,0
+SD,40-063-20627,Fowler 1-3H,Fowler,1-3H,Luff Exploration Co.,063,Harding,,45.892791,-103.375483,,,oil,active,well,2065,2015-07-06,2015-08-21,,,,0,South Dakota DANR,0
+SD,40-063-20628,Travers 1-34H,Travers,1-34H,Luff Exploration Co.,063,Harding,,45.919218,-103.360763,,,oil,active,well,1839,2007-06-26,2007-07-12,,,,0,South Dakota DANR,0
+SD,40-063-20629,BRRU 44-18H,BRRU,44-18H,Continental Resources Inc.,063,Harding,,45.777998,-103.66709,,,oil,active,well,1840,2011-05-04,2011-08-15,,,,0,South Dakota DANR,0
+SD,40-063-20631,EHSRRU I-32H,EHSRRU,I-32H,Luff Exploration Co.,063,Harding,,45.912286,-103.398201,,,oil,active,well,1854,2008-02-05,2008-06-12,,,,0,South Dakota DANR,0
+SD,40-063-20632,Miller C-28H,Miller,C-28H,Luff Exploration Co.,063,Harding,,45.933034,-103.38981,,,oil,active,well,1855,2008-02-14,2008-03-05,,,,0,South Dakota DANR,0
+SD,40-063-20633,Johnson B-16 WSW,Johnson B-16 WSW,,Luff Exploration Co.,063,Harding,,45.8759,-103.386269,,,water_supply,active,ws,1856,2008-02-14,2008-05-14,,,,0,South Dakota DANR,0
+SD,40-063-20634,Miller M-33H,Miller,M-33H,Luff Exploration Co.,063,Harding,,45.90856,-103.396985,,,swd,shut_in,swd,1998,2011-06-20,2011-11-11,,,,0,South Dakota DANR,0
+SD,40-063-20635,Carla 1-35H,Carla,1-35H,Luff Exploration Co.,063,Harding,,45.907151,-103.354989,,,oil,active,well,2049,2014-04-04,2014-06-02,,,,0,South Dakota DANR,0
+SD,40-063-20636,Merle Johnson 1-14H,Merle Johnson,1-14H,Continental Resources Inc.,063,Harding,,45.864239,-103.3547,,,other,dry,plug,1859,2008-03-04,2008-03-30,,2012-09-17,,0,South Dakota DANR,0
+SD,40-063-20637,2-1H Tecton Federal,2-1H Tecton Federal,,"Zenergy Operating Co., LLC",063,Harding,,45.904433,-103.816244,,,oil,plugged,plug,1862,2008-05-20,2008-11-08,,2020-06-11,,0,South Dakota DANR,0
+SD,40-063-20638,State 16-8,State,16-8,Spyglass Cedar Creek LP,063,Harding,,45.447422,-103.650929,,,gas,plugged,plug,1863,2008-05-22,2008-07-10,,2020-10-13,,0,South Dakota DANR,0
+SD,40-063-20639,State 10-16,State,10-16,"Rushmore Resources, LLC",063,Harding,,45.435247,-103.634871,,,gas,shut_in,well,2100,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20640,State 10-35,State,10-35,"Rushmore Resources, LLC",063,Harding,,45.478436,-103.594023,,,gas,shut_in,well,2104,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20641,State 8-8,State,8-8,"Rushmore Resources, LLC",063,Harding,,45.453394,-103.651419,,,gas,shut_in,well,2099,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20642,Gilbert 13-15,Gilbert,13-15,Spyglass Cedar Creek LP,063,Harding,,45.431577,-103.623889,,,gas,plugged,plug,1867,2008-05-22,2008-07-19,,2023-07-12,,0,South Dakota DANR,0
+SD,40-063-20643,Gilbert 5-15,Gilbert,5-15,Spyglass Cedar Creek LP,063,Harding,,45.440276,-103.624935,,,gas,plugged,plug,1868,2008-05-22,2008-07-05,,2023-07-13,,0,South Dakota DANR,0
+SD,40-063-20644,Hett 8-24,Hett,8-24,Spyglass Cedar Creek LP,063,Harding,,45.511127,-103.691731,,,gas,plugged,plug,1869,2008-05-22,2008-11-03,,2021-05-10,,0,South Dakota DANR,0
+SD,40-063-20645,Palczewski 1-1H,Palczewski,1-1H,Continental Resources Inc.,063,Harding,,45.893938,-103.333591,,,oil,plugged,plug,1870,2008-05-27,2008-06-07,,2012-08-31,,0,South Dakota DANR,0
+SD,40-063-20649,Beer Mug Ranch 1-11H,Beer Mug Ranch,1-11H,Continental Resources Inc.,063,Harding,,45.891393,-103.336683,,,oil,plugged,plug,1874,2008-05-27,2008-07-10,,2012-09-10,,0,South Dakota DANR,0
+SD,40-063-20650,Questar 9-27,Questar,9-27,"Rushmore Resources, LLC",063,Harding,,45.492562,-103.610125,,,gas,shut_in,well,2095,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20651,Peterson 10-5,Peterson,10-5,Spyglass Cedar Creek LP,063,Harding,,45.463158,-103.655029,,,gas,plugged,plug,1877,2008-07-02,2008-07-02,,2023-07-11,,0,South Dakota DANR,0
+SD,40-063-20655,SD-SLRRU F-20H,SD-SLRRU,F-20H,Luff Exploration Co.,063,Harding,,45.943887,-103.535214,,,injection,active,swd,1881,2008-08-25,2008-10-13,,,,0,South Dakota DANR,0
+SD,40-063-20656,Miller O-28H,Miller,O-28H,Luff Exploration Co.,063,Harding,,45.924571,-103.383559,,,oil,active,well,1882,2008-08-25,2008-09-12,,,,0,South Dakota DANR,0
+SD,40-063-20657,State JO 6-27,State JO,6-27,Spyglass Cedar Creek LP,063,Harding,,45.410174,-103.620146,,,gas,plugged,plug,1885,2008-10-10,2008-11-01,,2023-07-14,,0,South Dakota DANR,0
+SD,40-063-20658,State 14-36,State,14-36,Spyglass Cedar Creek LP,063,Harding,,45.474972,-103.948058,,,gas,plugged,plug,1886,2008-10-10,2008-10-29,,2021-05-22,,0,South Dakota DANR,0
+SD,40-063-20659,State 13-23,State,13-23,Spyglass Cedar Creek LP,063,Harding,,45.503414,-103.604895,,,gas,plugged,plug,1887,2008-10-10,2010-02-23,,2021-05-11,,0,South Dakota DANR,0
+SD,40-063-20660,State 16-22,State,16-22,Spyglass Cedar Creek LP,063,Harding,,45.504726,-103.611864,,,gas,plugged,plug,1888,2008-10-10,2008-11-08,,2023-07-14,,0,South Dakota DANR,0
+SD,40-063-20662,Gilbert 7-9,Gilbert,7-9,Spyglass Cedar Creek LP,063,Harding,,45.454276,-103.63716,,,gas,plugged,plug,1890,2008-10-16,2008-11-04,,2020-10-14,,0,South Dakota DANR,0
+SD,40-063-20668,Turbiville 4-5-15-3,Turbiville,4-5-15-3,"North Finn, LLC",063,Harding,,45.298135,-103.790837,,,gas,plugged,plug,1896,2008-12-01,2009-01-13,,2015-05-06,,0,South Dakota DANR,0
+SD,40-063-20675,Blake State 4-23-15-3,Blake State,4-23-15-3,"Clark Blake Production, LLC",063,Harding,,45.254783,-103.7294,,,gas,temp_abandoned,well,1904,2008-12-18,2009-01-18,,,,0,South Dakota DANR,0
+SD,40-063-20676,Blake 6-10-15-3,Blake,6-10-15-3,"Clark Blake Production, LLC",063,Harding,,45.280141,-103.744926,,,gas,temp_abandoned,well,1905,2008-12-18,2009-02-01,,,,0,South Dakota DANR,0
+SD,40-063-20677,Blake State 15-23-15-3,Blake State,15-23-15-3,"Clark Blake Production, LLC",063,Harding,,45.243896,-103.718598,,,gas,temp_abandoned,well,1906,2009-01-08,2009-01-29,,,,0,South Dakota DANR,0
+SD,40-063-20678,Blake State 10-3-15-3,Blake State,10-3-15-3,"Clark Blake Production, LLC",063,Harding,,45.290882,-103.738096,,,gas,plugged,plug,1907,2009-01-08,2009-02-11,,2017-11-02,,0,South Dakota DANR,0
+SD,40-063-20682,Pat Burke 15-35-15-4,Pat Burke,15-35-15-4,"North Finn, LLC",063,Harding,,45.215062,-103.596232,,,other,dry,plug,1913,2009-01-21,2009-05-22,,2013-05-14,,0,South Dakota DANR,0
+SD,40-063-20687,Tecton Cave Hills Cattle Co. 13-36H,Tecton Cave Hills Cattle Co.,13-36H,LiSooey Operating LLC,063,Harding,,45.733998,-103.45807,,,oil,active,well,1918,2009-02-04,2009-04-16,,,,0,South Dakota DANR,0
+SD,40-063-20688,Pat Burke State 7-36-15-4,Pat Burke State,7-36-15-4,"North Finn, LLC",063,Harding,,45.222091,-103.575909,,,other,dry,plug,1919,2009-03-13,2009-12-02,,2013-05-14,,0,South Dakota DANR,0
+SD,40-063-20692,State 11-30,State,11-30,Spyglass Cedar Creek LP,063,Harding,,45.492198,-103.683292,,,gas,plugged,plug,1948,2009-08-04,2010-03-12,,2021-05-10,,0,South Dakota DANR,0
+SD,40-063-20693,State 7-35,State,7-35,"Rushmore Resources, LLC",063,Harding,,45.483806,-103.593972,,,gas,shut_in,well,2103,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20694,State 2-27,State,2-27,"Rushmore Resources, LLC",063,Harding,,45.498624,-103.613368,,,gas,shut_in,well,2101,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20696,PCRRU N-21H,PCRRU,N-21H,Luff Exploration Co.,063,Harding,,45.938312,-103.391767,,,injection,active,swd,1957,2009-11-09,2010-04-24,,,,0,South Dakota DANR,0
+SD,40-063-20697,PCRRU F-9H,PCRRU,F-9H,Luff Exploration Co.,063,Harding,,45.886516,-103.391346,,,injection,active,swd,1958,2009-11-09,2010-03-26,,,,0,South Dakota DANR,0
+SD,40-063-20698,State 1-21,State,1-21,"Rushmore Resources, LLC",063,Harding,,45.426718,-103.629678,,,gas,shut_in,well,2096,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20699,Fox 6-22,Fox,6-22,Spyglass Cedar Creek LP,063,Harding,,45.424139,-103.62008,,,gas,plugged,plug,1961,2009-12-21,2010-04-14,,2023-07-13,,0,South Dakota DANR,0
+SD,40-063-20701,State 12-4,State,12-4,Spyglass Cedar Creek LP,063,Harding,,45.462826,-103.645576,,,gas,plugged,plug,1964,2010-03-24,2010-05-27,,2020-10-16,,0,South Dakota DANR,0
+SD,40-063-20702,Gilbert 12-9,Gilbert,12-9,Spyglass Cedar Creek LP,063,Harding,,45.448677,-103.643377,,,gas,plugged,plug,1965,2010-03-24,2010-05-26,,2020-10-13,,0,South Dakota DANR,0
+SD,40-063-20703,Heairet-Henderson 10-15,Heairet-Henderson,10-15,Spyglass Cedar Creek LP,063,Harding,,45.433856,-103.615615,,,gas,plugged,plug,1966,2010-03-24,2010-07-20,,2021-05-07,,0,South Dakota DANR,0
+SD,40-063-20704,State 2-16,State,2-16,"Rushmore Resources, LLC",063,Harding,,45.441626,-103.634662,,,gas,shut_in,well,2097,2022-02-11,,,,,0,South Dakota DANR,0
+SD,40-063-20705,Gilbert 12-16,Gilbert,12-16,Spyglass Cedar Creek LP,063,Harding,,45.434783,-103.644178,,,gas,plugged,plug,1968,2010-03-24,2010-04-08,,2020-10-16,,0,South Dakota DANR,0
+SD,40-063-20706,Heairet-Henderson 2-22,Heairet-Henderson,2-22,Spyglass Cedar Creek LP,063,Harding,,45.42733,-103.613133,,,gas,plugged,plug,1969,2010-03-24,2010-07-09,,2021-05-07,,0,South Dakota DANR,0
+SD,40-063-20707,Foust J-34H,Foust,J-34H,Luff Exploration Co.,063,Harding,,45.910884,-103.48648,,,oil,active,well,1970,2010-04-21,2010-05-28,,,,0,South Dakota DANR,0
+SD,40-063-20708,Acton 11-22,Acton,11-22,Spyglass Cedar Creek LP,063,Harding,,45.419289,-103.621881,,,gas,plugged,plug,1971,2010-04-21,2010-04-30,,2023-07-13,,0,South Dakota DANR,0
+SD,40-063-20709,State H-25H,State,H-25H,Luff Exploration Co.,063,Harding,,45.93048,-103.689107,,,oil,active,well,1973,2010-06-07,2010-07-30,,,,0,South Dakota DANR,0
+SD,40-063-20710,EHSRRU P-30,EHSRRU,P-30,Luff Exploration Co.,063,Harding,,45.922196,-103.422633,,,oil,active,well,1974,2010-06-07,2010-06-28,,,,0,South Dakota DANR,0
+SD,40-063-20711,Gilbert 13-10,Gilbert,13-10,Spyglass Cedar Creek LP,063,Harding,,45.44634,-103.624509,,,gas,plugged,plug,1975,2010-06-11,2010-07-09,,2020-10-14,,0,South Dakota DANR,0
+SD,40-063-20712,CBRRU 24-31NH,CBRRU,24-31NH,Continental Resources Inc.,063,Harding,,45.82197,-103.678776,,,injection,active,swd,1976,2010-06-28,2010-10-10,,,,0,South Dakota DANR,0
+SD,40-063-20714,Gilbert 1-34,Gilbert,1-34,Spyglass Cedar Creek LP,063,Harding,,45.48563,-103.610622,,,gas,plugged,plug,1978,2010-07-09,2010-09-17,,2021-05-13,,0,South Dakota DANR,0
+SD,40-063-20715,State 1-2H,State,1-2H,Spyglass Cedar Creek LP,063,Harding,,45.469727,-103.960553,,,gas,plugged,plug,1979,2010-07-13,2010-07-29,,2021-05-22,,0,South Dakota DANR,0
+SD,40-063-20716,WBRRU 31-25H,WBRRU,31-25H,Continental Resources Inc.,063,Harding,,45.760148,-103.695549,,,oil,active,well,1981,2010-08-18,2010-09-04,,,,0,South Dakota DANR,0
+SD,40-063-20717,Quinn 44-36H,Quinn,44-36H,Continental Resources Inc.,063,Harding,,45.820822,-103.687586,,,oil,active,well,1982,2010-08-31,2012-01-08,,,,0,South Dakota DANR,0
+SD,40-063-20718,SBRRU 21-13H,SBRRU,21-13H,Continental Resources Inc.,063,Harding,,45.703874,-103.5761,,,oil,active,well,1983,2010-09-14,2011-06-20,,,,0,South Dakota DANR,0
+SD,40-063-20719,WBRRU 43-31H,WBRRU,43-31H,Continental Resources Inc.,063,Harding,,45.738436,-103.668986,,,oil,active,well,1985,2011-02-18,2011-11-02,,,,0,South Dakota DANR,0
+SD,40-063-20720,PCRRU H-28H,PCRRU,H-28H,Luff Exploration Co.,063,Harding,,45.929258,-103.380846,,,injection,plugged,plug,1986,2011-03-08,2011-04-13,,2021-09-29,,0,South Dakota DANR,0
+SD,40-063-20721,Graves 41-13H,Graves,41-13H,Continental Resources Inc.,063,Harding,,45.79003,-103.689231,,,oil,active,well,1989,2011-03-17,2011-10-03,,,,0,South Dakota DANR,0
+SD,40-063-20722,Janvrin O-33H,Janvrin,O-33H,Luff Exploration Co.,063,Harding,,45.907732,-103.508318,,,injection,active,swd,1990,2011-03-30,2011-06-28,,,,0,South Dakota DANR,0
+SD,40-063-20723,PCRRU A-27H,PCRRU,A-27H,Luff Exploration Co.,063,Harding,,45.932196,-103.359659,,,injection,active,swd,1991,2011-03-30,2011-05-22,,,,0,South Dakota DANR,0
+SD,40-063-20724,Lennerville 44-12H,Lennerville,44-12H,Continental Resources Inc.,063,Harding,,45.793243,-103.688005,,,oil,active,well,1992,2011-05-17,2011-09-10,,,,0,South Dakota DANR,0
+SD,40-063-20725,Buckley D-32H,Buckley,D-32H,Luff Exploration Co.,063,Harding,,45.919185,-103.662718,,,oil,active,well,1996,2011-06-10,2011-09-02,,,,0,South Dakota DANR,0
+SD,40-063-20726,SBRRU 42-10H,SBRRU,42-10H,Continental Resources Inc.,063,Harding,,45.712454,-103.612123,,,injection,shut_in,swd,2002,2011-09-28,2011-12-06,,,,0,South Dakota DANR,0
+SD,40-063-20727,BRRU 12-19H,BRRU,12-19H,Continental Resources Inc.,063,Harding,,45.771032,-103.683188,,,oil,shut_in,well,2004,2011-12-30,2012-02-19,,,,0,South Dakota DANR,0
+SD,40-063-20728,SBRRU 31-3H,SBRRU,31-3H,Continental Resources Inc.,063,Harding,,45.7316,-103.617177,,,oil,shut_in,well,2005,2012-01-27,2012-07-08,,,,0,South Dakota DANR,0
+SD,40-063-20729,SBRRU 24-32H,SBRRU,24-32H,Continental Resources Inc.,063,Harding,,45.734785,-103.656665,,,oil,active,well,2006,2012-02-15,2012-04-06,,,,0,South Dakota DANR,0
+SD,40-063-20730,SBRRU 42-12H,SBRRU,42-12H,Continental Resources Inc.,063,Harding,,45.713615,-103.56864,,,oil,shut_in,well,2007,2012-02-15,2012-03-16,,,,0,South Dakota DANR,0
+SD,40-063-20731,SBRRU 32-32H,SBRRU,32-32H,Continental Resources Inc.,063,Harding,,45.743013,-103.654085,,,oil,active,well,2008,2012-03-07,2012-12-14,,,,0,South Dakota DANR,0
+SD,40-063-20732,SBRRU 23-32H,SBRRU,23-32H,Continental Resources Inc.,063,Harding,,45.739921,-103.658604,,,oil,active,well,2009,2012-03-19,2012-04-27,,,,0,South Dakota DANR,0
+SD,40-063-20733,EHSRRU J-30H,EHSRRU,J-30H,Luff Exploration Co.,063,Harding,,45.925922,-103.425757,,,injection,active,swd,2010,2012-05-01,2012-06-15,,,,0,South Dakota DANR,0
+SD,40-063-20734,TRRRU O-32H,TRRRU,O-32H,Luff Exploration Co.,063,Harding,,45.909882,-103.527377,,,injection,active,swd,2011,2012-06-14,2012-07-19,,,,0,South Dakota DANR,0
+SD,40-063-20735,I-28H McKitrick,I-28H McKitrick,,Luff Exploration Co.,063,Harding,,45.926201,-103.627418,,,oil,active,well,2014,2012-07-28,2012-08-30,,,,0,South Dakota DANR,0
+SD,40-063-20736,Lennerville 41-12H,Lennerville,41-12H,Continental Resources Inc.,063,Harding,,45.803087,-103.688723,,,oil,active,well,2018,2012-10-26,2012-11-19,,,,0,South Dakota DANR,0
+SD,40-063-20737,SBRRU 13-32H,SBRRU,13-32H,Continental Resources Inc.,063,Harding,,45.737184,-103.663234,,,injection,active,swd,2020,2012-12-13,2013-01-02,,,,0,South Dakota DANR,0
+SD,40-063-20738,BRRU 21-20H,BRRU,21-20H,Continental Resources Inc.,063,Harding,,45.774108,-103.660388,,,oil,shut_in,well,2021,2012-12-17,2013-01-20,,,,0,South Dakota DANR,0
+SD,40-063-20739,Ludlow 07-01,Ludlow,07-01,"Vaalco Energy (USA), Inc.",063,Harding,,45.54,-103.425675,,,other,dry,plug,2022,2012-12-21,2013-01-06,,2013-01-21,,0,South Dakota DANR,0
+SD,40-063-20740,TRRRU D-5H,TRRRU,D-5H,Luff Exploration Co.,063,Harding,,45.906033,-103.541179,,,injection,active,swd,2023,2013-01-02,2013-04-07,,,,0,South Dakota DANR,0
+SD,40-063-20741,CBRRU 14-31NH,CBRRU,14-31NH,Continental Resources Inc.,063,Harding,,45.821969,-103.683878,,,oil,active,well,2024,2013-01-29,2013-02-08,,,,0,South Dakota DANR,0
+SD,40-063-20742,Harding 34-28-21H,Harding,34-28-21H,"RIM Operating, Inc.",063,Harding,,45.922016,-103.632936,,,oil,active,well,2025,2013-02-08,2013-02-24,,,,0,South Dakota DANR,0
+SD,40-063-20743,Stearns Ranch P-2H,Stearns Ranch,P-2H,Luff Exploration Co.,063,Harding,,45.895067,-103.584141,,,oil,active,well,2028,2013-04-05,2013-05-08,,,,0,South Dakota DANR,0
+SD,40-063-20744,Stafford 44-1H,Stafford,44-1H,Continental Resources Inc.,063,Harding,,45.807777,-103.687463,,,oil,active,well,2030,2013-05-01,2013-05-28,,,,0,South Dakota DANR,0
+SD,40-063-20747,PCRRU Z-27H,PCRRU,Z-27H,Luff Exploration Co.,063,Harding,,45.934965,-103.357179,,,oil,active,well,2033,2013-05-10,2013-06-05,,,,0,South Dakota DANR,0
+SD,40-063-20748,PCRRU Y-27H,PCRRU,Y-27H,Luff Exploration Co.,063,Harding,,45.93497,-103.35701,,,oil,active,well,2034,2013-05-23,2013-06-29,,,,0,South Dakota DANR,0
+SD,40-063-20750,Conrad 24-11H,Conrad,24-11H,Continental Resources Inc.,063,Harding,,45.878819,-103.722164,,,oil,active,well,2036,2013-06-14,2013-07-10,,,,0,South Dakota DANR,0
+SD,40-063-20751,Aldrin 24-25H,Aldrin,24-25H,Continental Resources Inc.,063,Harding,,45.835339,-103.70145,,,oil,active,well,2037,2013-06-20,2013-09-03,,,,0,South Dakota DANR,0
+SD,40-063-20752,Cernan 24-10H,Cernan,24-10H,Continental Resources Inc.,063,Harding,,45.791931,-103.742758,,,oil,active,well,2038,2013-06-26,2013-09-25,,,,0,South Dakota DANR,0
+SD,40-063-20753,Mitchell 31-16H,Mitchell,31-16H,Continental Resources Inc.,063,Harding,,45.877164,-103.755281,,,oil,active,well,2039,2013-07-03,2013-08-03,,,,0,South Dakota DANR,0
+SD,40-063-20754,Stearns Brothers B-33H,Stearns Brothers,B-33H,Luff Exploration Co.,063,Harding,,45.920542,-103.630435,,,oil,temp_abandoned,well,2040,2013-07-11,2013-07-28,,,,0,South Dakota DANR,0
+SD,40-063-20755,Schmidt 21-14H,Schmidt,21-14H,Continental Resources Inc.,063,Harding,,45.877039,-103.721769,,,oil,active,well,2041,2013-07-25,2013-10-28,,,,0,South Dakota DANR,0
+SD,40-063-20756,SBRRU 33-29H,SBRRU,33-29H,Continental Resources Inc.,063,Harding,,45.753239,-103.654033,,,oil,active,well,2042,2013-07-25,2013-11-21,,,,0,South Dakota DANR,0
+SD,40-063-20757,Duke 41-15H,Duke,41-15H,Continental Resources Inc.,063,Harding,,45.877519,-103.731978,,,swd,active,swd,2043,2013-07-31,2013-12-11,,,,0,South Dakota DANR,0
+SD,40-063-20759,Collins Federal 31-16H,Collins Federal,31-16H,Continental Resources Inc.,063,Harding,,45.877286,-103.75528,,,oil,active,well,2045,2014-01-15,2014-02-06,,,,0,South Dakota DANR,0
+SD,40-063-20760,Pronghorn 32P-29-20H,Pronghorn,32P-29-20H,LiSooey Operating LLC,063,Harding,,45.908729,-103.773873,,,oil,active,well,2046,2014-01-24,2014-02-07,,,,0,South Dakota DANR,0
+SD,40-063-20761,Gunderson 1-31 SWD,Gunderson 1-31 SWD,,LiSooey Operating LLC,063,Harding,,45.908693,-103.795531,,,swd,active,swd,2047,2014-02-14,2014-03-13,,,,0,South Dakota DANR,0
+SD,40-063-20763,Stearns 1-19,Stearns,1-19,"RIM Operating, Inc.",063,Harding,,45.943858,-103.681717,,,oil,active,well,2050,2014-04-04,2014-05-07,,,,0,South Dakota DANR,0
+SD,40-063-20764,Castle Rock D-11H,Castle Rock,D-11H,Luff Exploration Co.,063,Harding,,45.889895,-103.602169,,,oil,active,well,2051,2014-05-05,2014-06-18,,,,0,South Dakota DANR,0
+SD,40-063-20765,Camel Creek N-15H,Camel Creek,N-15H,Luff Exploration Co.,063,Harding,,45.864793,-103.617242,,,oil,active,well,2052,2014-05-28,2014-07-15,,,,0,South Dakota DANR,0
+SD,40-063-20766,NBRRU J-19H,NBRRU,J-19H,Luff Exploration Co.,063,Harding,,45.852986,-103.675612,,,oil,active,well,2053,2014-07-22,2014-08-13,,,,0,South Dakota DANR,0
+SD,40-063-20767,Clarkson Ranch N-13H,Clarkson Ranch,N-13H,Luff Exploration Co.,063,Harding,,45.866666,-103.577794,,,oil,active,well,2054,2014-08-14,2014-09-11,,,,0,South Dakota DANR,0
+SD,40-063-20769,State 16-22-6,State,16-22-6,GeoSouthern Energy Corp.,063,Harding,,45.872639,-103.379542,,,other,dry,plug,2057,2014-10-17,2014-11-07,,2015-03-11,,0,South Dakota DANR,0
+SD,40-063-20772,Johnson Trust #1,Johnson Trust,#1,GeoSouthern Energy Corp.,063,Harding,,45.803706,-103.503172,,,other,dry,plug,2060,2014-11-03,2014-12-14,,2014-12-27,,0,South Dakota DANR,0
+SD,40-063-20775,WGN Inc. #1,WGN Inc.,#1,GeoSouthern Energy Corp.,063,Harding,,45.648767,-103.424486,,,other,dry,plug,2063,2014-12-09,2015-01-04,,2015-01-17,,0,South Dakota DANR,0
+SD,40-063-20780,Willie O-30,Willie,O-30,Luff Exploration Co.,063,Harding,,45.924605,-103.424175,,,other,dry,plug,2073,2017-10-30,2018-03-26,,2018-04-08,,0,South Dakota DANR,0
+SD,40-063-20781,Alyce K-24,Alyce,K-24,Luff Exploration Co.,063,Harding,,45.853041,-103.575519,,,water_supply,active,ws,2074,2018-02-06,2018-04-11,,,,0,South Dakota DANR,0
+SD,40-063-20782,State I-14H,State,I-14H,Luff Exploration Co.,063,Harding,,45.868869,-103.584339,,,injection,active,swd,2075,2018-02-06,2018-04-25,,,,0,South Dakota DANR,0
+SD,40-063-20784,Eagles Nest RRU K-34H,Eagles Nest RRU,K-34H,Luff Exploration Co.,063,Harding,,45.910533,-103.492572,,,injection,temp_abandoned,swd,2077,2018-04-18,2018-05-22,,,,0,South Dakota DANR,0
+SD,40-063-20786,Nelson Butte E-14H,Nelson Butte,E-14H,Luff Exploration Co.,063,Harding,,45.872931,-103.599581,,,oil,active,well,2079,2018-05-21,2018-07-01,,,,0,South Dakota DANR,0
+SD,40-063-20787,Crooked Creek RRU F-3H,Crooked Creek RRU,F-3H,Luff Exploration Co.,063,Harding,,45.901844,-103.370794,,,injection,active,swd,2080,2018-05-23,2018-06-11,,,,0,South Dakota DANR,0
+SD,40-063-20788,Middle Creek C-22H,Middle Creek,C-22H,Luff Exploration Co.,063,Harding,,45.862127,-103.616958,,,oil,plugged,plug,2081,2018-07-06,2018-07-24,,2021-09-14,,0,South Dakota DANR,0
+SD,40-063-20789,WBBU #12-27,WBBU,#12-27,Citation Oil and Gas Corp.,063,Harding,,45.758681,-103.746903,,,oil,active,well,2093,2021-11-04,2022-03-02,,,,0,South Dakota DANR,0
