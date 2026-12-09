@@ -57,7 +57,7 @@ def convert(feats):
         if st == "unknown" and kind == "well": kind = "oth"
         cc, seq = m[1], m[2]
         rows.append(dict(state="PA", api=f"37-{cc}-{seq}", name=name, lease=lease, well_no=wn, operator=clean(a.get("OPERATOR")),
-            county_code=cc, county=clean(a.get("COUNTY")).title(), field=clean(a.get("WELL_PAD_NAME")),
+            county_code=cc, county=clean(a.get("COUNTY")), field=clean(a.get("WELL_PAD_NAME")),
             lat=round(la, 6), lon=round(lo, 6), type=t, status=st, kind=kind,
             permit_date=permit, spud_date=spud, plug_date=plug if st in ("plugged", "dry") else "",
             horizontal=1 if clean(a.get("WELL_CONFIG_CODE")).lower().startswith("horizontal") else 0,
