@@ -26,6 +26,10 @@ def feats(n=1800):
             api = b[0] if i == 0 else b[0][:5] + f"{(int(b[0][5:]) + i) % 100000:05d}"
             out.append({"a": dict(objectid=len(out) + 1, api=api, farmname=b[1], wellnumber=b[2], respparty=b[3], wellstatus=b[4], welluse=b[5],
                         welltype=b[6], issuedate=b[7], compdate=b[8], formation=b[9], wellx=b[12], welly=b[13], county=api[2:5]), "x": b[10], "y": b[11]})
+    # extra permit rows for the first well: an older drill permit and a newer frac permit
+    first = dict(out[0]["a"])
+    out.append({"a": dict(first, objectid=999001, pkey=1, issuedate="2011/01/05", compdate=None, wellstatus="Permit Issued"), "x": -80.67, "y": 39.51})
+    out.append({"a": dict(first, objectid=999002, pkey=2, issuedate="2015/03/01", compdate="2015/06/01", wellnumber="MILLS WETZEL 19H"), "x": -80.67, "y": 39.51})
     return out
 
 with tempfile.TemporaryDirectory() as td:
@@ -33,8 +37,9 @@ with tempfile.TemporaryDirectory() as td:
     json.dump(feats(), open(src, "w")); std_wv.main(src, out)
     got = {r["api"]: r for p in glob.glob(out + "/*.csv") for r in read(p)}
     h = got.get("47-103-02760", {})
-    check((h.get("name"), h.get("lease"), h.get("operator"), h.get("county"), h.get("horizontal"), h.get("field"), h.get("completion_date"), h.get("type")) ==
-          ("MILLS WETZEL 19H", "WV CONSERVATION COMMISSION", "EQT PRODUCTION COMPANY, LLC", "Wetzel", "1", "Marcellus Shale", "2014-07-12", "gas"), f"horizontal Marcellus well {h}")
+    check((h.get("name"), h.get("lease"), h.get("operator"), h.get("county"), h.get("horizontal"), h.get("field"), h.get("type")) ==
+          ("MILLS WETZEL 19H", "WV CONSERVATION COMMISSION", "EQT PRODUCTION COMPANY, LLC", "Wetzel", "1", "Marcellus Shale", "gas"), f"horizontal Marcellus well {h}")
+    check((h.get("permit_date"), h.get("completion_date"), h.get("status")) == ("2011-01-05", "2015-06-01", "active"), f"permit rows merged: first permit, last completion, newest status {h.get('permit_date'), h.get('completion_date'), h.get('status')}")
     v = got.get("47-001-00562", {})
     check((v.get("name"), v.get("field"), v.get("permit_date")) == ("THORN, KENNETH & DORTHA 11383", "", "1996-08-12"), "numeric well no -> farm + number, NA formation blank")
     check("47-001-00317" not in got, "never drilled dropped")

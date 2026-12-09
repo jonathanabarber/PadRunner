@@ -1,6 +1,7 @@
 """West Virginia DEP Office of Oil and Gas wells (free map service, current to the day) -> data/standard/WV_wells/ (per county)
 Source: https://tagis.dep.wv.gov/arcgis/rest/services/WVDEP_enterprise/oil_gas/MapServer/7  ("All DEP Wells", ~154k)
 Download: python ingest/arcgis_dump.py <that url> wv_raw/wells.json 3000
+The layer has one row per permit (drill, frac, plug, rework...): rows are merged per API, newest permit wins for status/name.
 Fields used: api (4700100317), county (code), farmname (lease/landowner), wellnumber, respparty (operator), wellstatus,
 welluse, welltype (Vertical / Horizontal / Horizontal 6A / Coal Bed Methane Well), issuedate / compdate ('YYYY/MM/DD'),
 formation, wellx/welly (UTM 17N; 500000/4000000 = placeholder "no location") and the point geometry (NAD83 lon/lat).
@@ -39,7 +40,7 @@ def clean(v):
     return "" if s.lower() in ("na", "not available", "null") else s
 
 def convert(feats):
-    rows, skipped = [], {"never drilled / duplicate": 0, "bad api": 0, "no location": 0}
+    best, skipped = {}, {"never drilled / duplicate": 0, "bad api": 0, "no location": 0, "older permit rows (same well)": 0}
     for f in feats:
         a = f["a"]
         st_raw = clean(a.get("wellstatus")).lower()
@@ -64,13 +65,24 @@ def convert(feats):
         if st == "unknown" and kind == "well": kind = "oth"
         cc = api[2:5]
         form = clean(a.get("formation"))
-        rows.append(dict(state="WV", api=f"47-{cc}-{api[5:10]}", name=name, lease=farm, well_no=wn,
+        row = dict(state="WV", api=f"47-{cc}-{api[5:10]}", name=name, lease=farm, well_no=wn,
             operator="" if op.upper() == "OPERATOR UNKNOWN" else op, county_code=cc, county=COUNTY.get(cc, cc),
             field=form.replace("'", ""), lat=round(la, 6), lon=round(lo, 6), type=t, status=st, kind=kind,
             permit_date=issue, completion_date=comp, horizontal=1 if wtype.startswith("horizontal") else 0,
             source="West Virginia DEP Office of Oil and Gas",
-            recent=1 if st in ("permit", "drilling") else recent(issue, comp)))
-    return rows, skipped
+            recent=1 if st in ("permit", "drilling") else recent(issue, comp))
+        rank = (issue or "0000", a.get("pkey") or 0)
+        prev = best.get(row["api"])
+        if prev:                                     # one row per permit: newest permit gives status/name; merge the dates
+            first = min(filter(None, [prev[1]["permit_date"], issue]), default="")
+            last = max(filter(None, [prev[1]["completion_date"], comp]), default="")
+            horiz = max(prev[1]["horizontal"], row["horizontal"])
+            if rank < prev[0]: row = prev[1]; rank = prev[0]
+            row.update(permit_date=first, completion_date=last, horizontal=horiz)
+            row["recent"] = 1 if row["status"] in ("permit", "drilling") else recent(first, last)
+            skipped["older permit rows (same well)"] += 1
+        best[row["api"]] = (rank, row)
+    return [r for _, r in best.values()], skipped
 
 def main(path="wv_raw/wells.json", out="data/standard/WV_wells"):
     feats = json.load(open(path))
