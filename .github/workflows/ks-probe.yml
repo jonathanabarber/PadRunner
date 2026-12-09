@@ -4,48 +4,26 @@ permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
+    env: { PROJ_NETWORK: "ON" }
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Links
-        run: |
-          UA="PadRunner (github.com/jonathanabarber/PadRunner)"
-          for u in https://www.kgs.ku.edu/PRS/petroDB.html https://apps.kgs.ku.edu/web/plug/index https://www.kgs.ku.edu/Magellan/Qualified/index.html; do
-            echo "== $u"; curl -sSL -m 60 -A "$UA" -o p.html -w "HTTP %{http_code}\n" "$u"; grep -oiE 'href="[^"]*(zip|download|wells)[^"]*"' p.html | sort -u | head -20
-          done
-      - name: Download ks_wells.zip
-        run: |
-          UA="PadRunner (github.com/jonathanabarber/PadRunner)"
-          for u in https://www.kgs.ku.edu/PRS/Ora_Archive/ks_wells.zip https://images.kgs.ku.edu/PRS/Ora_Archive/ks_wells.zip; do
-            echo "== $u"; curl -sSLR -m 300 -A "$UA" -D h.txt -o ks.zip "$u"; grep -iE "^HTTP|last-modified|content-length" h.txt
-            if unzip -l ks.zip >/dev/null 2>&1; then unzip -l ks.zip; break; fi
-          done
-      - name: Inspect
-        run: |
-          mkdir -p x && cd x && unzip -o -q ../ks.zip && ls -la
-          python - <<'PY'
-          import csv, glob, collections, io
-          f = max(glob.glob("*.txt") + glob.glob("*.csv"), key=lambda p: __import__("os").path.getsize(p))
-          r = csv.DictReader(open(f, encoding="latin-1", newline=""))
-          rows = list(r); print("file", f, "rows", len(rows)); print("cols", r.fieldnames)
-          for x in rows[:2]: print("sample", x)
-          C = collections.Counter
-          for c in ("STATUS", "STATUS2", "LONG_LAT_SOURCE", "SLANT", "DIRECTION"):
-              if c in r.fieldnames: print("codes", c, C(x[c] for x in rows).most_common(40))
-          for c in ("SPUD", "COMPLETION", "PLUGGING", "MODIFIED", "PERMIT"):
-              if c in r.fieldnames:
-                  v = sorted(x[c] for x in rows if x[c]); print("dates", c, len(v), v[-3:] if v else None)
-          print("api blank", sum(1 for x in rows if not x.get("API_NUMBER")), "lat blank", sum(1 for x in rows if not x.get("LATITUDE")))
-          PY
-      - name: pyproj NAD27 test
-        run: |
+      - run: |
+          mkdir -p ks_raw && curl -sSfLR -A "PadRunner (github.com/jonathanabarber/PadRunner)" -o ks_raw/ks_wells.zip https://www.kgs.ku.edu/PRS/Ora_Archive/ks_wells.zip
           pip install -q pyproj
-          python -c "
-          from pyproj import Transformer
-          t = Transformer.from_crs('EPSG:4267', 'EPSG:4269', always_xy=True)
-          print('nad27->83 Wichita', t.transform(-97.3375, 37.6922))
-          from pyproj import network; network.set_network_enabled(True)
-          t2 = Transformer.from_crs('EPSG:4267', 'EPSG:4269', always_xy=True)
-          print('with grids', t2.transform(-97.3375, 37.6922), t2.description)
-          "
+          time python ingest/std_ks.py ks_raw/ks_wells.zip && cat data/standard/KS_wells.meta.json
+      - name: Stats
+        run: |
+          python - <<'PY'
+          import glob, csv, collections
+          rows = [r for p in glob.glob("data/standard/KS_wells/*.csv") for r in csv.DictReader(open(p))]
+          C = collections.Counter
+          print("rows", len(rows), "counties", len({r["county_code"] for r in rows}), "unmapped", C(r["county_code"] for r in rows if r["county"] == r["county_code"]))
+          print("status", C(r["status"] for r in rows).most_common()); print("type", C(r["type"] for r in rows).most_common()); print("kind", C(r["kind"] for r in rows).most_common())
+          print("recent", C(r["recent"] for r in rows), "horiz", C(r["horizontal"] for r in rows), "td", sum(1 for r in rows if r["td"]), "spud", sum(1 for r in rows if r["spud_date"]))
+          print("newest spuds", sorted((r["spud_date"], r["api"], r["name"], r["operator"], r["status"]) for r in rows if r["spud_date"])[-5:])
+          print("sample", [(r["api"], r["lat"], r["lon"]) for r in rows if r["api"] == "15-007-20013"])
+          PY
+      - run: python ingest/build_app.py 2>&1 | tail -2
