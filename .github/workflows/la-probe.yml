@@ -4,39 +4,20 @@ permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: time python ingest/arcgis_dump.py https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OC/MapServer/0 la_raw/wells.json 1000 2>&1 | grep -v "^  [0-9]*/"
-      - run: python ingest/std_la.py la_raw/wells.json && cat data/standard/LA_wells.meta.json
-      - name: Stats
-        run: |
+      - run: |
           python - <<'PY'
-          import glob, csv, collections, json
-          rows = [r for p in glob.glob("data/standard/LA_wells/*.csv") for r in csv.DictReader(open(p))]
-          C = collections.Counter
-          print("rows", len(rows), "parishes", len({r["county_code"] for r in rows}), sorted(C((r["county_code"], r["county"]) for r in rows).items())[:70])
-          print("status", C(r["status"] for r in rows).most_common()); print("type", C(r["type"] for r in rows).most_common()); print("kind", C(r["kind"] for r in rows).most_common())
-          print("recent", C(r["recent"] for r in rows), "horiz", C(r["horizontal"] for r in rows), "td", sum(1 for r in rows if r["td"]), "spud", sum(1 for r in rows if r["spud_date"]), "serial", sum(1 for r in rows if r["permit_no"]))
-          print("newest spuds", sorted((r["spud_date"], r["api"], r["name"], r["operator"], r["status"], r["horizontal"]) for r in rows if r["spud_date"])[-6:])
-          print("drilling", [(r["api"], r["name"], r["spud_date"], r["horizontal"]) for r in rows if r["status"] == "drilling"][:6])
-          print("unknown types", C((r["status"], r["type"]) for r in rows if r["type"] == "unknown").most_common(8))
-          raw = json.load(open("la_raw/wells.json"))
-          from collections import Counter
-          print("unmapped legends", [(d, n) for d, n in Counter(f["a"].get("LEGEND_DESC") for f in raw).most_common() if d and not any(d.upper().startswith(p) for p, _ in __import__("sys").modules.setdefault("x", __import__("importlib").import_module("ingest.std_la") if False else None) or [])][:0])
+          import json, urllib.request, urllib.parse
+          L = "https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OC/MapServer/0/query"
+          def g(**p):
+              return json.load(urllib.request.urlopen(urllib.request.Request(L + "?" + urllib.parse.urlencode(dict(p, f="json")), headers={"User-Agent": "Mozilla/5.0"}), timeout=120))
+          w = "API_NUM IS NULL OR API_NUM NOT LIKE '17%' OR CHAR_LENGTH(API_NUM) < 10"
+          print("count", g(where=w, returnCountOnly="true"))
+          d = g(where=w, outFields="API_NUM,WELL_SERIAL_NUM,WELL_NAME,WELL_NUM,LEGEND_DESC,PARISH_NAME,SPUD_DATE,PERMIT_DATE", resultRecordCount=25)
+          for f in d.get("features", []): print("bad", f["attributes"])
+          st = g(where=w, groupByFieldsForStatistics="LEGEND_DESC", outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": "OBJECTID", "outStatisticFieldName": "n"}]))
+          print("legends", sorted([tuple(x["attributes"].values()) for x in st.get("features", [])], key=lambda t: -max(v for v in t if isinstance(v, int)))[:20])
           PY
-          python - <<'PY'
-          import json, sys, collections
-          sys.path.insert(0, "ingest"); import std_la
-          raw = json.load(open("la_raw/wells.json"))
-          C = collections.Counter(f["a"].get("LEGEND_DESC") or "" for f in raw)
-          print("legend -> mapping (top 60):")
-          for d, n in C.most_common(200):
-              u = " ".join(d.split()).upper()
-              if u.startswith(std_la.DROP): continue
-              st, t, o = std_la.classify(u)
-              if st == "unknown" or t in ("unknown", "other"): print("  ", n, repr(u), "->", st, t, o)
-          PY
-      - run: python ingest/build_app.py 2>&1 | tail -2
