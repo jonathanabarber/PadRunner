@@ -10,7 +10,7 @@ from std import write_split, kind_of, recent
 
 STATUS = {"producing": "active", "active": "active", "plugged & abandoned": "plugged", "shut-in": "shut_in",
           "approved permit": "permit", "new permit": "permit", "inactive": "inactive", "drilling": "drilling",
-          "drilling operations suspended": "drilling", "drilling operations suspended conductor": "drilling",
+          "drilling operations suspended": "inactive", "drilling operations suspended conductor": "inactive",
           "temporarily-abandoned": "temp_abandoned", "test well or monitor well": "active"}
 DROP = {"location abandoned - apd rescinded", "returned apd (unapproved)"}
 
