@@ -84,7 +84,7 @@ def convert(feats):
             operator=clean(a.get("companyname")), county_code=cc, county=COUNTY.get(cc, cc),
             field=clean(a.get("productionfield")) or clean(a.get("reg_field")), lat=round(la, 6), lon=round(lo, 6),
             type=t, status=st, kind=kind, completion_date=comp, td=td,
-            horizontal=1 if wn.upper().replace(" ", "").endswith("H") else 0,
+            horizontal=1 if re.search(r"H[XR\d]?$", wn.upper().replace(" ", "")) else 0,     # 1-2H, 2-15-2HX, AH
             source="Montana Board of Oil & Gas Conservation", recent=1 if st in ("permit", "drilling") else recent(comp)))
     return rows, skipped
 

@@ -13,7 +13,7 @@ BASE = [  # api14, wellname, company, status, type, completed, dtd, prodfield, r
     ("25083212340000", "Sample Federal  12-1H", "Made Up Energy", "Producing", "Oil", "06/15/2014", 20500, "Elm Coulee", "", -104.25, 47.70),
     ("25085213450000", "Example State  2-16", "Made Up Energy", "Active Injection", "Injection - Disposal", "03/02/1998", 5400, None, "Wildcat Roosevelt", -104.60, 48.20),
     ("25001050000000", "Benj. C. Crowley  1", "Hagenbarth", "P&A - Approved", "Dry Hole", "01/08/1982", 812, None, "Wildcat Beaverhead", -112.70, 44.95),
-    ("25091999990000", "New Pad  1-2H", "Example Oil LLC", "Permit to Drill", "Oil", None, None, None, "Wildcat Sheridan", -104.55, 48.75),
+    ("25091999990000", "New Pad  27-15-2HX", "Example Oil LLC", "Permit to Drill", "Oil", None, None, None, "Wildcat Sheridan", -104.55, 48.75),
     ("25075100010000", "Rancher  1", "Old Co.", "Water Well, Released", "Gas", "01/01/1976", 900, None, "Wildcat Powder River", -105.70, 45.30),
     ("25025200000000", "Never Drilled  1", "Example Oil LLC", "Expired, Not Released", "Oil", None, None, None, "", -104.40, 46.40),
     ("25035000010000", "Old Record  1", "Unknown", "Unknown", "Unknown", None, 0, None, "", -112.30, 48.60),
