@@ -60,7 +60,7 @@ def classify(status, status2):
     elif s2 == "inactive well" or s2.startswith("approved for plugging") or s2 == "injection authorization terminated": st = "inactive" if st not in ("plugged", "dry") else st
     elif s2 == "on list" or s2 == "federal plugging project": orphan = st not in ("plugged", "dry")
     elif s2 == "spudded": st = "drilling"
-    elif s2 == "approved intent to drill" and st not in ("plugged", "dry"): st = "permit"
+    # "Approved Intent to Drill" on a drilled well's record (OIL, GAS...) is history, not a new permit: keep its base status
     return t, st, orphan
 
 def convert(lines, to83):
@@ -76,7 +76,9 @@ def convert(lines, to83):
         lo, la = to83(lo, la)
         t, st, orphan = classify(r.get("STATUS") or "", s2)
         permit, spud, comp, plug = dmy(r.get("PERMIT")), dmy(r.get("SPUD")), dmy(r.get("COMPLETION")), dmy(r.get("PLUGGING"))
-        if st == "permit" and spud: st = "drilling" if recent(spud) else "inactive"
+        if st == "permit":                           # intents (C-1) expire after 6 months
+            if spud: st = "drilling" if recent(spud) else "inactive"
+            elif not (permit and recent(permit, years=1)): skipped["stale intent, never spudded"] = skipped.get("stale intent, never spudded", 0) + 1; continue
         lease, wn = " ".join((r.get("LEASE") or "").split()), " ".join((r.get("WELL") or "").split())
         name = " ".join((r.get("LEASE_WELL_NAME") or "").split()) or f"{lease} {wn}".strip()
         op = (r.get("CURR_OPERATOR") or "").strip()
