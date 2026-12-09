@@ -60,9 +60,9 @@ with sync_playwright() as p:
     check("Leroy 25-1 AP" in page.inner_text("#results"), "search finds Oklahoma lease once on")
     page.fill("#q", ""); page.evaluate("document.querySelector('#results').classList.add('hidden')")
 
-    # 4. New Mexico: coming soon, shown once
-    page.evaluate("window.__nwf.MapView.focus(32.70,-103.6,9)"); page.wait_for_timeout(500)
-    check("coming soon" in page.inner_text("#stBan"), "New Mexico shows coming soon")
+    # 4. Louisiana: coming soon, shown once
+    page.evaluate("window.__nwf.MapView.focus(32.52,-93.75,9)"); page.wait_for_timeout(500)
+    check("coming soon" in page.inner_text("#stBan"), "Louisiana shows coming soon")
 
     # 5. settings list + dev tools
     page.evaluate("window.__nwf.MapView.focus(31.99,-102.08,9)")
