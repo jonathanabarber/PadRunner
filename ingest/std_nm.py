@@ -23,7 +23,7 @@ def day(ms):
     """Epoch ms (OCD stores local midnight) -> 'YYYY-MM-DD'; '' for none / the 9999-12-31 placeholder."""
     if not isinstance(ms, (int, float)): return ""
     d = (dt.datetime(1970, 1, 1) + dt.timedelta(milliseconds=ms, hours=12)).date()
-    return d.isoformat() if 1880 < d.year <= dt.date.today().year + 1 else ""
+    return d.isoformat() if 1900 < d.year <= dt.date.today().year + 1 else ""      # 1900-01-01 is OCD's "unknown"
 
 def depth(*vals):
     for v in vals:
@@ -49,7 +49,8 @@ def convert(feats):
         t = TYPE.get(ty_raw, "unknown")
         st = STATUS.get(st_raw, "unknown")
         spud, plug = day(a.get("spud_date")), day(a.get("plug_date"))
-        if st == "permit" and spud: st = "drilling"                  # "New" covers permitted and being drilled
+        if st == "permit" and spud:                                   # "New" = permitted, being drilled, or drilled but never produced
+            st = "drilling" if recent(spud) else "inactive"
         name = clean(a.get("name"))
         m = re.match(r"(.*?)\s*#\s*(\S.*)$", name)
         lease, wn = (m[1], m[2]) if m else (name, "")
