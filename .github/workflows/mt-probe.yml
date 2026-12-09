@@ -14,14 +14,15 @@ jobs:
       - name: Download candidates
         run: |
           mkdir -p p && cd p
-          for p in https://bogwebfiles.dnrc.mt.gov/GISData/ https://bogwebfiles.dnrc.mt.gov/Reporting/; do
-            curl -sSL -A "Mozilla/5.0" "$p" | grep -oiE 'href="[^"]+(Wells|CompleteWellList|MonthlyUpdate)[^"]*\.zip"' | sed 's/href="//I;s/"$//' | sort -u | while read u; do
-              case "$u" in http*) url="$u";; /*) url="https://bogwebfiles.dnrc.mt.gov$u";; *) url="$p$u";; esac
-              url=$(echo "$url" | sed 's/\\/\//g; s/ /%20/g'); f=$(basename "$url")
-              echo "== $url"; curl -sSLR -D - -A "Mozilla/5.0" -o "$f" "$url" | grep -iE "^HTTP|last-modified|content-length"
-              ls -la "$f"; unzip -l "$f" | tail -n +1 | head -20
+          for path in GISData/WellSurface/Wells.zip Reporting/Wells/MT_CompleteWellList.zip Reporting/MonthlyUpdates/MT_MonthlyUpdate.zip; do
+            f=$(basename $path); ok=
+            for url in "https://bogfiles.dnrc.mt.gov/$path" "https://bogfiles.dnrc.mt.gov//$(echo $path | sed 's#/#%5C#g')"; do
+              echo "== $url"; curl -sSLR -D hdr.txt -A "Mozilla/5.0" -o "$f" "$url"; grep -iE "^HTTP|last-modified|content-length" hdr.txt
+              if unzip -l "$f" >/dev/null 2>&1; then unzip -l "$f" | head -15; ok=1; break; fi
             done
+            [ -z "$ok" ] && rm -f "$f"
           done
+          ls -la
       - name: Inspect
         run: |
           cd p; pip install -q pyshp
