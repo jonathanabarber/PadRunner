@@ -14,8 +14,8 @@ jobs:
           L = "https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OC/MapServer/0/query"
           def g(**p):
               return json.load(urllib.request.urlopen(urllib.request.Request(L + "?" + urllib.parse.urlencode(dict(p, f="json")), headers={"User-Agent": "Mozilla/5.0"}), timeout=120))
-          w = "API_NUM IS NULL OR API_NUM NOT LIKE '17%' OR CHAR_LENGTH(API_NUM) < 10"
-          print("count", g(where=w, returnCountOnly="true"))
+          w = "API_NUM IS NULL OR API_NUM NOT LIKE '17%'"
+          print("count", g(where=w, returnCountOnly="true"), "short", g(where="API_NUM LIKE '17%' AND API_NUM NOT LIKE '17__________%'", returnCountOnly="true"))
           d = g(where=w, outFields="API_NUM,WELL_SERIAL_NUM,WELL_NAME,WELL_NUM,LEGEND_DESC,PARISH_NAME,SPUD_DATE,PERMIT_DATE", resultRecordCount=25)
           for f in d.get("features", []): print("bad", f["attributes"])
           st = g(where=w, groupByFieldsForStatistics="LEGEND_DESC", outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": "OBJECTID", "outStatisticFieldName": "n"}]))
