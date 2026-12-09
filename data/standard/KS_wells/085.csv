@@ -1,0 +1,155 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+KS,15-085-00003,GRAHAM 1,GRAHAM,1,CARTER OIL,085,Jackson,,39.457847,-96.014373,,,other,dry,plug,,,1959-09-29,1959-11-18,,3599,0,Kansas Geological Survey / KCC,0
+KS,15-085-00008,ROBSON 1,ROBSON,1,JACKSON COUNTY PETROLEUM CO.,085,Jackson,,39.354932,-95.674573,,,other,dry,plug,,,1954-05-05,1954-05-26,1954-05-30,3078,0,Kansas Geological Survey / KCC,0
+KS,15-085-00012,Blumberg 1,Blumberg,1,"Lutz, Thomas, Buehler",085,Jackson,,39.388423,-95.680091,,,other,dry,plug,,,1953-05-01,1953-05-28,1953-05-31,3244,0,Kansas Geological Survey / KCC,0
+KS,15-085-00013,LINCOLN LIFE 1,LINCOLN LIFE,1,L. B. ROGERS,085,Jackson,,39.600301,-95.585454,,,other,dry,plug,,,1942-03-11,1942-04-22,1942-04-30,2714,0,Kansas Geological Survey / KCC,0
+KS,15-085-00027,WABAUNSEE 1,WABAUNSEE,1,GOENS ET AL,085,Jackson,,39.388931,-95.842257,,,other,dry,plug,,,1928-03-07,1928-08-15,,2953,0,Kansas Geological Survey / KCC,0
+KS,15-085-00028,MARBLE SAV BK 1,MARBLE SAV BK,1,HAUERBACK ET AL,085,Jackson,,39.243762,-95.814752,,,other,dry,plug,,,1938-01-01,1938-08-03,,2905,0,Kansas Geological Survey / KCC,0
+KS,15-085-00030,ATTWATER 1,ATTWATER,1,KAISER-FRANCIS OIL,085,Jackson,,39.640448,-95.75822,,,other,dry,plug,,,1960-11-23,1960-12-22,,3560,0,Kansas Geological Survey / KCC,0
+KS,15-085-00045,GATES 1,GATES,1,SKAW BROS ETAL,085,Jackson,,39.26174,-95.861218,,,other,dry,plug,,,1929-01-01,1929-09-29,,2662,0,Kansas Geological Survey / KCC,0
+KS,15-085-19000,BEIGHTEL 'A' 1,BEIGHTEL 'A',1,"Lance Oil & Gas Co., Inc.",085,Jackson,LEACH,39.433169,-95.963588,,,oil,plugged,plug,,1964-02-19,1964-06-11,1996-02-06,1999-10-28,3322,0,Kansas Geological Survey / KCC,0
+KS,15-085-19001,BEIGHTEL 1,BEIGHTEL,1,"Lance Oil & Gas Co., Inc.",085,Jackson,LEACH,39.428918,-95.963716,,,oil,plugged,plug,,1964-06-24,1964-08-13,1964-08-13,1999-11-03,2751,0,Kansas Geological Survey / KCC,0
+KS,15-085-19002,BEIGHTEL 'B' 1,BEIGHTEL 'B',1,"Lance Oil & Gas Co., Inc.",085,Jackson,LEACH,39.4251,-95.963697,,,oil,plugged,plug,,1964-12-08,1964-12-21,1965-04-15,1999-10-28,2761,0,Kansas Geological Survey / KCC,0
+KS,15-085-19003,BEIGHTEL 2,BEIGHTEL,2,"Lance Oil & Gas Co., Inc.",085,Jackson,LEACH,39.428993,-95.96783,,,oil,plugged,plug,,1964-07-16,1964-09-03,1964-09-03,1999-10-28,2782,0,Kansas Geological Survey / KCC,0
+KS,15-085-19004,Leach 'A' 1,Leach 'A',1,"Glacier Petroleum Co., Inc.",085,Jackson,LEACH,39.439795,-95.954371,,,oil,plugged,plug,,1963-10-10,1964-01-02,1964-12-01,1999-10-28,3334,0,Kansas Geological Survey / KCC,0
+KS,15-085-19005,Leach 2,Leach,2,"Glacier Petroleum Co., Inc.",085,Jackson,LEACH,39.43562,-95.953991,,,oil,plugged,plug,,1964-03-30,1964-03-27,1964-07-16,1999-11-03,2659,0,Kansas Geological Survey / KCC,0
+KS,15-085-19006,Leach 3,Leach,3,ANSCHUTZ OIL CO AND EUREKA DRLG,085,Jackson,LEACH,39.436179,-95.958797,,,oil,active,well,,,1964-04-08,1964-04-16,,2718,0,Kansas Geological Survey / KCC,0
+KS,15-085-19008,Leach 1,Leach,1,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.435487,-95.954421,,,oil,active,orphan,,1963-07-08,1963-06-29,1964-07-16,,3427,0,Kansas Geological Survey / KCC,0
+KS,15-085-19009,Leach 'A' 2,Leach 'A',2,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.439233,-95.958661,,,oil,active,orphan,,1964-02-05,1964-02-03,1964-04-02,,3286,0,Kansas Geological Survey / KCC,0
+KS,15-085-19010,HLADKY B 1,HLADKY B,1,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.432361,-95.958958,,,oil,active,orphan,,,2014-10-29,2014-11-05,,3258,0,Kansas Geological Survey / KCC,0
+KS,15-085-19011,HLADKY 'A' 1,HLADKY 'A',1,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.43238,-95.954288,,,oil,active,orphan,,,2014-11-05,2014-11-12,,3370,0,Kansas Geological Survey / KCC,0
+KS,15-085-19012,HLADKY 1,HLADKY,1,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.42915,-95.958945,,,oil,active,orphan,,1964-06-25,1964-05-27,1964-07-16,,2709,0,Kansas Geological Survey / KCC,0
+KS,15-085-19013,ATWATER WILLIAMS 1,ATWATER WILLIAMS,1,KAISER-FRANCIS,085,Jackson,,39.611157,-95.702428,,,other,dry,plug,,1960-11-28,1960-11-23,1960-12-11,1960-12-31,3560,0,Kansas Geological Survey / KCC,0
+KS,15-085-19014,GODFREY 1,GODFREY,1,KAISER-FRANCIS OIL,085,Jackson,,39.618427,-95.702397,,,other,dry,plug,,1961-10-25,1961-10-26,1961-11-08,1961-11-30,3295,0,Kansas Geological Survey / KCC,0
+KS,15-085-19015,WARNING 'A' 1,WARNING 'A',1,CITIES SERVICE CO,085,Jackson,,39.603915,-95.702413,,,other,dry,plug,,1965-06-15,1965-06-22,1965-07-06,1965-07-31,3581,0,Kansas Geological Survey / KCC,0
+KS,15-085-19016,MINNER 1,MINNER,1,MENDENHALL DRLG,085,Jackson,,39.530496,-96.005516,,,other,dry,plug,,1965-01-27,1965-01-27,1965-02-08,1965-02-28,2980,0,Kansas Geological Survey / KCC,0
+KS,15-085-19017,RIESCHIECK 1,RIESCHIECK,1,GRUENERWALD & ASSOC,085,Jackson,,39.508842,-95.958682,,,other,dry,plug,,1959-12-24,1959-12-14,1959-12-22,1959-12-31,3440,0,Kansas Geological Survey / KCC,0
+KS,15-085-19018,CARL V SMITH 1,CARL V SMITH,1,MOBIL OIL,085,Jackson,,39.516176,-95.916829,,,other,dry,plug,,1965-03-10,1965-03-15,1965-03-28,1965-03-31,3787,0,Kansas Geological Survey / KCC,0
+KS,15-085-19019,JOHNSON 'B' 1,JOHNSON 'B',1,Mendenhall Drilling Company,085,Jackson,SOLDIER,39.494337,-95.939913,,,other,dry,plug,,1965-05-27,1965-06-02,1965-06-13,1965-06-13,3454,0,Kansas Geological Survey / KCC,0
+KS,15-085-19020,Johnson 1,Johnson,1,Mendenhall Drilling Co.,085,Jackson,,39.490686,-95.935254,,,oil,active,well,,1963-12-30,1964-01-12,1964-05-26,,3664,0,Kansas Geological Survey / KCC,0
+KS,15-085-19021,Johnson 2,Johnson,2,Mendenhall Drilling Co.,085,Jackson,,39.490686,-95.935254,,,other,dry,plug,,1964-08-14,1964-08-15,1964-08-22,1964-08-22,2910,0,Kansas Geological Survey / KCC,0
+KS,15-085-19022,BIGGART 1,BIGGART,1,KAISER-FRANCIS OIL,085,Jackson,,39.512443,-95.874982,,,other,dry,plug,,1960-11-28,1960-12-02,1960-12-22,1960-12-31,3636,0,Kansas Geological Survey / KCC,0
+KS,15-085-19023,HUNTSMAN 1,HUNTSMAN,1,ANSCHUTZ CORP,085,Jackson,,39.392631,-96.032472,,,other,dry,plug,,1964-07-01,1964-07-02,1964-07-21,1964-07-31,3328,0,Kansas Geological Survey / KCC,0
+KS,15-085-19024,BEIGHTEL 1,BEIGHTEL,1,EUREKA DRLG & WAMHOFF,085,Jackson,,39.476122,-95.90722,,,other,dry,plug,,1964-07-14,1964-07-16,1964-08-04,1964-07-01,2939,0,Kansas Geological Survey / KCC,0
+KS,15-085-19025,BEIGHTEL 1,BEIGHTEL,1,EUREKA DRLG CO-WAMHOFF,085,Jackson,,39.476122,-95.92593,,,other,dry,plug,,1964-07-14,1964-07-27,1964-08-18,1964-08-31,2954,0,Kansas Geological Survey / KCC,0
+KS,15-085-19026,STARR 1,STARR,1,ANSCHUTZ CORP,085,Jackson,,39.461528,-95.949361,,,other,dry,plug,,1964-10-29,1964-10-29,1964-11-17,1964-11-30,2755,0,Kansas Geological Survey / KCC,0
+KS,15-085-19027,M. A. BEIGHTEL 1,M. A. BEIGHTEL,1,SKELLY OIL CO.,085,Jackson,,39.44796,-95.939019,,,other,dry,plug,,,1952-01-27,1952-02-12,1952-02-28,3603,0,Kansas Geological Survey / KCC,0
+KS,15-085-19028,BENNETT 1,BENNETT,1,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.439718,-95.949332,,,oil,active,orphan,,1964-07-07,1964-07-09,1964-08-20,,2694,0,Kansas Geological Survey / KCC,0
+KS,15-085-19029,BENNETT 2,BENNETT,2,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.439663,-95.945858,,,oil,active,orphan,,1964-08-11,1964-08-10,1964-10-08,,2685,0,Kansas Geological Survey / KCC,0
+KS,15-085-19030,GILLILAND 1,GILLILAND,1,"ANSCHUTZ OIL CO., INC.",085,Jackson,LEACH,39.443418,-95.954201,,,oil,plugged,plug,,1964-06-24,1964-07-10,1964-08-25,1966-09-01,2722,0,Kansas Geological Survey / KCC,0
+KS,15-085-19031,Hodgden 1,Hodgden,1,Phillips Petroleum Co.,085,Jackson,LEACH,39.436132,-95.949589,,,oil,active,well,,1964-01-21,1964-01-17,1964-05-16,,3216,0,Kansas Geological Survey / KCC,0
+KS,15-085-19032,CLINTON HARRIS 1,CLINTON HARRIS,1,"ANSCHUTZ OIL CO., INC.",085,Jackson,LEACH,39.432489,-95.949606,,,oil,plugged,plug,,1964-06-02,1964-06-04,1964-06-08,1964-06-08,2741,0,Kansas Geological Survey / KCC,0
+KS,15-085-19033,LEAJACK 1,LEAJACK,1,"Leach Oil Company, Inc.",085,Jackson,LEACH,39.433075,-95.957419,,,swd,plugged,plug,,1964-03-25,1964-03-28,1964-04-23,1989-09-22,3172,0,Kansas Geological Survey / KCC,0
+KS,15-085-19034,MABEL 1,MABEL,1,PINE WILLIAM H,085,Jackson,,39.417887,-95.949582,,,other,dry,plug,,1960-05-16,1960-05-24,1960-06-08,1960-06-30,3540,0,Kansas Geological Survey / KCC,0
+KS,15-085-19035,GRAHAM 1,GRAHAM,1,THE CARTER OIL CO.,085,Jackson,,39.414206,-95.958882,,,oil,plugged,plug,,1959-09-29,1959-09-29,1959-11-20,1961-07-01,2910,0,Kansas Geological Survey / KCC,0
+KS,15-085-19036,GRAHAM 1,GRAHAM,1,HAMILTON D G,085,Jackson,,39.410557,-95.963435,,,oil_gas,active,well,,1962-03-23,1962-03-16,1962-04-03,,3450,0,Kansas Geological Survey / KCC,0
+KS,15-085-19037,JENKINS 1,JENKINS,1,HENDRICK T K,085,Jackson,,39.407017,-96.000711,,,other,dry,plug,,1965-06-11,1965-06-15,1965-06-26,1965-06-30,2890,0,Kansas Geological Survey / KCC,0
+KS,15-085-19038,OWING 1,OWING,1,MENDENHALL DRLG,085,Jackson,,39.399723,-95.981947,,,other,dry,plug,,1964-02-24,1964-02-25,1964-03-24,1964-03-31,3607,0,Kansas Geological Survey / KCC,0
+KS,15-085-19039,BLAIR 1,BLAIR,1,PHILLIPS PET,085,Jackson,,39.431757,-95.577431,,,other,dry,plug,,1963-01-23,1963-01-29,1963-02-26,1963-02-28,2972,0,Kansas Geological Survey / KCC,0
+KS,15-085-19040,Houck 'A' 1,Houck 'A',1,Petroleum Management Inc. and Phillip Anschutz Oil Co.,085,Jackson,,39.327112,-95.995745,,,other,dry,plug,,1964-06-17,1964-06-16,1964-06-30,1964-06-30,2700,0,Kansas Geological Survey / KCC,0
+KS,15-085-19041,Brees 1,Brees,1,"Rocket Drilling Co., Inc.",085,Jackson,,39.316275,-96.000485,,,other,dry,plug,,1957-09-27,1957-09-29,1957-10-16,1957-10-31,3402,0,Kansas Geological Survey / KCC,0
+KS,15-085-19042,Zule 1,Zule,1,Fred B. Anschutz,085,Jackson,,39.360491,-95.718643,,,other,dry,plug,,1964-12-04,1964-12-02,1964-12-22,1964-12-31,2585,0,Kansas Geological Survey / KCC,0
+KS,15-085-19043,Robb 1,Robb,1,"Tom Palmer, Inc.",085,Jackson,,39.344048,-95.685992,,,other,dry,plug,,1960-04-25,1960-04-21,1960-05-03,1960-05-31,3045,0,Kansas Geological Survey / KCC,0
+KS,15-085-19044,SOMMERS 1,SOMMERS,1,ANSCHUTZ CORP,085,Jackson,,39.344936,-95.647681,,,other,dry,plug,,1964-04-23,1964-04-22,1964-05-05,1964-04-30,2530,0,Kansas Geological Survey / KCC,0
+KS,15-085-19045,Lempenau 1,Lempenau,1,Cities Service Oil Co.,085,Jackson,,39.316691,-95.606651,,,other,dry,plug,,1960-02-05,1960-02-12,1960-03-02,1960-02-29,2113,0,Kansas Geological Survey / KCC,0
+KS,15-085-19046,MARSHALL 1,MARSHALL,1,ANSCHUTZ FRED B DRLG,085,Jackson,,39.283732,-96.018777,,,other,dry,plug,,1965-02-18,1965-02-18,1965-03-03,1965-03-31,3379,0,Kansas Geological Survey / KCC,0
+KS,15-085-19047,BAUMCHEN 1,BAUMCHEN,1,ANSCHUTZ CORP ET AL,085,Jackson,,39.243735,-96.033238,,,other,dry,plug,,1964-06-08,1964-06-05,1964-06-17,1964-06-30,3260,0,Kansas Geological Survey / KCC,0
+KS,15-085-19048,BOYCE 1,BOYCE,1,MENDENHALL,085,Jackson,,39.283629,-95.986671,,,oil,active,well,,1965-06-01,1965-06-01,1965-09-02,,175,0,Kansas Geological Survey / KCC,0
+KS,15-085-19049,C. G. OSBORNE 1,C. G. OSBORNE,1,F G HOLL,085,Jackson,,39.231754,-95.630171,,,other,dry,plug,,1964-11-24,1964-11-27,1964-12-15,1964-12-31,2530,0,Kansas Geological Survey / KCC,0
+KS,15-085-19050,LEACH 1,LEACH,1,"Miura Petroleum, INC.",085,Jackson,,39.435482,-95.954693,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-085-20001,ALLEN ESTATE 1,ALLEN ESTATE,1,"Mull Drilling Co., Inc.",085,Jackson,,39.564074,-95.90243,,,other,dry,plug,,1967-02-07,1967-02-11,1967-02-24,1967-02-24,3006,0,Kansas Geological Survey / KCC,0
+KS,15-085-20002,NOTT 1,NOTT,1,ANSCHUTZ CORP,085,Jackson,LEACH,39.450683,-95.954149,,,other,dry,plug,,1967-05-05,1967-05-12,1967-05-25,1967-05-31,2707,0,Kansas Geological Survey / KCC,0
+KS,15-085-20003,ATWATER WILLIAMS 1,ATWATER WILLIAMS,1,B M B OIL CO,085,Jackson,,39.610248,-95.698924,,,other,dry,plug,,1967-10-16,1967-10-14,1967-10-30,1967-10-31,3275,0,Kansas Geological Survey / KCC,0
+KS,15-085-20004,CHRISTENSEN 1,CHRISTENSEN,1,B M B OIL CO,085,Jackson,,39.610163,-95.706557,,,other,dry,plug,,1967-12-27,1967-12-28,1968-01-04,1968-01-31,3290,0,Kansas Geological Survey / KCC,0
+KS,15-085-20005,KLAIBER 1,KLAIBER,1,BMB OIL CO,085,Jackson,,39.614789,-95.697729,,,other,dry,plug,,1968-02-05,1968-02-04,1968-02-11,1968-02-29,3450,0,Kansas Geological Survey / KCC,0
+KS,15-085-20006,BREES 1,BREES,1,PINE WILLIAM H,085,Jackson,,39.316342,-96.009379,,,other,dry,plug,,1968-06-11,1968-06-13,1968-06-20,1968-06-30,3136,0,Kansas Geological Survey / KCC,0
+KS,15-085-20007,PICKETT 'B' 1,PICKETT 'B',1,MCCULLOCH OIL ET AL,085,Jackson,,39.553229,-96.022832,,,other,dry,plug,,1971-03-18,1971-03-20,1971-03-30,1971-03-31,3541,0,Kansas Geological Survey / KCC,0
+KS,15-085-20008,HOLIDAY 1,HOLIDAY,1,RAINS & WILLIAMSON OIL CO,085,Jackson,,39.508788,-95.97743,,,other,dry,plug,,1972-09-13,1972-09-23,1972-10-02,1972-10-31,3716,0,Kansas Geological Survey / KCC,0
+KS,15-085-20009,CUMMINGS 1,CUMMINGS,1,RAINS & WILLIAMSON OIL CO,085,Jackson,SOLDIER,39.494309,-95.930598,,,other,dry,plug,,1972-09-13,1972-10-03,1973-02-27,1972-10-31,3613,0,Kansas Geological Survey / KCC,0
+KS,15-085-20010,BOLING 1,BOLING,1,RAINS & WILLIAMSON OIL CO,085,Jackson,,39.381671,-96.009267,,,other,dry,plug,,1972-09-13,1972-10-15,1972-12-19,1972-10-31,3550,0,Kansas Geological Survey / KCC,0
+KS,15-085-20011,Wykert 1,Wykert,1,O.F.T. Exploration,085,Jackson,LEACH,39.4215,-95.963743,,,other,dry,plug,,1973-12-26,1974-03-21,1975-02-10,1974-04-01,3520,0,Kansas Geological Survey / KCC,0
+KS,15-085-20012,Rieschick 1,Rieschick,1,"Transocean Oil, Inc.",085,Jackson,,39.497617,-95.957697,,,other,dry,plug,,1975-10-28,1975-11-16,1975-11-26,1975-11-30,3992,0,Kansas Geological Survey / KCC,0
+KS,15-085-20013,Doherty 1,Doherty,1,Barnett Oil Co.,085,Jackson,,39.436787,-95.982353,,,oil,drilling,well,,1976-05-19,1976-05-28,1976-06-05,,3420,0,Kansas Geological Survey / KCC,1
+KS,15-085-20014,McCann 1,McCann,1,"Transocean Oil, Inc.",085,Jackson,,39.5062,-95.92647,,,other,dry,plug,,1976-06-07,1976-07-22,1977-02-14,1976-08-01,3837,0,Kansas Geological Survey / KCC,0
+KS,15-085-20015,BEIGHTEL 2,BEIGHTEL,2,MARTELL & TEICHGRABER,085,Jackson,LEACH,39.425089,-95.968367,,,other,dry,plug,,1977-03-05,1977-03-07,1977-03-17,1977-03-31,2851,0,Kansas Geological Survey / KCC,0
+KS,15-085-20016,Bennett 3,Bennett,3,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.43784,-95.950507,,,oil,active,orphan,,1977-03-22,1977-03-28,1977-06-06,,3248,0,Kansas Geological Survey / KCC,0
+KS,15-085-20017,E. HODGDEN 1,E. HODGDEN,1,BARNES D W,085,Jackson,LEACH,39.435226,-95.950759,,,oil,active,well,,1977-04-19,1977-04-25,1977-05-17,,3313,0,Kansas Geological Survey / KCC,0
+KS,15-085-20018,MILLER 'U' 1,MILLER 'U',1,THUNDERBIRD DRLG,085,Jackson,,39.287298,-95.916755,,,other,dry,plug,,1978-07-26,1978-07-31,1978-08-08,1978-08-31,3165,0,Kansas Geological Survey / KCC,0
+KS,15-085-20019,WATERS 1,WATERS,1,KETAL OIL PRODUCING,085,Jackson,,39.417871,-95.959033,,,other,dry,plug,,1980-06-16,1980-06-12,1980-06-16,1980-06-30,3420,0,Kansas Geological Survey / KCC,0
+KS,15-085-20020,HARRIS 1,HARRIS,1,"Leach Production Co., Inc.",085,Jackson,LEACH,39.433508,-95.951409,,,oil,plugged,plug,,1980-07-11,1980-08-05,1980-08-13,1985-07-02,3325,0,Kansas Geological Survey / KCC,0
+KS,15-085-20021,Ackeret 1,Ackeret,1,Ketal Oil Production Co.,085,Jackson,,39.428743,-95.982396,,,other,dry,plug,,1980-12-31,1981-02-23,1981-03-05,1981-03-31,3422,0,Kansas Geological Survey / KCC,0
+KS,15-085-20022,BENNETT 1,BENNETT,1,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.439731,-95.940242,,,oil,active,orphan,,1981-12-08,1981-12-15,1982-06-30,,3421,0,Kansas Geological Survey / KCC,0
+KS,15-085-20023,BIDDISON or NEWMAN 1,BIDDISON or NEWMAN,1,"REBEL RESOURCES, INC.",085,Jackson,,39.421472,-95.736302,,,oil,plugged,plug,,1982-06-18,1982-06-23,1982-09-08,1984-03-01,3426,0,Kansas Geological Survey / KCC,0
+KS,15-085-20024,FERNKOPT 1-35,FERNKOPT,1-35,Sundance Oil Co.,085,Jackson,,39.478664,-95.829239,,,other,dry,plug,,1982-11-15,1982-11-24,1982-12-05,1982-12-31,3660,0,Kansas Geological Survey / KCC,0
+KS,15-085-20025,GRAHM 1-A,GRAHM,1-A,LAMOREAUX HANES,085,Jackson,,39.414249,-95.958901,,,oil,active,well,,1982-12-17,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-085-20026,MEYER 1-24,MEYER,1-24,SUNDANCE OIL,085,Jackson,,39.420552,-95.810956,,,other,dry,plug,,1982-12-20,1982-12-30,1983-01-08,1983-01-31,3460,0,Kansas Geological Survey / KCC,0
+KS,15-085-20027,BENNETT 2,BENNETT,2,Stroke of Luck Energy & Exploration LLC,085,Jackson,,39.438602,-95.941821,,,swd,active,orphan,,,,,,2800,0,Kansas Geological Survey / KCC,0
+KS,15-085-20028,SPEAKS 1,SPEAKS,1,PENDLETON LAND & EXPL,085,Jackson,,39.44792,-95.968174,,,other,dry,plug,,1983-08-31,1983-10-17,1983-10-26,1983-10-31,3625,0,Kansas Geological Survey / KCC,0
+KS,15-085-20029,DUGAN 1,DUGAN,1,"Shawnee Petro, Inc.",085,Jackson,SOLDIER WEST,39.491609,-95.945748,,,oil,plugged,plug,,1983-09-20,1983-10-06,1983-10-16,1988-01-14,3737,0,Kansas Geological Survey / KCC,0
+KS,15-085-20030,LEACH 1-27,LEACH,1-27,Irex Corporation,085,Jackson,,39.411416,-95.95763,,,oil,plugged,plug,,1983-10-13,1983-10-31,1983-12-12,1983-12-31,3030,0,Kansas Geological Survey / KCC,0
+KS,15-085-20031,Bennett 'A' 4,Bennett 'A',4,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.437926,-95.948319,,,oil,active,orphan,,1984-02-21,1984-03-02,1984-04-12,,3200,0,Kansas Geological Survey / KCC,0
+KS,15-085-20032,Hladky 4,Hladky,4,"Glacier Petroleum Co., Inc.",085,Jackson,LEACH,39.433281,-95.955459,,,oil,plugged,plug,,1984-07-18,1984-07-25,1984-09-15,2011-05-09,3420,0,Kansas Geological Survey / KCC,0
+KS,15-085-20033,LEACH 6,LEACH,6,"Glacier Petroleum Co., Inc.",085,Jackson,,39.435333,-95.957005,,,oil,plugged,plug,,1984-07-18,,,1999-10-29,2741,0,Kansas Geological Survey / KCC,0
+KS,15-085-20034,Bennett 'A' 5,Bennett 'A',5,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.437954,-95.94598,,,oil,active,orphan,,1984-07-20,1984-08-11,1984-08-26,,3250,0,Kansas Geological Survey / KCC,0
+KS,15-085-20036,LEACH 7,LEACH,7,"Glacier Petroleum Co., Inc.",085,Jackson,LEACH,39.446423,-95.950792,,,oil,plugged,plug,,1984-08-03,1984-08-09,1984-02-26,1999-10-28,3260,0,Kansas Geological Survey / KCC,0
+KS,15-085-20037,WHITE 1,WHITE,1,SHAWNEE PET,085,Jackson,,39.531446,-95.997477,,,other,dry,plug,,1984-08-23,1984-08-23,1984-09-08,1984-09-30,3665,0,Kansas Geological Survey / KCC,0
+KS,15-085-20038,THOMPSON 1-10,THOMPSON,1-10,MURFIN DRILLING CO,085,Jackson,LEACH,39.45756,-95.947075,,,other,dry,plug,,1984-09-28,1984-10-12,1984-10-24,1984-10-31,2740,0,Kansas Geological Survey / KCC,0
+KS,15-085-20039,DUGAN 2,DUGAN,2,"Shawnee Petro, Inc.",085,Jackson,SOLDIER WEST,39.49342,-95.945747,,,oil,plugged,plug,,1984-11-20,1984-11-27,1984-12-05,1988-01-15,3620,0,Kansas Geological Survey / KCC,0
+KS,15-085-20040,RELATIVE LAND CO 1,RELATIVE LAND CO,1,TENK L O,085,Jackson,LEACH,39.442475,-95.953071,,,other,dry,plug,,1984-12-06,1985-02-09,1985-02-17,1985-02-28,3254,0,Kansas Geological Survey / KCC,0
+KS,15-085-20041,DUGAN 3,DUGAN,3,"SHAWNEE PETROLEUM, INC.",085,Jackson,,39.489788,-95.945786,,,oil,active,well,,1984-12-18,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-085-20042,SMITH 1,SMITH,1,SHAWNEE PET,085,Jackson,,39.478865,-95.888991,,,other,dry,plug,,1985-03-05,1985-03-07,1985-03-20,1985-03-31,3524,0,Kansas Geological Survey / KCC,0
+KS,15-085-20043,Minner 1,Minner,1,R.A. Schiffelbein,085,Jackson,MINNER,39.53129,-96.022818,,,oil,drilling,well,,1985-03-20,1985-05-15,1985-06-08,,3754,0,Kansas Geological Survey / KCC,1
+KS,15-085-20044,LYTLE 1,LYTLE,1,VENTURE PET,085,Jackson,,39.449032,-95.66746,,,other,dry,plug,,,1986-10-15,1986-10-22,1986-10-31,3140,0,Kansas Geological Survey / KCC,0
+KS,15-085-20045,HLADKY 6,HLADKY,6,"Glacier Petroleum Co., Inc.",085,Jackson,LEACH,39.431458,-95.958176,,,oil,plugged,plug,,,,,1999-11-03,3278,0,Kansas Geological Survey / KCC,0
+KS,15-085-20046,HLADKY SWD-2,HLADKY,SWD-2,Stroke of Luck Energy & Exploration LLC,085,Jackson,,39.432499,-95.957395,,,swd,active,orphan,,,2015-09-23,2015-10-19,,3180,0,Kansas Geological Survey / KCC,0
+KS,15-085-20047,Hladky 7,Hladky,7,"Glacier Petroleum Co., Inc.",085,Jackson,LEACH,39.431532,-95.960374,,,oil,plugged,plug,,1987-02-23,1987-02-24,1987-03-08,1999-10-28,3720,0,Kansas Geological Survey / KCC,0
+KS,15-085-20048,Leach 8,Leach,8,"Glacier Petroleum Co., Inc.",085,Jackson,LEACH,39.437053,-95.956614,,,oil,plugged,plug,,1987-07-31,1987-09-01,1987-10-26,1999-10-29,2860,0,Kansas Geological Survey / KCC,0
+KS,15-085-20049,LEACH 7,LEACH,7,MIURA PET,085,Jackson,LEACH,39.435242,-95.956627,,,other,dry,plug,,1987-07-31,1987-08-10,1988-03-01,,3450,0,Kansas Geological Survey / KCC,0
+KS,15-085-20050,WILKERSON S 1-17,WILKERSON S,1-17,H-W OPERATING,085,Jackson,,39.531251,-95.884719,,,other,dry,plug,,1987-11-03,1987-11-22,1987-12-05,1987-12-31,3700,0,Kansas Geological Survey / KCC,0
+KS,15-085-20051,BOTTOM 1,BOTTOM,1,"Wakefield, William C.",085,Jackson,,39.538755,-95.997505,,,other,dry,plug,,1991-11-13,1991-12-03,1991-12-11,1992-12-01,3582,0,Kansas Geological Survey / KCC,0
+KS,15-085-20053,DUNCAN-FARLEIGH FISHER 1,DUNCAN-FARLEIGH FISHER,1,Duncan Energy Company,085,Jackson,,39.475948,-95.786487,,,other,dry,plug,,1992-07-13,1992-07-23,1992-08-28,1992-10-01,2359,0,Kansas Geological Survey / KCC,0
+KS,15-085-20054,ACKERET 1,ACKERET,1,"Glacier Petroleum Co., Inc.",085,Jackson,,39.41418,-95.972907,,,oil,plugged,plug,,1997-05-14,1997-06-12,1997-07-07,1997-06-20,3499,0,Kansas Geological Survey / KCC,0
+KS,15-085-20055,BEIGHTEL 4,BEIGHTEL,4,,085,Jackson,,39.432518,-95.963951,,,gas,active,well,,1998-03-23,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-085-20056,HOLTON 0810,HOLTON,0810,Kansas Gas Service,085,Jackson,,39.462243,-95.738628,,,cathodic,plugged,plug,,2000-05-02,2000-05-12,2000-05-16,2017-11-09,250,0,Kansas Geological Survey / KCC,0
+KS,15-085-20057,DeVader 13-24,DeVader,13-24,"Heartland Oil & Gas, Inc.",085,Jackson,,39.422007,-95.809006,,,gas,plugged,plug,,2001-04-06,2001-07-10,2001-07-18,2006-02-17,2368,0,Kansas Geological Survey / KCC,0
+KS,15-085-20058,FCB COREHOLE 4,FCB COREHOLE,4,El Paso Production Company,085,Jackson,,39.48065,-95.831714,,,test,plugged,plug,,2002-03-01,2002-03-14,2002-03-28,2002-03-29,2330,0,Kansas Geological Survey / KCC,0
+KS,15-085-20059,Jenkins 14-20,Jenkins,14-20,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.508259,-95.661863,,,gas,plugged,plug,,2003-10-15,2003-11-29,2003-12-02,2006-02-03,2220,0,Kansas Geological Survey / KCC,0
+KS,15-085-20060,Amon 41-30 WD,Amon,41-30 WD,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.503984,-95.665348,,,swd,plugged,plug,,2003-10-15,2003-12-05,2004-03-12,2006-02-14,3308,0,Kansas Geological Survey / KCC,0
+KS,15-085-20061,JENKINS 12-29,JENKINS,12-29,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.501296,-95.660967,,,gas,plugged,plug,,2003-10-15,2003-11-23,2003-11-24,2006-02-02,2224,0,Kansas Geological Survey / KCC,0
+KS,15-085-20062,Kathrens 31-5,Kathrens,31-5,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.475567,-95.652498,,,gas,plugged,plug,,2003-10-15,2003-11-09,2003-11-17,2006-02-14,2118,0,Kansas Geological Survey / KCC,0
+KS,15-085-20063,Amon 41-30,Amon,41-30,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.504322,-95.665246,,,gas,plugged,plug,,2003-10-15,2003-11-19,2003-11-23,2006-02-02,2222,0,Kansas Geological Survey / KCC,0
+KS,15-085-20064,Brock 34-19,Brock,34-19,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.508118,-95.671099,,,gas,plugged,plug,,2003-10-15,2003-12-16,2004-01-09,2006-02-03,2290,0,Kansas Geological Survey / KCC,0
+KS,15-085-20065,Liggatt 33-35 WD,Liggatt,33-35 WD,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.571153,-95.590201,,,gas,plugged,plug,,,,,2006-02-16,3302,0,Kansas Geological Survey / KCC,0
+KS,15-085-20066,Liggatt 33-35,Liggatt,33-35,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.57111,-95.5899,,,gas,plugged,plug,,2003-10-17,2004-01-11,2004-02-12,2006-02-16,2260,0,Kansas Geological Survey / KCC,0
+KS,15-085-20067,Liggatt 42-35,Liggatt,42-35,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.574841,-95.58565,,,gas,plugged,plug,,2003-10-17,2004-02-04,2004-02-11,2006-02-15,2250,0,Kansas Geological Survey / KCC,0
+KS,15-085-20068,Liggatt 44-35,Liggatt,44-35,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.567496,-95.58598,,,gas,plugged,plug,,2003-10-17,2004-01-30,2004-02-04,2006-02-15,2271,0,Kansas Geological Survey / KCC,0
+KS,15-085-20069,Schrader-Massier 22-35,Schrader-Massier,22-35,"Heartland Oil & Gas, Inc.",085,Jackson,FOREST CITY COAL GAS AREA,39.574741,-95.595071,,,gas,plugged,plug,,2003-10-17,2004-01-11,2004-02-15,2006-02-14,2270,0,Kansas Geological Survey / KCC,0
+KS,15-085-20070,ATWATER FARMS 5-14,ATWATER FARMS,5-14,"Heartland Oil & Gas, Inc.",085,Jackson,,39.618071,-95.712915,,,gas,plugged,plug,,2004-02-06,2004-06-11,2004-09-02,2006-01-31,2383,0,Kansas Geological Survey / KCC,0
+KS,15-085-20071,ATWATER FARMS 12-14,ATWATER FARMS,12-14,"Heartland Oil & Gas, Inc.",085,Jackson,,39.615186,-95.711781,,,swd,active,swd,,2004-02-06,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-085-20072,ATWATER 13-14,ATWATER,13-14,"Heartland Oil & Gas, Inc.",085,Jackson,,39.611563,-95.712317,,,gas,plugged,plug,,2004-02-06,2004-06-29,2004-09-02,2006-01-25,2390,0,Kansas Geological Survey / KCC,0
+KS,15-085-20073,AMON 9-15,AMON,9-15,"Heartland Oil & Gas, Inc.",085,Jackson,,39.61479,-95.716465,,,gas,plugged,plug,,2004-02-17,2004-06-01,2004-08-31,2006-01-25,2420,0,Kansas Geological Survey / KCC,0
+KS,15-085-20074,AMON 15-15,AMON,15-15,"Heartland Oil & Gas, Inc.",085,Jackson,,39.611606,-95.720619,,,gas,plugged,plug,,2004-02-17,2004-06-04,2004-09-01,2006-01-25,2412,0,Kansas Geological Survey / KCC,0
+KS,15-085-20075,ATWATER 7-15,ATWATER,7-15,"Heartland Oil & Gas, Inc.",085,Jackson,,39.618985,-95.721722,,,gas,plugged,plug,,2004-02-17,2004-06-07,2004-09-03,2006-01-31,2404,0,Kansas Geological Survey / KCC,0
+KS,15-085-20076,ATWATER FARMS 'SWD' 5-14,ATWATER FARMS 'SWD',5-14,"Heartland Oil & Gas, Inc.",085,Jackson,,39.617072,-95.711509,,,swd,plugged,plug,,2004-02-27,2004-06-22,2004-07-23,2006-02-01,3636,0,Kansas Geological Survey / KCC,0
+KS,15-085-20077,CLYDE RIESCHICK 1,CLYDE RIESCHICK,1,"L. D. Drilling, Inc.",085,Jackson,,39.49882,-95.952904,,,other,dry,plug,,2007-08-01,2007-08-03,2007-08-13,2007-08-13,3460,0,Kansas Geological Survey / KCC,0
+KS,15-085-20078,Diggs 1-12,Diggs,1-12,Mustang Fuel Corporation,085,Jackson,,39.54665,-96.018143,,,other,dry,plug,,2011-08-29,2011-09-13,2011-09-23,2011-09-23,3684,0,Kansas Geological Survey / KCC,0
+KS,15-085-20080,Henry Trust 1,Henry Trust,1,MAD Operators LLC,085,Jackson,SOLDIER,39.491618,-95.941033,,,oil,active,well,,2012-03-26,2012-06-02,2012-06-20,,3645,0,Kansas Geological Survey / KCC,0
+KS,15-085-20081,JENKENS TRUST 1,JENKENS TRUST,1,"L. D. Drilling, Inc.",085,Jackson,,39.484297,-95.948099,,,oil,plugged,plug,,2012-03-26,2012-06-16,2012-06-28,2012-06-28,3568,0,Kansas Geological Survey / KCC,0
+KS,15-085-20082,Henry Trust 2,Henry Trust,2,MAD Operators LLC,085,Jackson,SOLDIER,39.493382,-95.940774,,,oil,active,well,,2012-08-09,2012-09-05,2012-10-17,,3675,0,Kansas Geological Survey / KCC,0
+KS,15-085-20083,Henry Trust 3,Henry Trust,3,MAD Operators LLC,085,Jackson,SOLDIER,39.491602,-95.938675,,,oil,active,well,,2012-08-09,2012-09-15,2012-10-22,,3648,0,Kansas Geological Survey / KCC,0
+KS,15-085-20085,Henry Trust 4,Henry Trust,4,MAD Operators LLC,085,Jackson,SOLDIER,39.489045,-95.940606,,,oil,active,well,,2013-08-09,2013-08-27,2013-10-02,,3433,0,Kansas Geological Survey / KCC,0
+KS,15-085-20086,Henry Trust 5,Henry Trust,5,MAD Operators LLC,085,Jackson,SOLDIER CREEK,39.489691,-95.938336,,,swd,active,swd,,2013-09-05,2013-09-07,2013-10-01,,3460,0,Kansas Geological Survey / KCC,0
+KS,15-085-20087,Hug 01,Hug,01,Kiowa Gas Company,085,Jackson,,39.311691,-95.731402,,,oil,inactive,well,,2013-10-30,2013-11-12,2014-03-10,,3200,0,Kansas Geological Survey / KCC,0
+KS,15-085-20088,GRAU-REED 1,GRAU-REED,1,"L. D. Drilling, Inc.",085,Jackson,,39.50096,-95.945756,,,other,dry,plug,,2013-10-30,2014-02-12,2014-02-24,2014-02-24,3570,0,Kansas Geological Survey / KCC,0
+KS,15-085-20089,Henry Trust 6,Henry Trust,6,MAD Operators LLC,085,Jackson,SOLDIER,39.490549,-95.938925,,,oil,active,well,,2013-11-13,2014-01-17,2014-03-25,,3470,0,Kansas Geological Survey / KCC,0
+KS,15-085-20090,McMillin 1,McMillin,1,"VHR Oil, LLC",085,Jackson,,39.307329,-95.65174,,,oil,plugged,plug,,2014-02-28,2014-03-20,2014-03-27,2014-03-27,3050,0,Kansas Geological Survey / KCC,0
+KS,15-085-20091,Henry Trust 7,Henry Trust,7,MAD Operators LLC,085,Jackson,,39.491624,-95.936986,,,oil,plugged,plug,,2014-05-28,2014-06-03,2014-07-23,2025-01-30,3478,0,Kansas Geological Survey / KCC,0
+KS,15-085-20093,LEACH 03-1216,LEACH,03-1216,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.438013,-95.953273,,,oil,active,orphan,,2016-12-02,2017-01-10,2017-05-09,,3475,0,Kansas Geological Survey / KCC,0
+KS,15-085-20094,HARRIS 06-1216,HARRIS,06-1216,Stroke of Luck Energy & Exploration LLC,085,Jackson,LEACH,39.43885,-95.950751,,,oil,active,orphan,,2016-12-06,2017-02-01,2017-05-09,,2990,0,Kansas Geological Survey / KCC,0
+KS,15-085-20095,KS-KC-04 1,KS-KC-04,1,"ONEOK NGL Pipeline, LLC",085,Jackson,,39.275768,-95.714426,,,cathodic,inactive,oth,,2018-07-03,2018-09-09,2018-09-11,,300,0,Kansas Geological Survey / KCC,0
+KS,15-085-20096,SHUMAKER 1-5,SHUMAKER,1-5,"Knighton Oil Company, Inc.",085,Jackson,,39.641861,-95.753342,,,other,dry,plug,,2024-05-17,2024-10-31,2024-11-10,2024-11-11,3618,0,Kansas Geological Survey / KCC,1
+KS,15-085-20097,KS-KC-04 REPLACEMENT RUMLER 1,KS-KC-04 REPLACEMENT RUMLER,1,"ONEOK NGL Pipeline, LLC",085,Jackson,,39.275752,-95.714415,,,cathodic,inactive,oth,,2025-07-22,2025-09-29,2025-10-01,,300,0,Kansas Geological Survey / KCC,1
+KS,15-085-30004,ROBINSON 1,ROBINSON,1,JACKSON COUNTY OIL,085,Jackson,,39.354972,-95.674361,,,other,dry,plug,,,1965-01-01,1965-07-22,1954-05-01,3078,0,Kansas Geological Survey / KCC,0
+KS,15-085-30023,ALLEN 1,ALLEN,1,MCLAUGHLIN DEVELOPMENT CO.,085,Jackson,,39.315882,-95.652405,,,other,dry,plug,,,1944-12-10,1945-05-23,1945-05-25,3068,0,Kansas Geological Survey / KCC,0
+KS,15-085-70016,JOHNSON 2,JOHNSON,2,MENDENHALL DRILLING CO.,085,Jackson,,39.490631,-95.9166,,,oil,plugged,plug,,,,,1966-03-01,3670,0,Kansas Geological Survey / KCC,0
+KS,15-085-70039,Kelly 1,Kelly,1,McLaughlin Sons Co.,085,Jackson,,39.341332,-95.689467,,,other,dry,plug,,,1943-11-24,1944-03-24,1944-03-30,2538,0,Kansas Geological Survey / KCC,0

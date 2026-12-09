@@ -1,0 +1,324 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+KS,15-021-00001,A. OVERMAN 3,A. OVERMAN,3,KERR-MCGEE CORP,021,Cherokee,,37.111961,-95.072649,,,test,plugged,plug,,,1982-05-08,1982-05-09,1982-09-01,598,0,Kansas Geological Survey / KCC,0
+KS,15-021-00002,R. OVERMAN 16,R. OVERMAN,16,KERR-MCGEE CORP,021,Cherokee,,37.109266,-95.063916,,,other,dry,plug,,,1982-07-07,1982-07-09,1982-09-01,580,0,Kansas Geological Survey / KCC,0
+KS,15-021-00003,R. OVERMAN 14,R. OVERMAN,14,KERR-MCGEE CORP,021,Cherokee,,37.106128,-95.051711,,,test,plugged,plug,,,1982-05-03,1982-05-04,1982-09-01,565,0,Kansas Geological Survey / KCC,0
+KS,15-021-00004,D. PIKE 3,D. PIKE,3,KERR-MCGEE CORP,021,Cherokee,,37.117757,-95.051121,,,test,plugged,plug,,,1982-07-07,1982-07-08,1982-07-08,565,0,Kansas Geological Survey / KCC,0
+KS,15-021-19002,RENNIE OW-1,RENNIE,OW-1,"Benson Mineral Group, Inc.",021,Cherokee,,37.266611,-95.070491,,,other,dry,plug,,,,,2005-10-28,750,0,Kansas Geological Survey / KCC,0
+KS,15-021-19003,HARLEY BLANKENSHIP 1,HARLEY BLANKENSHIP,1,TENNECO OIL CO.,021,Cherokee,,37.020592,-95.071373,,,other,dry,plug,,1964-11-12,,,1964-12-01,185,0,Kansas Geological Survey / KCC,0
+KS,15-021-19005,RECTIFIER 652,RECTIFIER,652,Kansas Gas Service,021,Cherokee,,37.026612,-94.727638,,,cathodic,plugged,plug,,,1990-01-01,1990-01-01,2020-07-21,302,0,Kansas Geological Survey / KCC,0
+KS,15-021-19006,RECTIFIER 625,RECTIFIER,625,Kansas Gas Service,021,Cherokee,,37.069045,-94.640224,,,cathodic,plugged,plug,,,1989-01-01,1989-01-01,2019-10-31,300,0,Kansas Geological Survey / KCC,0
+KS,15-021-19007,RECTIFIER 614,RECTIFIER,614,Kansas Gas Service,021,Cherokee,,37.171728,-94.84421,,,cathodic,plugged,plug,,,1988-01-01,1988-01-01,2018-10-03,300,0,Kansas Geological Survey / KCC,0
+KS,15-021-19008,R OVERMAN 17,R OVERMAN,17,KERR-MCGEE CORP.,021,Cherokee,,37.111615,-95.055135,,,other,dry,plug,,,,1982-07-11,1982-09-21,560,0,Kansas Geological Survey / KCC,0
+KS,15-021-19009,PARISE OW1,PARISE,OW1,SEE ORIGINAL/LEGACY OPERATOR DATA,021,Cherokee,,37.239875,-94.832291,,,oil,plugged,plug,,,,,2016-06-24,234,0,Kansas Geological Survey / KCC,0
+KS,15-021-19010,WHITE OW1,WHITE,OW1,SEE ORIGINAL/LEGACY OPERATOR DATA,021,Cherokee,,37.183484,-94.832062,,,oil,plugged,plug,,,,,2016-06-24,300,0,Kansas Geological Survey / KCC,0
+KS,15-021-19011,ROB OW1,ROB,OW1,Not Confirmed,021,Cherokee,,37.163889,-95.001868,,,gas,plugged,plug,,,,,2024-10-04,230,0,Kansas Geological Survey / KCC,0
+KS,15-021-19012,ROB OW2,ROB,OW2,Not Confirmed,021,Cherokee,,37.163848,-95.001556,,,gas,plugged,plug,,,,,2024-10-04,227,0,Kansas Geological Survey / KCC,0
+KS,15-021-19013,ROB OW3,ROB,OW3,Not Confirmed,021,Cherokee,,37.163888,-95.001168,,,gas,plugged,plug,,,,,2024-10-04,250,0,Kansas Geological Survey / KCC,0
+KS,15-021-19014,BEST OW1,BEST,OW1,Not Confirmed,021,Cherokee,,37.325179,-95.019997,,,gas,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20001,ELSMORE CARLSON 1,ELSMORE CARLSON,1,LAWRENCE V BURGESS,021,Cherokee,,37.004928,-95.029222,,,oil,active,well,,1972-09-15,1972-09-10,1972-09-12,,210,0,Kansas Geological Survey / KCC,0
+KS,15-021-20002,BLANKENSHIP 1,BLANKENSHIP,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.005172,-95.060965,,,test,active,well,,1973-06-15,1973-06-26,1973-07-11,,740,0,Kansas Geological Survey / KCC,0
+KS,15-021-20003,WEDDING 1,WEDDING,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.026677,-95.011022,,,test,plugged,plug,,1973-06-18,1973-06-21,1973-06-23,1973-07-18,625,0,Kansas Geological Survey / KCC,0
+KS,15-021-20004,FULLERTON 1,FULLERTON,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.012305,-95.038373,,,test,active,well,,1973-06-18,1974-01-01,1974-12-11,,700,0,Kansas Geological Survey / KCC,0
+KS,15-021-20005,OVERMAN 1,OVERMAN,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.192737,-94.946477,,,other,dry,plug,,,1973-08-06,1973-08-08,1973-08-31,735,0,Kansas Geological Survey / KCC,0
+KS,15-021-20006,MERCER 1,MERCER,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.050908,-95.030948,,,other,dry,plug,,,1973-06-25,1973-06-27,2013-09-27,650,0,Kansas Geological Survey / KCC,0
+KS,15-021-20007,RUTTGEN 2,RUTTGEN,2,"Benson Mineral Group, Inc.",021,Cherokee,,37.179989,-95.069396,,,test,active,well,,1973-07-24,1973-08-19,1973-08-21,,773,0,Kansas Geological Survey / KCC,0
+KS,15-021-20008,RUTTGEN 1,RUTTGEN,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.23678,-94.950957,,,other,dry,plug,,,1973-08-07,1973-08-09,1973-08-31,795,0,Kansas Geological Survey / KCC,0
+KS,15-021-20009,BRADSHAW 1,BRADSHAW,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.091936,-95.037425,,,other,dry,plug,,,1973-12-29,1973-12-30,1974-01-01,680,0,Kansas Geological Survey / KCC,0
+KS,15-021-20010,WIDNER 1,WIDNER,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.082882,-95.05108,,,other,dry,plug,,,1974-01-05,1974-12-11,1974-01-31,665,0,Kansas Geological Survey / KCC,0
+KS,15-021-20011,WALKER 2,WALKER,2,"Benson Mineral Group, Inc.",021,Cherokee,,37.129657,-95.061331,,,other,dry,plug,,,1974-01-08,1974-01-10,1974-01-31,755,0,Kansas Geological Survey / KCC,0
+KS,15-021-20012,BRONSON 1,BRONSON,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.265821,-95.073517,,,test,active,well,,1973-12-17,1973-12-17,1973-12-18,,870,0,Kansas Geological Survey / KCC,0
+KS,15-021-20013,JUSTICE 1,JUSTICE,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.105636,-95.021498,,,other,dry,plug,,,1974-02-05,1974-02-06,1974-02-28,685,0,Kansas Geological Survey / KCC,0
+KS,15-021-20014,KING 1,KING,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.105688,-95.032874,,,other,dry,plug,,,1974-01-11,1974-01-12,,675,0,Kansas Geological Survey / KCC,0
+KS,15-021-20015,GAITHER 1,GAITHER,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.165925,-95.064777,,,other,dry,plug,,,1974-01-15,1974-12-11,1974-01-31,775,0,Kansas Geological Survey / KCC,0
+KS,15-021-20016,CASEY 1,CASEY,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.121353,-95.042001,,,other,dry,plug,,,1974-01-13,1974-12-11,1974-02-01,260,0,Kansas Geological Survey / KCC,0
+KS,15-021-20017,Crain 1,Crain,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.121093,-95.005583,,,other,dry,plug,,,1973-01-03,1974-02-04,1974-02-05,720,0,Kansas Geological Survey / KCC,0
+KS,15-021-20018,OVERMAN 1,OVERMAN,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.121091,-95.005583,,,other,dry,plug,,,1973-01-29,1974-02-04,1974-01-01,650,0,Kansas Geological Survey / KCC,0
+KS,15-021-20019,JUSTICE 2,JUSTICE,2,"Benson Mineral Group, Inc.",021,Cherokee,,37.105872,-95.001069,,,other,dry,plug,,,1974-02-12,1974-02-13,1974-02-28,700,0,Kansas Geological Survey / KCC,0
+KS,15-021-20020,RUTTGEN 2,RUTTGEN,2,"Benson Mineral Group, Inc.",021,Cherokee,,37.223869,-95.062334,,,test,active,well,,1974-02-13,1974-02-18,1974-02-19,,700,0,Kansas Geological Survey / KCC,0
+KS,15-021-20021,HALL 1,HALL,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.145129,-95.014596,,,other,dry,plug,,,1974-02-22,1974-02-23,1974-02-28,750,0,Kansas Geological Survey / KCC,0
+KS,15-021-20022,MAXWELL 1,MAXWELL,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.126806,-95.028296,,,other,dry,plug,,,1974-02-23,1974-02-24,1985-06-01,750,0,Kansas Geological Survey / KCC,0
+KS,15-021-20023,EVANS 1,EVANS,1,NANCE DRILLING CO.,021,Cherokee,,37.018347,-95.003077,,,test,plugged,plug,,1974-04-18,1974-04-21,1974-05-16,1974-04-30,500,0,Kansas Geological Survey / KCC,0
+KS,15-021-20024,CANNARD 1,CANNARD,1,NANCE DRLG,021,Cherokee,,37.032909,-94.996222,,,other,dry,plug,,,1974-04-22,1974-05-16,1974-04-30,480,0,Kansas Geological Survey / KCC,0
+KS,15-021-20025,MERCER 1,MERCER,1,NANCE DRLG,021,Cherokee,,37.047703,-95.014566,,,other,dry,plug,,,1974-04-22,1974-05-16,1974-04-30,525,0,Kansas Geological Survey / KCC,0
+KS,15-021-20026,POOR 1,POOR,1,NANCE DRILLING COMPANY,021,Cherokee,,37.054126,-95.022469,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20027,CONARD 2,CONARD,2,NANCE DRLG,021,Cherokee,,37.075562,-95.032893,,,other,dry,plug,,,1974-04-23,1974-05-16,1974-04-30,505,0,Kansas Geological Survey / KCC,0
+KS,15-021-20028,CONARD 3,CONARD,3,NANCE DRILLING COMPANY,021,Cherokee,,37.069053,-95.040772,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20029,R. WALKER 1,R. WALKER,1,NANCE DRLG CO,021,Cherokee,,37.104935,-95.069302,,,other,dry,plug,,,1974-06-12,1974-07-12,1974-06-30,558,0,Kansas Geological Survey / KCC,0
+KS,15-021-20030,OVERMAN 2,OVERMAN,2,NANCE DRLG CO,021,Cherokee,,37.125125,-95.071401,,,other,dry,plug,,,1974-06-19,1974-07-12,1974-06-30,590,0,Kansas Geological Survey / KCC,0
+KS,15-021-20031,OVERMAN 1,OVERMAN,1,NANCE DRLG CO,021,Cherokee,,37.121408,-95.064748,,,other,dry,plug,,,1974-06-27,1974-07-12,1974-06-30,580,0,Kansas Geological Survey / KCC,0
+KS,15-021-20032,PIKE 1,PIKE,1,NANCE DRILLING CO.,021,Cherokee,,37.203722,-95.051092,,,test,active,well,,1974-06-14,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20033,RICHARDS 1,RICHARDS,1,NANCE DRILLING CO.,021,Cherokee,,37.141565,-95.064794,,,test,active,well,,1974-06-14,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20034,PIKE 3,PIKE,3,NANCE DRLG CO,021,Cherokee,,37.114089,-95.055674,,,other,dry,plug,,,1974-06-27,1974-07-12,1974-06-30,580,0,Kansas Geological Survey / KCC,0
+KS,15-021-20035,PIKE 1,PIKE,1,NANCE DRLG CO,021,Cherokee,,37.097529,-95.048847,,,other,dry,plug,,,1974-06-19,1974-07-12,1974-06-30,575,0,Kansas Geological Survey / KCC,0
+KS,15-021-20036,MERCER 1,MERCER,1,NANCE DRILLING COMPANY,021,Cherokee,,37.101257,-95.064749,,,other,dry,plug,,,1974-07-08,1974-08-12,1974-07-31,580,0,Kansas Geological Survey / KCC,0
+KS,15-021-20037,MERCER 2,MERCER,2,NANCE DRLG CO,021,Cherokee,,37.104922,-95.060238,,,other,dry,plug,,,1974-07-09,1974-08-12,1974-07-31,590,0,Kansas Geological Survey / KCC,0
+KS,15-021-20038,OVERMAN 2,OVERMAN,2,NANCE DRLG CO,021,Cherokee,,37.112264,-95.069281,,,other,dry,plug,,,1974-07-07,1974-08-12,1974-07-31,650,0,Kansas Geological Survey / KCC,0
+KS,15-021-20039,OVERMAN 1,OVERMAN,1,NANCE DRLG CO,021,Cherokee,,37.119691,-95.073577,,,other,dry,plug,,,1974-07-06,1974-07-10,1974-07-31,605,0,Kansas Geological Survey / KCC,0
+KS,15-021-20040,OVERMAN 1,OVERMAN,1,NANCE DRLG CO,021,Cherokee,,37.106762,-95.055689,,,other,dry,plug,,,1974-07-05,1974-08-12,1974-07-31,585,0,Kansas Geological Survey / KCC,0
+KS,15-021-20041,OVERMAN 2,OVERMAN,2,NANCE DRLG CO,021,Cherokee,,37.104928,-95.055686,,,other,dry,plug,,,1974-07-10,1974-08-12,1974-07-31,585,0,Kansas Geological Survey / KCC,0
+KS,15-021-20042,OVERMAN 2,OVERMAN,2,NANCE DRILLING COMPANY,021,Cherokee,,37.113169,-95.059088,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20043,OVERMAN 3,OVERMAN,3,NANCE DRILLING COMPANY,021,Cherokee,,37.113169,-95.059088,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20044,OVERMAN 4,OVERMAN,4,NANCE DRLG CO,021,Cherokee,,37.108597,-95.053409,,,other,dry,plug,,,1974-08-01,1974-08-07,1974-08-31,580,0,Kansas Geological Survey / KCC,0
+KS,15-021-20045,OVERMAN 5,OVERMAN,5,NANCE DRLG CO,021,Cherokee,,37.106766,-95.053412,,,other,dry,plug,,,1974-08-03,1974-08-07,1974-08-31,535,0,Kansas Geological Survey / KCC,0
+KS,15-021-20046,BOND A 1,BOND A,1,CITIES SERVICE CO,021,Cherokee,,37.312713,-95.060799,,,other,dry,plug,,,1974-11-18,1974-11-19,1974-11-30,497,0,Kansas Geological Survey / KCC,0
+KS,15-021-20047,STOSKOF A 1,STOSKOF A,1,CITIES SERVICE CO,021,Cherokee,,37.314575,-95.03638,,,other,dry,plug,,,1974-11-19,1974-11-20,1974-11-30,446,0,Kansas Geological Survey / KCC,0
+KS,15-021-20048,WAUGH 'A' 1,WAUGH 'A',1,CITIES SERVICE CO,021,Cherokee,,37.306305,-95.019719,,,other,dry,plug,,,1974-11-21,1974-11-25,1974-11-30,396,0,Kansas Geological Survey / KCC,0
+KS,15-021-20049,OLSON 'A' 1,OLSON 'A',1,CITIES SERVICE CO,021,Cherokee,,37.300301,-95.008453,,,other,dry,plug,,,1974-11-21,1974-11-21,,371,0,Kansas Geological Survey / KCC,0
+KS,15-021-20050,CASEY 2,CASEY,2,NANCE DRLG CO,021,Cherokee,OSWEGO,37.121353,-95.042001,,,other,dry,plug,,,1974-08-05,1974-08-07,1974-08-31,585,0,Kansas Geological Survey / KCC,0
+KS,15-021-20051,CASEY 3,CASEY,3,NANCE DRILLING COMPANY,021,Cherokee,OSWEGO,37.123197,-95.041994,,,other,dry,plug,,,1974-08-06,1974-08-07,1974-08-31,560,0,Kansas Geological Survey / KCC,0
+KS,15-021-20052,OVERMAN 6,OVERMAN,6,NANCE DRLG CO,021,Cherokee,OSWEGO,37.108597,-95.053409,,,other,dry,plug,,,1974-07-15,1974-08-07,1974-11-01,575,0,Kansas Geological Survey / KCC,0
+KS,15-021-20053,OVERMAN 7,OVERMAN,7,NANCE DRLG,021,Cherokee,OSWEGO,37.106766,-95.053412,,,other,dry,plug,,,1974-07-18,1974-08-07,1974-08-31,570,0,Kansas Geological Survey / KCC,0
+KS,15-021-20054,CASEY 4,CASEY,4,SPRADLING DRLG CO,021,Cherokee,,37.121372,-95.04428,,,other,dry,plug,,,1974-11-14,1974-11-26,1974-11-30,555,0,Kansas Geological Survey / KCC,0
+KS,15-021-20055,OVERMAN 11,OVERMAN,11,SPRADLING DRLG,021,Cherokee,,37.108594,-95.055685,,,other,dry,plug,,,1974-12-03,1974-12-05,1974-12-31,570,0,Kansas Geological Survey / KCC,0
+KS,15-021-20056,OVERMAN 8,OVERMAN,8,SPRADLING DRLG CO,021,Cherokee,,37.106759,-95.057966,,,other,dry,plug,,,1974-11-21,1974-11-26,1974-11-30,580,0,Kansas Geological Survey / KCC,0
+KS,15-021-20057,DOMINIC BOND A 1,DOMINIC BOND A,1,CITIES SERVICE CO,021,Cherokee,,37.312699,-95.06087,,,other,dry,plug,,,1974-11-18,1974-11-19,,497,0,Kansas Geological Survey / KCC,0
+KS,15-021-20058,OVERMAN 10,OVERMAN,10,SPRADLING DRLG CO,021,Cherokee,,37.108597,-95.053409,,,other,dry,plug,,,1974-11-23,1974-11-26,1974-11-30,535,0,Kansas Geological Survey / KCC,0
+KS,15-021-20059,OVERMAN 5,OVERMAN,5,SPRADLING DRILLING COMPANY,021,Cherokee,,37.102169,-95.054536,,,other,dry,plug,,,1974-11-26,1974-12-05,1974-12-01,570,0,Kansas Geological Survey / KCC,0
+KS,15-021-20060,RICHARDS 1,RICHARDS,1,SPRADLING DRLG INC,021,Cherokee,,37.163867,-95.044285,,,other,dry,plug,,,1974-12-12,1974-12-18,1974-12-31,765,0,Kansas Geological Survey / KCC,0
+KS,15-021-20061,CRAIN 1,CRAIN,1,SPRADLING DRILLING,021,Cherokee,,37.157847,-94.978346,,,other,dry,plug,,,1974-12-16,1974-12-18,1974-12-31,715,0,Kansas Geological Survey / KCC,0
+KS,15-021-20062,BURROWS 1,BURROWS,1,SPRADLING DRLG,021,Cherokee,,37.135616,-95.029301,,,other,dry,plug,,,1974-12-18,1974-12-18,1985-06-01,750,0,Kansas Geological Survey / KCC,0
+KS,15-021-20063,SCHREIVER 1,SCHREIVER,1,SPRADLING DRILLING,021,Cherokee,,37.16718,-95.003294,,,other,dry,plug,,,1974-12-26,1975-01-10,1975-01-31,735,0,Kansas Geological Survey / KCC,0
+KS,15-021-20064,BOE 1,BOE,1,SPRADLING DRILLING COMPANY,021,Cherokee,,37.207536,-94.969196,,,unknown,unknown,oth,,,1974-12-28,1974-12-28,,690,0,Kansas Geological Survey / KCC,0
+KS,15-021-20065,NADING 1,NADING,1,"SPRADLING DRILLING, INC.",021,Cherokee,,37.247565,-95.059981,,,test,active,well,,1974-12-30,1974-12-27,1975-01-06,,780,0,Kansas Geological Survey / KCC,0
+KS,15-021-20066,RENNIE 1,RENNIE,1,SPRADLING DRILLING,021,Cherokee,,37.236484,-95.028252,,,other,dry,plug,,,1974-12-30,1975-01-10,,750,0,Kansas Geological Survey / KCC,0
+KS,15-021-20067,OVERMAN 9,OVERMAN,9,SPRADLING DRLG,021,Cherokee,,37.106759,-95.057966,,,other,dry,plug,,,1974-11-22,1974-11-26,1974-11-26,565,0,Kansas Geological Survey / KCC,0
+KS,15-021-20068,OVERMAN 11,OVERMAN,11,SPRADLING DRLG,021,Cherokee,,37.106762,-95.055689,,,other,dry,plug,,,1974-12-05,1975-01-30,,570,0,Kansas Geological Survey / KCC,0
+KS,15-021-20069,RENNIE 1,RENNIE,1,SPRADLING DRILLING,021,Cherokee,,37.194613,-95.039869,,,other,dry,plug,,,1975-01-02,1975-01-10,1975-01-31,720,0,Kansas Geological Survey / KCC,0
+KS,15-021-20070,HALL 1,HALL,1,SPRADLING DRLG,021,Cherokee,,37.157139,-95.013758,,,gas,plugged,plug,,,1975-01-06,1975-01-08,2022-07-25,605,0,Kansas Geological Survey / KCC,0
+KS,15-021-20071,WISAMORE 1,WISAMORE,1,SPRADLING DRILLING,021,Cherokee,,37.141441,-95.012327,,,other,dry,plug,,,1975-01-09,1975-01-23,1975-01-31,685,0,Kansas Geological Survey / KCC,0
+KS,15-021-20072,ROBISON 1,ROBISON,1,"SPRADLING DRILLING, INC.",021,Cherokee,,37.275109,-95.050612,,,test,active,well,,1975-01-27,1975-01-24,1975-01-29,,830,0,Kansas Geological Survey / KCC,0
+KS,15-021-20073,CHESTNUTT 1,CHESTNUTT,1,SPRADLING DRILLING INC,021,Cherokee,,37.040487,-95.025896,,,other,dry,plug,,,1975-01-28,1975-02-04,1975-02-28,615,0,Kansas Geological Survey / KCC,0
+KS,15-021-20074,CASSELL 1,CASSELL,1,SPRADLING DRILLING INC,021,Cherokee,,37.038865,-95.069097,,,other,dry,plug,,,1975-01-30,1975-02-04,1975-02-28,660,0,Kansas Geological Survey / KCC,0
+KS,15-021-20075,WIDNER 1,WIDNER,1,SPRADLING DRILLING INC,021,Cherokee,,37.07742,-95.06015,,,other,dry,plug,,,1975-02-03,1975-02-11,1975-02-28,645,0,Kansas Geological Survey / KCC,0
+KS,15-021-20076,RUTGEN 1,RUTGEN,1,NANCE DRILLING CO,021,Cherokee,,37.240206,-95.046372,,,other,dry,plug,,,1975-02-28,1975-03-03,1975-03-31,615,0,Kansas Geological Survey / KCC,0
+KS,15-021-20077,BURROWS 1,BURROWS,1,SPRADLING DRLG,021,Cherokee,,37.152576,-95.030623,,,other,dry,plug,,,1975-03-03,1975-03-06,1975-03-31,735,0,Kansas Geological Survey / KCC,0
+KS,15-021-20078,ROBINSON 1,ROBINSON,1,SPRADLING DRLG,021,Cherokee,,37.156126,-95.007828,,,other,dry,plug,,,1975-03-06,1975-03-11,1975-03-31,705,0,Kansas Geological Survey / KCC,0
+KS,15-021-20079,BURROWS 2,BURROWS,2,SPRADLING DRILLING INC,021,Cherokee,,37.161438,-95.025356,,,gas,plugged,plug,,,1975-03-10,1975-03-17,2024-10-09,720,0,Kansas Geological Survey / KCC,0
+KS,15-021-20080,RUTTGEN 3,RUTTGEN,3,NANCE DRILLING CO.,021,Cherokee,,37.223803,-95.050903,,,test,active,well,,1975-03-14,1975-03-13,1975-03-20,,585,0,Kansas Geological Survey / KCC,0
+KS,15-021-20081,RUTTGEN 1,RUTTGEN,1,NANCE DRLG,021,Cherokee,,37.21104,-95.066949,,,other,dry,plug,,,1975-03-31,1975-04-09,1975-04-30,580,0,Kansas Geological Survey / KCC,0
+KS,15-021-20082,PARADEE 1,PARADEE,1,SPRADLING DRLG CO,021,Cherokee,,37.281581,-94.6883,,,other,dry,plug,,,1975-04-23,1975-05-01,1975-05-01,455,0,Kansas Geological Survey / KCC,0
+KS,15-021-20083,SMITH 1,SMITH,1,SPRADLING DRLG INC,021,Cherokee,,37.276022,-94.649127,,,other,dry,plug,,,1975-04-24,1975-05-01,1975-05-01,435,0,Kansas Geological Survey / KCC,0
+KS,15-021-20084,RIPPEL 1,RIPPEL,1,SPRADLING DRLG INC,021,Cherokee,,37.296123,-94.66523,,,other,dry,plug,,,1975-04-28,1975-05-06,1975-05-31,475,0,Kansas Geological Survey / KCC,0
+KS,15-021-20085,GALLAGHER 1,GALLAGHER,1,SPRADLING DRLG,021,Cherokee,,37.145244,-95.030597,,,other,dry,plug,,,1975-05-20,1975-06-18,1975-05-31,760,0,Kansas Geological Survey / KCC,0
+KS,15-021-20086,BROWN 1,BROWN,1,SPRALDING DRILLING,021,Cherokee,,37.311735,-94.908,,,other,dry,plug,,,1975-06-10,1975-06-11,1975-06-30,780,0,Kansas Geological Survey / KCC,0
+KS,15-021-20089,BARNES 1,BARNES,1,NANCE DRILLING,021,Cherokee,,37.311957,-94.977925,,,other,dry,plug,,,1975-06-22,1975-06-27,1975-06-30,780,0,Kansas Geological Survey / KCC,0
+KS,15-021-20090,ALLEN 1,ALLEN,1,NANCE DRILLING,021,Cherokee,,37.331779,-94.905748,,,other,dry,plug,,,1975-06-24,1975-06-27,1975-06-30,815,0,Kansas Geological Survey / KCC,0
+KS,15-021-20091,PERELLO 1,PERELLO,1,NANCE DRILLING,021,Cherokee,,37.324297,-94.885359,,,other,dry,plug,,,1975-06-26,1975-06-27,1975-06-30,800,0,Kansas Geological Survey / KCC,0
+KS,15-021-20092,WESTERVELT 1,WESTERVELT,1,NANCE DRILLING COMPANY,021,Cherokee,,37.317844,-94.859535,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20093,SCHREIBER & GESS 1,SCHREIBER & GESS,1,SPRADLING DRILLING COMPANY,021,Cherokee,,37.196459,-95.01475,,,other,dry,plug,,,1975-08-08,1975-08-11,,735,0,Kansas Geological Survey / KCC,0
+KS,15-021-20094,LARRY MURRAY J2-3-3,LARRY MURRAY,J2-3-3,MISSOURI LEAD ZINC CO,021,Cherokee,,37.320849,-94.688728,,,other,dry,plug,,,1975-10-08,1975-10-09,1975-10-31,425,0,Kansas Geological Survey / KCC,0
+KS,15-021-20095,LARRY MURRAY J2-3-2,LARRY MURRAY,J2-3-2,MISSOURI LEAD-ZINC,021,Cherokee,,37.3203,-94.688734,,,other,dry,plug,,,1975-10-09,1975-10-09,1975-10-31,400,0,Kansas Geological Survey / KCC,0
+KS,15-021-20096,LARRY MURRAY J2-3-1,LARRY MURRAY,J2-3-1,MISSOURI LEAD ZINC CO,021,Cherokee,,37.319751,-94.688739,,,other,dry,plug,,,1975-10-07,1975-10-07,1975-10-31,189,0,Kansas Geological Survey / KCC,0
+KS,15-021-20097,LARRY MURRAY J2-3-4,LARRY MURRAY,J2-3-4,MISSOURI LEAD-ZINC,021,Cherokee,,37.234549,-94.688595,,,other,dry,plug,,,1975-10-10,1975-10-13,,400,0,Kansas Geological Survey / KCC,0
+KS,15-021-20098,CELIA GOOD J2-3-5,CELIA GOOD,J2-3-5,MISSOURI LEAD-ZINC,021,Cherokee,,37.313811,-94.686504,,,other,dry,plug,,,1975-10-13,1975-10-14,1975-10-31,380,0,Kansas Geological Survey / KCC,0
+KS,15-021-20099,JUNIOR BOWER 67-7-1A,JUNIOR BOWER,67-7-1A,MISSOURI LEAD-ZINC,021,Cherokee,,37.262727,-94.665039,,,other,dry,plug,,,1975-11-11,1975-11-11,1975-11-30,305,0,Kansas Geological Survey / KCC,0
+KS,15-021-20100,JUNIOR BOWER 67-7-2A,JUNIOR BOWER,67-7-2A,MISSOURI LEAD-ZINC,021,Cherokee,,37.25998,-94.665025,,,other,dry,plug,,,1975-11-12,1975-11-12,1975-11-30,160,0,Kansas Geological Survey / KCC,0
+KS,15-021-20101,JUNIOR BOWER 67-7-3A,JUNIOR BOWER,67-7-3A,MISSOURI LEAD-ZINC,021,Cherokee,WCC,37.259431,-94.665022,,,other,dry,plug,,,1975-11-12,1975-11-12,1975-11-30,240,0,Kansas Geological Survey / KCC,0
+KS,15-021-20102,D. ALLEN J4-11-1,D. ALLEN,J4-11-1,ALLAN M. PARK,021,Cherokee,,37.097431,-94.767962,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20103,D. ALLEN J4-11-2,D. ALLEN,J4-11-2,ALLAN M. PARK,021,Cherokee,,37.097431,-94.767962,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20104,HARTLEY J4-10-1,HARTLEY,J4-10-1,PARK O&G,021,Cherokee,,37.08746,-94.773543,,,other,dry,plug,,,1976-09-29,1976-12-16,1976-10-01,450,0,Kansas Geological Survey / KCC,0
+KS,15-021-20105,LICHTENWALTER M J4-10-2,LICHTENWALTER M,J4-10-2,PARK O&G,021,Cherokee,,37.082476,-94.77695,,,other,dry,plug,,,1976-09-24,1976-12-16,,471,0,Kansas Geological Survey / KCC,0
+KS,15-021-20106,BOOTH J4-10-3,BOOTH,J4-10-3,ALLAN M. PARK,021,Cherokee,,37.082721,-94.767893,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20107,PITTSBURG-MIDWAY PM-1,PITTSBURG-MIDWAY,PM-1,Gulf Pittsburg-Midway,021,Cherokee,,37.177321,-95.065983,,,test,active,well,,,1976-10-23,,,1031,0,Kansas Geological Survey / KCC,0
+KS,15-021-20108,PITTSBURG-MIDWAY PM-2,PITTSBURG-MIDWAY,PM-2,Gulf Pittsburg-Midway,021,Cherokee,,37.191044,-95.064897,,,test,active,well,,,,1976-01-01,,1000,0,Kansas Geological Survey / KCC,0
+KS,15-021-20109,PITTSBURG-MIDWAY PM-3,PITTSBURG-MIDWAY,PM-3,Gulf Pittsburg-Midway,021,Cherokee,,37.209171,-95.050997,,,test,active,well,,,,,,1005,0,Kansas Geological Survey / KCC,0
+KS,15-021-20110,PITTSBURG-MIDWAY PM-4,PITTSBURG-MIDWAY,PM-4,Gulf Pittsburg-Midway,021,Cherokee,,37.224649,-95.029318,,,test,active,well,,,,,,1000,0,Kansas Geological Survey / KCC,0
+KS,15-021-20111,P. JESSEE J2-6-1,P. JESSEE,J2-6-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.177926,-94.673633,,,unknown,unknown,oth,,,1976-10-18,1976-10-19,,362,0,Kansas Geological Survey / KCC,0
+KS,15-021-20112,P. JESSEE J2-6-2,P. JESSEE,J2-6-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.183406,-94.67499,,,other,dry,plug,,,1976-10-21,1976-10-22,,370,0,Kansas Geological Survey / KCC,0
+KS,15-021-20113,P. JESSEE J2-6-4,P. JESSEE,J2-6-4,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.200021,-94.659038,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20114,G. HAYES J2-6-3,G. HAYES,J2-6-3,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.196339,-94.663637,,,other,dry,plug,,,1976-10-20,1976-10-21,,283,0,Kansas Geological Survey / KCC,0
+KS,15-021-20115,STONE J2-6-4,STONE,J2-6-4,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.190809,-94.665923,,,other,dry,plug,,,1976-10-22,1976-10-25,1976-10-01,300,0,Kansas Geological Survey / KCC,0
+KS,15-021-20116,P. JESSEE J2-6-5,P. JESSEE,J2-6-5,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.176038,-94.670398,,,other,dry,plug,,,,,1976-10-01,280,0,Kansas Geological Survey / KCC,0
+KS,15-021-20117,STOSKOPF J2-16-1,STOSKOPF,J2-16-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.229635,-94.786586,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20118,STOSKOPF J2-16-3,STOSKOPF,J2-16-3,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.229635,-94.786586,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20119,GRANT J2-16-2,GRANT,J2-16-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.214964,-94.78649,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20120,FROBISH J2-15-2,FROBISH,J2-15-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.20019,-94.786483,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20121,FROBISH J2-15-1,FROBISH,J2-15-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.20019,-94.786483,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20122,HALE J2-11-1,HALE,J2-11-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.185293,-94.731965,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20123,DARNELL J4-2-1,DARNELL,J4-2-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.121051,-94.752029,,,other,dry,plug,,,,,1976-11-01,315,0,Kansas Geological Survey / KCC,0
+KS,15-021-20124,LAY J2-11-2,LAY,J2-11-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.183412,-94.715985,,,other,dry,plug,,,,,1976-12-01,270,0,Kansas Geological Survey / KCC,0
+KS,15-021-20125,ZWAHLEN J2-9-2,ZWAHLEN,J2-9-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.150249,-94.706686,,,other,dry,plug,,,,,1976-11-01,270,0,Kansas Geological Survey / KCC,0
+KS,15-021-20126,SANDBERG J2-9-4,SANDBERG,J2-9-4,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.146618,-94.711261,,,other,dry,plug,,,,,1976-11-01,275,0,Kansas Geological Survey / KCC,0
+KS,15-021-20127,SANDBERG J2-9-1,SANDBERG,J2-9-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.142926,-94.706691,,,other,dry,plug,,,,,1976-11-01,245,0,Kansas Geological Survey / KCC,0
+KS,15-021-20128,RICHARDS J3-6-1,RICHARDS,J3-6-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.09768,-94.986308,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20129,RICHARDS J3-6-2,RICHARDS,J3-6-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.097867,-94.968092,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20130,DUNGAN J3-5-2,DUNGAN,J3-5-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.037285,-94.947417,,,other,dry,plug,,,,,1976-11-01,555,0,Kansas Geological Survey / KCC,0
+KS,15-021-20131,TUCKER J3-5-1,TUCKER,J3-5-1,MISSOOURI LEAD-ZINC COMPANY,021,Cherokee,,37.040971,-94.947442,,,other,dry,plug,,,,,1976-11-01,480,0,Kansas Geological Survey / KCC,0
+KS,15-021-20132,MOORE J3-3-1,MOORE,J3-3-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.097991,-94.91356,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20133,JONES J4-13-1,JONES,J4-13-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.103163,-94.866038,,,other,dry,plug,,,,,1976-11-01,505,0,Kansas Geological Survey / KCC,0
+KS,15-021-20134,SMALL J4-3-2,SMALL,J4-3-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.111953,-94.749834,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20135,SMALL J4-3-1,SMALL,J4-3-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.097423,-94.749895,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20136,R. HARTLEY J4-4-1,R. HARTLEY,J4-4-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.097423,-94.749895,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20137,DARNELL J3-1-1,DARNELL,J3-1-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.007964,-94.9248,,,other,dry,plug,,,,,1976-12-01,480,0,Kansas Geological Survey / KCC,0
+KS,15-021-20138,RICH J3-1-2,RICH,J3-1-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.000494,-94.904499,,,test,active,well,,1976-10-28,,,,500,0,Kansas Geological Survey / KCC,0
+KS,15-021-20139,V. J. SHANKS J4-9-2,V. J. SHANKS,J4-9-2,ALLAN M PARK,021,Cherokee,,37.067799,-94.785963,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20140,C. SHANKS J4-9-1,C. SHANKS,J4-9-1,ALLAN M. PARK,021,Cherokee,,37.067799,-94.785963,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20141,R. F. HARTLEY J4-8-2,R. F. HARTLEY,J4-8-2,ALLAN M. PARK,021,Cherokee,,37.067875,-94.767823,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20142,R. F. HARTLEY J4-6-1,R. F. HARTLEY,J4-6-1,ALLAN M. PARK,021,Cherokee,,37.067875,-94.767823,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20143,L. CASEY J4-8-1,L. CASEY,J4-8-1,ALLAN M. PARK,021,Cherokee,,37.067875,-94.767823,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20144,B. CRANE J4-6-4,B. CRANE,J4-6-4,ALLAN M. PARK,021,Cherokee,,37.068092,-94.749833,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20145,H. WADE J4-6-3,H. WADE,J4-6-3,ALLAN M. PARK,021,Cherokee,,37.068092,-94.749833,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20146,L. GREEN J4-6-2,L. GREEN,J4-6-2,ALLAN M. PARK,021,Cherokee,,37.068092,-94.749833,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20147,PITTSBURG-MIDWAY PM-5,PITTSBURG-MIDWAY,PM-5,Gulf Pittsburg-Midway,021,Cherokee,,37.236518,-95.044138,,,test,active,well,,,,,,1001,0,Kansas Geological Survey / KCC,0
+KS,15-021-20148,PITTSBURG-MIDWAY PM-6,PITTSBURG-MIDWAY,PM-6,Gulf Pittsburg-Midway,021,Cherokee,,37.267702,-95.018821,,,test,active,well,,,,,,1000,0,Kansas Geological Survey / KCC,0
+KS,15-021-20150,Cherokee CK 32-23-5-1,Cherokee,CK 32-23-5-1,Kansas Geological Survey,021,Cherokee,,37.29635,-94.913114,,,other,dry,plug,,,1976-12-16,1976-12-28,1976-12-28,378,0,Kansas Geological Survey / KCC,0
+KS,15-021-20151,Cherokee 2-1 Test Hole AA,Cherokee 2-1,Test Hole AA,Kansas Geological Survey,021,Cherokee,,37.283798,-94.759642,,,other,dry,plug,,,1977-03-04,1977-04-06,,207,0,Kansas Geological Survey / KCC,0
+KS,15-021-20152,CHEROKEE CO CK 32-24,CHEROKEE CO,CK 32-24,KANSAS GEOL SURVEY,021,Cherokee,,37.251058,-94.795806,,,other,dry,plug,,,1977-03-23,1977-04-06,,62,0,Kansas Geological Survey / KCC,0
+KS,15-021-20153,Cherokee 3-1 Test Hole L,Cherokee 3-1,Test Hole L,Kansas Geological Survey,021,Cherokee,,37.193336,-94.885426,,,other,dry,plug,,,1976-12-17,1976-12-28,,315,0,Kansas Geological Survey / KCC,0
+KS,15-021-20154,Cherokee CK 33-24,Cherokee,CK 33-24,Kansas Geological Survey,021,Cherokee,,37.195404,-94.759118,,,other,dry,plug,,,1977-03-04,1977-04-06,,141,0,Kansas Geological Survey / KCC,0
+KS,15-021-20155,Cherokee 3-1 Test Hole CC,Cherokee 3-1,Test Hole CC,Kansas Geological Survey,021,Cherokee,,37.106005,-94.878485,,,other,dry,plug,,,1977-03-07,1977-04-06,,269,0,Kansas Geological Survey / KCC,0
+KS,15-021-20156,KIRBY J2-25-1,KIRBY,J2-25-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.322551,-94.739355,,,other,dry,plug,,,,,1976-12-01,455,0,Kansas Geological Survey / KCC,0
+KS,15-021-20157,BROUGHTON J2-25-2,BROUGHTON,J2-25-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.317172,-94.750691,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20158,STRICKLIN J2-25-4,STRICKLIN,J2-25-4,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.308135,-94.752934,,,other,dry,plug,,,,,1976-12-01,480,0,Kansas Geological Survey / KCC,0
+KS,15-021-20159,BROUGHTON J2-25-3,BROUGHTON,J2-25-3,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.317172,-94.750691,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20160,SMALL J4-3-3,SMALL,J4-3-3,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.111872,-94.731668,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20161,LIVINGSTON J4-1-1,LIVINGSTON,J4-1-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.128316,-94.706672,,,other,dry,plug,,,,,1976-11-01,240,0,Kansas Geological Survey / KCC,0
+KS,15-021-20162,H. JONES J4-13-2,H. JONES,J4-13-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.112252,-94.859074,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20163,FARNEMAN J2-14-1,FARNEMAN,J2-14-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.200129,-94.768294,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20164,HEISTAND J2-12-1,HEISTAND,J2-12-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.146812,-94.77942,,,other,dry,plug,,,,,1976-12-01,230,0,Kansas Geological Survey / KCC,0
+KS,15-021-20165,HARTLEY J4-12-1,HARTLEY,J4-12-1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.124793,-94.783967,,,other,dry,plug,,,,,1976-12-01,345,0,Kansas Geological Survey / KCC,0
+KS,15-021-20166,L. JONES J4-2-2,L. JONES,J4-2-2,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.121049,-94.74298,,,other,dry,plug,,,,,1976-12-01,320,0,Kansas Geological Survey / KCC,0
+KS,15-021-20167,PEARSON J2-15-3,PEARSON,J2-15-3,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.200129,-94.768294,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20168,DUFFIN 67-7-4,DUFFIN,67-7-4,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.278812,-94.707644,,,other,dry,plug,,,,,1976-12-01,360,0,Kansas Geological Survey / KCC,0
+KS,15-021-20169,H. MEYERS 67-7-5,H. MEYERS,67-7-5,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.275178,-94.698534,,,other,dry,plug,,,,,1976-12-01,360,0,Kansas Geological Survey / KCC,0
+KS,15-021-20170,PITTSBURG-MIDWAY PM-7,PITTSBURG-MIDWAY,PM-7,Gulf Pittsburg-Midway,021,Cherokee,,37.282293,-95.039251,,,test,active,well,,,,,,1000,0,Kansas Geological Survey / KCC,0
+KS,15-021-20171,PITTSBURG-MIDWAY PM-8,PITTSBURG-MIDWAY,PM-8,Gulf Oil Corporation (4519),021,Cherokee,,37.295441,-94.905812,,,test,plugged,plug,,,,1977-02-07,1977-02-07,661,0,Kansas Geological Survey / KCC,0
+KS,15-021-20172,PITTSBURG-MIDWAY PM-9,PITTSBURG-MIDWAY,PM-9,Gulf Pittsburg-Midway,021,Cherokee,,37.266008,-94.926239,,,test,active,well,,,,1976-12-18,,980,0,Kansas Geological Survey / KCC,0
+KS,15-021-20173,PITTSBURG-MIDWAY PM-10,PITTSBURG-MIDWAY,PM-10,Gulf Pittsburg-Midway,021,Cherokee,,37.334536,-94.992748,,,test,active,well,,,,1977-01-12,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20174,GRANT J2-16-4,GRANT,J2-16-4,MISSOURI LEAD-ZINC CORPORATION,021,Cherokee,,37.214964,-94.78649,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20175,PITTSBURG-MIDWAY PM-11,PITTSBURG-MIDWAY,PM-11,Gulf Pittsburg-Midway,021,Cherokee,,37.22107,-95.052056,,,test,active,well,,,,,,735,0,Kansas Geological Survey / KCC,0
+KS,15-021-20176,PITTSBURG-MIDWAY PM-12,PITTSBURG-MIDWAY,PM-12,Gulf Pittsburg-Midway,021,Cherokee,,37.250316,-95.033738,,,test,active,well,,,,,,775,0,Kansas Geological Survey / KCC,0
+KS,15-021-20177,PITTSBURG-MIDWAY PM-13,PITTSBURG-MIDWAY,PM-13,Gulf Pittsburg-Midway,021,Cherokee,,37.183677,-95.067144,,,test,active,well,,,,,,745,0,Kansas Geological Survey / KCC,0
+KS,15-021-20179,Cherokee 13-1 Test Hole DD,Cherokee 13-1,Test Hole DD,Kansas Geological Survey,021,Cherokee,,37.088732,-94.958929,,,other,dry,plug,,,1977-03-08,1977-04-06,,230,0,Kansas Geological Survey / KCC,0
+KS,15-021-20181,PITTSBURG-MIDWAY PM-14,PITTSBURG-MIDWAY,PM-14,Gulf Pittsburg-Midway,021,Cherokee,,37.260379,-95.02112,,,test,active,well,,,,,,770,0,Kansas Geological Survey / KCC,0
+KS,15-021-20182,PITTSBURG-MIDWAY PM-15,PITTSBURG-MIDWAY,PM-15,Gulf Pittsburg-Midway,021,Cherokee,,37.194655,-95.051269,,,test,active,well,,1977-03-07,,,,760,0,Kansas Geological Survey / KCC,0
+KS,15-021-20183,PITTSBURG-MIDWAY PM-16,PITTSBURG-MIDWAY,PM-16,Gulf Pittsburg-Midway,021,Cherokee,,37.210201,-95.01595,,,test,active,well,,,,,,730,0,Kansas Geological Survey / KCC,0
+KS,15-021-20184,HALE 1,HALE,1,NANCE DRILLING COMPANY,021,Cherokee,,37.093026,-95.065786,,,other,dry,plug,,,,,1977-03-01,560,0,Kansas Geological Survey / KCC,0
+KS,15-021-20185,MAXWELL 1,MAXWELL,1,NANCE DRILLING COMPANY,021,Cherokee,,37.127801,-95.040839,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20187,PITTSBURG-MIDWAY PM-17,PITTSBURG-MIDWAY,PM-17,Gulf Pittsburg-Midway,021,Cherokee,,37.213764,-95.05667,,,test,active,well,,,,,,735,0,Kansas Geological Survey / KCC,0
+KS,15-021-20188,PITTSBURG-MIDWAY PM-18,PITTSBURG-MIDWAY,PM-18,Gulf Pittsburg-Midway,021,Cherokee,,37.224852,-95.011374,,,test,active,well,,,,,,758,0,Kansas Geological Survey / KCC,0
+KS,15-021-20189,PITTSBURG-MIDWAY PM-19,PITTSBURG-MIDWAY,PM-19,Gulf Pittsburg-Midway,021,Cherokee,,37.25401,-94.979079,,,test,active,well,,,,,,738,0,Kansas Geological Survey / KCC,0
+KS,15-021-20190,PITTSBURG-MIDWAY PM-20,PITTSBURG-MIDWAY,PM-20,Gulf Pittsburg-Midway,021,Cherokee,,37.27872,-95.014327,,,test,active,well,,,,,,847,0,Kansas Geological Survey / KCC,0
+KS,15-021-20191,PITTSBURG-MIDWAY PM-21,PITTSBURG-MIDWAY,PM-21,Gulf Pittsburg-Midway,021,Cherokee,,37.265284,-94.942792,,,test,active,well,,,,,,735,0,Kansas Geological Survey / KCC,0
+KS,15-021-20192,PITTSBURG-MIDWAY PM-22,PITTSBURG-MIDWAY,PM-22,Gulf Pittsburg-Midway,021,Cherokee,,37.250486,-94.929585,,,test,active,well,,,,,,722,0,Kansas Geological Survey / KCC,0
+KS,15-021-20193,CASEY 1,CASEY,1,MAC OIL COMPANY,021,Cherokee,,37.127801,-95.040839,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20194,CASEY 2,CASEY,2,MAC OIL COMPANY,021,Cherokee,,37.127694,-95.022593,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20195,L. PREWETT 1,L. PREWETT,1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.318023,-94.895531,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20196,DALE WESTERVELT 1,DALE WESTERVELT,1,MISSOURI LEAD-ZINC COMPANY,021,Cherokee,,37.303333,-94.859557,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20197,H. MARVIN 1,H. MARVIN,1,MISSOURI LEAD-ZINC,021,Cherokee,,37.220651,-94.829567,,,other,dry,plug,,,,,1979-10-01,660,0,Kansas Geological Survey / KCC,0
+KS,15-021-20199,NAYLOR 1,NAYLOR,1,Hickory Creek Oil,021,Cherokee,,37.330872,-94.776823,,,other,dry,plug,,,1979-03-19,1979-03-20,1979-10-01,500,0,Kansas Geological Survey / KCC,0
+KS,15-021-20200,HARTLEY 1,HARTLEY,1,MISSOURI LEAD-ZINC,021,Cherokee,,37.105989,-94.876251,,,other,dry,plug,,,1979-03-14,1979-03-16,1979-10-01,460,0,Kansas Geological Survey / KCC,0
+KS,15-021-20201,SMITH 1,SMITH,1,LOREN SMITH,021,Cherokee,,37.258564,-95.057616,,,gas,active,well,,1979-11-20,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20202,CHUBB-BURCHAM 1,CHUBB-BURCHAM,1,OIL & GAS LOGISTICS,021,Cherokee,,37.031503,-95.050862,,,oil,drilling,well,,1980-11-07,1980-11-12,,,,0,Kansas Geological Survey / KCC,1
+KS,15-021-20203,"GOODRICH, DW 1","GOODRICH, DW",1,H.H. MYERS,021,Cherokee,,37.175923,-94.869129,,,other,dry,plug,,,1980-11-12,1980-11-16,,1300,0,Kansas Geological Survey / KCC,0
+KS,15-021-20204,GOODRICH 1,GOODRICH,1,OIL & GAS LOGISTICS,021,Cherokee,,37.053003,-94.905484,,,other,dry,plug,,,1980-11-12,1980-11-19,,1300,0,Kansas Geological Survey / KCC,0
+KS,15-021-20205,LACEN 1,LACEN,1,"OIL & GAS LOGISTICS, INC.",021,Cherokee,,37.008731,-94.89421,,,oil,drilling,well,,1980-11-07,1980-11-12,,,,0,Kansas Geological Survey / KCC,1
+KS,15-021-20206,LYERLA 1,LYERLA,1,OIL & GAS LOGISTICS,021,Cherokee,,37.054031,-94.775724,,,other,dry,plug,,,1980-12-06,1980-12-09,,1200,0,Kansas Geological Survey / KCC,0
+KS,15-021-20207,CALVIN JARRETT 1,CALVIN JARRETT,1,"OIL & GAS LOGISTICS, INC.",021,Cherokee,,37.010682,-94.921404,,,oil,drilling,well,,1980-11-07,1980-11-12,,,,0,Kansas Geological Survey / KCC,1
+KS,15-021-20208,CONARD JPKS 7-A1,CONARD,JPKS 7-A1,ESCO X-PLOR,021,Cherokee,,37.068182,-95.051059,,,other,dry,plug,,,,1981-10-01,1981-05-01,1470,0,Kansas Geological Survey / KCC,0
+KS,15-021-20209,CONARD 1,CONARD,1,DALE CONARD,021,Cherokee,,37.039244,-94.986033,,,unknown,unknown,oth,,1982-03-12,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20210,C. MERCER 1,C. MERCER,1,P. D. COX,021,Cherokee,,37.157028,-95.004442,,,unknown,unknown,oth,,1982-04-12,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20211,C. MERCER 2,C. MERCER,2,P. D. COX,021,Cherokee,,37.171411,-94.931619,,,unknown,unknown,oth,,1982-04-12,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20212,CONARD 2,CONARD,2,DALE CONARD,021,Cherokee,,37.039244,-94.986033,,,unknown,unknown,oth,,1982-05-17,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20213,CONARD 3,CONARD,3,DALE CONARD,021,Cherokee,,37.03942,-95.004241,,,unknown,unknown,oth,,1982-05-17,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20214,CONARD 4,CONARD,4,DALE CONARD,021,Cherokee,,37.029634,-94.994131,,,oil_gas,active,well,,1982-05-17,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20215,CONARD 5,CONARD,5,DALE CONARD,021,Cherokee,,37.028335,-94.992836,,,oil,active,well,,1982-06-17,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20216,CONARD 6,CONARD,6,DALE CONARD,021,Cherokee,,37.030587,-94.992756,,,oil,active,well,,1982-06-17,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20217,CONARD 7,CONARD,7,DALE CONARD,021,Cherokee,,37.031421,-94.994396,,,oil,active,well,,1982-06-17,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20218,CONARD 8,CONARD,8,DALE CONARD,021,Cherokee,,37.029536,-94.977624,,,oil,active,well,,1982-06-17,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20219,ROBERT KING JPKS14-1,ROBERT KING,JPKS14-1,"NANOLTEX, INC.",021,Cherokee,,37.030534,-94.997911,,,other,dry,plug,,1982-08-06,,1985-01-01,1986-01-13,1612,0,Kansas Geological Survey / KCC,0
+KS,15-021-20220,POTUSEK 19-1,POTUSEK,19-1,EMPIRE OIL & GAS INC.,021,Cherokee,,37.335511,-94.826715,,,other,dry,plug,,,,,1982-07-26,218,0,Kansas Geological Survey / KCC,0
+KS,15-021-20221,G. E. DANIELS JR 1,G. E. DANIELS JR,1,LOREN SMITH,021,Cherokee,,37.171652,-94.785224,,,unknown,unknown,oth,,1983-03-23,1973-03-28,1983-04-15,,418,0,Kansas Geological Survey / KCC,0
+KS,15-021-20222,SMITH D 1,SMITH D,1,SMITH LOREN,021,Cherokee,,37.338921,-94.837515,,,other,dry,plug,,,1985-11-27,1986-04-26,,350,0,Kansas Geological Survey / KCC,0
+KS,15-021-20223,NELSON 1,NELSON,1,"Smith, Loren L.",021,Cherokee,,37.167535,-94.785731,,,other,dry,plug,,1990-08-20,1990-10-07,1990-12-12,1991-03-10,371,0,Kansas Geological Survey / KCC,0
+KS,15-021-20224,NELSON 2,NELSON,2,"Smith, Loren L.",021,Cherokee,,37.166897,-94.785087,,,other,dry,plug,,1991-07-16,1991-07-21,1991-08-10,1991-09-01,156,0,Kansas Geological Survey / KCC,0
+KS,15-021-20225,MARVIN JOHNSON 1,MARVIN JOHNSON,1,Creation Oil,021,Cherokee,,37.338895,-95.030968,,,injection,active,orphan,,1991-10-28,1991-11-05,,,200,0,Kansas Geological Survey / KCC,0
+KS,15-021-20226,COUGAR 1,COUGAR,1,Texas Industries,021,Cherokee,,37.314581,-95.040025,,,oil,plugged,plug,,1992-01-28,1992-02-07,,1993-10-28,330,0,Kansas Geological Survey / KCC,0
+KS,15-021-20227,COUGAR 2,COUGAR,2,Texas Industries,021,Cherokee,,37.311423,-95.040045,,,oil,active,orphan,,1992-02-11,1992-02-15,,,300,0,Kansas Geological Survey / KCC,0
+KS,15-021-20228,SOTTA 1,SOTTA,1,Creation Oil,021,Cherokee,,37.310234,-95.063775,,,oil,active,well,,1992-05-21,,,,180,0,Kansas Geological Survey / KCC,0
+KS,15-021-20229,PARSONS 1,PARSONS,1,"Benson Mineral Group, Inc.",021,Cherokee,,37.320873,-95.073456,,,test,active,well,,1973-12-20,1974-01-10,1974-12-11,,800,0,Kansas Geological Survey / KCC,0
+KS,15-021-20230,JOHNSTON 1,JOHNSTON,1,Creation Oil,021,Cherokee,,37.339517,-95.028443,,,oil,plugged,plug,,1993-08-26,1993-09-06,1993-09-01,1993-12-11,229,0,Kansas Geological Survey / KCC,0
+KS,15-021-20231,GEORGE 1,GEORGE,1,"Smith, Loren L.",021,Cherokee,,37.182829,-95.008255,,,other,dry,plug,,1995-05-25,1995-05-30,1995-09-23,1995-09-23,208,0,Kansas Geological Survey / KCC,0
+KS,15-021-20232,MINOR 1,MINOR,1,"L & S Oil and Gas, Inc.",021,Cherokee,,37.261074,-95.048025,,,oil,active,orphan,,1995-10-11,1995-11-10,1995-11-17,,244,0,Kansas Geological Survey / KCC,0
+KS,15-021-20233,MINOR 2,MINOR,2,"L & S Oil and Gas, Inc.",021,Cherokee,,37.261074,-95.048042,,,oil,active,well,,1995-11-13,,,,550,0,Kansas Geological Survey / KCC,0
+KS,15-021-20234,MINOR 2,MINOR,2,"L & S Oil and Gas, Inc.",021,Cherokee,,37.252851,-95.034444,,,oil,active,well,,1996-11-04,,,,535,0,Kansas Geological Survey / KCC,0
+KS,15-021-20235,WYDICK 1,WYDICK,1,"Coltrane, Jacqueline S.",021,Cherokee,,37.326522,-94.881951,,,gas,inactive,well,,1996-12-30,1997-02-17,1997-05-14,,450,0,Kansas Geological Survey / KCC,0
+KS,15-021-20242,STEPHENS 2,STEPHENS,2,Double 7 Oil and Gas LLC,021,Cherokee,,37.331585,-95.047346,,,other,dry,plug,,2001-01-03,2001-01-12,2001-07-30,2001-07-30,215,0,Kansas Geological Survey / KCC,0
+KS,15-021-20243,DAVIDSON 1,DAVIDSON,1,Double 7 Oil and Gas LLC,021,Cherokee,,37.336489,-94.968258,,,other,dry,plug,,2001-05-04,2001-05-09,2003-10-29,2003-10-29,220,0,Kansas Geological Survey / KCC,0
+KS,15-021-20246,JOHNSTON 2,JOHNSTON,2,"Wax, William T.",021,Cherokee,,37.336379,-95.032656,,,other,dry,plug,,2001-05-30,2001-06-04,2001-06-05,2001-06-27,180,0,Kansas Geological Survey / KCC,0
+KS,15-021-20247,MULLEN-KRUGER 1,MULLEN-KRUGER,1,"Wax, William T.",021,Cherokee,,37.336702,-95.067166,,,other,dry,plug,,2001-07-17,2001-07-24,2001-07-28,2004-04-02,250,0,Kansas Geological Survey / KCC,0
+KS,15-021-20248,TCS LINE MP 186.75,TCS LINE MP,186.75,Williams Pipeline Company LLC,021,Cherokee,,37.079034,-95.013388,,,cathodic,plugged,plug,,2001-10-12,2001-11-06,2001-11-02,2001-11-12,274,0,Kansas Geological Survey / KCC,0
+KS,15-021-20249,FREEMAN 1,FREEMAN,1,"Wax, William T.",021,Cherokee,,37.235385,-94.863661,,,other,dry,plug,,2001-10-24,2001-12-26,2002-01-15,2002-03-12,341,0,Kansas Geological Survey / KCC,0
+KS,15-021-20253,STEPHENS 3,STEPHENS,3,Double 7 Oil and Gas LLC,021,Cherokee,MCCUNE,37.332353,-95.053378,,,other,dry,plug,,2001-10-30,2001-11-08,2002-01-11,2002-01-11,185,0,Kansas Geological Survey / KCC,0
+KS,15-021-20265,JOHNSTON 1,JOHNSTON,1,Double 7 Oil and Gas LLC,021,Cherokee,,37.335469,-95.032084,,,other,dry,plug,,2002-07-30,2002-08-10,2003-10-29,2003-10-29,190,0,Kansas Geological Survey / KCC,0
+KS,15-021-20266,JOHNSTON 2,JOHNSTON,2,Double 7 Oil and Gas LLC,021,Cherokee,,37.33551,-95.040028,,,other,dry,plug,,2002-07-30,2003-08-16,2003-10-29,2003-10-29,180,0,Kansas Geological Survey / KCC,0
+KS,15-021-20268,Barton Schertzer 1,Barton Schertzer,1,Production Maintenance Service,021,Cherokee,CHEROKEE BASIN COAL AREA,37.127552,-94.972554,,,gas,plugged,plug,,2004-09-02,2004-10-07,2005-08-10,2017-11-07,361,0,Kansas Geological Survey / KCC,0
+KS,15-021-20269,ALBRIGHT 1,ALBRIGHT,1,"Wax, William T.",021,Cherokee,,37.325297,-94.743896,,,oil,plugged,plug,,2004-09-03,,,2004-09-21,250,0,Kansas Geological Survey / KCC,0
+KS,15-021-20270,ALBRIGHT 2,ALBRIGHT,2,"Albright, Andrew L",021,Cherokee,,37.326889,-94.743714,,,gas,active,well,,2004-09-03,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-021-20272,Smith Farms 1,Smith Farms,1,Double 7 Oil and Gas LLC,021,Cherokee,Sherman City,37.252606,-95.063032,,,gas,active,orphan,,2005-01-13,2005-02-15,2005-02-18,,270,0,Kansas Geological Survey / KCC,0
+KS,15-021-20274,BROWN 1,BROWN,1,Double 7 Oil and Gas LLC,021,Cherokee,,37.265349,-95.069028,,,gas,active,orphan,,2005-03-07,2005-08-30,2005-09-02,,515,0,Kansas Geological Survey / KCC,0
+KS,15-021-20276,SMITH 4,SMITH,4,Double 7 Oil and Gas LLC,021,Cherokee,,37.253032,-95.061957,,,other,dry,plug,,2005-03-07,2005-07-15,2005-08-10,2005-08-10,480,0,Kansas Geological Survey / KCC,0
+KS,15-021-20280,PAUL HUFF 1,PAUL HUFF,1,Morris Energy,021,Cherokee,MCCUNE,37.33117,-95.074762,,,other,dry,plug,,2005-10-12,2005-10-18,2005-11-12,2005-11-12,503,0,Kansas Geological Survey / KCC,0
+KS,15-021-20283,KRUGER 1,KRUGER,1,"Becker, Mike",021,Cherokee,MCCUNE,37.33943,-95.068197,,,oil,plugged,plug,,2007-08-29,,,2007-10-07,300,0,Kansas Geological Survey / KCC,0
+KS,15-021-20284,KRUGER 2,KRUGER,2,"Becker, Mike",021,Cherokee,MCCUNE,37.336864,-95.064196,,,oil,plugged,plug,,2007-10-24,2007-12-10,2008-02-18,2014-05-15,225,0,Kansas Geological Survey / KCC,0
+KS,15-021-20288,RECT 341 01,RECT 341,01,"Southern Star Central Gas Pipeline, Inc.",021,Cherokee,,37.137939,-95.063604,,,cathodic,inactive,oth,,2015-03-24,2015-08-11,2015-08-13,,340,0,Kansas Geological Survey / KCC,0
+KS,15-021-20289,TULSA MP 191 REPLACEMENT MUSE #1 1,TULSA MP 191 REPLACEMENT MUSE #1,1,Magellan Pipeline Company LP,021,Cherokee,,37.124174,-94.959091,,,cathodic,inactive,oth,,2025-06-06,2025-07-12,2025-07-14,,175,0,Kansas Geological Survey / KCC,1
+KS,15-021-20290,TULSA MP 191 REPLACEMENT MUSE #2 2,TULSA MP 191 REPLACEMENT MUSE #2,2,Magellan Pipeline Company LP,021,Cherokee,,37.124165,-94.959057,,,cathodic,inactive,oth,,2025-06-06,2025-07-14,2025-07-16,,175,0,Kansas Geological Survey / KCC,1
+KS,15-021-20291,TCS MP 200 REPLACEMENT MUSE 1,TCS MP 200 REPLACEMENT MUSE,1,Magellan Pipeline Company LP,021,Cherokee,,37.205939,-94.831464,,,cathodic,drilling,oth,,2026-05-27,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-021-60000,M. HALE 4,M. HALE,4,KERR-MCGEE CORP,021,Cherokee,,37.102265,-95.062682,,,other,dry,plug,,,1982-08-04,1982-08-05,1982-09-01,547,0,Kansas Geological Survey / KCC,0
+KS,15-021-60001,MAXWELL 4,MAXWELL,4,KERR-MCGEE CORP,021,Cherokee,,37.127767,-95.035491,,,other,dry,plug,,,1982-08-04,1982-08-05,1982-10-01,524,0,Kansas Geological Survey / KCC,0
+KS,15-021-70003,LAMDIN 1,LAMDIN,1,G. H. LAMDIN,021,Cherokee,,37.323616,-95.070064,,,other,dry,plug,,,,,1958-06-01,480,0,Kansas Geological Survey / KCC,0
+KS,15-021-70004,PITTSBURG-MIDWAY 10,PITTSBURG-MIDWAY,10,Gulf Oil Corp.,021,Cherokee,,37.330889,-94.992724,,,other,dry,plug,,,,,1977-01-01,997,0,Kansas Geological Survey / KCC,0
+KS,15-021-70005,SIMONCIE 1,SIMONCIE,1,UNION GAS SYSTEM INC.,021,Cherokee,,37.336386,-94.972224,,,other,dry,plug,,,,,1953-01-01,392,0,Kansas Geological Survey / KCC,0
+KS,15-021-70009,OLSON 'A' 2,OLSON 'A',2,CITIES SERVICE CO,021,Cherokee,,37.30002,-95.00872,,,other,dry,plug,,,,,1974-11-01,435,0,Kansas Geological Survey / KCC,0
+KS,15-021-70011,WESTERVELT 1,WESTERVELT,1,NANCE DRILLING CO.,021,Cherokee,,37.312413,-94.861819,,,other,dry,plug,,,,,1975-07-01,735,0,Kansas Geological Survey / KCC,0
+KS,15-021-70013,L. PREWITT 1,L. PREWITT,1,Hickory Creek Oil,021,Cherokee,,37.311635,-94.887631,,,other,dry,plug,,,,1979-03-31,1979-10-01,775,0,Kansas Geological Survey / KCC,0
+KS,15-021-70015,BRENNER 1,BRENNER,1,FRANK SHAEFFER,021,Cherokee,,37.323693,-94.924887,,,other,dry,plug,,,,,1955-11-01,470,0,Kansas Geological Survey / KCC,0
+KS,15-021-70018,BROUGHTON J2-25-,BROUGHTON,J2-25-,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.318946,-94.74391,,,other,dry,plug,,,,,1976-12-01,430,0,Kansas Geological Survey / KCC,0
+KS,15-021-70034,PITTSBURG-MIDWAY PM-9,PITTSBURG-MIDWAY,PM-9,Gulf Oil Corp.,021,Cherokee,,37.279621,-95.015462,,,other,dry,plug,,,,,1976-12-01,1000,0,Kansas Geological Survey / KCC,0
+KS,15-021-70042,H. D. KING 1,H. D. KING,1,H. G. MILLIGAN,021,Cherokee,,37.22488,-95.002277,,,other,dry,plug,,,,,1955-04-01,430,0,Kansas Geological Survey / KCC,0
+KS,15-021-70048,BLINCO 1,BLINCO,1,CUSTER KIMBLE & YUTSLER,021,Cherokee,,37.277665,-94.854863,,,other,dry,plug,,,,,1942-10-01,324,0,Kansas Geological Survey / KCC,0
+KS,15-021-70050,ENGWALL 1,ENGWALL,1,APPLETON OIL CO.,021,Cherokee,,37.257788,-94.740408,,,other,dry,plug,,,,,1959-01-01,493,0,Kansas Geological Survey / KCC,0
+KS,15-021-70051,STOSKOFF J2-16-,STOSKOFF,J2-16-,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.227902,-94.79336,,,other,dry,plug,,,,,1976-12-01,425,0,Kansas Geological Survey / KCC,0
+KS,15-021-70053,GRANT J2-15-,GRANT,J2-15-,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.216882,-94.793299,,,other,dry,plug,,,,,1976-12-01,210,0,Kansas Geological Survey / KCC,0
+KS,15-021-70054,GRANT J2-16-,GRANT,J2-16-,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.216882,-94.793299,,,other,dry,plug,,,,,1976-12-01,195,0,Kansas Geological Survey / KCC,0
+KS,15-021-70079,GALLAGHER 1,GALLAGHER,1,SPRADLING DRILLING CO.,021,Cherokee,,37.154103,-94.955518,,,other,dry,plug,,,1975-05-27,1975-05-27,1975-06-01,760,0,Kansas Geological Survey / KCC,0
+KS,15-021-70085,RENNIE 1,RENNIE,1,SPRADLING DRILLING CO.,021,Cherokee,,37.147983,-95.029467,,,other,dry,plug,,,,,1975-01-01,750,0,Kansas Geological Survey / KCC,0
+KS,15-021-70091,E. ZWAHLEN 1,E. ZWAHLEN,1,KERR-MCGEE CORP.,021,Cherokee,,37.12692,-95.048823,,,test,plugged,plug,,,,,1982-10-01,565,0,Kansas Geological Survey / KCC,0
+KS,15-021-70092,E. ZWAHLEN 2,E. ZWAHLEN,2,KERR-MCGEE CORP.,021,Cherokee,,37.126885,-95.041982,,,test,plugged,plug,,,,,1982-10-01,595,0,Kansas Geological Survey / KCC,0
+KS,15-021-70093,MAXWELL 1,MAXWELL,1,NANCE DRILLING CO.,021,Cherokee,,37.133329,-95.033976,,,other,dry,plug,,,,,1977-03-01,525,0,Kansas Geological Survey / KCC,0
+KS,15-021-70094,MAXWELL 2,MAXWELL,2,STATE OF KANSAS,021,Cherokee,,37.134003,-95.039614,,,other,dry,plug,,,,,1985-06-01,365,0,Kansas Geological Survey / KCC,0
+KS,15-021-70096,MAXWELL 3,MAXWELL,3,KERR-MCGEE CORP.,021,Cherokee,,37.125026,-95.039708,,,test,plugged,plug,,,,,1982-10-01,500,0,Kansas Geological Survey / KCC,0
+KS,15-021-70100,MCINTOSH 1,MCINTOSH,1,J. E. KIMBLE,021,Cherokee,,37.185332,-94.84931,,,other,dry,plug,,,1942-04-20,1942-04-27,1942-05-01,263,0,Kansas Geological Survey / KCC,0
+KS,15-021-70102,PEARSON J2-15-,PEARSON,J2-15-,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.205707,-94.775133,,,other,dry,plug,,,,,1976-12-01,455,0,Kansas Geological Survey / KCC,0
+KS,15-021-70103,FROBISH J2-15-,FROBISH,J2-15-,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.205711,-94.793258,,,other,dry,plug,,,,,1976-12-01,430,0,Kansas Geological Survey / KCC,0
+KS,15-021-70104,HALE J2-11-,HALE,J2-11-,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.183429,-94.72508,,,other,dry,plug,,,,,1976-12-01,290,0,Kansas Geological Survey / KCC,0
+KS,15-021-70109,G. HAYES 6-O,G. HAYES,6-O,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.198178,-94.661336,,,other,dry,plug,,,,,1976-10-01,283,0,Kansas Geological Survey / KCC,0
+KS,15-021-70110,JESSEE 6-1,JESSEE,6-1,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.194481,-94.675072,,,other,dry,plug,,,,,1976-10-01,362,0,Kansas Geological Survey / KCC,0
+KS,15-021-70120,E. PIKE 2,E. PIKE,2,KERR-MCGEE CORP.,021,Cherokee,,37.119588,-95.051119,,,test,plugged,plug,,,,,1982-10-01,560,0,Kansas Geological Survey / KCC,0
+KS,15-021-70125,OVERMAN 6,OVERMAN,6,SPRADLING DRILLING CO.,021,Cherokee,,37.106762,-95.055689,,,other,dry,plug,,,1974-11-26,1974-11-26,1974-11-26,560,0,Kansas Geological Survey / KCC,0
+KS,15-021-70127,OVERMAN 7,OVERMAN,7,SPRADLING DRILLING CO.,021,Cherokee,,37.108594,-95.055685,,,other,dry,plug,,,,1974-11-26,1974-11-26,555,0,Kansas Geological Survey / KCC,0
+KS,15-021-70133,R. OVERMAN 12,R. OVERMAN,12,KERR-MCGEE CORP.,021,Cherokee,,37.106113,-95.061014,,,test,plugged,plug,,,,,1982-09-01,570,0,Kansas Geological Survey / KCC,0
+KS,15-021-70134,R. OVERMAN 13,R. OVERMAN,13,KERR-MCGEE CORP.,021,Cherokee,,37.108588,-95.058567,,,test,plugged,plug,,,,,1982-09-01,573,0,Kansas Geological Survey / KCC,0
+KS,15-021-70136,R. OVERMAN 15,R. OVERMAN,15,KERR-MCGEE CORP.,021,Cherokee,,37.112721,-95.050333,,,test,plugged,plug,,,,,1982-09-01,549,0,Kansas Geological Survey / KCC,0
+KS,15-021-70144,M. HALE 2,M. HALE,2,KERR-MCGEE CORP.,021,Cherokee,,37.09943,-95.066996,,,test,plugged,plug,,,,,1982-09-01,560,0,Kansas Geological Survey / KCC,0
+KS,15-021-70145,M. HALE 3,M. HALE,3,KERR-MCGEE CORP.,021,Cherokee,,37.094778,-95.067827,,,other,dry,plug,,,,1982-07-10,1982-09-20,624,0,Kansas Geological Survey / KCC,0
+KS,15-021-70159,RICHARDS 6-1,RICHARDS,6-1,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.092302,-94.979485,,,other,dry,plug,,,,,1976-11-01,480,0,Kansas Geological Survey / KCC,0
+KS,15-021-70160,RICHARDS 6-2,RICHARDS,6-2,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.092363,-94.974924,,,other,dry,plug,,,,,1976-11-01,480,0,Kansas Geological Survey / KCC,0
+KS,15-021-70168,MOORE 3-1,MOORE,3-1,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.096131,-94.920355,,,other,dry,plug,,,,,1976-11-01,530,0,Kansas Geological Survey / KCC,0
+KS,15-021-70170,SMALL 3-3,SMALL,3-3,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.106396,-94.734003,,,other,dry,plug,,,,,1976-11-01,210,0,Kansas Geological Survey / KCC,0
+KS,15-021-70171,SMALL 3-2,SMALL,3-2,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.106455,-94.743125,,,other,dry,plug,,,,,1976-11-01,215,0,Kansas Geological Survey / KCC,0
+KS,15-021-70172,ALLEN 11-2,ALLEN,11-2,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.091934,-94.774727,,,other,dry,plug,,,,,1976-11-01,405,0,Kansas Geological Survey / KCC,0
+KS,15-021-70173,D. ALLEN 11-1,D. ALLEN,11-1,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.095574,-94.774745,,,other,dry,plug,,,,,1976-11-01,400,0,Kansas Geological Survey / KCC,0
+KS,15-021-70174,R. HARTLEY 4-1,R. HARTLEY,4-1,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.095593,-94.747639,,,other,dry,plug,,,,,1976-11-01,260,0,Kansas Geological Survey / KCC,0
+KS,15-021-70175,BOOTH 10-3,BOOTH,10-3,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.088275,-94.770183,,,other,dry,plug,,,,,1976-11-01,355,0,Kansas Geological Survey / KCC,0
+KS,15-021-70177,LICHTENWALTER 10-2,LICHTENWALTER,10-2,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.084466,-94.779202,,,other,dry,plug,,,,,1976-10-01,370,0,Kansas Geological Survey / KCC,0
+KS,15-021-70178,C. SHANKS 9-1,C. SHANKS,9-1,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.069648,-94.788231,,,other,dry,plug,,,,,1976-11-01,545,0,Kansas Geological Survey / KCC,0
+KS,15-021-70179,V. J. SHANKS 9-2,V. J. SHANKS,9-2,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.07328,-94.783696,,,other,dry,plug,,,,,1976-11-01,455,0,Kansas Geological Survey / KCC,0
+KS,15-021-70180,L. CASEY 8-1,L. CASEY,8-1,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.069688,-94.770096,,,other,dry,plug,,,,,1976-11-01,405,0,Kansas Geological Survey / KCC,0
+KS,15-021-70181,R. F. HARTLEY 6-1,R. F. HARTLEY,6-1,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.066118,-94.761005,,,other,dry,plug,,,,,1976-11-01,375,0,Kansas Geological Survey / KCC,0
+KS,15-021-70182,R. G. HARTLEY 8-2,R. G. HARTLEY,8-2,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.069772,-94.765565,,,other,dry,plug,,,,,1976-11-01,380,0,Kansas Geological Survey / KCC,0
+KS,15-021-70183,B. CRANE 6-4,B. CRANE,6-4,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.066172,-94.756504,,,other,dry,plug,,,,,1976-11-01,380,0,Kansas Geological Survey / KCC,0
+KS,15-021-70184,H. WADE 6-3,H. WADE,6-3,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.066215,-94.752044,,,other,dry,plug,,,,,1976-11-01,355,0,Kansas Geological Survey / KCC,0
+KS,15-021-70185,L. GREEN 6-2,L. GREEN,6-2,MISSOURI LEAD & ZINC CO.,021,Cherokee,,37.062435,-94.756469,,,other,dry,plug,,,,,1976-11-01,380,0,Kansas Geological Survey / KCC,0
+KS,15-021-70188,W. A. TAYLOR 1 CORE,W. A. TAYLOR,1 CORE,TENNECO OIL CO.,021,Cherokee,,37.006124,-95.071179,,,other,dry,plug,,,,,1964-11-01,175,0,Kansas Geological Survey / KCC,0
