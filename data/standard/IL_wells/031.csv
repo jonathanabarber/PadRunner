@@ -1,0 +1,519 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-031-00123,Lex-Paul Corporation 1,Lex-Paul Corporation,1,,031,Cook,,42.017464,-87.785838,,,test,active,well,,,,,,1465,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00153,Ford 2,Ford,2,"Geiger, S. B.",031,Cook,,41.757312,-87.732234,,,test,active,well,,,,1956-01-01,,1560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00213,Glenview Country Club TH-1,Glenview Country Club,TH-1,"Miller, J. P. Art. Well",031,Cook,,42.060279,-87.779522,,,test,active,well,,,,,,134,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00214,Glenview Country Clu TH-2,Glenview Country Clu,TH-2,"Miller, J. P. Art. Well",031,Cook,,42.06083,-87.779501,,,test,active,well,,,,1957-06-15,,132,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00215,Glenview Country Clu TH-3,Glenview Country Clu,TH-3,"Miller, J. P. Art. Well",031,Cook,,42.061381,-87.779476,,,test,active,well,,,,,,135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00293,Sisters Holy Family Of Nazareth 1,Sisters Holy Family Of Nazareth,1,"Schneller, M.P. & Assoc.",031,Cook,,42.058617,-87.889055,,,test,active,well,,,,,,700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00294,Northern Illinois Gas Co. 147-1,Northern Illinois Gas Co.,147-1,Northern Illinois Gas Co.,031,Cook,,41.488074,-87.75503,,,test,active,well,587,1959-12-11,,1960-01-01,,1155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00366,Northeastern Ill Metro Plan 23,Northeastern Ill Metro Plan,23,"Layne Western Co., Inc.",031,Cook,,42.025814,-88.14465,,,test,active,well,,,,1962-11-01,,176,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00367,Northeastern Ill Metro Comm 19,Northeastern Ill Metro Comm,19,"Layne Western Co., Inc.",031,Cook,,42.093045,-88.180093,,,test,active,well,,,,1962-11-01,,229,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00389,Northern Illinois Gas Co. 147-2,Northern Illinois Gas Co.,147-2,Northern Illinois Gas Co.,031,Cook,,41.488072,-87.75448,,,test,active,well,634,1960-02-08,,1960-04-01,,1027,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00392,Northern Illinois Gas Co. 147-3,Northern Illinois Gas Co.,147-3,Northern Illinois Gas Co.,031,Cook,,41.489728,-87.754764,,,test,active,well,635,1960-02-08,,1960-04-01,,1009,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00393,Northern Illinois Gas Co. 147-4,Northern Illinois Gas Co.,147-4,Northern Illinois Gas Co.,031,Cook,,41.490003,-87.754768,,,test,active,well,636,1960-02-08,,1960-04-01,,1012,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00395,Northern Illinois Gas Co. 147-5,Northern Illinois Gas Co.,147-5,Northern Illinois Gas Co.,031,Cook,,41.490555,-87.754772,,,test,active,well,637,1960-02-08,,1960-04-01,,1008,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00396,Northern Illinois Gas Co. 147-6,Northern Illinois Gas Co.,147-6,Northern Illinois Gas Co.,031,Cook,,41.48672,-87.756557,,,test,active,well,638,1960-02-08,,1960-04-01,,1005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00397,Northern Illinois Gas Co. 147-7,Northern Illinois Gas Co.,147-7,Northern Illinois Gas Co.,031,Cook,,41.490229,-87.753578,,,test,active,well,639,1960-02-08,,1960-02-01,,1008,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00398,Northern Illinois Gas Co. 147-8,Northern Illinois Gas Co.,147-8,Northern Illinois Gas Co.,031,Cook,,41.48895,-87.751883,,,test,active,well,640,1960-02-08,,1960-04-01,,1005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00399,Northern Illinois Gas Co. 9,Northern Illinois Gas Co.,9,Northern Illinois Gas Co.,031,Cook,,41.487157,-87.75187,,,test,active,well,641,1960-02-08,,1960-02-01,,1009,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00400,Northern Illinois Gas Co. 147-10,Northern Illinois Gas Co.,147-10,Northern Illinois Gas Co.,031,Cook,,41.485899,-87.753545,,,test,active,well,642,1960-02-08,,1960-02-01,,1005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00401,Northern Illinois Gas Co. 147-11,Northern Illinois Gas Co.,147-11,Northern Illinois Gas Co.,031,Cook,,41.485914,-87.755929,,,test,active,well,643,1960-02-08,,1960-03-01,,999,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00402,Northern Illinois Gas Co. 12,Northern Illinois Gas Co.,12,Northern Illinois Gas Co.,031,Cook,,41.487193,-87.757623,,,test,active,well,644,1960-02-08,,1960-03-01,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00403,Northern Illinois Gas Co. 147-13,Northern Illinois Gas Co.,147-13,Northern Illinois Gas Co.,031,Cook,,41.489182,-87.757653,,,test,active,well,645,1960-02-08,,1960-02-01,,1008,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00404,Northern Illinois Gas Co. 147-14,Northern Illinois Gas Co.,147-14,Northern Illinois Gas Co.,031,Cook,,41.490131,-87.75596,,,test,active,well,646,1960-02-08,,1960-03-01,,1011,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00451,St. Vincent DePaul Seminary 1,St. Vincent DePaul Seminary,1,Milaeger Well Drlg.,031,Cook,,41.658042,-87.971789,,,test,active,well,,,,,,1685,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00765,MSD Chicago-Deep Tunnel Sys SW-4,MSD Chicago-Deep Tunnel Sys,SW-4,Layne-Western Co.,031,Cook,,41.589304,-87.581478,,,test,active,well,4137,1968-01-09,,1968-02-15,,1003,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-00901,MSD Chicago-Deep Tunnel Sys SW-2,MSD Chicago-Deep Tunnel Sys,SW-2,Layne-Western Co.,031,Cook,,41.629837,-87.538082,,,test,active,well,3979,1967-11-29,,,,1026,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-01172,C. & NW. R. R. Co. 3,C. & NW. R. R. Co.,3,C & N W R R,031,Cook,,41.8998,-87.897414,,,test,active,well,,,,,,1830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-01550,Chicago Well,Chicago Well,,,031,Cook,,41.721263,-87.787233,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-01631,Sulzberger (Now Wilson Co.) D,Sulzberger (Now Wilson Co.),D,"Miller, J.P. Co.",031,Cook,,41.81766,-87.667591,,,test,active,well,,,,1914-01-01,,1620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-01667,MSD Chicago-Mainstream Sys DH71-81(F2,MSD Chicago-Mainstream Sys,DH71-81(F2,Harza Engineering Co.,031,Cook,,41.947517,-87.855366,,,test,active,well,,,,1971-10-04,,816,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-01736,"Tusch, Al","Tusch, Al",,D & S Drilling,031,Cook,,42.054874,-87.838916,,,test,active,well,,,,1931-01-01,,337,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-01958,"Graf, John","Graf, John",,,031,Cook,,41.59941,-87.795132,,,test,active,well,,,,,,232,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02042,Buda Co.,Buda Co.,,"Geiger, S. B.",031,Cook,,41.609914,-87.641335,,,test,active,well,,,,,,1650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02075,Illinois Brewery Co.,Illinois Brewery Co.,,Gray Well Drlg,031,Cook,,41.568658,-87.608197,,,test,active,well,,,,1939-01-01,,469,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02179,Weir,Weir,,,031,Cook,,41.668683,-87.894685,,,test,active,well,,,,,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02184,Evergreen Cemetery,Evergreen Cemetery,,Wehling,031,Cook,,41.734287,-87.703328,,,test,active,well,,,,,,1656,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02333,Bjork Sub. 1,Bjork Sub.,1,Foyle Bert,031,Cook,,41.675301,-87.717926,,,test,active,well,,,,,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02334,Bjork Sub. Test Hole 2,Bjork Sub. Test Hole,2,"Foyle, Bert",031,Cook,,41.675283,-87.719147,,,test,active,well,,,,,,31,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02335,Bjork Sub. Test Hole 3,Bjork Sub. Test Hole,3,"Foyle, Bert",031,Cook,,41.676477,-87.719455,,,test,active,well,,,,,,37,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02336,Bjork Sub. Test Hole 4,Bjork Sub. Test Hole,4,"Foyle, Bert",031,Cook,,41.675785,-87.716119,,,test,active,well,,,,,,31,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02370,Whitman & Barnes,Whitman & Barnes,,"Miller, J.P. Co.",031,Cook,,41.675894,-87.649079,,,test,active,well,,,,1893-01-01,,1308,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02403,La Grange,La Grange,,Western United G & E,031,Cook,,41.806459,-87.860141,,,test,active,well,,,,,,790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02427,"Magisano, Mark (La Grange Park)","Magisano, Mark (La Grange Park)",,"Geiger, S. B.",031,Cook,,41.791429,-87.869557,,,test,active,well,,,,,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02428,Electro-Motive Corp. 1,Electro-Motive Corp.,1,"Miller, J. P. Art, Wells",031,Cook,,41.796708,-87.849649,,,test,active,well,,,,1935-01-01,,1605,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02436,"Glashagel, C.H.& Sandquist, A.N.","Glashagel, C.H.& Sandquist, A.N.",,Hartman R B,031,Cook,,41.777922,-87.865903,,,test,active,well,,,,1941-07-01,,38,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02444,Plainview School Dist. 106,Plainview School Dist. 106,,"Miller, J.P. Artesian Well Co.",031,Cook,,41.782194,-87.891254,,,test,active,well,,,,1951-01-01,,393,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02447,Tuberculosis San. Dist. 1,Tuberculosis San. Dist.,1,L. Cliff Neely,031,Cook,,41.785136,-87.916223,,,test,active,well,,,,,,357,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02448,Tuberculosis San. Dist. 2,Tuberculosis San. Dist.,2,"Neely, L. Cliff",031,Cook,,41.785148,-87.915854,,,test,active,well,,,,,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02661,Chicago Transfer,Chicago Transfer,,,031,Cook,,41.770916,-87.751788,,,test,active,well,,,,,,1599,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02662,Continental Can Co.,Continental Can Co.,,"Miller, J. P. Art. Well",031,Cook,,41.775366,-87.757975,,,test,active,well,,,,,,1500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02670,High School Dist. #220,High School Dist. #220,,"Boysen, Henry Co.",031,Cook,,41.752868,-87.772069,,,test,active,well,,,,1949-01-01,,375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02708,Union Stockyards,Union Stockyards,,,031,Cook,,41.816002,-87.655357,,,test,active,well,,,,,,1059,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02709,Adler & Obendorf,Adler & Obendorf,,,031,Cook,,41.810501,-87.658904,,,test,active,well,,,,1897-12-01,,1305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02710,Adler & Obendorf,Adler & Obendorf,,,031,Cook,,41.810098,-87.658792,,,test,active,well,,,,1902-01-01,,1595,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02724,Nutriment Co.,Nutriment Co.,,"Miller, J. P. Art, Wells",031,Cook,,41.804227,-87.646547,,,test,active,well,,,,1899-12-01,,1309,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02768,C & NW R. R.,C & NW R. R.,,,031,Cook,,41.899841,-87.89469,,,test,active,well,,,,1906-01-01,,646,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02842,Sears Roebuck & Co,Sears Roebuck & Co,,"Geiger, S. B. Co.",031,Cook,,41.869961,-87.71033,,,test,active,well,,,,,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-02927,Spielman Bros.,Spielman Bros.,,,031,Cook,,41.910813,-87.649398,,,test,active,well,,,,1899-07-01,,1590,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03352,N W Malt & Grain,N W Malt & Grain,,Miller J P Co,031,Cook,,41.916182,-87.73719,,,test,active,well,,,,,,1534,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03444,L P G Storage 1,L P G Storage,1,Northern Illinois Gas Co.,031,Cook,,42.01554,-87.942543,,,test,active,well,,,,,,455,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03458,"Long, Benjamin","Long, Benjamin",,"Snelten, Cornelius",031,Cook,,42.065756,-87.842495,,,test,active,well,,,,1944-01-01,,355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03467,,,,Snelton Bros.,031,Cook,,42.044249,-87.873994,,,test,active,well,,,,1939-02-01,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03470,"Fourche, G. R.","Fourche, G. R.",,Boysen Drlrs.,031,Cook,,42.047929,-87.87734,,,test,active,well,,,,1945-01-01,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03476,Photo Service Co.,Photo Service Co.,,"Marsalek, Wm.",031,Cook,,42.048932,-87.890642,,,test,active,well,,,,1941-01-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03479,Chicago & Northwestern Railroad,Chicago & Northwestern Railroad,,McCarthy Well Co.,031,Cook,,42.036158,-87.913374,,,test,active,well,,,,1913-11-04,,1890,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03481,Engleking,Engleking,,Snelton Bros.,031,Cook,,42.032617,-87.919915,,,test,active,well,,,,1934-05-01,,470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03515,Poehlman Bros,Poehlman Bros,,Gray Well Drilling,031,Cook,,42.032829,-87.781376,,,test,active,well,,,,,,1966,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03516,Petrol Agar Co.,Petrol Agar Co.,,,031,Cook,,42.029438,-87.71317,,,test,active,well,,,,,,1680,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03697,1,,1,Snelton Brothers,031,Cook,,42.110989,-87.99366,,,test,active,well,,,,,,168,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03698,3,,3,Snelton Brothers,031,Cook,,42.121867,-88.003427,,,test,active,well,,,,,,171,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03854,Seilerman,Seilerman,,"Snelten, Cornelius, BA",031,Cook,,42.073317,-87.897923,,,test,active,well,,,,,,169,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-03858,Wulff 1,Wulff,1,Crane Etal,031,Cook,,42.150816,-87.79881,,,other,dry,plug,,,,,,135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-04019,Summit City Well 3,Summit City Well,3,"Miller, J.P. Co.",031,Cook,,41.792255,-87.808312,,,test,active,well,,,,1914-01-01,,1870,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-04085,"Kretchmer, E.","Kretchmer, E.",,,031,Cook,,42.101985,-87.839188,,,test,active,well,,,,,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-04087,Blomgren,Blomgren,,,031,Cook,,42.107139,-87.787762,,,test,active,well,,,,,,148,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-04101,Boesche,Boesche,,"Snelten, Cornelius, BA",031,Cook,,42.073024,-87.839488,,,test,active,well,,,,,,137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-04103,"Hartlett, Mann","Hartlett, Mann",,"Snelten, Cornelius, BA",031,Cook,,42.073005,-87.834665,,,test,active,well,,1944-04-28,,,,193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-04104,Teatro Del Lago,Teatro Del Lago,,Snelton Brothers,031,Cook,,42.087222,-87.701798,,,test,active,well,,,,,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-24962,Carlson Land Fill,Carlson Land Fill,,,031,Cook,,41.694375,-87.854535,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26244,TH-1,,TH-1,Illinois State Geological Survey,031,Cook,,42.025339,-88.032912,,,test,active,well,,,,1978-05-01,,42,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26245,TH-3,,TH-3,Illinois State Geological Survey,031,Cook,,42.035708,-88.032081,,,test,active,well,,,,1978-05-01,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26246,TH-2,,TH-2,Illinois State Geological Survey,031,Cook,,42.021274,-88.033136,,,test,active,well,,,,1978-05-01,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26247,TH-4,,TH-4,Illinois State Geological Survey,031,Cook,,42.011575,-88.032097,,,test,active,well,,,,1978-05-01,,32,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26248,TH-5,,TH-5,Illinois State Geological Survey,031,Cook,,42.021051,-88.034065,,,test,active,well,,,,1978-05-01,,32,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26249,6,,6,Illinois State Geological Survey,031,Cook,,42.019315,-88.030444,,,test,active,well,,,,1978-05-01,,36,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26250,7,,7,Illinois State Geological Survey,031,Cook,,42.019455,-88.029705,,,test,active,well,,,,1978-05-01,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26251,8,,8,Illinois State Geological Survey,031,Cook,,42.020968,-88.030186,,,test,active,well,,,,1978-05-01,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26252,9,,9,Illinois State Geological Survey,031,Cook,,42.02057,-88.027057,,,test,active,well,,,,1978-05-01,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26253,10,,10,Illinois State Geological Survey,031,Cook,,42.019872,-88.029293,,,test,active,well,,,,1978-05-01,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26254,11,,11,Illinois State Geological Survey,031,Cook,,42.018215,-88.029706,,,test,active,well,,,,1978-05-01,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26763,"Glencoe, Village","Glencoe, Village",,IL State Geological Survey,031,Cook,,42.135551,-87.748597,,,test,active,well,,,,1974-09-25,,56,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26764,"Winnetka, Village of","Winnetka, Village of",,IL State Geological Survey,031,Cook,,42.116302,-87.732835,,,test,active,well,,,,1974-09-24,,41,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-26776,USGS-Palos Forest 3,USGS-Palos Forest,3,U. S. Geological Survey,031,Cook,,41.710182,-87.910536,,,test,active,well,7636,1982-09-01,,1980-03-20,,672,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-27719,Salt Cr. Water Tr. Plant,Salt Cr. Water Tr. Plant,,"D & G Drilling Co., Inc.",031,Cook,,42.017713,-88.040945,,,test,active,well,,,,,,71,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-27720,Hanover Pk Wtr. Tr Plant,Hanover Pk Wtr. Tr Plant,,"D & G Drilling Co., Inc.",031,Cook,,41.999209,-88.140973,,,test,active,well,,,,,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-27721,O'Hare Water Tr. Plant 5,O'Hare Water Tr. Plant 5,,"D & G Drilling Co., Inc.",031,Cook,,42.019355,-87.935488,,,test,active,well,,,,,,72,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-28360,Core IDOT-A,Core IDOT-A,,IL Dept. of Transportation,031,Cook,,42.139129,-88.097735,,,test,active,well,,,,1986-03-12,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30326,MSD Chicago-Calumet Sys C-84,MSD Chicago-Calumet Sys,C-84,KeiferAssociates,031,Cook,,41.686353,-87.781171,,,test,active,well,,,,1975-02-28,,367,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30327,MSD Chicago-Calumet Sys C-83,MSD Chicago-Calumet Sys,C-83,Continental Drilling Company,031,Cook,,41.668136,-87.750041,,,test,active,well,,,,1975-02-28,,356,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30329,MSD Chicago-Calumet Sys C-79,MSD Chicago-Calumet Sys,C-79,KeiferAssociates,031,Cook,,41.726896,-87.625949,,,test,active,well,,,,1975-02-28,,397,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30330,MSD Chicago-Calumet Sys C-42,MSD Chicago-Calumet Sys,C-42,KeiferAssociates,031,Cook,,41.695295,-87.559738,,,test,active,well,,,,1975-02-28,,512,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30332,MSD Chicago-Calumet Sys C-77,MSD Chicago-Calumet Sys,C-77,Continental Drilling Company,031,Cook,,41.678183,-87.559024,,,test,active,well,,,,1975-02-28,,491,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30333,MSD Chicago-Calumet Sys C-78,MSD Chicago-Calumet Sys,C-78,KeiferAssociates,031,Cook,,41.697606,-87.62211,,,test,active,well,,,,1975-02-28,,457,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30334,MSD Chicago-Calumet Sys C-80,MSD Chicago-Calumet Sys,C-80,KeiferAssociates,031,Cook,,41.753698,-87.624526,,,test,active,well,,,,1975-02-28,,387,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30335,MSD Chicago-Calumet Sys C-OW-4,MSD Chicago-Calumet Sys,C-OW-4,Continental Drilling Company,031,Cook,,41.653085,-87.677273,,,test,active,well,,,,1975-02-28,,387,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30336,MSD Chicago-Calumet Sys C-29,MSD Chicago-Calumet Sys,C-29,Continental Drilling Company,031,Cook,,41.65681,-87.652624,,,test,active,well,,,,1975-02-28,,406,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30337,MSD Chicago-Calumet Sys C-5,MSD Chicago-Calumet Sys,C-5,KeiferAssociates,031,Cook,,41.658399,-87.617591,,,test,active,well,,,,1975-02-28,,460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30338,MSD Chicago-Calumet Sys C-44,MSD Chicago-Calumet Sys,C-44,Continental Drilling Company,031,Cook,,41.72241,-87.547822,,,test,active,well,,,,1975-02-28,,486,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30339,MSD Chicago-Calumet Sys C-63,MSD Chicago-Calumet Sys,C-63,KeiferAssociates,031,Cook,,41.70359,-87.558863,,,test,active,well,,,,1975-02-28,,496,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30340,MSD Chicago-Calumet Sys C-64,MSD Chicago-Calumet Sys,C-64,Continental Drilling Company,031,Cook,,41.702487,-87.549731,,,test,active,well,,,,1975-02-28,,487,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30341,MSD Chicago-Calumet Sys C-86,MSD Chicago-Calumet Sys,C-86,KeiferAssociates,031,Cook,,41.736229,-87.82202,,,test,active,well,,,,1975-02-28,,346,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30343,MSD Chicago-Calumet Sys C-81,MSD Chicago-Calumet Sys,C-81,KeiferAssociates,031,Cook,,41.786636,-87.635599,,,test,active,well,,,,1975-02-28,,391,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30344,MSD Chicago-Mainstream Sys DH74-7,MSD Chicago-Mainstream Sys,DH74-7,Harza Engineering Co.,031,Cook,,41.891281,-87.686921,,,test,active,well,,,,,,432,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30345,MSD Chicago-Mainstream Sys DH74-14,MSD Chicago-Mainstream Sys,DH74-14,Harza Engineering Co.,031,Cook,,41.851869,-87.684217,,,test,active,well,,,,,,326,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30348,MSD Chicago-Calumet Sys C-35,MSD Chicago-Calumet Sys,C-35,KeiferAssociates,031,Cook,,41.644474,-87.586642,,,test,active,well,,,,1975-02-28,,428,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30349,MSD Chicago-Calumet Sys C-66,MSD Chicago-Calumet Sys,C-66,KeiferAssociates,031,Cook,,41.637183,-87.617575,,,test,active,well,,,,1975-02-28,,426,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30350,MSD Chicago-Calumet Sys C-53,MSD Chicago-Calumet Sys,C-53,KeiferAssociates,031,Cook,,41.632646,-87.652499,,,test,active,well,,,,1975-02-28,,387,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30351,MSD Chicago-Calumet Sys C-46,MSD Chicago-Calumet Sys,C-46,KeiferAssociates,031,Cook,,41.622318,-87.627679,,,test,active,well,,,,1975-02-28,,423,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30352,MSD Chicago-Calumet Sys C-48,MSD Chicago-Calumet Sys,C-48,KeiferAssociates,031,Cook,,41.608357,-87.578927,,,test,active,well,,,,1975-02-28,,502,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30353,MSD Chicago-Calumet Sys C-36,MSD Chicago-Calumet Sys,C-36,KeiferAssociates,031,Cook,,41.608334,-87.618156,,,test,active,well,,,,1975-02-28,,447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30354,MSD Chicago-Calumet Sys C-25,MSD Chicago-Calumet Sys,C-25,KeiferAssociates,031,Cook,,41.59729,-87.645895,,,test,active,well,,,,1975-02-28,,447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30355,MSD Chicago-Calumet Sys C-52,MSD Chicago-Calumet Sys,C-52,KeiferAssociates,031,Cook,,41.598166,-87.624848,,,test,active,well,,,,1975-02-28,,467,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30356,MSD Chicago-Calumet Sys C-76,MSD Chicago-Calumet Sys,C-76,KeiferAssociates,031,Cook,,41.596694,-87.611525,,,test,active,well,,,,1975-02-28,,486,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30358,MSD Chicago-Calumet Sys C-9,MSD Chicago-Calumet Sys,C-9,KeiferAssociates,031,Cook,,41.644402,-87.55331,,,test,active,well,,,,1975-02-28,,509,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30359,MSD Chicago-Calumet Sys C-10,MSD Chicago-Calumet Sys,C-10,KeiferAssociates,031,Cook,,41.636057,-87.539592,,,test,active,well,,,,1975-02-28,,522,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30360,MSD Chicago-Calumet Sys C-38,MSD Chicago-Calumet Sys,C-38,KeiferAssociates,031,Cook,,41.627121,-87.53931,,,test,active,well,,,,1975-02-28,,526,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30362,MSD Chicago-Calumet Sys C-23,MSD Chicago-Calumet Sys,C-23,KeiferAssociates,031,Cook,,41.586447,-87.538108,,,test,active,well,,,,1975-02-28,,540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-30363,MSD Chicago-Calumet Sys C-85,MSD Chicago-Calumet Sys,C-85,KeiferAssociates,031,Cook,,41.713312,-87.797663,,,test,active,well,,,,1975-02-28,,401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-31711,MSD Chicago-Calumet Sys C-18,MSD Chicago-Calumet Sys,C-18,KeiferAssociates,031,Cook,,41.637708,-87.660861,,,test,active,well,,,,1975-02-28,,384,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-31712,MSD Chicago-Calumet Sys C-60,MSD Chicago-Calumet Sys,C-60,KeiferAssociates,031,Cook,,41.637393,-87.542994,,,test,active,well,,,,1975-02-28,,507,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-31826,Cook County Forest Preserve Ela-1,Cook County Forest Preserve,Ela-1,IL State Geological Survey,031,Cook,,42.084277,-88.093807,,,test,active,well,,,,,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-31848,Schaumburg West-Natural Wetland SW-2,Schaumburg West-Natural Wetland,SW-2,IL State Geological Survey,031,Cook,,41.989885,-88.125408,,,test,active,well,,,,,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-31849,Schaumburg Meter Station SR-2,Schaumburg Meter Station,SR-2,IL State Geological Survey,031,Cook,,41.990119,-88.120564,,,test,active,well,,,,,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-31916,Meacham Road over Salt Creek 1,Meacham Road over Salt Creek,1,Southern Triangle Oil Company,031,Cook,,42.073862,-88.043948,,,test,active,well,,,,,,90,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-31918,IL Rte 64 over Addison Creek 3,IL Rte 64 over Addison Creek,3,Southern Triangle Oil Company,031,Cook,,41.908165,-87.88991,,,test,active,well,,,,,,48,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-32003,Carver High School LC-1,Carver High School,LC-1,D & G Drilling,031,Cook,,41.658437,-87.589621,,,test,active,well,,,,1990-04-11,,59,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-32185,L P Gas Storage TH# CT-3,L P Gas Storage TH#,CT-3,Northern Illinois Gas Co.,031,Cook,,42.013741,-87.945186,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-32186,L P Gas Storage TH# CT-4,L P Gas Storage TH#,CT-4,Northern Illinois Gas Co.,031,Cook,,42.013741,-87.945186,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-32187,L P Gas Storage TH# 5,L P Gas Storage TH#,5,Northern Illinois Gas Co.,031,Cook,,42.013741,-87.945186,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-32188,L P Gas Storage TH# 6,L P Gas Storage TH#,6,Northern Illinois Gas Co.,031,Cook,,42.013741,-87.945186,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-32189,L P Gas Storage TH# 7,L P Gas Storage TH#,7,Northern Illinois Gas Co.,031,Cook,,42.013741,-87.945186,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-32190,L P Gas Storage TH# 8,L P Gas Storage TH#,8,Northern Illinois Gas Co.,031,Cook,,42.013741,-87.945186,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-32191,L P Gas Storage TH# 9,L P Gas Storage TH#,9,Northern Illinois Gas Co.,031,Cook,,42.013741,-87.945186,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-32192,L P Gas Storage TH# 10,L P Gas Storage TH#,10,Northern Illinois Gas Co.,031,Cook,,42.013741,-87.945186,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-32193,L P Gas Storage TH# 11,L P Gas Storage TH#,11,Northern Illinois Gas Co.,031,Cook,,42.013741,-87.945186,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-33621,MSD Chicago-Mainstream Sys DH71-34(81,MSD Chicago-Mainstream Sys,DH71-34(81,Harza Engineering Co.,031,Cook,,41.802377,-87.802805,,,test,active,well,,,,1971-09-24,,826,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-33741,Cradw02.aa0,Cradw02.aa0,,Unknown,031,Cook,,42.027541,-87.750023,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-33963,Tri-State Tollway Recon H-08,Tri-State Tollway Recon,H-08,Wang Engineering,031,Cook,,41.718333,-87.806923,,,test,active,well,,,,,,83,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-33975,"""Dog Poop"" Park","""Dog Poop"" Park",,Wang Engineering,031,Cook,,41.578952,-87.673792,,,test,active,well,,,,2002-11-04,,59,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-33976,Tri-State Tollway,Tri-State Tollway,,Wang Engineering,031,Cook,,41.682509,-87.779057,,,test,active,well,,,,2002-11-05,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-33977,Stearns Quarry MW-9,Stearns Quarry,MW-9,Rock & Soil Drilling,031,Cook,,41.844376,-87.647332,,,test,active,well,,,,,,431,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34165,MSD Chicago-Mainstream Sys DH71-19(70,MSD Chicago-Mainstream Sys,DH71-19(70,Harza Engineering Co.,031,Cook,,41.853393,-87.639499,,,test,active,well,,,,1971-10-04,,896,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34183,MSD Chicago-Mainstream Sys DH71-97(Q3,MSD Chicago-Mainstream Sys,DH71-97(Q3,,031,Cook,,41.801948,-87.861195,,,test,active,well,,,,1971-10-04,,846,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34194,MSD Chicago-Mainstream Sys DH71-95(88,MSD Chicago-Mainstream Sys,DH71-95(88,,031,Cook,,41.820981,-87.812931,,,test,active,well,,,,,,836,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34285,Bluff City Quarry B-4,Bluff City Quarry,B-4,,031,Cook,,42.006661,-88.24774,,,test,active,well,,,,2002-12-01,,91,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34334,Firemens Park,Firemens Park,,,031,Cook,,41.472741,-87.645405,,,test,active,well,,,,,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34335,Hamilton Park,Hamilton Park,,,031,Cook,,41.762657,-87.638906,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34336,Bluff City Mine B-07-02,Bluff City Mine,B-07-02,IL Department of Transportatio,031,Cook,,42.005575,-88.257999,,,test,active,well,,,,2002-12-16,,121,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34443,Ned Brown Meadow,Ned Brown Meadow,,Illinois State Geological Survey,031,Cook,,42.048007,-88.018908,,,test,active,well,,,,,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34694,LZUR-05-03 - Forest Preserve,LZUR-05-03 - Forest Preserve,,IL State Geological Survey,031,Cook,,42.135864,-88.091779,,,test,active,well,,,,,,255,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34697,Forest Preserve District of Cook Co STRM-05-01,Forest Preserve District of Cook Co,STRM-05-01,IL State Geological Survey,031,Cook,,42.114359,-88.159474,,,test,active,well,,,,,,258,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34832,LZUR-06-05 / Deer Grove East,LZUR-06-05 / Deer Grove East,,IL State Geological Survey,031,Cook,,42.144809,-88.040275,,,test,active,well,,,,,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34839,BARR-06-01,BARR-06-01,,IL State Geological Survey,031,Cook,,42.139017,-88.218862,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34840,STRM-06-02 Forest Preserve,STRM-06-02 Forest Preserve,,IL State Geological Survey,031,Cook,,42.099227,-88.215114,,,test,active,well,,,,,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34841,Forest Preserve District of Cook Co STRM-06-03,Forest Preserve District of Cook Co,STRM-06-03,IL State Geological Survey,031,Cook,,42.0306,-88.213163,,,test,active,well,,,,,,144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34857,BARR-06-04A,BARR-06-04A,,IL State Geological Survey,031,Cook,,42.144111,-88.207295,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-34858,BARR-06-04B,BARR-06-04B,,IL State Geological Survey,031,Cook,,42.144106,-88.207421,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-35712,"Cicero, City of SB-32","Cicero, City of",SB-32,Steven Baumann,031,Cook,,41.864637,-87.762993,,,test,active,well,,,,2008-04-02,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-35804,Mount Prospect SB-110,Mount Prospect,SB-110,Steven Baumann,031,Cook,,42.06802,-87.945544,,,test,active,well,,,,2008-08-12,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-35805,Mount Prospect SB-130,Mount Prospect,SB-130,Steven Baumann,031,Cook,,42.068021,-87.946354,,,test,active,well,,,,2008-08-12,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-35806,Mount Prospect SB-150,Mount Prospect,SB-150,Steven Baumann,031,Cook,,42.06746,-87.9458,,,test,active,well,,,,2008-08-12,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-35807,"Matteson, City of TP-S1","Matteson, City of",TP-S1,Steven Baumann,031,Cook,,41.506998,-87.714401,,,test,active,well,,,,2008-09-11,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-35808,"Blue Island, City of SB-001","Blue Island, City of",SB-001,Steven Baumann,031,Cook,,41.67693,-87.68044,,,test,active,well,,,,2008-05-09,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-35809,"Chicago, City of SB-002","Chicago, City of",SB-002,Steven Baumann,031,Cook,,41.92937,-87.64895,,,test,active,well,,,,2008-05-15,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-35810,"LaGrange, City of SB-002","LaGrange, City of",SB-002,Steven Baumann,031,Cook,,41.80452,-87.88857,,,test,active,well,,,,2008-05-07,,27,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36077,Moraine View Community College 2,Moraine View Community College,2,Unknown,031,Cook,,41.69588,-87.843,,,test,active,well,,,,1967-01-01,,42,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36078,Moraine View Community College 3,Moraine View Community College,3,Unknown,031,Cook,,41.69594,-87.84076,,,test,active,well,,,,1967-01-01,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36079,Moraine View Community College 4,Moraine View Community College,4,Unknown,031,Cook,,41.69599,-87.83852,,,test,active,well,,,,1967-01-01,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36080,Moraine View Community College 5,Moraine View Community College,5,Unknown,031,Cook,,41.69604,-87.83648,,,test,active,well,,,,1967-01-01,,13,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36081,Moraine View Community College 7,Moraine View Community College,7,Unknown,031,Cook,,41.69506,-87.84186,,,test,active,well,,,,1967-01-01,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36082,Moraine View Community College 8,Moraine View Community College,8,Unknown,031,Cook,,41.69511,-87.8396,,,test,active,well,,,,1967-01-01,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36083,Moraine View Community College 9,Moraine View Community College,9,Unknown,031,Cook,,41.69516,-87.83737,,,test,active,well,,,,1967-01-01,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36084,Moraine View Community College 10,Moraine View Community College,10,Unknown,031,Cook,,41.69413,-87.84516,,,test,active,well,,,,1967-01-01,,28,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36085,Moraine View Community College 11,Moraine View Community College,11,Unknown,031,Cook,,41.6942,-87.84293,,,test,active,well,,,,1967-01-01,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36086,Moraine View Community College 12,Moraine View Community College,12,Unknown,031,Cook,,41.69424,-87.84069,,,test,active,well,,,,1967-01-01,,28,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36087,Moraine View Community College 13,Moraine View Community College,13,Unknown,031,Cook,,41.6943,-87.83844,,,test,active,well,,,,2013-09-04,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36088,Moraine View Community College 14,Moraine View Community College,14,Unknown,031,Cook,,41.69435,-87.83639,,,test,active,well,,,,1967-01-01,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36089,Moraine View Community College 16,Moraine View Community College,16,Unknown,031,Cook,,41.69338,-87.84179,,,test,active,well,,,,1967-01-01,,39,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36090,Moraine View Community College 17,Moraine View Community College,17,Unknown,031,Cook,,41.69344,-87.83954,,,test,active,well,,,,1967-01-01,,37,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36091,Moraine View Community College 18,Moraine View Community College,18,Unknown,031,Cook,,41.69349,-87.83729,,,test,active,well,,,,1967-01-01,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36092,Moraine View Community College 20,Moraine View Community College,20,Unknown,031,Cook,,41.6925,-87.84286,,,test,active,well,,,,1967-01-09,,39,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36093,Moraine View Community College 24,Moraine View Community College,24,Unknown,031,Cook,,41.69082,-87.84278,,,test,active,well,,,,1967-01-01,,42,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36094,Moraine View Community College 26,Moraine View Community College,26,Unknown,031,Cook,,41.69,-87.84163,,,test,active,well,,,,1967-01-01,,26,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36095,Moraine View Community College 28,Moraine View Community College,28,Unknown,031,Cook,,41.68913,-87.84272,,,test,active,well,,,,1967-01-01,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36096,Moraine View Community College 29,Moraine View Community College,29,Unknown,031,Cook,,41.69255,-87.8406,,,test,active,well,,,,1967-01-01,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36097,Moraine View Community College 30,Moraine View Community College,30,Unknown,031,Cook,,41.6926,-87.8386,,,test,active,well,,,,1967-01-01,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36098,Moraine View Community College 31,Moraine View Community College,31,Unknown,031,Cook,,41.69173,-87.83946,,,test,active,well,,,,1967-01-01,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36099,Moraine View Community College 32,Moraine View Community College,32,Unknown,031,Cook,,41.69086,-87.84055,,,test,active,well,,,,1967-01-01,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36100,Moraine View Community College 33,Moraine View Community College,33,Unknown,031,Cook,,41.6909,-87.83853,,,test,active,well,,,,1967-01-01,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36101,Moraine View Community College 34,Moraine View Community College,34,Unknown,031,Cook,,41.69005,-87.83938,,,test,active,well,,,,1967-01-01,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36102,Moraine View Community College 35,Moraine View Community College,35,Unknown,031,Cook,,41.68917,-87.84046,,,test,active,well,,,,1967-01-01,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36103,Moraine View Community College 36,Moraine View Community College,36,Unknown,031,Cook,,41.68922,-87.83847,,,test,active,well,,,,1967-01-01,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36104,Moraine View Community College B-2,Moraine View Community College,B-2,,031,Cook,,41.6919,-87.841767,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36105,Moraine View Community College S-1,Moraine View Community College,S-1,,031,Cook,,41.69175,-87.84295,,,test,active,well,,,,1967-01-01,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36106,Moraine View Community College S-4,Moraine View Community College,S-4,,031,Cook,,41.691717,-87.841733,,,test,active,well,,,,1967-01-01,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36107,Moraine View Community College S-8,Moraine View Community College,S-8,,031,Cook,,41.691633,-87.841433,,,test,active,well,,,,1967-01-01,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36108,Moraine View Community College S-11,Moraine View Community College,S-11,,031,Cook,,41.6914,-87.841433,,,test,active,well,,,,1967-01-01,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36109,Moraine View Community College S-13,Moraine View Community College,S-13,,031,Cook,,41.691267,-87.842217,,,test,active,well,,,,1967-01-01,,46,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36110,Moraine View Community College S-16,Moraine View Community College,S-16,,031,Cook,,41.691083,-87.842917,,,test,active,well,,,,1967-01-01,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36111,Moraine View Community College S-17,Moraine View Community College,S-17,,031,Cook,,41.691083,-87.8423,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36112,Moraine View Community College S-3,Moraine View Community College,S-3,,031,Cook,,41.69175,-87.84205,,,test,active,well,,,,1967-01-01,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36492,Morraine Valley Comm. College MVCC-1,Morraine Valley Comm. College,MVCC-1,,031,Cook,,41.689428,-87.844878,,,test,active,well,,,,,,33,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36493,Morraine Valley Comm. College MVCC-2,Morraine Valley Comm. College,MVCC-2,,031,Cook,,41.692813,-87.843168,,,test,active,well,,,,,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36494,Morraine Valley Comm. College MVCC-2A,Morraine Valley Comm. College,MVCC-2A,,031,Cook,,41.692814,-87.843315,,,test,active,well,,,,,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36495,Morriaine Valley Comm. College MVCC-3,Morriaine Valley Comm. College,MVCC-3,,031,Cook,,41.690295,-87.842769,,,test,active,well,,,,,,32,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36632,,,,IL State Geological Survey,031,Cook,,41.707248,-87.875646,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36633,,,,IL State Geological Survey,031,Cook,,41.704424,-87.897824,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-36885,Proposed Elementary School 6,Proposed Elementary School,6,IL Drilling & Testing Company,031,Cook,,41.774096,-87.601077,,,test,active,well,,,,1962-04-03,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-44381,Tinley Park,Tinley Park,,IL State Geological Survey,031,Cook,,41.573473,-87.763783,,,test,active,well,,,,2018-07-11,,98,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-44382,Yankee Woods,Yankee Woods,,IL State Geological Survey,031,Cook,,41.592632,-87.755986,,,test,active,well,,,,2018-07-11,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48262,Kostner Park M1,Kostner Park,M1,IL State Geological Survey,031,Cook,,41.61822,-87.7279,,,test,active,well,,,,2018-07-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48263,Bremen High School M2,Bremen High School,M2,IL State Geological Survey,031,Cook,,41.6142,-87.71672,,,test,active,well,,,,2018-07-27,,5,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48264,Bremen Heights Park M3,Bremen Heights Park,M3,IL State Geological Survey,031,Cook,,41.62824,-87.7288,,,test,active,well,,,,2018-08-22,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48265,Spaulding School M4,Spaulding School,M4,IL State Geological Survey,031,Cook,,41.6224,-87.7009,,,test,active,well,,,,2018-08-01,,5,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48266,Midlothian Park District M5,Midlothian Park District,M5,IL State Geological Survey,031,Cook,,41.6299,-87.6999,,,test,active,well,,,,2018-08-02,,4,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48267,Memorial Park CC-1,Memorial Park,CC-1,IL State Geological Survey,031,Cook,,41.61809,-87.53204,,,test,active,well,,,,2018-08-15,,5,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48268,Thorton Fractional North High Schoo CC-2,Thorton Fractional North High Schoo,CC-2,IL State Geological Survey,031,Cook,,41.61269,-87.5458,,,test,active,well,,,,2018-08-09,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48269,Caroline Sibley School CC-4,Caroline Sibley School,CC-4,IL State Geological Survey,031,Cook,,41.62311,-87.56182,,,test,active,well,,,,2018-08-15,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48270,Dirksen Middle School CC-5,Dirksen Middle School,CC-5,IL State Geological Survey,031,Cook,,41.61564,-87.56622,,,test,active,well,,,,2018-08-10,,6,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48271,Downey Park CC-6,Downey Park,CC-6,IL State Geological Survey,031,Cook,,41.62806,-87.57406,,,test,active,well,,,,2018-08-16,,5,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48272,Huntington Drive CC-7,Huntington Drive,CC-7,IL State Geological Survey,031,Cook,,41.58701,-87.56447,,,test,active,well,,,,2018-09-21,,6,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48294,Lake Michigan 1153(NW-1),Lake Michigan,1153(NW-1),,031,Cook,,42.064722,-87.670556,,,test,active,well,,,,1976-07-30,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48295,Lake Michigan 1154(NW-2),Lake Michigan,1154(NW-2),,031,Cook,,42.065833,-87.667778,,,test,active,well,,,,1976-07-30,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48296,Lake Michigan 1155(NW-3),Lake Michigan,1155(NW-3),,031,Cook,,42.0675,-87.666111,,,test,active,well,,,,1976-07-30,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48297,Lake Michigan 1156(NW-4),Lake Michigan,1156(NW-4),,031,Cook,,42.050556,-87.6675,,,test,active,well,,,,,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48298,Lake Michigan 1157(NW-5),Lake Michigan,1157(NW-5),,031,Cook,,42.046389,-87.664167,,,test,active,well,,,,1976-07-30,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48299,Lake Michigan (Wilm-1) 1158,Lake Michigan (Wilm-1),1158,,031,Cook,,42.080556,-87.682778,,,test,active,well,,,,1976-07-30,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48300,Lake Michigan (Wilm-2) 1159,Lake Michigan (Wilm-2),1159,,031,Cook,,42.078333,-87.678611,,,test,active,well,,,,1976-07-30,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48301,Lake Michigan (Wilm-3) 1160,Lake Michigan (Wilm-3),1160,,031,Cook,,42.075833,-87.678611,,,test,active,well,,,,1976-07-30,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48302,Lake Michigan (Wilm-4) 1161,Lake Michigan (Wilm-4),1161,,031,Cook,,42.0825,-87.681944,,,test,active,well,,,,1976-04-30,,27,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48303,Lake Michigan 928,Lake Michigan,928,,031,Cook,,41.878333,-87.368333,,,test,active,well,,,,1972-10-13,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48304,"Lake Michigan 11-3""",Lake Michigan,"11-3""",,031,Cook,,41.981667,-87.111667,,,test,active,well,,,,1969-06-16,,205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48305,Lake Michigan 19,Lake Michigan,19,,031,Cook,,41.696667,-87.296667,,,test,active,well,,,,1969-06-16,,58,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48306,Lake Michigan 121,Lake Michigan,121,,031,Cook,,42.088333,-87.095,,,test,active,well,,,,1969-09-01,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48307,Lake Michigan 122,Lake Michigan,122,,031,Cook,,42.038333,-87.108333,,,test,active,well,,,,1969-09-12,,218,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48308,Lake Michigan 137,Lake Michigan,137,,031,Cook,,42.0,-87.27,,,test,active,well,,,,1969-09-12,,169,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48309,Lake Michigan 140,Lake Michigan,140,,031,Cook,,42.146667,-87.356667,,,test,active,well,,,,1969-09-01,,204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48310,Lake Michigan 201,Lake Michigan,201,,031,Cook,,41.845,-87.161667,,,test,active,well,,,,1970-06-27,,186,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48311,Lake Michigan 202,Lake Michigan,202,,031,Cook,,42.045,-87.34,,,test,active,well,,,,1970-06-27,,177,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48312,Lake Michigan 203,Lake Michigan,203,,031,Cook,,42.101667,-87.273333,,,test,active,well,,,,1970-06-27,,236,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48313,Lake Michigan 828,Lake Michigan,828,,031,Cook,,42.128333,-87.39,,,test,active,well,,,,1971-07-01,,202,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48314,Lake Michigan 829,Lake Michigan,829,,031,Cook,,42.128333,-87.115,,,test,active,well,,,,1971-07-01,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48315,Lake Michigan 838,Lake Michigan,838,,031,Cook,,42.045,-87.036667,,,test,active,well,,,,1971-07-01,,256,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48316,Lake Michigan 839,Lake Michigan,839,,031,Cook,,42.045,-87.195,,,test,active,well,,,,1971-07-01,,178,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48317,Lake Michigan 852,Lake Michigan,852,,031,Cook,,41.961667,-87.038333,,,test,active,well,,,,1971-07-01,,191,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48366,Lake Michigan 1090,Lake Michigan,1090,,031,Cook,,42.128333,-87.05,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48367,Lake Michigan 1091,Lake Michigan,1091,,031,Cook,,42.128333,-87.166667,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48368,Lake Michigan 1092,Lake Michigan,1092,,031,Cook,,42.128333,-87.283333,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48369,Lake Michigan 1093,Lake Michigan,1093,,031,Cook,,42.128333,-87.4,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48370,Lake Michigan E-2,Lake Michigan,E-2,,031,Cook,,41.731667,-87.358333,,,test,active,well,,,,1975-08-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48371,Lake Michigan E-4,Lake Michigan,E-4,,031,Cook,,41.913333,-87.363889,,,test,active,well,,,,1975-08-04,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48372,Lake Michigan E-6,Lake Michigan,E-6,,031,Cook,,42.093333,-87.362778,,,test,active,well,,,,1975-08-04,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48373,Lake Michigan C-6,Lake Michigan,C-6,,031,Cook,,42.0925,-87.604722,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48374,Lake Michigan D-5,Lake Michigan,D-5,,031,Cook,,42.003333,-87.483056,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48375,Lake Michigan D-3,Lake Michigan,D-3,,031,Cook,,41.829167,-87.48,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48376,Lake Michigan F-1,Lake Michigan,F-1,,031,Cook,,41.641667,-87.239167,,,test,active,well,,,,1975-08-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48377,Lake Michigan G-2,Lake Michigan,G-2,,031,Cook,,41.733333,-87.120833,,,test,active,well,,,,1975-08-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48380,Lake Michigan G-4,Lake Michigan,G-4,,031,Cook,,41.912778,-87.122222,,,test,active,well,,,,1975-08-04,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48381,Lake Michigan F-3,Lake Michigan,F-3,,031,Cook,,41.821667,-87.243333,,,test,active,well,,,,1975-08-04,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48382,Lake Michigan F-5,Lake Michigan,F-5,,031,Cook,,42.005556,-87.241667,,,test,active,well,,,,1975-08-04,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48383,Lake Michigan G-6,Lake Michigan,G-6,,031,Cook,,42.094444,-87.120833,,,test,active,well,,,,1975-08-04,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48395,Lake Michigan 9,Lake Michigan,9,,031,Cook,,41.856666,-87.013333,,,test,active,well,,,,1969-06-16,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48396,Lake Michigan 10,Lake Michigan,10,,031,Cook,,41.906666,-87.053333,,,test,active,well,,,,1969-06-16,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48397,Lake Michigan 12,Lake Michigan,12,,031,Cook,,41.919166,-87.178333,,,test,active,well,,,,1969-06-16,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48398,Lake Michigan 13,Lake Michigan,13,,031,Cook,,41.856666,-87.178333,,,test,active,well,,,,1969-06-16,,122,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48399,Lake Michigan 14,Lake Michigan,14,,031,Cook,,41.798333,-87.178333,,,test,active,well,,,,1969-06-16,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48400,Lake Michigan 15,Lake Michigan,15,,031,Cook,,41.7375,-87.178333,,,test,active,well,,,,1969-06-16,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48401,Lake Michigan 16,Lake Michigan,16,,031,Cook,,41.711666,-87.178333,,,test,active,well,,,,1969-06-16,,67,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48402,Lake Michigan 17,Lake Michigan,17,,031,Cook,,41.706666,-87.216667,,,test,active,well,,,,1969-06-16,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48403,Lake Michigan 18,Lake Michigan,18,,031,Cook,,41.7525,-87.258333,,,test,active,well,,,,1969-06-16,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48404,Lake Michigan 20,Lake Michigan,20,,031,Cook,,41.693333,-87.34,,,test,active,well,,,,1969-06-16,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48405,Lake Michigan 21,Lake Michigan,21,,031,Cook,,41.688333,-87.381667,,,test,active,well,,,,1969-06-16,,38,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48406,Lake Michigan 22,Lake Michigan,22,,031,Cook,,41.753333,-87.491667,,,test,active,well,,,,1969-06-16,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48407,Lake Michigan 23,Lake Michigan,23,,031,Cook,,41.761666,-87.455,,,test,active,well,,,,1969-06-16,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48408,Lake Michigan 24,Lake Michigan,24,,031,Cook,,41.771666,-87.418333,,,test,active,well,,,,1969-06-16,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48409,Lake Michigan 25,Lake Michigan,25,,031,Cook,,41.781666,-87.383333,,,test,active,well,,,,1969-06-16,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48410,Lake Michigan 26,Lake Michigan,26,,031,Cook,,41.803333,-87.31,,,test,active,well,,,,1969-06-16,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48411,Lake Michigan 28,Lake Michigan,28,,031,Cook,,41.866666,-87.37,,,test,active,well,,,,1969-06-16,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48412,Lake Michigan 29,Lake Michigan,29,,031,Cook,,41.8525,-87.445,,,test,active,well,,,,1969-06-16,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48413,Lake Michigan 30,Lake Michigan,30,,031,Cook,,41.836666,-87.505,,,test,active,well,,,,1969-06-16,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48414,Lake Michigan 31,Lake Michigan,31,,031,Cook,,41.829166,-87.56,,,test,active,well,,,,1969-06-16,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48415,Lake Michigan 32,Lake Michigan,32,,031,Cook,,41.911666,-87.518333,,,test,active,well,,,,1969-06-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48416,Lake Michigan 33,Lake Michigan,33,,031,Cook,,41.92,-87.48,,,test,active,well,,,,1969-06-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48417,Lake Michigan 34,Lake Michigan,34,,031,Cook,,41.925,-87.445,,,test,active,well,,,,1969-06-16,,62,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48418,Lake Michigan 36,Lake Michigan,36,,031,Cook,,41.955,-87.29,,,test,active,well,,,,1969-06-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48419,Lake Michigan 37,Lake Michigan,37,,031,Cook,,42.018333,-87.336667,,,test,active,well,,,,1969-06-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48420,Lake Michigan 38,Lake Michigan,38,,031,Cook,,42.054166,-87.363333,,,test,active,well,,,,1969-06-16,,178,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48421,Lake Michigan 39,Lake Michigan,39,,031,Cook,,42.06,-87.445,,,test,active,well,,,,1969-06-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48422,Lake Michigan 40,Lake Michigan,40,,031,Cook,,42.06666,-87.525,,,test,active,well,,,,1969-06-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48423,Lake Michigan 41,Lake Michigan,41,,031,Cook,,42.07,-87.6,,,test,active,well,,,,1969-06-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48424,Lake Michigan 42,Lake Michigan,42,,031,Cook,,42.071666,-87.638333,,,test,active,well,,,,1969-06-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48427,Lake Michigan 63,Lake Michigan,63,,031,Cook,,41.815,-87.008333,,,test,active,well,,,,1969-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48428,Lake Michigan 64,Lake Michigan,64,,031,Cook,,41.858333,-87.05,,,test,active,well,,,,1969-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48433,Lake Michigan 69,Lake Michigan,69,,031,Cook,,41.726667,-87.036667,,,test,active,well,,,,1969-07-30,,57,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48434,Lake Michigan 70,Lake Michigan,70,,031,Cook,,41.72,-87.095,,,test,active,well,,,,1969-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48435,Lake Michigan 71,Lake Michigan,71,,031,Cook,,41.718333,-87.148333,,,test,active,well,,,,1969-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48436,Lake Michigan 72,Lake Michigan,72,,031,Cook,,41.758333,-87.175,,,test,active,well,,,,1969-07-30,,79,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48437,Lake Michigan 73,Lake Michigan,73,,031,Cook,,41.791667,-87.2,,,test,active,well,,,,1969-07-30,,93,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48438,Lake Michigan 74,Lake Michigan,74,,031,Cook,,41.836667,-87.226666,,,test,active,well,,,,1969-07-30,,93,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48439,Lake Michigan 75,Lake Michigan,75,,031,Cook,,41.87,-87.258333,,,test,active,well,,,,1969-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48440,Lake Michigan 76,Lake Michigan,76,,031,Cook,,41.913333,-87.28,,,test,active,well,,,,1969-07-30,,110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48459,Lake Michigan 77,Lake Michigan,77,,031,Cook,,41.951667,-87.308333,,,test,active,well,,,,1969-07-30,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48460,Lake Michigan 78,Lake Michigan,78,,031,Cook,,41.991667,-87.335,,,test,active,well,,,,1969-07-30,,147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48461,Lake Michigan 79,Lake Michigan,79,,031,Cook,,42.028333,-87.363333,,,test,active,well,,,,1969-07-30,,156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48462,Lake Michigan 80,Lake Michigan,80,,031,Cook,,42.066667,-87.388333,,,test,active,well,,,,1969-07-30,,156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48463,Lake Michigan 81,Lake Michigan,81,,031,Cook,,42.108333,-87.416667,,,test,active,well,,,,1969-07-30,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48468,Lake Michigan 120,Lake Michigan,120,,031,Cook,,42.146667,-87.081667,,,test,active,well,,,,1969-09-12,,259,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48469,Lake Michigan 123,Lake Michigan,123,,031,Cook,,42.033333,-87.028333,,,test,active,well,,,,1969-09-12,,226,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48475,Lake Michigan 129,Lake Michigan,129,,031,Cook,,41.76,-87.043333,,,test,active,well,,,,1969-09-12,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48476,Lake Michigan 130,Lake Michigan,130,,031,Cook,,41.778333,-87.101667,,,test,active,well,,,,1969-09-12,,72,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48477,Lake Michigan 131,Lake Michigan,131,,031,Cook,,41.81,-87.128333,,,test,active,well,,,,1969-09-12,,92,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48478,Lake Michigan 132,Lake Michigan,132,,031,Cook,,41.848333,-87.156667,,,test,active,well,,,,1969-09-12,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48479,Lake Michigan 133,Lake Michigan,133,,031,Cook,,41.886667,-87.183333,,,test,active,well,,,,1969-09-12,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48480,Lake Michigan 134,Lake Michigan,134,,031,Cook,,41.9,-87.193333,,,test,active,well,,,,1969-09-12,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48481,Lake Michigan 135,Lake Michigan,135,,031,Cook,,41.925,-87.213333,,,test,active,well,,,,1969-09-12,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48482,Lake Michigan 136,Lake Michigan,136,,031,Cook,,41.963333,-87.241667,,,test,active,well,,,,1969-09-12,,145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48483,Lake Michigan 138,Lake Michigan,138,,031,Cook,,42.038333,-87.296667,,,test,active,well,,,,1969-09-12,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48484,Lake Michigan 139,Lake Michigan,139,,031,Cook,,42.075,-87.325,,,test,active,well,,,,1969-09-12,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48491,Lake Michigan 191,Lake Michigan,191,,031,Cook,,41.89,-87.131667,,,test,active,well,,,,1970-06-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48492,Lake Michigan 192,Lake Michigan,192,,031,Cook,,41.828333,-87.288333,,,test,active,well,,,,1970-06-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48493,Lake Michigan 193,Lake Michigan,193,,031,Cook,,41.803333,-87.358333,,,test,active,well,,,,1970-06-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48494,Lake Michigan 194,Lake Michigan,194,,031,Cook,,41.778333,-87.428333,,,test,active,well,,,,1970-06-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48495,Lake Michigan 195,Lake Michigan,195,,031,Cook,,41.766667,-87.466667,,,test,active,well,,,,1970-06-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48496,Lake Michigan 196,Lake Michigan,196,,031,Cook,,41.751667,-87.496667,,,test,active,well,,,,1970-06-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48497,Lake Michigan 197,Lake Michigan,197,,031,Cook,,41.896667,-87.423333,,,test,active,well,,,,1970-06-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48498,Lake Michigan 198,Lake Michigan,198,,031,Cook,,41.906667,-87.533333,,,test,active,well,,,,1970-06-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48499,Lake Michigan 199,Lake Michigan,199,,031,Cook,,41.916667,-87.478333,,,test,active,well,,,,1970-06-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48500,Lake Michigan 200,Lake Michigan,200,,031,Cook,,41.93,-87.423333,,,test,active,well,,,,1970-06-27,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48516,Lake Michigan 272,Lake Michigan,272,,031,Cook,,41.674333,-87.103167,,,test,active,well,,,,1970-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48517,Lake Michigan 273,Lake Michigan,273,,031,Cook,,41.670833,-87.1785,,,test,active,well,,,,1970-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48518,Lake Michigan 274,Lake Michigan,274,,031,Cook,,41.644333,-87.320833,,,test,active,well,,,,1970-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48519,Lake Michigan 275,Lake Michigan,275,,031,Cook,,41.656833,-87.3925,,,test,active,well,,,,1970-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48520,Lake Michigan 276,Lake Michigan,276,,031,Cook,,41.71,-87.476833,,,test,active,well,,,,1970-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48521,Lake Michigan 277,Lake Michigan,277,,031,Cook,,41.782,-87.5235,,,test,active,well,,,,1970-07-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48522,Lake Michigan 278,Lake Michigan,278,,031,Cook,,41.899167,-87.573667,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48523,Lake Michigan 279,Lake Michigan,279,,031,Cook,,41.925833,-87.526167,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48524,Lake Michigan 280,Lake Michigan,280,,031,Cook,,41.95,-87.476667,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48525,Lake Michigan 281,Lake Michigan,281,,031,Cook,,41.978333,-87.430833,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48526,Lake Michigan 282,Lake Michigan,282,,031,Cook,,42.003333,-87.384167,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48527,Lake Michigan 283,Lake Michigan,283,,031,Cook,,42.073333,-87.26,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48528,Lake Michigan 284,Lake Michigan,284,,031,Cook,,42.004167,-87.2275,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48529,Lake Michigan 285,Lake Michigan,285,,031,Cook,,41.935,-87.1935,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48530,Lake Michigan 286,Lake Michigan,286,,031,Cook,,41.8685,-87.160833,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48531,Lake Michigan 287,Lake Michigan,287,,031,Cook,,41.817833,-87.3025,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48532,Lake Michigan 288,Lake Michigan,288,,031,Cook,,41.798333,-87.356667,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48533,Lake Michigan 289,Lake Michigan,289,,031,Cook,,41.795333,-87.409167,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48534,Lake Michigan 290,Lake Michigan,290,,031,Cook,,41.760167,-87.46,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48535,Lake Michigan 291,Lake Michigan,291,,031,Cook,,41.827,-87.520833,,,test,active,well,,,,1970-07-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48536,Lake Michigan 345,Lake Michigan,345,,031,Cook,,42.155,-87.158333,,,test,active,well,,,,1970-09-02,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48537,Lake Michigan 346,Lake Michigan,346,,031,Cook,,42.075,-87.246667,,,test,active,well,,,,1970-09-02,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48538,Lake Michigan 347,Lake Michigan,347,,031,Cook,,41.981667,-87.445,,,test,active,well,,,,1970-09-02,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48539,Lake Michigan 348,Lake Michigan,348,,031,Cook,,41.936667,-87.516667,,,test,active,well,,,,1970-09-02,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48540,Lake Michigan 349,Lake Michigan,349,,031,Cook,,41.908333,-87.545,,,test,active,well,,,,1970-09-02,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48541,Lake Michigan 350,Lake Michigan,350,,031,Cook,,41.891667,-87.588333,,,test,active,well,,,,1970-09-02,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48542,Lake Michigan 351,Lake Michigan,351,,031,Cook,,41.83,-87.558333,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48543,Lake Michigan 352,Lake Michigan,352,,031,Cook,,41.783333,-87.52,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48544,Lake Michigan 353,Lake Michigan,353,,031,Cook,,41.713333,-87.468333,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48545,Lake Michigan 354,Lake Michigan,354,,031,Cook,,41.688333,-87.381667,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48546,Lake Michigan 355,Lake Michigan,355,,031,Cook,,41.66,-87.406667,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48547,Lake Michigan 356,Lake Michigan,356,,031,Cook,,41.636667,-87.308333,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48548,Lake Michigan 357,Lake Michigan,357,,031,Cook,,41.713333,-87.381667,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48549,Lake Michigan 358,Lake Michigan,358,,031,Cook,,41.771667,-87.41,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48550,Lake Michigan 359,Lake Michigan,359,,031,Cook,,41.863333,-87.471667,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48551,Lake Michigan 360,Lake Michigan,360,,031,Cook,,41.973333,-87.55,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48552,Lake Michigan 361,Lake Michigan,361,,031,Cook,,42.058333,-87.613333,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48553,Lake Michigan 362,Lake Michigan,362,,031,Cook,,42.105,-87.646667,,,test,active,well,,,,1970-09-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48767,Palos Park PP01-19,Palos Park,PP01-19,Illinois State Geological Survey,031,Cook,,41.66463,-87.86216,,,test,active,well,,,,2019-08-20,,92,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48768,Palos Park Quad PP02-19,Palos Park Quad,PP02-19,ISGS,031,Cook,,41.722403,-87.850592,,,test,active,well,,,,2019-08-23,,154,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48815,Rubio Woods PP-03-19,Rubio Woods,PP-03-19,IL State Geological Survey,031,Cook,,41.64474,-87.76463,,,test,active,well,,,,2019-08-01,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48816,Rubio Woods PP-04-19,Rubio Woods,PP-04-19,IL State Geological Survey,031,Cook,,41.64122,-87.7625,,,test,active,well,,,,2019-08-01,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48817,Rubio Woods PP-05-19,Rubio Woods,PP-05-19,IL State Geological Survey,031,Cook,,41.64315,-87.76191,,,test,active,well,,,,2019-08-01,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48818,Rubio Woods PP-06-19,Rubio Woods,PP-06-19,IL State Geological Survey,031,Cook,,41.64008,-87.7659,,,test,active,well,,,,2019-08-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48819,McMahon Woods PP-07-19,McMahon Woods,PP-07-19,IL State Geological Survey,031,Cook,,41.69522,-87.86586,,,test,active,well,,,,2019-08-01,,39,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48820,Crooked Creek PP-08-19,Crooked Creek,PP-08-19,IL State Geological Survey,031,Cook,,41.70069,-87.85245,,,test,active,well,,,,2019-08-01,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48821,Bachelor's Grove PP-09-19,Bachelor's Grove,PP-09-19,IL State Geological Survey,031,Cook,,41.63278,-87.78519,,,test,active,well,,,,2019-08-01,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-48828,Rudio Woods PP-10-19,Rudio Woods,PP-10-19,IL State Geological Survey,031,Cook,,41.63847,-87.76747,,,test,active,well,,,,2019-08-01,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49670,Plot M TH-1,Plot M,TH-1,,031,Cook,,41.7073,-87.910859,,,test,active,well,,,,1976-03-31,,41,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49671,Plot M TH-2,Plot M,TH-2,,031,Cook,,41.707507,-87.910531,,,test,active,well,,,,1976-04-06,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49672,Plot M TH-3,Plot M,TH-3,IL Department of Transportation,031,Cook,,41.707574,-87.910339,,,test,active,well,,,,1976-04-07,,41,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49674,Plot M TH-5,Plot M,TH-5,,031,Cook,,41.70803,-87.910288,,,test,active,well,,,,1976-04-08,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49675,Plot M TH-6,Plot M,TH-6,,031,Cook,,41.707219,-87.910209,,,test,active,well,,,,1976-04-05,,42,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49676,Plot M TH-7,Plot M,TH-7,,031,Cook,,41.706969,-87.910754,,,test,active,well,,,,1976-04-02,,42,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49677,Plot M TH-8,Plot M,TH-8,,031,Cook,,41.706436,-87.911175,,,test,active,well,,,,1976-04-08,,41,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49678,Plot M TH-9,Plot M,TH-9,,031,Cook,,41.707574,-87.910339,,,test,active,well,,,,1976-04-28,,43,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49679,Plot M TH-10,Plot M,TH-10,,031,Cook,,41.706984,-87.910636,,,test,active,well,,,,1976-04-26,,43,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49680,Plot M TH-11,Plot M,TH-11,,031,Cook,,41.707574,-87.910339,,,test,active,well,,,,1977-09-07,,127,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49681,Plot M TW-21,Plot M,TW-21,,031,Cook,,41.705807,-87.910302,,,test,active,well,,,,1976-10-01,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49682,Plot M TH-22,Plot M,TH-22,,031,Cook,,41.707326,-87.910507,,,test,active,well,,,,1977-04-18,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49683,Plot M TH-23,Plot M,TH-23,,031,Cook,,41.707278,-87.910492,,,test,active,well,,,,,,101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49684,Plot M TH-24,Plot M,TH-24,,031,Cook,,41.707504,-87.910566,,,test,active,well,,,,1978-05-03,,127,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49685,Plot M TH-25,Plot M,TH-25,,031,Cook,,41.70754,-87.911194,,,test,active,well,,,,1979-10-05,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49686,Plot M TH-26,Plot M,TH-26,,031,Cook,,41.70755,-87.910814,,,test,active,well,,,,1979-10-09,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49687,Plot M TH-27,Plot M,TH-27,,031,Cook,,41.707987,-87.911485,,,test,active,well,,,,1979-09-27,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49688,Plot M TH-28,Plot M,TH-28,,031,Cook,,41.707999,-87.911128,,,test,active,well,,,,1979-10-03,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49689,Plot M TH-29,Plot M,TH-29,,031,Cook,,41.708028,-87.910594,,,test,active,well,,,,1979-09-25,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49690,Plot M TH-30,Plot M,TH-30,,031,Cook,,41.708056,-87.910114,,,test,active,well,,,,1979-10-03,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49691,Plot M TH-33,Plot M,TH-33,,031,Cook,,41.706988,-87.910514,,,test,active,well,,,,1980-06-11,,90,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49692,Plot M TH-35,Plot M,TH-35,,031,Cook,,41.707794,-87.910419,,,test,active,well,,,,1980-06-23,,110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-49693,Plot M TH-36,Plot M,TH-36,,031,Cook,,41.707549,-87.91079,,,test,active,well,,,,1980-06-30,,127,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51769,"Lansing, IL CC-21-01","Lansing, IL",CC-21-01,Illinois State Geological Survey,031,Cook,,41.568358,-87.537532,,,test,active,well,,,,,,74,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51770,"Lansing, IL CC-21-02","Lansing, IL",CC-21-02,Illinois State Geological Survey,031,Cook,,41.564066,-87.533718,,,test,active,well,,,,,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51771,CC-21-03,,CC-21-03,,031,Cook,,41.557222,-87.526021,,,test,active,well,,,,,,64,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51772,CC-21-04,,CC-21-04,,031,Cook,,41.542877,-87.550537,,,test,active,well,,,,,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51773,CC-21-05,,CC-21-05,,031,Cook,,41.593564,-87.549307,,,test,active,well,,,,,,59,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51774,CC-21-06,,CC-21-06,,031,Cook,,41.579104,-87.549096,,,test,active,well,,,,,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51779,CC-21-15,CC-21-15,,,031,Cook,,41.604393,-87.554413,,,test,active,well,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51780,Dixmoor Playlot BLI-P1,Dixmoor Playlot,BLI-P1,IL State Geol Survey,031,Cook,,41.63448,-87.660712,,,test,active,well,,,,2021-05-10,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51781,Kickapoo Meadows BLI-P2,Kickapoo Meadows,BLI-P2,IL State Geol Survey,031,Cook,,41.633112,-87.646803,,,test,active,well,,,,2020-05-10,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51782,Whistler Woods BLI-P3,Whistler Woods,BLI-P3,IL State Geol Survey,031,Cook,,41.652127,-87.639666,,,test,active,well,,,,2021-05-10,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51783,"12247 S 44th Pl, Alsip BLI-P4","12247 S 44th Pl, Alsip",BLI-P4,IL State Geol Survey,031,Cook,,41.671487,-87.729547,,,test,active,well,,,,2021-05-10,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51784,Alsip Fire Dept. BLI-P5,Alsip Fire Dept.,BLI-P5,IL State Geol Survey,031,Cook,,41.675062,-87.750369,,,test,active,well,,,,2021-05-11,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51785,Apollo Park District Maintenance BLI-P6,Apollo Park District Maintenance,BLI-P6,IL State Geol Survey,031,Cook,,41.664961,-87.728487,,,test,active,well,,,,2021-05-11,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51786,Apollo Park District Playground BLI-P7,Apollo Park District Playground,BLI-P7,IL State Geol Survey,031,Cook,,41.666023,-87.727208,,,test,active,well,,,,2021-05-11,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51787,Anderson Park BLI-P8,Anderson Park,BLI-P8,IL State Geol Survey,031,Cook,,41.680044,-87.722526,,,test,active,well,,,,2021-05-11,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51788,Yukich Field BLI-P9,Yukich Field,BLI-P9,IL State Geol Survey,031,Cook,,41.733355,-87.705509,,,test,active,well,,,,2021-05-11,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51790,50-Acre Park BLI-P11,50-Acre Park,BLI-P11,,031,Cook,,41.726648,-87.687393,,,test,active,well,,,,2021-05-12,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51791,50-Acre Park BLI-P12,50-Acre Park,BLI-P12,IL State Geological Survey,031,Cook,,41.723663,-87.69175,,,test,active,well,,,,2021-05-12,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51792,Dan Ryan Woods Visitor Center BLI-P13,Dan Ryan Woods Visitor Center,BLI-P13,IL State Geological Survey,031,Cook,,41.736255,-87.681721,,,test,active,well,,,,2021-05-12,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51794,Major Taylor Bike Trail BLI-P15,Major Taylor Bike Trail,BLI-P15,IL State Geological Survey,031,Cook,,41.729498,-87.66776,,,test,active,well,,,,2021-05-12,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51795,Mt Greenwood Park BLI-P16CPT,Mt Greenwood Park,BLI-P16CPT,IL State Geological Survey,031,Cook,,41.687728,-87.715429,,,test,active,well,,,,2021-06-07,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51796,Mt Greenwood Park BLI-P17,Mt Greenwood Park,BLI-P17,IL State Geological Survey,031,Cook,,41.687982,-87.715544,,,test,active,well,,,,2021-06-07,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51797,Mt Greenwood Park BLI-P18,Mt Greenwood Park,BLI-P18,IL State Geological Survey,031,Cook,,41.68794,-87.715559,,,test,active,well,,,,2021-06-07,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51798,Mt Greenwood Park BLI-P19,Mt Greenwood Park,BLI-P19,IL State Geological Survey,031,Cook,,41.688684,-87.710869,,,test,active,well,,,,2021-06-07,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51799,Dan Ryan Woods North BLI-P20,Dan Ryan Woods North,BLI-P20,IL State Geological Survey,031,Cook,,41.743452,-87.679778,,,test,active,well,,,,2021-06-07,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51800,West Chatham Park BLI-P21,West Chatham Park,BLI-P21,IL State Geological Survey,031,Cook,,41.744369,-87.633866,,,test,active,well,,,,2021-06-08,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51801,Mahalia Jackson Park BLI-P22CPT,Mahalia Jackson Park,BLI-P22CPT,IL State Geological Survey,031,Cook,,41.742901,-87.638769,,,test,active,well,,,,2021-06-08,,37,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51802,Foster Park BLI-P23CPT,Foster Park,BLI-P23CPT,IL State Geological Survey,031,Cook,,41.74299,-87.659324,,,test,active,well,,,,2021-06-08,,39,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51804,Major Taylor BIke Trail & 115th BLI-P26CPT,Major Taylor BIke Trail & 115th,BLI-P26CPT,IL State Geological Survey,031,Cook,,41.684798,-87.64517,,,test,active,well,,,,2021-06-08,,47,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51805,Major Taylor Bike Trail & 126th BLI-P27CPT,Major Taylor Bike Trail & 126th,BLI-P27CPT,IL State Geological Survey,031,Cook,,41.664364,-87.63486,,,test,active,well,,,,2021-06-09,,48,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51806,Kennedy Park BLI-P28,Kennedy Park,BLI-P28,IL State Geological Survey,031,Cook,,41.687927,-87.68557,,,test,active,well,,,,2021-06-09,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51807,Major Taylor Bike Trail & 107th BLI-P29CPT,Major Taylor Bike Trail & 107th,BLI-P29CPT,IL State Geological Survey,031,Cook,,41.699269,-87.652435,,,test,active,well,,,,2021-06-09,,46,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51808,Mt Greenwood Park BLI-P30CPT,Mt Greenwood Park,BLI-P30CPT,IL State Geological Survey,031,Cook,,41.684625,-87.715218,,,test,active,well,,,,2021-06-09,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51926,"Plum Creek, Forest Preserve PC1","Plum Creek, Forest Preserve",PC1,Unknown,031,Cook,,41.490658,-87.5344,,,test,active,well,,,,2015-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51927,Plum Creek Forest Preserve PC2,Plum Creek Forest Preserve,PC2,Unknown,031,Cook,,41.49067,-87.53422,,,test,active,well,,,,2015-01-01,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51928,Plum Creek Forest Preserve PC4,Plum Creek Forest Preserve,PC4,Unknown,031,Cook,,41.49067,-87.5342,,,test,active,well,,,,2015-01-01,,17,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51929,Plum creek Forest Preserve PC5,Plum creek Forest Preserve,PC5,Unknown,031,Cook,,41.4931,-87.5417,,,test,active,well,,,,2015-01-01,,11,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51930,PC-20,,PC-20,,031,Cook,,41.486204,-87.53846,,,test,active,well,,,,,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51931,PC-21,,PC-21,,031,Cook,,41.492209,-87.538451,,,test,active,well,,,,,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51932,PC-22,,PC-22,,031,Cook,,41.488702,-87.528868,,,test,active,well,,,,,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51933,PC-22B,,PC-22B,,031,Cook,,41.488528,-87.528023,,,test,active,well,,,,,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51934,PC-22C,,PC-22C,,031,Cook,,41.488558,-87.526733,,,test,active,well,,,,,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51936,PC-24,,PC-24,,031,Cook,,41.470372,-87.529678,,,test,active,well,,,,,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-51937,Outcrop,Outcrop,,IL State Geological Survey,031,Cook,,41.47262,-87.53121,,,test,active,well,,,,2016-01-01,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52019,Burnham Park 1,Burnham Park,1,Illinois State Geological Survey,031,Cook,,41.84767,-87.61025,,,test,active,well,,,,2023-04-18,,76,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52021,Park 382 BLI-P25,Park 382,BLI-P25,Illinois State Geological Survey,031,Cook,,41.7458,-87.6441,,,test,active,well,,,,,,9,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52254,Beaubein Woods Boat Launch COOK-23-01,Beaubein Woods Boat Launch,COOK-23-01,Illinois State Geological Survey,031,Cook,,41.651242,-87.589914,,,test,active,well,,,,2023-05-30,,28,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52255,Beaubein Woods COOK-23-02,Beaubein Woods,COOK-23-02,Illinois State Geological Survey,031,Cook,,41.655425,-87.587339,,,test,active,well,,,,2023-05-30,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52256,Burnham Woods 1 Cook-23-03,Burnham Woods 1,Cook-23-03,Illinois State Geological Survey,031,Cook,,41.651266,-87.531125,,,test,active,well,,,,2023-05-30,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52257,Marian Byrnes Park COOK-23-04,Marian Byrnes Park,COOK-23-04,Illinois State Geological Survey,031,Cook,,41.717336,-87.578603,,,test,active,well,,,,2023-05-31,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52258,Calumet Park South COOK-23-05,Calumet Park South,COOK-23-05,Illinois State Geological Survey,031,Cook,,41.713733,-87.529631,,,test,active,well,,,,2023-05-31,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52259,Calumet Park North COOK-23-06,Calumet Park North,COOK-23-06,Illinois State Geological Survey,031,Cook,,41.722428,-87.532486,,,test,active,well,,,,2023-05-31,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52260,Rainbow Beach COOK-23-07,Rainbow Beach,COOK-23-07,Illinois State Geological Survey,031,Cook,,41.752581,-87.546545,,,test,active,well,,,,2023-06-01,,9,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52261,Avalon Park COOK-23-08,Avalon Park,COOK-23-08,Illinois State Geological Survey,031,Cook,,41.651266,-87.593764,,,test,active,well,,,,2023-06-01,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52262,Brown (Memorial) Park COOK-23-09,Brown (Memorial) Park,COOK-23-09,Illinois State Geological Survey,031,Cook,,41.739828,-87.608233,,,test,active,well,,,,2023-06-01,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52263,Tuley Park COOK-23-10,Tuley Park,COOK-23-10,Illinois State Geological Survey,031,Cook,,41.7306,-87.611675,,,test,active,well,,,,2023-06-01,,4,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52264,Abbott Park COOK-23-11,Abbott Park,COOK-23-11,Illinois State Geological Survey,031,Cook,,41.719053,-87.623156,,,test,active,well,,,,2023-06-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52265,Palmer (Potter) Park COOK-23-12,Palmer (Potter) Park,COOK-23-12,Illinois State Geological Survey,031,Cook,,41.689164,-87.616731,,,test,active,well,,,,2023-06-01,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52266,Burnham Nature Corridor COOK-23-13,Burnham Nature Corridor,COOK-23-13,Illinois State Geological Survey,031,Cook,,41.847719,-87.610292,,,test,active,well,,,,2023-06-05,,43,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52267,Egger's Grove COOK-23-14,Egger's Grove,COOK-23-14,Illinois State Geological Survey,031,Cook,,41.690317,-87.529292,,,test,active,well,,,,2023-06-06,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52816,Chicago Nearshore Study LMC-1,Chicago Nearshore Study,LMC-1,Illinois State Geological Survey,031,Cook,,41.83728,-87.5844,,,test,active,well,,,,2023-08-09,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52817,Chicago Nearshore Study LMC-2,Chicago Nearshore Study,LMC-2,Illinois State Geological Survey,031,Cook,,41.82508,-87.59563,,,test,active,well,,,,2023-08-09,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52819,Chicago Nearshore Study LMC-4,Chicago Nearshore Study,LMC-4,Illinois State Geological Survey,031,Cook,,41.82106,-87.57178,,,test,active,well,,,,2023-08-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52820,Chicago Nearshore Study LMC-6,Chicago Nearshore Study,LMC-6,Illinois State Geological Survey,031,Cook,,41.77044,-87.55165,,,test,active,well,,,,2023-08-08,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52821,Chicago Nearshore Study LMC-7,Chicago Nearshore Study,LMC-7,Illinois State Geological Survey,031,Cook,,41.76597,-87.54107,,,test,active,well,,,,2023-08-08,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52822,Chicago Nearshore Study LMC-8,Chicago Nearshore Study,LMC-8,Illinois State Geological Survey,031,Cook,,41.77211,-87.54263,,,test,active,well,,,,2023-08-08,,28,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52823,Chicago Nearshore Study LMC-9,Chicago Nearshore Study,LMC-9,Illinois State Geological Survey,031,Cook,,41.77283,-87.55623,,,test,active,well,,,,2023-08-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52824,Chicago Nearshore Study LMC-11,Chicago Nearshore Study,LMC-11,Illinois State Geological Survey,031,Cook,,42.05039,-87.66824,,,test,active,well,,,,2023-08-23,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52825,Chicago Nearshore Study LMC-12,Chicago Nearshore Study,LMC-12,Illinois State Geological Survey,031,Cook,,42.03093,-87.66505,,,test,active,well,,,,2023-08-23,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52826,Chicago Nearshore Study LMC-13,Chicago Nearshore Study,LMC-13,Illinois State Geological Survey,031,Cook,,42.01996,-87.65724,,,test,active,well,,,,2023-08-23,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52827,Chicago Nearshore Study LMC-14,Chicago Nearshore Study,LMC-14,Illinois State Geological Survey,031,Cook,,42.01906,-87.66029,,,test,active,well,,,,2023-08-23,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52828,Chicago Nearshore Study LMC-15,Chicago Nearshore Study,LMC-15,Illinois State Geological Survey,031,Cook,,41.99414,-87.64632,,,test,active,well,,,,2023-08-23,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52829,Chicago Nearshore Study LMC-16,Chicago Nearshore Study,LMC-16,Illinois State Geological Survey,031,Cook,,41.98559,-87.63621,,,test,active,well,,,,2023-08-23,,23,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52830,Chicago Nearshore Study LMC-17,Chicago Nearshore Study,LMC-17,Illinois State Geological Survey,031,Cook,,41.95147,-87.63119,,,test,active,well,,,,2023-08-23,,23,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52831,Chicago Nearshore Study LMC-18,Chicago Nearshore Study,LMC-18,Illinois State Geological Survey,031,Cook,,41.93303,-87.6133,,,test,active,well,,,,2023-08-24,,26,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52832,Chicago Nearshore Study LMC-19,Chicago Nearshore Study,LMC-19,Illinois State Geological Survey,031,Cook,,41.9208,-87.66269,,,test,active,well,,,,2023-08-24,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-52833,Chicago Nearshore Study LMC-20,Chicago Nearshore Study,LMC-20,Illinois State Geological Survey,031,Cook,,41.90628,-87.6162,,,test,active,well,,,,2023-08-24,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-53123,Egger's Grove Cook-23-15,Egger's Grove,Cook-23-15,ISGS,031,Cook,,41.689974,-87.52922,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-031-53416,Welles (Gideon) Park Cook24-10,Welles (Gideon) Park,Cook24-10,Illinois State Geological Survey,031,Cook,,41.962,-87.687,,,test,active,well,,,,2024-07-23,,29,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53417,Grove 16-Montrose Harbor Cook-24-11,Grove 16-Montrose Harbor,Cook-24-11,Illinois State Geological Survey,031,Cook,,41.964,-87.628,,,test,active,well,,,,2024-07-22,,33,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53418,Montrose Harbor Cook-24-12,Montrose Harbor,Cook-24-12,Illinois State Geological Survey,031,Cook,,41.965,-87.64,,,test,active,well,,,,2024-07-22,,27,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53419,Montrose Harbor Cook-24-13,Montrose Harbor,Cook-24-13,Illinois State Geological Survey,031,Cook,,41.983,-87.652,,,test,active,well,,,,2024-07-22,,8,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53420,Winnemac Park Cook-24-14,Winnemac Park,Cook-24-14,Illinois State Geological Survey,031,Cook,,41.973,-87.683,,,test,active,well,,,,2024-07-22,,28,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53421,River Park Cook-24-15,River Park,Cook-24-15,Illinois State Geological Survey,031,Cook,,41.975,-87.702,,,test,active,well,,,,2024-07-23,,28,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53422,Schiller Woods-South Picnic Grove Cook-24-16,Schiller Woods-South Picnic Grove,Cook-24-16,Illinois State Geological Survey,031,Cook,,41.952,-87.853,,,test,active,well,,,,2024-07-24,,27,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53423,Camp Ground Road Woods Cook-24-17,Camp Ground Road Woods,Cook-24-17,Illinois State Geological Survey,031,Cook,,42.031,-87.874,,,test,active,well,,,,2024-07-24,,23,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53424,Belleau Lake Cook-24-18,Belleau Lake,Cook-24-18,Illinois State Geological Survey,031,Cook,,42.032,-87.868,,,test,active,well,,,,2024-07-24,,28,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53425,Dam No.2 Woods Cook-24-19,Dam No.2 Woods,Cook-24-19,Illinois State Geological Survey,031,Cook,,42.083,-87.891,,,test,active,well,,,,2024-07-25,,23,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53426,Lake Ave. Woods-West Cook-24-20,Lake Ave. Woods-West,Cook-24-20,Illinois State Geological Survey,031,Cook,,42.088,-87.891,,,test,active,well,,,,2024-07-25,,23,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53427,ISGS-CPT24-cook-01 Cook-01,ISGS-CPT24-cook-01,Cook-01,"ConeTec, Inc.",031,Cook,,41.866015,-87.632402,,,test,active,well,,,,2024-05-31,,37,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53428,ISGS - SCPT24-cook-02 Cook-02,ISGS - SCPT24-cook-02,Cook-02,"ConeTec, Inc",031,Cook,,41.861493,-87.63174,,,test,active,well,,,,2024-05-31,,3,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53429,ISGS - SCPT24-cook-02-OFF01 02-off01,ISGS - SCPT24-cook-02-OFF01,02-off01,"ConeTec, Inc.",031,Cook,,41.861472,-87.631725,,,test,active,well,,,,2024-05-31,,2,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53430,ISGS -SCPT24-cook-02-OFF02 02-off02,ISGS -SCPT24-cook-02-OFF02,02-off02,"ConeTec, Inc.",031,Cook,,41.861497,-87.63175,,,test,active,well,,,,2024-05-31,,3,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53431,ISGS -CPT24-cook-03 cook-03,ISGS -CPT24-cook-03,cook-03,"ConeTec, Inc.",031,Cook,,41.864348,-87.632707,,,test,active,well,,,,2024-05-31,,51,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53432,ISGS - CPT24-cook-04 cook-04,ISGS - CPT24-cook-04,cook-04,"ConeTec, Inc.",031,Cook,,41.865667,-87.633993,,,test,active,well,,,,2024-05-31,,51,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53433,ISGS -CPT24-cook-06 cook-06,ISGS -CPT24-cook-06,cook-06,"ConeTec, Inc.",031,Cook,,41.866478,-87.631875,,,test,active,well,,,,2024-05-31,,10,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53434,ISGS - CPT24-cook-06-OFF01 06-off01,ISGS - CPT24-cook-06-OFF01,06-off01,"ConeTec, Inc.",031,Cook,,41.866488,-87.63183,,,test,active,well,,,,2024-05-31,,3,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53435,ISGS - SCPT24-cook-07 cook-07,ISGS - SCPT24-cook-07,cook-07,"ConeTec, Inc.",031,Cook,,41.861155,-87.631175,,,test,active,well,,,,2024-05-31,,63,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53495,Montrose Harbor Cook-24-21,Montrose Harbor,Cook-24-21,Illinois State Geological Survey,031,Cook,,41.983,-87.651,,,test,active,well,,,,2024-11-12,,5,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53516,Jerone Hupper Woods Cook-25-01,Jerone Hupper Woods,Cook-25-01,,031,Cook,,41.921,-87.833,,,test,active,well,,,,2025-07-09,,19,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53517,Potawatomi Woods Cook-25-02,Potawatomi Woods,Cook-25-02,Illinois State Geological Survey,031,Cook,,42.1431,-87.9024,,,test,active,well,,,,2025-07-08,,33,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53518,Skokie Lagoon Cook-25-03,Skokie Lagoon,Cook-25-03,Illinois State Geological Survey,031,Cook,,42.1304,-87.7755,,,test,active,well,,,,2025-07-08,,38,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53519,Big Bend Lake Cook-25-04,Big Bend Lake,Cook-25-04,Illinois State Geological Survey,031,Cook,,42.0515,-87.8723,,,test,active,well,,,,2025-07-09,,29,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53520,Oriole Park Cook-25-05,Oriole Park,Cook-25-05,Illinois State Geological Survey,031,Cook,,41.9814,-87.8149,,,test,active,well,,,,2025-07-09,,49,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53521,Smith (Higgins) Park Cook-25-07,Smith (Higgins) Park,Cook-25-07,Illinois State Geological Survey,031,Cook,,41.8936,-87.691,,,test,active,well,,,,2025-07-10,,21,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53522,Columbus (Christopher) Park Cook-25-08,Columbus (Christopher) Park,Cook-25-08,Illinois State Geological Survey,031,Cook,,41.8767,-87.7669,,,test,active,well,,,,2025-07-10,,24,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53523,Miller Meadow - South Cook-25-09,Miller Meadow - South,Cook-25-09,Illinois State Geological Survey,031,Cook,,41.8597,-87.8273,,,test,active,well,,,,2025-07-10,,14,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53524,Brookfield Woods Cook-25-10,Brookfield Woods,Cook-25-10,Illinois State Geological Survey,031,Cook,,41.8355,-87.8398,,,test,active,well,,,,2025-07-10,,13,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53525,Ridge Park Cook-25-11,Ridge Park,Cook-25-11,Illinois State Geological Survey,031,Cook,,41.7181,-87.6684,,,test,active,well,,,,2025-07-10,,34,0,Illinois State Geological Survey (ILOIL),1
+IL,12-031-53526,Spring Creek Forest Preserve Cook-25-06,Spring Creek Forest Preserve,Cook-25-06,Illinois State Geological Survey,031,Cook,,42.0851,-88.2069,,,test,active,well,,,,2025-07-09,,34,0,Illinois State Geological Survey (ILOIL),1

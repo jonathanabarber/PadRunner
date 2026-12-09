@@ -1,0 +1,580 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-091-00012,"Prusner, Chas.","Prusner, Chas.",,"Berns, George",091,Kankakee,,41.068319,-88.240893,,,unknown,unknown,oth,,,,1931-02-01,,541,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00038,Karcher-St Peter 2,Karcher-St Peter,2,Natural Gas Storage Company of IL,091,Kankakee,,41.03894,-88.102872,,,test,active,well,,,,,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00039,Kilpatrick - St. Peter 3,Kilpatrick - St. Peter,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042587,-88.109667,,,storage,active,oth,64855,2016-01-29,,2016-03-21,,690,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00040,Kilpatrick - St. Peter 5,Kilpatrick - St. Peter,5,Natural Gas Storage Company of IL,091,Kankakee,,41.049723,-88.109792,,,test,active,well,857,1967-07-05,,1967-07-29,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00041,Kilpatrick - St. Peter 2,Kilpatrick - St. Peter,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.049496,-88.104893,,,storage,active,oth,64864,2016-02-02,,2016-03-21,,735,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00042,Kruse - St Peter 1,Kruse - St Peter,1,Natural Gas Storage Company of IL,091,Kankakee,,41.023703,-88.094902,,,test,active,well,,,,,,761,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00043,"Madison, E 1","Madison, E",1,Unknown,091,Kankakee,,41.11284,-87.636222,,,other,dry,plug,,,,1955-09-15,,1321,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00044,Wilson 1,Wilson,1,Unknown,091,Kankakee,,41.070832,-87.553964,,,other,dry,plug,3779,1955-09-20,,1955-10-06,,775,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00045,Kirchner 1,Kirchner,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.050659,-88.080856,,,water_supply,plugged,plug,49425,1993-04-22,,1994-06-09,,1945,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00046,Karcher 9,Karcher,9,Natural Gas Pipeline Co. of America,091,Kankakee,,41.039021,-88.098635,,,test,active,well,64861,2016-01-29,,2016-03-21,,1774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00047,Dickman 2,Dickman,2,Natural Gas Storage Company of IL,091,Kankakee,,41.044519,-88.094951,,,storage,active,oth,5836,1955-05-14,,1955-06-01,,1870,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00048,Ruder 2,Ruder,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.064486,-88.119603,,,test,active,well,49423,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00049,Holtman 2,Holtman,2,Natural Gas Storage Company of IL,091,Kankakee,,41.020373,-88.094864,,,test,active,well,,,,,,1797,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00051,Kirchner 1,Kirchner,1,Natural Gas Storage Company of IL,091,Kankakee,,41.050604,-88.080853,,,water_supply,active,ws,,,,,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00059,Knittel 2,Knittel,2,Natural Gas Storage Company of IL,091,Kankakee,,41.029608,-88.094775,,,storage,active,oth,,,,,,1790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00060,"Trempeleau, Kruse 1","Trempeleau, Kruse",1,Natural Gas Storage Company of IL,091,Kankakee,,41.027584,-88.094838,,,test,active,well,,,,,,1170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00061,Piper 1,Piper,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.028263,-88.074775,,,swd,active,swd,200198,1989-06-22,,1991-06-28,,1517,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00063,Illinois Central 1,Illinois Central,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.057171,-88.093028,,,test,plugged,plug,7164,1956-04-03,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00064,Kilpatrick - St. Peter 6,Kilpatrick - St. Peter,6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042746,-88.105569,,,storage,active,oth,64871,2016-02-02,,2016-03-21,,730,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00065,Kilpatrick - St. Peter 7,Kilpatrick - St. Peter,7,Natural Gas Pipeline Co. of America,091,Kankakee,,41.044165,-88.104907,,,storage,active,oth,64862,2016-02-02,,2016-03-21,,709,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00066,Armstrong 1,Armstrong,1,Natural Gas Storage Company of IL,091,Kankakee,,41.042158,-88.120634,,,injection,active,swd,,,,,,2044,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00067,Armstrong-Tremealeau 2,Armstrong-Tremealeau,2,Natural Gas Storage Company of IL,091,Kankakee,,41.042177,-88.119868,,,injection,plugged,plug,,,,,,1570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00068,Karcher 3-M,Karcher,3-M,Natural Gas Storage Company of IL,091,Kankakee,,41.038957,-88.10171,,,injection,active,swd,,,,,,2565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00069,Karcher 4-M,Karcher,4-M,Natural Gas Storage Company of IL,091,Kankakee,,41.038994,-88.099407,,,injection,active,swd,,,,1958-05-01,,2561,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00070,Karcher 5-M,Karcher,5-M,Natural Gas Storage Company of IL,091,Kankakee,,41.039049,-88.095693,,,injection,active,swd,,,,,,2570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00071,Karcher-St Peter 4,Karcher-St Peter,4,Natural Gas Storage Company of IL,091,Kankakee,,41.042471,-88.102626,,,test,active,well,,,,,,732,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00072,Karcher - Mt. Simon M-2,Karcher - Mt. Simon,M-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.036888,-88.104783,,,test,active,well,49430,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00073,Schwark 1-M,Schwark,1-M,Natural Gas Storage Company of IL,091,Kankakee,,41.034896,-88.104524,,,injection,active,swd,,,,,,2590,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00074,Schwark 2-M,Schwark,2-M,Natural Gas Pipeline Co. of America,091,Kankakee,,41.03138,-88.100086,,,injection,active,swd,,,,,,2500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00075,Schwark 6,Schwark,6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031107,-88.112172,,,swd,active,swd,203082,2008-08-26,,2009-05-04,,1351,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00076,Bartlett 1-M,Bartlett,1-M,Natural Gas Storage Company of IL,091,Kankakee,,41.035954,-88.094714,,,injection,active,swd,,,,,,2665,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00077,Bartlett 2-M,Bartlett,2-M,Natural Gas Storage Company of IL,091,Kankakee,,41.042589,-88.094575,,,injection,active,swd,,,,,,2642,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00080,Schwark 7,Schwark,7,Natural Gas Storage Company of IL,091,Kankakee,,41.031122,-88.114188,,,water_supply,active,ws,8831,1957-04-29,,1957-06-25,,5003,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00082,Schultz 1-I,Schultz,1-I,Natural Gas Storage Company of IL,091,Kankakee,,41.02777,-88.089763,,,storage,active,oth,340,1965-03-31,,1965-07-25,,2633,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00083,Schultz 2-1,Schultz,2-1,Natural Gas Storage Company of IL,091,Kankakee,,41.02053,-88.089631,,,storage,active,oth,,,,,,2619,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00084,Kruse 2-1,Kruse,2-1,Natural Gas Storage Company of IL,091,Kankakee,,41.027607,-88.099649,,,injection,active,swd,,,,,,1765,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00085,Kruse 4,Kruse,4,Natural Gas Storage Company of IL,091,Kankakee,,41.022187,-88.10441,,,water_supply,active,ws,8816,1957-04-25,,1957-07-21,,2840,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00088,Kirchner 2,Kirchner,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.057384,-88.092105,,,swd,active,swd,200196,1989-06-22,,1989-06-22,,1399,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00089,Kruse 5,Kruse,5,Natural Gas Storage Company of IL,091,Kankakee,,41.022325,-88.104415,,,swd,active,swd,,,,,,1485,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00090,Kirchner 3,Kirchner,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.057514,-88.082546,,,test,plugged,plug,64851,2016-01-27,,2016-03-21,,2820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00091,Piper 2,Piper,2,Natural Gas Storage Company of IL,091,Kankakee,,41.028266,-88.074593,,,water_supply,active,ws,8818,1957-04-25,,1957-08-28,,2905,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00092,Dickman M-1,Dickman,M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.057195,-88.109943,,,test,active,well,49435,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00093,Karcher 6-M,Karcher,6-M,Natural Gas Storage Company of IL,091,Kankakee,,41.042484,-88.101857,,,storage,active,oth,9921,1958-05-06,,1958-09-16,,2582,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00094,Karcher 7-M,Karcher,7-M,Natural Gas Storage Company of IL,091,Kankakee,,41.042537,-88.098333,,,injection,active,swd,9834,1958-03-24,,,,2592,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00095,Karcher 10,Karcher,10,Natural Gas Storage Company of IL,091,Kankakee,,41.038995,-88.09596,,,injection,active,swd,,,,,,1893,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00096,Karcher 11,Karcher,11,Natural Gas Storage Company of IL,091,Kankakee,,41.038897,-88.099868,,,injection,active,swd,,,,,,1885,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00097,Knittel 1-M,Knittel,1-M,Natural Gas Pipeline Co. of America,091,Kankakee,,41.034953,-88.099908,,,injection,active,swd,9835,1958-03-24,,1958-06-13,,2583,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00098,Herscher 1,Herscher,1,Natural Gas Storage Company of IL,091,Kankakee,,41.053868,-88.100212,,,test,active,well,,,,,,800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00099,Armstrong 2,Armstrong,2,Natural Gas Storage Company of IL,091,Kankakee,,41.042171,-88.120087,,,water_supply,active,ws,7709,1956-06-25,,1956-08-30,,2038,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00100,Holtman O-1,Holtman,O-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.013406,-88.079801,,,storage,active,oth,64880,2016-02-03,,2016-03-21,,360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00101,Holtman O-6,Holtman,O-6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.020729,-88.075666,,,storage,active,oth,64882,2016-02-26,,2016-03-21,,345,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00102,Schultz O-1,Schultz,O-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.020524,-88.089791,,,storage,active,oth,64879,2016-02-03,,2016-03-21,,274,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00103,Schultz 2-0,Schultz,2-0,Natural Gas Storage Company of IL,091,Kankakee,,41.020595,-88.085103,,,storage,active,oth,,,,,,1068,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00104,Holtman 0-2,Holtman,0-2,Natural Gas Storage Company of IL,091,Kankakee,,41.020384,-88.094864,,,test,plugged,plug,8962,1957-06-12,,1957-06-22,,270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00105,Holtman 0-3,Holtman,0-3,Natural Gas Storage Company of IL,091,Kankakee,,41.016768,-88.094599,,,test,plugged,plug,,,,,,296,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00106,Holtman 4-0,Holtman,4-0,Natural Gas Storage Company of IL,091,Kankakee,,41.013152,-88.094622,,,storage,active,oth,,,,,,309,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00107,Kruse 0-4,Kruse,0-4,Natural Gas Storage Company of IL,091,Kankakee,,41.022208,-88.09486,,,test,plugged,plug,9149,1957-08-02,,1957-08-15,,285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00108,Kruse 5-0,Kruse,5-0,Natural Gas Storage Company of IL,091,Kankakee,,41.022198,-88.104425,,,test,plugged,plug,10472,1958-09-22,,1958-10-01,,311,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00109,Ltman 5-0,Ltman,5-0,Natural Gas Storage Company of IL,091,Kankakee,,41.005722,-88.094311,,,test,active,well,,,,,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00110,"Wadleight, V. 1-0","Wadleight, V.",1-0,Natural Gas Storage Company of IL,091,Kankakee,,41.005974,-88.075251,,,test,plugged,plug,10755,1958-11-19,,1958-12-18,,351,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00111,Mau 1-0,Mau,1-0,Natural Gas Storage Company of IL,091,Kankakee,,41.013371,-88.070484,,,test,plugged,plug,10892,1958-12-30,,1959-01-08,,376,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00112,Mau 2-0,Mau,2-0,Natural Gas Storage Company of IL,091,Kankakee,,40.999137,-88.06539,,,test,plugged,plug,10926,1959-01-09,,1959-01-20,,413,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00113,Dickman O-1,Dickman,O-1,Union Hill Gas Storage,091,Kankakee,,41.057194,-88.109889,,,test,plugged,plug,10832,1958-12-19,,1958-12-24,,285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00114,Kilpatrick 4-0,Kilpatrick,4-0,Natural Gas Storage Company of IL,091,Kankakee,,41.049749,-88.109871,,,test,active,well,,,,,,244,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00115,Karcher P-1,Karcher,P-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.038994,-88.096107,,,swd,active,swd,203085,2008-08-26,,2009-05-05,,2284,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00117,"Hoekstra, Simon 1","Hoekstra, Simon",1,"Richardson, E. V.",091,Kankakee,,41.203162,-88.103277,,,unknown,unknown,oth,,,,1959-09-02,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00120,Schott John 2,Schott John,2,Lavatino Jerome,091,Kankakee,,41.105197,-88.155695,,,other,dry,plug,,,,1959-11-01,,1947,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00124,Dickman 3,Dickman,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.06216,-88.11455,,,test,active,well,63817,2014-07-11,,2014-10-08,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00125,Ruder 3,Ruder,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.066391,-88.11494,,,test,plugged,plug,49422,1993-04-22,,1994-06-09,,2557,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00126,Ruder O-3,Ruder,O-3,Natural Gas Storage Company of IL,091,Kankakee,,41.06644,-88.114939,,,test,active,well,,,,,,293,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00127,Dickman O-3,Dickman,O-3,Natural Gas Storage Company of IL,091,Kankakee,,41.062807,-88.114652,,,test,plugged,plug,9,1959-04-16,,1959-05-10,,289,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00128,"Fritz, A. 1","Fritz, A.",1,"Ball, Sam",091,Kankakee,,41.110613,-88.171398,,,other,dry,plug,,,,1960-01-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00129,Natrl Gas Strge 1,Natrl Gas Strge,1,Natural Gas Storage Company of IL,091,Kankakee,,41.033965,-88.094423,,,injection,active,swd,,,,,,1787,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00130,Duval M-1,Duval,M-1,Natural Gas Storage Company of IL,091,Kankakee,,41.034595,-88.114712,,,test,active,well,804,1960-04-29,,1960-09-21,,2650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00131,"Clodi, George M-1","Clodi, George",M-1,Natural Gas Storage Company of IL,091,Kankakee,,41.03501,-88.075215,,,test,active,well,805,1960-04-29,,1960-10-01,,2670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00133,U-12,,U-12,Union Hill Gas Storage,091,Kankakee,,41.159152,-88.184241,,,test,plugged,plug,,,,1958-11-01,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00134,U-11,,U-11,Union Hill Gas Storage,091,Kankakee,,41.144661,-88.165005,,,test,plugged,plug,,,,1958-12-01,,213,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00135,U-9,,U-9,Union Hill Gas Storage,091,Kankakee,,41.098299,-88.210585,,,test,active,well,,,,1958-12-01,,468,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00136,U-8,,U-8,Union Hill Gas Storage,091,Kankakee,,41.129511,-88.203379,,,test,plugged,plug,,,,1958-12-01,,258,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00137,U-5,,U-5,Union Hill Gas Storage,091,Kankakee,,41.15915,-88.184606,,,test,plugged,plug,,,,1958-11-01,,272,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00138,U-4,,U-4,Union Hill Gas Storage,091,Kankakee,,41.159309,-88.165761,,,test,plugged,plug,,,,1958-11-01,,207,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00139,U-3,,U-3,Union Hill Gas Storage,091,Kankakee,,41.159721,-88.146582,,,test,plugged,plug,,,,1958-11-01,,226,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00140,U-2,,U-2,Union Mining,091,Kankakee,,41.160234,-88.126864,,,test,plugged,plug,,,,1958-11-01,,235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00141,U-1,,U-1,Union Hill Gas Storage,091,Kankakee,,41.14547,-88.126447,,,test,plugged,plug,,,,1958-11-01,,252,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00142,U-18,,U-18,Union Gas Storage Company,091,Kankakee,,41.083927,-88.190764,,,test,active,well,,,,1958-12-01,,347,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00143,Knittel M-2,Knittel,M-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.02985,-88.094781,,,injection,active,swd,,,,,,2655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00147,Kilpatrick M-1,Kilpatrick,M-1,Natural Gas Storage Company of IL,091,Kankakee,,41.042936,-88.104893,,,injection,active,swd,,,,,,2656,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00148,Schwark M-3,Schwark,M-3,Natural Gas Storage Company of IL,091,Kankakee,,41.029854,-88.099592,,,injection,active,swd,,,,,,2667,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00149,Ruder 4,Ruder,4,Natural Gas Storage Company of IL,091,Kankakee,,41.064603,-88.115104,,,storage,active,oth,1373,1968-10-28,,1968-12-03,,2642,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00150,Ruder 5,Ruder,5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.064555,-88.1172,,,test,active,well,49421,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00151,Knittel M-3,Knittel,M-3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.028004,-88.094924,,,injection,active,swd,,,,,,2665,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00152,Kilpatrick M-2,Kilpatrick,M-2,Natural Gas Storage Company of IL,091,Kankakee,,41.044547,-88.104916,,,injection,active,swd,,,,,,2667,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00156,Joron M-1,Joron,M-1,Natural Gas Storage Company of IL,091,Kankakee,,41.058139,-88.0611,,,test,active,well,,,,,,2760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00157,Siedentop M-1,Siedentop,M-1,Natural Gas Storage Company of IL,091,Kankakee,,41.028448,-88.06321,,,test,active,well,,,,,,2786,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00158,Kilpatrick 5,Kilpatrick,5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042653,-88.107832,,,unknown,permit,well,67568,2026-03-31,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-091-00159,Schwark 8,Schwark,8,Natural Gas Storage Company of IL,091,Kankakee,,41.033276,-88.104703,,,storage,active,oth,,,,,,1916,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00160,Schwark M-5,Schwark,M-5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.033138,-88.104702,,,storage,active,oth,,,,,,2591,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00161,Karcher M-8,Karcher,M-8,Natural Gas Pipeline Co. of America,091,Kankakee,,41.03675,-88.104778,,,storage,active,oth,,,,,,2575,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00162,Kilpatrick 4,Kilpatrick,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042666,-88.107067,,,swd,active,swd,200197,1989-06-22,,1991-02-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00163,Armstrong M-1,Armstrong,M-1,Natural Gas Storage Company of IL,091,Kankakee,,41.042053,-88.124968,,,test,plugged,plug,665,1962-04-27,,1962-06-28,,2792,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00164,Schwark 9,Schwark,9,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031511,-88.104669,,,storage,active,oth,,,,,,1941,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00165,Saffer 2,Saffer,2,Natural Gas Storage Company of IL,091,Kankakee,,41.049938,-88.115056,,,test,plugged,plug,667,1962-04-27,,1962-08-13,,1939,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00166,Kruse 6,Kruse,6,Natural Gas Storage Company of IL,091,Kankakee,,41.026188,-88.094815,,,storage,active,oth,,,,,,1901,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00167,Karcher 12,Karcher,12,Natural Gas Storage Company of IL,091,Kankakee,,41.040621,-88.095169,,,storage,active,oth,,,,,,1922,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00168,Ruder 6,Ruder,6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.06385,-88.12192,,,test,active,well,63815,2014-07-11,,2014-10-08,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00169,Bartlett 2,Bartlett,2,Natural Gas Storage Company of IL,091,Kankakee,,41.042373,-88.094937,,,storage,active,oth,,,,,,1909,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00197,Karcher 13,Karcher,13,Natural Gas Pipeline Co. of America,091,Kankakee,,41.035092,-88.1071,,,storage,active,oth,,,,,,1943,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00198,Ruder 9,Ruder,9,Natural Gas Pipeline Co. of America,091,Kankakee,,41.066246,-88.122017,,,test,active,well,49418,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00199,Ruder 8,Ruder,8,Natural Gas Pipeline Co. of America,091,Kankakee,,41.066301,-88.119614,,,test,active,well,49419,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00200,Knittel M-5,Knittel,M-5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.027869,-88.097076,,,storage,active,oth,,,,,,2597,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00201,Knittel 4,Knittel,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.032363,-88.094959,,,storage,active,oth,,,,,,1949,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00202,Natrl Gas Strge 31,Natrl Gas Strge,31,"Bays, Carl A. etal",091,Kankakee,,41.130244,-88.164829,,,test,active,well,,,,1951-05-01,,224,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00203,Natrl Gas Strg 18,Natrl Gas Strg,18,"Bays, Carl A. etal",091,Kankakee,,41.150608,-88.112248,,,test,active,well,,,,1951-05-01,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00206,Natl Gas Storage 9,Natl Gas Storage,9,"Bays, Carl A. etal",091,Kankakee,,41.020484,-88.075461,,,test,active,well,,,,1951-01-01,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00207,Holtman 1,Holtman,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.013406,-88.079711,,,test,plugged,plug,49433,1993-04-22,,1994-06-09,,1837,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00208,Natural Gas Storage Co. of Ill. 69,Natural Gas Storage Co. of Ill.,69,"Bays, Carl A. & Associates, Inc.",091,Kankakee,,41.020408,-88.09451,,,test,plugged,plug,1443,1951-07-16,,1951-07-18,,183,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00209,Kruse Otto 1,Kruse Otto,1,Natural Gas Storage Company of IL,091,Kankakee,,41.02467,-88.095043,,,storage,active,oth,,,,,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00210,Kruse 2,Kruse,2,Natural Gas Storage Company of IL,091,Kankakee,,41.027644,-88.097182,,,storage,active,oth,2991,1953-02-14,,1953-06-06,,1782,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00211,Kruse 3,Kruse,3,Natural Gas Storage Company of IL,091,Kankakee,,41.027674,-88.095007,,,test,active,well,,,,1953-04-01,,1786,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00212,Natural Gas Storage Co. 40,Natural Gas Storage Co.,40,"Bays, Carl A. etal",091,Kankakee,,41.027249,-88.12354,,,test,active,well,,,,,,411,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00213,Natural Gas Storage Co. 41,Natural Gas Storage Co.,41,"Bays, Carl A. & Associates, Inc.",091,Kankakee,,41.012555,-88.118746,,,test,plugged,plug,1279,1951-05-21,,1951-07-16,,473,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00214,Natural Gas Storage Co. 28,Natural Gas Storage Co.,28,"Bays, Carl A. etal",091,Kankakee,,40.997898,-88.132598,,,test,active,well,,,,1951-05-01,,393,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00215,Natural Gas Storage Co. 10,Natural Gas Storage Co.,10,"Bays, Carl A. etal",091,Kankakee,,41.012883,-88.099209,,,test,active,well,,,,1951-01-01,,278,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00216,Natural Gas Storage Co. 42,Natural Gas Storage Co.,42,"Bays, Carl A. etal",091,Kankakee,,40.998664,-88.075238,,,test,active,well,,,,1951-07-01,,288,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00217,Natural Gas Storage Co. 100,Natural Gas Storage Co.,100,"Bays, Carl A. etal",091,Kankakee,,41.013112,-88.087277,,,test,active,well,,,,1951-10-01,,207,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00218,Natural Gas Storage 30,Natural Gas Storage,30,"Bays, Carl A. etal",091,Kankakee,,41.013689,-88.055804,,,test,active,well,,,,1951-06-01,,438,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00219,Natural Gas Storage Co. 81,Natural Gas Storage Co.,81,"Bays, Carl A. etal",091,Kankakee,,41.000131,-88.036266,,,test,active,well,,,,1951-08-01,,373,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00220,U A COTE 1,U A COTE,1,St Anne Petro Co,091,Kankakee,,41.035456,-87.683026,,,other,dry,plug,,,,1943-03-12,,783,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00226,Natural Gas Storage 16,Natural Gas Storage,16,"Bays, Carl A. etal",091,Kankakee,,41.114717,-88.153371,,,test,active,well,,,,1951-02-01,,262,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00227,"SCHOTT, JOHN 1","SCHOTT, JOHN",1,Kintop R B,091,Kankakee,,41.105056,-88.155639,,,other,dry,plug,,,,1958-08-27,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00228,Natural Gas Storage 36,Natural Gas Storage,36,"Bays, Carl A. etal",091,Kankakee,,41.099809,-88.172912,,,test,active,well,,,,1951-05-01,,204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00229,Natrl Gas Strge 35,Natrl Gas Strge,35,"Bays, Carl A. etal",091,Kankakee,,41.114579,-88.192307,,,test,active,well,,,,1951-05-01,,194,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00231,Natrl Gas Strge 51,Natrl Gas Strge,51,"Bays, Carl A. etal",091,Kankakee,,41.098696,-88.191927,,,test,active,well,,,,1951-06-01,,182,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00232,Natural Gas Storage 6,Natural Gas Storage,6,"Bays, Carl A. etal",091,Kankakee,,41.086769,-88.13394,,,test,active,well,,,,1970-12-01,,233,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00233,Natural Gas Storage 38,Natural Gas Storage,38,"Bays, Carl A. etal",091,Kankakee,,41.100708,-88.148176,,,test,active,well,,,,1951-05-01,,291,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00234,Natural Gas Storage 44,Natural Gas Storage,44,"Bays, Carl A. etal",091,Kankakee,,41.085762,-88.152447,,,test,active,well,,,,1951-06-01,,302,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00235,Illinois Fee 1,Illinois Fee,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.071241,-88.152082,,,test,active,well,49431,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00236,Natural Gas Storage 8,Natural Gas Storage,8,"Bays, Carl A. etal",091,Kankakee,,41.070911,-88.152165,,,test,active,well,,,,1950-12-01,,224,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00237,Natural Gas Storage 73,Natural Gas Storage,73,"Bays, Carl A. etal",091,Kankakee,,41.076048,-88.133777,,,test,active,well,,,,1951-08-01,,336,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00238,Natrl Gas Strge 37,Natrl Gas Strge,37,"Bays, Carl A. etal",091,Kankakee,,41.0774,-88.171867,,,test,active,well,,,,1951-05-01,,298,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00239,"Witheft, E.R. 1","Witheft, E.R.",1,Kintop R B,091,Kankakee,,41.056983,-88.153567,,,other,dry,plug,,,,1954-10-01,,483,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00240,Natural Gas Storage 52,Natural Gas Storage,52,"Bays, Carl A. etal",091,Kankakee,,41.06048,-88.134235,,,test,active,well,,,,1951-07-01,,321,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00241,Natural Gas Storage 12,Natural Gas Storage,12,"Bays, Carl A. etal",091,Kankakee,,41.044687,-88.152139,,,test,active,well,,,,1951-01-01,,224,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00243,Natural Gas Storage 11,Natural Gas Storage,11,"Bays, Carl A. etal",091,Kankakee,,41.026762,-88.143263,,,test,active,well,,,,1951-02-01,,514,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00244,Nat. Gas Storage Co. 94,Nat. Gas Storage Co.,94,Unknown,091,Kankakee,,41.102725,-88.047813,,,test,active,well,,,,,,321,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00245,Natrl Gas Strge 83,Natrl Gas Strge,83,"Bays, Carl A. etal",091,Kankakee,,41.116969,-88.077118,,,test,active,well,,,,1951-08-01,,294,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00246,Natrl Gas Strge 93,Natrl Gas Strge,93,"Bays, Carl A. etal",091,Kankakee,,41.102432,-88.066836,,,test,active,well,,,,1951-09-01,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00247,Natural Gas Storage Co. 25,Natural Gas Storage Co.,25,"Bays, Carl A. & Associates, Inc.",091,Kankakee,,41.11646,-88.091703,,,test,plugged,plug,1154,1951-03-05,,1951-03-26,,274,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00248,Natrl Gas Strge 39,Natrl Gas Strge,39,"Bays, Carl A. etal",091,Kankakee,,41.102324,-88.077205,,,test,active,well,,,,1951-06-01,,307,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00249,Natrl Gas Strge 61,Natrl Gas Strge,61,"Bays, Carl A. etal",091,Kankakee,,41.102104,-88.095067,,,test,active,well,,,,1951-08-01,,285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00250,Natrl Gas Strge 82,Natrl Gas Strge,82,"Bays, Carl A. etal",091,Kankakee,,41.109613,-88.096365,,,test,active,well,,,,1951-08-01,,283,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00251,Natrl Gas Strge 96,Natrl Gas Strge,96,"Bays, Carl A. etal",091,Kankakee,,41.102201,-88.086656,,,test,active,well,,,,1951-09-01,,298,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00253,Natrl Gas Strge 15,Natrl Gas Strge,15,"Bays, Carl A. etal",091,Kankakee,,41.102117,-88.115472,,,test,active,well,,,,1951-02-01,,345,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00254,Natrl Gas Strge 27,Natrl Gas Strge,27,"Bays, Carl A. etal",091,Kankakee,,41.116559,-88.109667,,,test,active,well,,,,1951-04-01,,354,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00255,Natrl Gas Strge 24,Natrl Gas Strge,24,"Bays, Carl A. etal",091,Kankakee,,41.116231,-88.129631,,,test,active,well,,,,1951-03-01,,274,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00256,Natrl Gas Strge 62,Natrl Gas Strge,62,"Bays, Carl A. etal",091,Kankakee,,41.094123,-88.115381,,,test,active,well,,,,1951-08-01,,305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00257,Natrl Gas Strge 84,Natrl Gas Strge,84,"Bays, Carl A. etal",091,Kankakee,,41.101438,-88.125018,,,test,active,well,,,,1951-09-01,,319,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00258,Heimburger 1,Heimburger,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.087098,-88.105884,,,test,active,well,49434,1993-04-22,,1994-06-09,,2586,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00259,Natural Gas Storage 88,Natural Gas Storage,88,"Bays, Carl A. etal",091,Kankakee,,41.094653,-88.096196,,,test,active,well,,,,1951-08-01,,290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00260,Natrl Gas Strge 5,Natrl Gas Strge,5,"Bays, Carl A. etal",091,Kankakee,,41.087192,-88.094369,,,test,active,well,,,,1950-12-01,,283,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00261,Natrl Gas Strge 89,Natrl Gas Strge,89,"Bays, Carl A. etal",091,Kankakee,,41.094997,-88.076908,,,test,active,well,,,,1951-09-01,,323,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00262,Natrl Gas Strge 95,Natrl Gas Strge,95,"Bays, Carl A. etal",091,Kankakee,,41.098497,-88.096136,,,test,active,well,,,,1951-09-01,,291,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00263,Natural Gas Storage 76,Natural Gas Storage,76,"Bays, Carl A. etal",091,Kankakee,,41.102436,-88.056994,,,test,active,well,,,,1951-08-01,,306,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00264,Natural Gas Storage 86,Natural Gas Storage,86,"Bays, Carl A. etal",091,Kankakee,,41.102834,-88.0379,,,test,active,well,,,,1951-09-01,,311,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00265,Natrl Gas Strge 65,Natrl Gas Strge,65,"Bays, Carl A. etal",091,Kankakee,,41.073264,-88.037638,,,test,active,well,,,,1951-08-01,,415,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00266,Natural Gas Storage 75,Natural Gas Storage,75,"Bays, Carl A. etal",091,Kankakee,,41.087965,-88.037825,,,test,active,well,,,,1951-08-01,,372,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00267,Natural Gas Storage 66,Natural Gas Storage,66,"Bays, Carl A. etal",091,Kankakee,,41.087682,-88.056804,,,test,active,well,,,,1951-08-01,,326,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00269,Natrl Gas Strge 97,Natrl Gas Strge,97,"Bays, Carl A. etal",091,Kankakee,,41.087526,-88.067088,,,test,active,well,,,,1951-09-01,,333,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00270,Natrl Gas Strge 60,Natrl Gas Strge,60,"Bays, Carl A. etal",091,Kankakee,,41.07985,-88.095802,,,test,active,well,,,,1951-07-01,,258,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00271,Natrl Gas Strge 67,Natrl Gas Strge,67,"Bays, Carl A. etal",091,Kankakee,,41.087398,-88.076938,,,test,active,well,,,,1951-07-01,,314,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00272,Natrl Gas Strge 102,Natrl Gas Strge,102,"Bays, Carl A. etal",091,Kankakee,,41.07194,-88.114442,,,test,active,well,,,,1951-09-01,,217,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00273,Natrl Gas Strge 63,Natrl Gas Strge,63,"Bays, Carl A. etal",091,Kankakee,,41.079649,-88.115045,,,test,active,well,,,,1951-08-01,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00274,Natrl Gas Strge 85,Natrl Gas Strge,85,"Bays, Carl A. etal",091,Kankakee,,41.08657,-88.124921,,,test,active,well,,,,1951-08-01,,324,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00275,Natrl Gas Strge 13,Natrl Gas Strge,13,"Bays, Carl A. etal",091,Kankakee,,41.071707,-88.125567,,,test,active,well,,,,1951-06-01,,203,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00276,Natrl Gas Strge 111,Natrl Gas Strge,111,"Bays, Carl A. etal",091,Kankakee,,41.065845,-88.11954,,,test,active,well,,,,1951-10-01,,191,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00277,"Karcher, John 1","Karcher, John",1,Natural Gas Storage Company of IL,091,Kankakee,,41.075984,-88.095636,,,test,active,well,,,,1953-07-01,,1823,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00278,Ruder 1,Ruder,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.07173,-88.120136,,,storage,plugged,plug,49424,1993-04-22,,1994-04-18,,1772,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00279,Knittel 3,Knittel,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.030986,-88.09491,,,injection,active,swd,,,,,,1934,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00280,Storage 3,Storage,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031648,-88.089965,,,injection,active,swd,,,,,,1946,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00281,Storage 2,Storage,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031601,-88.092366,,,injection,active,swd,737,1963-05-08,,1963-08-07,,1948,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00282,Ruder 7,Ruder,7,Natural Gas Pipeline Co. of America,091,Kankakee,,41.066356,-88.117208,,,test,active,well,49420,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00283,Schwark M-4,Schwark,M-4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031341,-88.102163,,,storage,active,oth,,,,,,2592,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00284,Knittel M-4,Knittel,M-4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.032445,-88.094961,,,storage,active,oth,,,,,,2592,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00285,Dickman 1,Dickman,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.064857,-88.096191,,,test,active,well,49436,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00286,Natural Gas Storage Co. of Ill. 58,Natural Gas Storage Co. of Ill.,58,"Bays, Carl A. & Associates, Inc.",091,Kankakee,,41.064576,-88.114751,,,test,plugged,plug,1454,1951-07-16,,1951-07-17,,202,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00287,Natrl Gas Strge 59,Natrl Gas Strge,59,"Bays, Carl A. etal",091,Kankakee,,41.058375,-88.095445,,,test,active,well,,,,1951-07-01,,221,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00288,Natrl Gas Strge 103,Natrl Gas Strge,103,"Bays, Carl A. etal",091,Kankakee,,41.072063,-88.105714,,,test,active,well,,,,1951-09-01,,225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00289,Natrl Gas Strge 106,Natrl Gas Strge,106,"Bays, Carl A. etal",091,Kankakee,,41.057497,-88.105109,,,test,active,well,,,,1951-10-01,,206,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00290,Natural Gas Storage 57,Natural Gas Storage,57,"Bays, Carl A. etal",091,Kankakee,,41.072246,-88.095435,,,test,active,well,,,,1951-07-01,,258,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00291,Natrl Gas Strge 14,Natrl Gas Strge,14,"Bays, Carl A. etal",091,Kankakee,,41.072755,-88.057828,,,test,active,well,,,,1951-06-01,,337,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00292,Natrl Gas Strge 64,Natrl Gas Strge,64,"Bays, Carl A. etal",091,Kankakee,,41.072349,-88.076239,,,test,active,well,,,,1951-08-01,,311,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00293,Natrl Gas Strge 109,Natrl Gas Strge,109,"Bays, Carl A. etal",091,Kankakee,,41.058187,-88.058934,,,test,active,well,,,,1951-10-01,,327,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00296,Natural Gas Storage Co. 26,Natural Gas Storage Co.,26,"Bays, Carl A. & Associates, Inc.",091,Kankakee,,41.05472,-88.037697,,,test,plugged,plug,1160,1951-03-08,,1951-04-04,,404,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00297,Natrl Gas Strge 7,Natrl Gas Strge,7,"Bays, Carl A. etal",091,Kankakee,,41.057497,-88.076226,,,test,active,well,,,,1951-01-01,,297,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00298,Natrl Gas Strge 4,Natrl Gas Strge,4,"Bays, Carl A. etal",091,Kankakee,,41.057593,-88.084984,,,test,active,well,,,,1951-01-01,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00302,Kilpatrick 1,Kilpatrick,1,Natural Gas Storage Company of IL,091,Kankakee,,41.042715,-88.104883,,,injection,active,swd,2597,1952-09-25,,,,1760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00303,Kilpatrick 2,Kilpatrick,2,Natural Gas Storage Company of IL,091,Kankakee,,41.044384,-88.104904,,,injection,active,swd,2598,1952-09-25,,1953-05-11,,1771,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00304,Kilpatrick 3,Kilpatrick,3,Natural Gas Storage Company of IL,091,Kankakee,,41.046219,-88.104933,,,storage,active,oth,,,,,,1760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00305,Natrl Gas Strge 108,Natrl Gas Strge,108,"Bays, Carl A. etal",091,Kankakee,,41.047885,-88.10499,,,test,active,well,,,,1951-10-01,,146,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00306,Wisner-B,Wisner-B,,Natural Gas Storage Company of IL,091,Kankakee,,41.046172,-88.096907,,,test,active,well,,,,,,1134,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00307,Natrl Gas Strge 53,Natrl Gas Strge,53,"Bays, Carl A. etal",091,Kankakee,,41.042138,-88.132923,,,test,active,well,,,,1951-07-01,,174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00308,Natrl Gas Strge 104,Natrl Gas Strge,104,"Bays, Carl A. etal",091,Kankakee,,41.049987,-88.114742,,,test,active,well,,,,1951-09-01,,206,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00309,Natrl Gas Strge 105,Natrl Gas Strge,105,"Bays, Carl A. etal",091,Kankakee,,41.056875,-88.124081,,,test,active,well,,,,1951-09-01,,224,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00310,Natrl Gas Strge 107,Natrl Gas Strge,107,"Bays, Carl A. etal",091,Kankakee,,41.050356,-88.125465,,,test,active,well,,,,1951-10-01,,284,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00311,Saffer 1,Saffer,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.057116,-88.115116,,,test,active,well,49412,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00312,Natural Gas Storage Co. 2,Natural Gas Storage Co.,2,Unknown,091,Kankakee,,41.042317,-88.116266,,,test,plugged,plug,,,,,,224,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00313,Karcher 1,Karcher,1,Natural Gas Storage Company of IL,091,Kankakee,,41.042502,-88.099423,,,storage,active,oth,,,,,,1861,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00314,Karcher 2,Karcher,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042557,-88.097229,,,storage,active,oth,60275,2009-10-13,,2010-05-23,,1780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00315,Karcher 3,Karcher,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042479,-88.102231,,,storage,active,oth,60276,2009-10-13,,2010-05-16,,1772,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00316,Karcher 4,Karcher,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.038967,-88.102139,,,storage,active,oth,60277,2009-10-13,,2009-12-06,,1777,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00317,Karcher 5,Karcher,5,Natural Gas Storage Company of IL,091,Kankakee,,41.037093,-88.104582,,,injection,active,swd,,,,,,1775,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00318,Karcher 6,Karcher,6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.038911,-88.104618,,,storage,active,oth,49429,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00319,Karcher 7,Karcher,7,Natural Gas Pipeline Co. of America,091,Kankakee,,41.039004,-88.099747,,,storage,active,oth,60273,2009-10-13,,2009-12-16,,1772,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00320,Karcher 8,Karcher,8,Natural Gas Pipeline Co. of America,091,Kankakee,,41.039041,-88.097355,,,storage,active,oth,60274,2009-10-13,,2009-12-19,,1785,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00321,Karcher-Franconia 1,Karcher-Franconia,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.03892,-88.104202,,,test,active,well,,,,,,1370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00322,Karcher-Ironton 1,Karcher-Ironton,1,Natural Gas Storage Company of IL,091,Kankakee,,41.038943,-88.102643,,,test,active,well,,,,,,1628,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00323,Karcher-Oneota 1,Karcher-Oneota,1,Natural Gas Storage Company of IL,091,Kankakee,,41.038946,-88.102428,,,unknown,plugged,plug,,,,,,1024,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00324,Karcher Trempeleau 1,Karcher Trempeleau,1,Natural Gas Storage Company of IL,091,Kankakee,,41.038945,-88.102537,,,injection,active,swd,,,,,,1380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00325,Knittel 1,Knittel,1,Natural Gas Storage Company of IL,091,Kankakee,,41.035151,-88.099612,,,injection,active,swd,,,,,,1766,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00326,Natrl Gas Strge 3,Natrl Gas Strge,3,"Bays, Carl A. etal",091,Kankakee,,41.033513,-88.114454,,,test,active,well,,,,1950-11-01,,214,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00327,Natrl Gas Strge 68,Natrl Gas Strge,68,"Bays, Carl A. etal",091,Kankakee,,41.042643,-88.09515,,,test,active,well,,,,1951-07-01,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00328,Natrl Gas Strge 74,Natrl Gas Strge,74,"Bays, Carl A. etal",091,Kankakee,,41.027701,-88.104441,,,test,active,well,,,,1951-08-01,,187,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00329,Natrl Gas Strge 110,Natrl Gas Strge,110,"Bays, Carl A. etal",091,Kankakee,,41.041522,-88.108809,,,test,active,well,,,,1951-10-01,,143,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00330,Schwark 1,Schwark,1,Natural Gas Storage Company of IL,091,Kankakee,,41.035069,-88.104652,,,injection,active,swd,,,,,,1776,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00331,Schwark 2,Schwark,2,Natural Gas Storage Company of IL,091,Kankakee,,41.031385,-88.099813,,,injection,active,swd,,,,,,1780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00332,Schwark 3,Schwark,3,Natural Gas Storage Company of IL,091,Kankakee,,41.029689,-88.099588,,,injection,active,swd,,,,,,1778,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00333,Schwark 4,Schwark,4,Natural Gas Storage Company of IL,091,Kankakee,,41.03135,-88.101981,,,injection,active,swd,,,,,,1778,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00334,Schwark 5,Schwark,5,Natural Gas Storage Company of IL,091,Kankakee,,41.027989,-88.09955,,,injection,active,swd,,,,,,1789,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00335,Bartlett 1,Bartlett,1,Natural Gas Storage Company of IL,091,Kankakee,,41.035678,-88.094705,,,injection,active,swd,,,,,,1774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00336,"Clodi, J. 1","Clodi, J.",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.028085,-88.084719,,,test,plugged,plug,49439,1993-04-22,,1994-06-09,,1797,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00337,Natural Gas Storage Co. 54,Natural Gas Storage Co.,54,"Bays, Carl A. etal",091,Kankakee,,41.031518,-88.094703,,,test,active,well,,,,1951-06-01,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00338,Natrl Gas Strge 99,Natrl Gas Strge,99,"Bays, Carl A. etal",091,Kankakee,,41.02804,-88.083675,,,test,active,well,,,,1951-10-01,,196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00339,"Clodi, George 1","Clodi, George",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.039374,-88.075423,,,test,active,well,49440,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00340,Natrl Gas Strge 43,Natrl Gas Strge,43,"Bays, Carl A. etal",091,Kankakee,,41.043302,-88.056342,,,test,active,well,,,,1951-07-01,,353,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00341,Natrl Gas Strge 55,Natrl Gas Strge,55,"Bays, Carl A. etal",091,Kankakee,,41.028591,-88.056067,,,test,active,well,,,,1951-07-01,,393,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00342,Natrl Gas Strge 98,Natrl Gas Strge,98,"Bays, Carl A. etal",091,Kankakee,,41.043135,-88.070737,,,test,active,well,,,,1951-09-01,,291,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00346,Mason 1,Mason,1,Richmond & Snyder,091,Kankakee,,41.051798,-87.601317,,,unknown,unknown,oth,,,,1931-04-08,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00354,Karcher - St. Peter 1,Karcher - St. Peter,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.038934,-88.10427,,,storage,active,oth,64865,2016-02-02,,2016-03-21,,665,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00355,,,,Alco Oil & Gas Corp.,091,Kankakee,,41.040646,-88.107257,,,other,dry,plug,,,,1900-01-01,,600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00367,Palmer 1,Palmer,1,Kankakee Oil&Gas Co,091,Kankakee,,41.180374,-88.157682,,,unknown,plugged,plug,,,,,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00369,Natrl Gas Strge 23,Natrl Gas Strge,23,"Bays, Carl A. etal",091,Kankakee,,41.166508,-88.175516,,,test,plugged,plug,,,,1951-03-01,,214,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00370,Natrl Gas Strge 22,Natrl Gas Strge,22,"Bays, Carl A. etal",091,Kankakee,,41.147813,-88.184254,,,test,active,well,,,,1951-02-01,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00372,Natl Gas Storage 33,Natl Gas Storage,33,"Bays, Carl A. etal",091,Kankakee,,41.14528,-88.145454,,,test,active,well,,,,1951-05-01,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00374,Natrl Gas Strge 32,Natrl Gas Strge,32,"Bays, Carl A. etal",091,Kankakee,,41.130504,-88.145635,,,test,active,well,,,,1951-05-01,,233,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00375,Natrl Gas Strge 21,Natrl Gas Strge,21,"Bays, Carl A. etal",091,Kankakee,,41.129938,-88.184592,,,test,plugged,plug,,,,1951-02-01,,214,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00376,Natrl Gas Strge 49,Natrl Gas Strge,49,"Bays, Carl A. etal",091,Kankakee,,41.128418,-88.222142,,,test,active,well,,,,1951-06-01,,334,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00377,Natrl Gas Strge 29,Natrl Gas Strge,29,"Bays, Carl A. etal",091,Kankakee,,41.115637,-88.174284,,,test,active,well,,,,1951-05-01,,198,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00378,Natrl Gas Strge 17,Natrl Gas Strge,17,"Bays, Carl A. etal",091,Kankakee,,41.131045,-88.119231,,,test,plugged,plug,,,,1951-04-01,,314,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00379,Natrl Gas Strge 92,Natrl Gas Strge,92,"Bays, Carl A. etal",091,Kankakee,,41.131202,-88.087884,,,test,plugged,plug,,,,1951-09-01,,273,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00380,Natrl Gas Strge 91,Natrl Gas Strge,91,"Bays, Carl A. etal",091,Kankakee,,41.13149,-88.068405,,,test,plugged,plug,,,,,,284,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00412,Kankakee State Hospital,Kankakee State Hospital,,Alco Oil & Gas Corp.,091,Kankakee,,41.105794,-87.869463,,,test,active,well,,,,1908-01-01,,1090,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00416,"Appel, G. M-1","Appel, G.",M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.080364,-88.13364,,,test,active,well,,,,,,2704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00419,KW-11,,KW-11,"Vickery Drilling Co., Inc.",091,Kankakee,,41.276482,-87.994502,,,test,active,well,,,,1963-08-10,,308,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00420,"Fritz, O. M-1 SWD","Fritz, O.",M-1 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.079139,-88.115136,,,swd,active,swd,24277,1983-05-26,,1984-01-06,,3048,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00421,Bartlett 3,Bartlett,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.035317,-88.092392,,,injection,active,swd,,,,,,1932,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00422,Saffer 3,Saffer,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.05361,-88.114869,,,storage,active,oth,49414,1993-04-22,,1994-06-09,,26,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00423,Knittel 5,Knittel,5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.037729,-88.095093,,,injection,active,swd,,,,,,1947,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00424,Holtman M-1,Holtman,M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.012973,-88.090432,,,test,active,well,64874,2016-02-03,,2016-03-23,,2668,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00425,Ruder 10,Ruder,10,Natural Gas Pipeline Co. of America,091,Kankakee,,41.068236,-88.114951,,,test,active,well,49417,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00426,Knittel 6,Knittel,6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.035206,-88.097014,,,storage,active,oth,,,,,,1941,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00427,Schwark 10,Schwark,10,Natural Gas Pipeline Co. of America,091,Kankakee,,41.029924,-88.10464,,,storage,active,oth,,,,,,1946,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00428,Dickman 4,Dickman,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.06394,-88.11236,,,test,active,well,63816,2014-07-11,,2014-10-08,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00429,"Appel, E. M-1","Appel, E.",M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.06553,-88.133701,,,test,active,well,,,,,,2700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00430,Bartlett 4,Bartlett,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042622,-88.092655,,,storage,active,oth,879,1964-06-08,,1964-07-13,,1947,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00431,Kilpatrick 6,Kilpatrick,6,Natural Gas Storage Company of IL,091,Kankakee,,41.042594,-88.109874,,,storage,active,oth,,,,,,1940,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00432,Callahan 1,Callahan,1,Moss H W,091,Kankakee,,41.198525,-88.160658,,,other,dry,plug,,,,1964-11-04,,565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00433,Kilpatrick P-1 SWD,Kilpatrick,P-1 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042667,-88.106885,,,swd,active,swd,200849,1992-04-15,,1992-08-15,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00434,"Douglas, H. 1","Douglas, H.",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.052656,-88.249009,,,test,active,well,,,,1964-09-01,,670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00435,Kw-2,,Kw-2,"Vickery Drilling Co., Inc.",091,Kankakee,,41.29692,-87.607202,,,test,active,well,,,,1963-07-01,,848,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00437,Kw-6,,Kw-6,"Vickery Drilling Co., Inc.",091,Kankakee,,41.23685,-87.726485,,,test,active,well,,,,1963-07-01,,670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00438,Kw-5,,Kw-5,"Vickery Drilling Co., Inc.",091,Kankakee,,41.280636,-87.680791,,,test,active,well,,,,1963-07-01,,646,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00439,Kw-10,,Kw-10,"Vickery Drilling Co., Inc.",091,Kankakee,,41.264636,-87.896948,,,test,active,well,,,,1963-08-01,,460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00440,KW-9,,KW-9,"Vickery Drilling Co., Inc.",091,Kankakee,,41.231052,-87.936452,,,test,plugged,plug,,,,1963-08-05,,233,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00441,KW-16,,KW-16,"Vickery Drilling Co., Inc.",091,Kankakee,,41.274023,-87.867914,,,test,plugged,plug,,,,1963-08-19,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00442,Duval M-2,Duval,M-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.027419,-88.123256,,,test,plugged,plug,1768,1964-10-16,,1964-11-08,,2900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00443,Karcher P-2,Karcher,P-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.038978,-88.101414,,,test,active,well,64856,2016-01-29,,2016-03-23,,1450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00444,Ruder P-1 SWD,Ruder,P-1 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.064474,-88.120682,,,swd,active,swd,200877,1992-05-18,,1992-08-15,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00445,Natrl Gas Storage A-17,Natrl Gas Storage,A-17,Natural Gas Storage Company of IL,091,Kankakee,,41.027354,-88.118792,,,test,active,well,,,,1953-09-01,,414,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00446,Texas Ill 45,Texas Ill,45,"Bays, Carl A. etal",091,Kankakee,,41.083922,-88.190837,,,test,active,well,,,,1951-05-01,,298,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00447,Natrl Gas Strge A-21,Natrl Gas Strge,A-21,Natural Gas Storage Company of IL,091,Kankakee,,41.057478,-88.100157,,,test,active,well,,,,1953-09-01,,222,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00448,Texas-Ill 1,Texas-Ill,1,"Bays, Carl A. etal",091,Kankakee,,41.057749,-88.114702,,,test,active,well,,,,1950-11-01,,191,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00449,Natrl Gas Strge A-4,Natrl Gas Strge,A-4,Natural Gas Storage Company of IL,091,Kankakee,,41.061488,-88.095389,,,test,active,well,3749,1953-08-22,,1953-08-31,,235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00450,Natrl Gas Strge A-1,Natrl Gas Strge,A-1,Natural Gas Storage Company of IL,091,Kankakee,,41.051528,-88.095173,,,test,active,well,,,,1953-09-01,,185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00451,Natrl Gas Strge A-2,Natrl Gas Strge,A-2,Natural Gas Storage Company of IL,091,Kankakee,,41.054284,-88.095222,,,test,active,well,,,,1953-08-01,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00452,Natrl Gas Strge A-3,Natrl Gas Strge,A-3,Natural Gas Storage Company of IL,091,Kankakee,,41.055664,-88.09526,,,test,active,well,,,,1953-08-01,,202,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00453,Natrl Gas Strge A-11,Natrl Gas Strge,A-11,"Bays, Carl A. etal",091,Kankakee,,41.046031,-88.114716,,,test,active,well,,,,,,167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00454,Witheft L M-1,Witheft L,M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042091,-88.132603,,,test,active,well,,,,1963-10-01,,389,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00455,Natrl Gas Strge A-7,Natrl Gas Strge,A-7,Natural Gas Storage Company of IL,091,Kankakee,,41.042285,-88.117538,,,test,active,well,,,,1953-09-01,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00456,Natrl Gas Strge A-13,Natrl Gas Strge,A-13,Natural Gas Storage Company of IL,091,Kankakee,,41.04225,-88.119087,,,test,active,well,,,,1953-09-01,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00457,Natrl Gas Strge A-18,Natrl Gas Strge,A-18,Natural Gas Storage Company of IL,091,Kankakee,,41.042269,-88.118285,,,test,active,well,,,,1953-09-01,,217,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00458,Natrl Gas Strge A-19,Natrl Gas Strge,A-19,Natural Gas Storage Company of IL,091,Kankakee,,41.042232,-88.11986,,,test,active,well,,,,1953-09-01,,297,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00459,Natrl Gas Strge A-6,Natrl Gas Strge,A-6,Natural Gas Storage Company of IL,091,Kankakee,,41.04235,-88.114334,,,test,active,well,,,,1953-09-01,,172,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00460,Natrl Gas Strge A-8,Natrl Gas Strge,A-8,Natural Gas Storage Company of IL,091,Kankakee,,41.040579,-88.114545,,,test,active,well,,,,1953-08-01,,176,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00461,Natrl Gas Strge A-9,Natrl Gas Strge,A-9,Natural Gas Storage Company of IL,091,Kankakee,,41.038758,-88.114519,,,test,active,well,,,,1953-09-01,,186,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00462,Natrl Gas Strge A-14,Natrl Gas Strge,A-14,Natural Gas Storage Company of IL,091,Kankakee,,41.027651,-88.114364,,,test,active,well,,,,1953-09-01,,391,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00463,Natrl Gas Strge A-15,Natrl Gas Strge,A-15,Natural Gas Storage Company of IL,091,Kankakee,,41.030807,-88.114413,,,test,active,well,,,,1953-09-01,,265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00464,Natrl Gas Strge A-16,Natrl Gas Strge,A-16,Natural Gas Storage Company of IL,091,Kankakee,,41.027612,-88.109622,,,test,active,well,,,,1953-09-01,,237,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00465,Natrl Gas Strge A-22,Natrl Gas Strge,A-22,Natural Gas Storage Company of IL,091,Kankakee,,41.027577,-88.112023,,,test,active,well,,,,1953-09-01,,294,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00466,Jensen Mathias 1,Jensen Mathias,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.144093,-88.194172,,,test,active,well,,,,,,2442,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00467,Berger Harold,Berger Harold,,Natural Gas Pipeline Co. of America,091,Kankakee,,41.137447,-88.159975,,,test,active,well,,,,,,2442,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00468,"Cook, P. 1","Cook, P.",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.110278,-88.191967,,,unknown,unknown,oth,65823,2018-12-13,,1965-08-17,,2390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00469,Dickman 5,Dickman,5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.06034,-88.11442,,,test,active,well,63818,2014-07-11,,2014-10-08,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00470,Ruder 11,Ruder,11,Natural Gas Pipeline Co. of America,091,Kankakee,,41.070054,-88.114961,,,test,active,well,49416,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00471,Kruse D M-1,Kruse D,M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.024341,-88.094463,,,storage,active,oth,,,,,,2640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00472,Schultz M-3,Schultz,M-3,Natural Gas Storage Company of IL,091,Kankakee,,41.020644,-88.094411,,,storage,active,oth,,,,,,2656,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00484,Kruse O 7,Kruse O,7,Natural Gas Pipeline Co. of America,091,Kankakee,,41.027554,-88.102418,,,storage,active,oth,,,,,,1942,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00485,Karcher M-9,Karcher,M-9,Natural Gas Pipeline Co. of America,091,Kankakee,,41.035068,-88.109319,,,storage,active,oth,342,1965-03-31,,,,2620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00486,Storage M-1 SWD,Storage,M-1 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031774,-88.089714,,,swd,active,swd,200644,1991-07-08,,1991-07-08,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00487,"Palazzini, Alice 1","Palazzini, Alice",1,"Edwards, Ralph H.",091,Kankakee,,41.189517,-88.160362,,,other,dry,plug,64,1965-01-26,,1965-08-25,,565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00488,Oberlin E 1,Oberlin E,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.105999,-88.191868,,,storage,active,oth,,,,,,2406,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00489,McLane E R 1,McLane E R,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.135886,-88.212686,,,test,active,well,,,,,,2450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00490,Berger Emma 1,Berger Emma,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.137337,-88.177194,,,test,active,well,,,,,,2470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00491,Suprenant M-1,Suprenant,M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.02079,-88.085,,,storage,active,oth,,,,,,2648,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00492,Peterson M-1,Peterson,M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.016828,-88.084688,,,storage,active,oth,,,,,,2648,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00493,Kruse D 1,Kruse D,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.027962,-88.091581,,,storage,active,oth,,,,,,1948,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00494,Clodi J M-1,Clodi J,M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.028189,-88.085045,,,storage,active,oth,,,,,,2631,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00495,Schultz M-4,Schultz,M-4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.024099,-88.090079,,,test,active,well,49415,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00496,Karcher 15,Karcher,15,Natural Gas Pipeline Co. of America,091,Kankakee,,41.040954,-88.104821,,,storage,active,oth,,,,,,1900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00497,Karcher 14,Karcher,14,Natural Gas Pipeline Co. of America,091,Kankakee,,41.035064,-88.109501,,,storage,active,oth,637,1965-05-20,,1965-06-28,,1930,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00498,"Schneider, Katie 1","Schneider, Katie",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.085567,-88.153052,,,test,active,well,,,,,,2610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00499,"Cook, Percy G-1","Cook, Percy",G-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.110438,-88.191973,,,test,active,well,2032,1966-01-03,,1965-12-29,,1825,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00500,Voigts M W 1,Voigts M W,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.122665,-88.16414,,,test,active,well,,,,,,2476,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00501,"Shreffler, E. 1","Shreffler, E.",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.07976,-88.104928,,,test,active,well,,,,,,1981,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00502,Ruder T-2,Ruder,T-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.066243,-88.122236,,,test,active,well,,,,,,1264,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00503,Holtman M-2,Holtman,M-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.012676,-88.084927,,,storage,active,oth,,,,,,2655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00504,Ruder T-3 SWD,Ruder,T-3 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.066295,-88.119833,,,swd,active,swd,200876,1992-05-18,,1992-10-26,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00505,Ruder T-1 SWD,Ruder,T-1 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.064427,-88.122101,,,swd,active,swd,200878,1992-05-18,,1992-08-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00506,Saffer 4,Saffer,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.056781,-88.125781,,,test,plugged,plug,1445,1964-09-01,,1965-09-27,,1970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00507,Hertz 1,Hertz,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.084594,-88.181214,,,test,active,well,,,,1965-07-01,,2491,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00508,Oberlin Ben T-1,Oberlin Ben,T-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.064298,-88.128726,,,test,active,well,,,,,,1280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00509,Oberlin B 1,Oberlin B,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.071705,-88.120789,,,test,active,well,,,,,,1960,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00510,"Palazzini, Alice 1","Palazzini, Alice",1,Moss H W,091,Kankakee,,41.193175,-88.160481,,,other,dry,plug,,,,1965-12-03,,555,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00513,"Duval, O. 1","Duval, O.",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.064644,-88.106994,,,test,active,well,,,,,,1930,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00514,"Sand, O. M-1","Sand, O.",M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.013714,-88.063816,,,test,active,well,1474,1965-10-01,,1965-10-25,,2731,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00515,Ruder I-1,Ruder,I-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.064527,-88.1184,,,test,active,well,,,,,,1748,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00516,Holtman M-3,Holtman,M-3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.013425,-88.079423,,,storage,active,oth,939,1965-07-07,,1965-10-11,,2658,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00517,"Siemering, M. 1","Siemering, M.",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.012699,-88.104038,,,test,active,well,1609,1965-10-19,,1965-11-08,,2855,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00518,"Oberlin, Ben O-1","Oberlin, Ben",O-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.0643,-88.128671,,,test,plugged,plug,1541,,,1965-10-28,,310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00519,Ruder O-6,Ruder,O-6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.064426,-88.122046,,,test,active,well,,,,,,287,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00520,Ruder O-8,Ruder,O-8,Natural Gas Pipeline Co. of America,091,Kankakee,,41.066298,-88.119797,,,test,active,well,,,,,,296,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00521,Ruder O-9,Ruder,O-9,Natural Gas Pipeline Co. of America,091,Kankakee,,41.066243,-88.1222,,,test,active,well,,,,,,285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00522,Ruder C 2,Ruder C,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.130244,-88.155147,,,test,active,well,,,,1964-09-01,,1190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00523,Schultz W 1,Schultz W,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.114596,-88.201979,,,test,active,well,,,,1964-09-01,,1160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00524,Oberlin E 1,Oberlin E,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.106862,-88.191593,,,test,active,well,,,,1964-08-01,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00525,Oberlin E 2,Oberlin E,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.10712,-88.182395,,,test,active,well,,,,1964-08-01,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00526,Oberlin E 3,Oberlin E,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.106501,-88.172743,,,test,active,well,,,,1964-08-01,,225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00527,Oberlin E 4,Oberlin E,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.09941,-88.187074,,,test,active,well,,,,1964-08-01,,1134,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00528,"Patchett, L. 1","Patchett, L.",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.068002,-88.229189,,,test,active,well,,,,1964-09-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00529,Weseman E 1,Weseman E,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.054813,-88.19108,,,test,active,well,,,,1964-09-01,,706,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00530,Storage M-2,Storage,M-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031947,-88.085394,,,storage,active,oth,184,1966-03-01,,,,2667,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00534,Kilpatrick M-3,Kilpatrick,M-3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042591,-88.110096,,,storage,active,oth,,,,,,2574,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00535,"Kruse, O. M-1","Kruse, O.",M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.024043,-88.099426,,,storage,active,oth,,,,,,2597,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00536,Bartlett M-3,Bartlett,M-3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.035451,-88.089905,,,storage,active,oth,,,,,,2600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00537,Dickman M-2,Dickman,M-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.049981,-88.085599,,,test,active,well,,,,,,2617,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00538,"Hipke, W. W. M-1","Hipke, W. W.",M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.024254,-88.084769,,,storage,active,oth,,,,,,2650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00539,Kilpatrick M-4,Kilpatrick,M-4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.046271,-88.114496,,,test,active,well,64852,2016-01-27,,2016-03-22,,2585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00540,Holtman M-4,Holtman,M-4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.016896,-88.080003,,,storage,active,oth,,,,,,2679,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00541,Holtman M-5,Holtman,M-5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.009589,-88.084888,,,storage,active,oth,,,,,,2700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00542,Schwark M-6,Schwark,M-6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.0278,-88.104369,,,storage,active,oth,484,1966-04-21,,1966-07-06,,2638,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00543,Bartlett M-5,Bartlett,M-5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042666,-88.090103,,,storage,active,oth,,,,,,2591,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00544,Storage M-3,Storage,M-3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.035195,-88.085557,,,storage,active,oth,,,,,,2596,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00545,"Wadleigh, V. M-1","Wadleigh, V.",M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,40.99874,-88.07536,,,test,active,well,,,,,,2777,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00547,"Karcher, J. O-1","Karcher, J.",O-1,,091,Kankakee,,41.075937,-88.095655,,,test,active,well,,,,,,355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00548,Fritz O O-1,Fritz O,O-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.07918,-88.115102,,,test,active,well,,,,,,326,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00549,Shreffler E O-1,Shreffler E,O-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.079717,-88.104969,,,test,active,well,829,1966-06-22,,,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00550,Ruff 1,Ruff,1,"Armstrong, Harold E.",091,Kankakee,,41.178565,-88.155224,,,other,dry,plug,,,,1967-04-28,,575,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00553,Storage 4,Storage,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.033523,-88.092549,,,storage,active,oth,,,,,,1932,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00554,Kruse F M-2,Kruse F,M-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.017008,-88.094365,,,storage,active,oth,,,,,,2704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00555,Holtman M-8,Holtman,M-8,Natural Gas Pipeline Co. of America,091,Kankakee,,41.013488,-88.075671,,,storage,active,oth,519,1967-05-01,,1967-06-01,,2738,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00556,Kilpatrick M-6,Kilpatrick,M-6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.046121,-88.109106,,,storage,active,oth,,,,,,2663,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00557,Kruse F M-1,Kruse F,M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.016597,-88.089704,,,storage,active,oth,,,,,,2715,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00558,Kilpatrick 7,Kilpatrick,7,Natural Gas Pipeline Co. of America,091,Kankakee,,41.046124,-88.108924,,,storage,active,oth,,,,,,2125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00559,Holtman M-6 SWD,Holtman,M-6 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.0064,-88.084848,,,swd,active,swd,24278,1983-05-26,,1984-01-11,,3084,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00560,Holtman M-7,Holtman,M-7,Natural Gas Pipeline Co. of America,091,Kankakee,,41.009652,-88.089559,,,storage,active,oth,,,,,,2745,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00561,Kilpatrick M-5,Kilpatrick,M-5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.04932,-88.105001,,,test,active,well,49428,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00562,"Kruse, O. M-2","Kruse, O.",M-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.027542,-88.100047,,,storage,active,oth,564,1967-05-11,,,,2675,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00563,Karcher P-3,Karcher,P-3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.038999,-88.098937,,,storage,active,oth,,,,,,1100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00564,Storage P-1 SWD,Storage,P-1 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031611,-88.092945,,,swd,active,swd,200846,1992-04-15,,1993-08-15,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00565,Suprenant M-2,Suprenant,M-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.020713,-88.080132,,,test,active,well,49437,1993-04-22,,1994-06-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00566,Schwark P-1 SWD,Schwark,P-1 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031749,-88.104672,,,swd,active,swd,204085,2013-09-24,,2013-06-19,,1450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00567,"Kruse, D. T-1","Kruse, D.",T-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.02465,-88.094475,,,injection,active,swd,200199,1989-06-22,,1989-08-14,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00568,Schwark T-1 SWD,Schwark,T-1 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031086,-88.099731,,,swd,active,swd,200851,1992-04-15,,1992-10-15,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00569,Bartlett M-4,Bartlett,M-4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.039036,-88.090072,,,storage,active,oth,,,,,,2663,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00570,Saffer M-1,Saffer,M-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.049748,-88.128498,,,test,active,well,,,,,,2758,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00571,Skinner M-1 SWD,Skinner,M-1 SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,40.998534,-88.093689,,,swd,active,swd,24279,1983-05-26,,1984-01-19,,3200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00572,Ruff 2,Ruff,2,"Armstrong, Harold E.",091,Kankakee,,41.18045,-88.154103,,,other,dry,plug,,,,1967-08-01,,86,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00708,Oberlin E 2,Oberlin E,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.099396,-88.187071,,,storage,active,oth,,,,,,2513,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00718,"Geiger, G. 2","Geiger, G.",2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.10287,-88.182119,,,storage,active,oth,643,1968-06-18,,1968-08-08,,2591,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00719,Geiger G 1,Geiger G,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.09958,-88.181919,,,storage,active,oth,,,,,,2519,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00744,Oberlin E 3,Oberlin E,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.102914,-88.187154,,,storage,active,oth,,,,,,2517,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00748,Dunn L 1,Dunn L,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.109221,-88.182774,,,storage,active,oth,,,,,,2506,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00772,King J 1,King J,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.109138,-88.187301,,,injection,active,swd,,,,,,2508,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00777,Pederson N J 1,Pederson N J,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.122384,-88.192998,,,test,active,well,,,,,,2514,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00786,Kankakee Terminal 1,Kankakee Terminal,1,Phillips Petroleum Co.,091,Kankakee,,41.124446,-87.925313,,,test,active,well,,,,1951-01-01,,443,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00793,Schultz D 1,Schultz D,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.136905,-88.193357,,,test,active,well,,,,,,2528,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00873,Hoffman 1,Hoffman,1,Unknown,091,Kankakee,,41.174927,-88.152744,,,other,dry,plug,,,,1970-12-01,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00874,"Fredericksen, E. J. 0-1","Fredericksen, E. J.",0-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.110654,-88.19198,,,test,active,well,1181,1968-09-25,,1969-01-21,,401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-00903,Knittel O-1,Knittel,O-1,Natural Gas Pipeline Co.,091,Kankakee,,41.035152,-88.099521,,,test,active,well,534,1967-05-03,,1967-05-16,,279,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-01699,Geiger 3,Geiger,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.095952,-88.18208,,,storage,active,oth,,,,,,2518,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-01700,Geiger 4,Geiger,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.099496,-88.177348,,,storage,active,oth,203,1969-04-03,,1969-05-06,,2522,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-01909,A-24,,A-24,Natural Gas Storage Company of IL,091,Kankakee,,41.02756,-88.113226,,,test,active,well,,,,1953-09-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02027,Fee 2,Fee,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.110445,-88.191791,,,swd,active,swd,,,,,,2704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02056,"Kruse, D. O-1","Kruse, D.",O-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.029605,-88.09455,,,storage,active,oth,64857,2016-01-29,,2016-03-21,,368,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02057,Kruse D O-2,Kruse D,O-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.027965,-88.091399,,,test,plugged,plug,828,1971-09-27,,1971-10-07,,375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02058,Kruse D O-3,Kruse D,O-3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.028015,-88.088087,,,test,plugged,plug,829,1971-09-27,,1971-10-11,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02059,Holtman O-8,Holtman,O-8,Natural Gas Pipeline Co. of America,091,Kankakee,,41.013523,-88.07548,,,storage,active,oth,64878,2016-02-03,,2016-03-21,,425,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02060,Holtman 0-7,Holtman,0-7,Natural Gas Pipeline Co. of America,091,Kankakee,,41.012945,-88.092012,,,storage,active,oth,64860,2016-01-29,,2016-03-21,,402,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02061,Holtman 0-9,Holtman,0-9,Natural Gas Pipeline Co. of America,091,Kankakee,,41.013036,-88.087013,,,storage,active,oth,64859,2016-01-29,,2016-03-21,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02062,Holtman 0-10,Holtman,0-10,Natural Gas Pipeline Co. of America,091,Kankakee,,41.01244,-88.084921,,,test,active,well,889,1971-10-14,,1971-10-23,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02074,"Oberlin, E. 5","Oberlin, E.",5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.105716,-88.182381,,,storage,active,oth,698,1971-08-17,,1971-10-09,,2518,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02079,Holtman O-12,Holtman,O-12,Natural Gas Pipeline Co. of America,091,Kankakee,,41.020626,-88.081916,,,storage,active,oth,64877,2016-02-03,,2016-03-21,,416,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02080,Holtman O-11,Holtman,O-11,Natural Gas Pipeline Co. of America,091,Kankakee,,41.020686,-88.078656,,,storage,active,oth,64876,2016-02-03,,2016-03-21,,427,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02081,Holtman O-13,Holtman,O-13,Natural Gas Pipeline Co. of America,091,Kankakee,,41.016978,-88.080072,,,storage,active,oth,64875,2016-02-03,,2016-03-21,,430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02087,Kirchner 4,Kirchner,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.050935,-88.08085,,,swd,active,swd,895,1971-10-14,,1971-11-14,,1480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02092,"Clodi, J. T-1","Clodi, J.",T-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.028132,-88.083972,,,swd,active,swd,892,1971-11-25,,1971-11-25,,1455,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02093,Oberlin E 4,Oberlin E,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.105546,-88.187205,,,storage,active,oth,,,,,,2528,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02109,Bartlett T-1,Bartlett,T-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042633,-88.089737,,,swd,active,swd,203083,2008-08-26,,2009-05-02,,1313,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02127,Karcher T-2,Karcher,T-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042112,-88.114472,,,swd,active,swd,893,1971-10-14,,1971-12-23,,1468,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02128,Karcher T-3,Karcher,T-3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.034994,-88.114158,,,swd,active,swd,894,1971-10-14,,1972-01-14,,1493,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02129,"Wadleigh, V. 0-2","Wadleigh, V.",0-2,Natural Gas Pipeline Co. of America,091,Kankakee,,40.998742,-88.075269,,,test,plugged,plug,910,1971-10-19,,1971-11-06,,486,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02201,Strge T-1,Strge,T-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031764,-88.090261,,,swd,active,swd,,,,,,1443,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02202,"Kruse, O. T-2","Kruse, O.",T-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.024049,-88.0999,,,swd,active,swd,1002,1971-11-11,,1972-05-02,,1454,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02239,Yonke 6,Yonke,6,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.075877,-87.883035,,,test,active,well,,,,1972-06-01,,420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02240,Koopman 72-1,Koopman,72-1,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.075445,-87.945356,,,test,active,well,,,,1972-05-01,,366,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02241,Denault,Denault,,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.074552,-88.001594,,,test,active,well,,,,1972-06-01,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02242,Flageola 2,Flageola,2,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.076972,-87.830186,,,test,active,well,,,,1972-06-01,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02243,Gohlke 72-7,Gohlke,72-7,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.029502,-88.001915,,,test,active,well,,,,1972-06-01,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02244,Schultz 72-8,Schultz,72-8,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.032515,-87.882924,,,test,active,well,,,,1972-06-01,,510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02245,Schultz 8A,Schultz,8A,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.032487,-87.882921,,,test,plugged,plug,6900,1972-06-23,,1972-06-26,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02246,Gohlke 7A,Gohlke,7A,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.029501,-88.001871,,,test,active,well,,,,1972-06-01,,407,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02258,Page 17,Page,17,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.187175,-87.991282,,,test,plugged,plug,,,,1972-07-01,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02279,Falter 18,Falter,18,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.159922,-87.949029,,,test,plugged,plug,,,,1972-08-01,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02280,Kirchner 26,Kirchner,26,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.160375,-88.010625,,,test,active,well,,,,1972-08-01,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02281,Cote Farms Inc 34,Cote Farms Inc,34,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.036757,-87.655963,,,test,active,well,,,,1972-08-01,,623,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02282,Adams 4,Adams,4,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.031003,-87.947262,,,test,plugged,plug,6863,1972-05-30,,1972-07-26,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02295,Mann 72-3,Mann,72-3,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.033223,-87.829677,,,test,plugged,plug,,,,1972-08-01,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02296,Hansen 19,Hansen,19,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.078853,-87.771675,,,test,active,well,,,,1972-08-01,,510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02297,Cote Farms Inc 30,Cote Farms Inc,30,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.035593,-87.71348,,,test,active,well,,,,1972-08-01,,621,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02304,Poskin Est 49,Poskin Est,49,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.040529,-87.777104,,,test,active,well,,,,1972-09-01,,560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02327,Sikma 28A,Sikma,28A,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.082537,-87.71354,,,test,active,well,,,,1972-09-01,,540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02467,Oberlin E 6,Oberlin E,6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.102752,-88.191791,,,storage,active,oth,,,,,,2507,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02468,Cook P 2,Cook P,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.114425,-88.192065,,,storage,active,oth,,,,,,2500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02501,DUNN 2,DUNN,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.114358,-88.182384,,,injection,active,swd,,,,1973-08-03,,2442,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02502,BOYER 2,BOYER,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.115697,-88.202567,,,test,active,well,,,,1973-08-09,,2447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-02514,OBERLIN 7,OBERLIN,7,Natural Gas Pipeline Co. of America,091,Kankakee,,41.109358,-88.177728,,,storage,active,oth,,,,1973-07-10,,2447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-22689,Kirk 74-18X,Kirk,74-18X,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.16137,-87.947508,,,unknown,drilling,well,7204,1974-07-24,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-091-22707,Schultz W 2,Schultz W,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.110471,-88.199314,,,storage,active,oth,,,,,,2495,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-22708,Schultz W 3,Schultz W,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.114108,-88.199413,,,storage,active,oth,,,,,,2495,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-22843,King F D 1,King F D,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.107125,-88.195676,,,storage,active,oth,,,,,,2487,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-22844,King F D 2,King F D,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.114673,-88.196353,,,storage,active,oth,,,,,,2493,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-22847,O'Reilly M K 1,O'Reilly M K,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.122653,-88.174251,,,test,active,well,,,,,,2492,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-22962,Henning 0-1,Henning,0-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.020919,-88.068236,,,test,active,well,,,,,,536,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-22963,Mau 0-3,Mau,0-3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.00627,-88.065547,,,test,active,well,2405,1976-05-27,,,,533,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-22996,KKK-76-1,,KKK-76-1,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.161792,-87.958871,,,unknown,drilling,well,7370,1976-08-16,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-091-23005,KKK-76-2,,KKK-76-2,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.154121,-87.949452,,,unknown,drilling,well,7372,1976-08-21,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-091-23006,Shreffler KKK-76-3,Shreffler,KKK-76-3,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.187397,-87.999353,,,unknown,drilling,well,7378,1976-08-28,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-091-23007,KKK-76-4,,KKK-76-4,"Hydrocarbon Survey, Inc.",091,Kankakee,,41.16904,-87.972243,,,unknown,drilling,well,7381,1976-10-01,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-091-24107,Knittel 7,Knittel,7,Natural Gas Pipeline Co. of America,091,Kankakee,,41.030728,-88.097444,,,storage,active,oth,43924,1990-04-03,,1990-10-25,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24108,Knittel 8,Knittel,8,Natural Gas Pipeline Co. of America,091,Kankakee,,41.033547,-88.097434,,,storage,active,oth,45001,1991-04-04,,1991-06-10,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24109,Knittel 9,Knittel,9,Natural Gas Pipeline Co. of America,091,Kankakee,,41.03353,-88.099966,,,storage,active,oth,43918,1990-04-03,,1990-10-19,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24110,Knittel 10,Knittel,10,Natural Gas Pipeline Co. of America,091,Kankakee,,41.033516,-88.102571,,,storage,active,oth,45002,1991-04-04,,1991-07-27,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24111,Knittel 11,Knittel,11,Natural Gas Pipeline Co. of America,091,Kankakee,,41.035651,-88.102531,,,storage,active,oth,45003,1991-04-04,,1991-07-15,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24112,Knittel 12,Knittel,12,Natural Gas Pipeline Co. of America,091,Kankakee,,41.037083,-88.097405,,,storage,active,oth,45004,1991-04-04,,1991-06-20,,1952,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24113,Knittel 13,Knittel,13,Natural Gas Pipeline Co. of America,091,Kankakee,,41.037123,-88.10006,,,storage,active,oth,43922,1990-04-03,,1990-11-08,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24114,Knittel 14,Knittel,14,Natural Gas Pipeline Co. of America,091,Kankakee,,41.037151,-88.102501,,,storage,active,oth,45005,1991-04-04,,1991-07-04,,1957,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24160,Siedentop 1,Siedentop,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.057274,-88.100154,,,test,plugged,plug,45495,1991-06-18,,,,789,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24165,"Karcher ""C"" 1","Karcher ""C""",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.039442,-88.106425,,,test,plugged,plug,45499,1991-06-18,,,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24167,"Karcher ""E"" 1","Karcher ""E""",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.040223,-88.10548,,,test,plugged,plug,45501,1991-06-18,,,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24176,"Karcher ""O"" 1","Karcher ""O""",1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.04028,-88.10302,,,test,plugged,plug,45510,1991-06-18,,,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24307,Herscher City Wells,Herscher City Wells,,Natural Gas Storage Company of IL,091,Kankakee,,41.049954,-88.104948,,,test,active,well,,,,,,765,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24352,Karcher-Vent O-4,Karcher-Vent,O-4,Natural Gas Storage Company of IL,091,Kankakee,,41.038951,-88.102173,,,test,active,well,,,,,,206,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24353,Structure Test (Herscher Dome) A-24,Structure Test (Herscher Dome),A-24,Natural Gas Storage Company of IL,091,Kankakee,,41.02756,-88.113226,,,test,active,well,,,,,,355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24370,Clodi-Vent O-1,Clodi-Vent,O-1,Natural Gas Storage Company of IL,091,Kankakee,,41.028085,-88.084719,,,test,active,well,,,,,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24373,Albert Fritz 1,Albert Fritz,1,,091,Kankakee,,41.100784,-88.171274,,,other,dry,plug,3261,1951-12-22,,,,89,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-24581,Beckman,Beckman,,Illinois Oil & Gas Co.,091,Kankakee,,41.137421,-87.973901,,,unknown,temp_abandoned,well,,,,,,732,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-25093,North Central Materials C 94-2,North Central Materials,C 94-2,Martin-Marietta,091,Kankakee,,41.243817,-87.873993,,,test,active,well,,,,,,279,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-25556,Richard Tallmadge Jr. SWS #2,Richard Tallmadge Jr.,SWS #2,IL State Water Survey,091,Kankakee,,41.096891,-87.59019,,,test,active,well,,,,1981-01-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-25557,S-4,,S-4,Wehling,091,Kankakee,,41.065692,-87.619423,,,test,active,well,,,,,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-25558,Pembroke 1 North,Pembroke,1 North,"Wehling Well Works, Inc.",091,Kankakee,,41.06644,-87.618685,,,test,active,well,,,,1988-04-05,,447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-25866,EarthTech EX-16,EarthTech,EX-16,Fox Drilling,091,Kankakee,,41.031124,-87.863327,,,test,active,well,,,,,,72,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-25913,Bartlett T-2 HOR,Bartlett,T-2 HOR,Natural Gas Pipeline Co. of America,091,Kankakee,,41.03535,-88.09209,,,unknown,unknown,oth,65202,2017-03-10,,2001-09-12,,1305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26055,Storage T-2,Storage,T-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.035189,-88.085918,,,swd,active,swd,202258,2001-08-20,,2001-08-30,,2644,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26056,Jacobsen,Jacobsen,,IL State Geological Survey,091,Kankakee,,41.15373,-87.64782,,,test,active,well,,,,2001-11-05,,4,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26057,Waste Management B-124,Waste Management,B-124,Boart Longyear Co.,091,Kankakee,,41.02128,-87.854545,,,test,active,well,,,,2002-01-09,,56,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26058,Waste Management B-158,Waste Management,B-158,Boart Longyear Co.,091,Kankakee,,41.021326,-87.852096,,,test,active,well,,,,2002-03-01,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26059,Waste Management B-152,Waste Management,B-152,Boart Longyear Co.,091,Kankakee,,41.010493,-87.851936,,,test,active,well,,,,2002-01-28,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26060,Kruse O-1,Kruse,O-1,Natural Gas Storage Co. of Illinois,091,Kankakee,,41.024751,-88.095059,,,unknown,plugged,plug,3672,1953-08-14,,,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26061,Kilpatrick O-3,Kilpatrick,O-3,Natural Gas Storage Co. of Illinois,091,Kankakee,,41.046288,-88.104931,,,unknown,plugged,plug,3725,1953-08-18,,,,661,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26062,Schwark O-1,Schwark,O-1,Natural Gas Storage Co. of Illinois,091,Kankakee,,41.03507,-88.104543,,,unknown,plugged,plug,3676,1953-08-14,,,,281,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26063,Schwark O-2,Schwark,O-2,Natural Gas Storage Co. of Illinois,091,Kankakee,,41.031387,-88.099707,,,unknown,plugged,plug,3677,1953-08-14,,,,312,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26064,Schwark O-3,Schwark,O-3,Natural Gas Storage Co. of Illinois,091,Kankakee,,41.029606,-88.099586,,,unknown,plugged,plug,3675,1953-08-14,,,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26065,Schwark O-4,Schwark,O-4,Natural Gas Storage Co. of Illinois,091,Kankakee,,41.031351,-88.101871,,,unknown,plugged,plug,3674,1953-08-14,,,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26066,Bartlett O-1,Bartlett,O-1,Natural Gas Storage Co. of Illinois,091,Kankakee,,41.035761,-88.094707,,,unknown,plugged,plug,3721,1953-08-18,,,,265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26067,Clodi O-1,Clodi,O-1,Natural Gas Storage Co. of Illinois,091,Kankakee,,41.028078,-88.085069,,,unknown,plugged,plug,3722,1953-08-18,,,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26068,VMC,VMC,,Vulcan Materials Co.,091,Kankakee,,41.095128,-88.012828,,,test,active,well,,,,,,432,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26085,Kankakee Landfill B101,Kankakee Landfill,B101,Unknown,091,Kankakee,,41.025981,-87.863102,,,test,active,well,,,,2002-01-11,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26086,Kankakee Landfill B103COMP,Kankakee Landfill,B103COMP,Unknown,091,Kankakee,,41.026017,-87.858464,,,test,active,well,,,,2002-01-08,,151,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26087,Kankakee Landfill B106,Kankakee Landfill,B106,Unknown,091,Kankakee,,41.026054,-87.853465,,,test,active,well,,,,2002-01-24,,56,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26088,Kankakee Landfill B115,Kankakee Landfill,B115,Unknown,091,Kankakee,,41.022317,-87.859364,,,test,active,well,,,,2002-01-22,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26089,Kankakee Landfill B119,Kankakee Landfill,B119,Unknown,091,Kankakee,,41.021298,-87.862922,,,test,active,well,,,,2002-01-11,,55,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26090,Kankakee Landfill B124,Kankakee Landfill,B124,Unknown,091,Kankakee,,41.02092,-87.853282,,,test,active,well,,,,2002-01-09,,56,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26091,Kankakee Landfill B128,Kankakee Landfill,B128,Unknown,091,Kankakee,,41.018997,-87.857302,,,test,active,well,,,,2002-01-22,,56,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26092,Kankakee Landfill B137,Kankakee Landfill,B137,Unknown,091,Kankakee,,41.015895,-87.862613,,,test,active,well,,,,2002-01-13,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26093,Kankakee Landfill B140,Kankakee Landfill,B140,Unknown,091,Kankakee,,41.016026,-87.857263,,,test,active,well,,,,2002-01-14,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26094,Kankakee Landfill B-142,Kankakee Landfill,B-142,Unknown,091,Kankakee,,41.016058,-87.85298,,,test,active,well,,,,2002-01-15,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26095,Kankakee Landfill B-150,Kankakee Landfill,B-150,Unknown,091,Kankakee,,41.029383,-87.853867,,,test,active,well,,,,2002-02-06,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26096,Meadowview Shop Center MW-31,Meadowview Shop Center,MW-31,"Mid America Drlg Services, Inc",091,Kankakee,,41.135074,-87.8772,,,test,active,well,,,,2001-11-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26097,Karcher O-8,Karcher,O-8,Natural Gas Storage Co. of Illinois,091,Kankakee,,41.039023,-88.097457,,,test,plugged,plug,3720,1953-08-18,,1955-05-10,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26098,Karcher O-8A,Karcher,O-8A,Natural Gas Storage Co. of Illinois,091,Kankakee,,41.039026,-88.09722,,,test,plugged,plug,7847,1956-08-15,,1956-09-21,,515,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26175,Schwark O-1,Schwark,O-1,Natural Gas Storage Company of IL,091,Kankakee,,41.035069,-88.104648,,,test,active,well,,,,,,215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26176,Schwark O-4,Schwark,O-4,Natural Gas Storage Company of IL,091,Kankakee,,41.031351,-88.101868,,,test,active,well,,,,,,1775,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26177,"Clodi, G. O-1","Clodi, G.",O-1,Natural Gas Storage Company of IL,091,Kankakee,,41.028078,-88.085069,,,test,active,well,,,,,,1952,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26254,MW-105,,MW-105,,091,Kankakee,,41.055639,-87.885562,,,test,active,well,,,,,,81,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26255,MW-102D,,MW-102D,,091,Kankakee,,41.068205,-87.897966,,,test,active,well,,,,,,71,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26256,MW-101,,MW-101,,091,Kankakee,,41.064227,-87.886265,,,test,active,well,,,,,,67,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26257,MW-103D,,MW-103D,,091,Kankakee,,41.06215,-87.905844,,,test,active,well,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26358,"Wildman, Richard","Wildman, Richard",,IL State Geological Survey,091,Kankakee,,41.17494,-88.037394,,,test,active,well,,,,,,4,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26359,Kirchner 5,Kirchner,5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.050769,-88.080843,,,water_supply,active,ws,56643,2004-07-20,,2005-05-31,,1900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26360,Kirchner 6,Kirchner,6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.057292,-88.09183,,,water_supply,active,ws,56642,2004-07-20,,2005-06-09,,2275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26361,Armstrong 3,Armstrong,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042139,-88.119683,,,unknown,temp_abandoned,well,56644,2004-07-20,,2005-04-20,,2413,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26362,Schwark 11,Schwark,11,Natural Gas Pipeline Co. of America,091,Kankakee,,41.02774,-88.111787,,,water_supply,active,ws,56639,2004-07-20,,2005-04-19,,2012,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26363,Piper 3,Piper,3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.028271,-88.07432,,,water_supply,active,ws,56641,2004-07-20,,2005-05-03,,2502,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-26364,Piper 4,Piper,4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031651,-88.07488,,,water_supply,active,ws,56640,2004-07-20,,2004-11-23,,2460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27412,Kruse 8-D DIR,Kruse,8-D DIR,Natural Gas Pipeline Co. of America,091,Kankakee,,41.021906,-88.104405,,,unknown,permit,well,67719,2026-10-09,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-091-27413,Kruse 9-D DIR,Kruse,9-D DIR,Natural Gas Pipeline Co. of America,091,Kankakee,,41.021769,-88.104403,,,test,plugged,plug,64853,2016-01-29,,2016-03-22,,3381,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27414,Kirchner 7,Kirchner,7,Natural Gas Pipeline Co. of America,091,Kankakee,,41.055677,-88.081219,,,water_supply,active,ws,59499,2008-06-13,,2008-11-28,,1927,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27415,Kirchner 8-D,Kirchner,8-D,Natural Gas Pipeline Co. of America,091,Kankakee,,41.057289,-88.092221,,,storage,active,oth,59507,2008-06-13,,2009-01-07,,2392,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27416,Kirchner 9-D,Kirchner,9-D,Natural Gas Pipeline Co. of America,091,Kankakee,,41.057407,-88.082001,,,storage,active,oth,59508,2008-06-13,,2008-12-02,,2806,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27417,Kirchner 10-D,Kirchner,10-D,Natural Gas Pipeline Co. of America,091,Kankakee,,41.057162,-88.091588,,,storage,active,oth,59509,2008-06-13,,2009-01-30,,2582,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27418,Kirchner 11-D,Kirchner,11-D,Natural Gas Pipeline Co. of America,091,Kankakee,,41.050684,-88.081019,,,storage,active,oth,59511,2008-06-13,,2008-11-25,,2441,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27419,Armstrong 4-D,Armstrong,4-D,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042084,-88.120365,,,water_supply,active,ws,59506,2008-06-13,,2008-11-13,,2508,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27420,Duval 2,Duval,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.034452,-88.118324,,,unknown,permit,well,67720,2026-10-09,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-091-27421,Duval 3-D,Duval,3-D,Natural Gas Pipeline Co. of America,091,Kankakee,,41.034456,-88.118142,,,water_supply,active,ws,59503,2008-06-13,,2008-11-15,,2717,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27422,Duval 4-D DIR,Duval,4-D DIR,Natural Gas Pipeline Co. of America,091,Kankakee,,41.034461,-88.117961,,,test,plugged,plug,64854,2016-01-29,,2016-03-21,,2534,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27423,Schwark 12-D,Schwark,12-D,Natural Gas Pipeline Co. of America,091,Kankakee,,41.027735,-88.112069,,,water_supply,active,ws,59502,2008-06-13,,2008-11-10,,2545,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27424,Wilcox 1-D,Wilcox,1-D,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042423,-88.07642,,,storage,active,oth,59500,2008-06-13,,2008-12-06,,2215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27425,Wilcox 2,Wilcox,2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042285,-88.076416,,,water_supply,active,ws,59498,2008-06-13,,2008-12-09,,2430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27426,Piper 5-D,Piper,5-D,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031502,-88.074876,,,water_supply,active,ws,59497,2008-06-13,,2008-12-11,,2470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27429,Kirchner T-12H,Kirchner,T-12H,Natural Gas Pipeline Co. of America,091,Kankakee,,41.0572,-88.091752,,,swd,active,swd,203105,2008-09-24,,2009-04-16,,1385,1,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27430,Kirchner T-14,Kirchner,T-14,Natural Gas Pipeline Co. of America,091,Kankakee,,41.055156,-88.081195,,,swd,active,swd,203097,2008-09-18,,2009-04-02,,1389,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27431,Kirchner T-16,Kirchner,T-16,Natural Gas Pipeline Co. of America,091,Kankakee,,41.050764,-88.081204,,,swd,active,swd,203096,2008-09-18,,2009-05-27,,1385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27433,Wilcox T-1 H SWD,Wilcox,T-1 H SWD,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042419,-88.076602,,,injection,active,swd,204560,2017-07-19,,2009-05-19,,2396,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27434,Wilcox T-2H,Wilcox,T-2H,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042282,-88.076597,,,swd,active,swd,203106,2008-09-24,,2009-05-19,,3481,1,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27435,Piper T-2,Piper,T-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.031365,-88.074871,,,swd,active,swd,203095,2008-09-18,,2009-05-20,,1335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27451,Armstrong T-3H,Armstrong,T-3H,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042088,-88.120184,,,swd,active,swd,203110,2008-10-02,,2009-05-09,,1495,1,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27455,Saffer 5,Saffer,5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.05367,-88.11503,,,test,active,well,63959,2014-09-08,,2014-10-08,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27673,Kankakee State Hospital 2,Kankakee State Hospital,2,Illinois State Geological Survey,091,Kankakee,,41.100331,-87.857268,,,test,active,well,,,,1942-09-08,,1535,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27687,Boring 3408,Boring,3408,,091,Kankakee,,41.137014,-87.6455,,,test,active,well,,,,,,13,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27688,Boring 3443,Boring,3443,,091,Kankakee,,41.154206,-87.6485,,,test,active,well,,,,,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27689,Boring 3448,Boring,3448,,091,Kankakee,,41.18756,-87.5238,,,test,active,well,,,,,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27690,Boring 3486,Boring,3486,,091,Kankakee,,41.137378,-87.5453,,,test,active,well,,,,,,56,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27691,Boring 3333,Boring,3333,,091,Kankakee,,41.223332,-87.5476,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27692,Boring 1,Boring,1,IL State Geological Survey,091,Kankakee,,41.245139,-87.59666,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27693,Boring 2,Boring,2,IL State Geological Survey,091,Kankakee,,41.216435,-87.59614,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27694,Boring 3,Boring,3,IL State Geological Survey,091,Kankakee,,41.197345,-87.624646,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27695,Boring 4,Boring,4,,091,Kankakee,,41.179179,-87.624153,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27696,Boring 5,Boring,5,IL State Geological Survey,091,Kankakee,,41.194092,-87.588952,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27697,Boring 6,Boring,6,IL State Geological Survey,091,Kankakee,,41.20746,-87.586398,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27698,Boring 7,Boring,7,IL State Geological Survey,091,Kankakee,,41.214962,-87.568245,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27699,Boring 10,Boring,10,IL State Geological Survey,091,Kankakee,,41.201745,-87.547431,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27700,Boring 9,Boring,9,IL State Geological Survey,091,Kankakee,,41.240545,-87.552838,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27701,Boring 10,Boring,10,IL State Geological Survey,091,Kankakee,,41.151618,-87.528146,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27702,Boring 11,Boring,11,IL State Geological Survey,091,Kankakee,,41.169664,-87.526719,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27703,Boring 12,Boring,12,IL State Geological Survey,091,Kankakee,,41.165054,-87.583995,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27704,Boring 13,Boring,13,IL State Geological Survey,091,Kankakee,,41.139268,-87.569962,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27705,Boring 14,Boring,14,IL State Geological Survey,091,Kankakee,,41.143437,-87.613864,,,test,active,well,,,,2014-05-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27706,MRAP1-14 Bor. 5,MRAP1-14,Bor. 5,IL State Geological Survey,091,Kankakee,,41.03509,-87.73208,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27707,Minne Monesse Golf Course ILH-14-15,Minne Monesse Golf Course,ILH-14-15,,091,Kankakee,,41.223716,-87.571558,,,test,active,well,,,,,,93,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27723,MRAP1-14 Bor. 11,MRAP1-14,Bor. 11,IL State Geological Survey,091,Kankakee,,41.08256,-87.58205,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27724,MRAP1-14 Bor. 13,MRAP1-14,Bor. 13,IL State Geological Survey,091,Kankakee,,41.009958,-87.96387,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27795,Kruse O-2,Kruse,O-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.027649,-88.09706,,,storage,active,oth,64873,2016-02-03,,2016-03-21,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27796,Kruse O-3,Kruse,O-3,Natural Gas Pipeline Co. of America,091,Kankakee,,41.027678,-88.095114,,,storage,plugged,plug,64872,2016-02-03,,2016-03-21,,233,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27797,Kilpatrick O-2,Kilpatrick,O-2,Natural Gas Pipeline Co. of America,091,Kankakee,,41.044308,-88.104902,,,storage,active,oth,64867,2016-02-02,,2016-03-21,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27798,Kilpatrick - St. Peter 1,Kilpatrick - St. Peter,1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.046413,-88.104939,,,storage,active,oth,64866,2016-02-02,,2016-03-21,,660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27799,Karcher O-1,Karcher,O-1,Natural Gas Pipeline Co. of America,091,Kankakee,,41.042509,-88.099404,,,storage,active,oth,64870,2016-02-02,,2016-03-21,,291,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27800,Karcher O-4,Karcher,O-4,Natural Gas Pipeline Co. of America,091,Kankakee,,41.038971,-88.102049,,,storage,active,oth,64863,2016-02-02,,2016-03-21,,242,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27801,Karcher O-5,Karcher,O-5,Natural Gas Pipeline Co. of America,091,Kankakee,,41.037122,-88.104447,,,storage,plugged,plug,64868,2016-02-02,,2016-03-21,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-27802,Karcher O-6,Karcher,O-6,Natural Gas Pipeline Co. of America,091,Kankakee,,41.038931,-88.104484,,,storage,active,oth,64869,2016-02-02,,2016-03-21,,282,0,Illinois State Geological Survey (ILOIL),0
+IL,12-091-33295,A166,,A166,owner,091,Kankakee,,41.235445,-87.996615,,,test,active,well,,,,,,90,0,Illinois State Geological Survey (ILOIL),0

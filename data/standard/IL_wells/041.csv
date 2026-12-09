@@ -1,0 +1,914 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-041-00001,"Senter, Wm. 1","Senter, Wm.",1,The Pure Oil Company,041,Douglas,,39.697299,-87.991374,,,other,dry,plug,,,,1922-04-01,,858,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00002,Jenson Fred,Jenson Fred,,Dawson J L,041,Douglas,,39.750588,-88.399413,,,other,dry,plug,,,,,,1270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00006,Bennett 1,Bennett,1,Illinois Mid-Continent Co.,041,Douglas,,39.753558,-88.157614,,,other,dry,plug,,,,1940-09-01,,615,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00009,"Van Auken, Willard 1","Van Auken, Willard",1,Huego Oil Co,041,Douglas,,39.727379,-88.115947,,,other,dry,plug,,,,1944-05-01,,1073,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00010,Black 1,Black,1,Casey F J,041,Douglas,,39.711374,-88.036501,,,other,dry,plug,,,,,,523,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00011,"Jones, Guy 1","Jones, Guy",1,Johnson & Sinclair,041,Douglas,,39.706671,-88.061234,,,other,dry,plug,,,,1900-01-01,,610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00012,"Brown, W. E.","Brown, W. E.",,"Freeman, C. E.",041,Douglas,,39.706781,-88.049374,,,other,dry,plug,,,,,,607,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00013,"Brock, Ada 1","Brock, Ada",1,"Burkitt, Sam J.",041,Douglas,,39.768235,-88.007881,,,other,dry,plug,30,1947-01-06,,1947-07-01,,860,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00014,Gwinn,Gwinn,,Casey F J,041,Douglas,,39.716782,-88.019723,,,other,dry,plug,,,,,,1120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00015,Oberg-Hopkins 1,Oberg-Hopkins,1,Louilla Oil Co,041,Douglas,,39.791327,-87.996421,,,other,dry,plug,,,,1900-01-01,,895,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00016,Henson 1,Henson,1,Douglas Oil & Gas,041,Douglas,,39.853975,-88.151048,,,other,dry,plug,,,,,,1042,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00017,"Bragg, J. C. 1","Bragg, J. C.",1,Illinois Mid-Continent Co.,041,Douglas,,39.805364,-88.184868,,,other,dry,plug,,,,1941-10-01,,700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00018,Kennedy Bros. 1,Kennedy Bros.,1,Llewellyn & Phillips,041,Douglas,,39.798053,-88.175357,,,other,dry,plug,,,,,,527,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00019,Gilloughy (Nadeans) 1,Gilloughy (Nadeans),1,Lewis C H,041,Douglas,,39.80012,-88.135386,,,other,dry,plug,,,,1900-01-01,,819,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00021,Wagoner (Nadean) 9(2),Wagoner (Nadean),9(2),Louilla Oil Co,041,Douglas,,39.807504,-88.026852,,,other,dry,plug,,,,,,928,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00023,Knight (Murdock Sur.) 10,Knight (Murdock Sur.),10,Louilla Oil Co,041,Douglas,,39.813054,-88.076489,,,other,dry,plug,,,,1900-01-01,,864,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00028,Electric Light Plant,Electric Light Plant,,Alco Oil & Gas Corp.,041,Douglas,,39.801354,-87.977195,,,unknown,unknown,oth,,,,,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00057,"Goff-Obergs, Josie 2","Goff-Obergs, Josie",2,Louilla Oil Co,041,Douglas,,39.795284,-88.192883,,,other,dry,plug,,,,1900-01-01,,576,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00058,,,,Diamond Drill Co,041,Douglas,,39.800723,-88.285115,,,unknown,unknown,oth,,,,,,780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00067,"Winn, R.","Winn, R.",,Sohio Petroleum Company,041,Douglas,,39.768333,-88.472638,,,test,active,well,,,,1948-01-01,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00068,Jurgens Hole# 36,Jurgens Hole#,36,Sohio Petroleum Company,041,Douglas,,39.768406,-88.451139,,,test,active,well,,,,1948-01-01,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00069,"Jones, Mary Hole# 37","Jones, Mary Hole#",37,Sohio Petroleum Company,041,Douglas,,39.753793,-88.451175,,,test,active,well,,,,1948-01-01,,469,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00070,"Beckman, Addie","Beckman, Addie",,Sohio Petroleum Company,041,Douglas,,39.73947,-88.451793,,,test,active,well,,,,1948-01-01,,459,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00071,"Schrock, Walter Hole # 40","Schrock, Walter Hole #",40,Sohio Petroleum Company,041,Douglas,,39.72509,-88.451965,,,test,active,well,,,,1948-01-01,,462,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00076,Speelman 1,Speelman,1,Gallatin Drilling Co.,041,Douglas,,39.805795,-88.047997,,,other,dry,plug,4182,1955-10-19,,1955-10-01,,401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00077,"Wagner, John R. 1","Wagner, John R.",1,Gallatin Drilling Co.,041,Douglas,,39.807613,-88.045651,,,oil,plugged,plug,3753,1955-09-19,,1955-10-01,,395,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00078,Roberts 1,Roberts,1,"H. F. Robison, Inc.",041,Douglas,,39.663833,-88.367023,,,other,dry,plug,3854,1955-09-24,,1955-11-01,,1850,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00079,"St. Clair Helm, J. 1","St. Clair Helm, J.",1,"Livengood, M. Luther",041,Douglas,,39.802068,-88.066953,,,other,dry,plug,3659,1955-09-12,,,,507,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00080,"Helm, St. Clair J. 2","Helm, St. Clair J.",2,"Livengood, M. Luther",041,Douglas,,39.803916,-88.062248,,,other,dry,plug,4052,1955-10-11,,1955-10-01,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00081,"Harlan, E. G. 1","Harlan, E. G.",1,"Robinson, H. F., Inc.",041,Douglas,,39.676675,-88.284928,,,other,dry,plug,,,,1955-11-09,,1600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00082,Wagner 3,Wagner,3,Gallatin Drilling Co.,041,Douglas,,39.810963,-88.043334,,,other,dry,plug,4460,1955-11-08,,1955-11-01,,530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00083,Skinner 1-O,Skinner,1-O,"Bertram, Fred",041,Douglas,,39.65303,-88.34672,,,oil,plugged,plug,1248,1956-04-14,,1956-05-08,,1810,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00084,Cook 1,Cook,1,Hill Producing Co,041,Douglas,,39.656641,-88.351275,,,other,dry,plug,4952,1955-12-16,,1955-12-01,,1812,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00085,Hance 1,Hance,1,"Beatty, John M.",041,Douglas,,39.820468,-88.071606,,,other,dry,plug,4723,1955-11-28,,,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00086,"Parson, E. F. 1","Parson, E. F.",1,"Richardson, M. H.",041,Douglas,,39.794438,-88.401731,,,other,dry,plug,58,1955-12-21,,1955-12-01,,1693,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00087,Bretz 1,Bretz,1,"Beatty, John M.",041,Douglas,,39.825642,-88.076495,,,other,dry,plug,4722,1955-11-28,,,,404,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00088,"Coffee, Opal 1","Coffee, Opal",1,Pfeifer & Seward,041,Douglas,,39.716724,-88.071827,,,other,dry,plug,4845,1955-12-06,,1955-12-12,,1048,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00089,Fishel 1,Fishel,1,Hill Producing Co,041,Douglas,,39.672923,-88.345969,,,other,dry,plug,241,1956-01-10,,,,1761,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00090,Humsacker Est. 1,Humsacker Est.,1,Stetzer Dudley J,041,Douglas,,39.863167,-88.251137,,,other,dry,plug,4786,1955-11-30,,1955-12-01,,530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00091,Wagner 4,Wagner,4,Gallatin Drilling Co.,041,Douglas,,39.807595,-88.043289,,,other,dry,plug,211,1956-01-07,,,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00092,Skinner 1,Skinner,1,"Wheeler, John E.",041,Douglas,,39.653048,-88.351423,,,oil,plugged,plug,392,1956-01-23,,1956-01-01,,1808,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00093,"Logan, Lily 1","Logan, Lily",1,"Richardson, M. H.",041,Douglas,,39.652938,-88.385815,,,other,dry,plug,482,1956-01-31,,1956-02-01,,1863,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00094,"Logan, Ralph 1","Logan, Ralph",1,"Richardson, M. H.",041,Douglas,,39.660223,-88.369363,,,oil,plugged,plug,373,1956-01-20,,1956-02-01,,1790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00095,Mennonite B. of M. C 1,Mennonite B. of M. C,1,"Unger, John",041,Douglas,,39.669138,-88.390412,,,other,dry,plug,122,1955-12-28,,1956-01-01,,1875,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00096,"Burgett, Paul H. 1","Burgett, Paul H.",1,Stoner Alfred T,041,Douglas,,39.783705,-87.984101,,,other,dry,plug,4566,1955-11-15,,1955-11-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00097,Miller-Reeves 1,Miller-Reeves,1,Natural Gas Pipeline Co. of America,041,Douglas,,39.667424,-88.336772,,,storage,active,oth,4999,1966-03-28,,1965-01-11,,1833,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00098,Schaefer-Hill-Schrock 1,Schaefer-Hill-Schrock,1,Natural Gas Pipeline Co. of America,041,Douglas,,39.656624,-88.3575,,,storage,active,oth,3506,1964-03-31,,1964-01-01,,1796,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00099,"Helmuth, Ben 1","Helmuth, Ben",1,Potts O C,041,Douglas,,39.658406,-88.367,,,oil,plugged,plug,1504,1956-05-02,,1956-05-01,,1797,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00100,Connor-Swisher 1,Connor-Swisher,1,Partlow & Cochonour,041,Douglas,,39.654802,-88.357491,,,other,dry,plug,839,1956-03-13,,1956-04-01,,1792,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00101,"Johnson, Uno 1","Johnson, Uno",1,"Milam, M. C.",041,Douglas,,39.696653,-88.376124,,,other,dry,plug,745,1956-03-03,,1956-03-06,,1846,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00102,"Yoder, Levi D. 1","Yoder, Levi D.",1,Schrock Joe,041,Douglas,,39.674836,-88.416196,,,other,dry,plug,667,1956-02-24,,1956-03-01,,1928,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00103,Robert 1,Robert,1,"Reasor, Walter Jr.",041,Douglas,,39.663768,-88.350966,,,other,dry,plug,963,1956-03-23,,1956-03-01,,1795,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00104,"Moore, George E. A-1","Moore, George E.",A-1,"Richardson, M. H.",041,Douglas,,39.652998,-88.369333,,,other,dry,plug,751,1956-03-05,,1956-03-01,,1796,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00105,Melody Brothers 1,Melody Brothers,1,"Richardson, M. H.",041,Douglas,,39.667402,-88.357547,,,other,dry,plug,752,1956-03-05,,1956-03-01,,1797,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00106,Moore A-2,Moore,A-2,"Frederking, W. T.",041,Douglas,,39.658401,-88.369357,,,oil,plugged,plug,2495,1956-07-05,,1956-07-31,,1816,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00107,"Schrock, Elmer H. 1","Schrock, Elmer H.",1,"Potsch, John P. Sr.",041,Douglas,,39.654803,-88.359848,,,storage,active,oth,,,,1956-01-01,,1830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00108,Melody Brothers 2,Melody Brothers,2,"Richardson, M. H.",041,Douglas,,39.663761,-88.359895,,,other,dry,plug,1063,1956-04-02,,1956-04-01,,1794,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00109,Moore 1,Moore,1,"Milam, M. C.",041,Douglas,,39.65657,-88.37884,,,other,dry,plug,1031,1956-03-29,,1956-03-01,,1862,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00110,Jensen A-1,Jensen,A-1,Jensen Dale F,041,Douglas,,39.744048,-88.396105,,,other,dry,plug,1045,1956-04-02,,1956-04-01,,1743,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00111,Montgomery-Yoder Comm. 1,Montgomery-Yoder Comm.,1,"Larsen, Arthur",041,Douglas,,39.754968,-88.38642,,,oil,plugged,plug,1178,1956-04-10,,1956-04-01,,1691,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00112,Tudor B-1,Tudor,B-1,"Richardson, M. H.",041,Douglas,,39.753146,-88.386456,,,oil,plugged,plug,1177,1956-04-10,,1956-04-01,,1656,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00113,"Helmuth, Cris 1","Helmuth, Cris",1,"Potsch, John P. Sr.",041,Douglas,,39.672946,-88.373963,,,other,dry,plug,585,1956-02-10,,1956-02-01,,1862,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00114,Baker-Campbell 2,Baker-Campbell,2,"Potsch, John P. Sr.",041,Douglas,,39.65307,-88.35984,,,oil,plugged,plug,889,1956-03-19,,1956-03-01,,1781,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00115,Hilgenberg 1,Hilgenberg,1,Gray Richard,041,Douglas,,39.66384,-88.371738,,,oil,plugged,plug,555,1956-02-08,,1956-03-01,,1832,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00116,"Moore, Carrie 1","Moore, Carrie",1,"Reiss, B. & Coslet, D.",041,Douglas,,39.660212,-88.378853,,,other,dry,plug,962,1956-03-23,,1956-03-01,,1838,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00117,Jess 1,Jess,1,Forsythe & Johnson,041,Douglas,,39.725707,-88.417952,,,other,dry,plug,786,1956-03-08,,1956-03-17,,1809,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00118,"Helmuth, Benjamin 2","Helmuth, Benjamin",2,Potts O C,041,Douglas,,39.653033,-88.364619,,,oil,plugged,plug,1053,1956-04-02,,1956-04-01,,1781,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00119,Baker-Campbell 1,Baker-Campbell,1,"Potsch, John P. Sr.",041,Douglas,,39.653051,-88.362229,,,oil,plugged,plug,554,1956-02-08,,1956-04-01,,1784,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00120,Schrock 2,Schrock,2,"Potsch, John P. Sr.",041,Douglas,,39.654873,-88.362207,,,oil,plugged,plug,1303,1956-04-18,,1956-05-01,,1777,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00121,Roberts 2,Roberts,2,"H. F. Robison, Inc.",041,Douglas,,39.660228,-88.36701,,,oil,plugged,plug,1215,1956-04-12,,1956-04-01,,1799,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00122,Roberts 2,Roberts,2,"Reasor, Walter Jr.",041,Douglas,,39.658412,-88.362257,,,oil,plugged,plug,1483,1956-04-30,,1956-05-01,,1798,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00123,Schrock 1,Schrock,1,"Spencer, E. E. Drilling Co.",041,Douglas,,39.660215,-88.339402,,,oil,plugged,plug,1484,1956-04-30,,1956-05-01,,1807,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00124,Taylor 1,Taylor,1,"Richardson, M. H.",041,Douglas,,39.784838,-88.40088,,,injection,plugged,plug,10198,1958-07-30,,1959-12-11,,1674,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00125,"Logan, Ralph B-1","Logan, Ralph",B-1,"Gray, Charles R.& Assoc.",041,Douglas,,39.660199,-88.374078,,,injection,plugged,plug,2506,1962-11-13,,1962-11-01,,1850,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00126,Melody Brothers 3,Melody Brothers,3,"Richardson, M. H.",041,Douglas,,39.663743,-88.362281,,,other,dry,plug,1368,1956-04-21,,1956-04-01,,1795,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00127,"Selle, E. R. 1","Selle, E. R.",1,"Richardson, M. H.",041,Douglas,,39.756774,-88.374879,,,oil,plugged,plug,1335,1956-04-20,,1956-05-01,,1631,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00128,"Moore, Lena 2","Moore, Lena",2,Potsch J P,041,Douglas,,39.674737,-88.364511,,,other,dry,plug,1302,1956-04-18,,1956-04-25,,1859,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00129,Martin 1,Martin,1,"Zakowski, Frank H.",041,Douglas,,39.681907,-88.056797,,,other,dry,plug,291,1956-01-13,,1956-04-01,,755,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00130,Woolverton 1,Woolverton,1,"Larsen, Arthur",041,Douglas,,39.788951,-88.368273,,,other,dry,plug,1115,1956-04-04,,1956-04-01,,1648,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00131,"Miller, L. 1","Miller, L.",1,"Myers, Theo",041,Douglas,,39.771103,-88.36777,,,other,dry,plug,1054,1956-04-02,,1956-04-21,,1710,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00132,"Pflum, Harold 1","Pflum, Harold",1,"Earnest, C. B.",041,Douglas,,39.754962,-88.384063,,,oil,plugged,plug,872,1956-03-15,,1956-04-01,,1677,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00133,"Lewis, Thomas L.Estate 1","Lewis, Thomas L.Estate",1,"Earnest, C. B.",041,Douglas,,39.749461,-88.379734,,,oil,plugged,plug,1138,1956-04-06,,1956-04-01,,1701,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00134,"Jensen ""A"" 2","Jensen ""A""",2,"Miller, F. J.",041,Douglas,,39.749469,-88.381994,,,oil,plugged,plug,2651,1957-10-18,,1957-11-01,,1678,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00135,Tudor 1-A,Tudor,1-A,"Richardson, M. H.",041,Douglas,,39.75314,-88.384096,,,other,dry,plug,1174,1956-04-11,,1956-04-01,,1660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00136,Cook 2,Cook,2,Hill Producing Co,041,Douglas,,39.656625,-88.346561,,,oil,plugged,plug,1609,1956-05-08,,1956-06-01,,1823,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00137,"Helm, Estelle 1","Helm, Estelle",1,Partlow & Cochonour,041,Douglas,,39.786889,-88.405649,,,other,dry,plug,1628,1956-05-09,,1956-05-01,,1742,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00138,Hargis 1,Hargis,1,Partlow & Cochonour,041,Douglas,,39.780971,-88.384462,,,other,dry,plug,1521,1956-05-03,,1956-05-01,,1618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00139,Brandenburg 1,Brandenburg,1,E. E. Spencer Drilling Co.,041,Douglas,,39.660216,-88.34176,,,oil,plugged,plug,1723,1956-05-16,,1956-06-01,,1822,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00140,Swisher 1,Swisher,1,Hill Producing Co,041,Douglas,,39.656619,-88.344204,,,other,dry,plug,1725,1956-05-16,,1956-05-01,,1841,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00141,Collins 1,Collins,1,"Conrey, T. M.",041,Douglas,,39.792498,-88.385084,,,other,dry,plug,1795,1956-05-21,,1956-05-01,,1590,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00142,Roberts 3,Roberts,3,"Reasor, Walter Jr.",041,Douglas,,39.658417,-88.359868,,,oil,plugged,plug,1810,1956-05-18,,1956-05-01,,1820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00143,Sohrt 1,Sohrt,1,"Lowery, Robert D.",041,Douglas,,39.758598,-88.386441,,,other,dry,plug,1406,1956-04-25,,1956-04-01,,1700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00144,Roberts 3,Roberts,3,"H. F. Robison, Inc.",041,Douglas,,39.66023,-88.36462,,,oil,plugged,plug,1232,1956-04-13,,1956-05-01,,1795,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00145,"Harder, Mildred 1","Harder, Mildred",1,"Richardson, M. H.",041,Douglas,,39.80162,-88.41127,,,other,dry,plug,1735,1956-05-16,,1956-05-19,,1671,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00146,"Kamm, Alfred J. 1","Kamm, Alfred J.",1,"Richardson, M. H.",041,Douglas,,39.807166,-88.425386,,,other,dry,plug,1619,1956-05-09,,1956-05-01,,1665,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00147,"Otto, Daniel E. 1","Otto, Daniel E.",1,"Richardson, M. H.",041,Douglas,,39.764005,-88.381756,,,injection,plugged,plug,1559,1961-05-16,,1961-05-01,,1650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00148,"Wimple, Virgil 1","Wimple, Virgil",1,"Logue, Thomas J.",041,Douglas,,39.769452,-88.384166,,,oil,active,well,42697,1988-12-21,,1990-10-26,,1621,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00149,Schagemann 2,Schagemann,2,E. E. Spencer Drilling Co.,041,Douglas,,39.658388,-88.33469,,,oil,plugged,plug,1837,1956-05-23,,1956-06-01,,1840,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00150,"Mattix, J. R. 1-A","Mattix, J. R.",1-A,"Richardson, M. H.",041,Douglas,,39.78789,-88.396395,,,other,dry,plug,1772,1956-05-18,,1956-05-01,,1649,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00151,"Howe, J. B. 1","Howe, J. B.",1,"Reiss, B. & Coslet, D.",041,Douglas,,39.821526,-88.371531,,,other,dry,plug,1426,1956-04-25,,1956-05-01,,1432,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00152,"Radcliff, H. H. 1","Radcliff, H. H.",1,"Reiss, B. & Coslet, D.",041,Douglas,,39.788373,-88.394051,,,other,dry,plug,1706,1956-05-14,,1956-05-01,,1664,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00153,Selle 1,Selle,1,"Conrey, T. M.",041,Douglas,,39.754904,-88.365593,,,other,dry,plug,1872,1956-05-25,,1956-06-07,,1687,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00154,"Lundy, K. 1","Lundy, K.",1,"Spencer, E. E. Drilling Co.",041,Douglas,,39.660209,-88.334631,,,oil,plugged,plug,2017,1956-06-05,,1956-06-01,,1856,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00155,Swisher 2,Swisher,2,Hill Producing Co,041,Douglas,,39.658395,-88.341822,,,oil,plugged,plug,2106,1956-06-11,,1956-07-01,,1810,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00156,"Warren, Frank H. 1","Warren, Frank H.",1,Ruston James,041,Douglas,,39.731146,-88.338752,,,other,dry,plug,2068,1956-06-08,,1956-06-01,,1841,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00157,Hood 1,Hood,1,"Milam, M. C.",041,Douglas,,39.660206,-88.32986,,,gas,plugged,plug,2074,1956-06-08,,1956-07-01,,1868,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00158,Moss 1,Moss,1,"Logue, Thomas J.",041,Douglas,,39.765761,-88.37946,,,oil,plugged,plug,42699,1988-12-21,,1990-10-26,,1621,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00159,Ernst 1,Ernst,1,"Wheeler, John E.",041,Douglas,,39.753687,-88.410008,,,other,dry,plug,1783,1956-05-21,,1956-06-01,,1770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00160,Redden 1,Redden,1,"McCumber, Don",041,Douglas,,39.761492,-88.196506,,,other,dry,plug,2139,1956-06-12,,1956-06-01,,995,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00161,Greve 1,Greve,1,"Schaefer, James L.",041,Douglas,,39.792731,-88.444174,,,other,dry,plug,2246,1956-06-18,,1956-06-01,,1726,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00162,Hilgenberg 1-A,Hilgenberg,1-A,Thomas G. Forsythe Co.,041,Douglas,,39.663843,-88.374123,,,other,dry,plug,1358,1956-04-20,,1956-05-01,,1852,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00163,"Sohort, George & Maggie 1","Sohort, George & Maggie",1,"Engle, George S.",041,Douglas,,39.767853,-88.395845,,,unknown,unknown,oth,2124,1956-06-11,,1956-06-19,,1697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00164,"Gingerich, Eli 1","Gingerich, Eli",1,V. S. & S. Drilling Co.,041,Douglas,,39.740494,-88.43154,,,other,dry,plug,1940,1956-05-29,,1956-06-01,,1800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00165,Wimple 1,Wimple,1,"Forsythe, Thomas G.",041,Douglas,,39.775139,-88.379628,,,other,dry,plug,2149,1956-06-12,,1956-06-01,,1620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00166,Schagemann 4,Schagemann,4,E. E. Spencer Drilling Co.,041,Douglas,,39.652997,-88.332444,,,oil,plugged,plug,2294,1956-06-21,,1956-07-01,,1875,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00167,Armstrong etal 1,Armstrong etal,1,"Conrey, T. M.",041,Douglas,,39.745719,-88.358897,,,other,dry,plug,2201,1956-06-15,,1957-02-01,,1697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00168,"Schrock, E. J. 1","Schrock, E. J.",1,"Reeves, E.C. Estate of",041,Douglas,,39.65839,-88.337108,,,oil,plugged,plug,2312,1956-06-22,,1956-07-01,,1869,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00169,Kanitz 1,Kanitz,1,"Spencer, E. E. Drilling Co.",041,Douglas,,39.652995,-88.330087,,,other,dry,plug,2295,1956-06-21,,1956-06-01,,1885,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00170,Taylor Comm. 2,Taylor Comm.,2,"Richardson, M. H.",041,Douglas,,39.784803,-88.398673,,,oil,plugged,plug,1925,1956-05-28,,1956-06-01,,1668,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00171,Dever 1,Dever,1,"Lowery, Robert D.",041,Douglas,,39.725758,-88.39177,,,other,dry,plug,1954,1956-05-31,,1956-06-01,,1728,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00172,"Otto, Daniel E. 2","Otto, Daniel E.",2,"Richardson, M. H.",041,Douglas,,39.763939,-88.379457,,,injection,plugged,plug,1554,1961-05-16,,1961-05-01,,1635,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00173,"Otto, Daniel E. 4","Otto, Daniel E.",4,"Richardson, M. H.",041,Douglas,,39.763906,-88.377157,,,injection,plugged,plug,2159,1962-03-22,,1962-03-01,,1610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00174,"Tudor, C. E. C-2","Tudor, C. E.",C-2,"Richardson, M. H.",041,Douglas,,39.75313,-88.377222,,,other,dry,plug,1763,1956-05-18,,1956-06-01,,1659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00175,Yoder 2,Yoder,2,"Logue, Thomas J.",041,Douglas,,39.765653,-88.37479,,,oil,plugged,plug,42702,1988-12-21,,1990-10-26,,1612,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00176,Lundy 2,Lundy,2,"Spencer, E. E. Drilling Co.",041,Douglas,,39.660208,-88.332217,,,oil,plugged,plug,2482,1956-07-05,,1956-07-01,,1855,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00177,Sohrt 2,Sohrt,2,"Lowery, Robert D.",041,Douglas,,39.767674,-88.386497,,,oil,plugged,plug,1958,1956-05-31,,1956-06-01,,1648,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00178,Friedman Comm. 1,Friedman Comm.,1,"Lowery, Robert D.",041,Douglas,,39.751319,-88.370289,,,other,dry,plug,1952,1956-05-31,,1956-05-01,,1702,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00179,Skinner 1-C,Skinner,1-C,"Bertram, Fred",041,Douglas,,39.654804,-88.346641,,,oil,plugged,plug,1124,1956-04-05,,1956-05-01,,1794,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00180,"Lewis, Thomas L. Estate 2","Lewis, Thomas L. Estate",2,"Earnest, C. B.",041,Douglas,,39.753135,-88.372577,,,oil,plugged,plug,1574,1956-05-05,,1956-05-01,,1659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00181,"Pflum, Harold 2","Pflum, Harold",2,"Earnest, C. B.",041,Douglas,,39.754959,-88.381703,,,other,dry,plug,1373,1956-04-23,,1956-05-01,,1658,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00182,"Otter, Z. L. 1","Otter, Z. L.",1,"Earnest, C. B.",041,Douglas,,39.738923,-88.403547,,,other,dry,plug,1745,1956-05-16,,1956-05-01,,1744,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00183,"Moss, Charles R. 2","Moss, Charles R.",2,"Jarvis, Vernon D.",041,Douglas,,39.765728,-88.377153,,,oil,plugged,plug,2187,1956-06-15,,1956-08-01,,1600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00184,Moss 4,Moss,4,"Logue, Thomas J.",041,Douglas,,39.767503,-88.37745,,,oil,plugged,plug,42700,1988-12-21,,1990-10-26,,1592,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00185,"Moss, Charles R. 3","Moss, Charles R.",3,"Jarvis, Vernon D.",041,Douglas,,39.767541,-88.37946,,,oil,plugged,plug,2292,1956-06-21,,1956-06-01,,1609,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00186,Goetz 1,Goetz,1,"Conrey, T. M.",041,Douglas,,39.74754,-88.358831,,,other,dry,plug,2472,1956-07-03,,1956-07-01,,1849,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00187,Coley 1,Coley,1,Hill Producing Co,041,Douglas,,39.76954,-88.388843,,,oil,plugged,plug,2603,1956-07-12,,1956-08-01,,1664,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00188,"Schrock, E. J. 2","Schrock, E. J.",2,"Reeves, E.C. Estate of",041,Douglas,,39.658394,-88.339465,,,oil,plugged,plug,2313,1956-06-22,,1956-07-01,,1854,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00189,Black 1,Black,1,Hill Production Co.,041,Douglas,,39.685703,-88.362044,,,other,dry,plug,2513,1956-07-07,,1956-07-01,,1854,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00190,Bolin etal Community 1,Bolin etal Community,1,Partlow & Cochonour,041,Douglas,,39.653074,-88.357483,,,oil,plugged,plug,2110,1956-06-11,,1956-07-01,,1833,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00191,Skinner 1-E,Skinner,1-E,"Bertram, Fred",041,Douglas,,39.653,-88.337229,,,oil,plugged,plug,2509,1956-07-07,,1956-07-01,,1833,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00192,Skinner 1-A,Skinner,1-A,"Bertram, Fred",041,Douglas,,39.653018,-88.34436,,,oil,plugged,plug,2035,1956-06-05,,1956-06-01,,1830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00193,Holloday 1,Holloday,1,"Wheeler, John E.",041,Douglas,,39.661985,-88.325033,,,other,dry,plug,2414,1956-06-28,,1956-07-01,,1865,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00194,Gates 1,Gates,1,Uland Theodore B,041,Douglas,,39.871021,-88.36218,,,other,dry,plug,2656,1956-07-16,,1956-07-26,,2105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00195,"Johnson, Uno 1","Johnson, Uno",1,"Beard, James G.",041,Douglas,,39.698456,-88.383085,,,other,dry,plug,2446,1956-06-29,,1956-07-01,,1856,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00196,"Blackwell, Lula 2","Blackwell, Lula",2,"Bears, James G.",041,Douglas,,39.689391,-88.329459,,,other,dry,plug,2104,1956-06-09,,1956-07-01,,1800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00197,Sebastian 1,Sebastian,1,"Lowery, Robert D.",041,Douglas,,39.763889,-88.374797,,,oil,plugged,plug,2284,1956-06-20,,1956-06-01,,1640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00198,"Tudor, C. E. 1","Tudor, C. E.",1,Kijak Thomas,041,Douglas,,39.753197,-88.395689,,,other,dry,plug,2746,1956-07-23,,1956-07-01,,1697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00199,Woolverton 1,Woolverton,1,"Livengood, M. Luther",041,Douglas,,39.78703,-88.37058,,,other,dry,plug,2666,1956-07-17,,1956-07-01,,1738,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00200,Montgomery-Yoder Community 2,Montgomery-Yoder Community,2,"Larsen, Arthur",041,Douglas,,39.756787,-88.386434,,,oil,plugged,plug,2794,1956-07-25,,1956-08-01,,1681,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00201,"Schrock, E. J. 3","Schrock, E. J.",3,"Reeves, E.C. Estate of",041,Douglas,,39.656607,-88.337173,,,oil,plugged,plug,2842,1956-07-31,,1956-08-01,,1857,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00202,Hartley 1,Hartley,1,"Milam, M. C.",041,Douglas,,39.790123,-88.46917,,,other,dry,plug,2695,1956-07-19,,1956-08-01,,1700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00203,Hood 2,Hood,2,"Milam, M. C.",041,Douglas,,39.661989,-88.329801,,,unknown,temp_abandoned,well,2670,1956-07-17,,1956-07-01,,1867,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00204,Schagemann 3,Schagemann,3,"Spencer, E. E. Drilling Co.",041,Douglas,,39.652999,-88.334872,,,oil,plugged,plug,2159,1956-06-13,,1956-08-01,,1836,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00205,Schagemann 7,Schagemann,7,"Spencer, E. E. Drilling Co.",041,Douglas,,39.654784,-88.33481,,,injection,active,swd,,,,1956-08-01,,1812,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00206,Schagemann 1,Schagemann,1,"Spencer, E. E. Drilling Co.",041,Douglas,,39.656605,-88.334751,,,oil,plugged,plug,2829,1956-07-28,,1956-07-01,,1847,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00207,Schrock 2,Schrock,2,E. E. Spencer Drilling Co.,041,Douglas,,39.660213,-88.336988,,,oil,plugged,plug,2608,1956-07-13,,1956-07-01,,1848,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00208,Brehm 1,Brehm,1,"Larsen, Arthur",041,Douglas,,39.698433,-88.392287,,,other,dry,plug,2936,1956-08-06,,1956-08-01,,1849,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00209,"Clayton, Charlotte 1","Clayton, Charlotte",1,"Duncan, Walter",041,Douglas,,39.665598,-88.317808,,,other,dry,plug,2897,1956-08-02,,1956-08-01,,1892,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00210,Melody 1,Melody,1,"Keyser, Charles",041,Douglas,,39.672909,-88.353042,,,other,dry,plug,3058,1956-07-16,,1956-08-01,,1843,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00212,"Selle, E. R. B-1","Selle, E. R.",B-1,"Richardson, M. H.",041,Douglas,,39.758482,-88.374812,,,oil,plugged,plug,2329,1956-06-27,,1956-08-01,,1656,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00213,"Otto, Daniel E. B-4","Otto, Daniel E.",B-4,"Richardson, M. H.",041,Douglas,,39.765808,-88.384123,,,injection,plugged,plug,1556,1961-05-16,,1961-05-01,,1647,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00214,"Otto, Daniel E. B 3","Otto, Daniel E. B",3,"Richardson, M. H.",041,Douglas,,39.765763,-88.381763,,,injection,plugged,plug,1681,1961-08-10,,1961-08-15,,1638,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00215,"Otto, Daniel E. ""B"" 2","Otto, Daniel E. ""B""",2,"Richardson, M. H.",041,Douglas,,39.767585,-88.381774,,,injection,plugged,plug,2160,1962-03-22,,1962-03-29,,1625,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00216,"Otto, Daniel E. 1","Otto, Daniel E.",1,"Richardson, M. H.",041,Douglas,,39.76763,-88.384134,,,injection,plugged,plug,1682,1961-08-10,,1961-08-01,,1634,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00217,"Wimple, Virgil B-1","Wimple, Virgil",B-1,"Richardson, M. H.",041,Douglas,,39.769363,-88.379485,,,oil,plugged,plug,2548,1956-07-10,,1956-07-01,,1628,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00218,Bourbon Block 1,Bourbon Block,1,Jensen Dale F,041,Douglas,,39.745782,-88.377526,,,other,dry,plug,1868,1956-05-24,,1956-06-01,,1697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00219,"Bolin, F. 2-W","Bolin, F.",2-W,Ashland Oil & Refining Company,041,Douglas,,39.653065,-88.355383,,,injection,plugged,plug,1830,1961-10-27,,1961-10-01,,1817,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00220,Sohrt 4,Sohrt,4,"Lowery, Robert D.",041,Douglas,,39.767719,-88.388857,,,oil,plugged,plug,2705,1956-07-19,,1956-07-26,,1700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00221,Jurgens Comm. 1,Jurgens Comm.,1,"Lowry, Robert G.",041,Douglas,,39.75497,-88.38868,,,oil,plugged,plug,2493,1956-07-05,,1956-07-01,,1686,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00222,Sohrt 3,Sohrt,3,"Lowery, Robert D.",041,Douglas,,39.765852,-88.386483,,,oil,plugged,plug,2570,1956-07-11,,1956-08-01,,1666,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00223,"Breen, John J. & Jones, E. C. 1","Breen, John J. & Jones, E. C.",1,"Schwartz, Max",041,Douglas,,39.775083,-88.374943,,,oil,plugged,plug,3097,1956-08-18,,1956-10-01,,1573,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00224,Armstrong 2,Armstrong,2,"Conrey, T. M.",041,Douglas,,39.741999,-88.359029,,,other,dry,plug,2745,1956-07-23,,1956-07-30,,1714,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00225,"Plank, Lydia 1","Plank, Lydia",1,"Conrey, T. M.",041,Douglas,,39.696863,-88.453519,,,other,dry,plug,2903,1956-08-03,,1956-08-20,,1915,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00226,Helmuth-Kaufman 2,Helmuth-Kaufman,2,"Gambill, John",041,Douglas,,39.691175,-88.394566,,,other,dry,plug,2867,1956-08-01,,1956-08-01,,1892,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00227,Skinner 2-B,Skinner,2-B,"Reeves, E.C. Estate of",041,Douglas,,39.653002,-88.339657,,,oil,plugged,plug,2615,1956-07-13,,1956-07-01,,1855,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00228,Skinner 1-B,Skinner,1-B,"Reeves, E.C. Estate of",041,Douglas,,39.654826,-88.339591,,,oil,plugged,plug,2616,1956-07-13,,1956-07-01,,1848,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00229,"Gingerich, John 1","Gingerich, John",1,"Reiss, B. & Coslet, D.",041,Douglas,,39.711153,-88.348364,,,other,dry,plug,2949,1956-08-07,,1956-08-01,,1817,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00231,"Busch, Catherine etal 1","Busch, Catherine etal",1,"Duncan, Walter",041,Douglas,,39.672918,-88.329626,,,other,dry,plug,3132,1956-08-22,,1956-08-01,,1840,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00232,"Helmuth, Ben 3","Helmuth, Ben",3,Potts O C,041,Douglas,,39.654855,-88.364629,,,oil,plugged,plug,1497,1956-05-01,,1956-05-01,,1785,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00233,"Helmuth, Ben 5","Helmuth, Ben",5,Potts O C,041,Douglas,,39.658408,-88.364643,,,oil,plugged,plug,1596,1956-05-07,,1956-05-01,,1797,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00234,Kanitz 2,Kanitz,2,"Spencer, E. E. Drilling Co.",041,Douglas,,39.658385,-88.329915,,,other,dry,plug,2483,1956-07-05,,1956-07-01,,1866,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00235,"Kolb, Mary A-1","Kolb, Mary",A-1,Ratcliff Louis A,041,Douglas,,39.773883,-88.414684,,,other,dry,plug,2741,1956-07-21,,1956-07-01,,1727,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00236,Kanitz 4,Kanitz,4,E. E. Spencer Drilling Co.,041,Douglas,,39.654778,-88.330028,,,other,dry,plug,2683,1956-07-16,,1956-07-01,,1862,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00237,Lundy 4,Lundy,4,E. E. Spencer Drilling Co.,041,Douglas,,39.661995,-88.334569,,,oil,plugged,plug,3144,1956-08-23,,1956-08-01,,1857,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00238,Schagemann 6,Schagemann,6,"Spencer, E. E. Drilling Co.",041,Douglas,,39.654782,-88.332385,,,oil,plugged,plug,2652,1956-07-16,,1956-08-01,,1811,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00239,Brandenburg 2,Brandenburg,2,E. E. Spencer Drilling Co.,041,Douglas,,39.660222,-88.344045,,,oil,plugged,plug,3223,1956-08-30,,1956-09-01,,1838,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00240,Pflum 4,Pflum,4,"Earnest, C. B.",041,Douglas,,39.760337,-88.37945,,,oil,plugged,plug,2241,1956-06-18,,1956-06-01,,1656,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00241,Pflum 3,Pflum,3,"Earnest, C. B.",041,Douglas,,39.758543,-88.377218,,,oil,plugged,plug,1978,1956-06-01,,1956-06-01,,1646,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00242,Pflum-Selle Comm. 1,Pflum-Selle Comm.,1,"Richardson, M. H.",041,Douglas,,39.756773,-88.377179,,,oil,plugged,plug,1767,1956-05-18,,1956-07-01,,1628,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00243,"Jess, Levi 2","Jess, Levi",2,"Earnest, C. B.",041,Douglas,,39.725685,-88.410771,,,other,dry,plug,2546,1956-07-10,,1956-07-01,,1770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00244,Shafer 1,Shafer,1,"Armantrout, Charles",041,Douglas,,39.702052,-88.31034,,,other,dry,plug,39139,1986-10-07,,1986-11-17,,1766,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00245,Foster 1,Foster,1,V. S. & S. Drilling Co.,041,Douglas,,39.752973,-88.321393,,,other,dry,plug,3228,1956-08-30,,1956-09-01,,1704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00246,Hilgenberg 1,Hilgenberg,1,Hilgenberg Wallace,041,Douglas,,39.765081,-88.191743,,,other,dry,plug,3114,1956-08-21,,1956-09-01,,1626,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00247,Skinner 2-A,Skinner,2-A,"Bertram, Fred",041,Douglas,,39.653009,-88.342014,,,oil,plugged,plug,3369,1956-09-11,,1956-10-01,,1824,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00248,"Schrock, E. J. 4","Schrock, E. J.",4,"Reeves, E.C. Estate of",041,Douglas,,39.656609,-88.33953,,,oil,plugged,plug,2843,1956-07-31,,1956-09-01,,1840,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00249,Williams 1,Williams,1,"Montgomery, Wm. R.",041,Douglas,,39.746785,-88.175219,,,other,dry,plug,,,,1956-08-24,,1847,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00250,Swisher 3,Swisher,3,Hill Producing Co,041,Douglas,,39.656612,-88.341887,,,other,dry,plug,3390,1956-09-12,,1956-09-01,,1836,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00251,"Miller, L. 2","Miller, L.",2,"Jarvis, Vernon D.",041,Douglas,,39.769297,-88.374807,,,oil,active,well,2620,1956-07-13,,1956-08-01,,1599,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00252,"Eagleton, Richard 1","Eagleton, Richard",1,Reeter & Hirstein,041,Douglas,,39.745953,-88.356537,,,other,dry,plug,3353,1956-09-10,,1956-09-01,,1687,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00253,"Schrock, W. B. 1","Schrock, W. B.",1,Arnett Drilling Co.,041,Douglas,,39.711153,-88.389977,,,other,dry,plug,2984,1956-08-10,,1956-08-01,,1796,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00254,"Miller, Menno 1","Miller, Menno",1,Arnett Drilling Co.,041,Douglas,,39.702071,-88.389956,,,oil,plugged,plug,2645,1956-07-16,,1956-08-01,,1820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00255,"Applegate, Nellie 1","Applegate, Nellie",1,"Ewart, Lowell G.",041,Douglas,,39.715816,-88.394189,,,oil,plugged,plug,3444,1956-09-17,,1956-12-01,,1757,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00256,Coley 2,Coley,2,Hill Producing Co,041,Douglas,,39.773461,-88.388949,,,oil,plugged,plug,3416,1956-09-14,,1968-10-02,,1682,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00257,Heit 1,Heit,1,Artemis Drlg. Co.,041,Douglas,,39.757236,-88.407592,,,other,dry,plug,1717,1956-05-15,,1956-07-01,,1774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00258,"Selle, E. R. 1","Selle, E. R.",1,"Mazzarino, M.",041,Douglas,,39.75314,-88.370213,,,oil,plugged,plug,2558,1956-07-10,,1956-08-01,,1675,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00259,"Wimple, Virgil 1","Wimple, Virgil",1,"Mazzarino, M.",041,Douglas,,39.773099,-88.384258,,,oil,active,well,2716,1956-07-20,,1956-07-01,,1602,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00260,"Rahn, Leon 1","Rahn, Leon",1,"Mazzarino, M.",041,Douglas,,39.850746,-88.404907,,,other,dry,plug,2864,1956-07-31,,1956-08-01,,1482,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00261,Parsons 1-F,Parsons,1-F,"Richardson, M. H.",041,Douglas,,39.779341,-88.414786,,,unknown,plugged,plug,1491,1961-04-25,,1961-07-19,,1709,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00262,"Wimple, Virgil A-3","Wimple, Virgil",A-3,"Richardson, M. H.",041,Douglas,,39.771274,-88.384212,,,oil,plugged,plug,3282,1956-09-05,,1956-09-01,,1628,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00263,"Garrett, Welcome 2","Garrett, Welcome",2,"Richardson, M. H.",041,Douglas,,39.767475,-88.374786,,,oil,active,well,2795,1956-07-25,,1956-10-01,,1616,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00264,Wimple-Coley Community 1,Wimple-Coley Community,1,"Richardson, M. H.",041,Douglas,,39.769496,-88.386526,,,injection,plugged,plug,1553,1961-05-16,,1961-05-01,,1641,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00265,"Mount, R. M. 1","Mount, R. M.",1,"Richardson, M. H.",041,Douglas,,39.781346,-88.410104,,,other,dry,plug,2995,1956-08-10,,1956-08-01,,1711,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00266,"Selle, E. R. 2","Selle, E. R.",2,"Mazzarino, M.",041,Douglas,,39.758542,-88.370144,,,other,dry,plug,2717,1956-07-20,,1956-08-01,,1645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00267,"Pflum, Harold B-1","Pflum, Harold",B-1,"Richardson, M. H.",041,Douglas,,39.760362,-88.38181,,,other,dry,plug,2394,1956-06-27,,1956-08-01,,1656,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00268,"Otto, Daniel E. 3","Otto, Daniel E.",3,"Richardson, M. H.",041,Douglas,,39.762158,-88.379453,,,injection,plugged,plug,1555,1961-05-16,,1961-05-01,,1631,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00269,"Wimple, Virgil B-2","Wimple, Virgil",B-2,"Richardson, M. H.",041,Douglas,,39.769322,-88.377167,,,oil,plugged,plug,2747,1956-07-23,,1956-08-01,,1600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00270,Coley 3,Coley,3,Hill Producing Co,041,Douglas,,39.775283,-88.388999,,,oil,plugged,plug,3417,1956-09-14,,1956-10-16,,1644,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00271,Key Community 1,Key Community,1,"Wirth, Edward Lee",041,Douglas,,39.703892,-88.389613,,,oil,plugged,plug,3570,1956-09-26,,1956-10-01,,1819,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00272,"Page, George 1","Page, George",1,Convington James R,041,Douglas,,39.724009,-88.356972,,,other,dry,plug,3499,1956-09-20,,1956-09-01,,1766,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00273,Yoder 1-A,Yoder,1-A,"Logue, Thomas J.",041,Douglas,,39.773264,-88.374901,,,oil,active,well,8085,1979-09-07,,1979-10-12,,1570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00274,Lake 1,Lake,1,"Armantrout, Charles",041,Douglas,,39.779105,-88.347274,,,other,dry,plug,39854,1987-03-09,,1987-03-12,,1613,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00275,Skinner 2-E,Skinner,2-E,"Bertram, Fred",041,Douglas,,39.654785,-88.337167,,,other,dry,plug,3203,1956-08-29,,1956-09-01,,1852,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00276,Dare Community 1,Dare Community,1,"Wirth, Edward Lee",041,Douglas,,39.705701,-88.389981,,,other,dry,plug,3678,1956-10-04,,1956-10-01,,1838,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00277,Applegate-Stotzman Community 1,Applegate-Stotzman Community,1,"Ewart, Lowell G.",041,Douglas,,39.71604,-88.392138,,,unknown,plugged,plug,3702,1956-10-05,,1956-12-01,,1751,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00278,Miller 1-B,Miller,1-B,Arnett Drilling Co.,041,Douglas,,39.700255,-88.392301,,,other,dry,plug,3511,1956-09-21,,1956-09-01,,1864,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00279,"Schrock, W. B. 2","Schrock, W. B.",2,Arnett Drilling Co.,041,Douglas,,39.711161,-88.387668,,,other,dry,plug,3076,1956-08-17,,1956-10-01,,1832,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00280,Breen & Jones 1,Breen & Jones,1,"Russell, Richard L.",041,Douglas,,39.777266,-88.365628,,,other,dry,plug,3741,1956-10-09,,1956-10-01,,1916,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00281,"Tudor, C. E. C-1","Tudor, C. E.",C-1,"Richardson, M. H.",041,Douglas,,39.751285,-88.379659,,,other,dry,plug,1766,1956-05-18,,1956-06-01,,1672,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00282,Wimple Coley Community 3,Wimple Coley Community,3,"Richardson, M. H.",041,Douglas,,39.773144,-88.386618,,,oil,plugged,plug,3309,1956-09-05,,1956-10-01,,1627,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00283,Wimple-Coley Community 2,Wimple-Coley Community,2,"Richardson, M. H.",041,Douglas,,39.771319,-88.386572,,,injection,plugged,plug,1552,1961-05-16,,1961-05-01,,1624,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00284,"Kamm, Albert 1","Kamm, Albert",1,"Mazzarino, M.",041,Douglas,,39.786414,-88.434162,,,other,dry,plug,3496,1956-09-20,,1956-09-01,,1711,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00285,"Reeder, Frank L. 1","Reeder, Frank L.",1,"Mazzarino, M.",041,Douglas,,39.814274,-88.39734,,,other,dry,plug,2865,1956-07-31,,1956-08-10,,1604,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00286,"Tudor, C. E. 1","Tudor, C. E.",1,"Mazzarino, M.",041,Douglas,,39.753153,-88.390969,,,other,dry,plug,3647,1956-10-02,,1956-10-01,,1700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00287,"Selle, E. R. 1","Selle, E. R.",1,"Boley, Gene W.",041,Douglas,,39.754962,-88.370173,,,other,dry,plug,3283,1956-09-05,,1956-09-01,,1665,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00288,Skinner 3,Skinner,3,"Wheeler, John E.",041,Douglas,,39.65481,-88.348973,,,oil,plugged,plug,2408,1956-06-28,,1956-10-01,,1820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00289,Moore 1 (W-10),Moore,1 (W-10),"George, T. W. Oil",041,Douglas,,39.696711,-88.348448,,,injection,plugged,plug,1657,1967-11-14,,1968-06-05,,1775,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00290,"Blackwell, Lula 3","Blackwell, Lula",3,Unknown,041,Douglas,,39.685739,-88.336719,,,other,dry,plug,3347,1956-09-08,,1956-09-01,,1796,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00291,Skinner 2-C,Skinner,2-C,"Reeves, E.C. Estate of",041,Douglas,,39.654798,-88.344306,,,oil,plugged,plug,3138,1956-08-22,,1956-09-08,,1847,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00292,Brandenburg 3,Brandenburg,3,E. E. Spencer Drilling Co.,041,Douglas,,39.662002,-88.341694,,,other,dry,plug,3320,1956-09-06,,1956-09-01,,1822,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00293,Skinner 2,Skinner,2,"Wheeler, John E.",041,Douglas,,39.653039,-88.349066,,,oil,plugged,plug,2415,1956-06-28,,1956-08-01,,1808,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00294,Martin 1,Martin,1,E. E. Spencer Drilling Co.,041,Douglas,,39.661774,-88.217396,,,other,dry,plug,3429,1956-09-15,,1956-09-21,,1774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00295,"Schultz, H. D. 1","Schultz, H. D.",1,"Runyon, Floyd L.",041,Douglas,,39.711142,-88.397004,,,other,dry,plug,3169,1956-08-27,,1956-09-04,,1834,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00296,Applegate 1,Applegate,1,Hinkle & Jarvis,041,Douglas,,39.705721,-88.38541,,,oil,plugged,plug,3255,1956-09-04,,1956-10-01,,1824,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00297,Travis 1,Travis,1,"Carlson, John E.",041,Douglas,,39.834554,-88.234786,,,other,dry,plug,3051,1956-08-16,,1956-09-29,,1424,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00298,Conners 1,Conners,1,"Earnest, C. B.",041,Douglas,,39.690999,-88.273257,,,other,dry,plug,2789,1956-07-25,,1956-07-01,,1335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00299,"Miller, Anna Y. 1","Miller, Anna Y.",1,Krachik Otto,041,Douglas,,39.769271,-88.360646,,,other,dry,plug,3050,1956-08-16,,1956-08-01,,1602,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00300,"Clearwater, Ruby 1","Clearwater, Ruby",1,"Schwartz, Max",041,Douglas,,39.78089,-88.37046,,,other,dry,plug,2978,1956-08-09,,1956-08-01,,1695,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00301,Jensen C-1,Jensen,C-1,Jensen Dale F,041,Douglas,,39.749479,-88.386614,,,oil,plugged,plug,2900,1956-08-03,,1956-08-01,,1715,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00302,Dallmeier 2,Dallmeier,2,Reeves Charles W,041,Douglas,,39.691179,-88.385341,,,other,dry,plug,3829,1956-10-17,,1956-10-01,,1872,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00303,Thornton Community 1,Thornton Community,1,"Reeves, E. C.",041,Douglas,,39.703894,-88.387694,,,other,dry,plug,3792,1956-10-15,,1956-10-01,,1794,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00304,Thornton 1,Thornton,1,"Reeves, E. C.",041,Douglas,,39.7039,-88.385418,,,other,dry,plug,3631,1956-10-01,,1956-10-01,,1795,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00305,Skinner 1-C,Skinner,1-C,"Reeves, E.C. Estate of",041,Douglas,,39.654791,-88.341949,,,oil,plugged,plug,3137,1956-08-22,,1956-08-01,,1844,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00306,Dixon-Frehling 1,Dixon-Frehling,1,Natural Gas Pipeline Co. of America,041,Douglas,,39.667427,-88.34153,,,storage,active,oth,5004,1966-03-29,,1965-01-11,,1800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00307,"Melody, Jack 1","Melody, Jack",1,Richardson & Pierce,041,Douglas,,39.66923,-88.353063,,,other,dry,plug,3991,1956-10-31,,1956-11-01,,1800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00308,Jones 1,Jones,1,"Lowery, Robert D.",041,Douglas,,39.733057,-88.384737,,,other,dry,plug,3805,1956-10-16,,1956-10-01,,1718,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00309,"Taylor, W. C. Community B-1","Taylor, W. C. Community",B-1,"Richardson, M. H.",041,Douglas,,39.782977,-88.398476,,,other,dry,plug,3810,1956-10-16,,1956-10-23,,1671,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00310,Taylor 1,Taylor,1,"Streeter, Virgil",041,Douglas,,39.783016,-88.400837,,,other,dry,plug,3809,1956-10-15,,1956-10-01,,1672,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00311,Lewis 3,Lewis,3,"Earnest, C. B.",041,Douglas,,39.753134,-88.373292,,,oil,active,well,3398,1956-09-13,,1956-09-01,,1646,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00312,Lewis 4,Lewis,4,"Earnest, C. B.",041,Douglas,,39.75152,-88.373354,,,other,dry,plug,3739,1956-10-09,,1956-10-01,,1652,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00313,Jensen 3-A,Jensen,3-A,"Miller, F. J.",041,Douglas,,39.749473,-88.384254,,,oil,plugged,plug,3463,1956-09-18,,1956-09-01,,1697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00314,"Dever, Anna 1","Dever, Anna",1,"Ewart, Lowell G.",041,Douglas,,39.725711,-88.401187,,,other,dry,plug,3704,1956-10-05,,1956-10-01,,1790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00315,"Walker, A. J. 1","Walker, A. J.",1,"H. F. Robison, Inc.",041,Douglas,,39.714875,-88.375861,,,other,dry,plug,3627,1956-10-01,,1956-10-01,,1765,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00316,"Johnson, Uno 2","Johnson, Uno",2,"Bears, James G.",041,Douglas,,39.702076,-88.387598,,,other,dry,plug,3067,1956-08-17,,1956-09-01,,1827,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00317,Bowen 1,Bowen,1,"Mazzarino, M.",041,Douglas,,39.817967,-88.411579,,,other,dry,plug,3744,1956-10-09,,1956-10-01,,1651,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00318,Mennonite 1,Mennonite,1,"Wirth, Edward Lee",041,Douglas,,39.669268,-88.385749,,,other,dry,plug,4103,1956-11-09,,1956-11-01,,1913,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00319,Applegate 2,Applegate,2,"Hinkle, J. Frank",041,Douglas,,39.707546,-88.383044,,,other,dry,plug,4241,1956-11-14,,1956-11-01,,1779,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00320,Jurgens 1,Jurgens,1,E. E. Spencer Drilling Co.,041,Douglas,,39.751134,-88.435952,,,other,dry,plug,4124,1956-11-13,,1956-11-01,,1794,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00321,Pflum 5,Pflum,5,"Earnest, C. B.",041,Douglas,,39.760315,-88.377168,,,other,dry,plug,945,1963-06-07,,1963-06-21,,2376,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00322,"Wharton, Nora 1","Wharton, Nora",1,McGuire & Barefield,041,Douglas,,39.85255,-88.435115,,,other,dry,plug,4139,1956-11-13,,1956-11-01,,1554,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00323,"Stephenson, O. C. 1","Stephenson, O. C.",1,McGuire & Barefield,041,Douglas,,39.832575,-88.423077,,,other,dry,plug,4140,1956-11-13,,1956-11-01,,1622,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00324,"Cook, Elmer 1","Cook, Elmer",1,Hill Production Co.,041,Douglas,,39.691219,-88.319821,,,other,dry,plug,4017,1956-11-01,,1956-11-01,,1769,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00325,Garrett 1,Garrett,1,"Mazzarino, M.",041,Douglas,,39.767465,-88.370065,,,oil,plugged,plug,3824,1956-10-17,,1956-11-01,,1606,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00326,"Parsons, E. F. 2","Parsons, E. F.",2,"Mazzarino, M.",041,Douglas,,39.784897,-88.419784,,,other,dry,plug,3825,1956-10-17,,1956-11-01,,1710,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00327,Taylor 1,Taylor,1,"Mazzarino, M.",041,Douglas,,39.788485,-88.400966,,,other,dry,plug,3823,1956-10-17,,1956-11-01,,1672,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00328,Nichols 1,Nichols,1,"Henigman, Walter W.",041,Douglas,,39.789482,-87.986621,,,other,dry,plug,791,1952-05-22,,1952-05-01,,370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00330,Fitzgerald & Beals 1,Fitzgerald & Beals,1,"Lowery, Robert D.",041,Douglas,,39.733041,-88.375538,,,other,dry,plug,4141,1956-11-13,,1956-11-01,,1689,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00331,Jones 1,Jones,1,"White, Carl",041,Douglas,,39.738401,-88.373132,,,oil,plugged,plug,46418,1991-10-25,,1991-11-11,,1697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00332,"Owens, Ida B. Estate 1","Owens, Ida B. Estate",1,"Lowery, Robert D.",041,Douglas,,39.718506,-88.39405,,,other,dry,plug,4240,1956-11-26,,1956-12-01,,1793,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00333,Coley-Wimple A-1,Coley-Wimple,A-1,Hill Producing Co,041,Douglas,,39.779176,-88.386776,,,other,dry,plug,4447,1956-12-11,,1957-05-01,,1642,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00334,Dierssent & Milikin 1,Dierssent & Milikin,1,"Mazzarino, M.",041,Douglas,,39.745737,-88.363556,,,other,dry,plug,4436,1956-12-11,,1956-12-01,,1710,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00335,"Tudor, C. E. 1","Tudor, C. E.",1,"Warren, Wallace A.",041,Douglas,,39.7513,-88.386535,,,oil,plugged,plug,3916,1956-10-24,,1956-11-01,,1671,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00336,Coley-Wimple B-1,Coley-Wimple,B-1,Hill Producing Co,041,Douglas,,39.779148,-88.384416,,,other,dry,plug,15,1956-12-18,,1957-05-01,,1621,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00337,"Wimple, Virgil A-4","Wimple, Virgil",A-4,"Richardson, M. H.",041,Douglas,,39.77123,-88.381851,,,oil,active,well,3992,1956-10-31,,1956-12-01,,1601,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00338,"Wimple, Virgil A-2","Wimple, Virgil",A-2,"Logue, Thomas J.",041,Douglas,,39.769408,-88.381845,,,oil,active,well,42698,1988-12-21,,1990-10-26,,1604,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00339,"Anderson, O. A. 1","Anderson, O. A.",1,"Warren, Wallace A.",041,Douglas,,39.867117,-88.437444,,,other,dry,plug,4242,1956-11-15,,1956-11-01,,2417,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00340,Hilgenberg 2,Hilgenberg,2,Hilgenberg Wallace,041,Douglas,,39.765082,-88.194121,,,other,dry,plug,76,1956-12-26,,1956-12-01,,421,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00341,"Miller, Anna Y. 1","Miller, Anna Y.",1,"Myers, Theo",041,Douglas,,39.769287,-88.370085,,,oil,plugged,plug,,,,1957-01-01,,1597,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00342,Pflum 6,Pflum,6,"Earnest, C. B.",041,Douglas,,39.756784,-88.384074,,,injection,plugged,plug,1180,1960-11-16,,1960-11-01,,1658,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00343,Sebastian 2,Sebastian,2,"Lowery, Robert D.",041,Douglas,,39.762125,-88.3748,,,other,dry,plug,2948,1956-08-07,,1956-10-01,,1662,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00344,Jensen C-2,Jensen,C-2,Miller F F,041,Douglas,,39.747655,-88.386693,,,oil,plugged,plug,3826,1956-10-17,,1956-10-01,,1706,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00345,Pflum 7,Pflum,7,"Earnest, C. B.",041,Douglas,,39.756781,-88.381713,,,other,dry,plug,4136,1956-11-13,,1956-11-01,,1672,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00346,"Selle, Eugene B-3","Selle, Eugene",B-3,"Richardson, M. H.",041,Douglas,,39.760303,-88.37249,,,other,dry,plug,4201,1956-11-19,,1956-11-01,,1624,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00347,"Dare, J. M. 1","Dare, J. M.",1,"Beard, James G.",041,Douglas,,39.702094,-88.385332,,,other,dry,plug,3629,1956-10-01,,1956-10-01,,1830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00348,Turpin-Thornton Community 1,Turpin-Thornton Community,1,"Beard, James G.",041,Douglas,,39.701986,-88.380709,,,other,dry,plug,3746,1956-10-10,,1956-10-01,,1827,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00349,"Jolley, Ernest etal 1","Jolley, Ernest etal",1,"H. F. Robison, Inc.",041,Douglas,,39.765302,-88.215092,,,other,dry,plug,4292,1956-11-29,,1956-12-01,,546,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00350,Brian 1,Brian,1,"H. F. Robinson, Inc.",041,Douglas,,39.843126,-88.343153,,,other,dry,plug,130,1957-01-02,,1957-01-15,,2164,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00351,Speelman 1,Speelman,1,"Lowery, Robert D.",041,Douglas,,39.722124,-88.389529,,,other,dry,plug,167,1957-01-07,,1957-01-01,,1756,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00352,Jividen 1,Jividen,1,"Beckner, Joe",041,Douglas,,39.687526,-88.054438,,,other,dry,plug,392,1957-02-13,,1957-02-18,,1100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00353,"Moore, George E. A-3","Moore, George E.",A-3,"Gray, Charles R.& Assoc.",041,Douglas,,39.658421,-88.371774,,,injection,plugged,plug,2505,1962-11-13,,1962-11-01,,1852,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00354,"Wimple, Virgie 2","Wimple, Virgie",2,"Mazzarino, M.",041,Douglas,,39.773055,-88.381937,,,oil,active,well,4214,1956-11-20,,1956-12-01,,1610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00355,Wyeth 1,Wyeth,1,"Lowery, Robert D.",041,Douglas,,39.765697,-88.3607,,,other,dry,plug,4351,1956-12-04,,1956-12-01,,1740,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00356,Jensen B-1,Jensen,B-1,"Miller, F. J.",041,Douglas,,39.742132,-88.389295,,,other,dry,plug,4180,1956-11-16,,1957-01-01,,1710,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00357,"Yoder, Willis 1","Yoder, Willis",1,"Harris,R.,Jr.&Melvin,F.T",041,Douglas,,39.753149,-88.388816,,,unknown,plugged,plug,8260,1979-09-28,,,,1659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00358,Baldwin 1,Baldwin,1,"Pioneer Oil Co., Inc.",041,Douglas,,39.765076,-88.184643,,,other,dry,plug,4275,1956-11-27,,1956-12-01,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00359,Sebastian 3,Sebastian,3,"Lowery, Robert D.",041,Douglas,,39.763886,-88.372461,,,oil,plugged,plug,338,1957-01-30,,1957-02-01,,1607,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00360,Coley 4,Coley,4,Hill Producing Co,041,Douglas,,39.773497,-88.391309,,,oil,plugged,plug,4446,1956-12-11,,1957-03-12,,1660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00361,Jensen C-3,Jensen,C-3,"Miller, F. J.",041,Douglas,,39.749482,-88.388974,,,other,dry,plug,259,1957-01-19,,1957-02-01,,1694,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00362,Randolph 1,Randolph,1,"Wirth, Edward Lee",041,Douglas,,39.780873,-88.375079,,,other,dry,plug,510,1957-03-04,,1957-03-01,,1682,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00363,"Livesay, Earl 1","Livesay, Earl",1,Kruger Chris,041,Douglas,,39.68169,-88.042804,,,other,dry,plug,201,1957-01-11,,1957-01-01,,860,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00364,"Wimple, Virgie B-3","Wimple, Virgie",B-3,"Richardson, M. H.",041,Douglas,,39.771188,-88.379531,,,oil,active,well,4198,1956-11-19,,1957-04-01,,1605,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00365,"Garrett, Welcome 3","Garrett, Welcome",3,"Logue, Thomas J.",041,Douglas,,39.767468,-88.372425,,,oil,active,well,42219,1988-07-20,,1988-09-01,,1606,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00366,"Garrett, Welcome 4","Garrett, Welcome",4,"Logue, Thomas J.",041,Douglas,,39.765649,-88.372433,,,oil,plugged,plug,42701,1988-12-21,,1990-10-26,,1601,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00367,"Tudor, C. E. 2","Tudor, C. E.",2,"Warren, Wallace A.",041,Douglas,,39.751328,-88.388895,,,oil,plugged,plug,244,1957-01-17,,1957-03-01,,1665,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00368,"Otto, Daniel A-5","Otto, Daniel",A-5,"Richardson, M. H.",041,Douglas,,39.76403,-88.384116,,,injection,plugged,plug,10145,1958-07-22,,1958-07-01,,1650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00369,Munson 1,Munson,1,Pierce & Zuhome,041,Douglas,,39.694864,-88.357193,,,other,dry,plug,731,1957-04-04,,1957-04-01,,1800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00371,"Mattix, J. R. 2","Mattix, J. R.",2,"Richardson, M. H.",041,Douglas,,39.788001,-88.401116,,,other,dry,plug,639,1957-03-20,,1957-03-01,,1672,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00372,Tabor etal 1,Tabor etal,1,"Hinkle, J. Frank",041,Douglas,,39.698488,-88.369041,,,other,dry,plug,252,1957-01-18,,1957-03-01,,1805,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00373,Hood 1,Hood,1,"Hinkle, J. Frank",041,Douglas,,39.698555,-88.361964,,,oil,plugged,plug,595,1957-03-14,,1957-03-01,,1775,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00374,"Cox, Lowell 1","Cox, Lowell",1,Robbins Raymond,041,Douglas,,39.678421,-88.376115,,,other,dry,plug,806,1957-04-12,,1957-04-01,,1860,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00375,Moore 1,Moore,1,Hill Producing Co,041,Douglas,,39.69485,-88.36429,,,other,dry,plug,808,1957-04-12,,1957-05-01,,1790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00376,"Thomas, J. B. 1","Thomas, J. B.",1,"Gentile, Pat",041,Douglas,,39.814593,-88.166024,,,other,dry,plug,754,1957-04-04,,1957-04-19,,781,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00377,Coley 5,Coley,5,Hill Producing Co,041,Douglas,,39.775319,-88.391359,,,oil,plugged,plug,531,1957-03-06,,1957-05-21,,1664,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00378,Breen & Jones 1-C,Breen & Jones,1-C,"Myers, Theodore F.",041,Douglas,,39.775088,-88.370224,,,other,dry,plug,868,1957-04-18,,1957-05-01,,1609,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00379,Jensen A-4,Jensen,A-4,"Miller, F. J.",041,Douglas,,39.747652,-88.384333,,,other,dry,plug,850,1957-04-17,,1957-05-01,,1701,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00380,"Helm, Stella 1","Helm, Stella",1,Gray E Wayne,041,Douglas,,39.788676,-88.412602,,,other,dry,plug,757,1957-04-05,,1957-04-01,,1705,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00381,"Taylor, W. C. 1","Taylor, W. C.",1,"Richardson, M. H.",041,Douglas,,39.788448,-88.398777,,,other,dry,plug,756,1957-04-05,,1957-04-01,,1662,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00382,Hood Estate 1,Hood Estate,1,"Hinkle, J. Frank",041,Douglas,,39.696686,-88.357199,,,other,dry,plug,863,1957-04-17,,1957-04-01,,1766,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00383,Black 1,Black,1,"Schaefer, James L.",041,Douglas,,39.694857,-88.360731,,,other,dry,plug,995,1957-05-03,,1957-05-01,,1790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00384,Munson 2,Munson,2,Pierce & Zuhome,041,Douglas,,39.694878,-88.353151,,,oil,plugged,plug,1320,1957-06-06,,1957-07-01,,1746,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00385,Jones 2,Jones,2,"Lowery, Robert D.",041,Douglas,,39.736623,-88.380082,,,other,dry,plug,1354,1957-06-11,,1957-07-01,,2818,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00386,Sinclair 1,Sinclair,1,Schaeffer J L,041,Douglas,,39.67274,-88.466426,,,other,dry,plug,1593,1957-07-12,,1957-07-01,,1935,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00387,"Munson, Susan L. 1 (W-15)","Munson, Susan L.",1 (W-15),"George, T. W. Oil",041,Douglas,,39.694885,-88.350468,,,injection,plugged,plug,9864,1971-11-09,,1971-10-28,,1767,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00388,"Munson, Susan L. 3 (W-16)","Munson, Susan L.",3 (W-16),"George, T. W. Oil",041,Douglas,,39.693044,-88.350777,,,injection,plugged,plug,988,1971-11-09,,1971-10-28,,1778,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00389,W-1,,W-1,"George, T. W. Oil",041,Douglas,,39.694609,-88.355089,,,injection,plugged,plug,1704,1961-08-21,,1961-08-16,,1764,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00390,Edwards 1,Edwards,1,Schaefer Oil Company,041,Douglas,,39.694892,-88.348109,,,oil,plugged,plug,1683,1957-07-15,,1957-07-01,,1747,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00391,Edwards 2,Edwards,2,Schaefer Oil Company,041,Douglas,,39.693051,-88.348422,,,oil,plugged,plug,1684,1957-07-15,,1957-07-01,,1744,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00392,Munson 4,Munson,4,Pierce & Zuhome,041,Douglas,,39.691198,-88.353115,,,oil,plugged,plug,1714,1957-07-19,,1957-07-01,,1745,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00393,"Harshbarger, Maude 4","Harshbarger, Maude",4,"Development Associates, Inc.",041,Douglas,,39.691236,-88.346079,,,oil,plugged,plug,1747,1957-07-23,,1957-09-01,,1759,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00394,Edwards 3,Edwards,3,Schaefer Oil Company,041,Douglas,,39.693056,-88.346085,,,oil,plugged,plug,1738,1957-07-22,,1957-08-01,,1735,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00395,Logan 1 (W-9),Logan,1 (W-9),"George, T. W. Oil",041,Douglas,,39.687561,-88.350713,,,injection,plugged,plug,1656,1967-11-14,,1968-06-05,,1757,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00396,Cline 6,Cline,6,"Botts, Elton M. & Assoc.",041,Douglas,,39.734801,-88.380097,,,oil,plugged,plug,671,1972-07-31,,1972-08-26,,1683,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00397,"Harshbarger, Maude 2","Harshbarger, Maude",2,"Development Associates, Inc.",041,Douglas,,39.689387,-88.348378,,,oil,plugged,plug,1749,1957-07-23,,1957-08-01,,1765,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00398,"Munson, Susan L. 5-A (W-18)","Munson, Susan L.",5-A (W-18),"George, T. W. Oil",041,Douglas,,39.694885,-88.350468,,,injection,plugged,plug,987,1971-11-09,,1971-10-28,,1742,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00399,Dilliner 2,Dilliner,2,"Bolin, Frank F.",041,Douglas,,39.700303,-88.339444,,,other,dry,plug,1790,1957-07-27,,1957-09-01,,1776,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00400,W-7,,W-7,"George, T. W. Oil",041,Douglas,,39.687555,-88.352999,,,injection,plugged,plug,2545,1962-12-13,,1962-12-20,,1761,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00401,"Harshbarger, Maude 3","Harshbarger, Maude",3,"Development Associates, Inc.",041,Douglas,,39.689395,-88.346074,,,oil,plugged,plug,1748,1957-07-23,,1957-09-01,,1760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00402,Yoder SWD 1,Yoder SWD,1,"Botts, Elton M. & Assoc.",041,Douglas,,39.76929,-88.372446,,,swd,active,swd,731,1971-08-31,,1971-09-20,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00403,Thornton 1,Thornton,1,"Hinkle, J. Frank",041,Douglas,,39.703916,-88.380704,,,other,dry,plug,1222,1957-05-29,,1957-07-01,,1792,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00404,W-6,,W-6,"George, T. W. Oil",041,Douglas,,39.696697,-88.353154,,,injection,plugged,plug,1705,1961-08-21,,1961-08-04,,1750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00405,Bright 1,Bright,1,"Bolin, Frank F.",041,Douglas,,39.696726,-88.334208,,,other,dry,plug,1792,1957-07-29,,1957-08-01,,1770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00406,"Harshbarger, Maude 6","Harshbarger, Maude",6,"Development Associates, Inc.",041,Douglas,,39.6894,-88.343715,,,oil,plugged,plug,1935,1957-08-09,,1957-09-01,,1752,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00407,Gingerich 1,Gingerich,1,"Enkich, J. Jerry",041,Douglas,,39.71292,-88.331873,,,other,dry,plug,1992,1957-08-16,,1957-08-22,,1787,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00408,W-4,,W-4,"George, T. W. Oil",041,Douglas,,39.689371,-88.355449,,,injection,plugged,plug,1701,1961-08-21,,1961-08-21,,1757,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00409,W-2,,W-2,"George, T. W. Oil",041,Douglas,,39.693048,-88.355207,,,injection,plugged,plug,1700,1961-08-21,,1961-07-29,,1768,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00410,McTaggart 1,McTaggart,1,"Myers, Theodore F.",041,Douglas,,39.707543,-88.348388,,,other,dry,plug,,,,1957-09-01,,1780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00411,Edwards 6,Edwards,6,Schaefer Oil Company,041,Douglas,,39.69307,-88.341393,,,oil,plugged,plug,2092,1957-08-27,,1957-09-01,,1726,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00412,"Jones, Alice V. etal 1","Jones, Alice V. etal",1,"George, T. W. Trust",041,Douglas,,39.745881,-88.471407,,,other,dry,plug,2081,1957-08-26,,1957-09-10,,1750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00413,Edwards 4,Edwards,4,Schaefer Oil Company,041,Douglas,,39.694695,-88.34609,,,oil,plugged,plug,1821,1957-07-30,,1957-09-01,,1742,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00416,"Yoder, Ura","Yoder, Ura",,"Baker, E. C. & Sons",041,Douglas,,39.65907,-88.462545,,,unknown,unknown,oth,,,,,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00421,W-13,,W-13,"George, T. W. Oil",041,Douglas,,39.693072,-88.339035,,,injection,plugged,plug,1699,1961-08-21,,1961-08-07,,1727,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00422,W-14,,W-14,"George, T. W. Oil",041,Douglas,,39.691228,-88.339044,,,injection,plugged,plug,1706,1961-08-21,,1961-08-08,,1741,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00423,Ramsey 1,Ramsey,1,"Ensminger, P. & McCue",041,Douglas,,39.693054,-88.329405,,,oil,plugged,plug,2038,1957-08-21,,1957-08-01,,1736,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00424,Black 1,Black,1,"Howard, Ellis M.",041,Douglas,,39.6912,-88.359621,,,other,dry,plug,2231,1957-09-09,,1957-09-01,,1762,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00425,Blackwell 1,Blackwell,1,"Maddin, James C.",041,Douglas,,39.691241,-88.334238,,,other,dry,plug,2251,1957-09-11,,1957-09-01,,1739,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00426,"Coombe, Clarence 1","Coombe, Clarence",1,Jet Oil Company,041,Douglas,,39.687568,-88.348354,,,oil,plugged,plug,1863,1957-08-02,,1957-08-01,,1760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00427,Coombe 2,Coombe,2,Jet Oil Company,041,Douglas,,39.687573,-88.346068,,,oil,plugged,plug,1918,1957-08-08,,1957-08-01,,1739,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00428,Coombs 3,Coombs,3,Jet Oil Company,041,Douglas,,39.687578,-88.34371,,,other,dry,plug,1916,1957-08-08,,1957-08-01,,1736,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00429,Edwards 5,Edwards,5,Schaefer Oil Company,041,Douglas,,39.693063,-88.343726,,,oil,plugged,plug,1898,1957-08-07,,1957-09-01,,1734,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00430,"Harshbarger, Maude 1","Harshbarger, Maude",1,"Development Associates, Inc.",041,Douglas,,39.691229,-88.348398,,,unknown,unknown,oth,1745,1957-07-23,,1957-08-01,,1777,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00431,"Harshbarger, Maude 5","Harshbarger, Maude",5,"Development Associates, Inc.",041,Douglas,,39.691241,-88.343721,,,oil,plugged,plug,1813,1957-07-30,,1957-08-01,,1749,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00432,"Munson, Susan L. 2","Munson, Susan L.",2,"Development Associates, Inc.",041,Douglas,,39.693056,-88.352849,,,oil,plugged,plug,1644,1957-07-11,,1957-07-01,,1785,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00433,"Munson, Susan L. 4 (W-17)","Munson, Susan L.",4 (W-17),"George, T. W. Oil",041,Douglas,,39.691222,-88.350756,,,injection,plugged,plug,985,1971-11-09,,1971-10-28,,1774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00434,"Munson, Susan L. 5","Munson, Susan L.",5,"Development Associates, Inc.",041,Douglas,,39.689376,-88.353091,,,oil,plugged,plug,1746,1957-07-23,,1957-08-01,,1780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00435,W-3,,W-3,"George, T. W. Oil",041,Douglas,,39.69119,-88.35547,,,injection,plugged,plug,1702,1961-08-21,,1961-08-16,,1755,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00436,Progress Farms 1,Progress Farms,1,"Marvin, Gaurd S.",041,Douglas,,39.777473,-88.396105,,,other,dry,plug,1841,1957-07-31,,1957-08-01,,1730,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00437,Moore 2,Moore,2,"Hinkle, J. Frank",041,Douglas,,39.696719,-88.3461,,,other,dry,plug,1761,1957-07-23,,1957-07-01,,1720,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00438,W-8,,W-8,"George, T. W. Oil",041,Douglas,,39.696704,-88.350806,,,injection,plugged,plug,2548,1962-12-13,,1962-12-20,,1739,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00439,Phillips 1,Phillips,1,Panhandle Eastern Pipe Line,041,Douglas,,39.796131,-88.373471,,,other,dry,plug,1919,1957-08-08,,1957-08-22,,2500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00440,Edwards 7,Edwards,7,Schaefer Oil Company,041,Douglas,,39.694904,-88.343732,,,oil,plugged,plug,2349,1957-09-20,,1957-10-01,,1717,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00441,Dilliner 3,Dilliner,3,"Bolin, Frank F.",041,Douglas,,39.696735,-88.339031,,,other,dry,plug,2221,1957-09-09,,1957-09-01,,1750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00442,W-11,,W-11,"George, T. W. Oil",041,Douglas,,39.694911,-88.341384,,,injection,plugged,plug,2547,1962-12-13,,1962-12-18,,1716,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00443,Dilliner Heirs 3,Dilliner Heirs,3,"Smith, Henry P.",041,Douglas,,39.689406,-88.339056,,,other,dry,plug,2270,1957-09-12,,1957-10-01,,1742,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00444,"Jones, Theodore Est. 2","Jones, Theodore Est.",2,"Lowery, Robert D.",041,Douglas,,39.736556,-88.370791,,,other,dry,plug,2022,1957-08-20,,1957-08-01,,1705,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00445,Dilliner 1,Dilliner,1,"Armantrout, Charles",041,Douglas,,39.698482,-88.322107,,,other,dry,plug,38902,1986-08-28,,1986-08-30,,1704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00446,W-5,,W-5,"George, T. W. Oil",041,Douglas,,39.687549,-88.355125,,,injection,plugged,plug,1703,1961-08-21,,1961-08-07,,1753,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00447,Logan B-2,Logan,B-2,Schaefer Oil Company,041,Douglas,,39.68571,-88.355155,,,other,dry,plug,2568,1957-10-11,,1957-10-01,,1779,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00448,Dilliner Heirs 4,Dilliner Heirs,4,"Smith, Henry P.",041,Douglas,,39.694913,-88.339026,,,other,dry,plug,2506,1957-10-01,,1957-10-01,,1720,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00449,Ramsey 1,Ramsey,1,"Bolin, Frank F.",041,Douglas,,39.694888,-88.324558,,,other,dry,plug,2254,1957-09-11,,1957-09-01,,1722,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00450,Logan 1,Logan,1,"Bolin, Frank F.",041,Douglas,,39.698521,-88.317393,,,other,dry,plug,2527,1957-10-09,,1957-10-01,,1698,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00451,"Blackwell, Lulu 1","Blackwell, Lulu",1,"Development Associates, Inc.",041,Douglas,,39.687587,-88.339065,,,other,dry,plug,2287,1957-09-16,,1957-09-01,,1744,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00452,"Harshbarger, Maude 7","Harshbarger, Maude",7,"Development Associates, Inc.",041,Douglas,,39.691248,-88.341402,,,oil,plugged,plug,2084,1957-08-26,,1957-09-01,,1746,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00453,W-12,,W-12,"George, T. W. Oil",041,Douglas,,39.689407,-88.341414,,,injection,plugged,plug,2546,1962-12-13,,1962-12-21,,1743,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00454,Stanton 1,Stanton,1,"Bowles, Leonard",041,Douglas,,39.709337,-88.071834,,,other,dry,plug,2108,1957-08-28,,1957-09-01,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00455,Personett Comm. 1,Personett Comm.,1,Niagara Oil Co.,041,Douglas,,39.790956,-88.463444,,,other,dry,plug,2265,1957-09-11,,1957-10-01,,1721,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00457,Stutzman 1,Stutzman,1,"Miller, Roman D.",041,Douglas,,39.69668,-88.413354,,,other,dry,plug,2553,1957-10-11,,1957-10-01,,1871,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00458,Dilliner Estate 1,Dilliner Estate,1,"Bolin, Frank F.",041,Douglas,,39.7021,-88.329451,,,other,dry,plug,2839,1957-11-07,,1957-11-01,,1699,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00459,"Eagleton, Mary 1","Eagleton, Mary",1,Collins Brothers Oil Company,041,Douglas,,39.736892,-88.35466,,,other,dry,plug,2864,1957-11-13,,1957-11-01,,1803,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00460,Page 3,Page,3,"Hinkle, J. Frank",041,Douglas,,39.703921,-88.355173,,,other,dry,plug,2446,1957-09-30,,1957-10-01,,1763,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00461,Hood Estate 2,Hood Estate,2,"Hinkle, J. Frank",041,Douglas,,39.700273,-88.357287,,,other,dry,plug,2222,1957-09-09,,1957-09-01,,1778,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00462,Beckman 2,Beckman,2,"Hinkle, J. Frank",041,Douglas,,39.702097,-88.364376,,,other,dry,plug,2514,1957-10-08,,1957-10-01,,1791,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00463,Luth 1,Luth,1,"Beatty, John M.",041,Douglas,,39.784835,-88.055906,,,other,dry,plug,2920,1957-11-15,,1957-12-01,,600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00464,"Miller, Levi 1","Miller, Levi",1,Develop Assoc Inc,041,Douglas,,39.762007,-88.452337,,,other,dry,plug,3023,1957-11-27,,1957-12-10,,1791,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00465,"Hood, Robert B. 1","Hood, Robert B.",1,"Bolin, Frank F.",041,Douglas,,39.716463,-88.319854,,,other,dry,plug,17,1958-01-06,,1958-02-01,,1675,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00466,Green-Martin Comm. 1,Green-Martin Comm.,1,"Lippitt, Harry R.",041,Douglas,,39.66642,-88.108773,,,other,dry,plug,614,1952-04-30,,1952-05-01,,1070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00467,Walker-Huckabee 1,Walker-Huckabee,1,"Sanders, H. C.",041,Douglas,,39.711183,-88.370273,,,other,dry,plug,885,1949-05-17,,1949-05-27,,1797,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00468,"Speelman, Davis 1","Speelman, Davis",1,"Sanders, Harold C.",041,Douglas,,39.724074,-88.37773,,,other,dry,plug,1050,1949-06-06,,1949-06-01,,1676,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00469,"Worley, Wm. L. 1","Worley, Wm. L.",1,"Burkitt, Sam J.",041,Douglas,,39.707458,-88.135204,,,other,dry,plug,,,,1943-08-18,,1216,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00470,"Wiese, Laura E. 1","Wiese, Laura E.",1,"Lehwald, J. W.",041,Douglas,,39.708346,-87.979936,,,other,dry,plug,2345,1949-10-19,,1950-07-01,,485,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00471,Natl Petro-Chem Corp. 1,Natl Petro-Chem Corp.,1,Joy Drlg Co,041,Douglas,,39.801567,-88.364147,,,test,plugged,plug,,,,1952-01-01,,983,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00472,Natl Petro-Chem. Corp. 2,Natl Petro-Chem. Corp.,2,Joy Drlg Co,041,Douglas,,39.792335,-88.335116,,,test,plugged,plug,,,,1952-01-01,,781,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00473,"Heaton, Chas. E. 1","Heaton, Chas. E.",1,"Leverton, A. J.",041,Douglas,,39.80539,-88.161171,,,other,dry,plug,579,1951-01-30,,1951-06-05,,754,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00474,"Joynt, James 1","Joynt, James",1,"Earnest, C. B.",041,Douglas,,39.76353,-88.265694,,,other,dry,plug,1021,1958-06-05,,1958-06-17,,290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00475,Taylor Community 3,Taylor Community,3,"Richardson, M. H.",041,Douglas,,39.784765,-88.396312,,,oil,plugged,plug,1007,1958-06-03,,1958-07-01,,1649,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00476,Taylor Community 4,Taylor Community,4,"Richardson, M. H.",041,Douglas,,39.78294,-88.396258,,,oil,plugged,plug,1283,1958-07-02,,1958-08-01,,1659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00477,Taylor Community 6,Taylor Community,6,"Richardson, M. H.",041,Douglas,,39.786626,-88.398723,,,oil,plugged,plug,1502,1958-07-25,,1958-08-01,,1670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00478,Taylor Comm. 7,Taylor Comm.,7,"Richardson, M. H.",041,Douglas,,39.786664,-88.401087,,,other,dry,plug,1501,1958-07-25,,1958-08-01,,1676,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00479,Moss 1,Moss,1,"Richardson, M. H.",041,Douglas,,39.767382,-88.379835,,,water_supply,plugged,plug,NF10165,1958-07-24,,1958-07-01,,1050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00480,"Jurgens, Claus 1","Jurgens, Claus",1,"Lowry, Robert G.",041,Douglas,,39.756805,-88.390969,,,other,dry,plug,1509,1958-07-28,,1958-07-01,,1696,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00481,Owens 1,Owens,1,"Richardson, M. H.",041,Douglas,,39.718515,-88.382748,,,other,dry,plug,1552,1958-08-01,,1958-08-01,,1745,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00482,Jensen C-4,Jensen,C-4,"Miller, F. J.",041,Douglas,,39.749494,-88.393498,,,other,dry,plug,3114,1957-12-09,,1957-12-01,,1697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00483,Potsch-Schorock 3,Potsch-Schorock,3,Natural Gas Pipeline Co. of America,041,Douglas,,39.656653,-88.359857,,,storage,active,oth,3504,1964-03-31,,1964-01-01,,1685,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00484,Lewis 5,Lewis,5,"Earnest, C. B.",041,Douglas,,39.75313,-88.374862,,,other,dry,plug,70,1958-01-10,,1958-01-16,,1646,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00485,"Miller, H. E. 1","Miller, H. E.",1,"Horton, Leo V.",041,Douglas,,39.687587,-88.466923,,,other,dry,plug,443,1958-03-21,,1958-03-27,,1893,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00486,"Coley, Jessie F. 6","Coley, Jessie F.",6,Hill Producing Co,041,Douglas,,39.786811,-88.394008,,,oil,plugged,plug,794,1958-05-12,,1958-05-01,,1639,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00487,"Cole, Lucille 1","Cole, Lucille",1,"Richardson, E. V.",041,Douglas,,39.72872,-88.266416,,,other,dry,plug,457,1958-03-26,,1958-04-01,,1276,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00488,Coombs 5,Coombs,5,Jet Oil Company,041,Douglas,,39.682074,-88.343811,,,other,dry,plug,859,1958-05-23,,1958-05-01,,1755,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00489,Roberts-Schrock Community 1,Roberts-Schrock Community,1,"Reasor, Walter Jr.",041,Douglas,,39.660234,-88.353702,,,other,dry,plug,788,1958-05-09,,1958-06-01,,2938,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00490,Wimple-Coley Comm. 1-F,Wimple-Coley Comm.,1-F,"Richardson, M. H.",041,Douglas,,39.768671,-88.387683,,,injection,plugged,plug,NF10146,1958-07-22,,1958-08-10,,1659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00491,Taylor Comm. 5,Taylor Comm.,5,"Richardson, M. H.",041,Douglas,,39.786587,-88.396362,,,other,dry,plug,1503,1958-07-25,,1958-08-01,,1654,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00492,Sohrt 11-F,Sohrt,11-F,"Lowery, Robert D.",041,Douglas,,39.768481,-88.385426,,,injection,plugged,plug,NF10144,1958-07-22,,1958-08-12,,1640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00493,"Otto ""B"" 6-F","Otto ""B""",6-F,"Richardson, M. H.",041,Douglas,,39.76674,-88.385228,,,injection,plugged,plug,NF10151,1958-07-22,,1958-08-15,,1645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00494,Wimple 5-F,Wimple,5-F,"Richardson, M. H.",041,Douglas,,39.768537,-88.380599,,,injection,plugged,plug,NF10150,1958-07-22,,1958-08-01,,1611,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00495,"Wilmeth, Florence 2","Wilmeth, Florence",2,"Earnest, C. B.",041,Douglas,,39.768997,-88.263254,,,other,dry,plug,1138,1958-06-17,,1958-06-01,,224,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00496,"Wilmeth, Florence 1","Wilmeth, Florence",1,"Earnest, C. B.",041,Douglas,,39.768996,-88.261015,,,other,dry,plug,858,1958-05-19,,1958-12-01,,199,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00497,Wimple-Coley Comm. 2-F,Wimple-Coley Comm.,2-F,"Richardson, M. H.",041,Douglas,,39.77043,-88.387731,,,injection,plugged,plug,NF10147,1958-07-22,,1958-08-20,,1645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00498,Wimple 4-F,Wimple,4-F,"Richardson, M. H.",041,Douglas,,39.772166,-88.383053,,,injection,plugged,plug,NF10149,1958-07-22,,1958-08-01,,1601,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00499,Pflum 8,Pflum,8,"Earnest, C. B.",041,Douglas,,39.760359,-88.381463,,,oil,plugged,plug,1755,1958-08-22,,1958-08-01,,1659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00500,Wimple-Coley Comm. 3-F,Wimple-Coley Comm.,3-F,"Richardson, M. H.",041,Douglas,,39.772252,-88.387777,,,injection,plugged,plug,NF10148,1958-07-22,,1958-08-27,,1634,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00501,Garrett 12-F,Garrett,12-F,"Richardson, M. H.",041,Douglas,,39.764799,-88.375866,,,injection,active,swd,NF10193,1958-07-30,,1958-09-01,,1607,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00502,Coley 7,Coley,7,Hill Producing Co,041,Douglas,,39.784988,-88.393958,,,oil,plugged,plug,1377,1958-07-11,,1958-08-01,,1652,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00504,Garrett 13-P,Garrett,13-P,"Logue, Thomas J.",041,Douglas,,39.764797,-88.373624,,,other,dry,plug,53570,1998-03-10,,1999-04-06,,1640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00505,Garrett 2,Garrett,2,"Mazzarino, M.",041,Douglas,,39.765644,-88.37009,,,oil,plugged,plug,2161,1958-10-01,,1958-10-01,,1612,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00506,Pflum 9,Pflum,9,"Earnest, C. B.",041,Douglas,,39.758559,-88.379446,,,oil,plugged,plug,2192,1958-10-02,,1958-10-01,,1660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00507,Moss 14-F,Moss,14-F,"Richardson, M. H.",041,Douglas,,39.764869,-88.380635,,,oil,plugged,plug,NF10191,1958-07-30,,1958-10-01,,1663,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00508,Fulton 1,Fulton,1,"Beatty, John M.",041,Douglas,,39.841821,-88.149521,,,other,dry,plug,2048,1958-09-19,,1958-10-01,,702,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00509,Clay 1,Clay,1,"Beatty, John M.",041,Douglas,,39.783021,-88.065371,,,other,dry,plug,1866,1958-09-02,,1958-10-01,,415,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00510,Wimple 1,Wimple,1,"Richardson, M. H.",041,Douglas,,39.768871,-88.385234,,,water_supply,plugged,plug,NF10496,1958-10-01,,1958-09-01,,1035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00511,"Otto ""A"" 15-F","Otto ""A""",15-F,"Richardson, M. H.",041,Douglas,,39.761237,-88.378309,,,injection,plugged,plug,NF10192,1958-07-30,,1958-09-07,,1636,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00512,"Otto ""A"" 7-F","Otto ""A""",7-F,"Richardson, M. H.",041,Douglas,,39.761262,-88.38063,,,injection,plugged,plug,NF10152,1958-07-22,,1958-08-25,,1656,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00513,"Otto, Daniel 6","Otto, Daniel",6,"Richardson, M. H.",041,Douglas,,39.762183,-88.381745,,,injection,plugged,plug,2157,1962-03-22,,1962-03-30,,1647,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00514,Miller 3-C,Miller,3-C,"Myers, Theo",041,Douglas,,39.769284,-88.367739,,,oil,plugged,plug,,,,1958-12-01,,1584,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00515,Breen 1-C,Breen,1-C,"Myers, Theodore F.",041,Douglas,,39.777282,-88.360984,,,other,dry,plug,2697,1958-11-24,,1958-12-01,,1607,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00516,"Kibler, J. 1","Kibler, J.",1,Ellis & Johnson,041,Douglas,,39.734296,-88.259332,,,other,dry,plug,17923,1982-01-28,,1982-02-22,,492,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00517,"Stinger, C. 1","Stinger, C.",1,Jay-Vee Development Corp.,041,Douglas,,39.72368,-88.125354,,,other,dry,plug,299,1959-02-27,,1959-03-01,,900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00518,"Doty, Nellie 1","Doty, Nellie",1,"Smith, Henry P.",041,Douglas,,39.678431,-88.334311,,,other,dry,plug,342,1959-03-09,,1959-04-28,,3812,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00519,Seaman 1,Seaman,1,"Gregar, Chester H.",041,Douglas,,39.698221,-88.142309,,,other,dry,plug,658,1959-04-29,,1959-05-01,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00520,Burris 1,Burris,1,"Watters, Charles",041,Douglas,,39.767174,-88.261044,,,other,dry,plug,358,1959-03-13,,1959-04-01,,196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00521,Belles 1,Belles,1,"Bolin, Frank F.",041,Douglas,,39.763526,-88.256472,,,other,dry,plug,817,1959-05-20,,1959-06-01,,188,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00522,"Otto, Daniel A-18-F","Otto, Daniel",A-18-F,"Richardson, M. H.",041,Douglas,,39.76308,-88.382929,,,injection,plugged,plug,NF 259,1959-06-30,,1959-07-02,,1657,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00523,Selle 10-F,Selle,10-F,"Richardson, M. H.",041,Douglas,,39.757571,-88.375996,,,injection,plugged,plug,NF10155,1958-07-22,,1959-06-28,,1638,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00524,Bontrager-Otter Comm. 1,Bontrager-Otter Comm.,1,"Development Associates, Inc.",041,Douglas,,39.733167,-88.401145,,,other,dry,plug,1132,1959-06-26,,1959-07-01,,1751,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00525,Duffle 1,Duffle,1,"Henigman, Walter W.",041,Douglas,,39.707267,-88.153628,,,other,dry,plug,1717,1959-08-25,,1959-08-01,,377,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00526,Henson 1,Henson,1,"Henigman, Walter W.",041,Douglas,,39.701864,-88.142299,,,other,dry,plug,1718,1959-08-25,,1959-09-01,,407,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00527,"Hilgenberg, Genevieve V. 1","Hilgenberg, Genevieve V.",1,"H. F. Robison, Inc.",041,Douglas,,39.66566,-88.376516,,,other,dry,plug,1288,1955-03-24,,1955-04-01,,1885,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00528,Birdge 1,Birdge,1,"Henigman, Walter W.",041,Douglas,,39.833347,-88.152004,,,other,dry,plug,1643,1959-08-17,,1959-08-01,,683,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00529,"Moore, H. A. (Yoder, M.) 1","Moore, H. A. (Yoder, M.)",1,"Jarvis, Vernon D.",041,Douglas,,39.691183,-88.36904,,,other,dry,plug,1353,1959-07-21,,1959-09-01,,1814,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00545,Radcliffe 1,Radcliffe,1,"Myers, Theo",041,Douglas,,39.781056,-88.391487,,,other,dry,plug,283,1960-02-16,,1960-02-01,,1650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00546,"Yoder, C. J. F-3","Yoder, C. J.",F-3,"Larsen, Arthur",041,Douglas,,39.75586,-88.385365,,,injection,active,swd,2252,1959-10-23,,1959-10-01,,1663,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00547,"Hamilton, D. C. 1","Hamilton, D. C.",1,Natural Gas Pipeline Co. of America,041,Douglas,,39.665598,-88.346171,,,storage,active,oth,3507,1964-03-31,,1964-03-31,,1556,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00554,McMillan 1,McMillan,1,"Henigman, Walter W.",041,Douglas,,39.696397,-88.137602,,,other,dry,plug,2561,1959-11-23,,1959-12-01,,377,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00555,Roberts 4,Roberts,4,"H. F. Robison, Inc.",041,Douglas,,39.662011,-88.367017,,,oil,plugged,plug,1996,1959-09-25,,1959-10-01,,1797,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00556,"Coombes, Clarence 6","Coombes, Clarence",6,Jet Oil Company,041,Douglas,,39.678403,-88.348294,,,other,dry,plug,2750,1959-12-04,,1959-12-01,,1742,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00557,"Hendershot, H. L. 1","Hendershot, H. L.",1,Union Hill Gas Company,041,Douglas,,39.761577,-87.987362,,,test,plugged,plug,329,1960-02-19,,1960-03-01,,2510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00558,"Bosch, A. H. 1","Bosch, A. H.",1,Union Hill Gas Company,041,Douglas,,39.80677,-88.008903,,,test,plugged,plug,419,1960-03-08,,1960-04-07,,2725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00559,Long 1,Long,1,"Welker, E. G.",041,Douglas,,39.761471,-87.98602,,,other,dry,plug,590,1960-04-08,,1960-04-01,,803,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00560,"Currey, C. H. 1","Currey, C. H.",1,Union Hill Gas Company,041,Douglas,,39.707552,-87.976164,,,test,plugged,plug,NF 725,1960-04-27,,1960-05-01,,824,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00561,"Albin, Emerson 1","Albin, Emerson",1,"Bolin, Frank F.",041,Douglas,,39.748904,-87.976042,,,other,dry,plug,829,1960-05-03,,1960-05-01,,868,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00565,Wimple 16-F,Wimple,16-F,"Richardson, M. H.",041,Douglas,,39.769982,-88.384189,,,injection,plugged,plug,NF10190,1958-07-30,,1960-06-01,,1640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00566,Wimple 17-F,Wimple,17-F,"Richardson, M. H.",041,Douglas,,39.771401,-88.383054,,,injection,plugged,plug,NF10188,1958-07-30,,1960-06-01,,1652,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00567,Parsons 2,Parsons,2,"Richardson, M. H.",041,Douglas,,39.78314,-88.417221,,,oil,plugged,plug,1671,1960-07-28,,1960-07-01,,1707,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00568,Byerly-Parsons Comm. 1,Byerly-Parsons Comm.,1,"Richardson, M. H.",041,Douglas,,39.782963,-88.424461,,,other,dry,plug,1568,1960-07-20,,1960-07-01,,1736,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00569,Parsons 1,Parsons,1,"Richardson, M. H.",041,Douglas,,39.777333,-88.417383,,,oil,plugged,plug,1524,1960-07-15,,1960-07-19,,1709,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00570,Garrett 20-F,Garrett,20-F,"Richardson, M. H.",041,Douglas,,39.766557,-88.371249,,,injection,plugged,plug,1595,1960-07-22,,1960-07-27,,1613,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00572,Parsons 3,Parsons,3,"Richardson, M. H.",041,Douglas,,39.783195,-88.414859,,,oil,plugged,plug,1698,1960-08-01,,1960-08-01,,1698,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00573,"Parsons, E. F. 5","Parsons, E. F.",5,"Richardson, M. H.",041,Douglas,,39.785006,-88.414895,,,other,dry,plug,,,,1960-08-01,,1698,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00574,Mount 1,Mount,1,"Richardson, M. H.",041,Douglas,,39.784767,-88.41253,,,other,dry,plug,1758,1960-08-09,,1960-08-01,,1704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00575,Helm 1,Helm,1,"Richardson, M. H.",041,Douglas,,39.774247,-88.405349,,,other,dry,plug,1807,1960-08-16,,1960-08-01,,1713,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00576,Parsons 4,Parsons,4,"Richardson, M. H.",041,Douglas,,39.779439,-88.41966,,,other,dry,plug,,,,1960-08-01,,1711,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00577,Fitzgerald & Mount Comm. 1,Fitzgerald & Mount Comm.,1,"Earnest, C. B.",041,Douglas,,39.779562,-88.412432,,,other,dry,plug,2004,1960-09-08,,1960-09-01,,1697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00578,"Speelman, Anna 1","Speelman, Anna",1,"Kaufman, E.H.",041,Douglas,,39.724056,-88.368633,,,oil,plugged,plug,2137,1960-09-21,,1960-09-01,,1706,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00581,"Mattix, T. R. 1","Mattix, T. R.",1,"Richardson, M. H.",041,Douglas,,39.787981,-88.405832,,,other,dry,plug,2270,1960-10-07,,1960-10-01,,1686,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00582,Carroll 1,Carroll,1,"Gibson, H. G.",041,Douglas,,39.829031,-88.444182,,,other,dry,plug,2328,1960-10-14,,1960-10-01,,1656,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00583,Miller 4,Miller,4,"Myers, Theodore F.",041,Douglas,,39.77111,-88.370156,,,other,dry,plug,2429,1960-10-26,,1960-10-01,,1605,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00584,"Yoder, Chris J. 1","Yoder, Chris J.",1,"Richardson, M. H.",041,Douglas,,39.75686,-88.395689,,,other,dry,plug,2538,1960-11-03,,1960-11-01,,1690,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00585,Erhardt 1,Erhardt,1,"Richardson, M. H.",041,Douglas,,39.814477,-88.435045,,,other,dry,plug,2539,1960-11-03,,1960-11-01,,1655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00586,Pflum 10,Pflum,10,"Earnest, C. B.",041,Douglas,,39.75855,-88.382901,,,oil,plugged,plug,2585,1960-11-14,,1960-11-01,,1689,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00587,Mattix 4,Mattix,4,Ke-Da-Bo Assoc,041,Douglas,,39.790868,-88.410285,,,other,dry,plug,2719,1960-11-29,,1960-12-01,,1687,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00588,"Seamon, Glen 1","Seamon, Glen",1,"Beatty, John M.",041,Douglas,,39.696319,-88.149267,,,other,dry,plug,2158,1960-09-23,,1960-10-01,,404,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00589,Romine 2,Romine,2,"Richardson, M. H.",041,Douglas,,39.786432,-88.384604,,,other,dry,plug,38,1961-01-06,,1961-01-01,,1632,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00590,Breen 1,Breen,1,"Myers, Theodore F.",041,Douglas,,39.779059,-88.372722,,,other,dry,plug,59,1961-01-11,,1961-01-01,,1620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00591,"Watson, Marion 1","Watson, Marion",1,"Fulford, J. E.",041,Douglas,,39.716444,-88.312713,,,other,dry,plug,144,1961-01-27,,1961-02-01,,1636,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00594,Owen 1,Owen,1,"Breed, E. N.",041,Douglas,,39.723914,-88.39408,,,other,dry,plug,1488,1949-07-21,,1949-01-01,,990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00595,"Owens, A. L. 1","Owens, A. L.",1,Pogue Raymond H,041,Douglas,,39.719736,-88.393881,,,other,dry,plug,,,,1941-01-01,,935,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00597,Structure Test T-52,Structure Test,T-52,Illinois Power Co.,041,Douglas,,39.871492,-88.292436,,,test,plugged,plug,NF 1217,1960-12-06,,1961-01-04,,295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00598,Structure Test T-58,Structure Test,T-58,Illinois Power Co.,041,Douglas,,39.878991,-88.318772,,,test,plugged,plug,NF 1292,1961-01-10,,1961-01-12,,790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00602,Mount 4,Mount,4,"Grubbs, H. M. Jr.",041,Douglas,,39.784728,-88.410169,,,other,dry,plug,262,1961-02-23,,1961-04-01,,1690,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00603,"Butcher, Lawrence & Gomel, Maud 1","Butcher, Lawrence & Gomel, Maud",1,"Bolin, Frank F.",041,Douglas,,39.676537,-88.073273,,,other,dry,plug,2880,1960-12-20,,1961-05-01,,766,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00604,Wagner 1,Wagner,1,"Eager, Charles W.",041,Douglas,,39.807612,-88.045579,,,oil,plugged,plug,78,1961-01-13,,1961-03-01,,392,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00605,"Robinson, Amos 1","Robinson, Amos",1,"Eager, Charles W.",041,Douglas,,39.802141,-88.036466,,,oil,active,well,337,1961-03-14,,,,402,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00606,Robinson 1,Robinson,1,"Eager, Charles W.",041,Douglas,,39.805677,-88.030859,,,other,dry,plug,378,1961-03-14,,1961-03-01,,391,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00607,Churchill 1,Churchill,1,"Eager, Charles W.",041,Douglas,,39.807614,-88.048013,,,other,dry,plug,433,1961-03-27,,,,424,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00608,Parsons 6,Parsons,6,"Richardson, M. H.",041,Douglas,,39.783077,-88.419744,,,injection,plugged,plug,1653,1961-07-13,,1961-07-01,,1704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00610,Miller 6,Miller,6,"Myers, Theodore F.",041,Douglas,,39.769278,-88.365382,,,oil,plugged,plug,1374,1961-07-21,,1961-07-23,,1593,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00611,"Callaway, R. C. 1","Callaway, R. C.",1,"Myers, Theodore F.",041,Douglas,,39.78731,-88.36012,,,other,dry,plug,1373,1961-07-21,,1961-07-01,,531,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00613,"McDaniel, Claud L. 1","McDaniel, Claud L.",1,"Bolin, Frank F.",041,Douglas,,39.672879,-88.063945,,,other,dry,plug,1434,1961-07-31,,1961-10-01,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00615,Redman 1,Redman,1,Lelind Oil Prod,041,Douglas,,39.81492,-88.048105,,,other,dry,plug,788,1961-05-22,,,,433,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00616,Jones 1,Jones,1,"Pierce, Francis M.",041,Douglas,,39.74202,-88.370656,,,other,dry,plug,1580,1961-08-14,,1961-08-25,,1696,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00617,Phillips 1,Phillips,1,"Myers, Theodore F.",041,Douglas,,39.737671,-88.221827,,,other,dry,plug,1658,1961-08-22,,1961-09-01,,354,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00618,Wax 1,Wax,1,Desch O G,041,Douglas,,39.827712,-87.987975,,,other,dry,plug,1699,1961-08-25,,1961-09-02,,401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00619,Redman 2,Redman,2,Le-Lind Oil Corp,041,Douglas,,39.816888,-88.048132,,,other,dry,plug,1622,1961-08-18,,1961-09-01,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00620,Wyeth 1,Wyeth,1,"Myers, Theodore F.",041,Douglas,,39.767452,-88.363004,,,other,dry,plug,2174,1961-10-16,,1961-10-21,,1598,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00621,Scott 1,Scott,1,"Bolin, Frank F.",041,Douglas,,39.768943,-88.168098,,,other,dry,plug,2381,1961-11-02,,1961-11-14,,443,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00622,Speelman 1,Speelman,1,Eager & Grothe,041,Douglas,,39.799761,-88.048927,,,other,dry,plug,2146,1961-10-13,,1961-11-01,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00623,"Martin, Wayne 1","Martin, Wayne",1,Lovell & Redman,041,Douglas,,39.681936,-88.06142,,,other,dry,plug,2473,1961-11-14,,1961-11-24,,505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00624,"McGrath, Lawrence 1","McGrath, Lawrence",1,"McGrath, Lawrence",041,Douglas,,39.696543,-88.078562,,,other,dry,plug,2714,1961-12-11,,1961-12-20,,509,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00626,Fitzjarrold & Beals 1,Fitzjarrold & Beals,1,Develop Assoc Inc,041,Douglas,,39.72953,-88.370915,,,other,dry,plug,2317,1961-10-27,,1961-11-01,,1705,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00627,"Jones, Cecily 1","Jones, Cecily",1,Develop Assoc Inc,041,Douglas,,39.736498,-88.363877,,,other,dry,plug,2173,1961-10-16,,1961-10-27,,1703,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00628,Structure Test T-20,Structure Test,T-20,Illinois Power Co.,041,Douglas,,39.779933,-88.266618,,,test,plugged,plug,NF 689,1960-03-17,,1960-03-01,,224,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00629,Structure Test T-27,Structure Test,T-27,Illinois Power Co.,041,Douglas,,39.76823,-88.246091,,,test,plugged,plug,NF 837,1960-06-20,,1960-06-01,,270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00630,Structure Test T-28,Structure Test,T-28,Illinois Power Co.,041,Douglas,,39.787449,-88.255333,,,test,plugged,plug,NF 732,1960-04-28,,1960-05-01,,211,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00631,Structure Test T-40,Structure Test,T-40,Illinois Power Co.,041,Douglas,,39.779924,-88.264182,,,test,plugged,plug,NF 776,1960-05-23,,1960-06-01,,225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00632,Structure Test T-46,Structure Test,T-46,Illinois Power Co.,041,Douglas,,39.790284,-88.247472,,,test,plugged,plug,NF 924,1960-07-29,,1960-08-01,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00633,Structure Test T-26,Structure Test,T-26,Illinois Power Co.,041,Douglas,,39.783652,-88.271454,,,test,plugged,plug,NF 763,1960-05-11,,1960-05-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00634,Structure Test T-29,Structure Test,T-29,Illinois Power Co.,041,Douglas,,39.780778,-88.264238,,,test,plugged,plug,NF 757,1960-05-09,,1960-05-01,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00635,Structure Test T-32,Structure Test,T-32,Illinois Power Co.,041,Douglas,,39.783896,-88.282731,,,test,plugged,plug,NF 762,1960-05-11,,1960-05-01,,760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00636,Structure Test T-21,Structure Test,T-21,Illinois Power Co.,041,Douglas,,39.783421,-88.245837,,,test,plugged,plug,NF 678,1960-03-11,,1960-03-01,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00637,Structure Test T-30,Structure Test,T-30,Illinois Power Co.,041,Douglas,,39.790276,-88.239457,,,test,plugged,plug,NF 727,1960-04-27,,1960-05-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00638,Structure Test T-43,Structure Test,T-43,Illinois Power Co.,041,Douglas,,39.787209,-88.232234,,,test,plugged,plug,NF 838,1960-06-20,,1960-06-01,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00639,Structure Test T-25,Structure Test,T-25,Illinois Power Co.,041,Douglas,,39.802533,-88.273364,,,test,active,well,NF 688,1960-03-17,,1960-03-01,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00640,Structure Test T-31,Structure Test,T-31,Illinois Power Co.,041,Douglas,,39.799006,-88.273443,,,test,active,well,NF 728,1960-04-27,,1960-06-01,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00641,Structure Test T-1,Structure Test,T-1,Illinois Power Co.,041,Douglas,,39.802447,-88.262239,,,test,plugged,plug,NF 674,1960-03-09,,1960-03-01,,214,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00642,Structure Test Well T-42,Structure Test Well,T-42,Illinois Power Co.,041,Douglas,,39.796453,-88.2634,,,test,plugged,plug,NF 902,1960-07-15,,1960-07-01,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00643,Structure Test T-47,Structure Test,T-47,Illinois Power Co.,041,Douglas,,39.801425,-88.257157,,,test,plugged,plug,NF 925,1960-07-29,,1960-07-01,,196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00644,Structure Test T-13,Structure Test,T-13,Illinois Power Co.,041,Douglas,,39.791648,-88.23824,,,test,plugged,plug,NF 649,1960-02-16,,1960-03-01,,225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00645,Structure Test T-14A,Structure Test,T-14A,Illinois Power Co.,041,Douglas,,39.798777,-88.249564,,,test,plugged,plug,NF 1038,1960-09-22,,1960-10-01,,770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00646,Structure Test T-22,Structure Test,T-22,Illinois Power Co.,041,Douglas,,39.794505,-88.247003,,,test,plugged,plug,NF 883,1960-07-13,,1960-07-01,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00647,Structure Test T-24,Structure Test,T-24,Illinois Power Co.,041,Douglas,,39.80603,-88.251542,,,test,plugged,plug,NF 682,1960-03-15,,1960-03-01,,225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00648,Structure Test T-33,Structure Test,T-33,Illinois Power Co.,041,Douglas,,39.796347,-88.254148,,,test,plugged,plug,NF 648,1960-06-28,,1960-07-01,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00649,Structure Test T-9,Structure Test,T-9,Illinois Power Co.,041,Douglas,,39.813168,-88.217007,,,test,plugged,plug,NF 548,1959-11-12,,1960-12-01,,312,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00650,Structure Test T-2,Structure Test,T-2,Illinois Power Co.,041,Douglas,,39.79176,-88.235548,,,test,active,well,NF 560,1959-11-25,,1959-12-01,,203,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00651,Structure Test T-3,Structure Test,T-3,Illinois Power Co.,041,Douglas,,39.79176,-88.213373,,,test,active,well,NF 545,1959-11-12,,1959-11-01,,436,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00652,"DeBolt, Frank 1","DeBolt, Frank",1,Illinois Power Co.,041,Douglas,,39.869215,-88.299528,,,storage,active,oth,2385,1961-11-03,,1961-12-01,,1632,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00653,Structure Test T-51-A,Structure Test,T-51-A,Illinois Power Co.,041,Douglas,,39.867538,-88.298493,,,test,plugged,plug,NF 1551,1961-05-15,,1961-05-18,,800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00654,Structure Test T-53,Structure Test,T-53,Illinois Power Co.,041,Douglas,,39.879165,-88.292949,,,test,plugged,plug,NF 1215,1960-12-06,,1960-12-06,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00655,Structure Test T-54,Structure Test,T-54,Illinois Power Co.,041,Douglas,,39.879072,-88.304386,,,test,plugged,plug,NF 1218,1960-12-06,,1960-12-12,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00656,Structure Test T-65,Structure Test,T-65,Illinois Power Co.,041,Douglas,,39.869735,-88.295801,,,test,plugged,plug,NF 1353,1961-02-24,,1961-02-26,,345,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00657,Structure Test T-75A,Structure Test,T-75A,Illinois Power Co.,041,Douglas,,39.879085,-88.29947,,,test,plugged,plug,NF 1508,1961-05-05,,1961-05-07,,705,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00658,Structure Test T-55,Structure Test,T-55,Illinois Power Co.,041,Douglas,,39.863793,-88.306456,,,test,plugged,plug,NF 1306,1961-01-20,,1961-02-11,,345,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00659,Structure Test T-66,Structure Test,T-66,Illinois Power Co.,041,Douglas,,39.863763,-88.296978,,,test,plugged,plug,NF 1376,1961-03-06,,1961-03-09,,208,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00660,Structure Test T-50,Structure Test,T-50,Illinois Power Co.,041,Douglas,,39.856686,-88.291391,,,test,plugged,plug,NF 1192,1960-11-22,,1960-12-05,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00661,Structure Test T-50A,Structure Test,T-50A,Illinois Power Co.,041,Douglas,,39.856719,-88.289986,,,test,plugged,plug,NF 1361,1961-03-06,,1961-03-11,,760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00662,Structure Test T-60,Structure Test,T-60,Illinois Power Co.,041,Douglas,,39.863729,-88.281906,,,test,plugged,plug,NF 1321,1961-02-14,,1961-02-14,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00663,Structure Test T-61,Structure Test,T-61,Illinois Power Co.,041,Douglas,,39.856689,-88.273268,,,test,plugged,plug,NF 1339,1961-02-15,,1961-02-17,,313,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00664,Structure Test T-64,Structure Test,T-64,Illinois Power Co.,041,Douglas,,39.845902,-88.273231,,,test,plugged,plug,NF 1352,1961-02-24,,1961-03-07,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00665,Structure Test T-48,Structure Test,T-48,Illinois Power Co.,041,Douglas,,39.841643,-88.287651,,,test,plugged,plug,NF 1194,1960-11-22,,1960-12-01,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00666,Structure Test T-49,Structure Test,T-49,Illinois Power Co.,041,Douglas,,39.849344,-88.288731,,,test,plugged,plug,NF 1193,1960-11-22,,1960-12-03,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00667,Structure Test T-62,Structure Test,T-62,Illinois Power Co.,041,Douglas,,39.849397,-88.302031,,,test,plugged,plug,NF 1340,1961-02-15,,1961-02-24,,273,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00668,Structure Test T-63,Structure Test,T-63,Illinois Power Co.,041,Douglas,,39.834874,-88.296432,,,test,active,well,NF 1347,1961-02-17,,1961-03-01,,334,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00669,Structure Test T-4,Structure Test,T-4,Illinois Power Co.,041,Douglas,,39.820558,-88.288033,,,test,plugged,plug,NF 616,1960-01-11,,1960-01-19,,315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00670,Structure Test T-5,Structure Test,T-5,Illinois Power Co.,041,Douglas,,39.834849,-88.285401,,,test,plugged,plug,NF 615,1960-01-11,,1960-01-14,,145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00671,Structure Test T-7,Structure Test,T-7,Illinois Power Co.,041,Douglas,,39.834979,-88.273487,,,test,plugged,plug,NF 546,1959-11-12,,1959-12-17,,251,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00672,Structure Test T-18,Structure Test,T-18,Illinois Power Co.,041,Douglas,,39.82783,-88.273465,,,test,plugged,plug,NF 651,1960-02-16,,1960-03-02,,241,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00673,Structure Test T-23,Structure Test,T-23,Illinois Power Co.,041,Douglas,,39.827833,-88.281721,,,test,plugged,plug,NF 676,1960-03-10,,1960-03-10,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00674,Structure Test T-10,Structure Test,T-10,Illinois Power Co.,041,Douglas,,39.824102,-88.273072,,,test,active,well,NF 726,1960-04-27,,1960-06-03,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00675,Structure Test T-19,Structure Test,T-19,Illinois Power Co.,041,Douglas,,39.83404,-88.263883,,,test,plugged,plug,NF 750,1960-05-04,,1960-06-01,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00676,Structure Test T-39,Structure Test,T-39,Illinois Power Co.,041,Douglas,,39.82411,-88.268522,,,test,plugged,plug,NF 852,1960-06-28,,1960-06-29,,270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00677,Structure Test T-6,Structure Test,T-6,Illinois Power Co.,041,Douglas,,39.820276,-88.269592,,,test,plugged,plug,NF 561,1959-11-25,,1959-12-15,,226,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00678,Structure Test T-11,Structure Test,T-11,Illinois Power Co.,041,Douglas,,39.813601,-88.254303,,,test,plugged,plug,NF 653,1960-02-23,,1960-02-23,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00679,Structure Test T-36,Structure Test,T-36,Illinois Power Co.,041,Douglas,,39.820408,-88.259269,,,test,active,well,NF 731,1960-04-27,,1960-05-26,,270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00680,Structure Test T-41,Structure Test,T-41,Illinois Power Co.,041,Douglas,,39.809712,-88.266917,,,test,plugged,plug,NF 872,1960-07-11,,1960-07-09,,211,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00681,Structure Test T-44,Structure Test,T-44,Illinois Power Co.,041,Douglas,,39.813252,-88.268101,,,test,plugged,plug,NF 907,1960-07-21,,1960-07-22,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00682,"Waltrip, W. H. 1","Waltrip, W. H.",1,Illinois Power Co.,041,Douglas,,39.817607,-88.273096,,,test,plugged,plug,1,1962-01-02,,1962-01-29,,1744,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00683,Structure Test T-34A,Structure Test,T-34A,Illinois Power Co.,041,Douglas,,39.815924,-88.273101,,,test,plugged,plug,NF 985,1960-08-24,,1960-09-02,,870,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00684,Structure Test T-8,Structure Test,T-8,Illinois Power Co.,041,Douglas,,39.810013,-88.273516,,,test,plugged,plug,NF 547,1959-11-12,,1959-12-18,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00685,Structure Test T-12,Structure Test,T-12,Illinois Power Co.,041,Douglas,,39.820345,-88.278357,,,test,plugged,plug,NF 673,1960-03-08,,1960-03-09,,225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00686,Structure Test T-15,Structure Test,T-15,Illinois Power Co.,041,Douglas,,39.816095,-88.28457,,,test,plugged,plug,NF 800,1960-06-13,,1960-07-06,,265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00687,Structure Test T-37,Structure Test,T-37,Illinois Power Co.,041,Douglas,,39.820374,-88.273388,,,test,plugged,plug,NF 820,1960-06-14,,1960-06-14,,286,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00688,Structure Test T-45,Structure Test,T-45,Illinois Power Co.,041,Douglas,,39.816033,-88.277992,,,test,plugged,plug,NF 906,1960-07-19,,1960-07-19,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00689,Structure Test T-17,Structure Test,T-17,Illinois Power Co.,041,Douglas,,39.820512,-88.235813,,,test,plugged,plug,NF 664,1960-03-01,,1960-03-07,,370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00691,Benner 1,Benner,1,"Sanders, Harold C.",041,Douglas,,39.814585,-88.364438,,,other,dry,plug,797,1962-05-11,,1962-06-19,,1475,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00692,"Samuels, Pauline F. 1","Samuels, Pauline F.",1,National Associated Petroleum Co.,041,Douglas,,39.841621,-88.416282,,,other,dry,plug,1121,1962-06-19,,1962-06-25,,1640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00693,Schweighart 1,Schweighart,1,Sullivan & Leroux,041,Douglas,,39.872459,-88.300616,,,other,dry,plug,442,1962-04-02,,1962-05-09,,1054,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00694,Helm & Billingsley Comm. 1,Helm & Billingsley Comm.,1,"Henigman, Walter W.",041,Douglas,,39.796236,-88.175345,,,other,dry,plug,1521,1962-08-03,,1962-08-10,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00695,West 2,West,2,Lelind Oil Prod,041,Douglas,,39.834728,-88.069353,,,other,dry,plug,2764,1961-12-13,,,,1029,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00696,Jurgens 1,Jurgens,1,"Myers, Theo",041,Douglas,,39.758372,-88.440596,,,other,dry,plug,1945,1962-09-25,,1962-10-09,,1759,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00697,Vest 1,Vest,1,"Ernest, R. D.",041,Douglas,,39.83051,-88.27209,,,other,dry,plug,2067,1962-10-11,,1962-10-19,,1147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00698,"Fishel, J. V. 1","Fishel, J. V.",1,Natural Gas Pipeline Co. of America,041,Douglas,,39.671089,-88.339155,,,storage,active,oth,5000,1966-03-28,,1965-02-16,,1741,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00699,Fishel-Allen Community 1,Fishel-Allen Community,1,Natural Gas Pipeline Co. of America,041,Douglas,,39.671088,-88.342691,,,test,active,well,5001,1966-03-28,,1965-01-11,,1650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00700,Allen 1,Allen,1,Schaefer Oil Company,041,Douglas,,39.672931,-88.341504,,,other,dry,plug,2282,1962-11-07,,1962-11-01,,1611,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00701,"Taylor, Clarence 1","Taylor, Clarence",1,"Jones, Russell E.",041,Douglas,,39.72772,-88.074177,,,other,dry,plug,1941,1962-09-24,,1963-01-01,,661,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00707,Schweighart 1,Schweighart,1,"Ernest, R. D.",041,Douglas,,39.872554,-88.300492,,,oil,plugged,plug,1008,1962-06-06,,1962-06-18,,1040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00708,Bass 1,Bass,1,Patillo Odis S,041,Douglas,,39.819533,-88.281511,,,other,dry,plug,2654,1962-12-27,,1963-01-18,,1119,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00709,"Hoats, Marilyn 1","Hoats, Marilyn",1,Natural Gas Pipeline Co. of America,041,Douglas,,39.665604,-88.33921,,,storage,active,oth,5008,1966-03-29,,1965-01-11,,1782,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00710,Schweighart 2,Schweighart,2,"Ernest, R. D.",041,Douglas,,39.872472,-88.293515,,,oil,plugged,plug,212,1963-02-11,,1963-03-01,,1069,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00712,Crawford 1,Crawford,1,Ernest & Pattillo,041,Douglas,,39.872434,-88.314781,,,other,dry,plug,597,1963-04-23,,1963-05-01,,678,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00713,Birdge 1,Birdge,1,"Birdge, Cleo",041,Douglas,,39.829318,-88.1567,,,other,dry,plug,1879,1963-10-09,,1963-10-17,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00714,Cordts Estate 1,Cordts Estate,1,"Richardson, M. H.",041,Douglas,,39.867077,-88.432989,,,other,dry,plug,1858,1963-10-07,,1963-10-13,,2210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00715,Wimple B-4,Wimple,B-4,"Richardson, M. H.",041,Douglas,,39.773283,-88.377512,,,oil,active,well,1919,1963-10-14,,1963-10-18,,1596,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00716,DeBolt 2,DeBolt,2,Illinois Power Co.,041,Douglas,,39.86844,-88.29818,,,oil,plugged,plug,1523,1963-08-26,,1963-10-14,,1083,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00717,"Bristow, B. 6-4","Bristow, B.",6-4,Panhandle Eastern Pipe Line Company,041,Douglas,,39.879134,-88.295274,,,test,plugged,plug,1142,1974-10-30,,1975-01-05,,3670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00718,DeBolt 4,DeBolt,4,,041,Douglas,,39.872044,-88.298892,,,other,dry,plug,1089,1966-07-26,,1966-07-29,,1030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00719,DeBolt 3,DeBolt,3,Illinois Power Co.,041,Douglas,,39.86918,-88.29935,,,test,plugged,plug,110,1964-01-29,,1964-02-09,,1322,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00720,Miller 2-A,Miller,2-A,"Myers, Theodore F.",041,Douglas,,39.769291,-88.37191,,,other,dry,plug,1596,1965-10-18,,1965-10-30,,824,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00723,"Jones, Marvin O. 1","Jones, Marvin O.",1,"Fabian, Louis",041,Douglas,,39.754704,-88.471182,,,other,dry,plug,735,1964-05-19,,1964-05-23,,1690,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00724,Schweighart 3,Schweighart,3,"Ernest, R. D.",041,Douglas,,39.874463,-88.300649,,,oil,plugged,plug,800,1963-05-15,,1963-05-01,,1045,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00725,Schweighart 4,Schweighart,4,"Ernest, R. D.",041,Douglas,,39.874498,-88.29357,,,oil,plugged,plug,799,1963-05-15,,1963-06-01,,1064,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00729,Structure Test T-51,Structure Test,T-51,Illinois Power Co.,041,Douglas,,39.86753,-88.298547,,,test,plugged,plug,NF 456,1961-02-01,,1961-02-11,,301,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00730,Structure Test T-34,Structure Test,T-34,Illinois Power Co.,041,Douglas,,39.815915,-88.273101,,,test,active,well,NF 729,1960-04-27,,1960-05-31,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00731,Structure Test T-35,Structure Test,T-35,Illinois Power Co.,041,Douglas,,39.806204,-88.284255,,,test,plugged,plug,NF 730,1960-04-27,,1960-06-09,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00732,Structure Test T-14,Structure Test,T-14,Illinois Power Co.,041,Douglas,,39.798764,-88.249879,,,test,active,well,NF 650,1960-02-16,,1960-02-19,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00734,"Rice, David Jr. 1","Rice, David Jr.",1,"Miller, Roman D.",041,Douglas,,39.788995,-88.298082,,,other,dry,plug,2140,1964-12-09,,1964-12-22,,295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00735,"Miller, F. T. 2","Miller, F. T.",2,Natural Gas Pipeline Co. of America,041,Douglas,,39.669277,-88.340128,,,storage,active,oth,1780,1964-10-19,,1964-12-08,,1696,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00736,"Rice, David Jr. 2","Rice, David Jr.",2,"Miller, Roman D.",041,Douglas,,39.790808,-88.300473,,,other,dry,plug,459,1965-04-21,,1965-04-24,,540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00744,"Hudson, G. M. 1","Hudson, G. M.",1,"Lehwald, J. W.",041,Douglas,,39.691265,-88.140475,,,other,dry,plug,2488,1949-11-01,,1949-11-01,,472,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00746,"Jones, Guy 1","Jones, Guy",1,G. & H. Oil Co.,041,Douglas,,39.68947,-88.042828,,,other,dry,plug,,,,1950-11-07,,1030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00747,"Green, Zelora","Green, Zelora",,Alco Oil & Gas Corp.,041,Douglas,,39.671868,-88.102642,,,other,dry,plug,,,,,,987,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00748,Brading 1,Brading,1,McMillan Oil Co.,041,Douglas,,39.673815,-88.072089,,,other,dry,plug,,,,1910-01-01,,2237,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00767,"Gregg, I. H.","Gregg, I. H.",,Diamond Drill Co,041,Douglas,,39.782855,-88.27598,,,other,dry,plug,,,,,,930,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00769,"Bariether, D. H. 1","Bariether, D. H.",1,"Landon, Earl",041,Douglas,,39.736069,-88.247613,,,other,dry,plug,194,1948-01-30,,1948-03-01,,564,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00773,Gwinn 1,Gwinn,1,"Myers, A. M.",041,Douglas,,39.715328,-88.029537,,,other,dry,plug,2406,1951-09-12,,1951-10-01,,618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00774,Seward 1,Seward,1,"Myers, A. M.",041,Douglas,,39.716808,-88.060136,,,other,dry,plug,2805,1951-10-24,,1951-11-01,,606,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00781,Petro S-3,Petro,S-3,Natl Petro-Chem,041,Douglas,,39.793733,-88.358066,,,test,active,well,,,,1952-01-01,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00782,Petro S-4,Petro,S-4,Natl Petro-Chem,041,Douglas,,39.794021,-88.356458,,,test,active,well,,,,1952-01-01,,451,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00783,Petro S-5,Petro,S-5,Natl Petro-Chem,041,Douglas,,39.795938,-88.358076,,,test,active,well,,,,1952-01-01,,443,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00784,Petro S-6,Petro,S-6,Natl Petro-Chem,041,Douglas,,39.795952,-88.356394,,,test,active,well,,,,1952-01-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00785,Petro S-7,Petro,S-7,Natl Petro-Chem,041,Douglas,,39.794486,-88.356926,,,test,active,well,,,,1952-01-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00786,Petro S-8A,Petro,S-8A,Natl Petro-Chem,041,Douglas,,39.794472,-88.357195,,,test,active,well,,,,1952-01-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00787,Petro S-8B,Petro,S-8B,Natl Petro-Chem,041,Douglas,,39.794472,-88.357224,,,test,active,well,,,,1952-01-01,,201,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00788,Petro S-8C,Petro,S-8C,Natl Petro-Chem,041,Douglas,,39.794494,-88.357227,,,test,active,well,,,,1952-01-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00789,Petro S-8D,Petro,S-8D,Natl Petro-Chem,041,Douglas,,39.794494,-88.357198,,,test,active,well,,,,1952-01-01,,201,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00790,Petro S-9A,Petro,S-9A,Natl Petro-Chem,041,Douglas,,39.795664,-88.356871,,,test,active,well,,,,1952-01-01,,203,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00791,Petro S-9B,Petro,S-9B,Natl Petro-Chem,041,Douglas,,39.795664,-88.356843,,,test,active,well,,,,1952-01-01,,203,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00792,Petro S-9C,Petro,S-9C,Natl Petro-Chem,041,Douglas,,39.795645,-88.356872,,,test,active,well,,,,1952-01-01,,205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00793,Petro S-9D,Petro,S-9D,Natl Petro-Chem,041,Douglas,,39.795645,-88.356843,,,test,active,well,,,,1952-01-01,,204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00795,"Williams, Wallace 1","Williams, Wallace",1,"Ohio Oil Co., The",041,Douglas,,39.835997,-88.253408,,,other,dry,plug,,,,1930-04-01,,1319,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00799,"Shaw, Lewis 1","Shaw, Lewis",1,Ohio Oil Company,041,Douglas,,39.792401,-88.252991,,,unknown,unknown,oth,1056,1944-06-15,,1945-01-18,,4151,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00800,Wainscott 2,Wainscott,2,Douglas Oil & Gas,041,Douglas,,39.875491,-88.123937,,,other,dry,plug,,,,,,843,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00801,"Barrick, G. L. 1","Barrick, G. L.",1,"Spicer, E. Paul",041,Douglas,,39.87902,-88.168813,,,other,dry,plug,90,1952-01-25,,1954-07-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00805,Kennedy Brothers 2,Kennedy Brothers,2,Llewellyn & Phillips,041,Douglas,,39.79805,-88.180077,,,other,dry,plug,,,,,,401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00806,Rice 1,Rice,1,Pease James Co,041,Douglas,,39.793449,-88.195182,,,other,dry,plug,,,,1900-01-01,,1697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00807,Bragg 1,Bragg,1,Bragg Oil Co.,041,Douglas,,39.802628,-88.174218,,,other,dry,plug,,,,,,680,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00808,"Bragg, A. Shelby 1","Bragg, A. Shelby",1,"Wright, Carl C., II",041,Douglas,,39.805378,-88.173067,,,other,dry,plug,2742,1951-10-18,,1951-11-01,,698,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00809,"Armstrong, J. C. & R. B. 1","Armstrong, J. C. & R. B.",1,"Henigman, Walter W.",041,Douglas,,39.807676,-87.987899,,,other,dry,plug,613,1952-04-30,,1952-05-01,,353,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00825,"Baxter, Vance M. 1","Baxter, Vance M.",1,"Henigman, Walter W.",041,Douglas,,39.795007,-87.968806,,,other,dry,plug,677,1952-05-08,,1952-05-01,,401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00826,"Coombe, Clarence 4","Coombe, Clarence",4,Jet Oil Company,041,Douglas,,39.687586,-88.341423,,,other,dry,plug,1917,1957-08-08,,1957-09-01,,1733,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00830,Bozdech 1,Bozdech,1,Niemeyer,041,Douglas,,39.878714,-88.194823,,,other,dry,plug,2051,1966-01-05,,1966-03-22,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00831,"Rice, David B. 1","Rice, David B.",1,"Miller, Roman D.",041,Douglas,,39.790823,-88.295753,,,other,dry,plug,1952,1965-12-17,,1965-12-30,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00832,Dobyns-Knobloch Comm. 1,Dobyns-Knobloch Comm.,1,"Ratliff Oil Prod., Inc.",041,Douglas,,39.834066,-88.285999,,,other,dry,plug,85,1966-02-07,,1969-01-16,,1050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00833,Williams & Foster Comm. 1,Williams & Foster Comm.,1,"Ratliff Oil Prod., Inc.",041,Douglas,,39.862948,-88.281651,,,unknown,temp_abandoned,well,173,1966-02-25,,1966-06-01,,1168,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00834,"Bretz, Adolph DO-1","Bretz, Adolph",DO-1,"Young Cores, Inc.",041,Douglas,,39.823258,-88.075434,,,test,active,well,NF 4034,1964-11-04,,1964-11-01,,432,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00835,"Bundy, Mason & Bristow Community 1","Bundy, Mason & Bristow Community",1,"Richardson, M. H.",041,Douglas,,39.878249,-88.305493,,,oil,plugged,plug,128,1966-02-16,,1966-02-22,,1065,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00836,Boyer Community 1,Boyer Community,1,"Richardson, M. H.",041,Douglas,,39.878345,-88.291315,,,oil,plugged,plug,2164,1966-01-24,,1966-01-28,,1064,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00837,Green Estate Community 1,Green Estate Community,1,"Richardson, M. H.",041,Douglas,,39.870647,-88.2911,,,oil,plugged,plug,65,1966-02-07,,1966-03-15,,1035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00838,Bundy & Bundy Comm. 1,Bundy & Bundy Comm.,1,"Richardson, M. H.",041,Douglas,,39.853944,-88.293429,,,oil,plugged,plug,68,1966-02-07,,1966-04-09,,1036,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00839,"Otto ""B"" 5","Otto ""B""",5,"Gray, Charles R.& Assoc.",041,Douglas,,39.766696,-88.382879,,,oil,plugged,plug,47,1966-02-02,,1966-02-09,,1613,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00840,Hale 1,Hale,1,"Richardson, M. H.",041,Douglas,,39.86295,-88.290925,,,oil,plugged,plug,69,1966-02-07,,1966-03-21,,1021,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00841,Bristow 2,Bristow,2,"Richardson, M. H.",041,Douglas,,39.878327,-88.29604,,,oil,plugged,plug,2045,1966-01-04,,1966-01-12,,1034,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00842,Davis 1,Davis,1,"Ratliff Oil Prod., Inc.",041,Douglas,,39.863015,-88.262852,,,other,dry,plug,318,1966-03-28,,1966-04-15,,1218,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00843,Cabot 1,Cabot,1,Cabot Corporation,041,Douglas,,39.796583,-88.337626,,,swd,plugged,plug,231,1966-03-10,,1966-04-16,,5317,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00849,Hackett 1,Hackett,1,Lyons Glen,041,Douglas,,39.824943,-88.293263,,,other,dry,plug,172,1966-02-25,,1966-04-19,,1167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00850,Rahn 1,Rahn,1,"Richardson, M. H.",041,Douglas,,39.861152,-88.298087,,,oil,plugged,plug,429,1966-04-11,,1966-05-09,,1004,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00851,"Bundy, Louise N. 1","Bundy, Louise N.",1,"Richardson, M. H.",041,Douglas,,39.859351,-88.290983,,,oil,plugged,plug,428,1966-04-11,,1966-05-06,,1051,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00852,"Kresin, Lloyd 1","Kresin, Lloyd",1,Durr & Dannenburg,041,Douglas,,39.796163,-88.368797,,,other,dry,plug,625,1966-05-20,,1966-06-01,,2461,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00853,"Clapper, William 1","Clapper, William",1,"Richardson, M. H.",041,Douglas,,39.866591,-88.290987,,,oil,plugged,plug,645,1966-05-24,,1966-05-31,,1027,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00854,DeBolt 6,DeBolt,6,"Richardson, M. H.",041,Douglas,,39.864795,-88.298028,,,oil,plugged,plug,681,1966-06-01,,1966-06-09,,998,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00855,Boyer 2,Boyer,2,"Richardson, M. H.",041,Douglas,,39.874289,-88.291202,,,oil,plugged,plug,729,1966-06-07,,1966-06-12,,1035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00856,Stalker 1,Stalker,1,Lyons Glen,041,Douglas,,39.85761,-88.30289,,,oil,plugged,plug,662,1966-05-27,,1966-06-04,,1099,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00857,"Hunsaker, Bull, & Smick Comm. 1","Hunsaker, Bull, & Smick Comm.",1,"Hirstein, Kenneth",041,Douglas,,39.841285,-88.286171,,,oil,plugged,plug,469,1966-04-19,,1966-05-08,,1066,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00858,"Bundy, Ogden 1","Bundy, Ogden",1,"Richardson, M. H.",041,Douglas,,39.862966,-88.295699,,,oil,plugged,plug,427,1966-04-11,,1966-06-21,,1039,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00859,"Bundy, Ogden 2","Bundy, Ogden",2,"Richardson, M. H.",041,Douglas,,39.859366,-88.295711,,,oil,plugged,plug,816,1966-06-21,,1966-06-01,,1036,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00860,Illinois Wesleyan Univ. 1,Illinois Wesleyan Univ.,1,National Associated Petroleum Co.,041,Douglas,,39.82222,-88.045824,,,other,dry,plug,804,1966-06-20,,1966-07-01,,1103,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00861,DeBolt 9,DeBolt,9,"Richardson, M. H.",041,Douglas,,39.86883,-88.293682,,,oil,plugged,plug,752,1966-06-10,,1966-07-09,,1055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00862,Devers 1,Devers,1,Schaefer Oil Company,041,Douglas,,39.72939,-88.394011,,,other,dry,plug,1055,1966-07-21,,1966-07-30,,1712,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00863,"Buck, Walter J. 1","Buck, Walter J.",1,"Botts, Elton M.",041,Douglas,,39.803319,-88.333535,,,gas,plugged,plug,723,1966-06-07,,1966-08-10,,2436,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00864,Eastin and Dallas Community 1,Eastin and Dallas Community,1,Bertram & Collins,041,Douglas,,39.836087,-88.36675,,,unknown,unknown,oth,1196,1966-08-10,,1966-08-13,,3241,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00865,Stalker 2,Stalker,2,Lyons Glen,041,Douglas,,39.861173,-88.302858,,,oil,plugged,plug,1119,1966-07-29,,1966-08-20,,1085,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00866,"Bundy, Bess 1","Bundy, Bess",1,"Richardson, M. H.",041,Douglas,,39.846772,-88.298155,,,other,dry,plug,1090,1966-07-26,,1966-08-16,,3430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00867,"Ross, Mary Community 1","Ross, Mary Community",1,Durr & Dannenburg,041,Douglas,,39.821657,-88.359626,,,other,dry,plug,1241,1966-08-19,,1966-08-24,,2318,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00880,,,,Alco Oil & Gas Corp.,041,Douglas,,39.871508,-88.264139,,,other,dry,plug,,,,1900-01-01,,931,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00898,"Bragg, Gilbert 1","Bragg, Gilbert",1,Meister George C,041,Douglas,,39.819699,-88.168476,,,other,dry,plug,,,,1928-01-01,,742,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00900,Rahn 2,Rahn,2,"Richardson, M. H.",041,Douglas,,39.857597,-88.298134,,,oil,plugged,plug,1252,1966-08-22,,1966-08-26,,1059,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00901,"Bundy, Louise N. 2","Bundy, Louise N.",2,"Richardson, M. H.",041,Douglas,,39.855159,-88.291048,,,oil,plugged,plug,1353,1966-09-09,,1966-09-12,,1074,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00902,Bristow 3,Bristow,3,"Richardson, M. H.",041,Douglas,,39.876297,-88.298318,,,oil,plugged,plug,1082,1966-07-25,,1966-09-08,,1038,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00903,DeBolt 10,DeBolt,10,"Richardson, M. H.",041,Douglas,,39.870637,-88.300582,,,oil,plugged,plug,952,1966-07-11,,1966-09-18,,1035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00904,Bartholow 1,Bartholow,1,"Richardson, M. H.",041,Douglas,,39.86846,-88.302909,,,oil,plugged,plug,659,1966-05-27,,1966-05-30,,1028,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00905,DeBolt 5,DeBolt,5,"Richardson, M. H.",041,Douglas,,39.864777,-88.2933,,,oil,plugged,plug,680,1966-06-01,,1966-06-04,,1005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00906,DeBolt 7,DeBolt,7,"Richardson, M. H.",041,Douglas,,39.870646,-88.295825,,,oil,plugged,plug,728,1966-06-07,,1966-06-10,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00907,"Stevens, Fred K. 1","Stevens, Fred K.",1,"Layne Western Co., Inc.",041,Douglas,,39.790971,-88.314074,,,unknown,unknown,oth,,,,1958-02-01,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00908,Bristow 4,Bristow,4,"Richardson, M. H.",041,Douglas,,39.87627,-88.303044,,,oil,plugged,plug,1432,1966-09-22,,1966-10-09,,1037,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00909,"Bundy, Louise N. 3","Bundy, Louise N.",3,"Richardson, M. H.",041,Douglas,,39.85211,-88.290882,,,oil,plugged,plug,1563,1966-10-11,,1966-11-01,,1073,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00910,"Bundy, Thomas 1","Bundy, Thomas",1,"Lyons, Glen L.",041,Douglas,,39.855783,-88.300546,,,oil,plugged,plug,1602,1966-10-17,,1966-10-17,,1079,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00911,Rahn 3,Rahn,3,"Richardson, M. H.",041,Douglas,,39.862984,-88.300477,,,oil,plugged,plug,1584,1966-10-14,,1966-10-23,,1030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00912,Stalker 3,Stalker,3,"Lyons, Glenn L.",041,Douglas,,39.862998,-88.304023,,,injection,active,swd,1846,1967-12-21,,1967-12-24,,1105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00913,DeBolt 11,DeBolt,11,"Richardson, M. H.",041,Douglas,,39.866628,-88.300515,,,oil,plugged,plug,1682,1966-10-28,,1966-11-01,,1026,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00914,Bristow 5,Bristow,5,"Richardson, M. H.",041,Douglas,,39.872452,-88.302976,,,oil,plugged,plug,1683,1966-10-28,,1966-11-06,,1048,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00915,Bartholow 2,Bartholow,2,"Richardson, M. H.",041,Douglas,,39.864816,-88.302845,,,oil,plugged,plug,1744,1966-11-07,,1966-11-14,,1043,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00916,"Liffick, Aaron 1","Liffick, Aaron",1,Newell Kenneth,041,Douglas,,39.74039,-88.083731,,,other,dry,plug,1805,1966-11-17,,1966-12-19,,680,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00917,"Buck, Walter J. 2","Buck, Walter J.",2,"Botts, Elton M.",041,Douglas,,39.805044,-88.33352,,,other,dry,plug,1677,1966-10-27,,1966-11-25,,5301,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00918,"Eastin, Arlin 1","Eastin, Arlin",1,"Botts, Elton M. & Assoc.",041,Douglas,,39.837944,-88.364353,,,other,dry,plug,1822,1966-11-21,,1966-12-01,,1319,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00919,Mason-Bundy 1,Mason-Bundy,1,Hanson Oil Company,041,Douglas,,39.84856,-88.291112,,,oil,plugged,plug,1866,1966-11-30,,1967-01-18,,1080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00920,National Distillers 1,National Distillers,1,"Amgo, Inc.",041,Douglas,,39.799696,-88.335921,,,other,dry,plug,144,1967-02-07,,1967-02-13,,1491,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00921,National Distillers 2,National Distillers,2,"Amgo, Inc.",041,Douglas,,39.799655,-88.331205,,,oil,plugged,plug,181,1967-02-15,,1967-03-01,,1496,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00922,Schable Comm. 1,Schable Comm.,1,"Amgo, Inc.",041,Douglas,,39.797826,-88.328859,,,other,dry,plug,259,1967-03-02,,,,2476,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00923,National Distillers 3,National Distillers,3,"Amgo, Inc.",041,Douglas,,39.801476,-88.331189,,,other,dry,plug,296,1967-03-14,,1967-03-19,,1472,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00924,"Eastin, Elrah E. 1","Eastin, Elrah E.",1,"Armantrout, Glennadene",041,Douglas,,39.836086,-88.366929,,,other,dry,plug,924,1966-12-29,,1967-04-05,,1331,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00925,National Distillers 2-A,National Distillers,2-A,"Amgo, Inc.",041,Douglas,,39.799658,-88.331563,,,other,dry,plug,409,1967-04-12,,1967-04-16,,1468,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00926,Eastin & Dallas Community 18,Eastin & Dallas Community,18,Bertram & Collins,041,Douglas,,39.836086,-88.366929,,,other,dry,plug,763,1967-06-14,,1967-06-20,,1322,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00927,Pflum 1,Pflum,1,"Logue, Thomas J.",041,Douglas,,39.805027,-88.324079,,,other,dry,plug,844,1967-06-29,,1967-07-01,,2524,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00928,"Hunsaker, Bull & Smick 1","Hunsaker, Bull & Smick",1,"Livengood, M. Luther",041,Douglas,,39.863135,-88.252262,,,other,dry,plug,1172,1967-08-28,,1967-09-09,,1900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00950,"Geye, Morris Estate 1","Geye, Morris Estate",1,"Wagner, Mark",041,Douglas,,39.783739,-88.330923,,,other,dry,plug,1691,1967-11-16,,1967-11-27,,2500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00966,Dukeman 1,Dukeman,1,"Richardson, M. H.",041,Douglas,,39.810791,-88.4231,,,other,dry,plug,497,1968-05-21,,1968-06-03,,1655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00968,Crossman 1,Crossman,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.798362,-88.254896,,,test,plugged,plug,NF 6090,1968-07-17,,1968-07-01,,975,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00969,Crossman 2,Crossman,2,Panhandle Eastern Pipe Line Company,041,Douglas,,39.791755,-88.258731,,,test,plugged,plug,NF 6087,1968-07-17,,1968-08-15,,975,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00970,"Weir, Blanche 1","Weir, Blanche",1,G. L. J. Oil,041,Douglas,,39.812634,-88.427861,,,other,dry,plug,1071,1968-09-04,,1968-09-07,,1673,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00971,Crossman 3,Crossman,3,Panhandle Eastern Pipe Line,041,Douglas,,39.79189,-88.271006,,,test,active,well,NF 6086,1968-07-17,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00972,Crossman 3-A,Crossman,3-A,Panhandle Eastern Pipe Line Company,041,Douglas,,39.791894,-88.271113,,,test,plugged,plug,NF 6086,1968-07-17,,1968-09-11,,846,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00973,Marlatt 1,Marlatt,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.781585,-88.250274,,,test,plugged,plug,NF 6089,1968-07-17,,1968-09-21,,770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00974,Rahn 1,Rahn,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.791606,-88.243805,,,test,plugged,plug,NF 6088,1968-07-17,,1968-09-16,,970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00975,Newby Trust 1,Newby Trust,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.79134,-88.223661,,,test,plugged,plug,NF 6116,1968-09-23,,1968-09-30,,915,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00976,Mattix 1,Mattix,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.773045,-88.250577,,,test,plugged,plug,NF 6114,1968-09-19,,1968-09-25,,810,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00977,Huber 1,Huber,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.777072,-88.240145,,,test,plugged,plug,NF 6121,1968-09-30,,1968-10-04,,780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00978,Murphy 1,Murphy,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.760914,-88.240824,,,test,plugged,plug,NF 6129,1968-10-09,,1968-10-17,,916,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00979,Turner 1,Turner,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.757199,-88.255337,,,test,plugged,plug,NF 6132,1968-10-17,,1968-10-23,,978,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00980,Weatherford 1,Weatherford,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.799195,-88.254076,,,test,plugged,plug,NF 6123,1968-10-04,,1968-10-11,,760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00982,Little 1,Little,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.746683,-88.240171,,,test,plugged,plug,NF 6131,1968-10-17,,1968-10-30,,1010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00983,Taylor 1,Taylor,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.731534,-88.237097,,,test,plugged,plug,NF 6140,1968-10-28,,1968-11-07,,1117,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00984,Ring 1,Ring,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.749917,-88.21757,,,test,plugged,plug,NF 6147,1968-11-06,,1968-11-12,,1125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00985,Harlan 1,Harlan,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.741578,-88.255116,,,test,plugged,plug,NF 6148,1968-11-06,,1968-11-18,,1005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00986,Knapp 1,Knapp,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.724302,-88.274165,,,test,plugged,plug,NF 6155,1968-11-20,,1968-11-25,,1130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00987,Hammerschmidt 1,Hammerschmidt,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.716971,-88.265036,,,test,plugged,plug,NF 6157,1968-11-25,,1968-12-06,,972,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00990,Hammerschmidt 2,Hammerschmidt,2,Panhandle Eastern Pipe Line Company,041,Douglas,,39.738986,-88.27033,,,test,plugged,plug,NF 6158,1968-11-25,,1968-12-11,,1033,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00991,Van Cleave 1,Van Cleave,1,Panhandle Pipeline,041,Douglas,,39.724252,-88.26178,,,test,plugged,plug,NF 6162,1968-12-09,,1968-12-20,,980,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00992,Knapp 2,Knapp,2,Panhandle Eastern Pipe Line Company,041,Douglas,,39.709969,-88.26538,,,test,plugged,plug,NF 6165,1968-12-18,,1968-12-30,,991,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-00994,"Jones, William 1","Jones, William",1,S IL Oil Prod.,041,Douglas,,39.736645,-88.384712,,,oil,plugged,plug,1595,1968-12-03,,1969-03-03,,1737,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01004,Collins 1,Collins,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.709569,-88.259129,,,test,plugged,plug,NF 6178,1969-03-25,,1969-03-29,,991,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01005,"Taylor, H. 1","Taylor, H.",1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.742438,-88.260211,,,test,plugged,plug,NF 6179,1969-03-25,,1969-04-08,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01010,Collins 2,Collins,2,Panhandle Eastern Pipe Line Company,041,Douglas,,39.703847,-88.247155,,,test,plugged,plug,NF 6182,1969-04-07,,1969-04-13,,1102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01013,"Jones, William A-1","Jones, William",A-1,S IL Oil Prod.,041,Douglas,,39.738478,-88.38706,,,other,dry,plug,128,1969-03-14,,1969-05-12,,1736,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01014,Spicer 1,Spicer,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.745444,-88.255792,,,test,plugged,plug,NF 6186,1969-04-24,,1969-05-06,,995,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01015,"Taylor, H. 2","Taylor, H.",2,Panhandle Eastern Pipe Line Company,041,Douglas,,39.738966,-88.2598,,,test,plugged,plug,NF 6200,1969-05-12,,1969-05-25,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01016,Hammerschmidt 3,Hammerschmidt,3,Panhandle Eastern Pipe Line Company,041,Douglas,,39.717585,-88.260668,,,test,plugged,plug,NF 6184,1969-04-11,,1969-05-13,,985,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01017,Monahan 1,Monahan,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.716901,-88.251054,,,test,plugged,plug,NF 6205,1969-05-21,,1969-05-29,,1044,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01020,Spicer 2,Spicer,2,Panhandle Eastern Pipe Line Company,041,Douglas,,39.746013,-88.264768,,,test,plugged,plug,NF 6216,1969-06-06,,1969-06-22,,1015,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01021,Trevett 1,Trevett,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.704304,-88.265294,,,test,plugged,plug,NF 6215,1969-06-04,,1969-06-14,,1028,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01022,Tuscola Project Hole 1,Tuscola Project Hole,1,St Louis Slag Prod,041,Douglas,,39.79525,-88.263715,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-041-01023,Tuscola Project Hole 2,Tuscola Project Hole,2,St Louis Slag Prod,041,Douglas,,39.795154,-88.247317,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-041-01026,National Distillers 1,National Distillers,1,"Botts, Elton M. & Assoc.",041,Douglas,,39.801497,-88.333551,,,oil,plugged,plug,167,1969-03-25,,1969-06-06,,1466,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01027,National Distillers 2,National Distillers,2,"Botts, Elton M. & Assoc.",041,Douglas,,39.799675,-88.333567,,,oil,plugged,plug,492,1969-06-09,,1969-06-21,,1472,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01029,Spicer 3,Spicer,3,Panhandle Eastern Pipe Line Company,041,Douglas,,39.743971,-88.257938,,,test,plugged,plug,NF 6264,1969-07-16,,1969-07-21,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01030,"Taylor, H. 3","Taylor, H.",3,Panhandle Eastern Pipe Line Company,041,Douglas,,39.740761,-88.260094,,,test,plugged,plug,NF 6272,1969-07-24,,1969-07-27,,1005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01031,Maris 1,Maris,1,Panhandle Eastern Pipe Line Company,041,Douglas,,39.748506,-88.255358,,,test,plugged,plug,NF 6281,1969-08-05,,1969-08-09,,995,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01036,Natl Distlrs & C.& ORR Comm 1,Natl Distlrs & C.& ORR Comm,1,Elton M. Botts & Assoc.,041,Douglas,,39.797854,-88.333583,,,other,dry,plug,654,1969-07-18,,1969-08-15,,1513,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01037,Hudson 1,Hudson,1,"Armantrout, Charles",041,Douglas,,39.748522,-88.379674,,,other,dry,plug,427,1969-05-26,,1969-05-30,,1695,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01038,National Distillers SWD 1,National Distillers SWD,1,"Botts, Elton M. & Assoc.",041,Douglas,,39.801518,-88.335909,,,swd,plugged,plug,25638,1983-08-10,,1983-10-07,,1474,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01039,Beals 1,Beals,1,Botts Oil & Gas,041,Douglas,,39.731179,-88.363942,,,other,dry,plug,1242,1969-12-05,,1969-12-09,,1707,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01040,Iola Stone & Material 1,Iola Stone & Material,1,"Baker, E. C. & Sons",041,Douglas,,39.795629,-88.252032,,,test,active,well,,,,1969-10-30,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01046,"Jones, William 1","Jones, William",1,"Botts, Elton M. & Assoc.",041,Douglas,,39.743947,-88.382229,,,other,dry,plug,386,1970-05-20,,1970-06-05,,1714,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01047,U.S. Industrial Chemical 1,U.S. Industrial Chemical,1,U. S. Industrial Chem.,041,Douglas,,39.80487,-88.342456,,,swd,active,swd,120,1970-02-24,,1970-05-10,,5524,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01048,"Jones, William 2","Jones, William",2,"Botts, Elton M. & Assoc.",041,Douglas,,39.734757,-88.373165,,,oil,plugged,plug,725,1970-08-07,,1970-08-30,,1712,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01049,National Distillers 4,National Distillers,4,Elton M. Botts & Assoc.,041,Douglas,,39.7945,-88.33361,,,other,dry,plug,863,1970-09-09,,1970-09-29,,1540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01050,Bristow 1-4,Bristow,1-4,Panhandle Eastern Pipe Line,041,Douglas,,39.875018,-88.297129,,,storage,plugged,plug,159,1970-03-13,,1970-05-10,,4414,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01051,DeBolt 1-4,DeBolt,1-4,Panhandle Eastern Pipe Line,041,Douglas,,39.870959,-88.297016,,,storage,plugged,plug,158,1970-03-13,,1970-06-13,,4402,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01052,DeBolt 2-4,DeBolt,2-4,Panhandle Eastern Pipe Line Company,041,Douglas,,39.867542,-88.30138,,,injection,plugged,plug,421,1970-05-27,,1970-07-29,,4422,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01053,DeBolt 3-4,DeBolt,3-4,Panhandle Eastern Pipe Line,041,Douglas,,39.870963,-88.297947,,,test,plugged,plug,422,1970-05-27,,1970-07-14,,3937,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01054,Beals 2,Beals,2,"Botts, Elton M. & Assoc.",041,Douglas,,39.733057,-88.373182,,,other,dry,plug,864,1970-09-09,,1970-09-25,,1699,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01058,Cline 1,Cline,1,"Botts, Elton M. & Assoc.",041,Douglas,,39.734735,-88.370806,,,other,dry,plug,1057,1970-11-06,,1970-11-17,,1712,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01059,Jones M3,Jones,M3,"Botts, Elton M. & Assoc.",041,Douglas,,39.736578,-88.373093,,,unknown,plugged,plug,6378,1978-09-19,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01066,"Jones, William 5","Jones, William",5,Elton M. Botts & Assoc.,041,Douglas,,39.73842,-88.375438,,,other,dry,plug,51,1971-01-19,,1971-02-17,,1733,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01067,"Jones, William 4","Jones, William",4,Elton M. Botts & Assoc.,041,Douglas,,39.736598,-88.375452,,,oil,plugged,plug,1229,1970-12-31,,1971-01-20,,1672,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01077,"Jones, William 6","Jones, William",6,"Botts, Elton M. & Assoc.",041,Douglas,,39.734776,-88.375467,,,oil,plugged,plug,246,1971-04-12,,1971-06-30,,1719,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01084,Cline 2,Cline,2,Elton M. Botts & Assoc.,041,Douglas,,39.734849,-88.382456,,,oil,plugged,plug,443,1971-06-07,,1971-09-10,,1690,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01085,"Jones, William 1","Jones, William",1,Botts Oil & Gas,041,Douglas,,39.739221,-88.372657,,,swd,plugged,plug,444,1971-06-07,,1971-07-01,,600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01089,Rahn 4,Rahn,4,"Richardson, M. H.",041,Douglas,,39.856722,-88.301684,,,injection,plugged,plug,1369,1967-09-26,,1967-10-01,,1093,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01090,Cline-Schultz Comm. 1,Cline-Schultz Comm.,1,Elton M. Botts & Assoc.,041,Douglas,,39.731241,-88.382481,,,other,dry,plug,916,1971-10-22,,1971-11-02,,1690,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01091,Diener 1,Diener,1,"Botts, Elton M. & Assoc.",041,Douglas,,39.722243,-88.371057,,,other,dry,plug,,,,1971-09-16,,1731,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01092,Diener 2,Diener,2,Elton M. Botts & Assoc.,041,Douglas,,39.722204,-88.368698,,,other,dry,plug,879,1971-10-12,,1971-10-21,,1725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01100,Cline 3,Cline,3,Elton M. Botts & Assoc.,041,Douglas,,39.734791,-88.377827,,,other,dry,plug,1120,1971-12-10,,1972-01-05,,1787,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01101,Kamm 1,Kamm,1,"Botts, Elton M. & Assoc.",041,Douglas,,39.718551,-88.375745,,,other,dry,plug,,,,1972-01-26,,1740,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01103,"Jones, Guy R. 1","Jones, Guy R.",1,The Pure Oil Company,041,Douglas,,39.724341,-88.303196,,,test,plugged,plug,,,,1946-12-01,,1600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01118,Diener 3,Diener,3,Elton M. Botts & Assoc.,041,Douglas,,39.722218,-88.37327,,,other,dry,plug,211,1972-03-16,,1972-04-24,,1718,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01120,Cline 4,Cline,4,Elton M. Botts & Assoc.,041,Douglas,,39.736612,-88.377812,,,oil,plugged,plug,212,1972-03-16,,1972-05-20,,1700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01126,Kamm 2,Kamm,2,Elton M. Botts & Assoc.,041,Douglas,,39.718542,-88.373386,,,other,dry,plug,669,1972-07-31,,1972-10-04,,1769,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01129,Bristow 2-4,Bristow,2-4,Panhandle Eastern Pipe Line,041,Douglas,,39.871848,-88.30193,,,storage,plugged,plug,578,1972-06-29,,1972-08-05,,4510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01130,Bristow 3-4,Bristow,3-4,Panhandle Eastern Pipe Line,041,Douglas,,39.875669,-88.301994,,,storage,plugged,plug,591,1972-06-29,,1973-01-18,,4510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01131,Bristow 4-4,Bristow,4-4,Panhandle Eastern Pipe Line Company,041,Douglas,,39.878911,-88.30211,,,injection,plugged,plug,590,1972-06-29,,1972-09-17,,4495,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01132,Bristow 5-4,Bristow,5-4,Panhandle Eastern Pipe Line,041,Douglas,,39.878951,-88.297384,,,storage,plugged,plug,589,1972-06-29,,1972-07-30,,4505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01133,DeBolt 4-4,DeBolt,4-4,Panhandle Pipeline,041,Douglas,,39.867524,-88.296921,,,storage,plugged,plug,456,1974-05-26,,1972-12-22,,4920,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01134,Bundy 3-9,Bundy,3-9,Panhandle Eastern Pipe Line Company,041,Douglas,,39.860235,-88.296448,,,storage,plugged,plug,587,1972-06-29,,1972-10-01,,4530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01135,Rahn 1-9,Rahn,1-9,Panhandle Eastern Pipe Line Company,041,Douglas,,39.863623,-88.301408,,,storage,plugged,plug,580,1972-06-29,,1972-09-05,,4540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01136,Hunsaker 1-15,Hunsaker,1-15,Panhandle Pipeline,041,Douglas,,39.835147,-88.288318,,,test,plugged,plug,457,1972-05-26,,1972-11-15,,4540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01138,Yoder D-1,Yoder,D-1,"Botts, Elton M.",041,Douglas,,39.767471,-88.372694,,,other,dry,plug,1038,1972-11-20,,1973-01-20,,2637,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01141,Bundy 2-9,Bundy,2-9,Panhandle Pipeline,041,Douglas,,39.863585,-88.292561,,,storage,plugged,plug,586,1972-06-29,,1972-11-01,,4545,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01142,Bundy 1-9,Bundy,1-9,Panhandle Pipeline,041,Douglas,,39.863603,-88.296752,,,storage,plugged,plug,579,1972-06-29,,1972-10-19,,4517,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-01148,Cline 8,Cline,8,Elton M. Botts & Assoc.,041,Douglas,,39.733063,-88.382466,,,other,dry,plug,732,1973-09-07,,1973-10-06,,1688,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21210,Schultz 1,Schultz,1,"Botts, Elton M.",041,Douglas,,39.729491,-88.382495,,,other,dry,plug,217,1975-03-05,,1975-10-15,,1693,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21220,Cabot-Tuscola 2,Cabot-Tuscola,2,Cabot Corporation,041,Douglas,,39.795174,-88.336458,,,swd,active,swd,849,1975-07-29,,1975-12-02,,5300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21221,Cline A-1,Cline,A-1,Elton M. Botts & Assoc.,041,Douglas,,39.733043,-88.370822,,,oil,plugged,plug,1290,1975-10-22,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21222,Jurgens 1-A,Jurgens,1-A,"Masters, William F.",041,Douglas,,39.755246,-88.388683,,,oil,active,well,1372,1975-11-06,,1976-03-15,,1685,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21224,Kamm 2,Kamm,2,"Botts, Joyce I.",041,Douglas,,39.720402,-88.375687,,,other,dry,plug,1847,1976-01-14,,1976-03-22,,1742,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21226,Kamm 1 SWD,Kamm,1 SWD,"Botts, Joyce I.",041,Douglas,,39.718546,-88.378104,,,swd,plugged,plug,3807,1977-03-16,,1981-03-06,,1737,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21239,Fitz 1,Fitz,1,Elton M. Botts & Assoc.,041,Douglas,,39.731207,-88.368539,,,other,dry,plug,2486,1976-06-10,,1976-06-22,,1715,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21243,Jones 2-SWD,Jones,2-SWD,"White, Carl",041,Douglas,,39.734826,-88.374344,,,injection,plugged,plug,200544,1991-01-17,,1991-09-01,,1686,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21254,Jones M-2,Jones,M-2,Elton M. Botts & Assoc.,041,Douglas,,39.736583,-88.373915,,,other,dry,plug,3094,1976-09-29,,1976-10-21,,1738,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21258,Wilson CO-76-6,Wilson,CO-76-6,"Hydrocarbon Survey, Inc.",041,Douglas,,39.699809,-87.985781,,,other,dry,plug,NF 7392,1976-10-19,,1976-10-25,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21296,Kamm 5,Kamm,5,"Botts, Joyce I.",041,Douglas,,39.720388,-88.371044,,,other,dry,plug,4868,1977-10-19,,1977-11-16,,1750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21375,Cline M-3,Cline,M-3,Elton M. Botts & Assoc.,041,Douglas,,39.738456,-88.382431,,,other,dry,plug,7818,1979-08-01,,1979-08-27,,1736,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21376,"Cline ""M"" 2","Cline ""M""",2,"Botts, Elton M. & Assoc.",041,Douglas,,39.736645,-88.384444,,,unknown,plugged,plug,7821,1979-08-01,,1980-08-23,,1739,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21390,Cassida 1,Cassida,1,"Greger, John E.",041,Douglas,,39.827401,-88.16848,,,other,dry,plug,8900,1979-12-20,,1980-07-24,,644,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21395,"Kuhns, Harvey 1-A","Kuhns, Harvey",1-A,Choctaw Oil Expl.,041,Douglas,,39.784823,-88.399853,,,other,dry,plug,11628,1980-10-09,,1980-12-31,,1820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21396,"Zoller, Paul 1","Zoller, Paul",1,"Masters, William F.",041,Douglas,,39.72405,-88.36627,,,other,dry,plug,11678,1980-10-14,,1980-11-17,,1760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21397,"Kuhns, Harvey 3-A","Kuhns, Harvey",3-A,"Harris, Robert A. Jr.",041,Douglas,,39.784765,-88.396312,,,unknown,plugged,plug,11724,1980-10-16,,1981-08-05,,1663,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21398,"Kuhns, Harvey 2-A","Kuhns, Harvey",2-A,"Harris, Robert A. Jr.",041,Douglas,,39.785714,-88.398698,,,oil,plugged,plug,12384,1980-12-03,,1981-08-05,,1671,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21399,"Bragg, S. 1","Bragg, S.",1,"Greger, John E.",041,Douglas,,39.814539,-88.182627,,,other,dry,plug,13498,1981-03-19,,1981-03-22,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21401,"Bragg, A. S. 2","Bragg, A. S.",2,"Greger, John E.",041,Douglas,,39.818304,-88.170818,,,other,dry,plug,13497,1981-03-19,,1981-04-09,,740,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21441,Yoder-Jensen Comm. 1,Yoder-Jensen Comm.,1,"Yukon Oil Producers, Inc",041,Douglas,,39.751294,-88.384175,,,other,dry,plug,18429,1982-04-12,,1982-04-20,,1780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21442,"Kibler, J. 2","Kibler, J.",2,Ellis & Johnson,041,Douglas,,39.734295,-88.258975,,,other,dry,plug,18714,1982-05-03,,1983-04-27,,447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21443,Green N-1,Green,N-1,Bond Oil Prod. Co.,041,Douglas,,39.734284,-88.27664,,,other,dry,plug,20166,1982-08-10,,1982-11-03,,660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21453,Bretz 1,Bretz,1,"Greger, John E.",041,Douglas,,39.842151,-88.142679,,,other,dry,plug,23069,1983-02-10,,1983-05-27,,270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21455,Little 1,Little,1,Pentrex Energy Corp.,041,Douglas,,39.790574,-88.242353,,,unknown,unknown,oth,24342,1983-06-01,,1986-12-01,,402,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21479,Kibler 3-A,Kibler,3-A,Bond Oil Corp.,041,Douglas,,39.737918,-88.259304,,,other,dry,plug,26051,1983-08-29,,1983-08-31,,465,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21480,263,,263,Zeigler Coal Co.,041,Douglas,,39.835432,-88.075505,,,test,plugged,plug,26712,1983-09-28,,1983-07-19,,254,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21481,255,,255,Zeigler Coal Co.,041,Douglas,,39.821154,-88.05679,,,other,dry,plug,26711,1983-09-28,,1983-07-19,,237,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21482,"Bragg, J. C. 1","Bragg, J. C.",1,"Greger, John E.",041,Douglas,,39.812761,-88.168378,,,other,dry,plug,27934,1983-11-23,,1984-02-08,,651,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21484,"Bragg, J. C. Comm. 1","Bragg, J. C. Comm.",1,"Greger, John E.",041,Douglas,,39.812767,-88.167183,,,unknown,unknown,oth,29015,1984-03-05,,1984-06-05,,315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21485,Yoder SWD 1,Yoder SWD,1,"White, Carl",041,Douglas,,39.763885,-88.370104,,,swd,active,swd,39544,1986-12-30,,,,1639,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21530,Schagemann 1,Schagemann,1,"Starex Oil, Inc.",041,Douglas,,39.657515,-88.33354,,,other,dry,plug,35690,1985-07-05,,1985-08-10,,1871,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21533,"Winn, Oma G. 1","Winn, Oma G.",1,Exxon Corporation,041,Douglas,,39.768978,-88.280782,,,other,dry,plug,36317,1985-08-16,,1985-08-16,,2560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21534,"McHatton, Tom B. 1","McHatton, Tom B.",1,Exxon Corporation,041,Douglas,,39.878178,-88.324195,,,other,dry,plug,36318,1985-08-16,,1985-11-07,,2510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21535,"Williams, Howard Comm. 1","Williams, Howard Comm.",1,"Scheer, Melvin",041,Douglas,,39.730558,-87.968661,,,other,dry,plug,36466,1985-08-30,,1985-09-09,,211,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21545,Yoder 3,Yoder,3,"White, W. Carl",041,Douglas,,39.763886,-88.372461,,,oil,plugged,plug,37931,1986-01-21,,1986-03-31,,3120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21546,Yoder 4,Yoder,4,"White, W. Carl",041,Douglas,,39.762125,-88.372475,,,oil,plugged,plug,37925,1986-01-21,,1986-02-27,,2514,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21551,Turner 1,Turner,1,"Pawnee Oil & Gas, Inc.",041,Douglas,,39.76716,-88.284337,,,other,dry,plug,38528,1986-05-28,,1986-06-03,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21553,Winn 1-A,Winn,1-A,"Pawnee Oil & Gas, Inc.",041,Douglas,,39.770799,-88.281953,,,other,dry,plug,38548,1986-06-08,,1986-06-23,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21573,Logue 1-C,Logue,1-C,"Hamilton, D. G.",041,Douglas,,39.767508,-88.377736,,,other,dry,plug,38818,1986-08-08,,1986-08-15,,2461,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21574,"Cole, Mary 1","Cole, Mary",1,"Scheer, Melvin",041,Douglas,,39.726877,-87.968555,,,other,dry,plug,38885,1986-08-26,,1986-09-25,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21582,Yoder 2,Yoder,2,"White, W. Carl",041,Douglas,,39.763882,-88.367769,,,oil,active,well,39250,1986-10-27,,1986-12-06,,2474,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21584,Rice 1,Rice,1,"Botts, John B.",041,Douglas,,39.790814,-88.298111,,,other,dry,plug,39365,1986-11-17,,1986-11-24,,611,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21585,Shafer 2,Shafer,2,"Armantrout, Charles",041,Douglas,,39.703869,-88.307969,,,other,dry,plug,39398,1986-11-21,,1986-11-24,,1700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21587,Yoder 7,Yoder,7,"White, W. Carl",041,Douglas,,39.765673,-88.367962,,,oil,plugged,plug,39467,1986-12-12,,1986-12-28,,2464,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21588,Yoder 8,Yoder,8,"White, W. Carl",041,Douglas,,39.767462,-88.367725,,,oil,active,well,39496,1986-12-18,,1987-01-08,,2448,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21589,Yoder 9,Yoder,9,"White, Carl",041,Douglas,,39.767465,-88.370075,,,oil,plugged,plug,39543,1986-12-30,,1987-02-20,,2455,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21590,Breen 1,Breen,1,"Nuxoll, William R.",041,Douglas,,39.775095,-88.363231,,,other,dry,plug,39611,1987-01-16,,1987-02-01,,2434,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21592,Yoder Comm. 1,Yoder Comm.,1,"Nuxoll, William R.",041,Douglas,,39.769274,-88.363025,,,other,dry,plug,39678,1987-02-11,,1987-02-18,,2447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21593,Ziegler 1,Ziegler,1,"Pawnee Oil & Gas, Inc.",041,Douglas,,39.805791,-88.045635,,,other,dry,plug,39676,1987-02-10,,1987-09-02,,460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21598,Yoder 1,Yoder,1,White Energy Corp.,041,Douglas,,39.773269,-88.367936,,,other,dry,plug,39919,1987-03-30,,1987-04-07,,2460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21676,Winn 1,Winn,1,"Armantrout, Charles",041,Douglas,,39.76898,-88.279623,,,other,dry,plug,41941,1988-05-24,,1988-10-07,,360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21681,"Allen, Shelton & Mildred 1","Allen, Shelton & Mildred",1,"Carver, Donald",041,Douglas,,39.756762,-88.029874,,,other,dry,plug,42345,1988-08-24,,1988-09-28,,255,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21709,Lanman & Linn 1,Lanman & Linn,1,Ready Drilling Company,041,Douglas,,39.690875,-88.132803,,,other,dry,plug,43001,1989-05-23,,1989-07-31,,429,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-21966,Knapp 1,Knapp,1,"Hudson, Larry A.",041,Douglas,,39.718029,-88.266372,,,other,dry,plug,43857,1990-03-06,,1990-04-21,,480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22081,Panhandle Eastern 2-1,Panhandle Eastern,2-1,"Petro Union, Inc.",041,Douglas,,39.874282,-88.299463,,,unknown,plugged,plug,53413,1997-11-20,,1997-12-06,,1218,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22091,Yoder 1-1,Yoder,1-1,Dart Energy Corp.,041,Douglas,,39.685717,-88.369539,,,other,dry,plug,49797,1993-08-12,,1993-09-02,,1925,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22107,Panhandle Eastern 4-3 WI,Panhandle Eastern,4-3 WI,"Thompson, Phil",041,Douglas,,39.862073,-88.300485,,,unknown,plugged,plug,202198,2000-12-12,,,,1060,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22161,Unknown,Unknown,,,041,Douglas,,39.676576,-88.329594,,,unknown,unknown,oth,,,,1909-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22277,"Kerns, E. W. 1","Kerns, E. W.",1,D. D. Fleming,041,Douglas,,39.859024,-88.292704,,,unknown,unknown,oth,331,,,1966-01-01,,575,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22297,,,,,041,Douglas,,39.800723,-88.285115,,,unknown,unknown,oth,,,,,,793,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22300,C.I.P.S Co.,C.I.P.S Co.,,,041,Douglas,,39.802527,-88.289844,,,unknown,unknown,oth,,,,,,840,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22303,Ill. Cities Water Co. (Tuscola),Ill. Cities Water Co. (Tuscola),,"Sims, Ronald M., Sr.",041,Douglas,,39.804266,-88.275692,,,unknown,unknown,oth,,,,,,570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22311,"Weatherford, Bud","Weatherford, Bud",,,041,Douglas,,39.792402,-88.243906,,,unknown,unknown,oth,,,,,,168,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22312,"Weatherford, Bud","Weatherford, Bud",,,041,Douglas,,39.802479,-88.251892,,,unknown,unknown,oth,,,,1917-01-01,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22320,"Bragg, J.","Bragg, J.",,,041,Douglas,,39.837347,-88.214384,,,unknown,unknown,oth,,,,,,628,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22346,"Wagner, J. W.","Wagner, J. W.",,,041,Douglas,,39.81398,-88.037494,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22369,"Morrow, R. G. 1","Morrow, R. G.",1,,041,Douglas,,39.803303,-87.941675,,,unknown,temp_abandoned,well,,,,,,802,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22459,Cabot WDW 3,Cabot WDW,3,Cabot Corporation,041,Douglas,,39.794436,-88.338309,,,injection,active,swd,,,,,,5297,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22467,"Rahn, Lloyd (Tuscola) 75-TR-8","Rahn, Lloyd (Tuscola)",75-TR-8,Material Service Corporation,041,Douglas,,39.792399,-88.241626,,,test,active,well,,,,,,284,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22468,"Rahn, Lloyd 75-TR-4","Rahn, Lloyd",75-TR-4,Material Service Corporation,041,Douglas,,39.792402,-88.243906,,,test,active,well,,,,,,205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22469,"Rahn, Lloyd (Tuscola) 75-TR-9","Rahn, Lloyd (Tuscola)",75-TR-9,Material Service Corporation,041,Douglas,,39.79424,-88.243894,,,test,active,well,,,,,,252,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22495,Kuhns 1-20,Kuhns,1-20,Dart Energy Corp.,041,Douglas,,39.729282,-88.332788,,,other,dry,plug,51840,1996-06-24,,1996-07-09,,1780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22637,Rahn TR-1,Rahn,TR-1,Material Service Corporation,041,Douglas,,39.792901,-88.243328,,,test,active,well,,,,1975-04-28,,103,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22638,Rahn 2-A,Rahn,2-A,Material Service Corporation,041,Douglas,,39.794517,-88.243209,,,test,active,well,,,,1975-04-11,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22665,Rahn 3,Rahn,3,Material Service Corporation,041,Douglas,,39.792899,-88.241109,,,test,active,well,,,,1975-04-29,,167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22685,Rahn TR-4,Rahn,TR-4,Material Service Corporation,041,Douglas,,39.794514,-88.239831,,,test,active,well,,,,1975-04-16,,205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22686,Rahn 5,Rahn,5,Material Service Corporation,041,Douglas,,39.796216,-88.243308,,,test,active,well,,,,1975-05-01,,71,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22687,Rahn 6,Rahn,6,Material Service Corporation,041,Douglas,,39.792899,-88.239316,,,test,active,well,,,,1975-05-01,,151,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22688,Rahn TR-7,Rahn,TR-7,Material Service Corporation,041,Douglas,,39.795201,-88.239304,,,test,active,well,,,,1975-05-27,,93,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22689,Rahn 8,Rahn,8,Material Service Corporation,041,Douglas,,39.793296,-88.237198,,,test,active,well,,,,1975-05-08,,284,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22690,Rahn TR-9,Rahn,TR-9,Material Service Corporation,041,Douglas,,39.797626,-88.241479,,,test,active,well,,,,1975-05-22,,252,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22691,Rahn 10,Rahn,10,Material Service Corporation,041,Douglas,,39.797855,-88.237825,,,test,active,well,,,,1975-05-27,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22692,Rahn 11,Rahn,11,Material Service Corporation,041,Douglas,,39.79784,-88.243729,,,test,active,well,,,,1975-05-01,,72,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22693,Rahn 12,Rahn,12,Material Service Corporation,041,Douglas,,39.797851,-88.239793,,,test,active,well,,,,1975-05-01,,72,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22694,Rahn 13,Rahn,13,Material Service Corporation,041,Douglas,,39.796222,-88.24033,,,test,active,well,,,,1975-05-01,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22695,Rahn 14,Rahn,14,Material Service Corporation,041,Douglas,,39.795814,-88.237457,,,test,active,well,,,,1975-05-01,,74,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22696,Rahn 15,Rahn,15,Material Service Corporation,041,Douglas,,39.794099,-88.238157,,,test,active,well,,,,1975-05-01,,68,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22712,Tuscola Quarry Hole 95-1,Tuscola Quarry,Hole 95-1,Tuscola Stone Co.,041,Douglas,,39.79088,-88.242315,,,test,active,well,,,,,,247,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22739,Villa Grove Drill Hol VG-1,Villa Grove Drill Hol,VG-1,Illinois State Geological Survey,041,Douglas,,39.866769,-88.198176,,,test,active,well,,,,1997-04-01,,59,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22740,Villa Grove Drill Hol VG-3,Villa Grove Drill Hol,VG-3,Illinois State Geological Survey,041,Douglas,,39.810715,-88.160045,,,test,active,well,,,,1997-04-02,,74,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22741,Villa Grove Drill Hol VG-4,Villa Grove Drill Hol,VG-4,Illinois State Geological Survey,041,Douglas,,39.778492,-88.163312,,,test,active,well,,,,1997-04-03,,39,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22742,"Prosser, Jim & Conni VGDH-1","Prosser, Jim & Conni",VGDH-1,Raimonde & Sons,041,Douglas,,39.750134,-88.148571,,,test,active,well,,,,1997-07-09,,367,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22743,"Kleiss, Alfred E. VGDH-2","Kleiss, Alfred E.",VGDH-2,Illinois State Geological Survey,041,Douglas,,39.816243,-88.234601,,,test,active,well,,,,,,1028,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22810,Gullickson Farms et al 1,Gullickson Farms et al,1,"Thompson, Phil",041,Douglas,,39.861125,-88.295716,,,other,dry,plug,56488,2004-05-05,,2004-02-15,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22811,Tuscola Stone Co. 98-6,Tuscola Stone Co.,98-6,Raimonde Drilling Corp.,041,Douglas,,39.785965,-88.245749,,,test,active,well,,,,,,600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22817,Murdock Mine D-5,Murdock Mine,D-5,Roberts Environmental,041,Douglas,,39.801177,-88.044442,,,test,active,well,,,,2001-06-25,,219,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22818,"Herschberger, Ura","Herschberger, Ura",,IL State Geological Survey,041,Douglas,,39.722746,-88.440921,,,test,active,well,,,,2000-10-16,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22819,NGPL-SWD 1,NGPL-SWD,1,Natural Gas Pipeline Co. of America,041,Douglas,,39.653671,-88.400645,,,swd,active,swd,202269,2001-09-10,,2001-10-26,,2283,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22836,Hanner Max,Hanner Max,,IL State Geological Survey,041,Douglas,,39.723015,-88.073339,,,test,active,well,,,,,,17,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22844,Wesch (Twin) 1,Wesch (Twin),1,"Armantrout, Charles",041,Douglas,,39.804768,-88.333525,,,unknown,plugged,plug,55891,2003-02-05,,2004-03-04,,1454,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22883,Future Gen - Tuscola B-1-T,Future Gen - Tuscola,B-1-T,IL State Geological Survey,041,Douglas,,39.799739,-88.316975,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22884,Future Gen - Tuscola B-2-T,Future Gen - Tuscola,B-2-T,IL State Geological Survey,041,Douglas,,39.799735,-88.319348,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22932,Ruh 1,Ruh,1,"Wabashco, LLC",041,Douglas,,39.774338,-88.078124,,,gas,active,well,61387,2011-07-26,,2011-12-07,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22933,Harbaugh 1,Harbaugh,1,"Wabashco, LLC",041,Douglas,,39.833897,-88.091784,,,gas,active,well,61540,2011-10-04,,2011-11-23,,238,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22934,"Bragg, J. C. 2","Bragg, J. C.",2,Meister George C,041,Douglas,,39.812751,-88.168385,,,test,active,well,,,,,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22936,Parsons 1,Parsons,1,"Schuette Oil Production, LLC",041,Douglas,,39.779167,-88.4161,,,other,dry,plug,62408,2012-10-24,,2012-12-03,,1750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22937,Parsons 2,Parsons,2,"Schuette Oil Production, LLC",041,Douglas,,39.777333,-88.41485,,,other,dry,plug,62407,2012-10-24,,2012-12-08,,1750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-041-22944,"Ruggieri, Alex - DTS_RUG1-16","Ruggieri, Alex - DTS_RUG1-16",,Illinois State Geological Survey,041,Douglas,,39.801113,-88.263253,,,test,active,well,,,,2016-06-01,,,0,Illinois State Geological Survey (ILOIL),0

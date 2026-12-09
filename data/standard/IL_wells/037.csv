@@ -1,0 +1,79 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-037-00012,V-2,,V-2,"Vickery Drilling Co., Inc.",037,DeKalb,,41.645089,-88.712941,,,test,plugged,plug,NF 9970,1958-05-20,,1958-06-01,,362,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00013,P-1A,,P-1A,"Vickery Drilling Co., Inc.",037,DeKalb,,41.651363,-88.857712,,,test,plugged,plug,NF10852,1958-10-20,,1958-11-01,,397,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00014,P-2,,P-2,"Vickery Drilling Co., Inc.",037,DeKalb,,41.671942,-88.859511,,,test,plugged,plug,NF10480,1958-09-25,,1958-10-01,,397,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00015,V-1,,V-1,"Vickery Drilling Co., Inc.",037,DeKalb,,41.645274,-88.750781,,,test,plugged,plug,NF 9966,1958-05-20,,1958-06-01,,360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00016,V-3,,V-3,"Vickery Drilling Co., Inc.",037,DeKalb,,41.667042,-88.732058,,,test,active,well,NF10373,1958-08-28,,1958-09-01,,156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00017,SA-2,,SA-2,"Vickery Drilling Co., Inc.",037,DeKalb,,41.719624,-88.612128,,,test,plugged,plug,NF10709,1958-11-13,,1958-12-01,,570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00133,P-8,,P-8,"Vickery Drilling Co., Inc.",037,DeKalb,,41.728467,-88.901448,,,test,plugged,plug,NF 1662,1961-07-25,,1961-07-01,,536,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00605,P-9,,P-9,"Vickery Drilling Co., Inc.",037,DeKalb,,41.643154,-88.915605,,,test,plugged,plug,NF 1634,1961-07-11,,1961-07-01,,545,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00606,P-4,,P-4,"Vickery Drilling Co., Inc.",037,DeKalb,,41.688873,-88.828822,,,test,plugged,plug,NF 1663,1961-07-25,,1961-08-01,,395,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00607,P-6,,P-6,"Vickery Drilling Co., Inc.",037,DeKalb,,41.645907,-88.810456,,,test,plugged,plug,NF 1632,1961-07-11,,1961-08-01,,436,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00608,P-7,,P-7,"Vickery Drilling Co., Inc.",037,DeKalb,,41.674424,-88.770456,,,test,plugged,plug,NF 1633,1961-07-11,,1961-07-01,,395,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00609,P-3,,P-3,"Vickery Drilling Co., Inc.",037,DeKalb,,41.702022,-88.897078,,,test,plugged,plug,NF 1631,1961-07-11,,1961-08-01,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00611,C-8,,C-8,"Vickery Drilling Co., Inc.",037,DeKalb,,41.907684,-88.689154,,,test,plugged,plug,NF 2407,1962-08-29,,1962-09-13,,524,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00612,C-1,,C-1,"Vickery Drilling Co., Inc.",037,DeKalb,,41.90417,-88.659963,,,test,plugged,plug,NF 2386,1962-08-20,,1963-09-06,,204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00613,C-3,,C-3,"Vickery Drilling Co., Inc.",037,DeKalb,,41.919654,-88.714583,,,test,plugged,plug,NF 2384,1962-08-20,,1962-09-09,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00614,C-11,,C-11,"Vickery Drilling Co., Inc.",037,DeKalb,,41.892729,-88.717218,,,test,plugged,plug,NF 2410,1962-08-29,,1962-09-17,,177,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00615,C-15,,C-15,"Vickery Drilling Co., Inc.",037,DeKalb,,41.862707,-88.753618,,,test,plugged,plug,NF 2425,1962-09-06,,1962-09-24,,142,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00616,C-14,,C-14,"Vickery Drilling Co., Inc.",037,DeKalb,,41.878438,-88.734058,,,test,plugged,plug,NF 2424,1962-09-06,,1962-09-22,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00617,C-4,,C-4,"Vickery Drilling Co., Inc.",037,DeKalb,,41.878565,-88.698569,,,test,plugged,plug,NF 2385,1962-08-20,,1962-09-10,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00618,C-12,,C-12,"Vickery Drilling Co., Inc.",037,DeKalb,,41.863988,-88.700219,,,test,plugged,plug,NF 2411,1962-08-29,,1962-09-21,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00619,C-6,,C-6,"Vickery Drilling Co., Inc.",037,DeKalb,,41.951514,-88.660707,,,test,plugged,plug,NF 2406,1962-08-29,,1962-09-19,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00620,C-9,,C-9,"Vickery Drilling Co., Inc.",037,DeKalb,,41.922394,-88.679178,,,test,plugged,plug,NF 2408,1962-08-29,,1962-09-15,,207,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00621,C-2,,C-2,"Vickery Drilling Co., Inc.",037,DeKalb,,41.936915,-88.669391,,,test,plugged,plug,NF 2387,1962-08-20,,1962-09-07,,184,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00622,C-10,,C-10,"Vickery Drilling Co., Inc.",037,DeKalb,,41.922454,-88.6597,,,test,plugged,plug,NF 2409,1962-08-29,,1962-09-16,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00628,P-10,,P-10,"Vickery Drilling Co., Inc.",037,DeKalb,,41.672472,-88.896199,,,test,plugged,plug,NF 1627,1961-07-11,,1961-08-02,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00629,KK-1,,KK-1,"Vickery Drilling Co., Inc.",037,DeKalb,,42.065375,-88.887316,,,test,plugged,plug,NF 3092,1963-10-17,,1963-11-16,,415,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00630,C-16,,C-16,"Vickery Drilling Co., Inc.",037,DeKalb,,41.847055,-88.734168,,,test,plugged,plug,NF 4689,1965-10-05,,1965-10-20,,483,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00703,"Eraas, L. 1","Eraas, L.",1,Milburn J E,037,DeKalb,,41.753059,-88.876128,,,other,dry,plug,,,,1940-11-08,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00720,"Tuesdad, Will 1","Tuesdad, Will",1,Tri-County Oil,037,DeKalb,,41.970374,-88.935357,,,unknown,unknown,oth,,,,1931-03-01,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00794,"McQueen, J. 1","McQueen, J.",1,"Barten, Etal",037,DeKalb,,42.091706,-88.865311,,,other,dry,plug,,,,1934-01-01,,2965,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-00949,Illinois Geological Survey,Illinois Geological Survey,,Layne Western,037,DeKalb,,42.123156,-88.936333,,,test,plugged,plug,NF 11847,,,1971-08-09,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-01039,"Swenson, David","Swenson, David",,"Butts, Leon",037,DeKalb,,41.918055,-88.646161,,,unknown,unknown,oth,9676,,,1970-05-12,,626,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21506,Dekalb County 7,Dekalb County,7,"Layne Western Co., Inc.",037,DeKalb,,42.092706,-88.689422,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21530,Dekalb County 8,Dekalb County,8,"Layne Western Co., Inc.",037,DeKalb,,42.092706,-88.689422,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21657,S-32,,S-32,Illinois State Geological Survey,037,DeKalb,,42.067631,-88.614065,,,test,active,well,,,,,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21658,S-33,,S-33,owner,037,DeKalb,,42.065246,-88.684081,,,test,active,well,,,,,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21746,Notre Dame School 1,Notre Dame School,1,Milaeger Well Drlg.,037,DeKalb,,41.890626,-88.766343,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21781,Heinold Hog Mkt.,Heinold Hog Mkt.,,"Butts, Leon",037,DeKalb,,41.907325,-88.622034,,,unknown,unknown,oth,,,,,,842,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21783,"Milligan, Robert","Milligan, Robert",,"Butts, Leon",037,DeKalb,,42.00518,-88.680893,,,unknown,unknown,oth,,,,,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21815,I.S.G.S. F-9,I.S.G.S.,F-9,D & S Drilling,037,DeKalb,,42.039825,-88.642711,,,test,active,well,,,,1984-11-20,,494,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21816,I.S.G.S. F-5,I.S.G.S.,F-5,"D & G Drilling Co., Inc.",037,DeKalb,,41.881314,-88.620245,,,test,active,well,,,,1984-10-15,,462,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21848,Fermi 17-A,Fermi,17-A,D & G Drilling Co.,037,DeKalb,,41.747581,-88.6523,,,test,active,well,,,,1985-07-11,,668,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21849,I.S.G.S. F-14,I.S.G.S.,F-14,"D & G Drilling Co., Inc.",037,DeKalb,,41.939553,-88.773637,,,test,active,well,,,,1985-05-21,,481,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21850,I.S.G.S. F-11,I.S.G.S.,F-11,D & G Drilling Co.,037,DeKalb,,41.767697,-88.631903,,,test,active,well,,,,1985-04-24,,442,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-21853,Fermi 17B,Fermi,17B,"D & G Drilling, Inc.",037,DeKalb,,41.747581,-88.6523,,,test,active,well,,,,1985-07-12,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-22847,"Shabbona, Village of TH1-94","Shabbona, Village of",TH1-94,owner,037,DeKalb,,41.765485,-88.867562,,,test,active,well,,,,1994-05-16,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-22848,Thomas Hart,Thomas Hart,,Stone H I & Son,037,DeKalb,,41.774507,-88.90596,,,test,active,well,,,,1994-07-12,,360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23109,Dekalb Co. Hwy. Dept 5-36,Dekalb Co. Hwy. Dept,5-36,IL State Geological Survey,037,DeKalb,,41.809503,-88.679956,,,unknown,unknown,oth,,,,,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23117,DKB 1,DKB,1,"Albrecht, S. Dean",037,DeKalb,,41.840396,-88.849002,,,test,active,well,,,,1997-05-22,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23118,DKB 2,DKB,2,"Albrecht, S. Dean",037,DeKalb,,41.838462,-88.865871,,,test,active,well,,,,1997-05-21,,410,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23119,DKB 3,DKB,3,"Albrecht, S. Dean",037,DeKalb,,41.640369,-88.931651,,,test,active,well,,,,1997-05-23,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23120,DKB 4,DKB,4,"Albrecht, S. Dean",037,DeKalb,,42.066778,-88.854783,,,test,active,well,,,,1997-05-27,,332,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23439,Drill Hole DH-01-03,Drill Hole,DH-01-03,Vulcan Materials,037,DeKalb,,42.051158,-88.717874,,,test,active,well,,,,2003-09-01,,410,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23495,"McWethy, James B.","McWethy, James B.",,Illinois State Geological Survey,037,DeKalb,,42.05238,-88.802055,,,test,active,well,,,,,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23516,Hampshire Geoprobe Cores H-18,Hampshire Geoprobe Cores,H-18,,037,DeKalb,,42.09444,-88.604518,,,test,active,well,,,,2004-11-08,,58,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23517,Hampshire Geoprobe Core H-20,Hampshire Geoprobe Core,H-20,,037,DeKalb,,42.116618,-88.589133,,,test,active,well,,,,2004-11-08,,13,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23527,"Kauffman Poultry Farms, Inc.","Kauffman Poultry Farms, Inc.",,Illinois State Geological Survey,037,DeKalb,,41.763661,-88.802275,,,test,active,well,,,,,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23528,Site 46a,Site 46a,,Northern IL University(Gidding rig),037,DeKalb,,41.776304,-88.622168,,,test,active,well,,,,1999-08-02,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23529,Site 48a (Chiappitti),Site 48a (Chiappitti),,Northern IL University(Gidding rig),037,DeKalb,,41.765897,-88.612147,,,test,active,well,,,,1999-08-02,,23,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23530,Site 44a,Site 44a,,Northern IL University(Gidding rig),037,DeKalb,,41.788369,-88.61851,,,test,active,well,,,,,,10,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23531,Site 25b (Hill),Site 25b (Hill),,Norhern IL University(Gidding rig),037,DeKalb,,41.831227,-88.609372,,,test,active,well,,,,1999-08-04,,11,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23532,Site 25a (Hill),Site 25a (Hill),,Northern IL University(Gidding rig),037,DeKalb,,41.834163,-88.609164,,,test,active,well,,,,1999-08-04,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23533,Site 11a (Harvell),Site 11a (Harvell),,Northern IL University(Gidding rig),037,DeKalb,,41.867168,-88.602704,,,test,active,well,,,,,,6,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23534,Site 41a,Site 41a,,Northern IL University(Gidding rig,037,DeKalb,,41.81219,-88.621569,,,test,active,well,,,,1999-07-31,,17,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23535,Site 1a (Zigman),Site 1a (Zigman),,Northern IL University(Gidding rig),037,DeKalb,,41.852456,-88.615188,,,test,active,well,,,,,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23718,Don Pesch 1,Don Pesch,1,Illinois Mining Corp.,037,DeKalb,,42.09959,-88.839341,,,test,active,well,,,,,,54,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23719,"Pesch, Don 2","Pesch, Don",2,Illinois Mining Corp.,037,DeKalb,,42.098708,-88.836887,,,test,active,well,,,,,,53,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23720,"Pesch, Don 3","Pesch, Don",3,Illinois Mining Corp.,037,DeKalb,,42.10502,-88.839383,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23721,"Pesch, Don 4","Pesch, Don",4,Illinois Mining Corp.,037,DeKalb,,42.103277,-88.833251,,,test,active,well,,,,,,109,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23722,"Pesch, Don 5","Pesch, Don",5,Illinois Mining Corp.,037,DeKalb,,42.107765,-88.836956,,,test,active,well,,,,,,43,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23723,"Pesch, Don 6","Pesch, Don",6,Illinois Mining Corp.,037,DeKalb,,42.101387,-88.840579,,,test,active,well,,,,,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23724,"Pesch, Don 7","Pesch, Don",7,Illinois Mining Corp.,037,DeKalb,,42.09965,-88.833224,,,test,active,well,,,,,,48,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23725,"Pesch, Don 8","Pesch, Don",8,Illinois Mining Corp.,037,DeKalb,,42.097768,-88.840551,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23726,"Pesch, Don 9","Pesch, Don",9,Illinois Mining Corp.,037,DeKalb,,42.097814,-88.835657,,,test,active,well,,,,,,33,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23727,"Pesch, Don 10","Pesch, Don",10,Illinois Mining Corp.,037,DeKalb,,42.099602,-88.838118,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23728,"Pesch, Don 11","Pesch, Don",11,Illinois Mining Corp.,037,DeKalb,,42.101387,-88.840579,,,test,active,well,,,,,,43,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23729,"Pesch, Don 12","Pesch, Don",12,Illinois Mining Corp.,037,DeKalb,,42.100495,-88.839348,,,test,active,well,,,,,,32,0,Illinois State Geological Survey (ILOIL),0
+IL,12-037-23730,"Pesch, Don 13","Pesch, Don",13,Illinois Mining Corp.,037,DeKalb,,42.10321,-88.839369,,,test,active,well,,,,,,37,0,Illinois State Geological Survey (ILOIL),0

@@ -1,0 +1,538 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-197-00193,"Mallons, Peter 68","Mallons, Peter",68,,197,Will,,41.30478,-88.207985,,,test,active,well,,,,1926-05-19,,42,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00252,"Lamping, Robert W-1","Lamping, Robert",W-1,"Vickery Drilling Co., Inc.",197,Will,,41.285107,-88.07131,,,test,active,well,NF10787,1958-12-04,,1958-11-23,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00530,Custer Park 11,Custer Park,11,Natural Gas Pipeline Co. of America,197,Will,,41.210492,-88.166875,,,test,active,well,,,,1963-07-01,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00545,Custer Park 0009,Custer Park,0009,Natural Gas Pipeline Co. of America,197,Will,,41.210878,-88.147813,,,test,active,well,,,,1963-06-01,,79,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00546,Custer Park Prospect 2,Custer Park Prospect,2,Natural Gas Pipeline Co. of America,197,Will,,41.27683,-88.126012,,,test,plugged,plug,NF2795,1963-06-12,,1963-06-01,,185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00548,Custer Park Prospect 7,Custer Park Prospect,7,Natural Gas Pipeline Co. of America,197,Will,,41.234524,-88.109293,,,test,plugged,plug,NF2800,1963-06-12,,1963-06-01,,253,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00550,KW-8,,KW-8,"Vickery Drilling Co., Inc.",197,Will,,41.297981,-87.842776,,,test,plugged,plug,NF2871,1963-07-02,,1963-08-02,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00551,Peoples Gas Light 7-J,Peoples Gas Light,7-J,Peoples Gas & Coke Co.,197,Will,,41.506399,-88.23489,,,test,active,well,,,,1963-03-01,,315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00552,Custer Pk Prospect 6,Custer Pk Prospect,6,Natural Gas Pipeline Co. of America,197,Will,,41.231931,-88.187067,,,test,active,well,,,,1963-06-01,,234,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00554,"Cockle, Robert 1","Cockle, Robert",1,"Richardson, E. V.",197,Will,,41.212283,-88.104937,,,other,dry,plug,1094,1959-06-22,,1959-08-19,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00580,Fitzgerald Wm,Fitzgerald Wm,,"Brant, C. P.",197,Will,,41.232821,-88.13934,,,gas,active,well,,,,1988-06-01,,1080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00595,,,,owner,197,Will,,41.237152,-88.049608,,,test,active,well,,,,,,273,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00600,"Van Voorhis, D. D. 1","Van Voorhis, D. D.",1,Northern IL Oil Prod.,197,Will,,41.341117,-87.607698,,,other,dry,plug,,,,1933-12-01,,1625,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00601,Deeke 1,Deeke,1,North Ill Oil Prod,197,Will,,41.325388,-87.60327,,,other,dry,plug,,,,,,805,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00602,Lewis 1,Lewis,1,Reed Charles L,197,Will,,41.443062,-88.181869,,,other,dry,plug,,,,1952-04-29,,365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00626,Gardner 1,Gardner,1,Brown & Feltis,197,Will,,41.493273,-88.208358,,,other,dry,plug,,,,1943-01-01,,465,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00627,"Olson, A. 1","Olson, A.",1,"Edwards, Ralph H.",197,Will,,41.482409,-88.215108,,,other,dry,plug,,,,1954-05-01,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00629,Gaskill B 1,Gaskill B,1,"Anderson & Son, T. F.",197,Will,,41.487578,-88.222052,,,other,dry,plug,,,,1939-06-01,,196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00630,"Caskill, E. 1","Caskill, E.",1,"Edwards, Ralph H.",197,Will,,41.485929,-88.22253,,,other,dry,plug,,,,1954-05-25,,565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00632,McClintock E. 1,McClintock E.,1,"Edwards, Ralph H.",197,Will,,41.46798,-88.195319,,,other,dry,plug,,,,1954-08-01,,165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00651,NLX-1,,NLX-1,Northern Illinois Gas Co.,197,Will,,41.486907,-87.964806,,,test,plugged,plug,NF2976,1963-08-19,,1963-09-01,,451,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00652,Kw-4,Kw-4,,Northern Illinois Gas Co.,197,Will,,41.333419,-87.765974,,,test,active,well,,,,1963-07-01,,455,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00653,Kw-7,,Kw-7,Northern Illinois Gas Co.,197,Will,,41.370468,-87.824695,,,test,active,well,,,,1963-08-01,,452,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00654,KW-12,,KW-12,Northern Illinois Gas Co.,197,Will,,41.309817,-87.837856,,,test,active,well,NF 2889,1963-07-12,,1963-08-01,,504,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00655,Northern Ill Gas Co. KW-18,Northern Ill Gas Co.,KW-18,Northern Illinois Gas Co.,197,Will,,41.394186,-87.805807,,,test,plugged,plug,NF3093,1963-10-17,,1963-10-28,,615,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00656,MO-1,,MO-1,"Vickery Drilling Co., Inc.",197,Will,,41.455428,-87.810812,,,test,plugged,plug,2973,1963-08-19,,1963-09-01,,714,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00657,MO-2,,MO-2,"Vickery Drilling Co., Inc.",197,Will,,41.438278,-87.787119,,,test,plugged,plug,,,,1930-08-01,,670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00676,Fisher W-200,Fisher,W-200,,197,Will,,41.349287,-88.172682,,,test,active,well,,,,,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00721,Lemont Test L-1,Lemont Test,L-1,,197,Will,,41.653402,-88.033207,,,test,plugged,plug,1493,1966-09-30,,1966-10-01,,591,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00722,No. Ill. Coal Corp. 69,No. Ill. Coal Corp.,69,,197,Will,,41.310909,-88.22367,,,test,active,well,,,,1926-05-20,,41,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-00723,"Henneberry, J.J. 97","Henneberry, J.J.",97,,197,Will,,41.312687,-88.226117,,,test,active,well,,,,1926-06-02,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01267,Mokena City Oil 1,Mokena City Oil,1,Atkinson,197,Will,,41.513535,-87.921521,,,other,dry,plug,,,,1922-01-01,,1085,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01270,McGlashan J R 1,McGlashan J R,1,"Nelson, Etal",197,Will,,41.492286,-87.797271,,,other,dry,plug,,,,,,3095,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01274,"Herren, E.L. 1","Herren, E.L.",1,"Livengood, M. Luther",197,Will,,41.593411,-88.163912,,,other,dry,plug,,,,1944-11-14,,1958,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01290,Station 21,Station 21,,Northern Illinois Gas Co.,197,Will,,41.569131,-88.085203,,,test,active,well,,,,1958-02-21,,1441,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01298,Messenger Woods Preserve 1,Messenger Woods Preserve,1,"Boysen, Henry, Jr.",197,Will,,41.572963,-87.954647,,,test,active,well,,,,1942-01-01,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01303,McCoy 1,McCoy,1,"Reed, Charles L.",197,Will,,41.503844,-88.230499,,,other,dry,plug,2216,1963-11-19,,1963-11-22,,4300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01325,KW-3,,KW-3,Northern Illinois Gas Co.,197,Will,,41.383325,-87.67137,,,test,plugged,plug,,,,1963-06-01,,800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01327,Northern Ill Gas Co. KW-14,Northern Ill Gas Co.,KW-14,"Vickery Drilling Co., Inc.",197,Will,,41.440674,-87.827217,,,test,plugged,plug,,,,1963-01-01,,750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01329,Peoples Gas Light 8-J,Peoples Gas Light,8-J,Peoples Gas & Coke Co.,197,Will,,41.492121,-88.235026,,,test,active,well,,,,1963-02-01,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01330,Peoples Gas Light 20-J,Peoples Gas Light,20-J,Peoples Gas & Coke Co.,197,Will,,41.481251,-88.235729,,,test,active,well,,,,1963-03-01,,186,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01337,"Christiansen, N. 1","Christiansen, N.",1,Peoples Gas & Coke Co.,197,Will,,41.321816,-87.901231,,,test,plugged,plug,NF4510,1965-08-03,,1965-08-12,,510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01339,"Kinsella, G. 1","Kinsella, G.",1,Peoples Gas & Coke Co.,197,Will,,41.336914,-87.954495,,,test,plugged,plug,NF4542,1965-08-18,,1965-08-20,,469,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01340,"McQueen, R. 1","McQueen, R.",1,Peoples Gas & Coke Co.,197,Will,,41.303756,-87.978078,,,test,plugged,plug,NF4541,1965-08-18,,1965-08-23,,369,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01341,"Zirzow, F 1","Zirzow, F",1,,197,Will,,41.390562,-87.766728,,,test,plugged,plug,NF 4558,1965-08-23,,1965-08-24,,642,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01342,Davis C 1,Davis C,1,Peoples Gas & Coke Co.,197,Will,,41.37799,-87.902505,,,test,active,well,NF4639,1965-09-20,,1965-09-01,,472,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01343,Anderson E 1,Anderson E,1,Peoples Gas & Coke Co.,197,Will,,41.35271,-87.896718,,,test,plugged,plug,NF 4638,1965-09-20,,1965-09-01,,512,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01344,Albrecht W 1,Albrecht W,1,Peoples Gas & Coke Co.,197,Will,,41.323802,-87.85736,,,test,plugged,plug,NF 4595,1965-09-09,,1965-09-01,,533,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01345,Bunte R 1,Bunte R,1,Peoples Gas & Coke Co.,197,Will,,41.354728,-87.708655,,,test,plugged,plug,,,,1965-09-01,,533,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01346,"Schultz, H. 1","Schultz, H.",1,,197,Will,,41.326943,-87.708235,,,test,active,well,,,,1965-09-01,,665,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01348,"Bettenhousen, E. 1","Bettenhousen, E.",1,Peoples Gas & Coke Co.,197,Will,,41.410602,-87.922374,,,test,plugged,plug,NF4658,1965-09-28,,1965-09-01,,480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01349,"Borms, R 1","Borms, R",1,Peoples Gas & Coke Co.,197,Will,,41.382311,-87.863281,,,test,plugged,plug,NF4783,1965-11-12,,1965-09-30,,540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01350,Boseo M 1,Boseo M,1,Peoples Gas & Coke Co.,197,Will,,41.367094,-87.902161,,,test,plugged,plug,NF 4656,1965-06-22,,1965-10-01,,497,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01351,"Nugent, D. 1","Nugent, D.",1,Peoples Gas & Coke Co.,197,Will,,41.364406,-87.960065,,,test,plugged,plug,NF4664,1965-10-01,,1965-10-01,,428,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01352,"Mueller, E. 1","Mueller, E.",1,Peoples Gas & Coke Co.,197,Will,,41.396029,-87.922076,,,test,plugged,plug,,,,1965-10-01,,498,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01353,"Bush, M 1","Bush, M",1,Peoples Gas & Coke Co.,197,Will,,41.365345,-87.979254,,,test,plugged,plug,NF4721,1965-10-15,,1965-10-01,,429,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01359,Fitzgerald R 1,Fitzgerald R,1,Peoples Gas & Coke Co.,197,Will,,41.380606,-87.960632,,,test,plugged,plug,NF4730,1965-10-19,,1965-10-01,,476,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01360,"Baskerville, W 1","Baskerville, W",1,Peoples Gas & Coke Co.,197,Will,,41.395598,-87.990833,,,test,plugged,plug,NF4765,1965-11-04,,1965-11-01,,420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01361,"Boseo, L 1","Boseo, L",1,Peoples Gas & Coke Co.,197,Will,,41.395437,-87.941836,,,test,plugged,plug,NF4751,1965-10-28,,1965-11-01,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01362,Johnson C 1,Johnson C,1,Peoples Gas & Coke Co.,197,Will,,41.38127,-87.941411,,,test,plugged,plug,NF4752,1962-10-28,,1965-10-29,,465,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01363,"Krapf, N 1","Krapf, N",1,Peoples Gas & Coke Co.,197,Will,,41.381547,-87.921967,,,test,plugged,plug,NF4731,1965-10-19,,1965-11-01,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01364,"Nugent, D 2","Nugent, D",2,Peoples Gas & Coke Co.,197,Will,,41.380465,-87.979535,,,test,plugged,plug,NF4781,1965-11-12,,1965-11-01,,472,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01365,"Nugent, R 1","Nugent, R",1,Peoples Gas & Coke Co.,197,Will,,41.365431,-87.998511,,,test,plugged,plug,NF4786,1965-11-12,,1965-11-01,,483,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01366,"Doyle, M 1","Doyle, M",1,Peoples Gas & Coke Co.,197,Will,,41.365264,-88.017535,,,test,plugged,plug,NF4732,1965-10-21,,1965-10-01,,492,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01367,Havelka C 1,Havelka C,1,Peoples Gas & Coke Co.,197,Will,,41.366561,-87.916682,,,test,plugged,plug,NF4801,1965-11-17,,1965-11-01,,499,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01368,"Steen, G 1","Steen, G",1,Peoples Gas & Coke Co.,197,Will,,41.352191,-87.920542,,,test,plugged,plug,NF4729,1965-10-19,,1965-10-01,,491,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01369,Seltzer A 1,Seltzer A,1,Peoples Gas & Coke Co.,197,Will,,41.409608,-88.001084,,,test,active,well,,,,1965-11-01,,396,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01370,"Bettenhausen, R 1","Bettenhausen, R",1,Peoples Gas & Coke Co.,197,Will,,41.381952,-87.883247,,,test,plugged,plug,NF 4783,1965-11-12,,1965-11-01,,512,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01371,Walsh T 1,Walsh T,1,Peoples Gas & Coke Co.,197,Will,,41.425273,-87.943634,,,test,plugged,plug,NF4826,1965-12-03,,1965-12-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01372,"Mueller, E. 2","Mueller, E.",2,Peoples Gas & Coke Co.,197,Will,,41.403034,-87.922109,,,test,plugged,plug,NF4846,1965-12-13,,1965-12-01,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01373,Waldhauser D 1,Waldhauser D,1,Peoples Gas & Coke Co.,197,Will,,41.410508,-87.903222,,,test,plugged,plug,NF4871,1965-12-21,,1965-12-28,,495,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01374,"Krapf, N 2","Krapf, N",2,Peoples Gas & Coke Co.,197,Will,,41.381382,-87.931311,,,test,plugged,plug,NF4873,1965-12-21,,1965-12-31,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01375,Werner F 1,Werner F,1,Peoples Gas & Coke Co.,197,Will,,41.395527,-87.93199,,,test,active,well,,,,1965-12-01,,518,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01376,"Downs, J 1","Downs, J",1,Peoples Gas & Coke Co.,197,Will,,41.366412,-87.933989,,,test,plugged,plug,NF4396,1965-06-22,,1965-07-01,,481,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01377,Kurtenbach V 1,Kurtenbach V,1,Peoples Gas & Coke Co.,197,Will,,41.353062,-87.867869,,,test,plugged,plug,NF 4394,1965-06-22,,1965-07-01,,539,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01378,"Kolstedt, H. 1","Kolstedt, H.",1,,197,Will,,41.383428,-87.727786,,,test,plugged,plug,4393,1965-06-22,,1965-07-01,,656,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01379,"Bruns, H. 1","Bruns, H.",1,Peoples Gas & Coke Co.,197,Will,,41.369741,-87.633413,,,test,plugged,plug,NF4509,1965-08-03,,1965-08-05,,556,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01380,Yunker F 1,Yunker F,1,Peoples Gas & Coke Co.,197,Will,,41.439805,-87.904921,,,test,active,well,NF 4504,1965-07-28,,1965-07-01,,517,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01381,"Bernhard, D 1","Bernhard, D",1,Peoples Gas & Coke Co.,197,Will,,41.425483,-87.90332,,,test,plugged,plug,NF4753,1965-10-28,,1965-12-01,,505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01382,"Munz, J 1","Munz, J",1,Peoples Gas & Coke Co.,197,Will,,41.427819,-87.598628,,,test,plugged,plug,NF4512,1965-08-04,,1965-08-01,,778,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01383,Stuenkel 1,Stuenkel,1,Peoples Gas & Coke Co.,197,Will,,41.340565,-87.669485,,,test,plugged,plug,NF4496,1965-07-26,,1965-07-28,,782,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01384,"Chilvers, C 1","Chilvers, C",1,Peoples Gas & Coke Co.,197,Will,,41.425318,-87.922449,,,test,plugged,plug,NF4844,1965-12-13,,1966-01-01,,529,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01385,"Rab, E. 1","Rab, E.",1,Peoples Gas & Coke Co.,197,Will,,41.418308,-87.864391,,,test,plugged,plug,NF4395,1965-06-22,,1965-07-15,,530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01386,"Arnold, M. 1","Arnold, M.",1,Peoples Gas & Coke Co.,197,Will,,41.419955,-87.709872,,,test,plugged,plug,,,,1965-06-01,,680,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01387,Lawler V 1,Lawler V,1,Peoples Gas & Coke Co.,197,Will,,41.417802,-87.93248,,,test,plugged,plug,NF4888,1966-01-11,,1966-01-01,,481,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01388,"Bettenhousen, F. 1","Bettenhousen, F.",1,Peoples Gas & Coke Co.,197,Will,,41.410356,-87.912636,,,test,plugged,plug,NF4878,1965-12-27,,1966-01-01,,501,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01389,Geuther R 1,Geuther R,1,Peoples Gas & Coke Co.,197,Will,,41.389011,-87.902775,,,test,plugged,plug,NF4889,1966-01-11,,1966-01-13,,473,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01390,Fitzpatrick J,Fitzpatrick J,,Natural Gas Pipeline Co. of America,197,Will,,41.237092,-88.148017,,,gas,active,well,,,,,,215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01486,Lemont Test L-2,Lemont Test,L-2,,197,Will,,41.651414,-88.033152,,,test,plugged,plug,1494,1966-09-30,,1966-12-01,,825,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01487,Lemont Test L-3,Lemont Test,L-3,,197,Will,,41.653289,-88.037552,,,test,plugged,plug,1495,1966-09-30,,1966-11-01,,783,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01488,Lemont Test L-4,Lemont Test,L-4,,197,Will,,41.651334,-88.037483,,,test,plugged,plug,1496,1966-09-30,,1966-11-01,,782,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-01575,"Gaskill, E 2","Gaskill, E",2,"Edwards, Ralph H.",197,Will,,41.487723,-88.225034,,,other,dry,plug,,,,1954-05-01,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-02006,195-2,,195-2,"Fenix & Scisson, Inc.",197,Will,,41.465006,-87.767078,,,test,plugged,plug,,,,1971-05-01,,603,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-02007,195-3,,195-3,"Fenix & Scisson, Inc.",197,Will,,41.464996,-87.763691,,,test,plugged,plug,,,,1971-05-01,,611,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-02008,ST-1,,ST-1,"Fenix & Scisson, Inc.",197,Will,,41.469579,-87.767113,,,test,plugged,plug,,,,1971-05-01,,689,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-02009,195-4,,195-4,"Fenix & Scisson, Inc.",197,Will,,41.469566,-87.763722,,,test,plugged,plug,,,,1971-05-01,,580,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-02736,Schouten 0001,Schouten,0001,Texas Eastern Trans Corp,197,Will,,41.469629,-87.767152,,,test,active,well,,,,1971-06-01,,689,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-02737,Texas Eastern Transmission 0002,Texas Eastern Transmission,0002,Texas Eastern Trans Corp,197,Will,,41.464861,-87.767115,,,test,active,well,,,,1971-06-01,,604,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-02738,Schouten 0003,Schouten,0003,Texas Eastern Trans Corp,197,Will,,41.46485,-87.763889,,,test,active,well,,,,1971-06-01,,613,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-02739,Schouten 0004,Schouten,0004,Texas Eastern Trans Corp,197,Will,,41.469622,-87.763926,,,test,active,well,,,,1971-06-01,,583,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-03894,"Farcus, Richard","Farcus, Richard",,Unknown,197,Will,,41.295294,-88.245093,,,unknown,unknown,oth,,,,1973-10-11,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-25246,Kankakee River Damsite B-5,Kankakee River Damsite,B-5,,197,Will,,41.235757,-88.078855,,,test,active,well,,,,1930-01-01,,61,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-25247,Kankakee River Damsite 4,Kankakee River Damsite,4,,197,Will,,41.226779,-88.047828,,,test,active,well,,,,1914-10-16,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-25248,Kankakee River Damsite B-1,Kankakee River Damsite,B-1,,197,Will,,41.231835,-88.079305,,,test,active,well,,,,1930-01-01,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-25401,Core Hole 1,Core Hole,1,"Fenix & Scisson, Inc.",197,Will,,41.654646,-88.049297,,,unknown,unknown,oth,7342,1976-04-05,,1976-04-23,,4500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-25402,Core Hole 2,Core Hole,2,"Fenix & Scisson, Inc.",197,Will,,41.656027,-88.049511,,,unknown,unknown,oth,7343,1976-04-05,,1976-05-03,,447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-25403,Core Hole 3,Core Hole,3,"Fenix & Scisson, Inc.",197,Will,,41.656378,-88.047011,,,unknown,unknown,oth,7350,1976-04-29,,1976-05-11,,4510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-28275,Mobil Oil Pipeline 1,Mobil Oil Pipeline,1,Hydrocarbon Transmsn,197,Will,,41.404922,-88.227298,,,test,active,well,,,,1977-02-01,,74,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-28276,Mobil Oil Pipeline 2,Mobil Oil Pipeline,2,Hydrocarbon Transmsn,197,Will,,41.404946,-88.226385,,,test,active,well,,,,1977-02-01,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-28277,Mobil Oil Pipeline 5,Mobil Oil Pipeline,5,Hydrocarbon Transmsn,197,Will,,41.405063,-88.221816,,,test,active,well,,,,1977-02-01,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-28278,Mobil Oil Pipeline 6,Mobil Oil Pipeline,6,Hydrocarbon Transmsn,197,Will,,41.40511,-88.219991,,,test,active,well,,,,1977-02-01,,84,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-28279,Mobil Oil Pipeline 7,Mobil Oil Pipeline,7,Hydrocarbon Transmsn,197,Will,,41.405203,-88.216338,,,test,active,well,,,,1977-02-01,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-29599,Link 1,Link,1,Vanguard Petroleum Co.,197,Will,,41.473302,-88.219602,,,other,dry,plug,40168,1987-05-22,,1987-05-25,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-29664,Link 2,Link,2,Vanguard Petroleum Co.,197,Will,,41.476924,-88.219714,,,other,dry,plug,40234,1987-06-09,,1987-06-10,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32730,"Dixon, H.J.","Dixon, H.J.",,,197,Will,,41.470976,-88.196465,,,test,active,well,,,,1925-09-01,,107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32732,Schalle,Schalle,,Unknown,197,Will,,41.470949,-88.178323,,,gas,active,well,,,,1929-01-01,,172,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32747,Fisher W-70,Fisher,W-70,,197,Will,,41.444581,-88.207225,,,test,active,well,,,,,,37,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32749,Fisher W-67,Fisher,W-67,,197,Will,,41.437979,-88.164615,,,test,active,well,,,,,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32750,Fisher W-67a,Fisher,W-67a,,197,Will,,41.435879,-88.164174,,,test,active,well,,,,,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32751,Fisher W-66,Fisher,W-66,,197,Will,,41.442574,-88.140633,,,test,active,well,,,,,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32752,Kankakee Ord Works,Kankakee Ord Works,,,197,Will,,41.442188,-88.14467,,,test,active,well,,,,,,562,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32754,Fisher W-83,Fisher,W-83,,197,Will,,41.421539,-88.146906,,,test,active,well,,,,,,54,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32755,Fisher W-82,Fisher,W-82,,197,Will,,41.421849,-88.142136,,,test,active,well,,,,,,79,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32757,Kankakee Ord. Wks.,Kankakee Ord. Wks.,,,197,Will,,41.42722,-88.176331,,,test,active,well,,,,,,495,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32762,Fisher 85a,Fisher,85a,,197,Will,,41.433273,-88.216531,,,test,active,well,,,,,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32763,Fisher 88,Fisher,88,,197,Will,,41.4323,-88.229146,,,test,active,well,,,,,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32764,Fisher W-87,Fisher,W-87,,197,Will,,41.421729,-88.224183,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32765,Fisher W-86,Fisher,W-86,,197,Will,,41.420582,-88.216017,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32768,Fisher 50,Fisher,50,,197,Will,,41.459867,-88.20989,,,test,active,well,,,,,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32769,Fisher 49,Fisher,49,,197,Will,,41.451454,-88.196237,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32770,Fisher 51a,Fisher,51a,,197,Will,,41.449471,-88.228537,,,test,active,well,,,,,,64,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32771,Fisher 51,Fisher,51,,197,Will,,41.455597,-88.218393,,,test,active,well,,,,,,32,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32772,Fisher W-175,Fisher W-175,,,197,Will,,41.373241,-88.095483,,,test,active,well,,,,,,42,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32773,Fisher W-192,Fisher W-192,,,197,Will,,41.357746,-88.095113,,,test,active,well,,,,,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32774,Fisher W-233a,Fisher W-233a,,,197,Will,,41.320992,-88.115334,,,test,active,well,,,,,,191,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32777,"Leverett, USGS","Leverett, USGS",,,197,Will,,41.321647,-88.092897,,,test,active,well,,,,,,90,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32780,Fisher W-247,Fisher,W-247,,197,Will,,41.309086,-88.127266,,,test,active,well,,,,,,23,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32781,Fisher W-246,Fisher,W-246,,197,Will,,41.310461,-88.122632,,,test,active,well,,,,,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32782,Fisher W-260,Fisher,W-260,,197,Will,,41.306577,-88.000936,,,test,active,well,,,,,,48,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32783,Fisher W-261,Fisher,W-261,,197,Will,,41.292859,-88.015257,,,test,active,well,,,,,,55,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32878,Fisher W-102,Fisher,W-102,,197,Will,,41.407213,-88.16431,,,test,active,well,,,,,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32880,Fisher W-99,Fisher,W-99,,197,Will,,41.417043,-88.146569,,,test,active,well,,,,,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32881,Fisher W-98,Fisher,W-98,,197,Will,,41.414147,-88.144157,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32882,Fisher W-101,Fisher,W-101,,197,Will,,41.420208,-88.151318,,,test,active,well,,,,,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32883,Fisher W-121a,Fisher,W-121a,,197,Will,,41.406769,-88.137899,,,test,active,well,,,,,,66,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32884,Fisher W-123a,Fisher,W-123a,,197,Will,,41.400936,-88.144897,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32885,Fisher W-124,Fisher,W-124,,197,Will,,41.397539,-88.146218,,,test,active,well,,,,,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32886,Fisher W-122,Fisher,W-122,,197,Will,,41.393656,-88.139477,,,test,active,well,,,,,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32887,Fisher W-125,Fisher,W-125,,197,Will,,41.396851,-88.159621,,,test,active,well,,,,,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32889,Fisher W-103,Fisher,W-103,,197,Will,,41.405646,-88.179693,,,test,active,well,,,,,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32908,Lincoln Fields,Lincoln Fields,,Cater William,197,Will,,41.405957,-87.627195,,,unknown,unknown,oth,,,,,,1757,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32930,Fisher W-179,Fisher,W-179,,197,Will,,41.377748,-88.136217,,,test,active,well,,,,,,161,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32931,Fisher W-180,Fisher,W-180,,197,Will,,41.372006,-88.154103,,,test,active,well,,,,,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32932,Fisher W-181,Fisher,W-181,,197,Will,,41.375905,-88.19126,,,test,active,well,,,,,,54,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32933,Fisher W-182,Fisher,W-182,,197,Will,,41.376138,-88.207161,,,test,active,well,,,,,,26,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32934,Fisher W-201,Fisher,W-201,,197,Will,,41.362034,-88.180922,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32935,Fisher W-203,Fisher,W-203,,197,Will,,41.358369,-88.191428,,,test,active,well,,,,,,163,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32936,Fisher W-202,Fisher,W-202,,197,Will,,41.348095,-88.183224,,,test,active,well,,,,,,117,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32937,Kankakee Ord. Works R-21,Kankakee Ord. Works,R-21,Stone-Webster Eng.,197,Will,,41.415403,-88.156031,,,test,active,well,,,,1941-01-01,,9,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32938,Kankakee Ord. Works R-23,Kankakee Ord. Works,R-23,Stone-Webster Eng.,197,Will,,41.414016,-88.156461,,,test,active,well,,,,1941-01-01,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32939,Kankakee Ord. Works R-17,Kankakee Ord. Works,R-17,Stone-Webster Eng.,197,Will,,41.414256,-88.152346,,,test,active,well,,,,1941-01-01,,10,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32940,Kankakee Ord. Works R-19,Kankakee Ord. Works,R-19,Stone-Webster Eng.,197,Will,,41.4144,-88.15482,,,test,active,well,,,,1941-01-01,,10,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32941,Kankakee Ord. Works R-20,Kankakee Ord. Works,R-20,Stone-Webster Eng.,197,Will,,41.414599,-88.155098,,,test,active,well,,,,1941-01-01,,9,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32942,Kankakee Ord. Works R-25,Kankakee Ord. Works,R-25,Stone-Webster Eng.,197,Will,,41.412294,-88.153407,,,test,active,well,,,,1941-01-01,,9,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32943,Kankakee Ord. Works R-28,Kankakee Ord. Works,R-28,Stone-Webster Eng.,197,Will,,41.410886,-88.154753,,,test,active,well,,,,1941-01-01,,11,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32945,Fisher W-223a,Fisher,W-223a,,197,Will,,41.348355,-88.151038,,,test,active,well,,,,,,47,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32946,Fisher W-223,Fisher,W-223,,197,Will,,41.335163,-88.150399,,,test,active,well,,,,,,63,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32947,Fisher W-224,Fisher,W-224,,197,Will,,41.343337,-88.168333,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32948,Fisher W-225,Fisher,W-225,,197,Will,,41.334205,-88.177539,,,test,active,well,,,,,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32950,Fisher W-227,Fisher,W-227,,197,Will,,41.345744,-88.234609,,,test,active,well,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32952,Fisher W-148,Fisher,W-148,,197,Will,,41.389745,-88.225016,,,test,active,well,,,,,,187,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32955,Fisher W-145,Fisher,W-145,,197,Will,,41.391765,-88.16153,,,test,active,well,,,,,,54,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32956,Fisher W-123,Fisher,W-123,,197,Will,,41.391477,-88.145826,,,test,active,well,,,,,,96,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32957,Fisher W-37,Fisher,W-37,,197,Will,,41.458097,-88.078236,,,test,active,well,,,,,,47,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32958,Fisher W-35,Fisher,W-35,,197,Will,,41.45654,-88.061243,,,test,active,well,,,,,,110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32960,Fisher W-40,Fisher,W-40,,197,Will,,41.457989,-88.083073,,,test,active,well,,,,,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32961,Fisher W-,Fisher,W-,,197,Will,,41.459474,-88.097649,,,test,active,well,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32962,Fisher W-,Fisher W-,,,197,Will,,41.459474,-88.097649,,,test,active,well,,,,,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32964,Fisher W-42,Fisher,W-42,,197,Will,,41.46487,-88.100266,,,test,active,well,,,,,,108,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32965,Fisher W-44,Fisher,W-44,,197,Will,,41.457061,-88.117246,,,test,active,well,,,,,,128,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32966,Fisher W-45,Fisher,W-45,,197,Will,,41.453455,-88.117085,,,test,active,well,,,,,,90,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32967,Fisher W-46,Fisher,W-46,,197,Will,,41.457092,-88.11706,,,test,active,well,0,,,,,90,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32970,Fisher W-206,Fisher,W-206,,197,Will,,41.359608,-88.248518,,,test,active,well,,,,,,58,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32971,Fisher W-205,Fisher,W-205,,197,Will,,41.347446,-88.215637,,,test,active,well,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32978,Fisher W-237,Fisher,W-237,,197,Will,,41.325789,-88.190194,,,test,active,well,,,,,,212,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32981,Fisher W-251,Fisher,W-251,,197,Will,,41.305231,-88.167872,,,test,active,well,,,,,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-32983,Fisher W-354,Fisher,W-354,,197,Will,,41.305279,-88.175674,,,test,active,well,,,,,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33017,Fisher 275,Fisher,275,,197,Will,,41.304989,-88.154583,,,test,active,well,,,,,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33026,Fisher W-160,Fisher W-160,,,197,Will,,41.365773,-88.055522,,,test,active,well,,,,,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33027,Fisher W-173,Fisher W-173,,,197,Will,,41.379154,-88.074839,,,test,active,well,,,,,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33028,Fisher W-177,Fisher W-177,,,197,Will,,41.378048,-88.121781,,,test,active,well,,,,,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33029,Fisher W-197,Fisher W-197,,,197,Will,,41.363053,-88.130743,,,test,active,well,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33031,Fisher W-171,Fisher W-171,,,197,Will,,41.366141,-88.058845,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33032,Fisher W-178,Fisher W-178,,,197,Will,,41.365566,-88.132159,,,test,active,well,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33033,Fisher W-176,Fisher W-176,,,197,Will,,41.364655,-88.12017,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33034,Fisher W-198,Fisher W-198,,,197,Will,,41.349601,-88.132921,,,test,active,well,,,,,,78,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33035,Fisher 278,Fisher,278,,197,Will,,41.298145,-88.158047,,,test,active,well,,,,,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33036,Fisher W-279,Fisher W-279,,,197,Will,,41.297072,-88.159257,,,test,active,well,,,,,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33037,Fisher W-175,Fisher W-175,,,197,Will,,41.375595,-88.096751,,,test,active,well,,,,,,67,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33061,Fisher 273,Fisher,273,,197,Will,,41.296873,-88.132358,,,test,active,well,,,,,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33068,Fisher W-191,Fisher W-191,,,197,Will,,41.357229,-88.075632,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33069,Fisher W-188,Fisher W-188,,,197,Will,,41.351153,-88.032619,,,test,active,well,,,,,,53,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33080,Fisher W-272a,Fisher,W-272a,,197,Will,,41.303772,-88.115522,,,test,active,well,,,,,,90,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33118,Fisher W-272,Fisher,W-272,,197,Will,,41.297294,-88.094148,,,test,active,well,,,,,,165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33120,Fisher W-262,Fisher,W-262,,197,Will,,41.292798,-88.043825,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33176,Fisher W-193,Fisher W-193,,,197,Will,,41.350905,-88.094146,,,test,active,well,,,,,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33177,Fisher W-194,Fisher W-194,,,197,Will,,41.361583,-88.109854,,,test,active,well,,,,,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33178,Fisher W-195,Fisher W-195,,,197,Will,,41.357634,-88.11039,,,test,active,well,,,,,,10,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33179,Fisher W-190,Fisher W-190,,,197,Will,,41.364945,-88.050406,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33180,Fisher W-189,Fisher W-189,,,197,Will,,41.355067,-88.03775,,,test,active,well,,,,,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33181,Fisher W-209,Fisher W-209,,,197,Will,,41.350945,-88.037865,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33182,Fisher W-212,Fisher W-212,,,197,Will,,41.336286,-88.051922,,,test,active,well,,,,,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33183,Fisher W-211,Fisher W-211,,,197,Will,,41.336208,-88.048172,,,test,active,well,,,,,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33184,Fisher W-210,Fisher W-210,,,197,Will,,41.336307,-88.044747,,,test,active,well,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33185,Fisher W-213,Fisher W-213,,,197,Will,,41.342875,-88.074833,,,test,active,well,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33187,Fisher W-216,Fisher W-216,,,197,Will,,41.34203,-88.094383,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33188,Fisher W-215,Fisher W-215,,,197,Will,,41.341856,-88.076363,,,test,active,well,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33189,Fisher W-215a,Fisher W-215a,,,197,Will,,41.345773,-88.084588,,,test,active,well,,,,,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33190,Fisher W-217,Fisher W-217,,,197,Will,,41.349651,-88.095882,,,test,active,well,,,,,,110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33191,Fisher W-218,Fisher W-218,,,197,Will,,41.344282,-88.096024,,,test,active,well,,,,,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33192,Fisher W-220,Fisher W-220,,,197,Will,,41.342778,-88.113339,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33193,Fisher W-219,Fisher W-219,,,197,Will,,41.34081,-88.09566,,,test,active,well,,,,,,27,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33195,Fisher W-232,Fisher W-232,,,197,Will,,41.327403,-88.073933,,,test,active,well,,,,,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33196,Fisher W-232a,Fisher W-232a,,,197,Will,,41.323029,-88.071803,,,test,active,well,,,,,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33197,Fisher W-231a,Fisher,W-231a,,197,Will,,41.328,-88.052698,,,test,active,well,,,,,,62,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33198,Fisher W-231,Fisher,W-231,,197,Will,,41.32167,-88.051428,,,test,active,well,,,,,,77,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33199,Fisher W-230,Fisher,W-230,,197,Will,,41.329115,-88.043775,,,test,active,well,,,,,,102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33200,Fisher W-239,Fisher,W-239,,197,Will,,41.320445,-88.049502,,,test,active,well,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33201,Fisher W-240,Fisher,W-240,,197,Will,,41.313215,-88.05423,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33202,Fisher W-242,Fisher,W-242,,197,Will,,41.320449,-88.071901,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33203,Fisher W-243,Fisher,W-243,,197,Will,,41.308449,-88.073563,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33204,Fisher W-241,Fisher,W-241,,197,Will,,41.3136,-88.055568,,,test,active,well,,,,,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33205,Fisher W-243a,Fisher W-243a,,,197,Will,,41.317104,-88.093766,,,test,active,well,,,,,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33206,Fisher W-244,Fisher W-244,,,197,Will,,41.309751,-88.093086,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33207,Fisher W-244a,Fisher,W-244a,,197,Will,,41.320224,-88.098347,,,test,active,well,,,,,,28,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33208,Fisher W-245,Fisher,W-245,,197,Will,,41.311561,-88.110315,,,test,active,well,,,,,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33209,Fisher W-270,Fisher,W-270,,197,Will,,41.299624,-88.079592,,,test,active,well,,,,,,149,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33210,Fisher W-269,Fisher,W-269,,197,Will,,41.297741,-88.074602,,,test,active,well,,,,,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33211,Fisher W-268,Fisher,W-268,,197,Will,,41.293864,-88.074407,,,test,active,well,,,,,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33212,Fisher W-271,Fisher,W-271,,197,Will,,41.293779,-88.09227,,,test,active,well,,,,,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33213,Fisher W-263,Fisher,W-263,,197,Will,,41.296062,-88.055228,,,test,active,well,,,,,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33214,Fisher W-264,Fisher,W-264,,197,Will,,41.299573,-88.058548,,,test,active,well,,,,,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33215,Fisher W-265,Fisher,W-265,,197,Will,,41.299683,-88.060373,,,test,active,well,,,,,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33216,Fisher W-266,Fisher,W-266,,197,Will,,41.298146,-88.062498,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33217,Fisher W-266a,Fisher,W-266a,,197,Will,,41.298977,-88.065262,,,test,active,well,,,,,,62,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33224,Fisher W-150,Fisher,W-150,,197,Will,,41.377544,-88.008735,,,test,active,well,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33225,Fisher W-149,Fisher,W-149,,197,Will,,41.36735,-87.998998,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33226,Fisher W-187,Fisher,W-187,,197,Will,,41.358177,-88.016385,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33227,Fisher W-185,Fisher,W-185,,197,Will,,41.357823,-87.99868,,,test,active,well,,,,,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33228,Fisher W-186,Fisher,W-186,,197,Will,,41.351127,-87.9995,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33234,,,,,197,Will,,41.245719,-88.127006,,,test,active,well,,,,1930-01-01,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33235,A139,,A139,,197,Will,,41.243009,-88.12812,,,test,active,well,,,,,,17,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33246,A165,,A165,,197,Will,,41.247492,-88.09616,,,test,active,well,,,,,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33247,A169 (1) A169 (1),A169 (1),A169 (1),,197,Will,,41.243632,-88.103379,,,test,active,well,,,,,,32,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33248,Kankakee River Damsite T-3,Kankakee River Damsite,T-3,,197,Will,,41.234155,-88.077707,,,test,active,well,,,,1930-01-01,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33249,"Kankakee River Damsite, T-4","Kankakee River Damsite,",T-4,,197,Will,,41.234733,-88.076381,,,test,active,well,,,,1930-01-01,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33250,Kankakee River Damsite P-2,Kankakee River Damsite,P-2,,197,Will,,41.234516,-88.077512,,,test,active,well,,,,1930-01-01,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33251,Kankakee River Damsite P-3,Kankakee River Damsite,P-3,,197,Will,,41.236395,-88.080066,,,test,active,well,,,,1930-01-01,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33252,Kankakee River Damsite P-4,Kankakee River Damsite,P-4,,197,Will,,41.235373,-88.080182,,,test,active,well,,,,1930-01-01,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33253,Kankakee River Damsite P-5,Kankakee River Damsite,P-5,,197,Will,,41.234932,-88.078766,,,test,active,well,,,,1930-01-01,,9,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33254,A162,,A162,,197,Will,,41.226135,-88.032221,,,test,active,well,,,,,,48,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33255,A169 (2),,A169 (2),,197,Will,,41.240963,-88.099817,,,test,active,well,,,,,,26,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33256,Kankakee River Damsite 1,Kankakee River Damsite,1,,197,Will,,41.227779,-88.047524,,,test,active,well,,,,1914-10-06,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33257,Kankakee River Damsite 2,Kankakee River Damsite,2,,197,Will,,41.226349,-88.047944,,,test,active,well,,,,1914-10-13,,59,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33258,Kankakee River Damsite 3,Kankakee River Damsite,3,,197,Will,,41.226586,-88.047855,,,test,active,well,,,,1914-10-14,,89,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33259,Kankakee River Damsite 5,Kankakee River Damsite,5,,197,Will,,41.226981,-88.047879,,,test,active,well,,,,1914-10-19,,51,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33260,Kankakee River Damsite #6,Kankakee River Damsite,#6,,197,Will,,41.227146,-88.047771,,,test,active,well,,,,1914-10-21,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33261,Kankakee River Damsite 7,Kankakee River Damsite,7,,197,Will,,41.227394,-88.047701,,,test,active,well,,,,1914-10-22,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33262,Kankakee River Damsite 8,Kankakee River Damsite,8,,197,Will,,41.227586,-88.047703,,,test,active,well,,,,1914-10-23,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33263,Kankakee River Damsite 11,Kankakee River Damsite,11,,197,Will,,41.226157,-88.048015,,,test,active,well,,,,1914-10-30,,54,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33264,Kankakee River Damsite 12,Kankakee River Damsite,12,Unknown,197,Will,,41.225745,-88.048119,,,test,active,well,,,,1914-11-09,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33265,Kankakee River Damsite 13,Kankakee River Damsite,13,,197,Will,,41.224484,-88.042689,,,test,active,well,,,,1914-11-11,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33266,Kankakee River Damsite 14,Kankakee River Damsite,14,,197,Will,,41.224345,-88.043051,,,test,active,well,,,,1914-11-12,,32,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33267,Kankakee River Damsite 15,Kankakee River Damsite,15,,197,Will,,41.225864,-88.046376,,,test,active,well,,,,1914-11-13,,39,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33268,Kankakee River Damsite 16,Kankakee River Damsite,16,,197,Will,,41.226443,-88.0458,,,test,active,well,,,,1914-11-14,,54,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33269,Kankakee River Damsite 17,Kankakee River Damsite,17,,197,Will,,41.228789,-88.065858,,,test,active,well,,,,1914-11-28,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33270,Kankakee River Damsite 18,Kankakee River Damsite,18,,197,Will,,41.228415,-88.046622,,,test,active,well,,,,1914-11-29,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33271,Kankakee River Damsite 19,Kankakee River Damsite,19,,197,Will,,41.229234,-88.065337,,,test,active,well,,,,1914-12-02,,38,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33272,Kankakee River Damsite 20,Kankakee River Damsite,20,,197,Will,,41.229924,-88.064991,,,test,active,well,,,,1914-12-03,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33274,Kankakee River Damsite B-6,Kankakee River Damsite,B-6,,197,Will,,41.23532,-88.07709,,,test,active,well,,,,1930-01-01,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33275,Kankakee River Damsite B-7,Kankakee River Damsite,B-7,,197,Will,,41.23471,-88.077415,,,test,active,well,,,,1930-01-01,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33276,Kankakee River Damsite B-8,Kankakee River Damsite,B-8,,197,Will,,41.234322,-88.077609,,,test,active,well,,,,1930-01-01,,61,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33277,A161,,A161,,197,Will,,41.221139,-88.013082,,,test,active,well,,,,,,90,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33278,A163,,A163,,197,Will,,41.233605,-88.030052,,,test,active,well,,,,,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33304,Kankakee River Damsite A-1,Kankakee River Damsite,A-1,,197,Will,,41.231152,-88.077018,,,test,active,well,,,,1930-01-01,,74,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33305,Kankakee River Damsite A-2,Kankakee River Damsite,A-2,,197,Will,,41.231733,-88.076747,,,test,active,well,,,,1930-01-01,,68,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33306,Kankakee River Damsite A-3,Kankakee River Damsite,A-3,,197,Will,,41.231848,-88.07925,,,test,active,well,,,,1930-01-01,,42,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33307,Kankakee River Damsite C-1,Kankakee River Damsite,C-1,,197,Will,,41.232055,-88.079898,,,test,active,well,,,,1930-01-01,,37,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33308,Kankakee River Damsite C-2,Kankakee River Damsite,C-2,,197,Will,,41.232333,-88.079709,,,test,active,well,,,,1930-01-01,,37,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33309,Kankakee River Damsite C-3,Kankakee River Damsite,C-3,,197,Will,,41.232583,-88.079521,,,test,active,well,,,,1930-01-01,,38,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33310,Kankakee River Damsite C-4,Kankakee River Damsite,C-4,,197,Will,,41.232889,-88.07933,,,test,active,well,,,,1930-01-01,,41,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33311,Kankakee River Damsite B-2,Kankakee River Damsite,B-2,,197,Will,,41.232265,-88.078985,,,test,active,well,,,,1930-01-01,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33312,Kankakee River Damsite B-3,Kankakee River Damsite,B-3,,197,Will,,41.232654,-88.078719,,,test,active,well,,,,1930-01-01,,55,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33313,Kankakee River Damsite B-4,Kankakee River Damsite,B-4,,197,Will,,41.233849,-88.077923,,,test,active,well,,,,1930-01-01,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33314,Kankakee River Damsite B-9,Kankakee River Damsite,B-9,,197,Will,,41.233571,-88.078113,,,test,active,well,,,,1930-01-01,,58,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33315,Kankakee River Damsite B-10,Kankakee River Damsite,B-10,,197,Will,,41.232877,-88.078532,,,test,active,well,,,,1930-01-01,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33316,Kankakee River Damsite B-11,Kankakee River Damsite,B-11,,197,Will,,41.405626,-88.087286,,,test,active,well,,,,1930-01-01,,63,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33317,Kankakee River Damsite B-12,Kankakee River Damsite,B-12,,197,Will,,41.231321,-88.079556,,,test,active,well,,,,1930-01-01,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33318,Kankakee River Damsite D-1,Kankakee River Damsite,D-1,,197,Will,,41.232364,-88.080907,,,test,active,well,,,,1930-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33319,Kankakee River Damsite E-1,Kankakee River Damsite,E-1,,197,Will,,41.231636,-88.078893,,,test,active,well,,,,1930-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33320,Kankakee River Damsite T-1,Kankakee River Damsite,T-1,,197,Will,,41.23388,-88.074944,,,test,active,well,,,,1930-01-01,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33321,Kankakee River Damsite T-2,Kankakee River Damsite,T-2,,197,Will,,41.233398,-88.075757,,,test,active,well,,,,1930-01-01,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33322,Kankakee River Damsite P-1,Kankakee River Damsite,P-1,,197,Will,,41.23403,-88.075703,,,test,active,well,,,,1930-01-01,,8,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33323,A138,,A138,,197,Will,,41.221114,-88.127901,,,test,active,well,,,,,,28,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33333,Fisher W-184,Fisher,W-184,,197,Will,,41.358714,-87.997052,,,test,active,well,,,,,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33334,Fisher W-183,Fisher,W-183,,197,Will,,41.359154,-87.996562,,,test,active,well,,,,,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33335,Fisher W-208,Fisher,W-208,,197,Will,,41.336581,-88.011686,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33336,Fisher W-228,Fisher,W-228,,197,Will,,41.321908,-88.009475,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33342,Fisher W-221,Fisher W-221,,,197,Will,,41.3492,-88.115266,,,test,active,well,,,,,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33526,Fisher W-224a,Fisher,W-224a,,197,Will,,41.339912,-88.171048,,,test,active,well,,,,,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33527,Fisher W-225a,Fisher,W-225a,,197,Will,,41.336607,-88.187016,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33528,Fisher W-226,Fisher,W-226,,197,Will,,41.346536,-88.209832,,,test,active,well,,,,,,31,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33530,Fisher W-238,Fisher,W-238,,197,Will,,41.327561,-88.228529,,,test,active,well,,,,,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33531,Fisher W-235,Fisher,W-235,,197,Will,,41.319701,-88.171617,,,test,active,well,,,,,,11,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33533,Fisher W-257,Fisher,W-257,,197,Will,,41.307474,-88.190699,,,test,active,well,,,,,,11,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33534,Fisher W-236,Fisher,W-236,,197,Will,,41.319698,-88.181124,,,test,active,well,,,,,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33535,Fisher W-250,Fisher,W-250,,197,Will,,41.318942,-88.162215,,,test,active,well,,,,,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33536,Fisher W-253,Fisher,W-253,,197,Will,,41.31838,-88.169728,,,test,active,well,,,,,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33537,Fisher W-252,Fisher,W-252,,197,Will,,41.305266,-88.168268,,,test,active,well,,,,,,13,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33538,Fisher W-249,Fisher,W-249,,197,Will,,41.305466,-88.159249,,,test,active,well,,,,,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33539,Fisher W-255,Fisher,W-255,,197,Will,,41.312767,-88.183961,,,test,active,well,,,,,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33540,Fisher W-256,Fisher,W-256,,197,Will,,41.30723,-88.189565,,,test,active,well,,,,,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33541,Fisher W-258,Fisher,W-258,,197,Will,,41.313388,-88.190845,,,test,active,well,,,,,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33577,Fisher 281a,Fisher,281a,,197,Will,,41.304219,-88.182116,,,test,active,well,,,,,,31,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33578,Fisher 281,Fisher,281,,197,Will,,41.290887,-88.182651,,,test,active,well,,,,,,27,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33580,Fisher 280,Fisher,280,,197,Will,,41.29091,-88.17563,,,test,active,well,,,,,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33585,Fisher 52,Fisher,52,,197,Will,,41.45297,-88.237794,,,test,active,well,,,,,,158,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33586,Fisher 55,Fisher,55,,197,Will,,41.448711,-88.241278,,,test,active,well,,,,,,164,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33587,Fisher 54,Fisher,54,,197,Will,,41.448999,-88.236842,,,test,active,well,,,,,,154,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33588,Fisher 75,Fisher,75,,197,Will,,41.440127,-88.246952,,,test,active,well,,,,,,720,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33590,Fisher 73,Fisher,73,,197,Will,,41.445958,-88.225923,,,test,active,well,,,,,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33591,Fisher 72,Fisher,72,,197,Will,,41.443623,-88.225898,,,test,active,well,,,,,,26,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33592,Fisher 74a,Fisher,74a,,197,Will,,41.442939,-88.230455,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33593,Fisher 74,Fisher,74,,197,Will,,41.435656,-88.227844,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33594,Fisher 7,Fisher,7,,197,Will,,41.436226,-88.216766,,,test,active,well,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33595,Fisher W-127,Fisher,W-127,,197,Will,,41.402795,-88.241437,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-33600,Fisher 89,Fisher,89,,197,Will,,41.419778,-88.245882,,,test,active,well,,,,,,116,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-34294,Jackson 1,Jackson,1,Earth Products,197,Will,,41.329571,-88.074075,,,other,dry,plug,46622,1991-11-21,,1992-02-18,,397,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-36950,Spring Creek SB 1,Spring Creek,SB 1,IL State Geological Survey,197,Will,,41.550147,-88.006946,,,test,active,well,,,,,,23,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-36951,Spring Creek SB-3,Spring Creek,SB-3,IL State Geological Survey,197,Will,,41.550147,-88.006946,,,test,active,well,,,,,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-36952,Spring Creek SB-4,Spring Creek,SB-4,IL State Geological Survey,197,Will,,41.550147,-88.006946,,,test,active,well,,,,,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-36953,Spring Creek SB-6,Spring Creek,SB-6,IL State Geological Survey,197,Will,,41.543071,-88.006642,,,test,active,well,,,,,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-37221,Gullicksen 1-90,Gullicksen,1-90,Vulcan Detinning Co,197,Will,,41.504418,-88.004551,,,test,active,well,,,,,,332,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-37222,Lincoln Quarry 2-90,Lincoln Quarry,2-90,,197,Will,,41.496822,-88.103246,,,test,active,well,,,,1990-02-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-37255,Channahon 73-C-1C,Channahon,73-C-1C,Material Service Corporation,197,Will,,41.433249,-88.220128,,,test,active,well,,,,,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-37256,Channahon 73-C-2,Channahon,73-C-2,Material Service Corporation,197,Will,,41.421003,-88.216573,,,test,active,well,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-37901,Fisher W-69,Fisher,W-69,,197,Will,,41.435835,-88.193321,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-38458,Fisher W-68,Fisher,W-68,,197,Will,,41.438981,-88.174671,,,test,active,well,,,,,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-39459,Amoco Chem. Co. B-14,Amoco Chem. Co.,B-14,,197,Will,,41.437217,-88.177456,,,test,active,well,,,,,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-39464,Kankakee Ord. Works R-22,Kankakee Ord. Works,R-22,Stone-Webster Eng.,197,Will,,41.414709,-88.15629,,,test,active,well,,,,1941-01-01,,8,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-39537,Kankakee Ord. Works R-16,Kankakee Ord. Works,R-16,Stone-Webster Eng.,197,Will,,41.414868,-88.15007,,,test,active,well,,,,1941-01-01,,5,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-39538,Kankakee Ordnance Works R-16A,Kankakee Ordnance Works,R-16A,Stone-Webster Eng.,197,Will,,41.41488,-88.150547,,,test,active,well,,,,,,10,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-39540,Kankakee Ordnance Works R-26,Kankakee Ordnance Works,R-26,Stone-Webster Eng.,197,Will,,41.411499,-88.155038,,,test,active,well,,,,1941-01-01,,9,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-39541,Kankakee Ordnance Works R-27,Kankakee Ordnance Works,R-27,Stone-Webster Eng.,197,Will,,41.411435,-88.154761,,,test,active,well,,,,1941-01-01,,8,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-39596,Commonwealth Edison Co. 2,Commonwealth Edison Co.,2,Layne Western,197,Will,,41.634328,-88.052552,,,test,active,well,,,,,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-39597,Connonwealth Edison Co. 76,Connonwealth Edison Co.,76,Layne Western,197,Will,,41.636173,-88.052597,,,test,active,well,,,,,,115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-39916,Fisher W-84,Fisher,W-84,,197,Will,,41.430243,-88.20352,,,test,active,well,,,,,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-39917,Fisher W-85,Fisher,W-85,,197,Will,,41.434193,-88.212587,,,test,active,well,,,,,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-40038,Fisher W-285,Fisher,W-285,,197,Will,,41.29015,-88.20579,,,test,active,well,,,,,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-40047,Fisher W-283,Fisher,W-283,,197,Will,,41.303418,-88.200718,,,test,active,well,,,,,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-40048,Fisher W-282,Fisher,W-282,,197,Will,,41.296077,-88.190502,,,test,active,well,,,,,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-40049,Fisher W-284,Fisher,W-284,,197,Will,,41.290122,-88.194824,,,test,active,well,,,,,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-41435,"Bernhard, James E.","Bernhard, James E.",,IL State Geological Survey,197,Will,,41.467279,-88.031479,,,test,active,well,,,,,,17,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-42405,New Lenox B-1,New Lenox,B-1,Steven Baumann,197,Will,,41.51547,-87.98207,,,test,active,well,,,,2007-05-12,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-42406,New Lenox B-9,New Lenox,B-9,Steven Baumann,197,Will,,41.514529,-87.98178,,,test,active,well,,,,2007-05-12,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-42407,New Lenox B-11,New Lenox,B-11,Steven Baumann,197,Will,,41.514529,-87.98178,,,test,active,well,,,,2007-05-12,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-42408,"Crest Hill, City of MW1A","Crest Hill, City of",MW1A,Steven Baumann,197,Will,,41.554305,-88.124795,,,test,active,well,,,,2008-01-28,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-42517,Kankakee River State Park KRSP-C1,Kankakee River State Park,KRSP-C1,Steven Baumann,197,Will,,41.209812,-88.029763,,,test,active,well,,,,2008-04-21,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-42755,Near Shaft-Braidwood Generating St. NS-1,Near Shaft-Braidwood Generating St.,NS-1,"GZA GeoEnvironmental, Inc.",197,Will,,41.243543,-88.210882,,,test,active,well,,,,2004-12-02,,627,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-42756,Far Shaft-Braidwood Generating St. FS-1,Far Shaft-Braidwood Generating St.,FS-1,"GZA GeoEnvironmental, Inc.",197,Will,,41.2432,-88.2259,,,test,active,well,,,,2004-12-08,,654,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-42930,Cowan 1,Cowan,1,IL State Geological Survey,197,Will,,41.22784,-88.043871,,,test,active,well,,,,,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43153,Hadley Forest Preserve MOKE-13-01,Hadley Forest Preserve,MOKE-13-01,IL State Geological Survey,197,Will,,41.569598,-87.97389,,,test,active,well,,,,2013-08-22,,171,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43155,Messenger Marsh in Homer Glen MOKE-13-02,Messenger Marsh in Homer Glen,MOKE-13-02,IL State Geological Survey,197,Will,,41.595173,-87.922068,,,test,active,well,,,,2013-08-27,,182,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43156,Hickory Creek Forest Preserve TINL-13-01,Hickory Creek Forest Preserve,TINL-13-01,IL State Geological Survey,197,Will,,41.526004,-87.871643,,,test,active,well,,,,2013-08-28,,106,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43157,Goodenow Grove Forest Pres. DYER-13-01,Goodenow Grove Forest Pres.,DYER-13-01,IL State Geological Survey,197,Will,,41.40358,-87.604067,,,test,active,well,,,,2013-09-23,,104,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43264,Fisher W-259,Fisher,W-259,,197,Will,,41.303841,-88.238542,,,test,active,well,,,,,,10,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43360,Fisher W-107,Fisher,W-107,,197,Will,,41.406253,-88.213596,,,test,active,well,,,,,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43369,Fisher W-105,Fisher,W-105,,197,Will,,41.416926,-88.199582,,,test,active,well,,,,,,430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43370,Fisher W-104,Fisher,W-104,,197,Will,,41.411644,-88.194093,,,test,active,well,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43371,Fisher W-106,Fisher,W-106,,197,Will,,41.406105,-88.200939,,,test,active,well,,,,,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43639,Kankakee River Damsite 9,Kankakee River Damsite,9,,197,Will,,41.227555,-88.048321,,,test,active,well,,,,1914-10-28,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43640,Kankakee River Damsite 10,Kankakee River Damsite,10,,197,Will,,41.226758,-88.04853,,,test,active,well,,,,1914-10-29,,48,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43641,Mckinley Woods CHAN-14-01,Mckinley Woods,CHAN-14-01,IL State Geological Survey,197,Will,,41.387277,-88.240395,,,test,active,well,,,,2014-05-28,,128,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43642,Forked Creek Preserve SYME-14-01,Forked Creek Preserve,SYME-14-01,IL State Geological Survey,197,Will,,41.299886,-88.122683,,,test,active,well,,,,2014-05-29,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43643,Whalon Lake ROME-14-01,Whalon Lake,ROME-14-01,IL State Geological Survey,197,Will,,41.718157,-88.10134,,,test,active,well,,,,2014-06-05,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43644,Veterans Woods ROME-14-02,Veterans Woods,ROME-14-02,IL State Geological Survey,197,Will,,41.672501,-88.058943,,,test,active,well,,,,2014-06-05,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43645,Keepataw Preserve ROME-14-03,Keepataw Preserve,ROME-14-03,IL State Geological Survey,197,Will,,41.678092,-88.03677,,,test,active,well,,,,2014-06-10,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43724,Black Walnut Creek Pres. STEG-14-01,Black Walnut Creek Pres.,STEG-14-01,IL State Geological Survey,197,Will,,41.42257,-87.67018,,,test,active,well,,,,2014-09-15,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43725,Thorn Creek Woods Nature Preserve STEG-14-02,Thorn Creek Woods Nature Preserve,STEG-14-02,IL State Geological Survey,197,Will,,41.45906,-87.70005,,,test,active,well,,,,2014-09-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43726,Thorn Creek Woods Nature Preserve STEG-14-03,Thorn Creek Woods Nature Preserve,STEG-14-03,IL State Geological Survey,197,Will,,41.45195,-87.70921,,,test,active,well,,,,2014-09-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43727,Thorn Creek Headwaters Preserve STEG-14-04,Thorn Creek Headwaters Preserve,STEG-14-04,IL State Geological Survey,197,Will,,41.43783,-87.70884,,,test,active,well,,,,2014-09-24,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43728,Goodenow Grove Nature Preserve DYER-14-02,Goodenow Grove Nature Preserve,DYER-14-02,IL State Geological Survey,197,Will,,41.39219,-87.61144,,,test,active,well,,,,2014-09-29,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43729,Plum Valley Preserve DYER-14-03,Plum Valley Preserve,DYER-14-03,IL State Geological Survey,197,Will,,41.418624,-87.57815,,,test,active,well,,,,2014-09-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43730,IDOT Will County FRAN-14-01,IDOT Will County,FRAN-14-01,IL State Geological Survey,197,Will,,41.42728,-87.76678,,,test,active,well,,,,2014-10-21,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43731,Fiddyment Creek Preserve MOKE-14-03,Fiddyment Creek Preserve,MOKE-14-03,IL State Geological Survey,197,Will,,41.60809,-87.97916,,,test,active,well,,,,2014-10-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-43732,Messenger Woods Preserve MOKE-14-04,Messenger Woods Preserve,MOKE-14-04,IL State Geological Survey,197,Will,,41.57521,-87.95168,,,test,active,well,,,,2014-10-27,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44679,Jackson Creek Preserve MANH-15-01,Jackson Creek Preserve,MANH-15-01,IL State Geological Survey,197,Will,,41.464136,-87.906034,,,test,active,well,,,,2015-04-14,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44680,Huyck's Grove Preserve WILT-15-01,Huyck's Grove Preserve,WILT-15-01,IL State Geological Survey,197,Will,,41.301102,-87.919337,,,test,active,well,,,,2015-04-14,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44681,Thorn Creek Headwaters Preserve STEG-15-05,Thorn Creek Headwaters Preserve,STEG-15-05,,197,Will,,41.438022,-87.719023,,,test,active,well,,,,2015-04-15,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44682,Thorn Creek Headwaters Preserve STEG-15-06,Thorn Creek Headwaters Preserve,STEG-15-06,IL State Geological Survey,197,Will,,41.438019,-87.719042,,,test,active,well,,,,2015-04-15,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44683,Prairie Creek Preserve ELWO-15-01,Prairie Creek Preserve,ELWO-15-01,IL State Geological Survey,197,Will,,41.409435,-88.015183,,,test,active,well,,,,2015-04-15,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44684,Laughton Preserve WILT-15-02,Laughton Preserve,WILT-15-02,IL State Geological Survey,197,Will,,41.356016,-87.943138,,,test,active,well,,,,2015-04-15,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44685,Braidwood Dunes & Savanna WILM-15-01,Braidwood Dunes & Savanna,WILM-15-01,IL State Geological Survey,197,Will,,41.259779,-88.196244,,,test,active,well,,,,2015-04-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44686,Braidwood Dunes & Savanna WILM-15-02,Braidwood Dunes & Savanna,WILM-15-02,IL State Geological Survey,197,Will,,41.250413,-88.205269,,,test,active,well,,,,2015-04-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44687,Braidwood Dunes & Savanna ESSE-15-01,Braidwood Dunes & Savanna,ESSE-15-01,IL State Geological Survey,197,Will,,41.246368,-88.191445,,,test,active,well,,,,2015-04-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44688,Sand Ridge Savanna Preserve ESSE-15-02,Sand Ridge Savanna Preserve,ESSE-15-02,IL State Geological Survey,197,Will,,41.246196,-88.173847,,,test,active,well,,,,2015-04-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44689,Sand Ridge Savanna Preserve ESSE-15-03,Sand Ridge Savanna Preserve,ESSE-15-03,IL State Geological Survey,197,Will,,41.246733,-88.17345,,,test,active,well,,,,2015-04-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44690,Vermont Cemetery Preserve NORM-15-01,Vermont Cemetery Preserve,NORM-15-01,IL State Geological Survey,197,Will,,41.700888,-88.233683,,,test,active,well,,,,2015-04-20,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44691,Braidwood Dunes-Savanna Nature Pres ESSE-15-04,Braidwood Dunes-Savanna Nature Pres,ESSE-15-04,IL State Geological Survey,197,Will,,41.249752,-88.204647,,,test,active,well,,,,2015-04-21,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44692,Kankakee Sands Preserve WILM-15-03,Kankakee Sands Preserve,WILM-15-03,IL State Geological Survey,197,Will,,41.26169,-88.164944,,,test,active,well,,,,2015-04-21,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44693,Hammel Woods PLAI-15-01,Hammel Woods,PLAI-15-01,IL State Geological Survey,197,Will,,41.526237,-88.194941,,,test,active,well,,,,2015-04-21,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44694,Hammel Woods PLAI-15-02,Hammel Woods,PLAI-15-02,IL State Geological Survey,197,Will,,41.522926,-88.195459,,,test,active,well,,,,2015-04-21,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44695,Hammel Woods PLAI-15-03,Hammel Woods,PLAI-15-03,IL State Geological Survey,197,Will,,41.535441,-88.189877,,,test,active,well,,,,2015-04-21,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44696,Hammel Woods PLAI-15-04,Hammel Woods,PLAI-15-04,IL State Geological Survey,197,Will,,41.536463,-88.183536,,,test,active,well,,,,2015-04-21,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44757,Riverview Farmstead Preserve NORM-15-02,Riverview Farmstead Preserve,NORM-15-02,IL State Geological Survey,197,Will,,41.677294,-88.187171,,,test,active,well,,,,2015-04-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44758,Riverview Farmstead Preserve NORM-15-03,Riverview Farmstead Preserve,NORM-15-03,IL State Geological Survey,197,Will,,41.659908,-88.184831,,,test,active,well,,,,2015-04-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44759,Riverview Farmstead Preserve NORM-15-04,Riverview Farmstead Preserve,NORM-15-04,IL State Geological Survey,197,Will,,41.66693,-88.18438,,,test,active,well,,,,2015-04-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44760,Caton Farm Preserve PLAI-15-05,Caton Farm Preserve,PLAI-15-05,IL State Geological Survey,197,Will,,41.565435,-88.191627,,,test,active,well,,,,2015-04-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44761,Rock Run Preserve PLAI-15-06,Rock Run Preserve,PLAI-15-06,IL State Geological Survey,197,Will,,41.53781,-88.173441,,,test,active,well,,,,2015-04-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44762,Rock Run Preserve PLAI-15-07,Rock Run Preserve,PLAI-15-07,IL State Geological Survey,197,Will,,41.543214,-88.161651,,,test,active,well,,,,2015-04-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44763,Prairie Bluff Preserve JOLI-15-01,Prairie Bluff Preserve,JOLI-15-01,IL State Geological Survey,197,Will,,41.594158,-88.108751,,,test,active,well,,,,2015-04-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44764,Whalon Lake ROME-15-04,Whalon Lake,ROME-15-04,IL State Geological Survey,197,Will,,41.713709,-88.096548,,,test,active,well,,,,2015-04-23,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44765,Lambs Woods JOLI-15-02,Lambs Woods,JOLI-15-02,IL State Geological Survey,197,Will,,41.568806,-88.028603,,,test,active,well,,,,2015-04-23,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44766,Sugar Creek Preserve ELWO-15-02,Sugar Creek Preserve,ELWO-15-02,IL State Geological Survey,197,Will,,41.496138,-88.030122,,,test,active,well,,,,2015-04-23,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44837,John Wesley Presreve SYME-15-02,John Wesley Presreve,SYME-15-02,IL State Geological Survey,197,Will,,41.277661,-88.023115,,,test,active,well,,,,2015-04-23,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44838,Dolohue Grove Preserve SYME-15-03,Dolohue Grove Preserve,SYME-15-03,IL State Geological Survey,197,Will,,41.259056,-88.043004,,,test,active,well,,,,2015-04-23,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44839,Kankakee Sands Preserve WILM-15-04,Kankakee Sands Preserve,WILM-15-04,IL State Geological Survey,197,Will,,41.275869,-88.151565,,,test,active,well,,,,2015-04-24,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44840,Forked Creek Preserve SYME-15-04,Forked Creek Preserve,SYME-15-04,IL State Geological Survey,197,Will,,41.276984,-88.121129,,,test,active,well,,,,2015-04-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44841,Forked Creek Preserve SYME-15-05,Forked Creek Preserve,SYME-15-05,IL State Geological Survey,197,Will,,41.29232,-88.122344,,,test,active,well,,,,2015-04-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44842,Donohue Grove Preserve SYME-15-06,Donohue Grove Preserve,SYME-15-06,IL State Geological Survey,197,Will,,41.257144,-88.054173,,,test,active,well,,,,2015-04-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44843,Hickory Creek Preserve MOKE-15-05,Hickory Creek Preserve,MOKE-15-05,IL State Geological Survey,197,Will,,41.508829,-87.905356,,,test,active,well,,,,2015-04-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44844,Forked Creek Preserve SYME-15-07,Forked Creek Preserve,SYME-15-07,IL State Geological Survey,197,Will,,41.276451,-88.105024,,,test,active,well,,,,2015-04-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44845,Hickory Creek Preserve MOKE-15-06,Hickory Creek Preserve,MOKE-15-06,IL State Geological Survey,197,Will,,41.512374,-87.925646,,,test,active,well,,,,2015-04-29,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-44846,Sugar Creek Preserve ELWO-15-03,Sugar Creek Preserve,ELWO-15-03,IL State Geological Survey,197,Will,,41.483403,-88.045287,,,test,active,well,,,,2015-04-29,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45511,"Beecher, Village of BEECE-15-1","Beecher, Village of",BEECE-15-1,IL State Geological Survey,197,Will,,41.34143,-87.59837,,,test,active,well,,,,2015-07-06,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45512,"Oldendorf, Melvin DYER-15-04","Oldendorf, Melvin",DYER-15-04,IL State Geological Survey,197,Will,,41.38399,-87.54008,,,test,active,well,,,,2015-07-08,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45513,"Oldendorf, Melvin DYER-15-05","Oldendorf, Melvin",DYER-15-05,IL State Geological Survey,197,Will,,41.43436,-87.538738,,,test,active,well,,,,2015-07-20,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45748,Huyck's Grove Preserve WILT-16-03,Huyck's Grove Preserve,WILT-16-03,IL State Geological Survey,197,Will,,41.301075,-87.919577,,,test,active,well,,,,2016-04-11,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45749,Huyck's Grove Preserve WILT-16-04,Huyck's Grove Preserve,WILT-16-04,IL State Geological Survey,197,Will,,41.301058,-87.919596,,,test,active,well,,,,2016-04-11,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45750,Huyck's Grove Preserve WILT-16-05,Huyck's Grove Preserve,WILT-16-05,IL State Geological Survey,197,Will,,41.301082,-87.918921,,,test,active,well,,,,2016-04-11,,17,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45751,Huyck's Grove Preserve WILT-16-06,Huyck's Grove Preserve,WILT-16-06,IL State Geological Survey,197,Will,,41.300928,-87.919256,,,test,active,well,,,,2016-04-11,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45752,Huyck's Grove Preserve WILT-16-07,Huyck's Grove Preserve,WILT-16-07,IL State Geological Survey,197,Will,,41.301193,-87.91787,,,test,active,well,,,,2016-04-11,,17,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45753,Huyck's Grove Preserve WILT-16-08,Huyck's Grove Preserve,WILT-16-08,IL State Geological Survey,197,Will,,41.301314,-87.917216,,,test,active,well,,,,2016-04-11,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45754,Huyck's Grove Preserve WILT-16-09,Huyck's Grove Preserve,WILT-16-09,IL State Geological Survey,197,Will,,41.301279,-87.916535,,,test,active,well,,,,2016-04-11,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45755,Huyck's Grove Preserve WILT-16-10,Huyck's Grove Preserve,WILT-16-10,IL State Geological Survey,197,Will,,41.301347,-87.915351,,,test,active,well,,,,2016-04-12,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45756,Huyck's Grove Preserve WILT-16-11,Huyck's Grove Preserve,WILT-16-11,IL State Geological Survey,197,Will,,41.301397,-87.914637,,,test,active,well,,,,2016-04-12,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45757,Huyck's Grove Preserve WILT-16-12,Huyck's Grove Preserve,WILT-16-12,IL State Geological Survey,197,Will,,41.301433,-87.913987,,,test,active,well,,,,2016-04-12,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45758,Huyck's Grove Preserve WILT-16-13,Huyck's Grove Preserve,WILT-16-13,IL State Geological Survey,197,Will,,41.30266,-87.914564,,,test,active,well,,,,2016-04-13,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45759,Huyck's Grove Preserve WILT-16-14,Huyck's Grove Preserve,WILT-16-14,IL State Geological Survey,197,Will,,41.302699,-87.913737,,,test,active,well,,,,2016-04-13,,26,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45760,Huyck's Grove Preserve WILT-16-15,Huyck's Grove Preserve,WILT-16-15,IL State Geological Survey,197,Will,,41.302686,-87.912747,,,test,active,well,,,,2016-04-13,,28,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45761,Huyck's Grove Preserve WILT-16-16,Huyck's Grove Preserve,WILT-16-16,IL State Geological Survey,197,Will,,41.302136,-87.913331,,,test,active,well,,,,2016-04-13,,27,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45762,Huyck's Grove Preserve WILT-16-17,Huyck's Grove Preserve,WILT-16-17,IL State Geological Survey,197,Will,,41.302121,-87.914127,,,test,active,well,,,,2016-04-13,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45763,Huyck's Grove Preserve WILT-16-18,Huyck's Grove Preserve,WILT-16-18,IL State Geological Survey,197,Will,,41.29956,-87.907022,,,test,active,well,,,,2016-04-13,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45764,Huyck's Grove Preserve WILT-16-19,Huyck's Grove Preserve,WILT-16-19,IL State Geological Survey,197,Will,,41.299396,-87.904721,,,test,active,well,,,,2016-04-13,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45765,Huyck's Grove Preserve WILT-16-20,Huyck's Grove Preserve,WILT-16-20,IL State Geological Survey,197,Will,,41.299594,-87.903624,,,test,active,well,,,,2016-04-13,,17,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45766,Huyck's Grove Preserve WILT-16-21,Huyck's Grove Preserve,WILT-16-21,IL State Geological Survey,197,Will,,41.299418,-87.902361,,,test,active,well,,,,2016-04-13,,13,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45767,Huyck's Grove Preserve WILT-16-22,Huyck's Grove Preserve,WILT-16-22,IL State Geological Survey,197,Will,,41.309042,-87.900894,,,test,active,well,,,,2016-04-14,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45768,Huyck's Grove Preserve WILT-16-23,Huyck's Grove Preserve,WILT-16-23,IL State Geological Survey,197,Will,,41.309399,-87.901329,,,test,active,well,,,,2016-04-14,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45769,Huyck's Grove Preserve WILT-16-24,Huyck's Grove Preserve,WILT-16-24,IL State Geological Survey,197,Will,,41.30972,-87.901752,,,test,active,well,,,,2016-04-14,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45770,Huyck's Grove Preserve WILT-16-25,Huyck's Grove Preserve,WILT-16-25,IL State Geological Survey,197,Will,,41.310068,-87.902163,,,test,active,well,,,,2016-04-14,,13,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45771,Huyck's Grove Preserve WILT-16-26,Huyck's Grove Preserve,WILT-16-26,IL State Geological Survey,197,Will,,41.310622,-87.902816,,,test,active,well,,,,2016-04-14,,10,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45772,Huyck's Grove Preserve WILT-16-27,Huyck's Grove Preserve,WILT-16-27,IL State Geological Survey,197,Will,,41.309729,-87.901752,,,test,active,well,,,,2016-04-14,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45773,Huyck's Grove Preserve WILT-16-28,Huyck's Grove Preserve,WILT-16-28,IL State Geological Survey,197,Will,,41.309408,-87.901329,,,test,active,well,,,,2016-04-14,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45774,Huyck's Grove Preserve WILT-16-29,Huyck's Grove Preserve,WILT-16-29,IL State Geological Survey,197,Will,,41.310631,-87.902816,,,test,active,well,,,,2016-04-14,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45775,Huyck's Grove Preserve WILT-16-30,Huyck's Grove Preserve,WILT-16-30,IL State Geological Survey,197,Will,,41.299473,-87.904776,,,test,active,well,,,,2016-04-14,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45776,Huyck's Grove Preserve WILT-16-31,Huyck's Grove Preserve,WILT-16-31,IL State Geological Survey,197,Will,,41.299478,-87.903008,,,test,active,well,,,,2016-04-14,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45777,Huyck's Grove Preserve WILT-16-32,Huyck's Grove Preserve,WILT-16-32,IL State Geological Survey,197,Will,,41.302755,-87.913529,,,test,active,well,,,,2016-04-14,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45778,Hickory Creek Preserve MOKE-16-12,Hickory Creek Preserve,MOKE-16-12,IL State Geological Survey,197,Will,,41.50755,-87.885521,,,test,active,well,,,,2016-05-25,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45781,Kankakee Sands Preserve WILM-16-05,Kankakee Sands Preserve,WILM-16-05,IL State Geological Survey,197,Will,,41.270749,-88.152071,,,test,active,well,,,,2016-05-02,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45782,Kankakee Sands Preserve WILM-16-06,Kankakee Sands Preserve,WILM-16-06,IL State Geological Survey,197,Will,,41.270836,-88.152995,,,test,active,well,,,,2016-05-02,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45783,Kankakee Sands Preserve WILM-16-07,Kankakee Sands Preserve,WILM-16-07,IL State Geological Survey,197,Will,,41.270837,-88.153112,,,test,active,well,,,,2016-07-08,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45784,Kankakee Sands Preserve WILM-16-08,Kankakee Sands Preserve,WILM-16-08,IL State Geological Survey,197,Will,,41.270787,-88.151788,,,test,active,well,,,,2016-07-08,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45785,Kankakee Sands Preserve WILM-16-09,Kankakee Sands Preserve,WILM-16-09,IL State Geological Survey,197,Will,,41.271028,-88.154121,,,test,active,well,,,,2016-05-24,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45786,Kankakee Sands Preserve WILM-16-10,Kankakee Sands Preserve,WILM-16-10,IL State Geological Survey,197,Will,,41.271388,-88.15489,,,test,active,well,,,,2016-05-24,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45787,Kankakee Sands Preserve WILM-16-11,Kankakee Sands Preserve,WILM-16-11,IL State Geological Survey,197,Will,,41.271742,-88.15633,,,test,active,well,,,,2016-05-24,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45788,Kankakee Sands Preserve WILM-16-12,Kankakee Sands Preserve,WILM-16-12,IL State Geological Survey,197,Will,,41.271742,-88.15633,,,test,active,well,,,,2016-05-24,,17,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45789,Kankakee Sands Preserve WILM-16-13,Kankakee Sands Preserve,WILM-16-13,IL State Geological Survey,197,Will,,41.271629,-88.157761,,,test,active,well,,,,2016-05-24,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45790,Kankakee Sands Preserve WILM-16-14,Kankakee Sands Preserve,WILM-16-14,IL State Geological Survey,197,Will,,41.271383,-88.159745,,,test,active,well,,,,2016-05-24,,23,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45791,Kankakee Sands Preserve WILM-16-15,Kankakee Sands Preserve,WILM-16-15,IL State Geological Survey,197,Will,,41.271344,-88.161026,,,test,active,well,,,,2016-05-24,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45792,Messenger Woods Nature Preserve MOKE-16-07,Messenger Woods Nature Preserve,MOKE-16-07,IL State Geological Survey,197,Will,,41.58454,-87.959825,,,test,active,well,,,,2016-05-25,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45793,Messenger Woods Nature Preserve MOKE-16-08,Messenger Woods Nature Preserve,MOKE-16-08,IL State Geological Survey,197,Will,,41.584562,-87.959806,,,test,active,well,,,,2016-05-25,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45794,Messenger Woods Nature Preserve MOKE-16-09,Messenger Woods Nature Preserve,MOKE-16-09,IL State Geological Survey,197,Will,,41.580677,-87.948976,,,test,active,well,,,,2016-05-25,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45795,Hadley Valley JOLI-16-03,Hadley Valley,JOLI-16-03,IL State Geological Survey,197,Will,,41.554096,-88.007494,,,test,active,well,,,,2016-05-25,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45796,Hadley Valley MOKE-16-10,Hadley Valley,MOKE-16-10,IL State Geological Survey,197,Will,,41.55729,-87.997042,,,test,active,well,,,,2016-05-25,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45797,Hickory Creek Preserve MOKE-16-11,Hickory Creek Preserve,MOKE-16-11,IL State Geological Survey,197,Will,,41.509538,-87.885842,,,test,active,well,,,,2016-05-25,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45798,Messenger Woods Nature Preserve MOKE-16-13,Messenger Woods Nature Preserve,MOKE-16-13,IL State Geological Survey,197,Will,,41.580554,-87.948951,,,test,active,well,,,,2016-07-27,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45948,Messenger Woods Nature Preserve MOKE-16-14,Messenger Woods Nature Preserve,MOKE-16-14,IL State Geological Survey,197,Will,,41.580343,-87.950463,,,test,active,well,,,,2016-08-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45949,Will County Forest Preserve MOKE-16-15,Will County Forest Preserve,MOKE-16-15,IL State Geological Survey,197,Will,,41.548824,-88.001337,,,test,active,well,,,,2016-08-03,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45950,Messenger March Preserve MOKE-16-16,Messenger March Preserve,MOKE-16-16,IL State Geological Survey,197,Will,,41.585385,-87.92553,,,test,active,well,,,,2016-08-23,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-45951,Hadley Valley JOLI-16-04,Hadley Valley,JOLI-16-04,IL State Geological Survey,197,Will,,41.554193,-88.007318,,,test,active,well,,,,2016-08-29,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46059,John Cerutti Farm SYME-17-08,John Cerutti Farm,SYME-17-08,IL State Geological Survey,197,Will,,41.322472,-88.023237,,,test,active,well,,,,2017-04-18,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46060,John Cerutti Farm SYME-17-09,John Cerutti Farm,SYME-17-09,IL State Geological Survey,197,Will,,41.32302,-88.023279,,,test,active,well,,,,2017-04-18,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46061,John Cerutti Farm SYME-17-10,John Cerutti Farm,SYME-17-10,IL State Geological Survey,197,Will,,41.323547,-88.023289,,,test,active,well,,,,2017-04-18,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46062,John Cerutti Farm SYME-17-11,John Cerutti Farm,SYME-17-11,IL State Geological Survey,197,Will,,41.324128,-88.023308,,,test,active,well,,,,2017-04-18,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46063,John Cerutti Farm SYME-17-12,John Cerutti Farm,SYME-17-12,IL State Geological Survey,197,Will,,41.32451,-88.023328,,,test,active,well,,,,2017-04-18,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46064,John Cerutti Farm SYME-17-13,John Cerutti Farm,SYME-17-13,IL State Geological Survey,197,Will,,41.325034,-88.023341,,,test,active,well,,,,2017-04-18,,18,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46065,John Cerutti Farm SYME-17-14,John Cerutti Farm,SYME-17-14,IL State Geological Survey,197,Will,,41.323423,-88.023305,,,test,active,well,,,,2017-04-18,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46066,John Cerutti Farm,John Cerutti Farm,,IL State Geological Survey,197,Will,,41.323538,-88.022603,,,test,active,well,,,,2017-04-18,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46067,John Cerutti Farm SYME-17-16,John Cerutti Farm,SYME-17-16,IL State Geological Survey,197,Will,,41.323548,-88.023931,,,test,active,well,,,,2017-04-18,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46068,John Cerutti Farm SYME-17-17,John Cerutti Farm,SYME-17-17,IL State Geological Survey,197,Will,,41.322534,-88.02328,,,test,active,well,,,,2017-04-18,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46069,Thorn Creek Headwaters Preserve STEG-17-07,Thorn Creek Headwaters Preserve,STEG-17-07,IL State Geological Survey,197,Will,,41.437951,-87.723932,,,test,active,well,,,,2017-04-19,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46070,Thorn Creek Headwaters Preserve STEG-17-08,Thorn Creek Headwaters Preserve,STEG-17-08,IL State Geological Survey,197,Will,,41.437953,-87.72393,,,test,active,well,,,,2017-04-19,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46071,Thorn Creek Headwaters Preserve STEG-17-09,Thorn Creek Headwaters Preserve,STEG-17-09,IL State Geological Survey,197,Will,,41.437956,-87.719039,,,test,active,well,,,,2017-04-19,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46072,John Cerutti Farm SYME-17-18,John Cerutti Farm,SYME-17-18,IL State Geological Survey,197,Will,,41.322463,-88.022188,,,test,active,well,,,,2017-04-19,,14,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46073,John Cerutti Farm SYME-17-19,John Cerutti Farm,SYME-17-19,IL State Geological Survey,197,Will,,41.323351,-88.025306,,,test,active,well,,,,2017-04-19,,9,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46074,Thorn Creek Headwaters Preserve STEG-17-10,Thorn Creek Headwaters Preserve,STEG-17-10,IL State Geological Survey,197,Will,,41.437884,-87.719179,,,test,active,well,,,,2017-05-08,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46075,Thorn Creek Headwaters Preserve STEG-17-11,Thorn Creek Headwaters Preserve,STEG-17-11,IL State Geological Survey,197,Will,,41.437875,-87.718911,,,test,active,well,,,,2017-05-08,,51,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46076,Thorn Creek Headwaters Preserve STEG-17-12,Thorn Creek Headwaters Preserve,STEG-17-12,IL State Geological Survey,197,Will,,41.437859,-87.718572,,,test,active,well,,,,2017-05-08,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46077,Thorn Creek Headwaters Preserve STEG-17-13,Thorn Creek Headwaters Preserve,STEG-17-13,IL State Geological Survey,197,Will,,41.437829,-87.718254,,,test,active,well,,,,2017-05-08,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46078,Thorn Creek Headwaters Preserve STEG-17-14,Thorn Creek Headwaters Preserve,STEG-17-14,IL State Geological Survey,197,Will,,41.437795,-87.717739,,,test,active,well,,,,2017-05-08,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46079,Thorn Creek Headwaters Preserve STEG-17-15,Thorn Creek Headwaters Preserve,STEG-17-15,IL State Geological Survey,197,Will,,41.437827,-87.717757,,,test,active,well,,,,2017-05-08,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46080,Barry Bultema Farm (Eagle Lake) BEECE-17-2,Barry Bultema Farm (Eagle Lake),BEECE-17-2,IL State Geological Survey,197,Will,,41.358498,-87.540908,,,test,active,well,,,,2017-05-17,,48,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46081,Barry Bultema Farm (Eagle Lake) BEECE-17-3,Barry Bultema Farm (Eagle Lake),BEECE-17-3,IL State Geological Survey,197,Will,,41.358413,-87.541659,,,test,active,well,,,,2017-05-17,,51,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46082,Barry Bultema Farm (Eagle Lake) BEECE-17-4,Barry Bultema Farm (Eagle Lake),BEECE-17-4,IL State Geological Survey,197,Will,,41.358449,-87.542427,,,test,active,well,,,,2017-05-17,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46083,Barry Bultema Farm (Eagle Lake) BEECE-17-5,Barry Bultema Farm (Eagle Lake),BEECE-17-5,IL State Geological Survey,197,Will,,41.35847,-87.543399,,,test,active,well,,,,2017-05-17,,51,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46084,Barry Bultema Farm (Eagle Lake) BEECE-17-6,Barry Bultema Farm (Eagle Lake),BEECE-17-6,IL State Geological Survey,197,Will,,41.358493,-87.5434,,,test,active,well,,,,2017-05-17,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46085,Barry Bultema Farm (Eagle Lake) BEEC-17-07,Barry Bultema Farm (Eagle Lake),BEEC-17-07,IL State Geological Survey,197,Will,,41.358473,-87.543836,,,test,active,well,,,,2017-05-18,,59,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46086,Barry Bultema Farm (Eagle Lake) BEECE-17-8,Barry Bultema Farm (Eagle Lake),BEECE-17-8,IL State Geological Survey,197,Will,,41.358442,-87.542462,,,test,active,well,,,,2017-05-18,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46087,Barry Bultema Farm (Eagle Lake) BEECE-17-9,Barry Bultema Farm (Eagle Lake),BEECE-17-9,IL State Geological Survey,197,Will,,41.358439,-87.541674,,,test,active,well,,,,2017-05-18,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46088,Barry Bultema Farm (Eagle Lake) BEEC-17-10,Barry Bultema Farm (Eagle Lake),BEEC-17-10,IL State Geological Survey,197,Will,,41.358535,-87.540919,,,test,active,well,,,,2017-05-18,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46146,Barry Bultema Farm (Eagle Lake) BEEC-17-11,Barry Bultema Farm (Eagle Lake),BEEC-17-11,IL State Geological Survey,197,Will,,41.359273,-87.538632,,,test,active,well,,,,2017-08-07,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46147,Barry Bultema Farm (Eagle Lake) BEEC-17-12,Barry Bultema Farm (Eagle Lake),BEEC-17-12,IL State Geological Survey,197,Will,,41.363221,-87.543913,,,test,active,well,,,,2017-08-09,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46148,Barry Bultema Farm (Eagle Lake) BEEC-17-13,Barry Bultema Farm (Eagle Lake),BEEC-17-13,IL State Geological Survey,197,Will,,41.370549,-87.538952,,,test,active,well,,,,2017-08-10,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46149,"Herlitz, William BEEC-17-14","Herlitz, William",BEEC-17-14,IL State Geological Survey,197,Will,,41.309088,-87.528872,,,test,active,well,,,,2017-08-14,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46150,Monee Reservoir FRAN-17-02,Monee Reservoir,FRAN-17-02,IL State Geological Survey,197,Will,,41.392685,-87.765544,,,test,active,well,,,,2017-08-16,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46151,Vanderbilt Marshall BEEC-17-15,Vanderbilt Marshall,BEEC-17-15,IL State Geological Survey,197,Will,,41.361067,-87.57523,,,test,active,well,,,,2017-08-17,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46156,"Mulder, David W. BEEW-17-02","Mulder, David W.",BEEW-17-02,IL State Geological Survey,197,Will,,41.2983,-87.632533,,,test,active,well,,,,2017-08-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46157,Prairie Bluff Preserve JOLI-17-05,Prairie Bluff Preserve,JOLI-17-05,IL State Geological Survey,197,Will,,41.581693,-88.090744,,,test,active,well,,,,2017-08-22,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46645,Steg 18-16,Steg 18-16,,IL Department of Transportation,197,Will,,41.437905,-87.719021,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-46775,"Fisher J-2, 266 Bull. 51","Fisher J-2, 266 Bull. 51",,,197,Will,,41.560821,-88.038532,,,test,active,well,,,,,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-47246,CPT-ISGS PowerProbe DYER-22-05,CPT-ISGS PowerProbe,DYER-22-05,IL State Geological Survey,197,Will,,41.434458,-87.541335,,,test,active,well,,,,2022-03-15,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-47247,CPT-ISGS PowerProbe DYER-22-04,CPT-ISGS PowerProbe,DYER-22-04,IL State Geological Survey,197,Will,,41.384238,-87.540251,,,test,active,well,,,,2022-03-15,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-47248,CPT-ISGS PowerProbe DYER-22-03,CPT-ISGS PowerProbe,DYER-22-03,IL State Geological Survey,197,Will,,41.418471,-87.578175,,,test,active,well,,,,2022-03-15,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-47249,CPT-ISGS PowerProbe DYER-22-02,CPT-ISGS PowerProbe,DYER-22-02,IL State Geological Survey,197,Will,,41.391989,-87.611562,,,test,active,well,,,,2022-03-15,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-47323,Borehole 1,Borehole,1,"Geocore, Inc.",197,Will,,41.652763,-88.030415,,,test,active,well,,,,2012-02-10,,646,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-47324,Borehole 2,Borehole,2,"Geocore, Inc.",197,Will,,41.653439,-88.028469,,,test,active,well,,,,2012-02-10,,646,0,Illinois State Geological Survey (ILOIL),0
+IL,12-197-47325,Borehole 3,Borehole,3,"Geocore, Inc.",197,Will,,41.651665,-88.032468,,,test,active,well,,,,2012-02-10,,,0,Illinois State Geological Survey (ILOIL),0

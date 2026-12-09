@@ -1,0 +1,810 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-099-00012,Marseilles Dam 5,Marseilles Dam,5,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,51,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00026,Clegg Howard,Clegg Howard,,"Bolliger, John & Sons",099,LaSalle,,41.000923,-88.950628,,,gas,active,well,,,,,,226,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00040,Peru Beer Co 8,Peru Beer Co,8,Peru Beer Co,099,LaSalle,,41.326927,-89.109422,,,unknown,unknown,oth,,,,,,1509,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00047,South Farm Well,South Farm Well,,Deer Park,099,LaSalle,,41.289095,-89.023188,,,unknown,unknown,oth,,,,1912-01-01,,192,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00101,9,,9,LaSalle Cnty. Carb-Coal,099,LaSalle,,41.328253,-89.057686,,,unknown,unknown,oth,,,,1904-08-01,,319,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00102,Dzincioel,Dzincioel,,Alco Oil & Gas Corp.,099,LaSalle,,41.333668,-89.069676,,,other,dry,plug,,,,,,370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00105,Ill Zinc Co Well,Ill Zinc Co Well,,IL Zinc Co.,099,LaSalle,,41.326886,-89.113022,,,test,active,well,,,,1915-01-01,,1828,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00119,Strawn G B,Strawn G B,,Schomas J C Co,099,LaSalle,,41.339478,-88.911858,,,unknown,unknown,oth,,,,,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00123,Entis 2,Entis,2,Truax Traer Coal Co.,099,LaSalle,,41.30181,-88.918431,,,unknown,unknown,oth,,,,1947-05-01,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00126,Watts W A,Watts W A,,Alco Oil & Gas Corp.,099,LaSalle,,41.294048,-88.873444,,,unknown,unknown,oth,,,,,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00152,U S Engineers 2,U S Engineers,2,Cater William,099,LaSalle,,41.323136,-88.702948,,,unknown,unknown,oth,,,,1932-01-01,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00157,,,,St. Paul & Bracville,099,LaSalle,,41.398211,-89.123585,,,unknown,unknown,oth,,,,,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00165,10,,10,"Breit, Fred D.",099,LaSalle,,41.38673,-88.788775,,,unknown,unknown,oth,,,,1900-01-01,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00182,,,,,099,LaSalle,,41.395397,-88.946731,,,unknown,unknown,oth,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00189,,,,,099,LaSalle,,41.378215,-88.99148,,,unknown,unknown,oth,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00192,,,,,099,LaSalle,,41.368476,-88.972937,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00193,,,,,099,LaSalle,,41.36862,-88.982547,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00194,,,,,099,LaSalle,,41.368476,-88.972937,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00195,,,,,099,LaSalle,,41.36855,-88.977742,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00196,,,,,099,LaSalle,,41.368585,-88.980143,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00197,,,,,099,LaSalle,,41.368639,-88.983748,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00198,,,,,099,LaSalle,,41.359532,-88.983798,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00199,,,,,099,LaSalle,,41.361257,-88.976557,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00200,,,,,099,LaSalle,,41.354018,-88.980206,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00202,,,,,099,LaSalle,,41.354048,-88.982621,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00204,,,,,099,LaSalle,,41.354031,-88.98141,,,unknown,unknown,oth,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00205,,,,,099,LaSalle,,41.352314,-88.989883,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00207,,,,,099,LaSalle,,41.349926,-88.980237,,,unknown,unknown,oth,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00208,,,,,099,LaSalle,,41.343134,-88.982714,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00209,,,,,099,LaSalle,,41.341198,-88.973044,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00210,,,,,099,LaSalle,,41.339378,-88.973058,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00211,,,,,099,LaSalle,,41.351202,-88.972971,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00212,,,,,099,LaSalle,,41.339497,-88.982746,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00287,Sixt 1,Sixt,1,Northern Illinois Gas Co.,099,LaSalle,,41.059475,-88.949705,,,storage,active,oth,,,,,,2426,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00300,"Miller, Anna 1","Miller, Anna",1,Lawinger R W,099,LaSalle,,41.625586,-88.715759,,,other,dry,plug,1203,1957-05-27,,1957-07-04,,3659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00301,Clegg Howard P,Clegg Howard P,,,099,LaSalle,,41.000762,-88.952817,,,oil,active,well,,,,,,912,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00324,Wilsman 2,Wilsman,2,Alco Oil & Gas Corp.,099,LaSalle,,41.164906,-88.933067,,,unknown,unknown,oth,,,,1900-01-01,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00325,Wilsman Farm 3,Wilsman Farm,3,Alco Oil & Gas Corp.,099,LaSalle,,41.1702,-88.94052,,,unknown,unknown,oth,,,,,,64,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00326,Swift W S,Swift W S,,,099,LaSalle,,41.165586,-88.905431,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00327,,,,Vulcan Detinning Co,099,LaSalle,,41.140367,-88.848833,,,unknown,unknown,oth,,,,,,563,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00332,Streator Damsite 1,Streator Damsite,1,"Waterways, Div. of",099,LaSalle,,41.134365,-88.863766,,,test,active,well,,,,1941-12-01,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00333,Streator Damsite 2,Streator Damsite,2,"Waterways, Div. of",099,LaSalle,,41.134365,-88.863766,,,test,active,well,,,,1941-12-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00334,Streator Damsite 3,Streator Damsite,3,"Waterways, Div. of",099,LaSalle,,41.134365,-88.863766,,,test,active,well,,,,1941-12-01,,31,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00343,Hagerty E M,Hagerty E M,,,099,LaSalle,,41.135241,-88.924779,,,unknown,unknown,oth,,,,,,96,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00344,Ransom City Well 2,Ransom City Well,2,Layne North-Central,099,LaSalle,,41.155706,-88.651952,,,test,active,well,,,,1932-01-01,,831,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00346,Brady,Brady,,White Wilbur C,099,LaSalle,,41.145874,-88.591687,,,other,dry,plug,,,,,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00348,16,,16,LaSalle Cnty. Carb-Coal,099,LaSalle,,41.267491,-89.12404,,,unknown,unknown,oth,,,,1905-10-01,,121,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00349,17,,17,LaSalle Cnty. Carb-Coal,099,LaSalle,,41.267975,-89.123427,,,unknown,unknown,oth,,,,,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00350,18,,18,LaSalle Cnty. Carb-Coal,099,LaSalle,,41.266989,-89.122201,,,unknown,unknown,oth,,,,1905-11-01,,122,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00351,19,,19,LaSalle Cnty. Carb-Coal,099,LaSalle,,41.267472,-89.121588,,,unknown,unknown,oth,,,,,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00352,20,,20,LaSalle Cnty. Carb-Coal,099,LaSalle,,41.267965,-89.122199,,,unknown,unknown,oth,,,,1905-11-01,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00363,3,,3,LaSalle Cnty. Carb-Coal,099,LaSalle,,41.238283,-89.121719,,,unknown,unknown,oth,,,,1900-01-01,,332,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00370,Dauber L,Dauber L,,"Bolliger, John & Sons",099,LaSalle,,41.232848,-89.053578,,,unknown,unknown,oth,,,,1940-08-01,,206,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00377,Bailey Falls Damsite 1,Bailey Falls Damsite,1,U S Engineering Dept,099,LaSalle,,41.273695,-89.035529,,,test,active,well,,,,1945-01-01,,61,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00378,Bailey Falls Damsite 2,Bailey Falls Damsite,2,U S Engineering Dept,099,LaSalle,,41.273695,-89.035529,,,test,active,well,,,,1945-01-01,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00379,Bailey Falls Damsite 3,Bailey Falls Damsite,3,U S Engineering Dept,099,LaSalle,,41.273695,-89.035529,,,test,active,well,,,,1945-01-01,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00380,Bailey Falls Damsite 4,Bailey Falls Damsite,4,U S Engineering Dept,099,LaSalle,,41.275537,-89.035517,,,test,active,well,,,,1945-01-01,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00381,Bailey Falls Damsite 5,Bailey Falls Damsite,5,U S Engineering Dept,099,LaSalle,,41.273695,-89.035529,,,test,active,well,,,,1945-01-01,,55,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00382,Bailey Falls Damsite 6,Bailey Falls Damsite,6,U S Engineering Dept,099,LaSalle,,41.273695,-89.035529,,,test,active,well,,,,1945-01-01,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00383,Bottomley John 1,Bottomley John,1,Ottawa Oil & Gas Co,099,LaSalle,,41.261611,-89.02487,,,other,dry,plug,,,,,,527,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00384,Sage Estate 1,Sage Estate,1,Hanna A D,099,LaSalle,,41.260614,-89.016845,,,other,dry,plug,,,,1941-09-01,,558,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00385,Studebaker Rueben D,Studebaker Rueben D,,Vermilion & LaSalle Oil,099,LaSalle,,41.251537,-88.992358,,,unknown,unknown,oth,,,,,,978,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00386,Bradish Si,Bradish Si,,"Bolliger, John & Sons",099,LaSalle,,41.256929,-88.97526,,,unknown,unknown,oth,,,,1934-01-01,,291,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00396,Walter Roy,Walter Roy,,,099,LaSalle,,41.239866,-88.857334,,,gas,active,well,,,,,,137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00418,Gordon Jim,Gordon Jim,,Gordon Jim,099,LaSalle,,41.216068,-88.69326,,,unknown,unknown,oth,,,,1903-01-01,,605,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00426,2,,2,LaSalle Cnty. Carb-Coal,099,LaSalle,,41.364141,-89.106051,,,unknown,unknown,oth,,,,1904-03-01,,97,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00427,Sale Wm Sr,Sale Wm Sr,,,099,LaSalle,,41.360764,-89.148224,,,other,dry,plug,,,,,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00430,13,,13,LaSalle Cnty. Carb-Coal,099,LaSalle,,41.324593,-89.062538,,,unknown,unknown,oth,,,,1904-10-01,,136,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00432,Smith Dr 1,Smith Dr,1,Alco Oil & Gas Corp.,099,LaSalle,,41.333758,-89.05041,,,unknown,unknown,oth,,,,,,332,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00433,Smith Dr 2,Smith Dr,2,Alco Oil & Gas Corp.,099,LaSalle,,41.333758,-89.05041,,,unknown,unknown,oth,,,,1900-01-01,,529,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00435,11,,11,Mathiessen & Hegeler,099,LaSalle,,41.325316,-89.082948,,,unknown,unknown,oth,,,,,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00436,12,,12,LaSalle Cnty. Carb-Coal,099,LaSalle,,41.324525,-89.072162,,,unknown,unknown,oth,,,,1904-10-01,,33,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00439,4,,4,Mathiessen & Hegeler,099,LaSalle,,41.326147,-89.093763,,,unknown,unknown,oth,,,,,,96,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00440,5,,5,Mathiessen & Hegeler,099,LaSalle,,41.324979,-89.086824,,,unknown,unknown,oth,,,,1900-01-01,,93,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00441,28,,28,Mathiessen & Hegeler,099,LaSalle,,41.325227,-89.094972,,,unknown,unknown,oth,,,,,,86,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00442,116,,116,Mathiessen & Hegeler,099,LaSalle,,41.324313,-89.096173,,,unknown,unknown,oth,,,,1900-01-01,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00444,City Well Of Peru 4,City Well Of Peru,4,Hambrecht H W,099,LaSalle,,41.324723,-89.12208,,,unknown,unknown,oth,,,,,,1506,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00454,Larsen Andy,Larsen Andy,,Alco Oil & Gas Corp.,099,LaSalle,,41.442404,-88.693417,,,unknown,unknown,oth,,,,,,185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00459,Rosdale John,Rosdale John,,Alco Oil & Gas Corp.,099,LaSalle,,41.45383,-88.652763,,,unknown,unknown,oth,,,,1900-01-01,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00460,Norwick George,Norwick George,,Alco Oil & Gas Corp.,099,LaSalle,,41.442718,-88.664564,,,unknown,unknown,oth,,,,,,266,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00468,Larson Ed,Larson Ed,,Alco Oil & Gas Corp.,099,LaSalle,,41.434138,-88.699735,,,unknown,unknown,oth,,,,1915-01-01,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00472,Bosworth Walter,Bosworth Walter,,Alco Oil & Gas Corp.,099,LaSalle,,41.348649,-88.672411,,,unknown,unknown,oth,,,,,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00475,Klapp Peter,Klapp Peter,,Alco Oil & Gas Corp.,099,LaSalle,,41.356866,-88.673977,,,unknown,unknown,oth,,,,1915-01-01,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00479,Peru City,Peru City,,,099,LaSalle,,41.316794,-89.135199,,,unknown,unknown,oth,,,,,,1390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00483,6,,6,Mathiessen & Hegeler,099,LaSalle,,41.322513,-89.089077,,,unknown,unknown,oth,,,,,,71,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00484,12,,12,Mathiessen & Hegeler,099,LaSalle,,41.324082,-89.086577,,,unknown,unknown,oth,,,,1900-01-01,,72,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00485,13,,13,Mathiessen & Hegeler,099,LaSalle,,41.319766,-89.088047,,,unknown,unknown,oth,,,,,,128,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00486,14,,14,Mathiessen & Hegeler,099,LaSalle,,41.318847,-89.089308,,,unknown,unknown,oth,,,,1900-01-01,,124,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00487,15,,15,Mathiessen & Hegeler,099,LaSalle,,41.320672,-89.091605,,,unknown,unknown,oth,,,,,,126,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00488,16,,16,Mathiessen & Hegeler,099,LaSalle,,41.316999,-89.096674,,,unknown,unknown,oth,,,,1900-01-01,,123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00489,17,,17,Mathiessen & Hegeler,099,LaSalle,,41.321133,-89.090973,,,unknown,unknown,oth,,,,,,126,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00490,18,,18,Mathiessen & Hegeler,099,LaSalle,,41.322505,-89.091484,,,unknown,unknown,oth,,,,1900-01-01,,107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00491,19,,19,Mathiessen & Hegeler,099,LaSalle,,41.322494,-89.093891,,,unknown,unknown,oth,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00492,20,,20,Mathiessen & Hegeler,099,LaSalle,,41.321603,-89.08733,,,unknown,unknown,oth,,,,1900-01-01,,103,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00493,21,,21,Mathiessen & Hegeler,099,LaSalle,,41.322513,-89.089077,,,unknown,unknown,oth,,,,,,108,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00494,22,,22,Mathiessen & Hegeler,099,LaSalle,,41.318847,-89.089308,,,unknown,unknown,oth,,,,1900-01-01,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00495,23,,23,Mathiessen & Hegeler,099,LaSalle,,41.317927,-89.090575,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00496,24,,24,Mathiessen & Hegeler,099,LaSalle,,41.317921,-89.093592,,,unknown,unknown,oth,,,,1900-01-01,,87,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00497,25,,25,Mathiessen & Hegeler,099,LaSalle,,41.319294,-89.093504,,,unknown,unknown,oth,,,,,,102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00498,26,,26,Mathiessen & Hegeler,099,LaSalle,,41.321579,-89.093955,,,unknown,unknown,oth,,,,1900-01-01,,99,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00499,27,,27,Mathiessen & Hegeler,099,LaSalle,,41.322494,-89.093891,,,unknown,unknown,oth,,,,,,83,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00500,29,,29,Mathiessen & Hegeler,099,LaSalle,,41.316999,-89.096674,,,unknown,unknown,oth,,,,1900-01-01,,98,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00502,7,,7,Mathiessen & Hegeler,099,LaSalle,,41.323455,-89.085414,,,unknown,unknown,oth,,,,,,97,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00503,8,,8,Mathiessen & Hegeler,099,LaSalle,,41.319784,-89.084434,,,unknown,unknown,oth,,,,1900-01-01,,107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00504,9,,9,Mathiessen & Hegeler,099,LaSalle,,41.322546,-89.084271,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00505,10,,10,Mathiessen & Hegeler,099,LaSalle,,41.323467,-89.084214,,,unknown,unknown,oth,,,,1900-01-01,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00515,,,,Reynolds Quarry Co,099,LaSalle,,41.340826,-89.002932,,,unknown,unknown,oth,,,,,,542,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00516,Schomas J C,Schomas J C,,Schomas J C Co,099,LaSalle,,41.343453,-88.999408,,,unknown,unknown,oth,,,,1900-01-01,,557,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00526,Central Farm Well,Central Farm Well,,Deer Park,099,LaSalle,,41.305441,-89.024457,,,unknown,unknown,oth,,,,1911-01-01,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00527,Dairy Farm Well,Dairy Farm Well,,Deer Park,099,LaSalle,,41.305441,-89.024457,,,unknown,unknown,oth,,,,,,181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00529,,,,Chicago Portland Cem,099,LaSalle,,41.29645,-89.048366,,,test,active,well,,,,,,1570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00540,Murray Bronson,Murray Bronson,,Ottawa Petro & Mng,099,LaSalle,,41.365626,-88.839826,,,unknown,temp_abandoned,well,,,,1966-01-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00544,McLaughlin Tom,McLaughlin Tom,,Alco Oil & Gas Corp.,099,LaSalle,,41.360462,-88.903418,,,unknown,unknown,oth,,,,,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00568,Libbey-Owen-Ford Co,Libbey-Owen-Ford Co,,Vezain,099,LaSalle,,41.331404,-88.884227,,,unknown,unknown,oth,,,,1900-01-01,,585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00575,Nat'L Fireproof Co,Nat'L Fireproof Co,,Schomas J C Co,099,LaSalle,,41.337876,-88.895203,,,unknown,unknown,oth,,,,,,370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00612,Marseilles Dam 1,Marseilles Dam,1,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00613,Marseilles Dam 2,Marseilles Dam,2,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00614,Marseilles Dam 3,Marseilles Dam,3,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00615,Marseilles Dam 4,Marseilles Dam,4,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00616,Marseilles Dam 6,Marseilles Dam,6,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00617,Marseilles Dam 7,Marseilles Dam,7,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00618,Marseilles Dam 8,Marseilles Dam,8,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00619,Marseilles Dam 9,Marseilles Dam,9,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,55,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00620,Marseilles Dam 10,Marseilles Dam,10,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00621,Marseilles Dam 11,Marseilles Dam,11,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00622,Marseilles Dam 12,Marseilles Dam,12,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,51,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00623,Marseilles Dam 13,Marseilles Dam,13,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00624,Marseilles Dam 14,Marseilles Dam,14,U S War Department L,099,LaSalle,,41.311482,-88.713328,,,test,active,well,,,,1933-07-01,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00625,Marseilles Dam 15,Marseilles Dam,15,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00626,Marseilles Dam 16,Marseilles Dam,16,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00627,Marseilles Dam 17,Marseilles Dam,17,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,54,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00628,Marseilles Dam 18,Marseilles Dam,18,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00629,Marseilles Dam 19,Marseilles Dam,19,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00630,Marseilles Dam 20,Marseilles Dam,20,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00631,Marseilles Dam 21,Marseilles Dam,21,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00632,Marseilles Dam 22,Marseilles Dam,22,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00633,Marseilles Dam 23,Marseilles Dam,23,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00634,Marseilles Dam 24,Marseilles Dam,24,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00635,Marseilles Dam 25,Marseilles Dam,25,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00636,Marseilles Dam 26,Marseilles Dam,26,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00637,Marseilles Dam 27,Marseilles Dam,27,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00638,Marseilles Dam 28,Marseilles Dam,28,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,37,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00639,Marseilles Dam 29,Marseilles Dam,29,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,36,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00640,Marseilles Dam 30,Marseilles Dam,30,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,33,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00641,Marseilles Dam 31,Marseilles Dam,31,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00642,Marseilles Dam 32,Marseilles Dam,32,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00643,Marseilles Dam 33,Marseilles Dam,33,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00644,Marseilles Dam 34,Marseilles Dam,34,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00645,Marseilles Dam 35,Marseilles Dam,35,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,37,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00646,Marseilles Dam 36,Marseilles Dam,36,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00647,Marseilles Dam 37,Marseilles Dam,37,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00648,Marseilles Dam 38,Marseilles Dam,38,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,32,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00649,Marseilles Dam 39,Marseilles Dam,39,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,23,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00650,Marseilles Dam 40,Marseilles Dam,40,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00651,Marseilles Dam 41,Marseilles Dam,41,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00652,Marseilles Dam 42,Marseilles Dam,42,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00653,Marseilles Dam 43,Marseilles Dam,43,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,23,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00654,Marseilles Dam 44,Marseilles Dam,44,U S War Department L,099,LaSalle,,41.321439,-88.709878,,,test,active,well,,,,1933-07-01,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00655,Schmidt,Schmidt,,Alco Oil & Gas Corp.,099,LaSalle,,41.282175,-88.775412,,,unknown,unknown,oth,,,,1900-01-01,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00696,Wilson Elmer,Wilson Elmer,,"Bolliger, John & Sons",099,LaSalle,,41.43959,-88.949606,,,unknown,unknown,oth,,,,1944-01-01,,78,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00748,,,,"Breit, Fred D.",099,LaSalle,,41.388614,-88.791285,,,unknown,unknown,oth,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00749,2,,2,"Breit, Fred D.",099,LaSalle,,41.38673,-88.788775,,,unknown,unknown,oth,,,,1923-01-01,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00750,3,,3,"Breit, Fred D.",099,LaSalle,,41.388614,-88.791285,,,unknown,unknown,oth,,,,,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00751,4,,4,"Breit, Fred D.",099,LaSalle,,41.38673,-88.788775,,,unknown,unknown,oth,,,,1900-01-01,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00752,5,,5,"Breit, Fred D.",099,LaSalle,,41.388614,-88.791285,,,unknown,unknown,oth,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00762,,,,Alco Oil & Gas Corp.,099,LaSalle,,41.449143,-88.663518,,,unknown,unknown,oth,,,,1900-01-01,,233,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00777,Peddicord R N,Peddicord R N,,Peddicord R N,099,LaSalle,,41.376945,-88.674712,,,unknown,unknown,oth,,,,,,2283,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00789,,,,Alco Oil & Gas Corp.,099,LaSalle,,41.523638,-89.051149,,,unknown,unknown,oth,,,,1900-01-01,,192,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00796,,,,Eggers Well Works,099,LaSalle,,41.47694,-89.098054,,,unknown,unknown,oth,,,,1900-01-01,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00809,Weldon J W,Weldon J W,,Alco Oil & Gas Corp.,099,LaSalle,,41.498885,-88.977585,,,unknown,unknown,oth,,,,,,109,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00810,Setchell Mark,Setchell Mark,,,099,LaSalle,,41.4913,-89.040569,,,unknown,unknown,oth,,,,1941-01-01,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00812,"Davis, Sam Estate 1","Davis, Sam Estate",1,Greer O L,099,LaSalle,,41.48436,-88.97238,,,other,dry,plug,,,,1942-08-01,,2005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00817,,,,Eggers Well Works,099,LaSalle,,41.519727,-88.924753,,,unknown,unknown,oth,,,,1900-01-01,,161,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00824,Mathesius P 11,Mathesius P,11,Northern Illinois Gas Co.,099,LaSalle,,41.456777,-89.136178,,,storage,active,oth,,,,,,1604,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00838,Seward,Seward,,Alco Oil & Gas Corp.,099,LaSalle,,41.465902,-88.836695,,,unknown,unknown,oth,,,,1930-01-01,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00849,Hall,Hall,,Alco Oil & Gas Corp.,099,LaSalle,,41.486126,-88.814103,,,unknown,unknown,oth,,,,,,43,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00859,Sheridan,Sheridan,,Sheridan City Of,099,LaSalle,,41.54253,-88.680419,,,unknown,unknown,oth,,,,1972-01-01,,415,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00879,Phillip Thos,Phillip Thos,,Alco Oil & Gas Corp.,099,LaSalle,,41.484243,-88.6138,,,unknown,unknown,oth,,,,1916-01-01,,234,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00899,Mendota City Well,Mendota City Well,,Alco Oil & Gas Corp.,099,LaSalle,,41.552298,-89.112101,,,unknown,unknown,oth,,,,,,2132,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00903,,,,Eggers Well Works,099,LaSalle,,41.623956,-88.991838,,,unknown,unknown,oth,,,,,,102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00904,,,,Eggers Well Works,099,LaSalle,,41.595439,-88.952424,,,unknown,unknown,oth,,,,1900-01-01,,107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00914,,,,Eggers Well Works,099,LaSalle,,41.541143,-88.985113,,,unknown,unknown,oth,,,,1900-01-01,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00921,Harris Mary E,Harris Mary E,,"Schmidt, Daniel L.",099,LaSalle,,41.602435,-88.849287,,,unknown,unknown,oth,,,,,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00966,Sherman S,Sherman S,,,099,LaSalle,,41.582958,-88.633016,,,unknown,unknown,oth,,,,,,131,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00970,,,,Mathiessen & Hegeler,099,LaSalle,,41.320641,-89.101243,,,unknown,unknown,oth,,,,,,102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00971,,,,Mathiessen & Hegeler,099,LaSalle,,41.318827,-89.09655,,,unknown,unknown,oth,,,,1900-01-01,,98,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00972,,,,Mathiessen & Hegeler,099,LaSalle,,41.314258,-89.098069,,,unknown,unknown,oth,,,,,,98,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00973,,,,Mathiessen & Hegeler,099,LaSalle,,41.316083,-89.097945,,,unknown,unknown,oth,,,,1900-01-01,,99,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00974,,,,Mathiessen & Hegeler,099,LaSalle,,41.31243,-89.098196,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00975,,,,Mathiessen & Hegeler,099,LaSalle,,41.314255,-89.10049,,,unknown,unknown,oth,,,,1900-01-01,,102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00976,,,,Mathiessen & Hegeler,099,LaSalle,,41.315624,-89.100998,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00977,,,,Mathiessen & Hegeler,099,LaSalle,,41.316991,-89.101505,,,unknown,unknown,oth,,,,1900-01-01,,96,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00978,,,,Mathiessen & Hegeler,099,LaSalle,,41.316073,-89.105197,,,unknown,unknown,oth,,,,,,96,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00979,,,,Mathiessen & Hegeler,099,LaSalle,,41.315162,-89.106472,,,unknown,unknown,oth,,,,1900-01-01,,93,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00980,,,,Mathiessen & Hegeler,099,LaSalle,,41.314254,-89.102911,,,unknown,unknown,oth,,,,,,89,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00981,,,,Mathiessen & Hegeler,099,LaSalle,,41.318816,-89.101374,,,unknown,unknown,oth,,,,1900-01-01,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00982,,,,Mathiessen & Hegeler,099,LaSalle,,41.316075,-89.103987,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00983,,,,Mathiessen & Hegeler,099,LaSalle,,41.311516,-89.097046,,,unknown,unknown,oth,,,,1900-01-01,,99,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00984,,,,Mathiessen & Hegeler,099,LaSalle,,41.319724,-89.102514,,,unknown,unknown,oth,,,,,,77,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00985,,,,Mathiessen & Hegeler,099,LaSalle,,41.320632,-89.103653,,,unknown,unknown,oth,,,,1900-01-01,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00986,,,,Mathiessen & Hegeler,099,LaSalle,,41.323382,-89.099848,,,unknown,unknown,oth,,,,,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00987,,,,Mathiessen & Hegeler,099,LaSalle,,41.321096,-89.100611,,,unknown,unknown,oth,,,,1900-01-01,,71,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00988,,,,Mathiessen & Hegeler,099,LaSalle,,41.322016,-89.09934,,,unknown,unknown,oth,,,,,,68,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00989,D-33,,D-33,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.464087,-89.107557,,,test,active,well,,,,1957-10-01,,77,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00991,D-31,,D-31,"Vickery Drilling Co., Inc.",099,LaSalle,,41.443985,-89.068805,,,other,dry,plug,,,,1957-10-01,,411,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00993,Van Horn James 1,Van Horn James,1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.613207,-88.995114,,,test,active,well,,,,1957-06-01,,645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00994,Haight Charles E 1,Haight Charles E,1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.583694,-88.996051,,,test,active,well,,,,1957-05-01,,715,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00997,D-2,,D-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.410923,-89.125826,,,test,active,well,,,,1957-06-01,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00998,D-3,,D-3,"Vickery Drilling Co., Inc.",099,LaSalle,,41.454675,-89.12618,,,test,active,well,,,,1957-06-01,,308,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-00999,D-1,,D-1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.411515,-89.087429,,,test,active,well,,,,1957-06-01,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01000,D-4,,D-4,"Vickery Drilling Co., Inc.",099,LaSalle,,41.381996,-89.087662,,,test,active,well,,,,1957-06-01,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01001,D-5,,D-5,"Vickery Drilling Co., Inc.",099,LaSalle,,41.469024,-89.128943,,,test,active,well,,,,1957-06-01,,526,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01002,D-6,,D-6,"Vickery Drilling Co., Inc.",099,LaSalle,,41.426217,-89.070339,,,test,active,well,,,,1957-06-01,,375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01003,D-18,,D-18,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.433121,-89.102495,,,test,active,well,,,,1957-08-01,,285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01004,D-14,,D-14,"Vickery Drilling Co., Inc.",099,LaSalle,,41.454844,-89.117541,,,test,active,well,,,,1957-08-01,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01005,D-13,,D-13,"Vickery Drilling Co., Inc.",099,LaSalle,,41.454553,-89.135677,,,test,active,well,,,,1957-08-01,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01006,D-11,,D-11,"Vickery Drilling Co., Inc.",099,LaSalle,,41.425854,-89.106893,,,test,active,well,,,,1957-08-01,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01007,D-10,,D-10,"Vickery Drilling Co., Inc.",099,LaSalle,,41.440674,-89.102598,,,test,active,well,,,,1957-08-01,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01008,D-9,,D-9,"Vickery Drilling Co., Inc.",099,LaSalle,,41.45471,-89.107669,,,test,active,well,,,,1957-08-01,,374,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01009,D-8,,D-8,"Vickery Drilling Co., Inc.",099,LaSalle,,41.473727,-89.097112,,,test,active,well,,,,1957-08-01,,560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01010,D-7,,D-7,"Vickery Drilling Co., Inc.",099,LaSalle,,41.43994,-89.127602,,,test,active,well,,,,1957-08-01,,468,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01012,D-25,,D-25,"Vickery Drilling Co., Inc.",099,LaSalle,,41.440499,-89.094109,,,test,active,well,,,,1957-09-01,,213,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01013,D-24,,D-24,"Vickery Drilling Co., Inc.",099,LaSalle,,41.447199,-89.136463,,,test,active,well,,,,1957-10-01,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01014,D-23,,D-23,"Vickery Drilling Co., Inc.",099,LaSalle,,41.454206,-89.153698,,,test,active,well,,,,1957-10-01,,655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01015,D-22,,D-22,"Vickery Drilling Co., Inc.",099,LaSalle,,41.462085,-89.117035,,,test,active,well,,,,1957-09-01,,392,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01016,D-21,,D-21,"Vickery Drilling Co., Inc.",099,LaSalle,,41.461683,-89.136559,,,test,active,well,,,,1957-09-01,,349,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01017,D-20,,D-20,"Vickery Drilling Co., Inc.",099,LaSalle,,41.461891,-89.127057,,,test,active,well,,,,1957-09-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01018,D-19,,D-19,"Vickery Drilling Co., Inc.",099,LaSalle,,41.447426,-89.117114,,,test,active,well,,,,1957-09-01,,333,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01019,D-27,,D-27,"Vickery Drilling Co., Inc.",099,LaSalle,,41.433167,-89.088251,,,test,active,well,,,,1957-10-01,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01020,D-28,,D-28,"Vickery Drilling Co., Inc.",099,LaSalle,,41.468088,-89.145934,,,test,active,well,,,,1957-10-01,,197,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01021,D-29,,D-29,"Vickery Drilling Co., Inc.",099,LaSalle,,41.468183,-89.134255,,,test,active,well,,,,1957-10-01,,170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01022,D-30,,D-30,"Vickery Drilling Co., Inc.",099,LaSalle,,41.44079,-89.078433,,,other,dry,plug,,,,1957-10-01,,407,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01023,Gould Lena-Est 1,Gould Lena-Est,1,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.564131,-88.894291,,,test,active,well,,,,1957-05-01,,244,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01024,Yabsley F G 1,Yabsley F G,1,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.584437,-88.95806,,,test,active,well,,,,1957-05-01,,677,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01026,Swensen 1,Swensen,1,"Otto, A. C.",099,LaSalle,,41.625536,-88.609993,,,other,dry,plug,,,,1957-12-21,,3725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01027,Lyons Mae 1,Lyons Mae,1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.441034,-89.113398,,,test,active,well,,,,1957-09-01,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01032,Thompson 1,Thompson,1,Northern Illinois Gas Co.,099,LaSalle,,41.453318,-89.090984,,,test,active,well,9748,1958-02-03,,1958-07-01,,1680,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01033,Roulston 1,Roulston,1,Northern Illinois Gas Company,099,LaSalle,,41.454764,-89.137068,,,storage,active,oth,49545,1993-05-27,,1994-08-04,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01034,Scriba 1,Scriba,1,Northern Illinois Gas Co.,099,LaSalle,,41.468727,-89.127441,,,test,active,well,,,,,,1821,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01035,Weldon 1,Weldon,1,Northern Illinois Gas Co.,099,LaSalle,,41.440091,-89.129096,,,test,active,well,,,,,,1754,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01036,Roulston 2,Roulston,2,Northern Illinois Gas Co.,099,LaSalle,,41.454528,-89.141211,,,test,active,well,,,,,,1616,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01037,"Mathesius, Peter 1","Mathesius, Peter",1,Northern Illinois Gas Company,099,LaSalle,,41.455443,-89.132802,,,injection,active,swd,10178,1958-07-25,,1958-01-15,,3556,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01038,Mathesius L 1,Mathesius L,1,Northern Illinois Gas Co.,099,LaSalle,,41.454707,-89.129086,,,injection,active,swd,,,,,,1590,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01039,Rutland 2,Rutland,2,Alco Oil & Gas Corp.,099,LaSalle,,40.98432,-89.044352,,,unknown,unknown,oth,,,,1958-01-01,,55,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01245,"Mathesius, L. 2","Mathesius, L.",2,Northern Illinois Gas Company,099,LaSalle,,41.457278,-89.131565,,,storage,active,oth,49546,1993-05-27,,1994-08-04,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01255,Hamer 1,Hamer,1,Northern Illinois Gas Co.,099,LaSalle,,41.460933,-89.126626,,,test,active,well,9971,1958-05-20,,1958-05-28,,1635,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01345,A-7B,,A-7B,"Vickery Drilling Co., Inc.",099,LaSalle,,41.60896,-88.73681,,,test,active,well,,,,1958-09-01,,401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01346,Roulston 11,Roulston,11,Northern Illinois Gas Co.,099,LaSalle,,41.461578,-89.145891,,,test,active,well,,,,,,362,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01347,Weldon 14,Weldon,14,Northern Illinois Gas Co.,099,LaSalle,,41.454477,-89.128084,,,test,active,well,,,,,,293,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01349,S-1,,S-1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.243789,-88.904115,,,test,active,well,,,,1958-12-01,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01350,S-2,,S-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.222309,-88.894286,,,test,active,well,,,,1958-12-01,,264,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01351,T-1,,T-1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.505098,-89.146655,,,test,active,well,,,,1958-04-01,,301,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01352,T-2,,T-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.490529,-89.146393,,,test,active,well,,,,1958-04-01,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01353,T-3,,T-3,"Vickery Drilling Co., Inc.",099,LaSalle,,41.476246,-89.14595,,,test,active,well,,,,1958-05-01,,192,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01354,F-1,,F-1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.497878,-88.918522,,,test,active,well,,,,1958-10-01,,348,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01356,Me-4,,Me-4,"Vickery Drilling Co., Inc.",099,LaSalle,,41.582948,-89.070302,,,test,active,well,,,,1958-05-01,,375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01357,Me-6,,Me-6,"Vickery Drilling Co., Inc.",099,LaSalle,,41.554175,-89.069811,,,test,active,well,,,,1958-06-01,,347,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01358,Me-1,,Me-1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.599073,-88.94776,,,test,active,well,,,,1958-05-01,,274,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01359,Me-3,,Me-3,"Vickery Drilling Co., Inc.",099,LaSalle,,41.591025,-89.034694,,,test,active,well,,,,1958-05-01,,426,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01360,Me-2,,Me-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.621763,-88.933841,,,test,active,well,,,,1958-05-01,,235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01361,A-8,,A-8,"Vickery Drilling Co., Inc.",099,LaSalle,,41.587207,-88.749424,,,test,active,well,,,,1958-09-01,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01362,A-1B,,A-1B,"Vickery Drilling Co., Inc.",099,LaSalle,,41.587056,-88.735879,,,test,active,well,,,,1958-09-01,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01363,A-2,,A-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.565472,-88.739299,,,test,active,well,,,,1958-09-01,,396,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01364,A-3,,A-3,"Vickery Drilling Co., Inc.",099,LaSalle,,41.543623,-88.744104,,,test,active,well,,,,1958-09-01,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01365,T-11,,T-11,"Vickery Drilling Co., Inc.",099,LaSalle,,41.513597,-89.059332,,,test,active,well,,,,1958-10-01,,244,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01366,A-7,,A-7,"Vickery Drilling Co., Inc.",099,LaSalle,,41.608949,-88.733871,,,test,active,well,,,,1958-09-01,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01367,5-T,,5-T,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.465352,-89.136414,,,test,active,well,,,,1959-04-01,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01368,6-T,,6-T,"Vickery Drilling Co., Inc.",099,LaSalle,,41.476312,-89.136558,,,test,active,well,,,,1959-04-01,,147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01369,A-12,,A-12,"Vickery Drilling Co., Inc.",099,LaSalle,,41.615972,-88.716733,,,test,active,well,,,,1958-11-01,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01370,D-54,,D-54,"Vickery Drilling Co., Inc.",099,LaSalle,,41.450944,-89.126802,,,test,active,well,10432,1958-08-15,,,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01371,D-56,,D-56,"Vickery Drilling Co., Inc.",099,LaSalle,,41.45083,-89.136382,,,test,active,well,,,,1958-09-01,,201,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01372,D-35,,D-35,"Vickery Drilling Co., Inc.",099,LaSalle,,41.454293,-89.148582,,,test,active,well,,,,1958-04-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01373,D-44,,D-44,"Vickery Drilling Co., Inc.",099,LaSalle,,41.411974,-89.049358,,,test,active,well,,,,1958-05-01,,241,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01374,D-49,,D-49,"Vickery Drilling Co., Inc.",099,LaSalle,,41.411707,-89.069005,,,test,active,well,,,,1958-05-01,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01375,D-45,,D-45,"Vickery Drilling Co., Inc.",099,LaSalle,,41.411613,-89.011281,,,test,active,well,,,,1958-05-01,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01376,D-47,,D-47,"Vickery Drilling Co., Inc.",099,LaSalle,,41.463465,-89.14617,,,test,active,well,,,,1958-05-01,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01377,D-38,,D-38,"Vickery Drilling Co., Inc.",099,LaSalle,,41.458196,-89.126956,,,test,active,well,,,,1958-04-01,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01378,D-48,,D-48,"Vickery Drilling Co., Inc.",099,LaSalle,,41.46356,-89.136431,,,test,active,well,,,,1958-05-01,,157,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01379,D-52,,D-52,"Vickery Drilling Co., Inc.",099,LaSalle,,41.461899,-89.131672,,,test,active,well,,,,1958-05-01,,278,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01380,D-53,,D-53,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.462699,-89.13166,,,test,active,well,,,,1958-05-01,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01381,D-55,,D-55,"Vickery Drilling Co., Inc.",099,LaSalle,,41.456428,-89.126838,,,test,active,well,,,,1958-09-01,,170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01382,D-58,,D-58,"Vickery Drilling Co., Inc.",099,LaSalle,,41.461719,-89.141228,,,test,active,well,,,,1958-10-01,,264,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01383,D-64,,D-64,"Vickery Drilling Co., Inc.",099,LaSalle,,41.458168,-89.12681,,,test,active,well,,,,1958-10-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01384,D-65,,D-65,"Vickery Drilling Co., Inc.",099,LaSalle,,41.459988,-89.126833,,,test,active,well,,,,1959-11-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01385,D-66,,D-66,"Vickery Drilling Co., Inc.",099,LaSalle,,41.457838,-89.131573,,,test,active,well,,,,1958-11-01,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01386,D-67,,D-67,"Vickery Drilling Co., Inc.",099,LaSalle,,41.458748,-89.131579,,,test,active,well,,,,1958-11-01,,211,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01387,D-43,,D-43,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.460023,-89.126686,,,test,active,well,,,,1958-05-01,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01388,D-46,,D-46,"Vickery Drilling Co., Inc.",099,LaSalle,,41.460933,-89.1267,,,test,active,well,,,,1958-05-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01389,D-50,,D-50,"Vickery Drilling Co., Inc.",099,LaSalle,,41.463875,-89.117146,,,test,active,well,,,,1958-05-01,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01390,D-51,,D-51,"Vickery Drilling Co., Inc.",099,LaSalle,,41.465692,-89.117184,,,test,active,well,,,,1958-05-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01391,D-61,,D-61,"Vickery Drilling Co., Inc.",099,LaSalle,,41.463766,-89.121974,,,test,active,well,,,,1958-09-01,,86,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01392,D-68,,D-68,"Vickery Drilling Co., Inc.",099,LaSalle,,41.461894,-89.121908,,,test,active,well,,,,1958-11-01,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01393,D-40,,D-40,"Vickery Drilling Co., Inc.",099,LaSalle,,41.458874,-89.097757,,,test,active,well,,,,1958-04-01,,301,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01394,F-3,,F-3,"Vickery Drilling Co., Inc.",099,LaSalle,,41.526987,-88.924916,,,test,active,well,,,,1958-10-01,,355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01395,F-2,,F-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.520069,-88.903576,,,test,active,well,,,,1958-10-01,,295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01396,A-4,,A-4,"Vickery Drilling Co., Inc.",099,LaSalle,,41.523162,-88.714992,,,test,active,well,,,,1958-09-01,,267,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01397,A-5,,A-5,"Vickery Drilling Co., Inc.",099,LaSalle,,41.500758,-88.607347,,,test,active,well,,,,1958-09-01,,273,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01398,A-6,,A-6,"Vickery Drilling Co., Inc.",099,LaSalle,,41.485857,-88.61618,,,test,active,well,,,,1958-09-01,,329,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01399,A-13,,A-13,"Vickery Drilling Co., Inc.",099,LaSalle,,41.615753,-88.721691,,,test,active,well,,,,1958-11-01,,396,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01400,A-9,,A-9,"Vickery Drilling Co., Inc.",099,LaSalle,,41.590534,-88.711553,,,test,active,well,,,,1958-09-01,,372,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01401,A-11B,,A-11B,"Vickery Drilling Co., Inc.",099,LaSalle,,41.589875,-88.696122,,,test,active,well,,,,1958-10-01,,244,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01402,D-41,,D-41,"Vickery Drilling Co., Inc.",099,LaSalle,,41.447773,-89.102571,,,test,active,well,,,,1958-04-01,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01403,D-63,,D-63,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.456925,-89.126846,,,test,active,well,,,,1958-10-01,,139,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01404,D-62,,D-62,"Vickery Drilling Co., Inc.",099,LaSalle,,41.457313,-89.126851,,,test,active,well,,,,1958-09-01,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01405,D-37,,D-37,"Vickery Drilling Co., Inc.",099,LaSalle,,41.44728,-89.126752,,,test,active,well,,,,1958-04-01,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01406,D-42,,D-42,"Vickery Drilling Co., Inc.",099,LaSalle,,41.433221,-89.078399,,,test,active,well,,,,1958-04-01,,246,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01407,T-12,,T-12,"Vickery Drilling Co., Inc.",099,LaSalle,,41.527197,-89.156763,,,test,active,well,,,,1958-10-01,,517,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01408,D-36,,D-36,"Vickery Drilling Co., Inc.",099,LaSalle,,41.461697,-89.146026,,,test,active,well,,,,1958-04-01,,266,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01409,D-57,,D-57,"Vickery Drilling Co., Inc.",099,LaSalle,,41.454746,-89.126818,,,test,active,well,,,,1958-09-01,,215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01410,D-39,,D-39,"Vickery Drilling Co., Inc.",099,LaSalle,,41.461915,-89.117183,,,test,active,well,,,,1958-05-01,,321,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01411,D-60,,D-60,"Vickery Drilling Co., Inc.",099,LaSalle,,41.461974,-89.121944,,,test,active,well,,,,1958-09-01,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01414,T-7,,T-7,"Vickery Drilling Co., Inc.",099,LaSalle,,41.483439,-89.136622,,,test,active,well,,,,1959-04-01,,179,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01416,Village Of Kangley 1,Village Of Kangley,1,"Layne Western Co., Inc.",099,LaSalle,,41.148147,-88.872249,,,test,active,well,,,,1958-01-01,,542,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01417,Hoffman 1,Hoffman,1,Northern Illinois Gas Co.,099,LaSalle,,41.454394,-89.134028,,,injection,active,swd,,,,,,1430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01418,Hoffman 2,Hoffman,2,Northern Illinois Gas Co.,099,LaSalle,,41.452669,-89.13639,,,injection,active,swd,,,,1959-05-01,,1562,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01419,Hoffman 3,Hoffman,3,Northern Illinois Gas Co.,099,LaSalle,,41.452729,-89.131637,,,injection,active,swd,,,,,,1578,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01422,T-8,,T-8,"Vickery Drilling Co., Inc.",099,LaSalle,,41.476239,-89.127093,,,test,active,well,,,,1959-09-01,,152,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01423,T-9,,T-9,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.483409,-89.146118,,,test,active,well,,,,1959-09-01,,196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01424,T-14,,T-14,"Vickery Drilling Co., Inc.",099,LaSalle,,41.472653,-89.136449,,,test,active,well,,,,1959-09-01,,186,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01425,T-15,,T-15,"Vickery Drilling Co., Inc.",099,LaSalle,,41.476306,-89.131752,,,test,active,well,,,,1959-09-01,,141,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01426,D-71,,D-71,"Vickery Drilling Co., Inc.",099,LaSalle,,41.463492,-89.126986,,,test,active,well,,,,1959-09-01,,124,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01427,D-72,,D-72,"Vickery Drilling Co., Inc.",099,LaSalle,,41.465502,-89.127012,,,test,active,well,,,,1959-09-01,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01428,D-73,,D-73,"Vickery Drilling Co., Inc.",099,LaSalle,,41.46539,-89.1317,,,test,active,well,,,,1959-09-01,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01429,D-74,,D-74,"Vickery Drilling Co., Inc.",099,LaSalle,,41.463609,-89.131717,,,test,active,well,,,,1959-09-01,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01430,D-75,,D-75,"Vickery Drilling Co., Inc.",099,LaSalle,,41.467172,-89.136416,,,test,active,well,,,,1959-09-01,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01431,D-76,,D-76,"Vickery Drilling Co., Inc.",099,LaSalle,,41.465405,-89.141135,,,test,active,well,,,,1959-09-01,,156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01432,D-77,,D-77,"Vickery Drilling Co., Inc.",099,LaSalle,,41.468898,-89.141157,,,test,active,well,,,,1959-09-01,,157,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01433,D-70,,D-70,"Vickery Drilling Co., Inc.",099,LaSalle,,41.465567,-89.122041,,,test,active,well,,,,1959-09-01,,177,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01434,D-78,,D-78,"Vickery Drilling Co., Inc.",099,LaSalle,,41.460231,-89.117324,,,test,active,well,,,,1959-09-01,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01435,D-79,,D-79,"Vickery Drilling Co., Inc.",099,LaSalle,,41.456613,-89.117249,,,test,active,well,,,,1959-09-01,,248,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01436,D-17,,D-17,"Vickery Drilling Co., Inc.",099,LaSalle,,41.449045,-89.126779,,,test,active,well,,,,1959-10-01,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01437,D-59,,D-59,"Vickery Drilling Co., Inc.",099,LaSalle,,41.448939,-89.136366,,,test,active,well,,,,1959-11-01,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01438,T-13,,T-13,"Vickery Drilling Co., Inc.",099,LaSalle,,41.479896,-89.13659,,,test,active,well,,,,1959-10-01,,161,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01439,T-10,,T-10,"Vickery Drilling Co., Inc.",099,LaSalle,,41.476257,-89.142094,,,test,active,well,,,,1959-11-01,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01440,T-16,,T-16,"Vickery Drilling Co., Inc.",099,LaSalle,,41.472707,-89.127057,,,test,active,well,,,,1959-10-01,,193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01441,T-17,,T-17,"Vickery Drilling Co., Inc.",099,LaSalle,,41.474527,-89.127073,,,test,active,well,,,,1959-10-01,,144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01443,T-20,,T-20,"Vickery Drilling Co., Inc.",099,LaSalle,,41.483744,-89.127129,,,test,active,well,,,,1959-11-01,,171,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01444,T-22A,,T-22A,"Vickery Drilling Co., Inc.",099,LaSalle,,41.483931,-89.117258,,,test,active,well,,,,1959-10-01,,182,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01445,D-80,,D-80,"Vickery Drilling Co., Inc.",099,LaSalle,,41.535548,-89.108211,,,test,active,well,,,,1959-10-01,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01446,T-27,,T-27,"Vickery Drilling Co., Inc.",099,LaSalle,,41.497283,-89.126061,,,test,active,well,,,,1959-10-01,,228,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01448,T-30,,T-30,"Vickery Drilling Co., Inc.",099,LaSalle,,41.475934,-89.106506,,,test,active,well,,,,1959-10-01,,178,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01449,T-32,,T-32,"Vickery Drilling Co., Inc.",099,LaSalle,,41.472666,-89.131716,,,test,active,well,,,,1959-10-01,,177,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01450,T-24A,,T-24A,"Vickery Drilling Co., Inc.",099,LaSalle,,41.46939,-89.117409,,,test,active,well,,,,1959-10-01,,196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01452,T-23,,T-23,"Vickery Drilling Co., Inc.",099,LaSalle,,41.476677,-89.11724,,,test,active,well,,,,1959-11-01,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01453,T-35,,T-35,"Vickery Drilling Co., Inc.",099,LaSalle,,41.473622,-89.127066,,,test,active,well,,,,1959-10-01,,192,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01454,D-81,,D-81,"Vickery Drilling Co., Inc.",099,LaSalle,,41.458627,-89.107321,,,test,active,well,,,,1959-11-01,,246,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01455,T-26,,T-26,"Vickery Drilling Co., Inc.",099,LaSalle,,41.49895,-89.1357,,,test,active,well,,,,1959-10-01,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01456,T-25,,T-25,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.49077,-89.136741,,,test,active,well,,,,1959-10-01,,193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01457,T-28,,T-28,"Vickery Drilling Co., Inc.",099,LaSalle,,41.491129,-89.117543,,,test,active,well,,,,1959-10-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01459,T-31,,T-31,"Vickery Drilling Co., Inc.",099,LaSalle,,41.472582,-89.141259,,,test,active,well,,,,1959-10-01,,197,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01460,T-33,,T-33,"Vickery Drilling Co., Inc.",099,LaSalle,,41.479942,-89.131787,,,test,active,well,,,,1959-10-01,,156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01461,T-36,,T-36,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.474437,-89.136432,,,test,active,well,,,,1959-10-01,,187,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01481,Hamer 2,Hamer,2,Northern Illinois Gas Co.,099,LaSalle,,41.462077,-89.117831,,,test,active,well,,,,,,1658,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01482,Weldon 5,Weldon,5,Northern Illinois Gas Co.,099,LaSalle,,41.452762,-89.128958,,,injection,active,swd,,,,1960-04-01,,1515,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01483,Weldon 7,Weldon,7,Northern Illinois Gas Co.,099,LaSalle,,41.454461,-89.129146,,,injection,active,swd,,,,,,1566,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01484,Weldon 3,Weldon,3,Northern Illinois Gas Co.,099,LaSalle,,41.454432,-89.131404,,,injection,active,swd,,,,1960-05-01,,1552,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01485,Weldon 6,Weldon,6,Northern Illinois Gas Co.,099,LaSalle,,41.45276,-89.129141,,,injection,active,swd,,,,,,1573,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01486,Weldon 4,Weldon,4,Northern Illinois Gas Co.,099,LaSalle,,41.45432,-89.131551,,,injection,active,swd,,,,1960-05-01,,1501,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01487,Hoffman 4,Hoffman,4,Northern Illinois Gas Co.,099,LaSalle,,41.452701,-89.134015,,,injection,active,swd,,,,,,1544,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01488,Hoffman 5,Hoffman,5,Northern Illinois Gas Co.,099,LaSalle,,41.452703,-89.133832,,,injection,active,swd,,,,1960-05-01,,1504,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01489,Weldon 2,Weldon,2,Northern Illinois Gas Co.,099,LaSalle,,41.452731,-89.131465,,,injection,active,swd,,,,,,1571,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01490,Hoffman 6,Hoffman,6,Northern Illinois Gas Co.,099,LaSalle,,41.452671,-89.136214,,,injection,active,swd,,,,1960-06-01,,1542,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01491,Roulston 6,Roulston,6,Northern Illinois Gas Co.,099,LaSalle,,41.454714,-89.136881,,,injection,active,swd,,,,,,1537,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01492,Roulston 4,Roulston,4,Northern Illinois Gas Co.,099,LaSalle,,41.454587,-89.138682,,,injection,active,swd,,,,1960-08-01,,1512,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01493,Mathesius P 3,Mathesius P,3,Northern Illinois Gas Co.,099,LaSalle,,41.454749,-89.134026,,,injection,active,swd,,,,,,1548,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01494,Mathesius P 5,Mathesius P,5,Northern Illinois Gas Co.,099,LaSalle,,41.461329,-89.136176,,,injection,active,swd,,,,1960-09-01,,1300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01495,Roulston 5,Roulston,5,Northern Illinois Gas Co.,099,LaSalle,,41.454585,-89.138865,,,injection,active,swd,,,,,,1545,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01496,LaSalle National Bank 1,LaSalle National Bank,1,Northern Illinois Gas Co.,099,LaSalle,,41.447519,-89.106728,,,test,active,well,2147,1960-09-22,,1960-09-01,,1605,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01497,Schmidt 1,Schmidt,1,Northern Illinois Gas Co.,099,LaSalle,,41.476324,-89.136796,,,storage,active,oth,48258,1992-04-27,,1992-08-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01498,Mathesius P 4,Mathesius P,4,Northern Illinois Gas Co.,099,LaSalle,,41.454747,-89.13421,,,injection,active,swd,,,,1960-07-01,,1537,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01499,Mathesius P 2,Mathesius P,2,Northern Illinois Gas Co.,099,LaSalle,,41.454718,-89.136372,,,injection,active,swd,,,,,,1867,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01500,Sondgeroth A W 1,Sondgeroth A W,1,Northern Illinois Gas Co.,099,LaSalle,,41.498237,-89.1368,,,test,active,well,,,,,,1842,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01501,Whitmore 1,Whitmore,1,,099,LaSalle,,41.484252,-89.107408,,,test,active,well,,1960-10-18,,1960-10-01,,1818,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01502,T-40,,T-40,"Vickery Drilling Co., Inc.",099,LaSalle,,41.469369,-89.049184,,,test,active,well,,,,1960-11-01,,129,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01503,D-82,,D-82,"Vickery Drilling Co., Inc.",099,LaSalle,,41.45541,-89.049057,,,test,active,well,,,,1960-11-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01504,D-83,,D-83,"Vickery Drilling Co., Inc.",099,LaSalle,,41.455527,-89.068311,,,test,active,well,,,,1960-11-01,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01505,T-47,,T-47,"Vickery Drilling Co., Inc.",099,LaSalle,,41.513512,-89.108274,,,test,active,well,,,,1960-11-01,,279,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01508,T-38,,T-38,"Vickery Drilling Co., Inc.",099,LaSalle,,41.484413,-89.088844,,,test,active,well,,,,1960-12-01,,196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01509,T-37,,T-37,"Vickery Drilling Co., Inc.",099,LaSalle,,41.46987,-89.088239,,,test,active,well,,,,1960-12-01,,183,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01510,T-43,,T-43,"Vickery Drilling Co., Inc.",099,LaSalle,,41.498617,-89.06963,,,test,active,well,,,,1960-12-01,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01511,T-45,,T-45,"Vickery Drilling Co., Inc.",099,LaSalle,,41.498386,-89.107913,,,test,active,well,,,,1960-12-01,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01512,T-44,,T-44,"Vickery Drilling Co., Inc.",099,LaSalle,,41.498973,-89.088764,,,test,active,well,,,,1960-12-01,,266,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01513,T-46,,T-46,"Vickery Drilling Co., Inc.",099,LaSalle,,41.512981,-89.127626,,,test,active,well,,,,1960-12-01,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01514,T-48,,T-48,"Vickery Drilling Co., Inc.",099,LaSalle,,41.513652,-89.088195,,,test,active,well,,,,1960-12-01,,525,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01515,T-42,,T-42,"Vickery Drilling Co., Inc.",099,LaSalle,,41.503533,-89.050103,,,test,active,well,,,,1960-11-01,,215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01516,T-41,,T-41,"Vickery Drilling Co., Inc.",099,LaSalle,,41.484637,-89.04974,,,test,active,well,,,,1960-11-01,,256,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01517,T-49,,T-49,"Vickery Drilling Co., Inc.",099,LaSalle,,41.477149,-89.049632,,,test,active,well,,,,1961-01-01,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01518,T-50,,T-50,"Vickery Drilling Co., Inc.",099,LaSalle,,41.484322,-89.05926,,,test,active,well,,,,1961-01-01,,453,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01519,T-52,,T-52,"Vickery Drilling Co., Inc.",099,LaSalle,,41.484213,-89.078685,,,test,active,well,,,,1961-01-01,,197,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01520,T-39,,T-39,"Vickery Drilling Co., Inc.",099,LaSalle,,41.470346,-89.068808,,,test,active,well,,,,1961-01-01,,129,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01521,T-51,,T-51,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.484306,-89.09797,,,test,active,well,,,,1961-01-01,,174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01522,T-53,,T-53,"Vickery Drilling Co., Inc.",099,LaSalle,,41.491491,-89.059218,,,test,active,well,,,,1961-01-01,,234,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01523,T-56,,T-56,"Vickery Drilling Co., Inc.",099,LaSalle,,41.469663,-89.098005,,,test,active,well,,,,1961-01-01,,215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01524,T-54,,T-54,"Vickery Drilling Co., Inc.",099,LaSalle,,41.477374,-89.073738,,,test,active,well,,,,1961-01-01,,173,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01525,T-55,,T-55,"Vickery Drilling Co., Inc.",099,LaSalle,,41.476939,-89.084105,,,test,active,well,,,,1961-01-01,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01526,T-57,,T-57,"Vickery Drilling Co., Inc.",099,LaSalle,,41.476852,-89.098256,,,test,active,well,,,,1961-01-01,,215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01527,Roulston 3,Roulston,3,Northern Illinois Gas Co.,099,LaSalle,,41.461581,-89.145792,,,test,active,well,,,,,,1536,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01528,Wujek 1,Wujek,1,Northern Illinois Gas Co.,099,LaSalle,,41.46356,-89.136395,,,test,active,well,,,,,,1693,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01540,T-67,,T-67,"Vickery Drilling Co., Inc.",099,LaSalle,,41.474777,-89.117118,,,test,active,well,,,,1961-04-01,,167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01541,T-68,,T-68,"Vickery Drilling Co., Inc.",099,LaSalle,,41.472957,-89.117103,,,test,active,well,,,,1961-04-01,,193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01542,T-69,,T-69,"Vickery Drilling Co., Inc.",099,LaSalle,,41.475011,-89.107619,,,test,active,well,,,,1961-04-01,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01543,Amfahr 2,Amfahr,2,Northern Illinois Gas Co.,099,LaSalle,,41.476388,-89.134299,,,injection,active,swd,,,,1961-04-01,,1777,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01545,D-84,,D-84,"Vickery Drilling Co., Inc.",099,LaSalle,,41.462707,-89.088817,,,test,active,well,,,,,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01546,D-86,,D-86,"Vickery Drilling Co., Inc.",099,LaSalle,,41.461635,-89.151084,,,test,active,well,,,,1961-05-01,,152,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01547,T-59,,T-59,"Vickery Drilling Co., Inc.",099,LaSalle,,41.476162,-89.151021,,,test,active,well,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01548,T-71,,T-71,"Vickery Drilling Co., Inc.",099,LaSalle,,41.480587,-89.098047,,,test,active,well,,,,1961-05-01,,189,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01549,T-66,,T-66,"Vickery Drilling Co., Inc.",099,LaSalle,,41.497497,-89.030366,,,test,active,well,,,,1961-05-01,,189,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01550,D-85,,D-85,"Vickery Drilling Co., Inc.",099,LaSalle,,41.450691,-89.145976,,,test,active,well,,,,,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01551,T-62,,T-62,"Vickery Drilling Co., Inc.",099,LaSalle,,41.513212,-89.031851,,,test,active,well,,,,1961-04-01,,222,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01552,T-65,,T-65,"Vickery Drilling Co., Inc.",099,LaSalle,,41.512641,-89.013027,,,test,active,well,,,,,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01553,T-63,,T-63,"Vickery Drilling Co., Inc.",099,LaSalle,,41.527398,-89.032759,,,test,active,well,,,,1961-04-01,,274,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01554,T-64,,T-64,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.526591,-89.049798,,,unknown,unknown,oth,,,,,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01555,T-61,,T-61,"Vickery Drilling Co., Inc.",099,LaSalle,,41.512935,-89.048934,,,test,active,well,,,,1961-04-01,,208,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01557,T-60,,T-60,"Vickery Drilling Co., Inc.",099,LaSalle,,41.497677,-89.156576,,,test,active,well,,,,1961-06-01,,335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01558,T-73,,T-73,"Vickery Drilling Co., Inc.",099,LaSalle,,41.512585,-88.975335,,,test,active,well,,,,1961-06-01,,181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01560,D-88,,D-88,"Vickery Drilling Co., Inc.",099,LaSalle,,41.411558,-89.067556,,,test,active,well,,,,1961-06-01,,234,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01561,T-70A,,T-70A,"Vickery Drilling Co., Inc.",099,LaSalle,,41.476856,-89.102905,,,test,active,well,,,,1961-05-01,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01562,T-58,,T-58,"Vickery Drilling Co., Inc.",099,LaSalle,,41.469978,-89.030827,,,test,active,well,,,,1961-05-01,,254,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01563,D-94,,D-94,"Vickery Drilling Co., Inc.",099,LaSalle,,41.44883,-89.146012,,,test,active,well,,,,,,295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01564,T-72,,T-72,"Vickery Drilling Co., Inc.",099,LaSalle,,41.498221,-89.013525,,,test,active,well,,,,1961-05-01,,185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01566,D-91,,D-91,"Vickery Drilling Co., Inc.",099,LaSalle,,41.411697,-89.058611,,,test,active,well,,,,1961-06-01,,232,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01567,D-90,,D-90,Northern Illinois Gas Co.,099,LaSalle,,41.411778,-89.07822,,,test,active,well,,,,1961-06-01,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01569,D-89,,D-89,"Vickery Drilling Co., Inc.",099,LaSalle,,41.397067,-89.067809,,,test,active,well,,,,1961-06-01,,231,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01570,D-93,,D-93,"Vickery Drilling Co., Inc.",099,LaSalle,,41.418797,-89.068525,,,test,active,well,,,,1961-06-01,,248,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01571,Ow-6,,Ow-6,"Vickery Drilling Co., Inc.",099,LaSalle,,41.383087,-88.990705,,,test,active,well,,,,1961-07-01,,365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01572,Ow-5,,Ow-5,"Vickery Drilling Co., Inc.",099,LaSalle,,41.440322,-88.874585,,,test,active,well,,,,1961-07-01,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01575,Ow-2,,Ow-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.410778,-88.912381,,,test,active,well,,,,1961-07-01,,337,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01576,Ow-1a,,Ow-1a,"Vickery Drilling Co., Inc.",099,LaSalle,,41.410753,-88.953515,,,test,plugged,plug,NF1601,1961-06-14,,1961-07-01,,276,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01577,OW-1,,OW-1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.410753,-88.953405,,,test,plugged,plug,NF1584,1961-06-02,,1961-07-01,,249,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01578,Lamps 1,Lamps,1,Northern Illinois Gas Company,099,LaSalle,,41.473525,-89.13677,,,storage,active,oth,49547,1993-05-27,,1994-08-04,,1818,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01579,Cawley 1,Cawley,1,Northern Illinois Gas Co.,099,LaSalle,,41.440552,-89.094263,,,test,active,well,,,,,,1630,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01580,MURPHY G-O 1,MURPHY G-O,1,Northern Illinois Gas Co.,099,LaSalle,,41.449742,-89.145901,,,other,dry,plug,,,,1961-07-12,,1830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01581,Wujek 2,Wujek,2,Northern Illinois Gas Co.,099,LaSalle,,41.467171,-89.136342,,,test,active,well,,,,,,1806,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01582,Mathesius P 6,Mathesius P,6,Northern Illinois Gas Co.,099,LaSalle,,41.456449,-89.136279,,,injection,active,swd,,,,1961-05-01,,1560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01583,Mathesius P 7,Mathesius P,7,Northern Illinois Gas Co.,099,LaSalle,,41.456311,-89.136279,,,injection,active,swd,,,,,,1243,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01584,"Mathesius, P. 8","Mathesius, P.",8,Northern Illinois Gas Company,099,LaSalle,,41.454751,-89.133843,,,storage,active,oth,49543,1993-05-27,,1994-08-04,,1555,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01585,Roulston 7,Roulston,7,Northern Illinois Gas Co.,099,LaSalle,,41.454658,-89.138502,,,injection,active,swd,,,,1961-04-01,,1568,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01586,Roulston 9,Roulston,9,Northern Illinois Gas Co.,099,LaSalle,,41.454681,-89.136882,,,injection,active,swd,,,,,,1252,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01587,Weldon 9,Weldon,9,Northern Illinois Gas Company,099,LaSalle,,41.454172,-89.130999,,,test,active,well,49541,1993-05-27,,1994-08-04,,1022,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01588,Amfahr 1,Amfahr,1,Northern Illinois Gas Co.,099,LaSalle,,41.476367,-89.136429,,,injection,active,swd,,,,,,1774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01589,Amfahr 3,Amfahr,3,Northern Illinois Gas Co.,099,LaSalle,,41.47639,-89.134116,,,test,active,well,,,,,,1196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01590,Amfahr 4,Amfahr,4,Northern Illinois Gas Co.,099,LaSalle,,41.476392,-89.133932,,,test,active,well,50139,1994-02-02,,1995-04-20,,1459,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01591,Amfahr 5,Amfahr,5,Northern Illinois Gas Co.,099,LaSalle,,41.476413,-89.131879,,,injection,active,swd,,,,,,1771,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01592,Amfahr 6,Amfahr,6,Northern Illinois Gas Co.,099,LaSalle,,41.476416,-89.131696,,,injection,active,swd,,,,1961-05-01,,1781,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01593,Amfahr 7,Amfahr,7,Northern Illinois Gas Co.,099,LaSalle,,41.479881,-89.131729,,,injection,active,swd,,,,,,1764,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01594,Amfahr 8,Amfahr,8,Northern Illinois Gas Co.,099,LaSalle,,41.479879,-89.131912,,,injection,active,swd,,,,1961-06-01,,1781,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01595,Amfahr 18,Amfahr,18,Northern Illinois Gas Co.,099,LaSalle,,41.476485,-89.127351,,,injection,active,swd,,,,,,1782,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01596,Amfahr 17,Amfahr,17,Northern Illinois Gas Co.,099,LaSalle,,41.476483,-89.127535,,,injection,active,swd,,,,1962-04-01,,1776,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01597,Amfahr 16,Amfahr,16,Northern Illinois Gas Co.,099,LaSalle,,41.476466,-89.129214,,,injection,active,swd,,,,,,1792,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01598,Amfahr 15,Amfahr,15,Northern Illinois Gas Co.,099,LaSalle,,41.476467,-89.129397,,,injection,active,swd,,,,1962-01-01,,1768,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01599,Amfahr 13,Amfahr,13,Northern Illinois Gas Co.,099,LaSalle,,41.478194,-89.131697,,,injection,active,swd,,,,,,1772,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01600,Amfahr 14,Amfahr,14,Northern Illinois Gas Co.,099,LaSalle,,41.478056,-89.131698,,,injection,active,swd,,,,1962-05-01,,1783,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01601,Amfahr 10,Amfahr,10,Northern Illinois Gas Co.,099,LaSalle,,41.476532,-89.133756,,,injection,active,swd,,,,,,1297,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01602,Amfahr 9,Amfahr,9,Northern Illinois Gas Co.,099,LaSalle,,41.476526,-89.134489,,,injection,active,swd,,,,1962-06-01,,1810,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01603,Krishel S-91,Krishel,S-91,Northern Illinois Gas Co.,099,LaSalle,,41.044622,-88.9455,,,test,active,well,,,,1962-10-01,,253,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01606,Amfahr 12,Amfahr,12,Northern Illinois Gas Co.,099,LaSalle,,41.478031,-89.13421,,,injection,active,swd,,,,,,1774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01643,Amfahr 11,Amfahr,11,Northern Illinois Gas Co.,099,LaSalle,,41.478147,-89.136354,,,injection,active,swd,,,,1962-07-01,,1799,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01644,"Mathesius, P. 9","Mathesius, P.",9,Northern Illinois Gas Co.,099,LaSalle,,41.456614,-89.136186,,,storage,active,oth,1258,1962-07-05,,,,1543,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01645,"Mathesius, P. 10","Mathesius, P.",10,Northern Illinois Gas Co.,099,LaSalle,,41.456448,-89.13408,,,storage,active,oth,1259,1962-07-05,,,,1555,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01646,"Mathesius, L. 3","Mathesius, L.",3,Northern Illinois Gas Co.,099,LaSalle,,41.456372,-89.129132,,,storage,active,oth,1260,1962-07-05,,,,1565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01647,Krishel 2,Krishel,2,Northern Illinois Gas Co.,099,LaSalle,,41.044619,-88.945423,,,test,active,well,,,,,,2732,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01648,Whitlock 1,Whitlock,1,Northern Illinois Gas Co.,099,LaSalle,,41.464082,-89.107795,,,test,active,well,,,,,,1674,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01649,Engles 1,Engles,1,Northern Illinois Gas Co.,099,LaSalle,,41.474324,-89.107432,,,test,active,well,,,,,,1837,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01650,Schmidt 2,Schmidt,2,Northern Illinois Gas Co.,099,LaSalle,,41.479698,-89.149719,,,test,active,well,,,,,,1810,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01652,S-53,,S-53,"Vickery Drilling Co., Inc.",099,LaSalle,,41.000341,-88.931679,,,test,plugged,plug,1883,1961-11-09,,1961-11-30,,364,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01653,S-81,,S-81,"Vickery Drilling Co., Inc.",099,LaSalle,,41.087318,-89.008209,,,test,active,well,2123,1962-02-21,,1962-02-25,,451,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01654,S-92,,S-92,"Vickery Drilling Co., Inc.",099,LaSalle,,41.096401,-88.989084,,,test,active,well,2291,1962-06-21,,1962-07-08,,533,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01655,S-74,,S-74,"Vickery Drilling Co., Inc.",099,LaSalle,,41.072965,-89.008173,,,test,active,well,2124,1962-02-21,,1962-03-05,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01656,S-72,,S-72,"Vickery Drilling Co., Inc.",099,LaSalle,,41.073103,-88.989016,,,test,active,well,2019,1961-12-21,,1962-01-06,,578,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01657,S-80,,S-80,"Vickery Drilling Co., Inc.",099,LaSalle,,41.08722,-88.98874,,,test,active,well,2110,1962-02-14,,1962-02-22,,666,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01658,S-112,,S-112,"Vickery Drilling Co., Inc.",099,LaSalle,,41.080055,-88.988768,,,test,active,well,2344,1962-07-10,,1962-07-20,,603,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01659,S-75,,S-75,"Vickery Drilling Co., Inc.",099,LaSalle,,41.087363,-88.969452,,,test,active,well,2045,1962-01-10,,1962-02-12,,429,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01660,S-76,,S-76,"Vickery Drilling Co., Inc.",099,LaSalle,,41.087727,-88.950413,,,test,active,well,2044,1962-01-10,,1962-02-08,,416,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01661,S-89,,S-89,"Vickery Drilling Co., Inc.",099,LaSalle,,41.080564,-88.969366,,,test,active,well,2200,1962-04-27,,1962-05-08,,823,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01663,S-26,,S-26,"Vickery Drilling Co., Inc.",099,LaSalle,,41.060042,-88.931653,,,test,active,well,1817,1961-10-19,,1961-10-29,,800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01664,S-106,,S-106,"Vickery Drilling Co., Inc.",099,LaSalle,,41.059134,-88.940974,,,test,active,well,2288,1962-06-21,,1962-07-09,,680,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01665,S-62,,S-62,"Vickery Drilling Co., Inc.",099,LaSalle,,41.058878,-88.96954,,,test,active,well,1953,1961-11-21,,1961-12-03,,495,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01666,S-71,,S-71,"Vickery Drilling Co., Inc.",099,LaSalle,,41.072938,-88.96937,,,test,active,well,2018,1961-12-21,,1961-12-30,,517,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01667,S-86,,S-86,"Vickery Drilling Co., Inc.",099,LaSalle,,41.066314,-88.950595,,,test,active,well,2210,1962-05-07,,1962-05-15,,603,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01668,S-87,,S-87,"Vickery Drilling Co., Inc.",099,LaSalle,,41.066058,-88.95994,,,test,active,well,2122,1962-02-21,,1962-05-29,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01669,S-88,,S-88,"Vickery Drilling Co., Inc.",099,LaSalle,,41.073191,-88.959925,,,test,active,well,,,,1962-03-11,,705,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01670,S-90,,S-90,"Vickery Drilling Co., Inc.",099,LaSalle,,41.058839,-88.960172,,,test,active,well,2120,1962-02-21,,1962-03-13,,420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01671,S-101,,S-101,"Vickery Drilling Co., Inc.",099,LaSalle,,41.065694,-88.969757,,,test,active,well,2242,1962-06-04,,1962-06-17,,458,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01672,S-102,,S-102,"Vickery Drilling Co., Inc.",099,LaSalle,,41.065598,-88.979258,,,test,active,well,2241,1962-06-04,,1962-06-09,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01673,S-108,,S-108,"Vickery Drilling Co., Inc.",099,LaSalle,,41.072896,-88.979239,,,test,active,well,2287,1962-06-21,,1962-07-05,,499,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01674,S-110,,S-110,"Vickery Drilling Co., Inc.",099,LaSalle,,41.058463,-88.979349,,,test,active,well,2286,1962-06-21,,1962-06-30,,568,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01675,S-73,,S-73,"Vickery Drilling Co., Inc.",099,LaSalle,,41.057503,-88.988921,,,test,active,well,1959,1961-11-21,,1961-12-20,,736,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01676,S-82,,S-82,"Vickery Drilling Co., Inc.",099,LaSalle,,41.044039,-88.988587,,,test,active,well,2112,1962-02-14,,1962-02-28,,436,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01677,S-63,,S-63,"Vickery Drilling Co., Inc.",099,LaSalle,,41.044288,-88.969102,,,test,active,well,1885,1961-11-09,,1961-11-28,,629,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01678,S-69,,S-69,"Vickery Drilling Co., Inc.",099,LaSalle,,41.044319,-88.960024,,,test,active,well,1957,1961-11-21,,1961-12-07,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01679,S-93,,S-93,"Vickery Drilling Co., Inc.",099,LaSalle,,41.051565,-88.960061,,,test,active,well,2257,1962-06-07,,1962-06-20,,482,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01680,S-109,,S-109,"Vickery Drilling Co., Inc.",099,LaSalle,,41.051293,-88.969504,,,test,active,well,2293,1962-06-21,,1962-07-06,,542,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01681,S-52,,S-52,"Vickery Drilling Co., Inc.",099,LaSalle,,41.057816,-88.949996,,,test,active,well,1952,1961-11-21,,1961-12-03,,416,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01682,S-64,,S-64,"Vickery Drilling Co., Inc.",099,LaSalle,,41.044571,-88.940972,,,test,active,well,1954,1961-11-21,,1961-12-06,,506,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01683,S-79,,S-79,"Vickery Drilling Co., Inc.",099,LaSalle,,41.047941,-88.945535,,,test,active,well,2022,1961-12-21,,1962-01-08,,495,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01684,S-94,,S-94,"Vickery Drilling Co., Inc.",099,LaSalle,,41.058734,-88.945707,,,test,active,well,2240,1962-06-04,,1962-06-14,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01685,S-107,,S-107,"Vickery Drilling Co., Inc.",099,LaSalle,,41.051703,-88.940801,,,test,active,well,2343,1962-07-10,,1962-07-15,,505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01686,S-27,,S-27,"Vickery Drilling Co., Inc.",099,LaSalle,,41.037425,-88.931723,,,test,active,well,1882,1961-11-09,,1961-11-30,,460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01687,S-77,,S-77,"Vickery Drilling Co., Inc.",099,LaSalle,,41.044421,-88.938441,,,test,active,well,2020,1961-12-21,,1962-01-17,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01688,S-83,,S-83,"Vickery Drilling Co., Inc.",099,LaSalle,,41.029434,-88.969432,,,test,active,well,2111,1962-02-14,,1962-03-01,,343,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01689,S-48,,S-48,"Vickery Drilling Co., Inc.",099,LaSalle,,41.015581,-88.931342,,,test,active,well,2015,1961-12-21,,1961-12-30,,554,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01690,S-49,,S-49,"Vickery Drilling Co., Inc.",099,LaSalle,,41.029922,-88.950481,,,test,active,well,2016,1961-12-21,,1961-12-23,,570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01691,S-66,,S-66,"Vickery Drilling Co., Inc.",099,LaSalle,,41.014814,-88.950692,,,test,active,well,1956,1961-11-21,,1961-12-13,,375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01692,S-50,,S-50,"Vickery Drilling Co., Inc.",099,LaSalle,,41.044483,-88.949414,,,test,active,well,1839,1961-10-31,,1961-11-07,,540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01694,D-68A,,D-68A,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.46024,-89.12188,,,test,active,well,,,,1962-06-01,,243,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01695,Scheuer 3,Scheuer,3,Northern Illinois Gas Co.,099,LaSalle,,41.05924,-88.955067,,,storage,active,oth,,,,,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01696,S-117,,S-117,Northern Illinois Gas Co.,099,LaSalle,,41.065831,-88.98868,,,test,active,well,2704,1963-04-18,,1963-05-02,,622,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01697,S-118,,S-118,Northern Illinois Gas Co.,099,LaSalle,,41.029707,-88.969546,,,test,active,well,2705,1963-04-18,,1963-05-13,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01700,Klag J J,Klag J J,,Woodruff Charles Co,099,LaSalle,,41.174745,-89.101641,,,unknown,unknown,oth,,,,1955-01-01,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01702,Adamson Jimmy,Adamson Jimmy,,Woodruff Charles Co,099,LaSalle,,41.191769,-88.979616,,,unknown,unknown,oth,,,,,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01703,Schroeder Elmer,Schroeder Elmer,,Woodruff Charles Co,099,LaSalle,,41.181522,-89.014835,,,unknown,unknown,oth,,,,,,114,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01704,Pflibsen Floyd,Pflibsen Floyd,,Woodruff Charles Co,099,LaSalle,,41.178644,-89.035435,,,unknown,unknown,oth,,,,,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01705,Leonore Ch-Parsonage,Leonore Ch-Parsonage,,Woodruff Charles Co,099,LaSalle,,41.164284,-88.98028,,,unknown,unknown,oth,,,,,,101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01719,Wilhelm Robert,Wilhelm Robert,,Johnson C R,099,LaSalle,,41.256977,-88.994766,,,unknown,unknown,oth,,,,1955-01-01,,104,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01723,Lock Noah,Lock Noah,,,099,LaSalle,,41.246177,-89.016621,,,unknown,unknown,oth,,,,,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01725,Warrner Mary Ellen,Warrner Mary Ellen,,,099,LaSalle,,41.244482,-89.045219,,,unknown,unknown,oth,,,,,,123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01729,Hetzner Ralph,Hetzner Ralph,,,099,LaSalle,,41.254567,-88.818162,,,unknown,unknown,oth,,,,,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01731,Clark 1,Clark,1,Feltis Joseph S,099,LaSalle,,41.242821,-88.91713,,,unknown,temp_abandoned,well,,,,,,420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01733,Hill Mary Opal,Hill Mary Opal,,,099,LaSalle,,41.232334,-88.876612,,,unknown,unknown,oth,,,,,,315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01739,Gretencord Albert,Gretencord Albert,,,099,LaSalle,,41.261769,-88.801071,,,unknown,unknown,oth,,,,,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01740,Hanley Mrs Dennis,Hanley Mrs Dennis,,,099,LaSalle,,41.233943,-88.769865,,,unknown,unknown,oth,,,,,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01743,Greenspon Dr,Greenspon Dr,,Johnson C R,099,LaSalle,,41.279676,-88.609264,,,unknown,unknown,oth,,,,,,174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01745,Trowbridge C P,Trowbridge C P,,,099,LaSalle,,41.239374,-88.649496,,,unknown,unknown,oth,,,,,,562,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01746,Read Franklin,Read Franklin,,,099,LaSalle,,41.247707,-88.702582,,,unknown,unknown,oth,,,,,,265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01749,S-116,,S-116,Northern Illinois Gas Co.,099,LaSalle,,41.080019,-88.979087,,,test,active,well,2703,1963-04-18,,1963-06-01,,583,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01751,Conway N,Conway N,,,099,LaSalle,,41.292361,-89.079021,,,unknown,unknown,oth,,,,,,145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01752,Drennan Katherine,Drennan Katherine,,,099,LaSalle,,41.311799,-89.011203,,,unknown,unknown,oth,,,,,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01753,Ehrler M H,Ehrler M H,,,099,LaSalle,,41.315433,-89.011159,,,unknown,unknown,oth,,,,,,202,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01754,Harbeck Clayton,Harbeck Clayton,,,099,LaSalle,,41.315448,-88.994638,,,unknown,unknown,oth,,,,,,215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01757,Simms,Simms,,,099,LaSalle,,41.295414,-89.006431,,,unknown,unknown,oth,,,,,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01758,Kirwin William J,Kirwin William J,,Johnson,099,LaSalle,,41.28174,-89.008771,,,unknown,unknown,oth,,,,,,215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01760,Martin Otto,Martin Otto,,Woodruff Charles Co,099,LaSalle,,41.298307,-88.818415,,,unknown,unknown,oth,,,,,,266,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01761,Sessler James,Sessler James,,"Miller, J. P. Art. Well",099,LaSalle,,41.29972,-88.842479,,,unknown,unknown,oth,,,,1955-01-01,,276,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01762,Provnance Frank,Provnance Frank,,,099,LaSalle,,41.304247,-88.722853,,,unknown,unknown,oth,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01763,Rollo A J,Rollo A J,,,099,LaSalle,,41.287811,-88.741754,,,unknown,unknown,oth,,,,,,310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01766,Lockridge Lester,Lockridge Lester,,,099,LaSalle,,41.295536,-88.636671,,,unknown,unknown,oth,,,,,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01767,Johnson Enos,Johnson Enos,,Johnson C R,099,LaSalle,,41.288562,-88.61948,,,unknown,unknown,oth,,,,,,172,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01776,White 1,White,1,Northern Illinois Gas Co.,099,LaSalle,,41.069148,-88.969355,,,storage,active,oth,,,,,,2396,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01781,Scheuer 1,Scheuer,1,Northern Illinois Gas Co.,099,LaSalle,,41.059284,-88.959877,,,storage,active,oth,,,,,,2822,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01782,Scheuer 4,Scheuer,4,Northern Illinois Gas Co.,099,LaSalle,,41.059236,-88.95525,,,storage,active,oth,,,,,,2501,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01783,S-113,,S-113,Northern Illinois Gas Co.,099,LaSalle,,41.062227,-88.959967,,,test,active,well,2817,1963-06-13,,1963-06-21,,412,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01785,Mathesius P 12,Mathesius P,12,Northern Illinois Gas Co.,099,LaSalle,,41.456466,-89.1339,,,storage,active,oth,,,,,,1594,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01786,Roulston 10,Roulston,10,Northern Illinois Gas Co.,099,LaSalle,,41.45628,-89.138775,,,storage,active,oth,,,,,,1595,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01787,Hoffman 7,Hoffman,7,Northern Illinois Gas Co.,099,LaSalle,,41.450852,-89.13625,,,storage,active,oth,,,,,,1600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01788,Weldon 13,Weldon,13,Northern Illinois Gas Co.,099,LaSalle,,41.454375,-89.128964,,,storage,active,oth,,,,,,1285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01789,Weldon 12,Weldon,12,Northern Illinois Gas Co.,099,LaSalle,,41.450965,-89.127271,,,storage,active,oth,,,,,,1637,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01790,Mathesius L 5,Mathesius L,5,Northern Illinois Gas Co.,099,LaSalle,,41.456421,-89.127281,,,storage,active,oth,,,,,,1615,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01791,Mathesius L 4,Mathesius L,4,Northern Illinois Gas Co.,099,LaSalle,,41.456374,-89.128949,,,storage,active,oth,,,,,,1598,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01792,Weldon 10,Weldon,10,Northern Illinois Gas Co.,099,LaSalle,,41.454397,-89.12719,,,storage,active,oth,,,,,,1588,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01793,Weldon 11,Weldon,11,Northern Illinois Gas Co.,099,LaSalle,,41.45426,-89.127201,,,storage,active,oth,,,,,,1590,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01794,Scheuer 5,Scheuer,5,Northern Illinois Gas Co.,099,LaSalle,,41.06223,-88.959858,,,test,active,well,,,,,,2519,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01795,T-75,,T-75,"Vickery Drilling Co., Inc.",099,LaSalle,,41.475254,-89.145941,,,test,plugged,plug,2362,1962-07-27,,1962-07-31,,225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01796,Granger 1,Granger,1,Northern Illinois Gas Co.,099,LaSalle,,41.066059,-88.950928,,,storage,active,oth,1338,1963-07-29,,1963-09-16,,2648,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01797,Healy 1,Healy,1,Northern Illinois Gas Co.,099,LaSalle,,41.072196,-88.988575,,,test,active,well,46642,1991-11-27,,1991-12-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01798,Barr 1,Barr,1,Northern Illinois Gas Co.,099,LaSalle,,41.051415,-88.974236,,,test,active,well,46638,1991-11-27,,1991-12-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01799,Scheuer 2,Scheuer,2,Northern Illinois Gas Co.,099,LaSalle,,41.059289,-88.959695,,,test,active,well,46643,1991-11-27,,1991-12-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01801,Hamer Water Well D-95,Hamer Water Well,D-95,Northern Illinois Gas Co.,099,LaSalle,,41.45522,-89.121267,,,test,active,well,,,,1963-11-01,,307,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01803,T-81,,T-81,"Vickery Drilling Co., Inc.",099,LaSalle,,41.46586,-89.088578,,,water_supply,active,ws,,,,,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01807,Mi-2,,Mi-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.117106,-88.798404,,,test,plugged,plug,2746,1963-05-14,,1963-06-02,,534,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01808,Mi-3,,Mi-3,"Vickery Drilling Co., Inc.",099,LaSalle,,41.135616,-88.739229,,,test,plugged,plug,2749,1963-05-14,,1963-06-14,,615,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01809,K-1,,K-1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.113266,-88.913476,,,test,plugged,plug,2706,1963-04-18,,1963-04-24,,575,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01810,K-2,,K-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.12101,-88.875629,,,test,plugged,plug,2707,1963-04-18,,1963-04-26,,455,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01811,K-10,,K-10,"Vickery Drilling Co., Inc.",099,LaSalle,,41.14961,-88.889118,,,test,plugged,plug,2729,1963-05-06,,1963-05-13,,398,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01812,K-4,,K-4,"Vickery Drilling Co., Inc.",099,LaSalle,,41.135159,-88.912968,,,test,plugged,plug,2699,1963-04-18,,1963-04-29,,406,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01813,K-9,,K-9,"Vickery Drilling Co., Inc.",099,LaSalle,,41.1642,-88.912976,,,test,plugged,plug,2728,1963-05-06,,1963-05-15,,351,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01814,Sgr4,,Sgr4,"Vickery Drilling Co., Inc.",099,LaSalle,,41.192981,-88.865691,,,test,plugged,plug,3008,1963-09-06,,1963-10-10,,310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01815,K-6,,K-6,"Vickery Drilling Co., Inc.",099,LaSalle,,41.120019,-88.946435,,,test,plugged,plug,2726,1963-05-06,,1963-05-11,,682,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01816,K-3,,K-3,"Vickery Drilling Co., Inc.",099,LaSalle,,41.134392,-88.950846,,,test,plugged,plug,2700,1963-04-18,,1963-05-06,,566,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01817,K-7,,K-7,"Vickery Drilling Co., Inc.",099,LaSalle,,41.163699,-88.951167,,,test,active,well,2727,1963-05-06,,1963-05-18,,531,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01818,T-77,,T-77,"Vickery Drilling Co., Inc.",099,LaSalle,,41.469755,-89.093192,,,test,plugged,plug,3199,1963-11-19,,1963-12-09,,441,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01819,T-78,,T-78,"Vickery Drilling Co., Inc.",099,LaSalle,,41.473386,-89.098064,,,test,plugged,plug,,,,1963-12-14,,203,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01820,T-80,,T-80,"Vickery Drilling Co., Inc.",099,LaSalle,,41.466223,-89.098025,,,test,active,well,3201,1963-11-19,,1963-12-02,,204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01821,T-79,,T-79,"Vickery Drilling Co., Inc.",099,LaSalle,,41.477048,-89.090813,,,test,plugged,plug,3197,1963-11-19,,1963-12-12,,187,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01822,D-97,,D-97,"Vickery Drilling Co., Inc.",099,LaSalle,,41.462381,-89.097828,,,test,active,well,3205,1963-11-19,,1963-12-05,,422,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01832,Amfahr 19,Amfahr,19,Northern Illinois Gas Co.,099,LaSalle,,41.476464,-89.129595,,,storage,active,oth,499,1964-04-13,,,,1485,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01833,Mathesius L 6,Mathesius L,6,Northern Illinois Gas Co.,099,LaSalle,,41.457143,-89.131393,,,storage,active,oth,,,,,,1582,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01834,Mathesius L 7,Mathesius L,7,Northern Illinois Gas Co.,099,LaSalle,,41.456284,-89.127289,,,storage,active,oth,,,,,,1594,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01835,Hoffman 9,Hoffman,9,Northern Illinois Gas Co.,099,LaSalle,,41.450934,-89.131657,,,storage,active,oth,,,,,,1635,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01836,Weldon 16,Weldon,16,Northern Illinois Gas Co.,099,LaSalle,,41.452779,-89.127232,,,storage,active,oth,,,,,,1623,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01837,Amfahr 20,Amfahr,20,Northern Illinois Gas Co.,099,LaSalle,,41.476723,-89.132057,,,storage,active,oth,,,,,,1480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01838,Hoffman 10,Hoffman,10,Northern Illinois Gas Co.,099,LaSalle,,41.450932,-89.131841,,,storage,active,oth,,,,,,1660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01839,Amfahr 21,Amfahr,21,Northern Illinois Gas Co.,099,LaSalle,,41.478335,-89.131693,,,storage,active,oth,,,,,,1480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01840,Weldon 15,Weldon,15,Northern Illinois Gas Co.,099,LaSalle,,41.454339,-89.128084,,,test,active,well,,,,,,1007,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01841,Hoffman 8,Hoffman,8,Northern Illinois Gas Co.,099,LaSalle,,41.451268,-89.136068,,,storage,active,oth,,,,,,1628,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01842,"Engels, A. 1","Engels, A.",1,Northern Illinois Gas Company,099,LaSalle,,41.466147,-89.106823,,,test,active,well,49542,1993-05-27,,1994-08-04,,1292,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01843,T-82,,T-82,"Vickery Drilling Co., Inc.",099,LaSalle,,41.475868,-89.16624,,,test,plugged,plug,3559,1964-04-27,,1964-06-16,,636,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01844,Le-3,,Le-3,"Vickery Drilling Co., Inc.",099,LaSalle,,41.174855,-89.029212,,,test,active,well,3096,1963-10-17,,1963-11-03,,640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01845,Le-5,,Le-5,"Vickery Drilling Co., Inc.",099,LaSalle,,41.17046,-88.980628,,,test,active,well,3094,1963-10-17,,1963-11-19,,470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01846,Le-4,,Le-4,"Vickery Drilling Co., Inc.",099,LaSalle,,41.163326,-88.989736,,,test,active,well,3090,1963-10-17,,1963-11-07,,530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01847,Le-2,,Le-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.148435,-89.009333,,,test,active,well,3103,1963-10-17,,1963-10-30,,631,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01848,Le-1,,Le-1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.221657,-88.981388,,,test,plugged,plug,3009,1963-09-06,,1964-10-06,,371,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01849,Le-6,,Le-6,"Vickery Drilling Co., Inc.",099,LaSalle,,41.134472,-88.969883,,,test,active,well,3095,1963-10-17,,1963-11-13,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01850,D-103,,D-103,"Vickery Drilling Co., Inc.",099,LaSalle,,41.440577,-89.085253,,,test,plugged,plug,3948,1964-10-05,,1964-10-14,,204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01851,D-102,,D-102,"Vickery Drilling Co., Inc.",099,LaSalle,,41.448603,-89.082093,,,test,plugged,plug,3947,1964-10-05,,1964-10-15,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01852,D-101,,D-101,"Vickery Drilling Co., Inc.",099,LaSalle,,41.448239,-89.078101,,,test,plugged,plug,3598,1964-05-19,,1964-06-10,,215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01853,D-100,,D-100,"Vickery Drilling Co., Inc.",099,LaSalle,,41.454487,-89.078396,,,test,plugged,plug,3597,1964-05-19,,1964-06-11,,235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01854,D-104,,D-104,"Vickery Drilling Co., Inc.",099,LaSalle,,41.454844,-89.097891,,,test,plugged,plug,3942,1964-10-05,,1964-10-09,,265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01855,D-105,,D-105,"Vickery Drilling Co., Inc.",099,LaSalle,,41.447855,-89.095795,,,test,plugged,plug,3943,1964-10-05,,1964-10-13,,226,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01856,Las-2,,Las-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.382888,-89.063058,,,test,plugged,plug,3872,1964-09-10,,1964-11-02,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01857,D-99,,D-99,"Vickery Drilling Co., Inc.",099,LaSalle,,41.460242,-89.078382,,,test,active,well,3629,1964-05-28,,1964-06-13,,285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01858,Andrews 1,Andrews,1,Northern Illinois Gas Co.,099,LaSalle,,41.477183,-89.088579,,,test,active,well,,,,,,1800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01859,S-114,,S-114,"Vickery Drilling Co., Inc.",099,LaSalle,,41.051569,-88.950108,,,test,active,well,2701,1963-04-18,,1963-04-27,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01867,T-85,,T-85,"Vickery Drlg. Co., Inc.",099,LaSalle,,41.48173,-89.134149,,,test,plugged,plug,4246,1965-03-25,,1965-04-12,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01868,T-84,,T-84,"Vickery Drilling Co., Inc.",099,LaSalle,,41.480351,-89.112574,,,test,plugged,plug,4245,1965-03-25,,1965-04-10,,460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01869,Wb-1A,,Wb-1A,"Vickery Drilling Co., Inc.",099,LaSalle,,41.598618,-89.111902,,,test,active,well,4029,1964-11-02,,1964-11-20,,704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01870,Wb-5,,Wb-5,"Vickery Drilling Co., Inc.",099,LaSalle,,41.626962,-89.072525,,,test,active,well,4028,1964-11-02,,1964-11-15,,800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01871,LAS-3,,LAS-3,"Vickery Drilling Co., Inc.",099,LaSalle,,41.17744,-89.124985,,,test,active,well,4025,1964-11-02,,1964-11-08,,1201,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01872,Wb-1,,Wb-1,"Vickery Drilling Co., Inc.",099,LaSalle,,41.598525,-89.109589,,,test,active,well,3910,1964-09-25,,1964-10-06,,523,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01873,Wb-7,,Wb-7,"Vickery Drilling Co., Inc.",099,LaSalle,,41.612795,-89.090035,,,test,active,well,4027,1964-11-02,,1964-11-24,,704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01874,Hoffman 11,Hoffman,11,Northern Illinois Gas Co.,099,LaSalle,,41.450903,-89.133985,,,injection,active,swd,,,,,,1621,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01875,Hoffman 12,Hoffman,12,Northern Illinois Gas Co.,099,LaSalle,,41.450901,-89.134168,,,storage,active,oth,,,,,,1549,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01876,Weldon 17,Weldon,17,Northern Illinois Gas Co.,099,LaSalle,,41.452923,-89.127447,,,storage,active,oth,,,,,,1634,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01877,Weldon 18,Weldon,18,Northern Illinois Gas Co.,099,LaSalle,,41.450963,-89.129147,,,storage,active,oth,,,,,,1618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01878,Weldon 19,Weldon,19,Northern Illinois Gas Co.,099,LaSalle,,41.454034,-89.130842,,,storage,active,oth,,,,,,1595,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01879,Weldon 20,Weldon,20,Northern Illinois Gas Co.,099,LaSalle,,41.454237,-89.128957,,,storage,active,oth,,,,,,1607,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01880,Mathesius L 8,Mathesius L,8,Northern Illinois Gas Co.,099,LaSalle,,41.456381,-89.129319,,,storage,active,oth,,,,,,1621,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01881,Mathesius P 13,Mathesius P,13,Northern Illinois Gas Co.,099,LaSalle,,41.457116,-89.131793,,,storage,active,oth,,,,,,1581,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01882,D-106,,D-106,"Vickery Drilling Co., Inc.",099,LaSalle,,41.464117,-89.126664,,,test,plugged,plug,4525,1965-08-12,,1965-08-31,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01883,Scheuer 6,Scheuer,6,Northern Illinois Gas Co.,099,LaSalle,,41.060553,-88.959867,,,storage,active,oth,,,,,,2401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01884,Stucker Well 2,Stucker Well,2,Northern Illinois Gas Co.,099,LaSalle,,41.062599,-88.955405,,,storage,active,oth,,,,,,2397,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01885,Ll-2,,Ll-2,"Vickery Drilling Co., Inc.",099,LaSalle,,41.164921,-88.702045,,,test,plugged,plug,4627,1965-09-14,,1965-10-03,,615,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01886,LL-3,,LL-3,"Vickery Drilling Co., Inc.",099,LaSalle,,41.200858,-88.760967,,,test,plugged,plug,4628,1965-09-14,,1965-10-12,,423,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01887,Ll-4,,Ll-4,"Vickery Drilling Co., Inc.",099,LaSalle,,41.209243,-88.649693,,,test,plugged,plug,4629,1965-09-14,,1965-10-06,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01888,LL-5,,LL-5,"Vickery Drilling Co., Inc.",099,LaSalle,,41.237506,-88.721998,,,test,plugged,plug,4630,1965-09-14,,1965-10-09,,443,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01889,Stucker 1,Stucker,1,Northern Illinois Gas Co.,099,LaSalle,,41.065868,-88.959833,,,storage,active,oth,,,,,,2417,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01890,Flahaven 1,Flahaven,1,Northern Illinois Gas Co.,099,LaSalle,,41.051463,-88.949595,,,storage,active,oth,1038,1965-07-21,,1965-10-17,,2429,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01892,S-125,,S-125,"Vickery Drilling Co., Inc.",099,LaSalle,,41.080846,-88.950479,,,test,active,well,5185,1966-06-16,,1966-06-27,,417,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01893,S-124,,S-124,"Vickery Drilling Co., Inc.",099,LaSalle,,41.069635,-88.950575,,,test,active,well,5187,1966-06-16,,1966-06-24,,692,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01895,Amfahr 22,Amfahr,22,Northern Illinois Gas Co.,099,LaSalle,,41.479713,-89.134248,,,injection,active,swd,,,,,,1785,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01896,Amfahr 23,Amfahr,23,Northern Illinois Gas Co.,099,LaSalle,,41.479715,-89.134065,,,storage,active,oth,228,1966-03-09,,,,1802,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01897,Amfahr 24,Amfahr,24,Northern Illinois Gas Co.,099,LaSalle,,41.478033,-89.134037,,,injection,active,swd,,,,,,1782,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01898,Amfahr 25,Amfahr,25,Northern Illinois Gas Co.,099,LaSalle,,41.47801,-89.136347,,,injection,active,swd,,,,,,1736,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01899,Amfahr 26,Amfahr,26,Northern Illinois Gas Co.,099,LaSalle,,41.476462,-89.129771,,,injection,active,swd,,,,,,1774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01900,Amfahr 27,Amfahr,27,Northern Illinois Gas Co.,099,LaSalle,,41.478233,-89.127478,,,injection,active,swd,,,,,,1775,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01901,"Mathesius, P. 14","Mathesius, P.",14,Northern Illinois Gas Co.,099,LaSalle,,41.461713,-89.131962,,,test,active,well,48257,1992-04-27,,1992-08-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01902,Hamer 3,Hamer,3,Northern Illinois Gas Co.,099,LaSalle,,41.454982,-89.117544,,,test,active,well,48256,1992-04-27,,1992-08-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01906,Scheuer 7,Scheuer,7,Northern Illinois Gas Co.,099,LaSalle,,41.060547,-88.959885,,,test,active,well,,,,,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01907,Scheuer 8,Scheuer,8,Northern Illinois Gas Co.,099,LaSalle,,41.060913,-88.955433,,,injection,active,swd,,,,,,2424,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01908,Stucker 3,Stucker,3,Northern Illinois Gas Co.,099,LaSalle,,41.06389,-88.959845,,,injection,active,swd,,,,,,2375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01909,Love 1,Love,1,Northern Illinois Gas Co.,099,LaSalle,,41.055088,-88.960209,,,injection,active,swd,,,,,,2432,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01910,Love 2,Love,2,Northern Illinois Gas Co.,099,LaSalle,,41.058223,-88.964874,,,injection,active,swd,,,,,,2433,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01911,White 2,White,2,Northern Illinois Gas Co.,099,LaSalle,,41.06576,-88.96483,,,storage,active,oth,,,,,,2395,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01912,Stucker 5,Stucker,5,Northern Illinois Gas Co.,099,LaSalle,,41.061966,-88.969414,,,storage,active,oth,,,,,,2430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01913,Barr C 1,Barr C,1,Northern Illinois Gas Co.,099,LaSalle,,41.065524,-88.974292,,,storage,active,oth,,,,,,2451,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01914,Kenney 1,Kenney,1,Northern Illinois Gas Co.,099,LaSalle,,41.03749,-88.931587,,,storage,active,oth,301,1967-03-16,,1967-05-15,,2420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01915,Strausenback 1,Strausenback,1,Northern Illinois Gas Co.,099,LaSalle,,41.071664,-88.951062,,,test,active,well,,,,,,2725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01916,Stucker 4,Stucker,4,Northern Illinois Gas Co.,099,LaSalle,,41.062128,-88.964854,,,storage,active,oth,,,,,,2382,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01918,Flahaven 2,Flahaven,2,Northern Illinois Gas Co.,099,LaSalle,,41.051511,-88.945802,,,storage,active,oth,1872,1966-12-01,,1966-12-06,,2443,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01942,T-91,,T-91,"Vickery Drilling Co., Inc.",099,LaSalle,,41.491484,-89.108298,,,test,active,well,5950,1967-09-11,,1967-09-28,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01943,T-89,,T-89,"Vickery Drilling Co., Inc.",099,LaSalle,,41.498584,-89.098429,,,test,active,well,,,,1967-10-01,,238,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01944,T-92,,T-92,"Vickery Drilling Co., Inc.",099,LaSalle,,41.491503,-89.098342,,,test,active,well,5959,1967-09-15,,1967-09-26,,208,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01945,T-86,,T-86,"Vickery Drilling Co., Inc.",099,LaSalle,,41.493351,-89.086124,,,test,active,well,5966,1967-09-29,,1967-10-09,,234,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01946,T-93,,T-93,"Vickery Drilling Co., Inc.",099,LaSalle,,41.491725,-89.088173,,,test,active,well,5951,1967-09-11,,1967-09-24,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01947,T-96,,T-96,"Vickery Drilling Co., Inc.",099,LaSalle,,41.487907,-89.078688,,,test,active,well,5967,1967-09-29,,1967-10-06,,183,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01948,T-94,,T-94,"Vickery Drilling Co., Inc.",099,LaSalle,,41.495447,-89.084003,,,test,active,well,5947,1967-09-11,,1967-09-19,,253,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01949,T-95,,T-95,"Vickery Drilling Co., Inc.",099,LaSalle,,41.491492,-89.078193,,,test,active,well,5952,1967-09-11,,1967-09-21,,253,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01950,T-87,,T-87,"Vickery Drilling Co., Inc.",099,LaSalle,,41.480954,-89.088256,,,test,active,well,5948,1967-09-11,,1967-09-15,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01951,T-88,,T-88,"Vickery Drilling Co., Inc.",099,LaSalle,,41.482487,-89.088273,,,test,active,well,5949,1967-09-11,,1967-09-17,,193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01952,T-90,,T-90,"Vickery Drilling Co., Inc.",099,LaSalle,,41.482556,-89.078795,,,test,active,well,5968,1967-09-29,,1967-09-30,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01956,Hochstatter 1,Hochstatter,1,Northern Illinois Gas Company,099,LaSalle,,41.487534,-89.088686,,,test,active,well,49548,1993-05-27,,1994-08-04,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01958,11-A,,11-A,"Vickery Drilling Co., Inc.",099,LaSalle,,41.590838,-88.699938,,,test,active,well,,,,1958-09-01,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01964,T-97,,T-97,"Vickery Drilling Co., Inc.",099,LaSalle,,41.478594,-89.098015,,,test,active,well,6002,1967-12-01,,1968-01-11,,183,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01982,Stucker Well 6,Stucker Well,6,Northern Illinois Gas Co.,099,LaSalle,,41.059142,-88.96941,,,storage,active,oth,,,,,,2560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01983,White 3,White,3,Northern Illinois Gas Co.,099,LaSalle,,41.067548,-88.964819,,,storage,active,oth,,,,,,2503,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01984,White 4,White,4,Northern Illinois Gas Co.,099,LaSalle,,41.064071,-88.96508,,,storage,active,oth,,,,,,2518,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01985,Love Well 3,Love Well,3,Northern Illinois Gas Co.,099,LaSalle,,41.056905,-88.960231,,,storage,active,oth,,,,,,2510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01986,Scheuer 9,Scheuer,9,Northern Illinois Gas Co.,099,LaSalle,,41.060583,-88.951242,,,storage,active,oth,,,,,,2536,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01987,Garfield Cor Protect 1,Garfield Cor Protect,1,Northern Illinois Gas Co.,099,LaSalle,,41.059327,-88.957654,,,test,active,well,,,,,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-01989,Amfahr 29,Amfahr,29,Northern Illinois Gas Co.,099,LaSalle,,41.479688,-89.136155,,,storage,active,oth,,,,,,1799,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02039,Lormis William,Lormis William,,Gelenak John,099,LaSalle,,41.207534,-88.922081,,,unknown,unknown,oth,,,,,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02043,Mathesius P 15,Mathesius P,15,Northern Illinois Gas Co.,099,LaSalle,,41.45813,-89.136193,,,storage,active,oth,,,,,,1706,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02044,Mathesius P 16,Mathesius P,16,Northern Illinois Gas Co.,099,LaSalle,,41.458157,-89.13403,,,storage,active,oth,,,,,,1690,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02045,Amfahr 28,Amfahr,28,Northern Illinois Gas Co.,099,LaSalle,,41.478329,-89.128856,,,storage,active,oth,,,,,,1770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02046,Roulston 12,Roulston,12,Northern Illinois Gas Co.,099,LaSalle,,41.456278,-89.138958,,,storage,active,oth,,,,,,1693,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02052,Butler 1,Butler,1,Northern Illinois Gas Co.,099,LaSalle,,41.452758,-89.138376,,,storage,active,oth,,,,,,1711,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02053,Schmidt L 3,Schmidt L,3,Northern Illinois Gas Co.,099,LaSalle,,41.476416,-89.139123,,,storage,active,oth,,,,,,1771,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02062,Johnson Alvin,Johnson Alvin,,Alco Oil & Gas Corp.,099,LaSalle,,41.326501,-88.61198,,,unknown,unknown,oth,,,,1963-04-01,,185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02082,Jackson C,Jackson C,,,099,LaSalle,,41.399487,-88.610312,,,unknown,unknown,oth,,,,,,139,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02172,Healy Tim,Healy Tim,,Alco Oil & Gas Corp.,099,LaSalle,,41.073205,-88.988472,,,gas,active,well,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02179,Barr C 2,Barr C,2,Northern Illinois Gas Co.,099,LaSalle,,41.065628,-88.971653,,,storage,active,oth,,,,,,2515,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02180,Vespa 1,Vespa,1,Northern Illinois Gas Co.,099,LaSalle,,41.067595,-88.96991,,,storage,active,oth,,,,,,2533,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02181,Vespa 2,Vespa,2,Northern Illinois Gas Co.,099,LaSalle,,41.069641,-88.974264,,,storage,active,oth,,,,,,2524,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02192,Mohan 1,Mohan,1,Northern Illinois Gas Co.,099,LaSalle,,41.087502,-88.997855,,,test,active,well,,,,,,2762,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02198,Koobs 1,Koobs,1,Northern Illinois Gas Co.,099,LaSalle,,41.443879,-89.089766,,,test,active,well,,,,,,1843,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02199,Engels L 2,Engels L,2,Northern Illinois Gas Co.,099,LaSalle,,41.473432,-89.102862,,,test,active,well,,,,,,1992,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02200,Becker 1,Becker,1,Northern Illinois Gas Company,099,LaSalle,,41.467016,-89.138836,,,test,active,well,49544,1993-05-27,,1994-08-04,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02201,Mathesius P 17,Mathesius P,17,Northern Illinois Gas Co.,099,LaSalle,,41.459946,-89.134032,,,storage,active,oth,,,,,,1794,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02265,Vespa 4,Vespa,4,Northern Illinois Gas Co.,099,LaSalle,,41.067961,-88.974102,,,storage,active,oth,,,,,,2741,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02266,Sullivan 4,Sullivan,4,Northern Illinois Gas Co.,099,LaSalle,,41.057168,-88.955477,,,storage,active,oth,,,,,,2712,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02271,Krishel 3,Krishel,3,Northern Illinois Gas Co.,099,LaSalle,,41.04453,-88.94503,,,test,active,well,591,1971-07-16,,1971-11-27,,237,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02275,Sullivan 3,Sullivan,3,Northern Illinois Gas Co.,099,LaSalle,,41.055444,-88.95066,,,storage,active,oth,,,,,,2705,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02276,Sullivan 2,Sullivan,2,Northern Illinois Gas Co.,099,LaSalle,,41.054859,-88.951145,,,storage,active,oth,,,,,,2681,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02277,Sullivan 1,Sullivan,1,Northern Illinois Gas Co.,099,LaSalle,,41.057466,-88.951161,,,storage,active,oth,,,,,,2648,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02304,Stucker 7,Stucker,7,Northern Illinois Gas Co.,099,LaSalle,,41.059144,-88.969334,,,test,active,well,,,,,,297,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02320,Keller Peter,Keller Peter,,Henshue Jean,099,LaSalle,,41.317664,-88.6681,,,unknown,unknown,oth,,,,,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02323,S-127,,S-127,Northern Illinois Gas Co.,099,LaSalle,,41.096198,-88.997234,,,test,active,well,,,,1972-05-01,,354,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02324,S-126,,S-126,Northern Illinois Gas Co.,099,LaSalle,,41.095552,-89.008515,,,test,active,well,,,,1972-05-01,,811,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02333,S-128,,S-128,Northern Illinois Gas Co.,099,LaSalle,,41.105454,-88.998016,,,test,active,well,,,,1972-08-01,,795,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02334,S-129,,S-129,Northern Illinois Gas Co.,099,LaSalle,,41.105026,-89.008512,,,test,active,well,,,,1972-08-01,,370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02358,Stucker 8,Stucker,8,Northern Illinois Gas Co.,099,LaSalle,,41.064554,-88.955448,,,storage,active,oth,,,,,,2654,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02359,Vespa 3,Vespa,3,Northern Illinois Gas Co.,099,LaSalle,,41.071593,-88.974129,,,storage,active,oth,,,,,,2730,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02360,Sullivan 6,Sullivan,6,Northern Illinois Gas Co.,099,LaSalle,,41.053547,-88.955448,,,storage,active,oth,,,,,,2654,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02361,Sullivan 5,Sullivan,5,Northern Illinois Gas Co.,099,LaSalle,,41.053612,-88.951141,,,storage,active,oth,,,,,,2645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02393,Kenney 201,Kenney,201,Northern Illinois Gas Co.,099,LaSalle,,41.037519,-88.931686,,,test,active,well,1057,1972-11-28,,1972-11-30,,578,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02394,Flahaven 201,Flahaven,201,Northern Illinois Gas Co.,099,LaSalle,,41.05154,-88.946064,,,test,active,well,,,,1973-04-04,,310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-02398,S-130,,S-130,Northern Illinois Gas Co.,099,LaSalle,,41.099577,-89.002638,,,test,active,well,,,,1973-02-01,,740,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22537,Nl10,,Nl10,Northern Illinois Gas Co.,099,LaSalle,,41.531012,-88.618261,,,test,active,well,,,,1975-03-01,,590,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22538,Nl13,,Nl13,Northern Illinois Gas Co.,099,LaSalle,,41.521737,-88.666078,,,test,active,well,,,,1975-03-01,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22539,Nl11,,Nl11,Northern Illinois Gas Co.,099,LaSalle,,41.500796,-88.623098,,,test,active,well,,,,1975-03-01,,671,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22540,Nl16,,Nl16,Northern Illinois Gas Co.,099,LaSalle,,41.537462,-88.65511,,,test,active,well,,,,1975-04-01,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22542,Wl-1,,Wl-1,Northern Illinois Gas Co.,099,LaSalle,,41.454454,-88.970537,,,test,active,well,,,,1975-04-01,,787,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22543,Wl-2,,Wl-2,Northern Illinois Gas Co.,099,LaSalle,,41.468953,-88.992902,,,test,active,well,,,,1975-04-01,,870,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22544,Wl-3,,Wl-3,Northern Illinois Gas Co.,099,LaSalle,,41.476865,-88.963918,,,test,active,well,,,,1975-04-01,,812,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22546,Wl-4,,Wl-4,Northern Illinois Gas Co.,099,LaSalle,,41.454693,-89.000085,,,test,active,well,,,,1975-04-01,,830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22547,Wl-5,,Wl-5,Northern Illinois Gas Co.,099,LaSalle,,41.476204,-88.934445,,,test,active,well,,,,1975-05-01,,831,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22548,Wl-7,,Wl-7,Northern Illinois Gas Co.,099,LaSalle,,41.43044,-88.952932,,,test,active,well,,,,1975-05-01,,730,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22549,Wl-6,,Wl-6,Northern Illinois Gas Co.,099,LaSalle,,41.418409,-88.991632,,,test,active,well,,,,1975-05-01,,738,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22550,Wl-9,,Wl-9,Northern Illinois Gas Co.,099,LaSalle,,41.440343,-88.987907,,,test,active,well,,,,1975-05-01,,814,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22551,Wl10,,Wl10,Northern Illinois Gas Co.,099,LaSalle,,41.433425,-89.029125,,,test,active,well,,,,1975-05-01,,786,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22552,Wl11,,Wl11,Northern Illinois Gas Co.,099,LaSalle,,41.468726,-88.916967,,,test,active,well,,,,1975-05-01,,22,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22553,Wl-8,,Wl-8,Northern Illinois Gas Co.,099,LaSalle,,41.439667,-88.933476,,,test,active,well,,,,1975-05-01,,815,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22565,Krischel 200,Krischel,200,Northern Illinois Gas Co.,099,LaSalle,,41.037424,-88.940826,,,test,plugged,plug,626,1975-06-10,,1975-06-05,,1145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22566,Duttlinger Robert 1 473,Duttlinger Robert 1,473,"Albrecht, S. D.",099,LaSalle,,41.24316,-88.886064,,,other,dry,plug,,,,1975-01-01,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22658,"Klein, E. 1","Klein, E.",1,Northern Illinois Gas Co.,099,LaSalle,,41.498228,-89.112726,,,test,active,well,2650,1976-07-08,,1976-08-08,,1995,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22659,Hamer 4,Hamer,4,Northern Illinois Gas Co.,099,LaSalle,,41.455313,-89.12116,,,storage,active,oth,,,,,,1747,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22661,Waldorf 1,Waldorf,1,Northern Illinois Gas Co.,099,LaSalle,,41.512417,-89.136366,,,test,active,well,2771,1976-07-30,,1976-08-26,,2072,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22666,Klinefelter 1,Klinefelter,1,Northern Illinois Gas Co.,099,LaSalle,,41.451266,-89.117635,,,storage,active,oth,2904,1976-08-26,,1976-10-05,,1723,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22732,Spear Dale,Spear Dale,,K & K Drlg Co,099,LaSalle,,41.133827,-89.142211,,,gas,active,well,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22738,Colehower 1,Colehower,1,Ross Production Co.,099,LaSalle,,41.015149,-89.045233,,,other,dry,plug,7934,,,1979-10-29,,3845,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22741,U S Army Corps-Engrs,U S Army Corps-Engrs,,"Soil Testing Services, Inc.",099,LaSalle,,41.325749,-88.985977,,,test,active,well,,,,1974-08-01,,101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22776,Sellmeyer 1,Sellmeyer,1,Northern Illinois Gas Co.,099,LaSalle,,41.072677,-88.978986,,,storage,active,oth,,,,1978-09-01,,2650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22777,Sellmeyer 2,Sellmeyer,2,Northern Illinois Gas Co.,099,LaSalle,,41.069726,-88.979023,,,storage,active,oth,,,,,,2628,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-22778,Barr C 3,Barr C,3,Northern Illinois Gas Co.,099,LaSalle,,41.062512,-88.974271,,,storage,active,oth,,,,1978-08-01,,2663,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23173,"Goodwin, Ralph 1","Goodwin, Ralph",1,Ross Production Co.,099,LaSalle,,40.954152,-89.041331,,,other,dry,plug,10116,1980-05-29,,1980-06-30,,5800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23212,George Pletsch,George Pletsch,,Mendota Well & Pump,099,LaSalle,,41.205156,-89.053999,,,test,active,well,,,,1982-11-23,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23224,Ron Sanye,Ron Sanye,,Unknown,099,LaSalle,,41.491523,-89.044169,,,test,active,well,,,,1983-05-12,,94,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23225,State of Illinois,State of Illinois,,Unknown,099,LaSalle,,41.267307,-88.675356,,,test,active,well,,,,1988-07-27,,177,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23226,Paxson A22,Paxson,A22,W.G. Jaques Co.,099,LaSalle,,41.127975,-88.81954,,,test,plugged,plug,30593,1984-07-05,,1984-08-29,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23227,Paxson A30,Paxson,A30,W.G. Jaques Co.,099,LaSalle,,41.127969,-88.819829,,,test,plugged,plug,30597,1984-07-05,,1984-09-05,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23228,Paxson A31,Paxson,A31,W.G. Jaques Co.,099,LaSalle,,41.127874,-88.819709,,,test,plugged,plug,30598,1984-07-05,,1984-09-06,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23229,Paxson V2,Paxson,V2,W.G. Jaques Co.,099,LaSalle,,41.127997,-88.81954,,,test,plugged,plug,30608,1984-07-05,,1984-08-30,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23230,Paxson V3,Paxson,V3,W.G. Jaques Co.,099,LaSalle,,41.12794,-88.819541,,,test,plugged,plug,30603,1984-07-05,,1984-09-12,,119,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23231,Paxson V4,Paxson,V4,W.G. Jaques Co.,099,LaSalle,,41.127887,-88.819541,,,test,plugged,plug,30604,1984-07-05,,1984-09-19,,123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23232,Paxson V5,Paxson,V5,W.G. Jaques Co.,099,LaSalle,,41.127871,-88.819596,,,test,plugged,plug,30605,1984-07-05,,1984-09-06,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23233,Paxson V6,Paxson,V6,W.G. Jaques Co.,099,LaSalle,,41.127871,-88.819673,,,test,plugged,plug,30606,1984-07-05,,1984-09-06,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23234,Paxson V7,Paxson,V7,W.G. Jaques Co.,099,LaSalle,,41.127866,-88.819746,,,test,plugged,plug,30607,1984-07-05,,1984-09-06,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23235,Paxson V8,Paxson,V8,W.G. Jaques Co.,099,LaSalle,,41.127867,-88.819819,,,test,plugged,plug,30592,1984-07-05,,1984-07-20,,121,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23236,Paxson V9,Paxson,V9,W.G. Jaques Co.,099,LaSalle,,41.127864,-88.819895,,,test,plugged,plug,30588,1984-07-05,,1984-07-20,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23237,Paxson V10,Paxson,V10,W.G. Jaques Co.,099,LaSalle,,41.127895,-88.819899,,,test,plugged,plug,30589,1984-07-05,,1984-09-11,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23238,Paxson V11,Paxson,V11,W.G. Jaques Co.,099,LaSalle,,41.12795,-88.819898,,,test,plugged,plug,30590,1984-07-05,,1984-09-12,,122,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23239,Paxson V12,Paxson,V12,W.G. Jaques Co.,099,LaSalle,,41.128005,-88.819898,,,test,plugged,plug,30591,1984-07-05,,1984-09-17,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23240,Paxson V23,Paxson,V23,W.G. Jaques Co.,099,LaSalle,,41.127918,-88.819585,,,test,plugged,plug,30594,1984-07-05,,1984-09-11,,121,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23241,Paxson V26,Paxson,V26,W.G. Jaques Co.,099,LaSalle,,41.127962,-88.819683,,,test,plugged,plug,30595,1984-07-05,,1984-08-24,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23242,Paxson V27,Paxson,V27,W.G. Jaques Co.,099,LaSalle,,41.127921,-88.819658,,,test,plugged,plug,30596,1984-07-05,,1984-08-01,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23243,Paxson V34,Paxson,V34,W.G. Jaques Co.,099,LaSalle,,41.127971,-88.819829,,,test,plugged,plug,30599,1984-07-05,,1984-09-07,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23244,Paxson V35,Paxson,V35,W.G. Jaques Co.,099,LaSalle,,41.127911,-88.819833,,,test,plugged,plug,30600,1984-07-05,,1984-09-14,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23245,Wargo A24,Wargo,A24,W.G. Jaques Co.,099,LaSalle,,41.128084,-88.819652,,,test,plugged,plug,30618,1984-07-05,,1984-08-24,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23247,Wargo A28,Wargo,A28,W.G. Jaques Co.,099,LaSalle,,41.128021,-88.819755,,,test,plugged,plug,30620,1984-07-05,,1984-09-07,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23248,Wargo V1,Wargo,V1,W.G. Jaques Co.,099,LaSalle,,41.12805,-88.819536,,,test,plugged,plug,30609,1984-07-05,,1984-09-06,,121,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23250,Wargo V14,Wargo,V14,W.G. Jaques Co.,099,LaSalle,,41.128113,-88.8199,,,test,plugged,plug,30611,1984-07-05,,1984-09-06,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23251,Wargo V15,Wargo,V15,W.G. Jaques Co.,099,LaSalle,,41.12814,-88.8199,,,test,plugged,plug,30612,1984-07-05,,1984-09-20,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23252,Wargo V16,Wargo,V16,W.G. Jaques Co.,099,LaSalle,,41.12814,-88.819827,,,test,plugged,plug,30613,1984-07-05,,1984-08-24,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23253,Wargo V17,Wargo,V17,W.G. Jaques Co.,099,LaSalle,,41.128142,-88.81975,,,test,plugged,plug,30614,1984-07-05,,1984-09-14,,123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23254,Wargo V18,Wargo,V18,W.G. Jaques Co.,099,LaSalle,,41.128142,-88.819681,,,test,plugged,plug,30615,1984-07-05,,1984-08-24,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23255,Wargo V19,Wargo,V19,W.G. Jaques Co.,099,LaSalle,,41.128122,-88.819623,,,test,plugged,plug,30616,1984-07-05,,1984-09-21,,123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23256,Wargo V20,Wargo,V20,W.G. Jaques Co.,099,LaSalle,,41.128086,-88.819576,,,test,plugged,plug,30617,1984-07-05,,1984-08-24,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23257,Wargo V21,Wargo,V21,W.G. Jaques Co.,099,LaSalle,,41.128031,-88.819605,,,test,plugged,plug,30601,1984-07-05,,1984-08-24,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23258,Wargo V25,Wargo,V25,W.G. Jaques Co.,099,LaSalle,,41.12802,-88.819668,,,test,plugged,plug,30619,1984-07-05,,1984-09-06,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23259,Wargo V29,Wargo,V29,W.G. Jaques Co.,099,LaSalle,,41.128021,-88.819741,,,test,plugged,plug,30621,1984-07-05,,1984-07-26,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23260,Wargo V32,Wargo,V32,W.G. Jaques Co.,099,LaSalle,,41.128082,-88.819827,,,test,plugged,plug,30622,1984-07-05,,1984-08-15,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23261,Wargo V33,Wargo,V33,W.G. Jaques Co.,099,LaSalle,,41.128021,-88.819828,,,test,plugged,plug,30623,1984-07-05,,1984-08-01,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23262,Wargo V36,Wargo,V36,W.G. Jaques Co.,099,LaSalle,,41.128083,-88.819594,,,test,plugged,plug,30602,1984-07-05,,1984-07-02,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23298,#D-1 D-1,#D-1,D-1,Canonie Construction Co.,099,LaSalle,,41.128169,-88.819655,,,test,plugged,plug,32985,1984-12-07,,1985-01-21,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23299,#D-2 D-2,#D-2,D-2,Canonie Construction Co.,099,LaSalle,,41.12821,-88.819658,,,test,plugged,plug,32986,1984-12-07,,1985-01-22,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23300,#D-3 D-3,#D-3,D-3,Canonie Construction Co.,099,LaSalle,,41.12823,-88.819658,,,test,plugged,plug,32987,1984-12-07,,1985-01-24,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23301,#D-4 D-4,#D-4,D-4,Canonie Construction Co.,099,LaSalle,,41.128262,-88.81957,,,test,plugged,plug,32988,1984-12-07,,1985-01-17,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23302,#D-5 D-5,#D-5,D-5,Canonie Construction Co.,099,LaSalle,,41.128271,-88.819709,,,test,plugged,plug,32989,1984-12-07,,1985-01-25,,122,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23303,D-6,,D-6,Canonie Construction Co.,099,LaSalle,,41.128272,-88.819785,,,test,plugged,plug,32990,1984-12-07,,1985-01-29,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23304,#D-7 D-7,#D-7,D-7,Canonie Construction Co.,099,LaSalle,,41.128242,-88.819859,,,test,plugged,plug,32991,1984-12-07,,1985-01-13,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23305,#D-8 D-8,#D-8,D-8,Canonie Construction Co.,099,LaSalle,,41.128225,-88.81987,,,test,plugged,plug,32992,1984-12-07,,1985-01-13,,126,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23306,#D-9 D-9,#D-9,D-9,Canonie Construction Co.,099,LaSalle,,41.12819,-88.81987,,,test,plugged,plug,32993,1984-12-07,,1985-01-10,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23307,#D-10 D-10,#D-10,D-10,Canonie Construction Co.,099,LaSalle,,41.128165,-88.819852,,,test,plugged,plug,32994,1984-12-07,,1985-01-05,,145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23334,TB Amusement Park,TB Amusement Park,,"Tolley, David F.",099,LaSalle,,41.340087,-89.061217,,,unknown,unknown,oth,118253,1985-06-07,,,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23996,Utica 74-U 1,Utica 74-U,1,Material Service Corporation,099,LaSalle,,41.327301,-89.026163,,,test,active,well,,,,1974-09-19,,126,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23997,Utica 74-U 2,Utica 74-U,2,Material Service Corporation,099,LaSalle,,41.33424,-89.024575,,,test,active,well,,,,1974-09-17,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23998,Utica 74-U 4,Utica 74-U,4,Material Service Corporation,099,LaSalle,,41.336495,-89.047981,,,test,active,well,,,,1974-09-24,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-23999,Utica 74-U 6,Utica 74-U,6,Material Service Corporation,099,LaSalle,,41.326641,-89.031662,,,test,active,well,,,,1974-09-27,,97,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-24000,Utica 74-U 7,Utica 74-U,7,Material Service Corporation,099,LaSalle,,41.337033,-89.042856,,,test,active,well,,,,1974-10-01,,110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-24962,Weldon 8,Weldon,8,Northern Illinois Gas Co.,099,LaSalle,,41.454172,-89.130852,,,injection,active,swd,450,1961-03-27,,,,1185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-24963,Roulston 8,Roulston,8,Northern Illinois Gas Co.,099,LaSalle,,41.45466,-89.138318,,,injection,active,swd,444,1961-03-27,,,,1270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-25200,Amfahr Rectifier 387,Amfahr Rectifier,387,Northern Illinois Gas Co.,099,LaSalle,,41.476874,-89.132801,,,unknown,unknown,oth,51501,1996-01-11,,,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-25382,Illinois Cement A-1,Illinois Cement,A-1,Raimonde Drilling Company,099,LaSalle,,41.348555,-89.082074,,,test,active,well,,,,,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-25988,Lone Star Cement Co 2000-1,Lone Star Cement Co,2000-1,Unknown,099,LaSalle,,41.287714,-89.041894,,,test,active,well,,,,,,1369,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-26862,Lucie Farm B-5,Lucie Farm,B-5,Becker Oil Co.,099,LaSalle,,41.286154,-88.669938,,,test,active,well,,,,,,108,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-26979,Krenz 1,Krenz,1,Northern Illinois Gas Co.,099,LaSalle,,41.505922,-89.117751,,,test,active,well,56173,2003-09-05,,2003-10-17,,1988,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-26980,HCCC 1,HCCC,1,Northern Illinois Gas Co.,099,LaSalle,,41.483392,-89.156194,,,test,active,well,56172,2003-09-05,,2003-09-18,,2230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-26981,Hochstatter 2,Hochstatter,2,Northern Illinois Gas Co.,099,LaSalle,,41.475504,-89.083747,,,test,active,well,56174,2003-09-05,,2003-10-03,,1935,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-27190,"Brehman, Loren","Brehman, Loren",,Illinois State Geological Survey,099,LaSalle,,41.179872,-88.816312,,,test,active,well,,,,,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-27200,"Kennedy, Wilbert","Kennedy, Wilbert",,Illinois State Geological Survey,099,LaSalle,,41.472404,-88.806696,,,test,active,well,,,,,,13,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-27849,Krenz-Rectifer Ground Bed 597,Krenz-Rectifer Ground Bed,597,Northern Illinois Gas Co.,099,LaSalle,,41.505633,-89.120875,,,unknown,unknown,oth,58938,2007-08-24,,2007-09-11,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-27850,HCCC-Rectfier Gound Bed 599-H,HCCC-Rectfier Gound Bed,599-H,Northern Illinois Gas Co.,099,LaSalle,,41.483334,-89.154292,,,unknown,unknown,oth,58940,2007-08-24,,2007-09-14,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-27851,Hochstatter-Rectifier Ground Bed 598-H,Hochstatter-Rectifier Ground Bed,598-H,Northern Illinois Gas Co.,099,LaSalle,,41.475251,-89.086426,,,unknown,unknown,oth,58939,2007-08-24,,2007-09-13,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-28182,LaSalle #401 #3-C,LaSalle #401,#3-C,,099,LaSalle,,41.317042,-89.077376,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-28183,LaSalle #118 #1-3,LaSalle #118,#1-3,,099,LaSalle,,41.324112,-89.084353,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-29006,"Mathesius, L. 9","Mathesius, L.",9,Northern Illinois Gas Company,099,LaSalle,,41.452989,-89.129919,,,swd,active,swd,204759,2020-08-10,,2020-12-18,,2795,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-29213,"Cofoid, Judith SRock-1","Cofoid, Judith",SRock-1,IL State Geological Survey,099,LaSalle,,41.28322,-88.966821,,,test,active,well,,,,2023-06-12,,23,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-29214,"Scully, Susan and Michael SRock-2","Scully, Susan and Michael",SRock-2,IL State Geological Survey,099,LaSalle,,41.279585,-88.98005,,,test,active,well,,,,2023-06-12,,29,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-29215,"Meyers, Deb and Dan TGrove-1","Meyers, Deb and Dan",TGrove-1,IL State Geological Survey,099,LaSalle,,41.405118,-89.024885,,,test,active,well,,,,2023-06-12,,39,0,Illinois State Geological Survey (ILOIL),0
+IL,12-099-29288,"Mathesius, P. 19","Mathesius, P.",19,Northern Illinois Gas Company,099,LaSalle,,41.4557,-89.133791,,,unknown,permit,well,67561,2026-03-04,,,,,0,Illinois State Geological Survey (ILOIL),1

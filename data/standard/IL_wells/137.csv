@@ -1,0 +1,471 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-137-00001,"Lukeman, John 1","Lukeman, John",1,Missouri & Kansas Pipln.,137,Morgan,,39.668356,-90.038525,,,unknown,unknown,oth,,,,1930-05-01,,443,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00002,"Hubbs, Dora 1-33","Hubbs, Dora",1-33,Panhandle Eastern Pipe Line Company,137,Morgan,,39.612859,-89.983774,,,test,plugged,plug,402,1975-04-24,,1975-06-24,,1924,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00003,"Davis, Clifton 1","Davis, Clifton",1,"Shippey, Maden & Parish",137,Morgan,,39.688814,-90.098797,,,other,dry,plug,,,,1929-11-06,,495,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00010,Clark 1,Clark,1,Irwin P C Etal,137,Morgan,,39.586492,-90.287146,,,other,dry,plug,,,,1930-06-01,,487,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00011,"Cuddy, E. F. 2","Cuddy, E. F.",2,"Hunt, C. T.",137,Morgan,,39.606394,-90.188695,,,other,dry,plug,,,,1940-12-01,,1512,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00012,"Cuddy, E. F. 1","Cuddy, E. F.",1,"Hunt, C. T.",137,Morgan,,39.60641,-90.189884,,,other,dry,plug,,,,1940-01-01,,530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00018,"Tomb, J. W. 1","Tomb, J. W.",1,International Oil & Gas Company,137,Morgan,,39.6026,-89.950361,,,other,dry,plug,,,,,,965,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00020,"Hughes, Dr. Proctor Well 1","Hughes, Dr. Proctor Well",1,Alco Oil & Gas Corp.,137,Morgan,,39.606884,-90.009501,,,other,dry,plug,,,,,,1030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00021,"Diller, W. H. 1","Diller, W. H.",1,Werner Drlg Co,137,Morgan,,39.572256,-90.037713,,,other,dry,plug,,,,1939-01-01,,1160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00022,"McDivett, George 1","McDivett, George",1,Waverly Oil & Gas,137,Morgan,,39.554612,-89.969798,,,other,dry,plug,,,,1917-01-01,,650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00023,McDivett 2,McDivett,2,Waverly Oil & Gas,137,Morgan,,39.554667,-89.969762,,,other,dry,plug,,,,1918-01-01,,1202,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00034,,,,Wagstaff F,137,Morgan,,39.538951,-90.256995,,,oil,plugged,plug,,,,,,77,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00037,,,,Wagstaff F,137,Morgan,,39.539057,-90.26362,,,oil,plugged,plug,,,,,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00038,"Keplinger, J.B. 1","Keplinger, J.B.",1,Magnolia Petroleum Company,137,Morgan,,39.537211,-89.990372,,,other,dry,plug,,,,1941-09-12,,1765,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00039,Stenemeyer 1B-15,Stenemeyer,1B-15,Panhandle Eastern Pipe Line Company,137,Morgan,,39.567389,-89.970464,,,test,plugged,plug,4539,1954-04-02,,,,1488,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00040,McDevitt 1-22,McDevitt,1-22,Pan Gas Storage Co.,137,Morgan,,39.556605,-89.965535,,,test,active,well,54483,2000-04-25,,2001-05-23,,1068,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00041,"McMahan, G.R. 1","McMahan, G.R.",1,"Ladet, Lubovic M.",137,Morgan,,39.564662,-89.97398,,,test,active,well,,,,1946-12-01,,1573,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00042,Coons 1,Coons,1,Five Star Petro Corp,137,Morgan,,39.759574,-90.127594,,,gas,active,well,,,,1927-01-01,,355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00043,Mahon 1,Mahon,1,Rhodes & Moorehead,137,Morgan,,39.762339,-90.124156,,,other,dry,plug,,,,1922-06-01,,487,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00044,Dunlap 2,Dunlap,2,Shippey Etal Gas Co,137,Morgan,,39.757569,-90.086599,,,gas,active,well,,,,1929-01-01,,293,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00045,"Orear, George 1","Orear, George",1,Irwin P C,137,Morgan,,39.762955,-90.086598,,,unknown,unknown,oth,,,,,,375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00046,"Davenport, Wm. M. 1","Davenport, Wm. M.",1,Shippey Etal Gas Co,137,Morgan,,39.726845,-90.082792,,,other,dry,plug,,,,1929-09-18,,367,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00047,"Walbaum, Jr.","Walbaum, Jr.",,Waibel L H,137,Morgan,,39.738602,-90.064356,,,gas,active,well,,,,1932-04-29,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00048,Conover 2,Conover,2,Central IL Natural Gas,137,Morgan,,39.731307,-90.042794,,,other,dry,plug,,,,1932-11-15,,393,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00049,"Cockin, Thos. 1","Cockin, Thos.",1,"Alexander, Wallace F.",137,Morgan,,39.71351,-90.057292,,,other,dry,plug,,,,1938-01-01,,1585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00052,"Jacksonville, City of","Jacksonville, City of",,Upham H S,137,Morgan,,39.721353,-90.218363,,,unknown,unknown,oth,,,,,,3110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00054,Dana 1,Dana,1,Waibel L H,137,Morgan,,39.746063,-90.062124,,,gas,active,well,,,,1932-04-10,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00055,Dana 2,Dana,2,Waibel L H,137,Morgan,,39.742792,-90.063836,,,gas,active,well,,,,1932-04-22,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00056,Arnold 1,Arnold,1,Irwin P C Etal,137,Morgan,,39.743848,-90.14724,,,other,dry,plug,,,,1900-01-01,,304,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00057,Conklin 1,Conklin,1,Cockrill Etal,137,Morgan,,39.749399,-90.142596,,,other,dry,plug,,,,,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00058,Conklin 3,Conklin,3,Irwin P C Etal,137,Morgan,,39.747569,-90.142611,,,other,dry,plug,,,,1900-01-01,,304,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00059,Davies 4,Davies,4,Alco Oil & Gas Corp.,137,Morgan,,39.751168,-90.147175,,,other,dry,plug,,,,1912-01-01,,317,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00060,Willerton 1,Willerton,1,Timberlake & Higgins,137,Morgan,,39.748407,-90.148348,,,unknown,unknown,oth,,,,1927-03-01,,435,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00061,"Byrns, Katie Smith 1","Byrns, Katie Smith",1,"Byrns, Etal",137,Morgan,,39.737798,-90.111435,,,other,dry,plug,,,,1934-01-01,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00062,Sharpe 1,Sharpe,1,"Wright, Warren etal",137,Morgan,,39.540355,-90.164272,,,other,dry,plug,,1942-04-22,,1942-06-28,,952,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00067,Cleary 1,Cleary,1,Higgins & Timberlake,137,Morgan,,39.764085,-90.131125,,,unknown,unknown,oth,,,,1927-01-01,,383,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00068,Cleary 2,Cleary,2,Higgins & Timberlake,137,Morgan,,39.764085,-90.131125,,,gas,active,well,,,,1927-01-01,,379,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00069,Cleary 5,Cleary,5,Rhodes & Moorehead,137,Morgan,,39.762292,-90.128787,,,gas,active,well,,,,1922-01-01,,1388,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00070,Mahon 7,Mahon,7,Timberlake & Higgins,137,Morgan,,39.755035,-90.126359,,,oil,active,well,,,,,,328,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00071,Mahon 8,Mahon,8,Timberlake & Higgins,137,Morgan,,39.76144,-90.122982,,,oil,active,well,,,,,,285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00072,Mahon 9,Mahon,9,Timberlake & Higgins,137,Morgan,,39.76144,-90.122982,,,other,dry,plug,,,,1927-07-18,,291,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00073,Mahon 13,Mahon,13,Judd J D & Son,137,Morgan,,39.761707,-90.122541,,,other,dry,plug,,,,1938-01-01,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00074,"Travis, C.T. 10","Travis, C.T.",10,Timberlake & Higgins,137,Morgan,,39.759595,-90.125269,,,other,dry,plug,,,,1927-08-11,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00075,Trotter 1,Trotter,1,IL Nat'l. Oil & Gas,137,Morgan,,39.759027,-90.100752,,,other,dry,plug,,,,,,309,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00076,Dunlap 1,Dunlap,1,Shippey Etal Gas Co,137,Morgan,,39.753982,-90.0866,,,gas,active,well,,,,,,310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00077,Dunlap 3,Dunlap,3,Shippey Etal Gas Co,137,Morgan,,39.759366,-90.0866,,,other,dry,plug,,,,1929-05-01,,293,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00078,Dunlap 7,Dunlap,7,Shippey Etal Gas Co,137,Morgan,,39.757399,-90.093668,,,other,dry,plug,,,,1929-05-31,,335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00079,Dunlap 8,Dunlap,8,Shippey Etal Gas Co,137,Morgan,,39.766464,-90.091366,,,gas,active,well,,,,,,295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00080,Dunlap 9,Dunlap,9,Shippey Etal Gas Co,137,Morgan,,39.75546,-90.097185,,,other,dry,plug,,,,1929-01-01,,278,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00081,"Wallbaun, Barbara 1","Wallbaun, Barbara",1,Shippey Etal Gas Co,137,Morgan,,39.747918,-90.062146,,,gas,active,well,,,,,,332,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00082,"Davenport, Wm. M. 3","Davenport, Wm. M.",3,Shippey Etal Gas Co,137,Morgan,,39.726318,-90.068643,,,gas,active,well,,,,,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00083,Conover 1,Conover,1,Irwin P C Etal,137,Morgan,,39.726874,-90.043875,,,gas,active,well,,,,,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00084,Drury (Deane) 1,Drury (Deane),1,Waibel L H,137,Morgan,,39.736749,-90.054817,,,gas,active,well,,,,1932-05-11,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00086,Strawn 1,Strawn,1,Central IL Natural Gas,137,Morgan,,39.725709,-90.059162,,,gas,active,well,,,,1932-04-02,,538,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00087,"Zeller, Joe","Zeller, Joe",,Irwin P C Etal,137,Morgan,,39.719463,-90.053243,,,other,dry,plug,,,,1900-01-01,,370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00088,"Boston, A. J. 1","Boston, A. J.",1,Shippey Etal Gas Co,137,Morgan,,39.712278,-90.113396,,,other,dry,plug,,,,1929-01-01,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00089,"Hamilton, R. S. 1","Hamilton, R. S.",1,Shippey Etal Gas Co,137,Morgan,,39.719413,-90.119274,,,other,dry,plug,,,,1929-01-01,,344,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00090,"Tindall, E. M.","Tindall, E. M.",,"Kennedy, Wm. C. Co.",137,Morgan,,39.698581,-90.121302,,,other,dry,plug,,,,,,512,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00094,Rawlings 1,Rawlings,1,Sharpe Rose B,137,Morgan,,39.784512,-90.245442,,,other,dry,plug,,,,1933-01-01,,278,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00095,"Jacksonville, City of","Jacksonville, City of",,Upham H S,137,Morgan,,39.715987,-90.218322,,,unknown,unknown,oth,,,,,,3028,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00098,"Mav., W.","Mav., W.",,Alco Oil & Gas Corp.,137,Morgan,,39.850692,-90.022586,,,unknown,unknown,oth,,,,,,164,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00099,"Beilschmidt, Wm. 1","Beilschmidt, Wm.",1,"Horn, J. F. Oil Co.",137,Morgan,,39.808545,-90.06614,,,other,dry,plug,,,,1939-10-01,,1530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00107,,,,Alco Oil & Gas Corp.,137,Morgan,,39.767306,-90.398577,,,unknown,unknown,oth,,,,,,186,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00108,"Ginder, John G. 2","Ginder, John G.",2,Pearson C C,137,Morgan,,39.701124,-90.152877,,,other,dry,plug,,,,1955-05-01,,925,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00109,Schofield 2-15,Schofield,2-15,Panhandle Pipeline,137,Morgan,,39.572956,-89.977496,,,storage,active,oth,,,,1955-03-01,,1810,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00110,Thomas 1-15,Thomas,1-15,Panhandle Pipeline,137,Morgan,,39.572576,-89.98213,,,storage,active,oth,,,,1955-03-01,,1831,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00111,Timmons 1-15,Timmons,1-15,Pan Gas Storage L.L.C.,137,Morgan,,39.572332,-89.972661,,,unknown,plugged,plug,64932,2016-04-22,,1963-10-26,,1928,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00112,Whitlock 1-15,Whitlock,1-15,Panhandle Pipeline,137,Morgan,,39.576081,-89.98224,,,storage,active,oth,,,,1955-03-01,,122,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00113,"Carr, E. W. 1-16","Carr, E. W.",1-16,Panhandle Pipeline,137,Morgan,,39.579856,-89.982526,,,storage,active,oth,,,,1955-04-01,,1845,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00114,"Wolfe, Eliz 1","Wolfe, Eliz",1,"Spence, George W.",137,Morgan,,39.833775,-90.10777,,,other,dry,plug,,,,1955-11-01,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00115,Beilschmidt 1,Beilschmidt,1,"Wirth, Edward Lee",137,Morgan,,39.80091,-90.040421,,,other,dry,plug,,,,1956-01-01,,420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00116,"Robinson, Howard 1","Robinson, Howard",1,"Wirth, Edward Lee",137,Morgan,,39.815108,-90.028322,,,other,dry,plug,,,,1955-12-01,,365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00117,Wellbaum 1,Wellbaum,1,"Wirth, Edward Lee",137,Morgan,,39.815398,-90.013908,,,other,dry,plug,,,,1956-12-01,,367,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00118,"York, Clyde 2","York, Clyde",2,Spence Earl T,137,Morgan,,39.745828,-90.156476,,,other,dry,plug,,,,1956-05-01,,321,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00119,Leahy 1-A,Leahy,1-A,"Wirth, Edward Lee",137,Morgan,,39.815429,-90.006821,,,oil,plugged,plug,,,,1956-08-01,,1513,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00120,"Rataichak, Clar 1","Rataichak, Clar",1,Spence Earl T,137,Morgan,,39.731235,-90.164669,,,other,dry,plug,,,,1956-10-01,,1000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00121,"Harris, Frank 1","Harris, Frank",1,Spence Earl T,137,Morgan,,39.763285,-90.120678,,,other,dry,plug,,,,1957-06-01,,360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00122,"Fitzsimmons, Joe 1","Fitzsimmons, Joe",1,"Vette, Walter",137,Morgan,,39.758904,-90.01634,,,other,dry,plug,1839,1957-08-02,,1957-08-01,,533,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00123,Barrett 1,Barrett,1,M. & N. Oil Company,137,Morgan,,39.603103,-89.950885,,,other,dry,plug,1865,1957-08-02,,1958-09-01,,1335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00143,Corrington 1,Corrington,1,"Wirth, Edward Lee",137,Morgan,,39.806349,-89.99753,,,gas,active,well,,,,1958-11-01,,272,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00178,Doolin 1-16,Doolin,1-16,Panhandle Eastern Pipe Line Company,137,Morgan,,39.575559,-89.98351,,,other,dry,plug,2500,1952-11-25,,1953-01-01,,2071,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00181,"McLaughlin, C. R.","McLaughlin, C. R.",,"Bushnell, Jesse B.",137,Morgan,,39.768423,-90.25834,,,other,dry,plug,,,,1956-10-01,,185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00184,"Black, Clarence 1","Black, Clarence",1,"Bushnell, Jesse B.",137,Morgan,,39.722388,-90.194392,,,other,dry,plug,,,,1950-01-01,,315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00192,Rhodes & Moorhead 1,Rhodes & Moorhead,1,Five Star Petro Corp,137,Morgan,,39.759574,-90.127594,,,other,dry,plug,,,,1900-01-01,,489,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00197,"Huyear, Elmer R. 1","Huyear, Elmer R.",1,Panhandle Pipeline,137,Morgan,,39.537037,-89.925635,,,test,active,well,,,,1953-05-01,,805,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00198,"Burnett, Olive L. 1","Burnett, Olive L.",1,Panhandle Pipeline,137,Morgan,,39.594142,-90.001952,,,test,active,well,,,,1953-04-01,,756,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00199,"Seymour, C. V. 1","Seymour, C. V.",1,Panhandle Pipeline,137,Morgan,,39.601527,-89.985323,,,test,active,well,,,,1953-05-01,,697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00200,"Lyons, Kenneth 1","Lyons, Kenneth",1,Panhandle Pipeline,137,Morgan,,39.601333,-90.011359,,,test,active,well,,,,1953-04-01,,753,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00201,"Miner, Henry 1","Miner, Henry",1,Fielder Gordon W,137,Morgan,,39.585081,-90.005501,,,other,dry,plug,,,,1952-02-01,,1225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00202,"Timmons, H. O. 1","Timmons, H. O.",1,Panhandle Pipeline,137,Morgan,,39.579516,-90.020578,,,test,active,well,,,,1953-04-01,,709,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00203,Carr 1-9,Carr,1-9,Pan Gas Storage Co.,137,Morgan,,39.585281,-89.984833,,,test,active,well,54480,2000-04-25,,2001-05-23,,1092,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00204,"Newman, John 1","Newman, John",1,Whiteside Gordon D,137,Morgan,,39.582399,-89.995625,,,other,dry,plug,,,,1950-10-01,,1096,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00205,"Neuman, William et al 1","Neuman, William et al",1,Panhandle Pipeline,137,Morgan,,39.583152,-90.000767,,,test,active,well,,,,1953-04-01,,711,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00206,Timmons 1-10,Timmons,1-10,Panhandle Eastern Pipe Line Company,137,Morgan,,39.590479,-89.978907,,,storage,active,oth,5232,1954-11-17,,1954-12-01,,2027,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00207,"Wemple, Dorothy 1","Wemple, Dorothy",1,Panhandle Pipeline,137,Morgan,,39.580202,-89.944678,,,test,active,well,,,,1953-05-01,,674,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00208,"Ladage, William Jr. 1","Ladage, William Jr.",1,Whiteside Gordon D,137,Morgan,,39.566885,-89.929439,,,other,dry,plug,,,,1950-09-01,,1145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00209,Carr 2-10,Carr,2-10,Pan Gas Storage Co.,137,Morgan,,39.57997,-89.979969,,,test,active,well,54482,2000-04-25,,2001-05-23,,1128,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00210,Sims 1-15,Sims,1-15,Pan Gas Storage Co.,137,Morgan,,39.578185,-89.965693,,,test,active,well,54481,2000-04-25,,2001-05-23,,1081,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00211,Stenemeyer 2-15,Stenemeyer,2-15,Panhandle Eastern Pipe Line Company,137,Morgan,,39.569306,-89.968262,,,storage,plugged,plug,4496,1954-03-30,,1954-05-01,,1830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00212,"Points, Fred A. 1","Points, Fred A.",1,Panhandle Pipeline,137,Morgan,,39.572262,-90.011058,,,test,active,well,,,,1953-03-01,,722,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00213,"Mieher, Clyde 1","Mieher, Clyde",1,Panhandle Pipeline,137,Morgan,,39.564649,-90.020429,,,test,active,well,,,,1953-04-01,,727,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00214,"Clark, Frank 1","Clark, Frank",1,Panhandle Pipeline,137,Morgan,,39.550754,-90.00126,,,test,active,well,,,,1953-05-01,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00215,"Clark, Frank 2","Clark, Frank",2,Panhandle Pipeline,137,Morgan,,39.550697,-90.006876,,,test,active,well,,,,1953-05-01,,681,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00216,"Geldrich, Frank 1","Geldrich, Frank",1,Panhandle Pipeline,137,Morgan,,39.55056,-90.019907,,,test,active,well,,,,1953-04-01,,699,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00217,"Branham, R. F. 1","Branham, R. F.",1,Panhandle Pipeline,137,Morgan,,39.561866,-89.984635,,,test,active,well,,,,1953-03-01,,653,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00218,"Stenemeyer, B. J. 1-22","Stenemeyer, B. J.",1-22,Panhandle Eastern Pipeline Co.,137,Morgan,,39.564696,-89.971591,,,test,plugged,plug,48487,1992-07-08,,1992-08-19,,265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00219,Sullivan Hope 1,Sullivan Hope,1,Panhandle Pipeline,137,Morgan,,39.551057,-89.981081,,,test,active,well,,,,1953-05-03,,702,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00220,Wheeler 1-22,Wheeler,1-22,Pan Gas Storage L.L.C.,137,Morgan,,39.563865,-89.965591,,,test,plugged,plug,54484,2000-04-25,,2001-05-23,,1063,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00221,Davison 1-23,Davison,1-23,Pan Gas Storage L.L.C.,137,Morgan,,39.563025,-89.958658,,,unknown,plugged,plug,64924,2016-04-22,,1967-09-06,,1924,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00222,"Points, William 1","Points, William",1,Panhandle Pipeline,137,Morgan,,39.551448,-89.944538,,,test,active,well,,,,1953-05-01,,661,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00223,Williams 1-23,Williams,1-23,Pan Gas Storage Co.,137,Morgan,,39.563968,-89.956205,,,test,active,well,54441,2000-03-23,,2001-04-17,,1074,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00224,"Gibson, R. R. 1","Gibson, R. R.",1,Panhandle Pipeline,137,Morgan,,39.540281,-89.963174,,,test,active,well,,,,1953-05-01,,765,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00225,Gerhardt & Gerhardt 1,Gerhardt & Gerhardt,1,Gerhardt J W,137,Morgan,,39.52907,-90.022999,,,other,dry,plug,,,,1949-11-01,,1551,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00226,Riggs 1,Riggs,1,Oswald Frank B,137,Morgan,,39.550693,-90.130713,,,other,dry,plug,,,,1949-10-01,,1050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00227,Jackson 1,Jackson,1,"Wright, Warren E.",137,Morgan,,39.532078,-90.165869,,,other,dry,plug,,1942-08-19,,1943-06-22,,1360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00229,"Dodsworth, J. Willard 1","Dodsworth, J. Willard",1,"Bergschneider, Paul F.",137,Morgan,,39.649274,-90.053386,,,other,dry,plug,,,,1955-04-01,,1602,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00230,"Robinson, Carl 1","Robinson, Carl",1,Coe Allan J,137,Morgan,,39.630202,-90.244,,,other,dry,plug,,,,1942-07-01,,1041,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00231,"Bellatti, Walter 1","Bellatti, Walter",1,"Brown, E. G.",137,Morgan,,39.747916,-89.986402,,,other,dry,plug,,,,1946-10-15,,1590,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00232,Points-McMahan Comm. 1-15,Points-McMahan Comm.,1-15,Murwood Oil & Gas,137,Morgan,,39.570553,-89.975176,,,other,dry,plug,403,1950-02-25,,1950-10-01,,1521,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00235,Conklin 1,Conklin,1,Alco Oil & Gas Corp.,137,Morgan,,39.779153,-90.077325,,,other,dry,plug,,,,1923-11-01,,338,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00236,Conklin 2,Conklin,2,Alco Oil & Gas Corp.,137,Morgan,,39.781298,-90.075082,,,other,dry,plug,,,,1923-11-01,,348,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00237,"Harris, A. J. 1","Harris, A. J.",1,Irwin P C,137,Morgan,,39.778057,-90.080754,,,gas,active,well,,,,1923-10-01,,342,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00238,"Harris, A. J. 2","Harris, A. J.",2,Irwin P C,137,Morgan,,39.769498,-90.08064,,,other,dry,plug,,,,1923-01-01,,358,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00239,"Harris, A. J. 3","Harris, A. J.",3,Irwin P C,137,Morgan,,39.7779,-90.080756,,,gas,active,well,,,,1923-11-07,,334,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00240,"Trotter, L.B. 1","Trotter, L.B.",1,Irwin P C,137,Morgan,,39.780186,-90.094859,,,other,dry,plug,,,,1923-01-01,,402,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00241,Rayborn 1,Rayborn,1,Irwin P C,137,Morgan,,39.769077,-90.111454,,,gas,active,well,,,,1923-01-01,,580,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00242,"Green, Laura & Effie 1","Green, Laura & Effie",1,"Kennedy, Wm. C. Co.",137,Morgan,,39.778927,-90.119618,,,gas,active,well,,,,1900-01-01,,423,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00243,"Cully, O. H. 1","Cully, O. H.",1,Alco Oil & Gas Corp.,137,Morgan,,39.777817,-90.146402,,,other,dry,plug,,,,,,417,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00244,"Travis, T. C. 4","Travis, T. C.",4,Judd J D & Son,137,Morgan,,39.759972,-90.123399,,,other,dry,plug,,,,1938-01-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00245,Baxter 1,Baxter,1,Irwin P C,137,Morgan,,39.758136,-90.099571,,,other,dry,plug,,,,,,338,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00246,Baxter 2,Baxter,2,Irwin P C,137,Morgan,,39.764523,-90.098492,,,other,dry,plug,,,,1900-01-01,,293,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00247,"Cockin, W. J. 1","Cockin, W. J.",1,Irvin P C,137,Morgan,,39.747926,-90.059801,,,gas,active,well,,,,1930-04-01,,337,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00248,"Wallbaun, Barbara 2","Wallbaun, Barbara",2,Shippey Etal Gas Co,137,Morgan,,39.753474,-90.062212,,,other,dry,plug,,,,1929-11-01,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00249,"Brown, Bar.","Brown, Bar.",,IL Nat'l. Oil & Gas,137,Morgan,,39.753245,-90.08372,,,gas,active,well,,,,1929-04-01,,322,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00250,"O'Rear, Nettie","O'Rear, Nettie",,"Kennedy, Wm. C. Co.",137,Morgan,,39.751842,-90.095988,,,other,dry,plug,,,,1900-01-01,,304,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00251,"O'Rear, Nettie 1","O'Rear, Nettie",1,Shippey Etal Gas Co,137,Morgan,,39.739263,-90.084558,,,other,dry,plug,,,,,,377,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00252,Arnold,Arnold,,IL Nat'l. Oil & Gas,137,Morgan,,39.749778,-90.107717,,,gas,active,well,,,,1929-04-01,,305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00253,Arnold 1,Arnold,1,IL Nat'l. Oil & Gas,137,Morgan,,39.750592,-90.113564,,,gas,active,well,,,,,,265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00254,Walbaum 1,Walbaum,1,Natural Gas Storage Company of IL,137,Morgan,,39.749698,-90.112412,,,other,dry,plug,,,,1928-07-01,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00255,Coons C M,Coons C M,,"Kennedy, Wm. C. Co.",137,Morgan,,39.754097,-90.129848,,,unknown,unknown,oth,,,,,,315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00256,Travis 1,Travis,1,IL Nat'l. Oil & Gas,137,Morgan,,39.738607,-90.122029,,,gas,active,well,,,,1929-04-01,,290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00257,Dunlap 1,Dunlap,1,Shippey Etal Gas Co,137,Morgan,,39.735894,-90.116149,,,other,dry,plug,,,,1929-10-14,,396,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00258,"Zachary, Oscar 1","Zachary, Oscar",1,"Vette, Walter",137,Morgan,,39.737924,-90.104193,,,other,dry,plug,,,,1942-07-01,,410,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00259,"Davenport, Wm. 2","Davenport, Wm.",2,Shippey Etal Gas Co,137,Morgan,,39.726531,-90.062736,,,gas,active,well,,,,1929-09-23,,308,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00261,"Strawn, Jacob G. 1","Strawn, Jacob G.",1,"Kennedy, Wm. C. Co.",137,Morgan,,39.720678,-90.074495,,,other,dry,plug,,,,1900-01-01,,452,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00263,"Witty, George E. 1","Witty, George E.",1,"Spence, George W.",137,Morgan,,39.717666,-90.113365,,,other,dry,plug,,,,1953-11-01,,335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00265,McGinnis,McGinnis,,IL Traction,137,Morgan,,39.695544,-90.151628,,,unknown,unknown,oth,,,,1910-08-08,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00266,"Hamm, Cass (Davis) 1","Hamm, Cass (Davis)",1,Irwin P C,137,Morgan,,39.703169,-90.115611,,,gas,active,well,,,,1933-01-17,,338,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00267,"Cromwell, Lloyd 1","Cromwell, Lloyd",1,Pearson C C,137,Morgan,,39.755233,-90.164643,,,other,dry,plug,,,,1954-06-01,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00268,"York, Ruly 1","York, Ruly",1,Pearson C C,137,Morgan,,39.745852,-90.157656,,,other,dry,plug,,,,1955-02-01,,318,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00272,"Sullivan, Mary M.","Sullivan, Mary M.",,"Bushnell, Jesse B.",137,Morgan,,39.736646,-90.311087,,,unknown,unknown,oth,,,,1954-02-22,,119,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00276,"Weinfield, Samuel 1","Weinfield, Samuel",1,Pearson C C,137,Morgan,,39.822659,-90.016685,,,other,dry,plug,,,,1954-05-01,,460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00277,"Leahy, Tim A. 1","Leahy, Tim A.",1,"Crows Point Exploration, LTD",137,Morgan,,39.815577,-90.008201,,,water_supply,active,ws,62018,2012-05-18,,2012-05-29,,279,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00279,"Devlin, F. J. 2","Devlin, F. J.",2,Pearson C C,137,Morgan,,39.809981,-90.002247,,,oil,plugged,plug,870,1954-04-12,,1954-05-01,,323,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00280,Robinson 1,Robinson,1,"Wirth, Edward Lee",137,Morgan,,39.806348,-90.002282,,,oil,plugged,plug,,,,1953-12-01,,345,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00281,Winfeld 1,Winfeld,1,"Wirth, Edward Lee",137,Morgan,,39.806345,-90.009397,,,gas,active,well,,,,1954-02-01,,290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00282,"Riley, Lester E. 1","Riley, Lester E.",1,Pearson C C,137,Morgan,,39.795438,-89.99747,,,oil,plugged,plug,,,,1955-02-01,,318,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00283,Lewis 1,Lewis,1,Reed & Fitzhugh,137,Morgan,,39.866673,-90.122003,,,other,dry,plug,,,,1954-04-01,,327,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00287,"Thornley, Carl 1","Thornley, Carl",1,Darst James I,137,Morgan,,39.861159,-90.315552,,,other,dry,plug,,,,1945-01-01,,1035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00295,"Green, J. M. 2","Green, J. M.",2,"Kennedy, Wm. C. Co.",137,Morgan,,39.746848,-90.120664,,,other,dry,plug,,,,1900-01-01,,305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00296,"Arnold, J. N.","Arnold, J. N.",,"Kennedy, Wm. C. Co.",137,Morgan,,39.724254,-90.146033,,,other,dry,plug,,,,,,315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00297,Jacksnv Insane Asylm,Jacksnv Insane Asylm,,,137,Morgan,,39.719471,-90.233803,,,unknown,unknown,oth,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00298,"Cockin, Thomas 2","Cockin, Thomas",2,Alexander Oil Co.,137,Morgan,,39.716209,-90.058468,,,other,dry,plug,,,,1938-01-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00304,"Crum, A. E. 1","Crum, A. E.",1,"Brown, M. W.",137,Morgan,,39.873675,-90.289394,,,other,dry,plug,,,,1940-01-01,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00306,"Baise, W. K. 1","Baise, W. K.",1,"Byers, Eugene C.",137,Morgan,,39.809095,-90.335871,,,other,dry,plug,254,1960-02-11,,1960-04-01,,804,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00308,"Flynn, Lawrence 1","Flynn, Lawrence",1,Mason G E,137,Morgan,,39.766324,-90.17423,,,other,dry,plug,,,,1960-05-01,,394,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00309,"Fox, Lyman 1","Fox, Lyman",1,M & S Oil Co,137,Morgan,,39.806625,-90.105838,,,other,dry,plug,2083,1959-10-06,,1959-10-01,,324,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00310,"Driscoll, Olivia G. 1","Driscoll, Olivia G.",1,D. T. Drilling Co.,137,Morgan,,39.831991,-90.489756,,,other,dry,plug,1886,1960-08-24,,1960-09-01,,645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00311,"King, Elmer 1","King, Elmer",1,"Byers, Eugene C.",137,Morgan,,39.768402,-90.300313,,,other,dry,plug,1278,1960-06-20,,1960-08-01,,830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00312,"Knack, Melvin 1","Knack, Melvin",1,Buck & Bock,137,Morgan,,39.812312,-90.468684,,,unknown,temp_abandoned,well,1958,1960-09-02,,1961-02-01,,1017,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00313,Franklin 1,Franklin,1,Buck & Bock,137,Morgan,,39.808773,-90.468678,,,other,dry,plug,320,,,1961-03-01,,762,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00314,Whitlock 4-15,Whitlock,4-15,Pan Gas Storage L.L.C.,137,Morgan,,39.576242,-89.978491,,,storage,active,oth,63762,2014-06-26,,2016-06-10,,1802,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00315,McVaigh 1-15,McVaigh,1-15,Panhandle Pipeline,137,Morgan,,39.569031,-89.977591,,,storage,active,oth,,,,1961-07-01,,1930,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00316,Schofield 3-15,Schofield,3-15,Pan Gas Storage L.L.C.,137,Morgan,,39.572794,-89.978057,,,storage,active,oth,63767,2014-06-26,,2016-06-10,,1777,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00317,Whitlock 3-15,Whitlock,3-15,Pan Gas Storage L.L.C.,137,Morgan,,39.574487,-89.982899,,,storage,active,oth,63764,2014-06-26,,2016-06-10,,1934,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00318,Carr 2-16,Carr,2-16,Pan Gas Storage L.L.C.,137,Morgan,,39.579524,-89.983267,,,storage,active,oth,63761,2014-06-26,,2016-06-10,,1820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00319,Neuman 2-9,Neuman,2-9,Panhandle Eastern Pipe Line Company,137,Morgan,,39.583215,-89.997154,,,test,plugged,plug,1031,1961-06-19,,1961-09-06,,1925,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00320,"Wood, Homer 1","Wood, Homer",1,Wood John I,137,Morgan,,39.666772,-90.112298,,,other,dry,plug,2187,1961-10-16,,1961-11-01,,1116,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00321,"Harney, Charles & Evelyn","Harney, Charles & Evelyn",,owner,137,Morgan,,39.59185,-89.950531,,,test,active,well,,,,1961-11-01,,777,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00322,"Harney, Charles Jr.","Harney, Charles Jr.",,owner,137,Morgan,,39.587306,-89.954202,,,test,active,well,,,,,,422,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00323,Dietrich 1,Dietrich,1,Dietrich Robert,137,Morgan,,39.525529,-90.074286,,,other,dry,plug,,,,1962-07-01,,1802,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00324,Allen 1-11,Allen,1-11,Panhandle Eastern Pipe Line Company,137,Morgan,,39.580934,-89.962194,,,test,plugged,plug,7202,1979-04-23,,1979-08-22,,1688,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00325,"Wheeler, K. L. 1-15","Wheeler, K. L.",1-15,Panhandle Pipeline,137,Morgan,,39.565724,-89.967978,,,storage,active,oth,,,,1963-09-26,,1931,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00326,"Points, F. 2-15","Points, F.",2-15,Pan Gas Storage L.L.C.,137,Morgan,,39.570843,-89.978364,,,storage,active,oth,63763,2014-06-26,,2016-06-10,,1769,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00327,McVaigh 2-15,McVaigh,2-15,Panhandle Pipeline,137,Morgan,,39.565823,-89.972958,,,storage,active,oth,,,,1963-10-10,,1923,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00328,Whitlock 5-15,Whitlock,5-15,Panhandle Pipeline,137,Morgan,,39.576483,-89.977666,,,storage,active,oth,,,,1963-12-16,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00329,"Stenemeyer, R. J. 3-15","Stenemeyer, R. J.",3-15,Panhandle Eastern Pipe Line Company,137,Morgan,,39.569244,-89.972624,,,storage,active,oth,1871,1963-10-09,,1963-12-30,,1918,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00330,Wood Estate 1,Wood Estate,1,Montgomery Oil Co.,137,Morgan,,39.711675,-90.187971,,,other,dry,plug,2125,1963-11-06,,1964-01-15,,1377,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00331,Williamson 1,Williamson,1,Kattwitz & Holden,137,Morgan,,39.822709,-90.006377,,,other,dry,plug,1132,1964-07-16,,1964-07-20,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00332,Corrington 1,Corrington,1,Timberlake & Strohl,137,Morgan,,39.788212,-90.03349,,,other,dry,plug,,,,1927-10-01,,323,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00333,Harris 1,Harris,1,"Walden, Paul",137,Morgan,,39.76144,-90.123004,,,unknown,temp_abandoned,well,1991,1964-11-17,,1965-07-22,,484,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00334,Points 3-15,Points,3-15,Panhandle Pipeline,137,Morgan,,39.570778,-89.97766,,,oil,plugged,plug,,,,1965-05-19,,716,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00335,"Beauchamp, Virgil G. 1","Beauchamp, Virgil G.",1,Hollingsworth & Hoesel,137,Morgan,,39.820574,-90.548603,,,other,dry,plug,838,1965-06-22,,1965-07-12,,473,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00336,Points 3A-15,Points,3A-15,Panhandle Pipeline,137,Morgan,,39.570695,-89.977659,,,storage,active,oth,,,,1965-06-06,,1908,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00337,Carr 1-15,Carr,1-15,Panhandle Pipeline,137,Morgan,,39.578347,-89.977665,,,storage,active,oth,,,,1965-05-30,,1980,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00338,Points 4-15,Points,4-15,Panhandle Pipeline,137,Morgan,,39.572469,-89.979822,,,storage,active,oth,,,,1965-07-01,,1942,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00339,Stenemeyer 4-15,Stenemeyer,4-15,Panhandle Eastern Pipe Line Company,137,Morgan,,39.569644,-89.972623,,,storage,active,oth,563,1965-05-10,,1965-06-19,,1940,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00340,Whitlock 6-15,Whitlock,6-15,Panhandle Pipeline,137,Morgan,,39.574523,-89.977724,,,storage,active,oth,,,,1965-06-11,,1970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00341,Carr 3-16,Carr,3-16,Pan Gas Storage L.L.C.,137,Morgan,,39.579715,-89.988063,,,storage,active,oth,63760,2014-06-26,,2016-06-10,,1806,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00342,Doolin 2-16,Doolin,2-16,Panhandle Pipeline,137,Morgan,,39.578116,-89.982729,,,storage,active,oth,,,,1965-06-15,,1973,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00343,Doolin 3-16,Doolin,3-16,Panhandle Pipeline,137,Morgan,,39.578076,-89.984993,,,storage,active,oth,,,,1965-06-03,,1964,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00344,Thomas 1-16,Thomas,1-16,Panhandle Pipeline,137,Morgan,,39.572445,-89.982454,,,storage,active,oth,,,,1965-06-20,,1781,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00346,Whitlock 7-15,Whitlock,7-15,Panhandle Eastern Pipe Line,137,Morgan,,39.575951,-89.982168,,,test,active,well,51720,1996-04-26,,1997-05-21,,4250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00347,Bloomfield 1,Bloomfield,1,"Stribling, W. C.",137,Morgan,,39.861001,-90.06789,,,other,dry,plug,1284,1965-09-01,,1965-09-09,,242,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00348,Trafton 1,Trafton,1,"Walden, Paul",137,Morgan,,39.765002,-90.129956,,,other,dry,plug,,,,1965-09-01,,362,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00349,Criswell 1-16,Criswell,1-16,Panhandle Eastern Pipe Line Company,137,Morgan,,39.577064,-89.996576,,,unknown,temp_abandoned,well,1410,1965-09-21,,1965-11-22,,4253,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00350,"Weinfeld, Nat 1","Weinfeld, Nat",1,"Fawcett, John W.",137,Morgan,,39.804524,-90.011795,,,other,dry,plug,257,1966-03-16,,1966-03-29,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00351,Trafton 1,Trafton,1,"West, Scottie D.",137,Morgan,,39.763194,-90.129936,,,other,dry,plug,,,,1966-08-12,,365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00352,Trafton 2,Trafton,2,"West, Scottie D.",137,Morgan,,39.761372,-90.129956,,,oil,plugged,plug,,,,1966-11-01,,294,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00353,Kenny 1,Kenny,1,,137,Morgan,,39.675034,-90.046792,,,other,dry,plug,,,,1966-09-05,,1255,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00354,Carr 2-15,Carr,2-15,Panhandle Pipeline,137,Morgan,,39.579174,-89.977717,,,storage,active,oth,,,,1966-05-16,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00355,Points 5-15,Points,5-15,Panhandle Pipeline,137,Morgan,,39.571901,-89.977585,,,storage,active,oth,,,,1966-08-09,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00356,Points 6-15,Points,6-15,Panhandle Pipeline,137,Morgan,,39.570898,-89.973156,,,storage,active,oth,,,,1966-09-09,,2037,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00357,Whitlock 8-15,Whitlock,8-15,Panhandle Pipeline,137,Morgan,,39.575368,-89.977723,,,storage,active,oth,,,,1966-08-09,,2057,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00358,Whitlock 9-15,Whitlock,9-15,Panhandle Pipeline,137,Morgan,,39.573608,-89.98218,,,storage,active,oth,,,,1966-05-27,,2173,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00359,Whitlock 10-15,Whitlock,10-15,Panhandle Pipeline,137,Morgan,,39.577227,-89.982162,,,storage,active,oth,,,,1966-08-09,,2077,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00360,Harris 1-A,Harris,1-A,"Walden, Paul",137,Morgan,,39.761417,-90.125278,,,oil,plugged,plug,,,,1966-01-01,,302,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00361,Harris 2,Harris,2,Don & Carol Oil Tr.,137,Morgan,,39.763217,-90.127666,,,oil,plugged,plug,,,,1966-01-01,,314,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00362,McVaigh 3-15,McVaigh,3-15,Panhandle Pipeline,137,Morgan,,39.568065,-89.977413,,,storage,active,oth,,,,1968-03-01,,1661,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00363,Martin 1,Martin,1,"Milbarann Co., Inc.",137,Morgan,,39.805251,-90.075597,,,other,dry,plug,43,1967-01-16,,1967-03-30,,1205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00364,Bloomfield 2,Bloomfield,2,"Stribling, W. C.",137,Morgan,,39.848406,-90.070344,,,other,dry,plug,,,,1967-08-18,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00365,McVaigh 4-15,McVaigh,4-15,Panhandle Pipeline,137,Morgan,,39.567909,-89.97305,,,storage,active,oth,,,,1967-09-05,,2023,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00366,"Points, F. 7-15","Points, F.",7-15,Panhandle Pipeline,137,Morgan,,39.572671,-89.974391,,,storage,active,oth,,,,1967-09-06,,2060,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00367,"Points, F. 8-15","Points, F.",8-15,Panhandle Pipeline,137,Morgan,,39.569336,-89.976555,,,storage,active,oth,,,,1967-09-01,,2010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00368,Stenemeyer 5-15,Stenemeyer,5-15,Pan Gas Storage L.L.C.,137,Morgan,,39.565791,-89.970225,,,unknown,plugged,plug,64931,2016-04-22,,1967-06-13,,2044,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00369,Wemple 1-15,Wemple,1-15,Pan Gas Storage L.L.C.,137,Morgan,,39.578383,-89.975342,,,unknown,plugged,plug,64919,2016-04-19,,1967-08-01,,2083,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00370,Carr 4-16,Carr,4-16,Panhandle Pipeline,137,Morgan,,39.57945,-89.985292,,,storage,active,oth,,,,1967-09-13,,2082,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00373,Bloomfield 3,Bloomfield,3,"Stribling, W. C.",137,Morgan,,39.848439,-90.072704,,,other,dry,plug,1392,1967-10-02,,1967-10-12,,261,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00391,Carr 3-10,Carr,3-10,Panhandle Pipeline,137,Morgan,,39.580778,-89.977771,,,storage,active,oth,,,,1967-12-13,,2011,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00392,Points 9-15,Points,9-15,Panhandle Pipeline,137,Morgan,,39.569383,-89.97984,,,storage,active,oth,,,,1967-11-07,,1780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00393,Staton 1-15,Staton,1-15,Panhandle Pipeline,137,Morgan,,39.574668,-89.972682,,,storage,active,oth,,,,1967-11-22,,1797,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00394,Wemple 2-15,Wemple,2-15,Panhandle Pipeline,137,Morgan,,39.579844,-89.977286,,,storage,active,oth,,,,1967-10-23,,1828,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00395,Whitlock 11-15,Whitlock,11-15,Panhandle Pipeline,137,Morgan,,39.577871,-89.979823,,,storage,active,oth,,,,1967-10-09,,1820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00397,New Berlin-Griffy 12,New Berlin-Griffy,12,"Layne Western Co., Inc.",137,Morgan,,39.72869,-89.989361,,,unknown,unknown,oth,,,,1939-01-01,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00398,Carr 2-9,Carr,2-9,Panhandle Pipeline,137,Morgan,,39.582025,-89.98252,,,storage,plugged,plug,1741,1967-11-27,,1968-01-05,,2003,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00399,Carr 4-9,Carr,4-9,Panhandle Pipeline,137,Morgan,,39.583981,-89.986921,,,storage,active,oth,,,,1968-03-21,,2010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00400,Carr 3-9,Carr,3-9,Panhandle Pipeline,137,Morgan,,39.580467,-89.986144,,,storage,active,oth,,,,1968-01-27,,2000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00401,Lowe 2-9,Lowe,2-9,Pan Gas Storage L.L.C.,137,Morgan,,39.585374,-89.989937,,,unknown,plugged,plug,64933,2016-04-22,,1987-05-14,,2010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00402,Panhandle 1-9,Panhandle,1-9,Panhandle Pipeline,137,Morgan,,39.582117,-89.989623,,,storage,active,oth,,,,1968-02-25,,2001,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00403,McVaigh 5-15,McVaigh,5-15,Panhandle Pipeline,137,Morgan,,39.567422,-89.980112,,,storage,active,oth,,,,1968-03-30,,1977,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00404,Thomas 2-15,Thomas,2-15,Panhandle Pipeline,137,Morgan,,39.570207,-89.980124,,,storage,active,oth,,,,1968-02-19,,1966,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00405,Carr 5-16,Carr,5-16,Panhandle Pipeline,137,Morgan,,39.579589,-89.989056,,,storage,active,oth,,,,1968-02-09,,2000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00406,Doolin 4-16,Doolin,4-16,Panhandle Pipeline,137,Morgan,,39.577478,-89.988135,,,storage,active,oth,,,,1968-01-21,,1971,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00407,Doolin 5-16,Doolin,5-16,Panhandle Pipeline,137,Morgan,,39.575051,-89.985044,,,storage,active,oth,,,,1968-02-05,,1966,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00408,Edwards 1-16,Edwards,1-16,Panhandle Eastern Pipe Line Company,137,Morgan,,39.567621,-89.984857,,,storage,plugged,plug,259,1968-04-01,,1968-04-14,,1982,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00409,Thomas 2-16,Thomas,2-16,Panhandle Pipeline,137,Morgan,,39.57026,-89.984026,,,storage,active,oth,,,,1968-03-16,,1977,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00410,Panhandle 2-9,Panhandle,2-9,Pan Gas Storage L.L.C.,137,Morgan,,39.583232,-89.989812,,,unknown,plugged,plug,64925,2016-04-22,,1968-06-28,,2055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00411,Whitlock 12-15,Whitlock,12-15,Pan Gas Storage L.L.C.,137,Morgan,,39.573874,-89.98218,,,storage,active,oth,63768,2014-06-26,,2016-06-10,,3610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00412,Whitlock 13-15,Whitlock,13-15,Pan Gas Storage L.L.C.,137,Morgan,,39.57501,-89.978076,,,unknown,plugged,plug,64929,2016-04-22,,1968-03-10,,3626,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00413,Whitlock 14-15,Whitlock,14-15,Panhandle Eastern Pipeline Co.,137,Morgan,,39.574005,-89.980236,,,test,plugged,plug,217,1968-03-13,,1968-04-11,,3438,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00414,Doolin 6-16,Doolin,6-16,Panhandle Pipeline,137,Morgan,,39.572811,-89.985966,,,storage,active,oth,,,,1968-03-05,,1986,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00415,Doolin 7-16,Doolin,7-16,Panhandle Pipeline,137,Morgan,,39.576355,-89.985342,,,storage,active,oth,,,,1968-05-20,,2040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00416,Mosley 1-16,Mosley,1-16,Pan Gas Storage L.L.C.,137,Morgan,,39.578735,-89.989316,,,unknown,plugged,plug,64927,2016-04-22,,1968-05-08,,2042,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00417,Mosley 2-16,Mosley,2-16,Panhandle Eastern Pipe Line Company,137,Morgan,,39.574679,-89.988683,,,storage,plugged,plug,230,1968-03-22,,1968-04-03,,1999,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00418,Rogers 1-16,Rogers,1-16,Panhandle Pipeline,137,Morgan,,39.570303,-89.987586,,,storage,active,oth,,,,1968-04-16,,1990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00419,Rogers 2-16,Rogers,2-16,Panhandle Pipeline,137,Morgan,,39.571515,-89.984894,,,storage,active,oth,,,,1968-06-01,,1985,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00420,Thomas 3-16,Thomas,3-16,Panhandle Pipeline,137,Morgan,,39.569146,-89.983009,,,storage,active,oth,,,,1968-07-13,,2019,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00423,Wohler 1,Wohler,1,"West, Scottie D.",137,Morgan,,39.759677,-90.148294,,,other,dry,plug,,,,1970-04-01,,965,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00424,"Burnett, H. 1","Burnett, H.",1,Panhandle Pipeline,137,Morgan,,39.601756,-89.989971,,,test,active,well,,,,1968-11-02,,713,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00425,"Burnett, O. 2","Burnett, O.",2,Panhandle Pipeline,137,Morgan,,39.594109,-89.993471,,,test,active,well,,,,1968-11-06,,716,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00426,Lowe 1,Lowe,1,Panhandle Pipeline,137,Morgan,,39.587241,-89.987636,,,test,active,well,,,,1968-10-24,,650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00427,Mayberry 1,Mayberry,1,Panhandle Pipeline,137,Morgan,,39.594173,-89.988637,,,test,active,well,,,,1968-10-29,,721,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00428,"Doolin, Wm. A. - Carr, E. W. Comm 1","Doolin, Wm. A. - Carr, E. W. Comm",1,Murwood Oil & Gas,137,Morgan,,39.57797,-89.984675,,,gas,active,well,1929,1949-09-06,,1949-10-27,,1124,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00429,Doolin - Carr 2,Doolin - Carr,2,Panhandle Eastern Pipe Line Company,137,Morgan,,39.577174,-89.9835,,,test,plugged,plug,4538,1954-04-02,,1954-05-01,,1535,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00430,"Miller, D. C. 1-16","Miller, D. C.",1-16,Panhandle Eastern Pipe Line Company,137,Morgan,,39.568989,-89.998152,,,test,plugged,plug,5283,1954-12-09,,1955-01-01,,2033,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00431,"Rogers, Ella 1","Rogers, Ella",1,Murwood Oil & Gas,137,Morgan,,39.57065,-89.994408,,,other,dry,plug,,,,1950-01-01,,1192,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00432,"Burnett, H. 2","Burnett, H.",2,Panhandle Pipeline,137,Morgan,,39.606357,-89.987962,,,test,active,well,,,,1968-11-09,,715,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00433,Shekelton 1,Shekelton,1,Panhandle Pipeline,137,Morgan,,39.608709,-89.99392,,,test,active,well,,,,1968-11-15,,732,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00435,"Miller, Don C. 1","Miller, Don C.",1,Panhandle Pipeline,137,Morgan,,39.565165,-90.001577,,,test,active,well,,,,1953-03-01,,703,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00436,"Miller, Don C. 2","Miller, Don C.",2,Panhandle Pipeline,137,Morgan,,39.572356,-89.997017,,,test,active,well,,,,1953-04-01,,725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00437,"Master, Art","Master, Art",,Mathews Harry,137,Morgan,,39.571712,-90.292174,,,unknown,unknown,oth,,,,,,460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00442,Rayburn 1,Rayburn,1,"Kennedy, Wm. C. Co.",137,Morgan,,39.770193,-90.110273,,,gas,active,well,,,,,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00443,"Cleary, W. C. 1","Cleary, W. C.",1,"Kennedy, Wm. C. Co.",137,Morgan,,39.762292,-90.128787,,,gas,active,well,,,,,,228,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00444,"McNeeley, Bert 1","McNeeley, Bert",1,Pearson C C,137,Morgan,,39.759606,-90.124218,,,gas,plugged,plug,,,,1955-01-01,,335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00445,Mahon 10,Mahon,10,J & J Oil Co,137,Morgan,,39.76144,-90.122982,,,other,dry,plug,,,,1929-01-01,,268,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00446,Mahon 11,Mahon,11,J & J Oil Co,137,Morgan,,39.761416,-90.1253,,,other,dry,plug,,,,1929-01-01,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00447,Mahon 12,Mahon,12,J & J Oil Co,137,Morgan,,39.761416,-90.1253,,,other,dry,plug,,,,1929-01-01,,298,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00448,Mahon 14,Mahon,14,Judd J D & Son,137,Morgan,,39.761075,-90.123605,,,other,dry,plug,,,,1938-01-01,,295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00449,Mahon 2,Mahon,2,Rhodes & Moorehead,137,Morgan,,39.763264,-90.123017,,,other,dry,plug,,,,,,273,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00450,Mahon 4,Mahon,4,Rhodes & Moorehead,137,Morgan,,39.763264,-90.123017,,,other,dry,plug,,,,1900-01-01,,313,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00451,"Mahon, Ellen 1","Mahon, Ellen",1,Hed Oil Co,137,Morgan,,39.761417,-90.125278,,,other,dry,plug,,,,1948-04-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00452,"Mahon, F. 1","Mahon, F.",1,"Kennedy, Wm. C. Co.",137,Morgan,,39.76144,-90.122982,,,oil,active,well,,,,,,273,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00453,"Mahon, F. 2","Mahon, F.",2,"Kennedy, Wm. C. Co.",137,Morgan,,39.762339,-90.124156,,,other,dry,plug,,,,1912-01-01,,305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00454,"Trafton, Ann 1","Trafton, Ann",1,Pearson C C,137,Morgan,,39.761745,-90.129963,,,other,dry,plug,,,,1954-10-01,,310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00455,"Trafton, Ann 1","Trafton, Ann",1,"Welker Oil Co., Ltd.",137,Morgan,,39.763194,-90.130026,,,other,dry,plug,,,,1953-09-01,,360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00456,"Traton, Clyde 1","Traton, Clyde",1,Crittendon J D,137,Morgan,,39.764888,-90.130195,,,other,dry,plug,,,,1951-10-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00457,Travis 2,Travis,2,IL Nat'l. Oil & Gas,137,Morgan,,39.756875,-90.12406,,,other,dry,plug,,,,1929-04-01,,372,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00458,"Curtis, Margaret 1","Curtis, Margaret",1,"Kennedy, Wm. C. Co.",137,Morgan,,39.75697,-90.114742,,,gas,active,well,,,,,,279,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00459,"Curtis, Margaret 2","Curtis, Margaret",2,"Kennedy, Wm. C. Co.",137,Morgan,,39.758874,-90.110106,,,gas,active,well,,,,,,296,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00460,Dunlap 4,Dunlap,4,Shippey Etal Gas Co,137,Morgan,,39.758374,-90.090139,,,gas,active,well,,,,,,290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00461,Dunlap 5,Dunlap,5,Shippey Etal Gas Co,137,Morgan,,39.754769,-90.090127,,,gas,active,well,,,,1929-05-20,,295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00462,Dunlap 6,Dunlap,6,Shippey Etal Gas Co,137,Morgan,,39.756438,-90.094844,,,gas,active,well,,,,1929-05-27,,292,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00463,Dunlap 10,Dunlap,10,Shippey Etal Gas Co,137,Morgan,,39.757377,-90.093671,,,other,dry,plug,,,,1915-06-01,,349,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00464,Laurent 1,Laurent,1,Natural Gas Storage Company of IL,137,Morgan,,39.7577,-90.081887,,,other,dry,plug,,,,,,265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00465,Laurent 3,Laurent,3,Natural Gas Storage Company of IL,137,Morgan,,39.7577,-90.081887,,,other,dry,plug,,,,1928-05-01,,302,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00466,"O'Rear, T. 1","O'Rear, T.",1,"Kennedy, Wm. C. Co.",137,Morgan,,39.757441,-90.091315,,,other,dry,plug,,,,,,335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00467,"Curtis, Margaret 1","Curtis, Margaret",1,"Kennedy, Wm. C. Co.",137,Morgan,,39.751489,-90.114709,,,gas,active,well,,,,,,279,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00468,"Matthews, E. D. 1","Matthews, E. D.",1,Shippy Etal Gas Co,137,Morgan,,39.760735,-90.107802,,,other,dry,plug,,,,1929-04-27,,333,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00469,"Green, Scott B.","Green, Scott B.",,Alco Oil & Gas Corp.,137,Morgan,,39.746112,-90.107771,,,other,dry,plug,,,,,,309,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00470,"Hemphill, Chester A. 1","Hemphill, Chester A.",1,"Kennedy, Wm. C. Co.",137,Morgan,,39.745098,-90.113698,,,gas,active,well,,,,,,314,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00471,"Tindall, I. N. 3","Tindall, I. N.",3,"Kennedy, Wm. C. Co.",137,Morgan,,39.745289,-90.101875,,,gas,active,well,,,,,,293,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00472,"Tindal, J. F. 1","Tindal, J. F.",1,Leeper-Curtis Oil,137,Morgan,,39.744316,-90.105432,,,other,dry,plug,,,,1900-01-01,,1026,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00473,"Tindall, I. N. 2","Tindall, I. N.",2,"Kennedy, Wm. C. Co.",137,Morgan,,39.74252,-90.103078,,,gas,active,well,,,,,,322,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00474,"Tindall, J. N.","Tindall, J. N.",,Alco Oil & Gas Corp.,137,Morgan,,39.745289,-90.101875,,,gas,active,well,,,,,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00475,Conklin 2,Conklin,2,Cockrill Etal,137,Morgan,,39.749399,-90.142596,,,other,dry,plug,,,,1925-08-01,,317,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00476,Conklin 5,Conklin,5,Irwin P C Etal,137,Morgan,,39.747569,-90.142611,,,other,dry,plug,,,,,,265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00477,Davis 1,Davis,1,"Kennedy, Wm. C. Co.",137,Morgan,,39.74937,-90.144895,,,other,dry,plug,,,,1910-02-01,,302,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00478,Davis 2,Davis,2,"Kennedy, Wm. C. Co.",137,Morgan,,39.750269,-90.146033,,,other,dry,plug,,,,1910-06-01,,445,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00479,Davis 3,Davis,3,"Kennedy, Wm. C. Co.",137,Morgan,,39.748439,-90.146052,,,other,dry,plug,,,,1900-01-01,,401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00480,Davis 5,Davis,5,"Kennedy, Wm. C. Co.",137,Morgan,,39.74937,-90.144895,,,oil,active,well,,,,1912-01-01,,307,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00481,"Dunlap, M.F. 1","Dunlap, M.F.",1,Staigers C M,137,Morgan,,39.749431,-90.140297,,,other,dry,plug,,,,1911-08-01,,382,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00482,"Sell, W. C.","Sell, W. C.",,Alco Oil & Gas Corp.,137,Morgan,,39.749309,-90.149489,,,other,dry,plug,,,,1927-05-01,,278,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00483,Zachary 1,Zachary,1,"Vette, Walter",137,Morgan,,39.746723,-90.137251,,,other,dry,plug,,,,1943-10-01,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00484,"Zachary, Rhoda 1","Zachary, Rhoda",1,Long R R,137,Morgan,,39.750498,-90.143114,,,oil,active,well,,,,1941-01-01,,370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00485,"Rolings, Jno. 1","Rolings, Jno.",1,Alco Oil & Gas Corp.,137,Morgan,,39.727992,-90.074594,,,other,dry,plug,,,,1910-07-28,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00487,McGinnis 1,McGinnis,1,IL Traction,137,Morgan,,39.69865,-90.111909,,,unknown,unknown,oth,,,,,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00490,,,,Alco Oil & Gas Corp.,137,Morgan,,39.729954,-90.256216,,,unknown,unknown,oth,,,,,,124,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00491,"Starr, James","Starr, James",,Cody W D Etal,137,Morgan,,39.730563,-90.218389,,,other,dry,plug,,,,1923-09-01,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00492,"Long, Burton","Long, Burton",,Cody W D Etal,137,Morgan,,39.730589,-90.199557,,,other,dry,plug,,,,1923-10-01,,432,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00508,"Devlin, F. J. 1","Devlin, F. J.",1,"Wirth, Edward Lee",137,Morgan,,39.813607,-90.00684,,,oil,plugged,plug,,,,1954-02-01,,297,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00509,Hexter 1,Hexter,1,"Wirth, Edward Lee",137,Morgan,,39.808171,-89.997528,,,gas,active,well,,,,1954-06-01,,267,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00512,Hart 1,Hart,1,Andre,137,Morgan,,39.860433,-90.459705,,,other,dry,plug,,,,1941-05-01,,585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00593,Spiker 1,Spiker,1,Panhandle Pipeline,137,Morgan,,39.601451,-89.97825,,,test,active,well,6254,1969-07-03,,1969-07-09,,719,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00594,"Edwards, W. 1","Edwards, W.",1,Panhandle Pipeline,137,Morgan,,39.597354,-89.989205,,,test,active,well,,,,1969-06-20,,732,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00595,Panhandle 1,Panhandle,1,Panhandle Pipeline,137,Morgan,,39.594342,-89.979194,,,test,active,well,,,,1969-06-25,,729,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00596,Mosley 1,Mosley,1,Panhandle Pipeline,137,Morgan,,39.57665,-89.991458,,,test,active,well,,,,1969-07-02,,662,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00597,Rogers 1,Rogers,1,Panhandle Pipeline,137,Morgan,,39.569783,-89.990561,,,test,active,well,,,,1969-06-28,,675,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00598,Carr 5-9,Carr,5-9,Panhandle East. Pipe Ln.,137,Morgan,,39.581526,-89.987125,,,storage,active,oth,62,1969-02-10,,1969-03-25,,3640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00599,Points 10-15,Points,10-15,Pan Gas Storage L.L.C.,137,Morgan,,39.569685,-89.974175,,,unknown,plugged,plug,64930,2016-04-22,,1969-06-21,,3602,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00600,Points 11-15,Points,11-15,Pan Gas Storage L.L.C.,137,Morgan,,39.571414,-89.978679,,,unknown,plugged,plug,64928,2016-04-22,,1969-05-04,,3623,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00601,Stenemeyer 6-15,Stenemeyer,6-15,Panhandle Eastern Pipe Line Company,137,Morgan,,39.567252,-89.968217,,,storage,active,oth,540,1969-06-20,,1969-07-17,,3610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00602,Thomas 3-15,Thomas,3-15,Panhandle Pipeline,137,Morgan,,39.56922,-89.981933,,,storage,active,oth,331,1969-05-05,,1969-06-01,,3605,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00603,Whitlock 15-15,Whitlock,15-15,Panhandle East. Pipe Ln.,137,Morgan,,39.577859,-89.978789,,,unknown,unknown,oth,200814,1992-03-17,,,,3627,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00604,Doolin 8-16,Doolin,8-16,Panhandle Eastern Pipe Line,137,Morgan,,39.576824,-89.986162,,,swd,active,swd,40820,1987-09-18,,1987-10-01,,3624,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00605,Rogers 3-16,Rogers,3-16,Pan Gas Storage L.L.C.,137,Morgan,,39.571856,-89.986071,,,unknown,plugged,plug,64926,2016-04-22,,1981-10-30,,3620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00606,"Seymour, C. V. 2","Seymour, C. V.",2,Panhandle Pipeline,137,Morgan,,39.594785,-89.983689,,,test,active,well,6255,1969-07-08,,1969-08-04,,725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00609,German 1,German,1,Panhandle Pipeline,137,Morgan,,39.623658,-89.987632,,,test,active,well,,,,1969-10-31,,757,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00610,"Burnett, H. 3","Burnett, H.",3,Panhandle Pipeline,137,Morgan,,39.611762,-89.988049,,,test,active,well,,,,1969-10-24,,718,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00611,Stapleton 1,Stapleton,1,Panhandle Pipeline,137,Morgan,,39.623298,-89.997149,,,test,plugged,plug,,,,1969-11-07,,787,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00612,Whitlock 16-15,Whitlock,16-15,Panhandle Pipeline,137,Morgan,,39.573626,-89.981717,,,test,active,well,,,,1969-08-06,,1177,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00613,McVaigh 6-15,McVaigh,6-15,Pan Gas Storage L.L.C.,137,Morgan,,39.565631,-89.97704,,,test,active,well,63765,2014-06-26,,2016-06-10,,2013,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00614,Rogers 4-16,Rogers,4-16,Panhandle Pipeline,137,Morgan,,39.576242,-89.978491,,,storage,active,oth,,,,1969-08-28,,2031,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00615,Mosley 3-16,Mosley,3-16,Panhandle Pipeline,137,Morgan,,39.572754,-89.988331,,,storage,active,oth,,,,1969-08-21,,2062,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00616,"Wheeler, K. L. 1","Wheeler, K. L.",1,Panhandle Pipeline,137,Morgan,,39.562307,-89.963612,,,test,active,well,,,,1970-06-10,,600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00617,"Watts, R. 1","Watts, R.",1,Panhandle Pipeline,137,Morgan,,39.551455,-89.957796,,,test,active,well,6436,1970-05-15,,1970-05-21,,647,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00618,Funk 1,Funk,1,Panhandle Pipeline,137,Morgan,,39.555087,-89.949322,,,test,active,well,6435,1970-05-15,,1970-05-23,,660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00619,"Blair, M. 1","Blair, M.",1,Panhandle Pipeline,137,Morgan,,39.608849,-89.973547,,,test,active,well,6440,1970-05-22,,1970-05-26,,745,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00620,Davison 1,Davison,1,Panhandle Pipeline,137,Morgan,,39.558437,-89.956775,,,test,active,well,,,,1970-05-24,,630,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00621,Funk 2,Funk,2,Panhandle Pipeline,137,Morgan,,39.560913,-89.949516,,,test,active,well,,,,1970-06-11,,645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00622,#MA-1 MA-1,#MA-1,MA-1,Central IL Light Co.,137,Morgan,,39.858485,-90.068847,,,test,plugged,plug,,,,1970-07-13,,834,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00623,#MA-3 MA-3,#MA-3,MA-3,Central IL Light Co.,137,Morgan,,39.828772,-90.06935,,,test,plugged,plug,,,,1970-07-01,,814,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00625,Staton 2-15,Staton,2-15,Panhandle Eastern Pipeline Co.,137,Morgan,,39.575615,-89.97251,,,storage,plugged,plug,583,1970-07-02,,1970-09-18,,1990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00626,Wheeler 2-22,Wheeler,2-22,Panhandle Pipeline,137,Morgan,,39.562401,-89.963726,,,storage,active,oth,,,,1970-08-23,,1963,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00627,Wheeler 2-15,Wheeler,2-15,Panhandle Eastern Pipeline Co.,137,Morgan,,39.56701,-89.963974,,,storage,plugged,plug,582,1970-07-02,,1970-08-04,,1972,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00630,"Burnett, H. 1-4","Burnett, H.",1-4,Panhandle Eastern Pipeline Co.,137,Morgan,,39.606491,-89.983077,,,test,active,well,193,1971-04-02,,1971-05-28,,3740,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00632,Wohlers 2,Wohlers,2,S & W Drlg. Co.,137,Morgan,,39.753895,-90.148277,,,oil,plugged,plug,,,,1972-03-14,,294,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00633,Bergschneider 1,Bergschneider,1,"Bergschneider, Paul F.",137,Morgan,,39.639091,-90.018975,,,other,dry,plug,696,1972-08-08,,1972-08-29,,1629,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00641,"WILCOX, T 1","WILCOX, T",1,"Ohio Oil Co., The",137,Morgan,,39.746906,-89.99434,,,other,dry,plug,,,,1912-01-01,,505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-00642,"GREEN, ED 1","GREEN, ED",1,,137,Morgan,,39.7603,-90.144892,,,unknown,unknown,oth,,,,,,305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20640,"Tindall, Isaac","Tindall, Isaac",,Alco Oil & Gas Corp.,137,Morgan,,39.750592,-90.113564,,,other,dry,plug,,,,1900-01-01,,314,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20641,"Self, W. C. 1","Self, W. C.",1,IL Traction,137,Morgan,,39.750454,-90.156419,,,other,dry,plug,,,,1910-08-14,,278,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20643,,,,Alco Oil & Gas Corp.,137,Morgan,,39.722424,-90.037932,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20644,Allen,Allen,,Alco Oil & Gas Corp.,137,Morgan,,39.760497,-90.126443,,,other,dry,plug,,,,1900-01-01,,401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20645,"Moller, Fred 1","Moller, Fred",1,Moller Fred,137,Morgan,,39.72674,-90.092139,,,other,dry,plug,,,,1933-10-01,,306,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20646,Negus 1,Negus,1,Negus,137,Morgan,,39.734468,-90.080643,,,other,dry,plug,,,,1933-10-01,,315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20659,"York, Clyde 1","York, Clyde",1,S & W Drlg. Co.,137,Morgan,,39.752073,-90.148285,,,oil,plugged,plug,33,1973-01-31,,1974-08-15,,624,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20681,Kleinschmidt 1,Kleinschmidt,1,"Sutton, Dean",137,Morgan,,39.839544,-90.518489,,,other,dry,plug,1998,1976-03-01,,1976-04-07,,825,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20692,Panhandle 1-10,Panhandle,1-10,Panhandle Eastern Pipe Line Company,137,Morgan,,39.583333,-89.974713,,,test,active,well,6243,1978-08-23,,1978-09-16,,1845,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20767,Keplinger 1-22,Keplinger,1-22,Panhandle Eastern Pipe Line Company,137,Morgan,,39.557391,-89.974042,,,test,plugged,plug,7484,1979-06-11,,1979-07-02,,1812,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20768,Keen 1-14,Keen,1-14,Panhandle Eastern Pipe Line Company,137,Morgan,,39.572872,-89.959155,,,test,plugged,plug,7615,1979-07-02,,1979-07-20,,1842,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20771,Virgin 1,Virgin,1,"Pawnee Oil & Gas, Inc.",137,Morgan,,39.854687,-90.263611,,,other,dry,plug,11336,,,1980-09-26,,860,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20774,National 100,National,100,National Starch & Chemical,137,Morgan,,39.81065,-90.571048,,,other,dry,plug,14800,1981-06-23,,1981-06-24,,560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20909,Watt 1,Watt,1,"Prairie Land Oil, Inc.",137,Morgan,,39.750333,-90.141407,,,unknown,plugged,plug,23324,1983-03-10,,1983-05-14,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20910,Murphy 1,Murphy,1,"Prairieland Oil Producers, Inc.",137,Morgan,,39.732054,-90.134508,,,other,dry,plug,23325,1983-03-10,,1983-03-25,,655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20911,Watt 2,Watt,2,"Prairieland Oil Producers, Inc.",137,Morgan,,39.750304,-90.143706,,,unknown,plugged,plug,23491,1983-03-28,,1983-07-21,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20912,Watt 3,Watt,3,"Prairie Land Oil, Inc.",137,Morgan,,39.752131,-90.14369,,,unknown,plugged,plug,23490,1983-03-28,,1983-05-16,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20913,Hutson 1,Hutson,1,"Bumber, Tom",137,Morgan,,39.8356,-90.463675,,,other,dry,plug,23700,1983-04-15,,1986-06-16,,715,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20914,"Muntman, Kermit 1","Muntman, Kermit",1,"Gibbson, David A.",137,Morgan,,39.8158,-90.492613,,,other,dry,plug,23653,1983-04-13,,1983-04-21,,720,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20923,Seymour 1,Seymour,1,"Bertram, Fred",137,Morgan,,39.5392,-90.161919,,,other,dry,plug,25285,1983-07-22,,1983-08-03,,510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20924,Twyford 5-1,Twyford,5-1,"Hicks, Roy",137,Morgan,,39.772152,-90.123038,,,gas,active,well,34880,1985-05-30,,1985-08-21,,359,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20925,Twyford 5-2,Twyford,5-2,,137,Morgan,,39.772145,-90.125399,,,other,dry,plug,25266,1983-07-22,,1984-02-01,,355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20926,"Courier, B. 1","Courier, B.",1,Bolinger Oil Co.,137,Morgan,,39.755342,-90.057568,,,other,dry,plug,25738,1983-08-12,,1988-08-23,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20928,Thornley 1,Thornley,1,Bolinger Oil Co.,137,Morgan,,39.75349,-90.062234,,,other,dry,plug,25736,1983-08-12,,1983-08-14,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20929,Thornley 2,Thornley,2,Bolinger Oil Co.,137,Morgan,,39.753462,-90.064594,,,other,dry,plug,25737,1983-08-12,,1983-08-16,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20930,Watt 4,Watt,4,"Prairie Land Oil, Inc.",137,Morgan,,39.752163,-90.14133,,,unknown,plugged,plug,25263,1983-07-22,,1983-07-26,,295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20931,Watt 5,Watt,5,"Prairieland Oil Producers, Inc.",137,Morgan,,39.752193,-90.138971,,,unknown,plugged,plug,25264,1983-07-22,,1983-07-27,,305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20932,Wohlers 1,Wohlers,1,,137,Morgan,,39.755716,-90.148415,,,other,dry,plug,27412,1983-10-28,,1984-02-07,,359,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20933,York 1,York,1,"Prairieland Oil Producers, Inc.",137,Morgan,,39.752102,-90.14605,,,unknown,plugged,plug,26968,1983-10-07,,,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20934,York 3,York,3,"Prairie Land Oil, Inc.",137,Morgan,,39.748458,-90.146081,,,other,dry,plug,26970,1983-10-07,,1983-11-22,,395,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20935,York 5,York,5,"Prairieland Oil Producers, Inc.",137,Morgan,,39.750248,-90.148425,,,unknown,plugged,plug,26972,1983-09-07,,1984-07-23,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20936,Wohlers 2,Wohlers,2,"Prairieland Oil Producers, Inc.",137,Morgan,,39.753894,-90.148405,,,other,dry,plug,27413,1983-10-28,,1984-02-01,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20937,York 2,York,2,"Prairieland Oil Producers, Inc.",137,Morgan,,39.750296,-90.146057,,,unknown,plugged,plug,26969,1983-10-07,,,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20938,York 4,York,4,"Prairie Land Oil, Inc.",137,Morgan,,39.752069,-90.14841,,,oil,plugged,plug,26971,1983-10-07,,1984-07-03,,336,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20939,"Yording, M.E. 1","Yording, M.E.",1,"Bertram, Fred",137,Morgan,,39.597619,-90.217322,,,other,dry,plug,27507,1983-11-02,,1984-01-12,,769,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20942,Wohlers 3,Wohlers,3,"Prairieland Oil Producers, Inc.",137,Morgan,,39.753923,-90.146046,,,unknown,plugged,plug,27480,1983-11-02,,1985-02-08,,315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20943,York 1,York,1,"Coleman, William N.",137,Morgan,,39.753862,-90.15064,,,other,dry,plug,27433,1983-10-31,,1983-11-08,,381,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20946,Smith 2,Smith,2,Wayne County Oil Co.,137,Morgan,,39.757738,-90.129873,,,unknown,plugged,plug,27467,1983-11-01,,,,308,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20947,Smith 3,Smith,3,Wayne County Oil Co.,137,Morgan,,39.757699,-90.134525,,,unknown,plugged,plug,27715,1983-11-15,,,,342,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20948,Beilschmidt 1,Beilschmidt,1,Black Star Petroleum,137,Morgan,,39.767065,-90.11144,,,unknown,temp_abandoned,well,27891,1983-11-22,,1984-01-06,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20955,Johnson 1,Johnson,1,Illini Oil Producers,137,Morgan,,39.843659,-90.560811,,,other,dry,plug,27712,1983-11-15,,1983-11-29,,540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20963,Grissom 1,Grissom,1,"Hugill, John T.",137,Morgan,,39.744877,-90.139158,,,oil,plugged,plug,34363,1985-04-19,,,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20964,"Schone, L. 1","Schone, L.",1,Kinsell Oil Co.,137,Morgan,,39.826086,-90.420749,,,other,dry,plug,28169,1982-12-12,,1984-01-25,,750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20965,Williams 1,Williams,1,"Kinsell, W. H.",137,Morgan,,39.794128,-90.462171,,,other,dry,plug,28168,1983-12-12,,1984-01-25,,830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20966,Kunzeman 1,Kunzeman,1,Pannell Crude Oil,137,Morgan,,39.786643,-90.445342,,,other,dry,plug,28601,1984-01-17,,1984-01-18,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20967,Unken 1,Unken,1,Pannell Crude Oil,137,Morgan,,39.794067,-90.452373,,,other,dry,plug,28602,1984-01-17,,1987-01-20,,580,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20969,Murphy 2,Murphy,2,,137,Morgan,,39.735807,-90.132447,,,other,dry,plug,28833,1984-02-06,,1984-02-10,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20972,Martin 1,Martin,1,"Kerr, Ken",137,Morgan,,39.738577,-90.066705,,,other,dry,plug,29031,1984-03-06,,1984-03-09,,387,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20973,Flynn 1,Flynn,1,"Riley, Don",137,Morgan,,39.746216,-90.183294,,,other,dry,plug,29057,1984-03-08,,1984-08-10,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20974,Petefish 1,Petefish,1,Canyon Resources,137,Morgan,,39.824842,-90.228606,,,other,dry,plug,29049,1984-03-08,,1984-04-06,,1220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20976,Deitrick 1,Deitrick,1,Canyon Resources,137,Morgan,,39.800605,-90.390795,,,other,dry,plug,29051,,,1984-04-06,,892,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20977,Staake 1,Staake,1,Canyon Resources,137,Morgan,,39.826112,-90.40895,,,other,dry,plug,29052,,,1984-04-06,,892,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20978,Harris A-1,Harris,A-1,Lafayette Petro Inc.,137,Morgan,,39.776078,-90.080727,,,unknown,plugged,plug,29385,1984-04-17,,,,327,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20979,Zachary 1,Zachary,1,Lafayette Petro Inc.,137,Morgan,,39.762336,-90.073742,,,other,dry,plug,29622,1984-05-04,,1984-05-07,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20980,Wallbaum 1,Wallbaum,1,Circle D Drlg. Co.,137,Morgan,,39.745935,-90.071448,,,other,dry,plug,30013,1984-06-01,,1984-06-25,,372,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20981,"Fairfield, Charles 1","Fairfield, Charles",1,S & S Leasing & Expl.,137,Morgan,,39.766094,-90.16476,,,other,dry,plug,29942,1984-05-25,,1984-06-28,,364,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20982,"Fairfield, Charles 2","Fairfield, Charles",2,S & S Leasing & Expl.,137,Morgan,,39.760737,-90.167055,,,other,dry,plug,29943,1984-05-25,,1984-06-28,,345,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20984,Thorney-Leahy 1,Thorney-Leahy,1,"Sanders, Lyndon L.",137,Morgan,,39.809981,-90.002247,,,gas,plugged,plug,30139,1984-06-06,,1984-09-19,,420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20985,Thornley-Leahy 2,Thornley-Leahy,2,"Sanders, Lyndon L.",137,Morgan,,39.813612,-89.999897,,,gas,plugged,plug,30140,1984-06-06,,1984-08-15,,310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20986,Twyford Community 1-A,Twyford Community,1-A,"Petro-Illinois, Inc.",137,Morgan,,39.768703,-90.125383,,,unknown,unknown,oth,30454,1984-06-26,,1986-01-31,,397,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20987,Courier Bros. 1,Courier Bros.,1,"Kerr, Ken",137,Morgan,,39.746088,-90.059782,,,other,dry,plug,30437,1984-06-25,,1984-11-21,,348,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20988,Wallbaum 2,Wallbaum,2,"Henley, Bobby",137,Morgan,,39.745829,-90.078399,,,other,dry,plug,33279,1984-12-31,,1985-01-30,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20989,Williams 1,Williams,1,"Petro-Illinois, Inc.",137,Morgan,,39.752478,-90.349969,,,unknown,plugged,plug,31457,1984-08-27,,1984-09-22,,318,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20990,Armstrong 2,Armstrong,2,Cole Energy Development,137,Morgan,,39.804538,-89.997528,,,gas,active,well,32058,1984-10-02,,1984-11-06,,276,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20991,Armstrong 3,Armstrong,3,Cole Energy Development,137,Morgan,,39.800903,-89.997523,,,gas,active,well,32059,1984-10-02,,1984-11-06,,279,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20992,Hexter Trust 2,Hexter Trust,2,Cole Energy Development,137,Morgan,,39.811803,-89.997533,,,gas,active,well,32057,1984-10-02,,1984-11-06,,272,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20993,Leinberger 1,Leinberger,1,Lafayette Petro Inc.,137,Morgan,,39.76174,-90.101956,,,other,dry,plug,32377,1984-10-24,,1984-10-25,,315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20994,Fox 2,Fox,2,"Coleman, William N.",137,Morgan,,39.744781,-90.146115,,,other,dry,plug,33545,1985-02-05,,1985-02-07,,321,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20996,"Stapleton, Francis 1","Stapleton, Francis",1,"Sanders, Lyndon L.",137,Morgan,,39.804537,-90.00107,,,other,dry,plug,34030,1985-03-25,,1985-04-26,,277,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20997,"Edwards, Francis 1","Edwards, Francis",1,"Sanders, Lyndon L.",137,Morgan,,39.79729,-90.015535,,,other,dry,plug,34031,1985-03-25,,1985-04-11,,391,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20998,"Davenport, Lynn A. 1","Davenport, Lynn A.",1,"Sanders, Lyndon L.",137,Morgan,,39.797291,-90.010812,,,other,dry,plug,34032,1985-03-25,,1985-04-03,,375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-20999,Davenport 2,Davenport,2,"Sanders, Lyndon L.",137,Morgan,,39.799083,-89.999872,,,gas,plugged,plug,34186,1985-04-08,,1985-04-18,,286,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21009,"Thornley, A 1-B","Thornley, A",1-B,B.E.S.T. Oil Co.,137,Morgan,,39.759881,-90.104286,,,other,dry,plug,35818,1985-07-15,,1985-07-23,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21010,"Thornley, A. 2-B","Thornley, A.",2-B,B.E.S.T. Oil Co.,137,Morgan,,39.759842,-90.106624,,,oil,plugged,plug,35819,1985-07-15,,1985-09-16,,334,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21020,Harris 1-G,Harris,1-G,Grizzly Oil Co.,137,Morgan,,39.761396,-90.127639,,,other,dry,plug,36687,1985-09-16,,1985-12-04,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21021,Harris 2-G,Harris,2-G,Grizzly Oil Co.,137,Morgan,,39.761417,-90.125278,,,other,dry,plug,36686,1985-09-16,,1985-10-15,,342,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21024,York 1-A,York,1-A,B.E.S.T. Oil Co.,137,Morgan,,39.753833,-90.152871,,,other,dry,plug,36947,1985-10-04,,1985-11-01,,290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21027,Thornley 3-B,Thornley,3-B,B.E.S.T. Oil Co.,137,Morgan,,39.75802,-90.106594,,,oil,plugged,plug,36946,1985-10-04,,1985-01-05,,331,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21028,York 3,York,3,"Grenelefe Oil Co., Inc.",137,Morgan,,39.736669,-90.159994,,,oil,plugged,plug,41269,1987-11-19,,1988-10-07,,309,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21029,York 4,York,4,"Grenelefe Oil Co., Inc.",137,Morgan,,39.734845,-90.159991,,,oil,plugged,plug,41270,1987-11-19,,1988-03-21,,298,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21033,"Fox, George F. 1-S","Fox, George F.",1-S,Sierra Energy Co.,137,Morgan,,39.744813,-90.143755,,,other,dry,plug,37080,1985-10-16,,1985-10-18,,338,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21034,"Fox, George F. 2-S","Fox, George F.",2-S,Sierra Energy Co.,137,Morgan,,39.744752,-90.148353,,,oil,plugged,plug,37079,1985-10-16,,1985-10-17,,277,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21035,Smith 1-B,Smith,1-B,B.E.S.T. Oil Co.,137,Morgan,,39.755936,-90.127554,,,other,dry,plug,37130,1985-10-21,,1985-11-05,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21036,Smith 2-B,Smith,2-B,B.E.S.T. Oil Co.,137,Morgan,,39.755918,-90.129885,,,other,dry,plug,37131,1985-10-21,,1985-11-03,,370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21039,York 2,York,2,"Grenelefe Oil Co., Inc.",137,Morgan,,39.734832,-90.16229,,,oil,plugged,plug,41268,1987-11-19,,1988-06-13,,316,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21040,York 2-D,York,2-D,Divine Energy,137,Morgan,,39.733046,-90.162316,,,other,dry,plug,37468,1985-11-26,,1985-12-16,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21043,York 1,York,1,"Grenelefe Oil Co., Inc.",137,Morgan,,39.736658,-90.162411,,,oil,plugged,plug,41267,1987-11-19,,1988-06-13,,341,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21318,Edwards 1-F7,Edwards,1-F7,Cole Energy Development,137,Morgan,,39.565936,-90.005153,,,other,dry,plug,39553,1986-12-30,,1987-04-29,,1325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21361,Stapleton 1,Stapleton,1,Cole Energy Development,137,Morgan,,39.806346,-90.004673,,,gas,active,well,41313,1987-11-24,,1987-12-30,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21362,Hexter Trust 3,Hexter Trust,3,Cole Energy Development,137,Morgan,,39.819058,-89.996486,,,other,dry,plug,41406,1987-12-28,,1988-01-13,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21366,Strawn Trust 1-S,Strawn Trust,1-S,Cole Energy Development,137,Morgan,,39.791814,-90.002182,,,test,plugged,plug,3862,1988-03-18,,1988-03-23,,435,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21381,Bellatti 2,Bellatti,2,Cole Energy Development,137,Morgan,,39.753354,-89.986329,,,other,dry,plug,42049,1988-06-09,,1988-09-08,,715,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21400,Mefford 1,Mefford,1,Brown Oil Co.,137,Morgan,,39.869962,-90.255854,,,other,dry,plug,42673,1988-12-19,,1989-02-27,,860,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21431,"York, Clyde G2A","York, Clyde",G2A,"Grenelefe Oil Co., Inc.",137,Morgan,,39.750804,-90.14606,,,oil,plugged,plug,44615,1990-11-08,,1991-04-16,,292,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21485,Middleton 1-10,Middleton,1-10,Jay-Dee Oilfield Service & Supply,137,Morgan,,39.677559,-90.309947,,,other,dry,plug,46661,1991-12-03,,1992-05-20,,980,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21489,York-Fox-State of IL Comm. 1,York-Fox-State of IL Comm.,1,"Grenelefe Oil Co., Inc.",137,Morgan,,39.734819,-90.157692,,,other,dry,plug,49245,1993-01-22,,1993-02-09,,920,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21490,Whitlock 2-15,Whitlock,2-15,Pan Gas Storage L.L.C.,137,Morgan,,39.576058,-89.98284,,,storage,active,oth,63766,2014-06-26,,2016-06-10,,1700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21491,Chapin ILS 2502,Chapin ILS,2502,Equitable Resources Exploration,137,Morgan,,39.77594,-90.426103,,,test,active,well,6154,1992-04-15,,,,895,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21564,Gray 1,Gray,1,Alexander Oil Co.,137,Morgan,,39.708628,-90.047043,,,unknown,unknown,oth,,,,,,1540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21580,Moffet 1-L,Moffet,1-L,"Lockwood, Ronald G.",137,Morgan,,39.524832,-89.97472,,,other,dry,plug,50454,1994-07-28,,1994-08-16,,1266,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-21966,"Richardson, Donald","Richardson, Donald",,IL State Geological Survey,137,Morgan,,39.71517,-90.330943,,,test,active,well,,,,2000-10-17,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-22015,Gordley 1,Gordley,1,Medley Oil & Gas,137,Morgan,,39.631589,-90.024602,,,unknown,temp_abandoned,well,56032,2003-06-02,,2004-05-19,,1916,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-22016,Gordley 2,Gordley,2,Medley Oil & Gas,137,Morgan,,39.633428,-90.022549,,,unknown,temp_abandoned,well,56041,2003-06-17,,2003-07-12,,2546,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-22103,Gordley 3,Gordley,3,Medley Oil & Gas,137,Morgan,,39.631727,-90.024607,,,unknown,unknown,oth,58039,2006-06-21,,,,2470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-22128,"Kircher, David 1","Kircher, David",1,"Walters, Mannon L. Inc.",137,Morgan,,39.783647,-90.344901,,,other,dry,plug,60197,2009-08-27,,2009-09-17,,1119,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-22131,Beilschmidt,Beilschmidt,,IL State Geological Survey,137,Morgan,,39.806727,-90.052808,,,test,active,well,,,,,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-22136,Leahy 1,Leahy,1,"Crows Point Exploration, LTD.",137,Morgan,,39.815408,-90.007952,,,unknown,temp_abandoned,well,61967,2012-04-24,,2012-05-10,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-22137,Leahy Trust 2,Leahy Trust,2,"Crows Point Exploration, LTD.",137,Morgan,,39.817222,-90.009501,,,oil,active,well,62041,2012-06-01,,2012-06-26,,305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-22138,Leahy Trust 3,Leahy Trust,3,"Crows Point Exploration, LTD.",137,Morgan,,39.817218,-90.00715,,,oil,active,well,62040,2012-06-01,,2012-06-26,,310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-22139,Leahy Trust 4,Leahy Trust,4,"Crows Point Exploration, LTD.",137,Morgan,,39.815411,-90.009502,,,oil,active,well,62632,2013-01-31,,2013-04-25,,310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-137-22140,Leahy Trust 5,Leahy Trust,5,"Crows Point Exploration, LTD.",137,Morgan,,39.819033,-90.009494,,,other,dry,plug,62671,2013-02-21,,2013-04-30,,415,0,Illinois State Geological Survey (ILOIL),0

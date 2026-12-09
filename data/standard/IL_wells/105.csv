@@ -1,0 +1,618 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-105-00002,Bush Sidney,Bush Sidney,,Alco Oil & Gas Corp.,105,Livingston,,41.063713,-88.793511,,,other,dry,plug,,,,1900-01-01,,409,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00015,Byrne Ira C,Byrne Ira C,,"Bolliger, John & Sons",105,Livingston,,40.893162,-88.413054,,,unknown,unknown,oth,,,,,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00020,Kittle Keith&Matheny,Kittle Keith&Matheny,,"Bolliger, John & Sons",105,Livingston,,40.906787,-88.249352,,,unknown,unknown,oth,,,,,,366,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00027,Sancken John,Sancken John,,"Bolliger, John & Sons",105,Livingston,,40.978093,-88.351175,,,unknown,unknown,oth,,,,,,336,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00031,,,,Streator Clay Mfg,105,Livingston,,41.094962,-88.797066,,,unknown,unknown,oth,,,,,,235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00037,"McWilliams, Charles 1","McWilliams, Charles",1,Mitchell & Fredenhoger,105,Livingston,,41.094048,-88.509552,,,other,dry,plug,,,,1939-12-01,,1535,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00041,Round House,Round House,,C & A Railway,105,Livingston,,41.08478,-88.436873,,,unknown,unknown,oth,,,,,,322,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00042,Hamilton Willis,Hamilton Willis,,"Bolliger, John & Sons",105,Livingston,,41.034525,-88.391819,,,unknown,unknown,oth,,,,,,355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00045,,,,,105,Livingston,,41.103774,-88.338092,,,unknown,unknown,oth,,,,,,101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00161,Mi-1,,Mi-1,"Vickery Drilling Co., Inc.",105,Livingston,,41.106605,-88.755597,,,test,active,well,,,,1963-06-01,,663,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00162,Pontiac Stone Quarry,Pontiac Stone Quarry,,,105,Livingston,,40.906364,-88.645466,,,test,active,well,,,,,,335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00163,Larson 1,Larson,1,,105,Livingston,,41.009297,-88.661675,,,other,dry,plug,,,,,,365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00210,S-7,,S-7,"Vickery Drilling Co., Inc.",105,Livingston,,40.972642,-88.873471,,,test,active,well,,,,1959-05-01,,685,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00211,S-8,,S-8,"Vickery Drilling Co., Inc.",105,Livingston,,40.936072,-88.874399,,,test,active,well,,,,1959-05-01,,356,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00212,S-3,,S-3,"Vickery Drilling Co., Inc.",105,Livingston,,41.067269,-88.891269,,,test,active,well,,,,1958-12-01,,763,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00213,S-5,,S-5,"Vickery Drilling Co., Inc.",105,Livingston,,41.045214,-88.891584,,,test,active,well,,,,1959-02-01,,806,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00214,S-9,,S-9,"Vickery Drilling Co., Inc.",105,Livingston,,41.037935,-88.892137,,,test,active,well,,,,1959-06-01,,210,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00215,S-12,,S-12,"Vickery Drilling Co., Inc.",105,Livingston,,41.041545,-88.891988,,,test,active,well,,,,1959-05-01,,388,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00216,S-6,,S-6,"Vickery Drilling Co., Inc.",105,Livingston,,41.031543,-88.853933,,,test,active,well,,,,1959-05-01,,368,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00217,S-4,,S-4,"Vickery Drilling Co., Inc.",105,Livingston,,41.030836,-88.882645,,,test,plugged,plug,,,,1959-02-01,,436,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00218,S-10,,S-10,"Vickery Drilling Co., Inc.",105,Livingston,,41.036713,-88.882403,,,test,active,well,,,,1959-06-01,,648,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00219,S-11,,S-11,"Vickery Drilling Co., Inc.",105,Livingston,,41.033578,-88.882621,,,test,active,well,,,,1959-06-01,,417,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00224,Ch-3,Ch-3,,Northern Illinois Gas Co.,105,Livingston,,40.774452,-88.306157,,,test,active,well,,,,1959-09-01,,1050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00225,Ch-6,Ch-6,,Northern Illinois Gas Co.,105,Livingston,,40.776384,-88.240436,,,test,active,well,,,,1959-11-01,,876,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00226,Ch-5,Ch-5,,Northern Illinois Gas Co.,105,Livingston,,40.774746,-88.347149,,,test,active,well,,,,1959-10-01,,1010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00227,Ch-1,Ch-1,,Northern Illinois Gas Co.,105,Livingston,,40.715356,-88.333864,,,test,active,well,,,,1959-09-01,,781,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00228,Ch-2,,Ch-2,Northern Illinois Gas Co.,105,Livingston,,40.7412,-88.315697,,,test,active,well,,,,1959-11-01,,804,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00229,Ch-4,,Ch-4,Northern Illinois Gas Co.,105,Livingston,,40.745322,-88.406343,,,test,active,well,,,,1959-11-01,,1050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00230,D-3,,D-3,Union Hill Gas Company,105,Livingston,,41.03611,-88.418597,,,test,active,well,,,,1959-06-01,,430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00231,4-D,,4-D,Union Mining,105,Livingston,,40.992419,-88.454172,,,test,active,well,,,,1959-06-01,,584,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00232,D-7,,D-7,Union Hill Gas Company,105,Livingston,,41.035156,-88.489156,,,test,active,well,,,,1959-06-01,,478,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00233,D-6,,D-6,Union Hill Gas Company,105,Livingston,,41.064891,-88.438146,,,test,active,well,,,,1959-06-01,,477,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00234,D-2,,D-2,Union Hill Gas Company,105,Livingston,,41.079067,-88.469985,,,test,active,well,,,,1959-06-01,,505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00235,D-1,,D-1,Union Hill Gas Company,105,Livingston,,41.035515,-88.456035,,,test,active,well,,,,1959-06-01,,552,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00236,Ch-17,Ch-17,,Northern Illinois Gas Co.,105,Livingston,,40.769849,-88.275816,,,test,active,well,,,,1960-07-01,,790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00252,Ch-23,Ch-23,,Northern Illinois Gas Co.,105,Livingston,,40.790442,-88.259015,,,test,active,well,,,,1960-10-01,,784,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00253,Ch-19A,,Ch-19A,"Vickery Drilling Co., Inc.",105,Livingston,,40.624842,-88.291207,,,test,active,well,,,,1960-10-01,,1033,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00254,Ch-18,Ch-18,,Northern Illinois Gas Co.,105,Livingston,,40.674475,-88.294137,,,test,active,well,,,,1960-07-01,,946,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00255,Ch-15,Ch-15,,Northern Illinois Gas Co.,105,Livingston,,40.761956,-88.258133,,,test,active,well,,,,1960-07-01,,815,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00256,Ch-14,Ch-14,,Northern Illinois Gas Co.,105,Livingston,,40.717367,-88.297439,,,test,active,well,,,,1960-07-01,,915,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00257,Ch-13,,Ch-13,"Vickery Drilling Co., Inc.",105,Livingston,,40.753867,-88.285517,,,test,active,well,,,,1960-06-01,,839,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00258,Ch-8,,Ch-8,"Vickery Drilling Co., Inc.",105,Livingston,,40.747003,-88.268272,,,test,active,well,,,,1960-06-01,,868,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00264,S-104,,S-104,Northern Illinois Gas Co.,105,Livingston,,41.023185,-88.91221,,,test,active,well,,,,1962-05-01,,276,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00266,Fordyce 1,Fordyce,1,Northern Illinois Gas Co.,105,Livingston,,41.025605,-88.874257,,,gas,active,well,,,,1963-03-26,,2585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00267,S-42,,S-42,Northern Illinois Gas Co.,105,Livingston,,41.01663,-88.86392,,,test,active,well,,,,1962-02-01,,225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00268,S-84,,S-84,"Vickery Drilling Co., Inc.",105,Livingston,,41.033747,-88.872741,,,test,active,well,,,,1962-04-01,,711,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00269,S-111,,S-111,Northern Illinois Gas Co.,105,Livingston,,41.024072,-88.858771,,,test,active,well,,,,1962-06-01,,565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00270,Fordyce 3,Fordyce,3,Northern Illinois Gas Company,105,Livingston,,41.025541,-88.873778,,,test,active,well,64430,2015-02-11,,2016-06-14,,1764,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00271,Fordyce 2,Fordyce,2,Northern Illinois Gas Company,105,Livingston,,41.025678,-88.873775,,,test,active,well,64429,2015-02-11,,2016-06-14,,2018,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00272,Fehr 1,Fehr,1,Northern Illinois Gas Co.,105,Livingston,,41.031786,-88.872494,,,storage,active,oth,1097,1962-06-15,,1962-07-01,,2897,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00273,Clark 1,Clark,1,Northern Illinois Gas Company,105,Livingston,,41.030611,-88.882833,,,test,active,well,64490,2015-03-12,,2016-06-14,,425,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00274,Li-4,,Li-4,Northern Illinois Gas Co.,105,Livingston,,41.064441,-88.489212,,,test,active,well,,,,1962-07-01,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00275,Smith 1,Smith,1,Northern Illinois Gas Co.,105,Livingston,,41.01663,-88.861342,,,test,active,well,,,,,,2788,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00276,Fordyce 4,Fordyce,4,Northern Illinois Gas Company,105,Livingston,,41.023946,-88.873362,,,storage,active,oth,64431,2015-02-11,,2016-06-14,,3162,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00277,Musser 1,Musser,1,Northern Illinois Gas Co.,105,Livingston,,41.016115,-88.897631,,,test,active,well,,,,,,2898,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00278,Fordyce 5,Fordyce,5,Northern Illinois Gas Co.,105,Livingston,,41.023838,-88.877755,,,test,active,well,1638,1962-08-17,,1962-09-12,,2729,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00279,Li-1,,Li-1,Northern Illinois Gas Co.,105,Livingston,,41.049511,-88.508122,,,test,active,well,,,,1961-08-01,,546,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00280,Li-3,,Li-3,Northern Illinois Gas Co.,105,Livingston,,41.064054,-88.507978,,,test,active,well,,,,1962-07-01,,516,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00281,Li-2,,Li-2,Northern Illinois Gas Co.,105,Livingston,,41.049284,-88.546785,,,test,active,well,,,,1961-08-01,,556,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00282,S-96A,,S-96A,"Vickery Drlg. Co., Inc.",105,Livingston,,41.037914,-88.921424,,,test,active,well,,,,1962-06-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00283,S-17,,S-17,"Vickery Drilling Co., Inc.",105,Livingston,,41.002728,-88.835766,,,test,active,well,,,,1961-09-01,,748,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00284,S-55,,S-55,Northern Illinois Gas Co.,105,Livingston,,41.001677,-88.873265,,,test,active,well,,,,1961-11-01,,535,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00285,S-98,,S-98,Northern Illinois Gas Co.,105,Livingston,,41.011067,-88.863924,,,test,active,well,,,,1962-06-01,,464,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00286,S-103,S-103,,Northern Illinois Gas Co.,105,Livingston,,41.009472,-88.873329,,,test,active,well,,,,1962-05-01,,480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00287,S-105,S-105,,Northern Illinois Gas Co.,105,Livingston,,41.009557,-88.854489,,,test,active,well,,,,1962-07-01,,618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00288,S-65,,S-65,"Vickery Drilling Co., Inc.",105,Livingston,,41.009312,-88.892083,,,test,active,well,,,,1961-12-01,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00289,S-36,,S-36,"Vickery Drilling Co., Inc.",105,Livingston,,41.015939,-88.892403,,,test,active,well,,,,1961-10-01,,501,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00290,S-54,,S-54,"Vickery Drilling Co., Inc.",105,Livingston,,41.000951,-88.91232,,,test,active,well,,,,1961-12-01,,645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00291,S-56,,S-56,"Vickery Drilling Co., Inc.",105,Livingston,,41.00186,-88.855216,,,test,active,well,,,,1961-11-01,,696,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00292,S-24,,S-24,"Vickery Drilling Co., Inc.",105,Livingston,,41.045412,-88.931016,,,test,active,well,,,,1961-09-01,,589,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00293,S-25,,S-25,"Vickery Drilling Co., Inc.",105,Livingston,,41.052322,-88.931137,,,test,active,well,,,,1961-10-01,,694,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00294,S-20,,S-20,"Vickery Drilling Co., Inc.",105,Livingston,,41.048482,-88.911029,,,test,active,well,,,,1961-10-01,,696,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00295,S-51,,S-51,Northern Illinois Gas Co.,105,Livingston,,41.055689,-88.910872,,,test,active,well,,,,1961-11-01,,416,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00296,S-32,,S-32,"Vickery Drilling Co., Inc.",105,Livingston,,41.048799,-88.891556,,,test,active,well,,,,1961-10-01,,412,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00297,S-37,,S-37,"Vickery Drilling Co., Inc.",105,Livingston,,41.045746,-88.872322,,,test,active,well,,,,1961-10-01,,413,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00298,S-14,,S-14,"Vickery Drilling Co., Inc.",105,Livingston,,41.035244,-88.853793,,,test,active,well,,,,1961-09-01,,819,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00299,S-38,,S-38,"Vickery Drilling Co., Inc.",105,Livingston,,41.038494,-88.867966,,,test,active,well,,,,1961-11-01,,792,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00300,S-39,,S-39,"Vickery Drilling Co., Inc.",105,Livingston,,41.034768,-88.868014,,,test,active,well,,,,1961-12-01,,800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00301,S-43,,S-43,"Vickery Drilling Co., Inc.",105,Livingston,,41.031759,-88.85407,,,test,active,well,,,,1961-11-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00302,S-19,,S-19,"Vickery Drilling Co., Inc.",105,Livingston,,41.041704,-88.882085,,,test,active,well,,,,1961-08-01,,1070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00303,S-35,,S-35,"Vickery Drilling Co., Inc.",105,Livingston,,41.04492,-88.882228,,,test,active,well,,,,1961-11-01,,383,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00304,S-47,,S-47,"Vickery Drilling Co., Inc.",105,Livingston,,41.036034,-88.891993,,,test,active,well,,,,1961-11-01,,441,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00305,S-16,,S-16,"Vickery Drilling Co., Inc.",105,Livingston,,41.044814,-88.911038,,,test,active,well,,,,1961-08-01,,715,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00306,S-21,,S-21,"Vickery Drilling Co., Inc.",105,Livingston,,41.041447,-88.911187,,,test,active,well,,,,1961-10-01,,594,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00307,S-22,,S-22,"Vickery Drilling Co., Inc.",105,Livingston,,41.034312,-88.892354,,,test,active,well,,,,1961-09-01,,409,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00308,S-23,,S-23,"Vickery Drilling Co., Inc.",105,Livingston,,41.039875,-88.893442,,,test,active,well,,,,1961-09-01,,716,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00309,S-30,,S-30,"Vickery Drilling Co., Inc.",105,Livingston,,41.038139,-88.892219,,,test,active,well,,,,1961-10-01,,608,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00310,S-95,,S-95,"Vickery Drilling Co., Inc.",105,Livingston,,41.038333,-88.901706,,,test,active,well,,,,1962-06-01,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00311,S-15,,S-15,"Vickery Drilling Co., Inc.",105,Livingston,,41.036333,-88.911672,,,test,active,well,,,,1961-08-01,,424,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00312,S-28,,S-28,"Vickery Drilling Co., Inc.",105,Livingston,,41.030768,-88.931341,,,test,active,well,,,,1961-10-01,,470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00313,S-96,,S-96,"Vickery Drilling Co., Inc.",105,Livingston,,41.037831,-88.921389,,,test,active,well,,,,1962-06-01,,449,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00314,S-18,,S-18,"Vickery Drilling Co., Inc.",105,Livingston,,41.015851,-88.912229,,,test,active,well,,,,1961-09-01,,505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00315,S-29,,S-29,"Vickery Drilling Co., Inc.",105,Livingston,,41.030353,-88.912262,,,test,active,well,,,,1961-10-01,,435,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00316,S-58,,S-58,"Vickery Drilling Co., Inc.",105,Livingston,,41.023314,-88.912096,,,test,active,well,,,,1961-11-01,,452,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00317,S-99,,S-99,"Vickery Drilling Co., Inc.",105,Livingston,,41.023315,-88.902303,,,test,active,well,,,,1962-05-01,,445,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00318,S-31,,S-31,"Vickery Drilling Co., Inc.",105,Livingston,,41.030498,-88.892071,,,test,active,well,,,,1961-10-01,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00319,S-33,,S-33,"Vickery Drilling Co., Inc.",105,Livingston,,41.023554,-88.892307,,,test,active,well,,,,1961-10-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00320,S-60,,S-60,"Vickery Drilling Co., Inc.",105,Livingston,,41.030481,-88.902292,,,test,active,well,,,,1963-11-01,,409,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00321,S-41,,S-41,"Vickery Drilling Co., Inc.",105,Livingston,,41.016667,-88.873439,,,test,active,well,,,,1961-11-01,,427,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00322,S-57,,S-57,"Vickery Drilling Co., Inc.",105,Livingston,,41.023934,-88.873256,,,test,active,well,,,,1962-02-01,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00323,S-59,,S-59,"Vickery Drilling Co., Inc.",105,Livingston,,41.030893,-88.873408,,,test,active,well,,,,1961-11-01,,435,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00324,S-85,,S-85,"Vickery Drilling Co., Inc.",105,Livingston,,41.023633,-88.882856,,,test,active,well,,,,1962-05-01,,409,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00325,S-97,,S-97,"Vickery Drilling Co., Inc.",105,Livingston,,41.01637,-88.882738,,,test,active,well,,,,1962-07-01,,473,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00326,S-44,,S-44,"Vickery Drilling Co., Inc.",105,Livingston,,41.024299,-88.85419,,,test,active,well,,,,1961-11-01,,470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00327,S-13A,,S-13A,"Vickery Drilling Co., Inc.",105,Livingston,,41.016868,-88.854231,,,test,active,well,,,,1961-09-01,,576,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00328,S-40,,S-40,"Vickery Drilling Co., Inc.",105,Livingston,,41.031045,-88.868074,,,test,active,well,,,,1961-10-01,,599,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00329,S-46,,S-46,"Vickery Drilling Co., Inc.",105,Livingston,,41.024029,-88.863615,,,test,active,well,,,,1961-12-01,,414,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00330,S-100,,S-100,"Vickery Drilling Co., Inc.",105,Livingston,,41.023979,-88.861397,,,test,active,well,,,,1962-05-01,,449,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00331,Gilman S-61,Gilman,S-61,Northern Illinois Gas Co.,105,Livingston,,41.017298,-88.83544,,,test,active,well,,,,1961-11-01,,475,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00332,S-67,,S-67,"Vickery Drilling Co., Inc.",105,Livingston,,41.03125,-88.861028,,,test,active,well,,,,1962-01-01,,434,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00336,Mi-4,,Mi-4,"Vickery Drilling Co., Inc.",105,Livingston,,41.106873,-88.703323,,,test,active,well,,,,1963-06-01,,803,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00338,Diamond Drill Hole 1,Diamond Drill Hole,1,Pennsylvanian Drlg,105,Livingston,,40.750322,-88.372275,,,test,active,well,,,,1950-01-01,,1400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00339,Diamond Drill Hole 2,Diamond Drill Hole,2,Pennsylvanian Drlg,105,Livingston,,40.758869,-88.372328,,,test,active,well,,,,1950-01-01,,1435,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00340,Diamond Drill Hole 3,Diamond Drill Hole,3,Pennsylvanian Drlg,105,Livingston,,40.759184,-88.380827,,,test,active,well,,,,1950-01-01,,1025,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00341,Diamond Drill Hole 4,Diamond Drill Hole,4,Pennsylvanian Drlg,105,Livingston,,40.759466,-88.364213,,,test,active,well,,,,1950-01-01,,966,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00387,Miller D M 1,Miller D M,1,,105,Livingston,,41.008951,-88.882849,,,other,dry,plug,,,,,,750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00398,Larson 1,Larson,1,Dickinson Oil Company,105,Livingston,,41.010828,-88.661737,,,gas,active,well,,,,1954-10-05,,620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00400,Larson 3,Larson,3,Dickinson Oil Company,105,Livingston,,41.00843,-88.644801,,,other,dry,plug,,,,,,375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00403,Shult 1,Shult,1,Dickinson Oil Company,105,Livingston,,41.010239,-88.677394,,,other,dry,plug,,,,1954-08-01,,377,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00405,CORBIN 10,CORBIN,10,"Breed, E. N.",105,Livingston,,41.002648,-88.664246,,,other,dry,plug,,,,1947-12-02,,155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00406,Corbin Arthur 2,Corbin Arthur,2,Hutchinson L B,105,Livingston,,41.001812,-88.664169,,,unknown,temp_abandoned,well,,,,1943-06-01,,113,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00407,Keighin 1,Keighin,1,Dickinson Oil Company,105,Livingston,,40.99998,-88.661755,,,other,dry,plug,,,,,,447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00416,Law Jake,Law Jake,,,105,Livingston,,40.990442,-88.537645,,,gas,active,well,,,,,,162,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00417,Clements Ed,Clements Ed,,"Bolliger, Carl",105,Livingston,,40.974703,-88.566592,,,unknown,unknown,oth,,,,,,185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00465,Kuns 1,Kuns,1,Ellison Frank J,105,Livingston,,41.063559,-88.716221,,,oil,active,well,,,,,,838,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00491,Scully Estates,Scully Estates,,Bolliger & Sons,105,Livingston,,41.078648,-88.287449,,,oil,active,well,,,,,,1020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00498,King School 2,King School,2,"Bolliger, John & Sons",105,Livingston,,40.798491,-88.834793,,,unknown,unknown,oth,,,,,,153,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00503,Ehresman David,Ehresman David,,"Bolliger, John & Sons",105,Livingston,,40.814309,-88.79074,,,unknown,unknown,oth,,,,,,37,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00504,Collins Wilbur,Collins Wilbur,,"Bolliger, John & Sons",105,Livingston,,40.82593,-88.77625,,,unknown,unknown,oth,,,,,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00505,Thiel Mike,Thiel Mike,,"Bolliger, John & Sons",105,Livingston,,40.808625,-88.795162,,,unknown,unknown,oth,,,,,,31,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00509,Burke Ralph,Burke Ralph,,"Bolliger, John & Sons",105,Livingston,,40.77572,-88.797468,,,unknown,unknown,oth,,,,,,233,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00511,Dahl Clinton,Dahl Clinton,,"Bolliger, John & Sons",105,Livingston,,40.844913,-88.624929,,,unknown,unknown,oth,,,,,,97,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00514,Heins Remmert,Heins Remmert,,,105,Livingston,,40.822492,-88.69872,,,unknown,unknown,oth,,,,,,99,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00515,Chesbro Elmer,Chesbro Elmer,,"Bolliger, John & Sons",105,Livingston,,40.785289,-88.692542,,,unknown,unknown,oth,,,,,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00517,Ramsey Elmer,Ramsey Elmer,,"Bolliger, John & Sons",105,Livingston,,40.836933,-88.50598,,,unknown,unknown,oth,,,,,,32,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00518,Trone S W,Trone S W,,"Bolliger, John & Sons",105,Livingston,,40.845856,-88.508907,,,unknown,unknown,oth,,,,,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00531,Fienhold Harry J,Fienhold Harry J,,"Bolliger, John & Sons",105,Livingston,,40.887989,-88.706229,,,unknown,unknown,oth,,,,,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00539,Meis Chas,Meis Chas,,"Bolliger, John & Sons",105,Livingston,,40.927508,-88.385679,,,unknown,unknown,oth,,,,,,327,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00542,McCloud M B,McCloud M B,,"Bolliger, John & Sons",105,Livingston,,40.860859,-88.453938,,,unknown,unknown,oth,,,,,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00546,Bane Elizabeth,Bane Elizabeth,,"Bolliger, John & Sons",105,Livingston,,40.851388,-88.337288,,,unknown,unknown,oth,,,,,,241,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00552,Cornell Schl Dist 62,Cornell Schl Dist 62,,"Bolliger, John & Sons",105,Livingston,,40.99696,-88.72918,,,unknown,unknown,oth,,,,,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00553,Gingrich Emanuel,Gingrich Emanuel,,"Bolliger, John & Sons",105,Livingston,,40.952415,-88.737657,,,unknown,unknown,oth,,,,,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00554,Peel Elva M,Peel Elva M,,,105,Livingston,,41.005132,-88.634847,,,unknown,unknown,oth,,,,,,108,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00555,Braden N O,Braden N O,,"Bolliger, John & Sons",105,Livingston,,40.981703,-88.661683,,,unknown,unknown,oth,,,,,,165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00565,Spaudet Jeus H,Spaudet Jeus H,,"Bolliger, John & Sons",105,Livingston,,40.942727,-88.392803,,,unknown,unknown,oth,,,,,,204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00575,Roob W F,Roob W F,,"Bolliger, John & Sons",105,Livingston,,41.047778,-88.561504,,,unknown,unknown,oth,,,,,,104,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00578,Prime School Dist,Prime School Dist,,"Bolliger, John & Sons",105,Livingston,,41.064819,-88.457075,,,unknown,unknown,oth,,,,,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00579,Boies Charles C,Boies Charles C,,"Bolliger, John & Sons",105,Livingston,,41.06339,-88.419522,,,unknown,unknown,oth,,,,,,420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00580,League Howard,League Howard,,"Bolliger, John & Sons",105,Livingston,,41.039289,-88.437582,,,unknown,unknown,oth,,,,,,128,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00581,McWilliams Alex,McWilliams Alex,,"Bolliger, Carl",105,Livingston,,41.033446,-88.437176,,,unknown,unknown,oth,,,,,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00585,Weller A H,Weller A H,,"Bolliger, John & Sons",105,Livingston,,41.095902,-88.3375,,,unknown,unknown,oth,,,,,,92,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00591,Feehery Marie,Feehery Marie,,"Bolliger, John & Sons",105,Livingston,,41.041255,-88.307444,,,unknown,unknown,oth,,,,,,106,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00596,Zehr Joshua,Zehr Joshua,,"Bolliger, John & Sons",105,Livingston,,40.684897,-88.505907,,,unknown,unknown,oth,,,,,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00599,Honegger & Co,Honegger & Co,,"Bolliger, John & Sons",105,Livingston,,40.708778,-88.391777,,,unknown,unknown,oth,,,,,,31,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00600,Honegger Sam,Honegger Sam,,"Bolliger, John & Sons",105,Livingston,,40.715312,-88.402332,,,unknown,unknown,oth,,,,,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00604,Abbott Brudia,Abbott Brudia,,"Bolliger, John & Sons",105,Livingston,,40.688313,-88.458389,,,unknown,unknown,oth,,,,,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00608,Livingston L,Livingston L,,"Bolliger, John & Sons",105,Livingston,,40.744247,-88.292923,,,unknown,unknown,oth,,,,,,103,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00611,Chatsworth City,Chatsworth City,,Alco Oil & Gas Corp.,105,Livingston,,40.755826,-88.29046,,,unknown,unknown,oth,,,,,,1285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00614,Gilman 2,Gilman,2,Northern Illinois Gas Co.,105,Livingston,,41.023958,-88.872728,,,test,active,well,46645,1991-11-27,,1991-12-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00615,Fehr 2,Fehr,2,Northern Illinois Gas Co.,105,Livingston,,41.031683,-88.872548,,,test,active,well,46644,1991-11-27,,1991-12-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00616,Gilman 1,Gilman,1,Northern Illinois Gas Co.,105,Livingston,,41.027367,-88.87214,,,storage,active,oth,,,,,,2520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00617,Fordyce 6,Fordyce,6,Northern Illinois Gas Co.,105,Livingston,,41.027344,-88.87768,,,storage,active,oth,,,,,,2532,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00618,"Metz, Walt 1","Metz, Walt",1,"Robinson, H. F., Inc.",105,Livingston,,40.780498,-88.412482,,,other,dry,plug,,,,1964-01-19,,1086,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00619,K-12,,K-12,"Vickery Drilling Co., Inc.",105,Livingston,,41.100439,-88.930969,,,test,active,well,,,,1963-05-01,,703,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00620,K-11,,K-11,"Vickery Drilling Co., Inc.",105,Livingston,,41.1059,-88.926249,,,test,active,well,,,,1963-05-01,,683,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00621,S-115,,S-115,"Vickery Drilling Co., Inc.",105,Livingston,,40.987522,-88.854112,,,test,active,well,,,,1963-04-01,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00622,Gilman 4,Gilman,4,Northern Illinois Gas Co.,105,Livingston,,41.020371,-88.872899,,,storage,active,oth,,,,,,2500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00623,Corrosion Protect 1,Corrosion Protect,1,Northern Illinois Gas Co.,105,Livingston,,41.027845,-88.872729,,,unknown,plugged,plug,378,1964-03-18,,1964-05-08,,466,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00624,Gilman 3,Gilman,3,Northern Illinois Gas Co.,105,Livingston,,41.027475,-88.868442,,,storage,active,oth,,,,,,2498,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00627,Pon-61,Pon-61,,Northern Illinois Gas Co.,105,Livingston,,40.874721,-88.546786,,,test,active,well,,,,1964-11-01,,630,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00629,Pon-63,Pon-63,,Northern Illinois Gas Co.,105,Livingston,,40.823671,-88.536549,,,test,active,well,,,,1964-11-01,,775,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00630,Pon-60,Pon-60,,"Vickery Drilling Co., Inc.",105,Livingston,,40.903407,-88.585259,,,test,active,well,,,,1964-12-01,,763,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00631,Pon-32,Pon-32,,Northern Illinois Gas Co.,105,Livingston,,40.852786,-88.556375,,,test,active,well,,,,1964-08-01,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00632,Pon-30,Pon-30,,Northern Illinois Gas Co.,105,Livingston,,40.874063,-88.571798,,,test,active,well,,,,1964-08-01,,685,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00633,Pon-31,Pon-31,,Northern Illinois Gas Co.,105,Livingston,,40.844962,-88.536858,,,test,active,well,,,,1964-08-01,,585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00634,Pon-29,Pon-29,,Northern Illinois Gas Co.,105,Livingston,,40.867103,-88.556684,,,test,active,well,,,,1964-08-01,,590,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00635,Pon-28,Pon-28,,Northern Illinois Gas Co.,105,Livingston,,40.86762,-88.537407,,,test,active,well,,,,1964-08-01,,575,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00636,Pon-27,Pon-27,,Northern Illinois Gas Co.,105,Livingston,,40.875091,-88.527926,,,test,active,well,,,,1964-08-01,,645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00637,Pon-26,Pon-26,,Northern Illinois Gas Co.,105,Livingston,,40.84536,-88.555605,,,test,active,well,,,,1964-08-01,,580,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00638,Pon-25,Pon-25,,Northern Illinois Gas Co.,105,Livingston,,40.892981,-88.53802,,,test,active,well,,,,1964-08-01,,595,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00639,Pon-33,Pon-33,,Northern Illinois Gas Co.,105,Livingston,,40.852905,-88.53734,,,test,active,well,,,,1964-08-01,,565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00640,Pon-34,Pon-34,,Northern Illinois Gas Co.,105,Livingston,,40.903764,-88.538662,,,test,active,well,,,,1964-08-01,,736,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00641,Pon-35,Pon-35,,Northern Illinois Gas Co.,105,Livingston,,40.904156,-88.51934,,,test,active,well,,,,1965-02-01,,770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00642,Pon-36,Pon-36,,Northern Illinois Gas Co.,105,Livingston,,40.885568,-88.540286,,,test,active,well,,,,1964-08-01,,566,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00643,Pon-37,Pon-37,,Northern Illinois Gas Co.,105,Livingston,,40.861343,-88.523327,,,test,active,well,,,,1964-08-01,,706,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00644,Pon-38,Pon-38,,Northern Illinois Gas Co.,105,Livingston,,40.904234,-88.529552,,,test,active,well,,,,1964-08-01,,911,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00645,Pon-39,Pon-39,,Northern Illinois Gas Co.,105,Livingston,,40.901572,-88.567378,,,test,active,well,,,,1964-08-01,,638,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00646,Pon-40,Pon-40,,Northern Illinois Gas Co.,105,Livingston,,40.888487,-88.557333,,,test,active,well,,,,1964-08-01,,606,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00647,Pon-41,Pon-41,,Northern Illinois Gas Co.,105,Livingston,,40.832042,-88.527196,,,test,active,well,,,,1964-08-01,,725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00648,Pon-42,Pon-42,,Northern Illinois Gas Co.,105,Livingston,,40.889188,-88.547666,,,test,active,well,,,,1964-09-01,,570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00649,Pon-43,Pon-43,,Northern Illinois Gas Co.,105,Livingston,,40.895853,-88.547988,,,test,active,well,,,,1964-09-01,,615,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00650,Pon-44,Pon-44,,Northern Illinois Gas Co.,105,Livingston,,40.898594,-88.538512,,,test,active,well,,,,1964-09-01,,651,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00651,Pon-45,Pon-45,,Northern Illinois Gas Co.,105,Livingston,,40.896174,-88.528949,,,test,active,well,,,,1964-09-01,,680,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00652,Pon-46,Pon-46,,Northern Illinois Gas Co.,105,Livingston,,40.888811,-88.529481,,,test,active,well,,,,1964-09-01,,630,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00653,Pon-48,Pon-48,,Northern Illinois Gas Co.,105,Livingston,,40.863326,-88.54654,,,test,active,well,,,,1964-09-01,,570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00654,Pon-49,Pon-49,,Northern Illinois Gas Co.,105,Livingston,,40.896269,-88.567166,,,test,active,well,,,,1964-09-01,,705,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00655,Pon-50,Pon-50,,Northern Illinois Gas Co.,105,Livingston,,40.898078,-88.560398,,,test,active,well,,,,1964-09-01,,710,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00656,Pon-51,Pon-51,,"Vickery Drilling Co., Inc.",105,Livingston,,40.903718,-88.557812,,,test,active,well,,,,1964-09-01,,661,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00657,Pon-52,Pon-52,,Northern Illinois Gas Co.,105,Livingston,,40.888108,-88.571631,,,test,active,well,,,,1964-09-01,,685,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00658,Co-3,,Co-3,Northern Illinois Gas Co.,105,Livingston,,40.972243,-88.796544,,,test,active,well,,,,1964-06-01,,485,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00659,Co-2,,Co-2,Northern Illinois Gas Co.,105,Livingston,,40.99644,-88.748576,,,test,active,well,,,,1963-06-01,,559,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00660,Co-1,,Co-1,Northern Illinois Gas Co.,105,Livingston,,41.010717,-88.777646,,,test,active,well,,,,1963-06-01,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00661,Da-1,,Da-1,Northern Illinois Gas Co.,105,Livingston,,40.920683,-88.91265,,,test,active,well,,,,1963-07-01,,894,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00662,Da-2,,Da-2,Northern Illinois Gas Co.,105,Livingston,,40.902995,-88.893055,,,test,active,well,,,,1963-07-01,,852,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00663,S-120,,S-120,Northern Illinois Gas Co.,105,Livingston,,41.023911,-88.868456,,,test,active,well,,,,1964-09-01,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00664,S-119,,S-119,Northern Illinois Gas Co.,105,Livingston,,41.027393,-88.871283,,,test,active,well,,,,1964-09-01,,371,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00665,Sw11,,Sw11,Northern Illinois Gas Co.,105,Livingston,,40.941426,-88.453119,,,test,active,well,,,,1964-06-01,,755,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00666,Pon-53,Pon-53,,Northern Illinois Gas Co.,105,Livingston,,40.856487,-88.541991,,,test,active,well,,,,1964-10-01,,548,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00667,Pon-54,Pon-54,,Northern Illinois Gas Co.,105,Livingston,,40.878327,-88.542328,,,test,active,well,,,,1964-09-01,,584,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00668,Pon-55,Pon-55,,Northern Illinois Gas Co.,105,Livingston,,40.889259,-88.541267,,,test,active,well,,,,1964-09-01,,580,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00669,Pon-56,Pon-56,,Northern Illinois Gas Co.,105,Livingston,,40.901806,-88.555341,,,test,active,well,,,,1964-11-01,,663,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00670,Pon-57,Pon-57,,Northern Illinois Gas Co.,105,Livingston,,40.893073,-88.519083,,,test,active,well,,,,1964-11-01,,725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00671,Pon-58,Pon-58,,Northern Illinois Gas Co.,105,Livingston,,40.845521,-88.546459,,,test,active,well,,,,1964-11-01,,570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00672,Od-1,Od-1,,Northern Illinois Gas Co.,105,Livingston,,40.990044,-88.614851,,,test,active,well,,,,1963-06-01,,607,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00673,Od-2,,Od-2,Northern Illinois Gas Co.,105,Livingston,,41.019214,-88.625118,,,test,active,well,,,,1963-06-01,,612,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00674,Od-3,Od-3,,Northern Illinois Gas Co.,105,Livingston,,40.976536,-88.586144,,,test,active,well,,,,1963-06-01,,642,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00675,Pon-1,Pon-1,,Northern Illinois Gas Co.,105,Livingston,,40.846166,-88.469807,,,test,active,well,,,,1964-06-01,,650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00676,Pon-2,Pon-2,,Northern Illinois Gas Co.,105,Livingston,,40.860295,-88.546615,,,test,active,well,,,,1964-06-01,,645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00677,Pon-3,Pon-3,,Northern Illinois Gas Co.,105,Livingston,,40.896202,-88.509157,,,test,active,well,,,,1964-06-01,,655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00678,Pon-4,Pon-4,,Northern Illinois Gas Co.,105,Livingston,,40.881937,-88.547061,,,test,active,well,,,,1964-06-01,,535,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00679,Pon-5 A,Pon-5,A,Northern Illinois Gas Co.,105,Livingston,,40.859397,-88.580628,,,test,active,well,,,,1964-06-01,,773,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00680,Pon-6,Pon-6,,Northern Illinois Gas Co.,105,Livingston,,40.830265,-88.549401,,,test,active,well,,,,1964-07-01,,755,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00681,Pon-7,Pon-7,,Northern Illinois Gas Co.,105,Livingston,,40.86045,-88.508661,,,test,active,well,,,,1964-07-01,,810,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00682,Pon-8,Pon-8,,Northern Illinois Gas Co.,105,Livingston,,40.901286,-88.548186,,,test,active,well,,,,1964-06-01,,815,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00683,Pon-9,Pon-9,,Northern Illinois Gas Co.,105,Livingston,,40.883544,-88.566898,,,test,active,well,,,,1964-07-01,,603,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00684,Pon-10,Pon-10,,Northern Illinois Gas Co.,105,Livingston,,40.884871,-88.52809,,,test,active,well,,,,1964-07-01,,655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00685,Pon-11,Pon-11,,Northern Illinois Gas Co.,105,Livingston,,40.867474,-88.546733,,,test,active,well,,,,1964-07-01,,525,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00686,Pon-12,Pon-12,,Northern Illinois Gas Co.,105,Livingston,,40.859827,-88.556122,,,test,active,well,,,,1964-07-01,,475,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00687,Pon-13,Pon-13,,Northern Illinois Gas Co.,105,Livingston,,40.852965,-88.5462,,,test,active,well,,,,1964-07-01,,480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00688,Pon-14,Pon-14,,Northern Illinois Gas Co.,105,Livingston,,40.860383,-88.537566,,,test,active,well,,,,1964-07-01,,505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00689,Pon-15,Pon-15,,Northern Illinois Gas Co.,105,Livingston,,40.831648,-88.508475,,,test,active,well,,,,1964-07-01,,764,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00690,Pon-16,Pon-16,,Northern Illinois Gas Co.,105,Livingston,,40.838029,-88.542007,,,test,active,well,,,,1964-07-01,,621,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00691,Pon-17,Pon-17,,Northern Illinois Gas Co.,105,Livingston,,40.845997,-88.530487,,,test,active,well,,,,1964-07-01,,701,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00692,Pon-18,Pon-18,,Northern Illinois Gas Co.,105,Livingston,,40.86786,-88.518373,,,test,active,well,,,,1964-07-01,,830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00693,Pon-19,Pon-19,,Northern Illinois Gas Co.,105,Livingston,,40.838037,-88.566747,,,test,active,well,,,,1964-07-01,,793,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00694,Pon-20,Pon-20,,Northern Illinois Gas Co.,105,Livingston,,40.853333,-88.517766,,,test,active,well,,,,1964-08-01,,746,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00695,Pon-21,Pon-21,,Northern Illinois Gas Co.,105,Livingston,,40.84888,-88.566222,,,test,active,well,,,,1964-08-01,,645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00696,Pon-22,Pon-22,,Northern Illinois Gas Co.,105,Livingston,,40.866987,-88.566126,,,test,active,well,,,,1964-07-01,,610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00697,Pon-23,Pon-23,,Northern Illinois Gas Co.,105,Livingston,,40.874602,-88.557123,,,test,active,well,,,,1964-07-01,,645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00698,Pon-24,Pon-24,,Northern Illinois Gas Co.,105,Livingston,,40.875394,-88.537153,,,test,active,well,,,,1964-08-01,,601,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00699,Pon-62,Pon-62,,Northern Illinois Gas Co.,105,Livingston,,40.846072,-88.49867,,,test,active,well,,,,1964-12-01,,737,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00700,Wilson-Jacobson 1,Wilson-Jacobson,1,Kickapoo Drilling Co.,105,Livingston,,40.998217,-88.659345,,,other,dry,plug,,,,1965-01-21,,480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00701,FL-3,,FL-3,"Vickery Drilling Co., Inc.",105,Livingston,,40.915746,-88.796967,,,test,active,well,,,,1963-09-01,,558,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00702,FL-1,,FL-1,"Vickery Drilling Co., Inc.",105,Livingston,,40.886576,-88.777472,,,test,active,well,,,,1963-09-01,,683,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00703,C-2,,C-2,Natural Gas Pipeline Co. of America,105,Livingston,,40.819741,-88.250311,,,test,active,well,,,,1963-07-01,,893,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00704,C-3,,C-3,Natural Gas Pipeline Co. of America,105,Livingston,,40.805294,-88.26874,,,other,dry,plug,2803,1963-06-12,,1963-07-23,,435,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00705,SAM ZEHR 1,SAM ZEHR,1,Traub Harvey S,105,Livingston,,40.678433,-88.487605,,,other,dry,plug,,,,1965-01-19,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00706,Zehr Sam 1,Zehr Sam,1,Traub Harvey S,105,Livingston,,40.6784,-88.487606,,,other,dry,plug,,,,1965-01-01,,560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00707,Wilson 1,Wilson,1,Kickapoo Oil & Drlg,105,Livingston,,41.005337,-88.668925,,,other,dry,plug,,,,1965-02-15,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00708,Pon-74,Pon-74,,"Vickery Drilling Co., Inc.",105,Livingston,,40.924778,-88.604796,,,test,active,well,,,,1965-01-01,,684,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00709,Pon-75,Pon-75,,"Vickery Drilling Co., Inc.",105,Livingston,,40.925257,-88.56749,,,test,active,well,,,,1965-02-01,,650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00710,Pon-67,Pon-67,,"Vickery Drilling Co., Inc.",105,Livingston,,40.918438,-88.558306,,,test,active,well,,,,1964-12-01,,640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00711,Pon-70,Pon-70,,"Vickery Drilling Co., Inc.",105,Livingston,,40.918249,-88.577226,,,test,active,well,,,,1965-01-01,,654,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00712,Pon-76,Pon-76,,"Vickery Drilling Co., Inc.",105,Livingston,,40.925148,-88.585829,,,test,active,well,,,,1965-01-01,,660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00713,Pon-66,Pon-66,,"Vickery Drilling Co., Inc.",105,Livingston,,40.918298,-88.58576,,,test,active,well,,,,1965-01-01,,654,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00714,Pon-65,Pon-65,,"Vickery Drilling Co., Inc.",105,Livingston,,40.910604,-88.567398,,,test,active,well,,,,1964-12-01,,618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00715,Pon-73,Pon-73,,"Vickery Drilling Co., Inc.",105,Livingston,,40.910363,-88.585527,,,test,active,well,,,,1965-02-01,,650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00716,Pon-68,Pon-68,,Northern Illinois Gas Co.,105,Livingston,,40.933079,-88.576594,,,test,active,well,,,,1964-12-01,,670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00717,Ro-2,,Ro-2,Northern Illinois Gas Co.,105,Livingston,,40.902713,-88.64289,,,test,active,well,,,,1963-09-01,,691,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00718,Ro-4,,Ro-4,"Vickery Drilling Co., Inc.",105,Livingston,,40.893756,-88.59526,,,test,active,well,,,,1963-09-01,,734,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00719,FL-4,,FL-4,"Vickery Drilling Co., Inc.",105,Livingston,,40.88684,-88.740358,,,test,active,well,,,,1963-09-01,,569,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00720,Ro-3,,Ro-3,Northern Illinois Gas Co.,105,Livingston,,40.931794,-88.630428,,,test,active,well,,,,1963-09-01,,619,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00721,Pik-2,Pik-2,,Northern Illinois Gas Co.,105,Livingston,,40.825268,-88.776272,,,test,active,well,,,,1964-09-01,,820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00722,Grd-1,Grd-1,,Northern Illinois Gas Co.,105,Livingston,,40.768667,-88.836259,,,test,active,well,,,,1964-09-01,,1090,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00723,McIntosh 1,McIntosh,1,Cornbelt Oil Co.,105,Livingston,,40.97439,-88.67863,,,other,dry,plug,,,,1965-02-20,,420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00724,"Powell, Charles 1","Powell, Charles",1,Kickapoo Oil & Drlg,105,Livingston,,40.992936,-88.680997,,,other,dry,plug,,,,1965-03-15,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00725,"Lyons, E. 1","Lyons, E.",1,Zimmerman & Weeks,105,Livingston,,40.990963,-88.664115,,,other,dry,plug,,,,1965-04-26,,670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00726,Ford 1,Ford,1,Terrell Glenn,105,Livingston,,40.676877,-88.317139,,,other,dry,plug,,,,1965-05-04,,700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00727,Applegate 1,Applegate,1,"Goff, Jesse L.",105,Livingston,,41.035828,-88.698668,,,other,dry,plug,514,1965-05-03,,1965-05-20,,188,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00728,BULLARD 1,BULLARD,1,Terrell Glenn,105,Livingston,,41.025339,-88.644424,,,other,dry,plug,,,,1965-06-24,,374,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00729,Gilman 202,Gilman,202,Northern Illinois Gas Co.,105,Livingston,,41.030261,-88.8727,,,gas,plugged,plug,48348,1992-05-26,,1990-10-01,,365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00730,S-123,,S-123,Northern Illinois Gas Co.,105,Livingston,,41.028816,-88.871161,,,test,active,well,,,,1965-04-01,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00731,Pon-78,Pon-78,,Northern Illinois Gas Co.,105,Livingston,,40.939958,-88.567248,,,test,active,well,,,,1965-02-01,,640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00732,Pon-77,Pon-77,,Northern Illinois Gas Co.,105,Livingston,,40.933065,-88.55704,,,test,active,well,,,,1965-01-01,,690,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00733,Pon-72,Pon-72,,Northern Illinois Gas Co.,105,Livingston,,40.910755,-88.548102,,,test,active,well,,,,1965-02-01,,690,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00734,Pon-71,Pon-71,,Northern Illinois Gas Co.,105,Livingston,,40.936305,-88.591141,,,test,active,well,,,,1965-01-01,,655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00735,Pon-64,Pon-64,,Northern Illinois Gas Co.,105,Livingston,,40.899981,-88.552639,,,test,active,well,,,,1964-12-01,,720,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00736,Pon-47,Pon-47,,Northern Illinois Gas Co.,105,Livingston,,40.860464,-88.530207,,,test,active,well,,,,1964-12-01,,610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00737,S-122,,S-122,Northern Illinois Gas Co.,105,Livingston,,41.02952,-88.871909,,,test,active,well,,,,1965-04-01,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00738,Pon-79,Pon-79,,Northern Illinois Gas Co.,105,Livingston,,40.875214,-88.480447,,,test,active,well,,,,1965-06-01,,720,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00739,Fienhold 1,Fienhold,1,Northern Illinois Gas Co.,105,Livingston,,40.859973,-88.542153,,,storage,active,oth,1753,1964-10-14,,1965-01-01,,3485,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00740,Mackinson 1,Mackinson,1,Northern Illinois Gas Co.,105,Livingston,,40.875245,-88.525129,,,test,active,well,632,1965-05-20,,1965-05-30,,3480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00741,Feinhold 2,Feinhold,2,Northern Illinois Gas Co.,105,Livingston,,40.859905,-88.546411,,,storage,active,oth,126,1965-02-15,,1965-03-30,,3296,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00742,Dodson 1,Dodson,1,Northern Illinois Gas Co.,105,Livingston,,40.830636,-88.546868,,,test,active,well,48228,1992-04-22,,1992-08-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00743,Fienhold 4,Fienhold,4,Northern Illinois Gas Co.,105,Livingston,,40.859907,-88.546049,,,test,active,well,,,,,,2855,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00744,Fienhold 103,Fienhold,103,Northern Illinois Gas Co.,105,Livingston,,40.859906,-88.546231,,,storage,active,oth,48234,1992-04-22,,1993-05-06,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00745,Pon-69,Pon-69,,Northern Illinois Gas Co.,105,Livingston,,40.898139,-88.550047,,,test,active,well,,,,1965-01-01,,1865,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00746,Pon-82,Pon-82,,"Vickery Drilling Co., Inc.",105,Livingston,,40.820957,-88.450436,,,test,active,well,,,,1965-06-01,,804,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00747,Pon-80,Pon-80,,Northern Illinois Gas Co.,105,Livingston,,40.875195,-88.504008,,,test,active,well,,,,1965-06-01,,737,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00748,Pon-83,Pon-83,,Northern Illinois Gas Co.,105,Livingston,,40.857886,-88.489375,,,test,active,well,,,,1965-06-01,,725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00749,Pon-84,Pon-84,,Northern Illinois Gas Co.,105,Livingston,,40.874354,-88.579521,,,test,active,well,,,,1965-07-01,,700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00750,Bro-1,Bro-1,,"Vickery Drilling Co., Inc.",105,Livingston,,40.978921,-88.305755,,,test,active,well,,,,1964-04-01,,602,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00751,Pon-59,Pon-59,,Northern Illinois Gas Co.,105,Livingston,,40.85961,-88.566397,,,test,active,well,,,,1964-11-01,,595,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00752,Pon-81,Pon-81,,Northern Illinois Gas Co.,105,Livingston,,40.903585,-88.54558,,,test,active,well,,,,1965-08-01,,1725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00753,FL-2,,FL-2,"Vickery Drilling Co., Inc.",105,Livingston,,40.886422,-88.813643,,,test,active,well,,,,1963-09-01,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00754,Sw16,,Sw16,Northern Illinois Gas Co.,105,Livingston,,40.948146,-88.461691,,,test,active,well,,,,1964-07-01,,669,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00755,Sw-14,,Sw-14,"Vickery Drilling Co., Inc.",105,Livingston,,40.948175,-88.483151,,,test,active,well,,,,1964-06-01,,621,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00756,Sw-10,,Sw-10,"Vickery Drilling Co., Inc.",105,Livingston,,40.911948,-88.433982,,,test,active,well,,,,1964-06-01,,840,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00757,Sw-7,,Sw-7,"Vickery Drilling Co., Inc.",105,Livingston,,40.977124,-88.504507,,,test,active,well,,,,1964-05-01,,511,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00758,Sw-5,,Sw-5,Northern Illinois Gas Co.,105,Livingston,,40.947735,-88.513004,,,test,active,well,,,,1964-05-01,,605,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00759,Sw-4,,Sw-4,"Vickery Drilling Co., Inc.",105,Livingston,,40.960468,-88.471002,,,test,active,well,,,,1964-05-01,,584,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00760,Sw-6,,Sw-6,"Vickery Drilling Co., Inc.",105,Livingston,,40.962733,-88.498802,,,test,active,well,,,,1964-05-01,,530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00761,Sw-1,,Sw-1,"Vickery Drilling Co., Inc.",105,Livingston,,40.919352,-88.525597,,,test,active,well,,,,1964-04-01,,660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00762,Pik 3,Pik,3,"Vickery Drlg. Co., Inc.",105,Livingston,,40.821195,-88.738287,,,test,active,well,,,,1964-12-01,,644,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00763,Pik-10,Pik-10,,"Vickery Drilling Co., Inc.",105,Livingston,,40.847021,-88.748374,,,test,active,well,,,,1965-08-01,,610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00764,Pik-5,Pik-5,,"Vickery Drilling Co., Inc.",105,Livingston,,40.872472,-88.768095,,,test,active,well,,,,1965-06-01,,545,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00765,Pik-1,Pik-1,,"Vickery Drilling Co., Inc.",105,Livingston,,40.800191,-88.719485,,,test,active,well,,,,1964-09-01,,685,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00766,Pik-4,Pik-4,,"Vickery Drilling Co., Inc.",105,Livingston,,40.843322,-88.757165,,,test,active,well,,,,1965-06-01,,630,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00767,Sw-17,,Sw-17,"Vickery Drilling Co., Inc.",105,Livingston,,40.965608,-88.4536,,,test,active,well,,,,1964-07-01,,571,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00768,Em-1,,Em-1,"Vickery Drilling Co., Inc.",105,Livingston,,40.977762,-88.425008,,,test,active,well,,,,1964-04-01,,584,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00769,Em-3,,Em-3,Northern Illinois Gas Co.,105,Livingston,,40.946488,-88.434401,,,test,active,well,,,,1964-05-01,,604,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00770,Gr-3,,Gr-3,"Vickery Drilling Co., Inc.",105,Livingston,,40.784496,-88.797117,,,test,active,well,,,,1965-07-01,,893,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00771,Sw-8,,Sw-8,"Vickery Drilling Co., Inc.",105,Livingston,,40.927505,-88.490912,,,test,active,well,,,,1964-05-01,,800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00772,Sw-9,,Sw-9,"Vickery Drilling Co., Inc.",105,Livingston,,40.904803,-88.480129,,,test,active,well,,,,1964-05-01,,721,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00773,Sw-3,,Sw-3,"Vickery Drilling Co., Inc.",105,Livingston,,40.977151,-88.486287,,,test,active,well,,,,1964-05-01,,480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00774,Sw-2,,Sw-2,Northern Illinois Gas Co.,105,Livingston,,40.934155,-88.468063,,,test,active,well,,,,1964-05-01,,472,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00775,Sw18,,Sw18,Northern Illinois Gas Co.,105,Livingston,,40.933965,-88.474595,,,test,active,well,,,,1964-07-01,,640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00776,Sw-13,,Sw-13,"Vickery Drilling Co., Inc.",105,Livingston,,40.91939,-88.457389,,,test,active,well,,,,1964-06-01,,637,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00777,Sw-15,,Sw-15,"Vickery Drilling Co., Inc.",105,Livingston,,40.868756,-88.451616,,,test,active,well,,,,1964-06-01,,695,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00778,Sw-12,,Sw-12,"Vickery Drilling Co., Inc.",105,Livingston,,40.89779,-88.452527,,,test,active,well,,,,1964-06-01,,630,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00779,Pik-6,Pik-6,,"Vickery Drilling Co., Inc.",105,Livingston,,40.85784,-88.763007,,,test,active,well,,,,1965-07-01,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00780,Pik-7,Pik-7,,"Vickery Drilling Co., Inc.",105,Livingston,,40.828625,-88.757275,,,test,active,well,,,,1965-07-01,,640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00782,Pik-8,Pik-8,,"Vickery Drilling Co., Inc.",105,Livingston,,40.86541,-88.744965,,,test,active,well,,,,1965-08-01,,560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00783,Clevenger 1,Clevenger,1,Northern Illinois Gas Co.,105,Livingston,,40.899692,-88.548208,,,test,active,well,48230,1992-04-22,,1992-08-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00784,Pik-9,Pik-9,,"Vickery Drilling Co., Inc.",105,Livingston,,40.880949,-88.777062,,,test,active,well,,,,1965-09-01,,535,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00785,Pik-14,Pik-14,,"Vickery Drilling Co., Inc.",105,Livingston,,40.901035,-88.796807,,,test,active,well,,,,1965-09-01,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00786,Pik-11,Pik-11,,"Vickery Drilling Co., Inc.",105,Livingston,,40.888432,-88.767515,,,test,active,well,,,,1945-08-01,,1095,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00787,Pik-12,Pik-12,,"Vickery Drilling Co., Inc.",105,Livingston,,40.892206,-88.777148,,,test,active,well,,,,1965-09-01,,584,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00788,Pik-13,Pik-13,,"Vickery Drilling Co., Inc.",105,Livingston,,40.886202,-88.791517,,,test,active,well,,,,1965-09-01,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00789,Fienhold 5,Fienhold,5,Northern Illinois Gas Co.,105,Livingston,,40.856495,-88.546478,,,storage,active,oth,779,1965-06-11,,1965-07-25,,3271,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00790,Pon-87,Pon-87,,Northern Illinois Gas Co.,105,Livingston,,40.932959,-88.567572,,,test,active,well,,,,1965-11-01,,780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00791,Pon-85,Pon-85,,Northern Illinois Gas Co.,105,Livingston,,40.897163,-88.547646,,,test,active,well,,,,1965-12-01,,1908,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00792,Fienhold 6,Fienhold,6,Northern Illinois Gas Co.,105,Livingston,,40.859914,-88.545868,,,test,active,well,1607,1965-10-19,,1965-10-19,,1283,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00793,LL-1,,LL-1,"Vickery Drilling Co., Inc.",105,Livingston,,41.047879,-88.677517,,,test,plugged,plug,4598,1965-09-10,,1965-09-30,,482,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00794,Gilman 5,Gilman,5,Northern Illinois Gas Co.,105,Livingston,,41.025732,-88.868527,,,storage,active,oth,,,,,,2365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00795,Gilman 6,Gilman,6,Northern Illinois Gas Co.,105,Livingston,,41.023983,-88.868565,,,storage,active,oth,,,,,,2392,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00796,Dehm 1,Dehm,1,Northern Illinois Gas Co.,105,Livingston,,40.896053,-88.547505,,,test,active,well,48229,1992-04-22,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00797,Bashore 1,Bashore,1,Northern Illinois Gas Co.,105,Livingston,,40.874078,-88.576344,,,test,active,well,,,,,,3450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00798,Clark 2,Clark,2,Northern Illinois Gas Co.,105,Livingston,,41.030609,-88.883023,,,storage,active,oth,,,,,,2379,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00799,Clark 3,Clark,3,Northern Illinois Gas Co.,105,Livingston,,41.028998,-88.882869,,,storage,active,oth,,,,,,2385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00800,Clark 4,Clark,4,Northern Illinois Gas Co.,105,Livingston,,41.027349,-88.882902,,,storage,active,oth,,,,,,2381,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00801,Clark 5,Clark,5,Northern Illinois Gas Co.,105,Livingston,,41.030539,-88.887124,,,storage,active,oth,,,,,,2373,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00802,Fordyce 7,Fordyce,7,Northern Illinois Gas Co.,105,Livingston,,41.0307,-88.877558,,,storage,active,oth,,,,,,2366,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00803,Spence W D LI-7,Spence W D,LI-7,"Young Cores, Inc.",105,Livingston,,40.668267,-88.526847,,,test,active,well,,,,1964-11-01,,555,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00804,Selby LI-1,Selby,LI-1,"Young Cores, Inc.",105,Livingston,,41.01238,-88.663102,,,test,active,well,,,,1964-10-01,,301,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00805,Braden N O LI-4,Braden N O,LI-4,"Young Cores, Inc.",105,Livingston,,40.975665,-88.662874,,,test,active,well,,,,1964-11-01,,433,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00806,Pulliam J L LI-2,Pulliam J L,LI-2,"Young Cores, Inc.",105,Livingston,,40.992365,-88.645022,,,test,active,well,,,,1964-11-01,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00807,Harms A H LI-3,Harms A H,LI-3,"Young Cores, Inc.",105,Livingston,,40.989716,-88.682437,,,test,active,well,,,,1964-11-01,,281,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00808,Pon-86,Pon-86,,Northern Illinois Gas Co.,105,Livingston,,40.896287,-88.562149,,,test,active,well,,,,1965-09-01,,1700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00809,Dehm 2,Dehm,2,Northern Illinois Gas Co.,105,Livingston,,40.889632,-88.538281,,,test,active,well,,,,,,3324,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00810,Clevenger 2,Clevenger,2,Northern Illinois Gas Co.,105,Livingston,,40.89815,-88.557347,,,storage,active,oth,,,,,,3381,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00811,Mortimore 101,Mortimore,101,Northern Illinois Gas Co.,105,Livingston,,40.875129,-88.546766,,,test,active,well,48226,1992-04-22,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00812,Fienhold 7,Fienhold,7,Northern Illinois Gas Co.,105,Livingston,,40.856681,-88.542421,,,storage,active,oth,,,,,,3301,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00813,Fienhold 8,Fienhold,8,Northern Illinois Gas Co.,105,Livingston,,40.85241,-88.546491,,,storage,active,oth,,,,,,3288,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00814,Langstaff J 1,Langstaff J,1,Peoples Gas & Coke Co.,105,Livingston,,40.822028,-88.37402,,,test,active,well,,,,1965-06-01,,865,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00815,Bellis A 1,Bellis A,1,Peoples Gas & Coke Co.,105,Livingston,,41.050994,-88.470423,,,test,active,well,,,,1965-01-01,,473,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00816,McWilliams C 1,McWilliams C,1,Peoples Gas & Coke Co.,105,Livingston,,41.080555,-88.362243,,,test,active,well,,,,1965-01-01,,425,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00817,Scott E 1,Scott E,1,Peoples Gas & Coke Co.,105,Livingston,,41.065673,-88.400072,,,test,active,well,,,,1964-12-01,,537,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00818,Wn-1,,Wn-1,"Vickery Drilling Co., Inc.",105,Livingston,,40.817378,-88.396338,,,test,active,well,,,,1966-08-01,,763,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00820,Hanley R 1,Hanley R,1,Peoples Gas & Coke Co.,105,Livingston,,40.934448,-88.395096,,,test,active,well,,,,1964-09-01,,814,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00821,Fugate D 1,Fugate D,1,Peoples Gas & Coke Co.,105,Livingston,,40.790541,-88.488437,,,test,active,well,,,,1964-11-01,,916,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00822,Frisby G 1,Frisby G,1,Peoples Gas & Coke Co.,105,Livingston,,40.786852,-88.545294,,,test,active,well,,,,1964-11-01,,741,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00823,Grove R Bes 1,Grove R Bes,1,Peoples Gas & Coke Co.,105,Livingston,,40.757853,-88.564615,,,test,active,well,,,,1964-11-01,,821,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00824,Immke F 1,Immke F,1,Peoples Gas & Coke Co.,105,Livingston,,40.846805,-88.451212,,,test,active,well,,,,1964-11-01,,826,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00825,Bute M 1,Bute M,1,Peoples Gas & Coke Co.,105,Livingston,,40.911812,-88.24481,,,test,active,well,,,,1964-08-01,,903,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00826,Spafford J 1,Spafford J,1,Peoples Gas & Coke Co.,105,Livingston,,40.89111,-88.375118,,,test,active,well,,,,1964-09-01,,772,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00827,Overturf N 1,Overturf N,1,Peoples Gas & Coke Co.,105,Livingston,,40.919471,-88.375441,,,test,active,well,,,,1964-09-01,,705,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00828,Swartz W 1,Swartz W,1,Peoples Gas & Coke Co.,105,Livingston,,40.937171,-88.367375,,,test,active,well,,,,1964-08-01,,842,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00829,Borer T 1,Borer T,1,Peoples Gas & Coke Co.,105,Livingston,,41.008966,-88.259328,,,test,active,well,,,,1964-07-01,,751,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00830,Ralph C 1,Ralph C,1,Peoples Gas & Coke Co.,105,Livingston,,41.015885,-88.305038,,,test,active,well,,,,1964-07-01,,612,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00831,Ahern V 1,Ahern V,1,Peoples Gas & Coke Co.,105,Livingston,,41.007764,-88.344734,,,test,active,well,,,,1964-07-01,,697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00832,Riber C 1,Riber C,1,Peoples Gas & Coke Co.,105,Livingston,,41.066213,-88.326852,,,test,active,well,,,,1964-12-01,,414,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00833,Dornbrierer F 1,Dornbrierer F,1,Peoples Gas & Coke Co.,105,Livingston,,41.006867,-88.416226,,,test,active,well,,,,1964-07-01,,640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00834,Telford A 1,Telford A,1,Peoples Gas & Coke Co.,105,Livingston,,40.993298,-88.38756,,,test,active,well,,,,1964-08-01,,712,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00835,Van Alstyne M 1,Van Alstyne M,1,Peoples Gas & Coke Co.,105,Livingston,,40.877044,-88.347293,,,test,active,well,,,,1964-09-01,,706,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00836,Kingdom G 1,Kingdom G,1,Peoples Gas & Coke Co.,105,Livingston,,40.891644,-88.334381,,,test,active,well,,,,1964-10-01,,642,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00837,Corban M 1,Corban M,1,Peoples Gas & Coke Co.,105,Livingston,,40.902163,-88.356388,,,test,active,well,,,,1964-07-01,,823,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00838,Zollinger A 1,Zollinger A,1,Peoples Gas & Coke Co.,105,Livingston,,40.902923,-88.281857,,,test,active,well,,,,1964-08-01,,689,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00839,Call I 1,Call I,1,Peoples Gas & Coke Co.,105,Livingston,,40.927904,-88.357125,,,test,active,well,,,,1964-10-01,,752,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00840,Kiley W J 1,Kiley W J,1,Peoples Gas & Coke Co.,105,Livingston,,40.913438,-88.320696,,,test,active,well,,,,1964-07-01,,825,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00841,Flessner F 1,Flessner F,1,Peoples Gas & Coke Co.,105,Livingston,,40.869045,-88.393956,,,test,active,well,,,,1964-10-01,,687,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00842,Gallup P 1,Gallup P,1,Peoples Gas & Coke Co.,105,Livingston,,40.920776,-88.339565,,,test,active,well,,,,1964-10-01,,915,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00843,Spafford T 1,Spafford T,1,Peoples Gas & Coke Co.,105,Livingston,,40.905533,-88.375577,,,test,active,well,,,,1964-10-01,,793,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00844,Quigley J 1,Quigley J,1,Peoples Gas & Coke Co.,105,Livingston,,40.905312,-88.402315,,,test,active,well,,,,1964-06-01,,819,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00845,Lighty C 1,Lighty C,1,Peoples Gas & Coke Co.,105,Livingston,,40.913387,-88.357195,,,test,active,well,,,,1964-10-01,,815,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00846,Zaneis C 1,Zaneis C,1,Peoples Gas & Coke Co.,105,Livingston,,40.673747,-88.351539,,,test,active,well,,,,1966-10-01,,953,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00847,Weeks P 1,Weeks P,1,Peoples Gas & Coke Co.,105,Livingston,,40.616744,-88.554563,,,test,active,well,,,,1966-10-01,,1144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00848,Ringler F 1,Ringler F,1,,105,Livingston,,40.624897,-88.44286,,,test,active,well,,,,1966-10-01,,1220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00849,Sargeant W 1,Sargeant W,1,,105,Livingston,,40.61751,-88.329574,,,test,active,well,,,,1966-09-01,,939,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00850,Benway W 1,Benway W,1,,105,Livingston,,40.617439,-88.371192,,,test,active,well,,,,1966-09-01,,1029,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00851,Benway W 2,Benway W,2,,105,Livingston,,40.624711,-88.400916,,,test,active,well,,,,1966-09-01,,1148,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00852,Steffen C 1,Steffen C,1,,105,Livingston,,40.672837,-88.428756,,,test,active,well,,,,1966-11-01,,1065,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00853,Brenn F Est 1,Brenn F Est,1,,105,Livingston,,40.672975,-88.385879,,,test,active,well,,,,1966-11-01,,1053,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00854,Dailey N 1,Dailey N,1,Peoples Gas & Coke Co.,105,Livingston,,40.715452,-88.487179,,,test,active,well,,,,1966-12-01,,935,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00855,Hildreth J 1,Hildreth J,1,Peoples Gas & Coke Co.,105,Livingston,,40.713173,-88.525362,,,test,active,well,,,,1966-12-01,,1024,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00856,Streib E 1,Streib E,1,Peoples Gas & Coke Co.,105,Livingston,,40.714637,-88.563405,,,test,active,well,,,,1966-11-01,,1004,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00857,Wenger L 1,Wenger L,1,Peoples Gas & Coke Co.,105,Livingston,,40.716363,-88.448909,,,test,active,well,,,,1966-11-01,,920,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00858,Hooper 1,Hooper,1,Northern Illinois Gas Co.,105,Livingston,,41.03094,-88.892056,,,storage,active,oth,,,,,,2368,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00859,Cullen 1,Cullen,1,Northern Illinois Gas Co.,105,Livingston,,41.034343,-88.911426,,,injection,active,swd,176,,,1966-03-16,,2378,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00860,Clark 6,Clark,6,Northern Illinois Gas Co.,105,Livingston,,41.025396,-88.882931,,,storage,active,oth,,,,,,2392,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00861,Fordyce 8,Fordyce,8,Northern Illinois Gas Co.,105,Livingston,,41.025592,-88.877706,,,storage,active,oth,,,,,,2356,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00862,Solomon 1,Solomon,1,Northern Illinois Gas Co.,105,Livingston,,41.027161,-88.887748,,,storage,active,oth,,,,,,2408,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00863,Solomon 2,Solomon,2,Northern Illinois Gas Co.,105,Livingston,,41.027757,-88.892114,,,storage,active,oth,,,,,,2403,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00864,Gilman 7,Gilman,7,Northern Illinois Gas Co.,105,Livingston,,41.027509,-88.870306,,,storage,active,oth,,,,,,2356,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00865,Gilman 8,Gilman,8,Northern Illinois Gas Co.,105,Livingston,,41.020448,-88.868641,,,storage,active,oth,,,,,,2380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00866,Farr R 1,Farr R,1,Peoples Gas & Coke Co.,105,Livingston,,40.876505,-88.368014,,,test,active,well,,,,1965-06-01,,586,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00867,Petree R 1,Petree R,1,Peoples Gas & Coke Co.,105,Livingston,,40.921409,-88.301583,,,test,active,well,,,,1965-05-01,,760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00868,Corban M 2,Corban M,2,Peoples Gas & Coke Co.,105,Livingston,,40.891553,-88.355226,,,test,active,well,,,,1965-06-01,,765,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00869,Flessner W 1,Flessner W,1,Peoples Gas & Coke Co.,105,Livingston,,40.85048,-88.36742,,,test,active,well,,,,1965-06-01,,638,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00870,Ocean 1,Ocean,1,Peoples Gas & Coke Co.,105,Livingston,,40.88949,-88.504688,,,test,active,well,,,,1964-06-01,,830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00871,Gilman 9,Gilman,9,Northern Illinois Gas Co.,105,Livingston,,41.022276,-88.868606,,,storage,active,oth,,,,,,2396,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00872,Gilman 10,Gilman,10,Northern Illinois Gas Co.,105,Livingston,,41.022194,-88.872813,,,storage,active,oth,,,,,,2390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00873,Gilman 11,Gilman,11,Northern Illinois Gas Co.,105,Livingston,,41.029171,-88.872651,,,storage,active,oth,,,,,,2378,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00874,Cullen 2,Cullen,2,Northern Illinois Gas Co.,105,Livingston,,41.030727,-88.902205,,,storage,active,oth,300,1967-03-16,,1967-04-24,,2391,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00875,"Fehr, A. 1","Fehr, A.",1,Northern Illinois Gas Co.,105,Livingston,,41.037832,-88.872124,,,test,active,well,,,,,,2778,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00876,Sass I 1,Sass I,1,Northern Illinois Gas Co.,105,Livingston,,41.028864,-88.878358,,,storage,active,oth,,,,,,2339,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00884,Fienhold 12,Fienhold,12,Northern Illinois Gas Co.,105,Livingston,,40.853195,-88.541826,,,storage,active,oth,,,,,,3276,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00885,Mortimore 2,Mortimore,2,Northern Illinois Gas Co.,105,Livingston,,40.878682,-88.537721,,,test,active,well,48231,1992-04-22,,1992-08-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00887,Fienhold 9,Fienhold,9,Northern Illinois Gas Co.,105,Livingston,,40.859837,-88.551115,,,storage,active,oth,,,,,,3278,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00888,Fienhold 10,Fienhold,10,Northern Illinois Gas Co.,105,Livingston,,40.859903,-88.537558,,,storage,active,oth,,,,,,3297,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00889,Fienhold 11,Fienhold,11,Northern Illinois Gas Co.,105,Livingston,,40.856617,-88.537506,,,storage,active,oth,,,,,,3327,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00890,Fienhold 13,Fienhold,13,Northern Illinois Gas Co.,105,Livingston,,40.849491,-88.546466,,,storage,active,oth,,,,,,3266,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00894,Hooper 2,Hooper,2,Northern Illinois Gas Co.,105,Livingston,,41.03231,-88.892,,,storage,active,oth,,,,,,2474,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00895,Hooper 3,Hooper,3,Northern Illinois Gas Co.,105,Livingston,,41.032394,-88.887257,,,storage,active,oth,,,,,,2498,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00896,Hooper 4,Hooper,4,Northern Illinois Gas Co.,105,Livingston,,41.03247,-88.882806,,,storage,active,oth,,,,,,2712,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00897,Cullen 3,Cullen,3,Northern Illinois Gas Co.,105,Livingston,,41.030719,-88.906329,,,storage,active,oth,,,,,,2519,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00899,Solomon 3,Solomon,3,Northern Illinois Gas Co.,105,Livingston,,41.028915,-88.887714,,,storage,active,oth,,,,,,2505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00900,Pon-88,Pon-88,,Northern Illinois Gas Co.,105,Livingston,,40.889538,-88.52532,,,test,active,well,,,,1968-05-01,,628,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00901,Pon-92,Pon-92,,Northern Illinois Gas Co.,105,Livingston,,40.892647,-88.54756,,,test,active,well,,,,1968-05-01,,553,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00902,Pon-93,Pon-93,,Northern Illinois Gas Co.,105,Livingston,,40.892706,-88.542837,,,test,active,well,,,,1968-05-01,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00903,Pon-89,Pon-89,,Northern Illinois Gas Co.,105,Livingston,,40.892602,-88.552373,,,test,active,well,,,,1968-05-01,,560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00904,Pon-90,Pon-90,,Northern Illinois Gas Co.,105,Livingston,,40.88539,-88.552152,,,test,active,well,,,,1968-05-01,,525,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00905,Pon-91,Pon-91,,Northern Illinois Gas Co.,105,Livingston,,40.873473,-88.540752,,,test,active,well,,,,1968-05-01,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00918,Schultz 1,Schultz,1,Northern Illinois Gas Co.,105,Livingston,,40.862694,-88.546454,,,storage,active,oth,,,,,,3319,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00921,Hanson M 1,Hanson M,1,Northern Illinois Gas Co.,105,Livingston,,40.863646,-88.537608,,,storage,active,oth,,,,,,3323,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00922,Fienhold 16,Fienhold,16,Northern Illinois Gas Co.,105,Livingston,,40.856463,-88.551104,,,storage,active,oth,,,,,,3268,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00923,Schultz 3,Schultz,3,Northern Illinois Gas Co.,105,Livingston,,40.867245,-88.542539,,,storage,active,oth,,,,,,3349,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00924,Fienhold 15,Fienhold,15,Northern Illinois Gas Co.,105,Livingston,,40.853262,-88.537455,,,storage,active,oth,,,,,,3304,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00925,Fienhold 14,Fienhold,14,Northern Illinois Gas Co.,105,Livingston,,40.849519,-88.541663,,,storage,active,oth,,,,,,3295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00926,Leathers H 1,Leathers H,1,Northern Illinois Gas Co.,105,Livingston,,40.863389,-88.551379,,,storage,active,oth,,,,,,3302,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00927,Schultz 2,Schultz,2,Northern Illinois Gas Co.,105,Livingston,,40.863572,-88.542485,,,storage,active,oth,,,,,,3325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00928,Fienhold 17,Fienhold,17,Northern Illinois Gas Co.,105,Livingston,,40.853056,-88.551096,,,storage,active,oth,,,,,,3248,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00929,Fienhold 201,Fienhold,201,Northern Illinois Gas Co.,105,Livingston,,40.859918,-88.545686,,,test,active,well,48227,1992-04-22,,1993-05-06,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00930,Fienhold 202,Fienhold,202,Northern Illinois Gas Co.,105,Livingston,,40.856515,-88.546478,,,test,active,well,,,,,,1025,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00932,"Lyons, E. 2","Lyons, E.",2,Edwards Oil Co.,105,Livingston,,40.992748,-88.664122,,,other,dry,plug,,,,1969-02-26,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00946,Dehm 3,Dehm,3,Northern Illinois Gas Co.,105,Livingston,,40.892358,-88.552195,,,test,active,well,48232,1992-04-22,,1992-08-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00947,Fienhold 18,Fienhold,18,Northern Illinois Gas Co.,105,Livingston,,40.853092,-88.548698,,,storage,active,oth,,,,,,3256,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00948,Fienhold 19,Fienhold,19,Northern Illinois Gas Co.,105,Livingston,,40.859876,-88.54871,,,storage,active,oth,,,,,,3285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00949,Fienhold 20,Fienhold,20,Northern Illinois Gas Co.,105,Livingston,,40.858046,-88.539928,,,storage,active,oth,,,,,,3283,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00950,Fienhold 21,Fienhold,21,Northern Illinois Gas Co.,105,Livingston,,40.85476,-88.539875,,,storage,active,oth,,,,,,3305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00951,Fienhold 22,Fienhold,22,Northern Illinois Gas Co.,105,Livingston,,40.85678,-88.54408,,,storage,active,oth,,,,,,3305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00952,Fienhold 23,Fienhold,23,Northern Illinois Gas Co.,105,Livingston,,40.85316,-88.544083,,,storage,active,oth,,,,,,3265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00953,White A 1,White A,1,Northern Illinois Gas Co.,105,Livingston,,41.037969,-88.922007,,,storage,active,oth,,,,,,2535,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00956,Henkel 1,Henkel,1,Northern Illinois Gas Co.,105,Livingston,,40.914693,-88.56759,,,storage,plugged,plug,1000,1969-10-06,,1969-09-01,,1168,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00957,Smith 2,Smith,2,Northern Illinois Gas Co.,105,Livingston,,41.009487,-88.854653,,,test,active,well,,,,,,2745,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00958,Obrien 1,Obrien,1,Northern Illinois Gas Co.,105,Livingston,,41.052318,-88.910858,,,test,active,well,,,,,,2864,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00959,Cullen 4,Cullen,4,Northern Illinois Gas Co.,105,Livingston,,41.034393,-88.906982,,,storage,active,oth,,,,,,2525,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00960,Clark 7,Clark,7,Northern Illinois Gas Co.,105,Livingston,,41.023871,-88.882959,,,storage,active,oth,,,,,,2516,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00961,Solomon 4,Solomon,4,Northern Illinois Gas Co.,105,Livingston,,41.023733,-88.887804,,,storage,active,oth,,,,,,2524,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00962,Solomon 5,Solomon,5,Northern Illinois Gas Co.,105,Livingston,,41.02536,-88.887779,,,storage,active,oth,,,,,,2535,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00963,Solomon 6,Solomon,6,Northern Illinois Gas Co.,105,Livingston,,41.025995,-88.89214,,,storage,active,oth,,,,,,2537,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00993,Leathers H 2,Leathers H,2,Northern Illinois Gas Co.,105,Livingston,,40.861902,-88.548823,,,storage,active,oth,,,,,,3423,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00994,Hanson K 1,Hanson K,1,Northern Illinois Gas Co.,105,Livingston,,40.849426,-88.551124,,,storage,active,oth,,,,,,3400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00995,Fienhold 24,Fienhold,24,Northern Illinois Gas Co.,105,Livingston,,40.856195,-88.554519,,,storage,active,oth,542,1970-06-26,,1970-07-14,,3475,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00996,Fienhold 25,Fienhold,25,Northern Illinois Gas Co.,105,Livingston,,40.85106,-88.544344,,,storage,active,oth,,,,,,3440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-00997,Fienhold 26,Fienhold,26,Northern Illinois Gas Co.,105,Livingston,,40.851133,-88.539635,,,storage,active,oth,,,,,,3458,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01000,Pik-16,Pik-16,,Northern Illinois Gas Co.,105,Livingston,,40.868587,-88.777017,,,test,active,well,,,,1970-12-01,,632,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01001,Pik-15,Pik-15,,Northern Illinois Gas Co.,105,Livingston,,40.889913,-88.790799,,,test,active,well,,,,1970-12-01,,655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01006,Pik-18,Pik-18,,Northern Illinois Gas Co.,105,Livingston,,40.886803,-88.806646,,,test,active,well,,,,1971-01-01,,654,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01007,Pik17,Pik17,,Northern Illinois Gas Co.,105,Livingston,,40.879385,-88.786833,,,test,active,well,,,,1970-12-01,,630,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01008,Pik-31,Pik-31,,Northern Illinois Gas Co.,105,Livingston,,40.828603,-88.720022,,,test,active,well,,,,1971-02-01,,552,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01009,Pik-34,Pik-34,,Northern Illinois Gas Co.,105,Livingston,,40.814318,-88.700343,,,test,active,well,,,,1971-02-01,,581,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01010,Pik-32,Pik-32,,Northern Illinois Gas Co.,105,Livingston,,40.893518,-88.801042,,,test,active,well,,,,1971-02-01,,659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01011,Pik-33,Pik-33,,Northern Illinois Gas Co.,105,Livingston,,40.843717,-88.736666,,,test,active,well,,,,1971-02-01,,419,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01013,Pik-28,Pik-28,,Northern Illinois Gas Co.,105,Livingston,,40.832558,-88.738736,,,test,active,well,,,,1971-01-01,,653,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01014,Pik-27,Pik-27,,Northern Illinois Gas Co.,105,Livingston,,40.89351,-88.81551,,,test,active,well,,,,1971-01-01,,658,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01015,Pik-25,Pik-25,,Northern Illinois Gas Co.,105,Livingston,,40.872275,-88.796431,,,test,active,well,,,,1971-01-01,,681,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01016,Pik-19,Pik-19,,Northern Illinois Gas Co.,105,Livingston,,40.875976,-88.778604,,,test,active,well,,,,1970-01-01,,530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01017,Pik-26,Pik-26,,Northern Illinois Gas Co.,105,Livingston,,40.879238,-88.758548,,,test,active,well,,,,1971-01-01,,561,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01018,Pik-24,Pik-24,,Northern Illinois Gas Co.,105,Livingston,,40.858063,-88.748243,,,test,active,well,,,,1971-01-01,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01019,Pik-20,Pik-20,,Northern Illinois Gas Co.,105,Livingston,,40.857693,-88.776855,,,test,active,well,,,,1971-01-01,,645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01020,Pik-21,Pik-21,,Northern Illinois Gas Co.,105,Livingston,,40.86495,-88.758197,,,test,active,well,,,,1971-01-01,,622,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01021,Pik-29,Pik-29,,Northern Illinois Gas Co.,105,Livingston,,40.843115,-88.777084,,,test,active,well,,,,1971-02-01,,594,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01022,Pik-22,Pik-22,,Northern Illinois Gas Co.,105,Livingston,,40.857969,-88.729198,,,test,active,well,,,,1971-01-01,,647,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01023,Pik-23,Pik-23,,Northern Illinois Gas Co.,105,Livingston,,40.850684,-88.738616,,,test,active,well,,,,1971-01-01,,517,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01024,Pik-30,Pik-30,,Northern Illinois Gas Co.,105,Livingston,,40.84391,-88.719504,,,test,active,well,,,,1971-02-01,,582,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01029,Cullen 7,Cullen,7,Northern Illinois Gas Co.,105,Livingston,,41.031568,-88.916484,,,storage,active,oth,,,,,,2677,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01031,Pik-35,Pik-35,,Northern Illinois Gas Co.,105,Livingston,,40.900657,-88.820824,,,test,active,well,,,,1971-08-01,,705,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01038,Sixt L 1,Sixt L,1,Northern Illinois Gas Co.,105,Livingston,,41.034379,-88.922164,,,storage,active,oth,,,,,,2683,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01061,Sass 2,Sass,2,Northern Illinois Gas Co.,105,Livingston,,41.028682,-88.878319,,,test,active,well,46639,1991-11-27,,1991-12-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01062,Ryerson 1,Ryerson,1,Northern Illinois Gas Co.,105,Livingston,,40.850504,-88.748568,,,storage,plugged,plug,,,,,,3392,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01063,Hanson M 101-G,Hanson M,101-G,Northern Illinois Gas Co.,105,Livingston,,40.862028,-88.539752,,,storage,active,oth,,,,,,3407,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01064,Harding 1,Harding,1,Northern Illinois Gas Co.,105,Livingston,,40.856933,-88.532894,,,storage,active,oth,,,,,,3488,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01065,"Hanson, M. 3","Hanson, M.",3,Northern Illinois Gas Co.,105,Livingston,,40.865656,-88.539803,,,storage,active,oth,454,1971-06-09,,1971-08-28,,3407,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01066,Cullen 6,Cullen,6,Northern Illinois Gas Co.,105,Livingston,,41.034008,-88.900633,,,storage,active,oth,,,,,,2668,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01068,Cullen 5,Cullen,5,Northern Illinois Gas Co.,105,Livingston,,41.033846,-88.916457,,,storage,active,oth,,,,,,2685,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01072,Hooper 5,Hooper,5,Northern Illinois Gas Co.,105,Livingston,,41.033392,-88.889438,,,test,active,well,813,1971-09-27,,1971-09-07,,206,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01073,Jacobs 1,Jacobs,1,Northern Illinois Gas Co.,105,Livingston,,41.03089,-88.896967,,,storage,active,oth,,,,,,2685,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01074,Jacobs 2,Jacobs,2,Northern Illinois Gas Co.,105,Livingston,,41.034052,-88.896728,,,storage,active,oth,,,,,,2686,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01075,Sixt L 2,Sixt L,2,Northern Illinois Gas Co.,105,Livingston,,41.034315,-88.922165,,,test,active,well,,,,,,525,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01076,Schultz 4,Schultz,4,Northern Illinois Gas Co.,105,Livingston,,40.865578,-88.544547,,,storage,active,oth,,,,,,3430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01077,Fienhold 27,Fienhold,27,Northern Illinois Gas Co.,105,Livingston,,40.849604,-88.537455,,,storage,active,oth,,,,,,3436,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01086,Pik-38,Pik-38,,Northern Illinois Gas Co.,105,Livingston,,40.836231,-88.719253,,,test,active,well,,,,1972-05-01,,613,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01087,Pik-39,Pik-39,,Northern Illinois Gas Co.,105,Livingston,,40.829041,-88.706528,,,test,active,well,,,,1972-05-01,,618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01088,Pik-40,Pik-40,,Northern Illinois Gas Co.,105,Livingston,,40.836496,-88.700555,,,test,active,well,,,,1972-06-01,,618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01089,Pik-36,Pik-36,,Northern Illinois Gas Co.,105,Livingston,,40.840071,-88.729133,,,test,active,well,,,,1972-05-01,,597,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01090,Pik-37,Pik-37,,Northern Illinois Gas Co.,105,Livingston,,40.865355,-88.734152,,,test,active,well,,,,1972-05-01,,638,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01092,Wo-4,,Wo-4,Northern Illinois Gas Co.,105,Livingston,,40.783373,-88.891171,,,test,active,well,,,,1972-07-01,,1214,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01093,Wo-1,,Wo-1,Northern Illinois Gas Co.,105,Livingston,,40.784012,-88.853098,,,test,active,well,,,,1972-07-01,,1165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01094,Wo-2,,Wo-2,Northern Illinois Gas Co.,105,Livingston,,40.812313,-88.888763,,,test,active,well,,,,1972-07-01,,1144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01095,Wo-3,,Wo-3,Northern Illinois Gas Co.,105,Livingston,,40.812925,-88.850097,,,test,active,well,,,,1972-07-01,,1050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01096,Bl-1,,Bl-1,Northern Illinois Gas Co.,105,Livingston,,41.095202,-88.642609,,,test,active,well,,,,1972-07-01,,915,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01099,Fienhold 28,Fienhold,28,Northern Illinois Gas Co.,105,Livingston,,40.859632,-88.556241,,,storage,active,oth,,,,,,3372,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01100,Jacobson 1,Jacobson,1,Northern Illinois Gas Co.,105,Livingston,,40.859966,-88.533052,,,storage,active,oth,,,,,,3398,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01101,Hanson M 4,Hanson M,4,Northern Illinois Gas Co.,105,Livingston,,40.863717,-88.532977,,,storage,active,oth,,,,,,3430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01102,Fienhold 29,Fienhold,29,Northern Illinois Gas Co.,105,Livingston,,40.856357,-88.556224,,,storage,active,oth,,,,,,3375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01103,Sixt L 3,Sixt L,3,Northern Illinois Gas Co.,105,Livingston,,41.034482,-88.927034,,,storage,active,oth,,,,,,2704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01104,White A 2,White A,2,Northern Illinois Gas Co.,105,Livingston,,41.038116,-88.926785,,,storage,active,oth,,,,,,2672,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01111,Cooper 1,Cooper,1,Northern Illinois Gas Co.,105,Livingston,,40.868948,-88.767427,,,test,plugged,plug,,,,,,3242,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01112,Tammen 1,Tammen,1,Northern Illinois Gas Co.,105,Livingston,,40.893425,-88.815489,,,test,plugged,plug,,,,,,3145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01113,"Nicol, Alfred 1","Nicol, Alfred",1,Northern Illinois Gas Co.,105,Livingston,,40.840221,-88.729302,,,injection,active,swd,,,,1972-10-26,,2975,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01120,Gilman 201,Gilman,201,Northern Illinois Gas Co.,105,Livingston,,41.029816,-88.871957,,,test,active,well,,,,1973-06-25,,528,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01121,Solomon 201,Solomon,201,Northern Illinois Gas Co.,105,Livingston,,41.028777,-88.887719,,,test,active,well,,,,1973-06-25,,414,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01122,Kovacevich 201,Kovacevich,201,Northern Illinois Gas Company,105,Livingston,,41.030079,-88.926768,,,storage,active,oth,67021,2023-10-25,,2023-09-18,,620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01123,White 201,White,201,Northern Illinois Gas Co.,105,Livingston,,41.038117,-88.926967,,,test,active,well,,,,1973-06-25,,286,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01124,CULLEN 202,CULLEN,202,Northern Illinois Gas Co.,105,Livingston,,41.03458,-88.911417,,,test,active,well,,,,1973-06-25,,345,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01125,Cullen 201,Cullen,201,Northern Illinois Gas Co.,105,Livingston,,41.033871,-88.900638,,,test,active,well,219,1973-04-20,,1973-06-25,,553,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01126,Siefert 201,Siefert,201,Northern Illinois Gas Co.,105,Livingston,,41.036025,-88.891899,,,test,active,well,,,,1973-06-25,,259,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01127,Seegers 201,Seegers,201,Northern Illinois Gas Co.,105,Livingston,,41.036025,-88.891899,,,test,active,well,48343,1992-05-22,,1992-08-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01129,HUDAK 2,HUDAK,2,Northern Illinois Gas Co.,105,Livingston,,41.027928,-88.916529,,,injection,active,swd,,,,1973-12-18,,2620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01130,SOLOMON 7,SOLOMON,7,Northern Illinois Gas Co.,105,Livingston,,41.023626,-88.892226,,,injection,active,swd,,,,1973-12-18,,2582,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01131,L SIXT 4,L SIXT,4,Northern Illinois Gas Co.,105,Livingston,,41.034485,-88.931055,,,injection,active,swd,,,,1973-12-18,,2585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01132,Jacobs 3,Jacobs,3,Northern Illinois Gas Company,105,Livingston,,41.034368,-88.892521,,,test,active,well,64488,2015-03-12,,2016-06-14,,2608,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01133,HUDAK 1,HUDAK,1,Northern Illinois Gas Co.,105,Livingston,,41.027873,-88.912134,,,injection,active,swd,,,,1973-12-18,,2622,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01134,HICKS 1,HICKS,1,Northern Illinois Gas Co.,105,Livingston,,41.021871,-88.878195,,,injection,active,swd,,,,1973-12-18,,2608,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01135,DYKES 2,DYKES,2,Northern Illinois Gas Co.,105,Livingston,,41.027668,-88.902389,,,injection,active,swd,,,,1973-03-05,,2618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01136,DYKES 1,DYKES,1,Northern Illinois Gas Co.,105,Livingston,,41.027623,-88.906782,,,injection,active,swd,,,,1973-12-18,,2608,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01137,CULLEN 8,CULLEN,8,Northern Illinois Gas Co.,105,Livingston,,41.030678,-88.910452,,,injection,active,swd,,,,1973-12-18,,2618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-01138,"Sixt, L. 5","Sixt, L.",5,Northern Illinois Gas Company,105,Livingston,,41.037903,-88.91686,,,storage,active,oth,67020,2023-10-25,,2023-09-18,,2108,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21148,Cullen 10,Cullen,10,Northern Illinois Gas Co.,105,Livingston,,41.036443,-88.900524,,,injection,active,swd,17,1974-01-10,,1974-10-29,,2626,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21149,L SIXT 6,L SIXT,6,Northern Illinois Gas Co.,105,Livingston,,41.037908,-88.917224,,,injection,active,swd,,,,1974-10-31,,2619,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21150,HOOPER 6,HOOPER,6,Northern Illinois Gas Co.,105,Livingston,,41.033444,-88.889266,,,injection,active,swd,,,,1974-04-29,,2575,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21152,Fienhold 30,Fienhold,30,Northern Illinois Gas Co.,105,Livingston,,40.85827,-88.545556,,,swd,active,swd,184,1974-03-21,,1975-05-05,,4450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21153,Swager W M 1,Swager W M,1,Northern Illinois Gas Co.,105,Livingston,,40.84586,-88.546371,,,storage,active,oth,,,,,,3470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21155,White A 202,White A,202,Northern Illinois Gas Co.,105,Livingston,,41.038001,-88.926961,,,test,active,well,,,,,,955,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21158,Greuter Dan,Greuter Dan,,"Bolliger, John & Sons",105,Livingston,,40.659018,-88.423282,,,unknown,unknown,oth,,,,,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21160,Maiers Est,Maiers Est,,"Bolliger, John & Sons",105,Livingston,,40.638546,-88.365915,,,unknown,unknown,oth,,,,,,89,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21162,Miess Elias 1,Miess Elias,1,,105,Livingston,,40.731623,-88.531264,,,unknown,unknown,oth,,,,,,55,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21163,Miess Elias 2,Miess Elias,2,,105,Livingston,,40.731495,-88.533111,,,unknown,unknown,oth,,,,,,88,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21170,Schade Leslie P,Schade Leslie P,,,105,Livingston,,40.74894,-88.275029,,,other,dry,plug,,,,,,430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21181,Flanagan Village,Flanagan Village,,Alco Oil & Gas Corp.,105,Livingston,,40.877226,-88.862241,,,unknown,unknown,oth,,,,,,155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21183,Simpson John A,Simpson John A,,"Bolliger, John & Sons",105,Livingston,,40.879206,-88.78677,,,unknown,unknown,oth,,,,,,78,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21184,Mundschenek Wm,Mundschenek Wm,,"Bolliger, John & Sons",105,Livingston,,40.879222,-88.773864,,,unknown,unknown,oth,,,,,,78,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21185,Ryan Mae 2,Ryan Mae,2,"Bolliger, John & Sons",105,Livingston,,40.855987,-88.767103,,,unknown,unknown,oth,,,,,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21194,Drummit Chas,Drummit Chas,,Shanebrook Chas O,105,Livingston,,40.96597,-88.913316,,,unknown,unknown,oth,,,,,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21195,Werner George,Werner George,,"Santelman, Doyle D.",105,Livingston,,41.004259,-88.795645,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21215,Hardin John,Hardin John,,"Santelman, Doyle D.",105,Livingston,,41.063252,-88.778046,,,unknown,unknown,oth,,,,,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21216,,,,Keely Leslie,105,Livingston,,41.101966,-88.430318,,,unknown,unknown,oth,,,,,,1077,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21217,Tylor John,Tylor John,,Alco Oil & Gas Corp.,105,Livingston,,41.097447,-88.261916,,,unknown,unknown,oth,,,,,,68,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21223,Cardiff Village,Cardiff Village,,Miller J P Co,105,Livingston,,41.05139,-88.286383,,,unknown,unknown,oth,,,,,,1858,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21226,Corbin 10,Corbin,10,"Breed, E. N.",105,Livingston,,41.002648,-88.664246,,,other,dry,plug,,,,1947-12-01,,155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21230,Cullen 9,Cullen,9,Northern Illinois Gas Co.,105,Livingston,,41.04378,-88.906563,,,storage,active,oth,1093,,,1973-12-20,,2592,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21261,Sixt 2,Sixt,2,Northern Illinois Gas Co.,105,Livingston,,41.048865,-88.930951,,,test,active,well,46640,1991-11-27,,1991-12-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21262,W KENNEY 1,W KENNEY,1,Northern Illinois Gas Co.,105,Livingston,,41.037779,-88.921462,,,injection,active,swd,,,,1975-09-23,,2608,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21290,FIENHOLD 101,FIENHOLD,101,Northern Illinois Gas Co.,105,Livingston,,40.8568,-88.542528,,,test,active,well,,,,1975-09-24,,2411,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21291,Fienhold 102,Fienhold,102,Northern Illinois Gas Co.,105,Livingston,,40.856797,-88.542764,,,injection,active,swd,,,,1975-08-30,,2592,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21320,L I 6,L I,6,Northern Illinois Gas Co.,105,Livingston,,41.049669,-88.489053,,,test,active,well,,,,1975-10-01,,489,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21321,L I 7,L I,7,Northern Illinois Gas Co.,105,Livingston,,41.064991,-88.456821,,,test,active,well,,,,1975-10-01,,451,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21330,L I 6,L I,6,Northern Illinois Gas Co.,105,Livingston,,40.731294,-88.390912,,,test,active,well,,,,1975-10-01,,489,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21331,Wiebers Chas,Wiebers Chas,,Swanson,105,Livingston,,40.631158,-88.422274,,,other,dry,plug,,,,,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21335,L I 7,L I,7,Northern Illinois Gas Co.,105,Livingston,,40.759068,-88.487287,,,test,active,well,,,,1975-10-01,,451,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21346,Bk61,,Bk61,Northern Illinois Gas Co.,105,Livingston,,40.761493,-88.871837,,,test,active,well,,,,1976-07-01,,1170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21347,Sw19,,Sw19,Northern Illinois Gas Co.,105,Livingston,,40.934177,-88.462992,,,test,active,well,,,,1976-08-01,,652,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21361,Jacobs 4,Jacobs,4,Northern Illinois Gas Co.,105,Livingston,,41.037669,-88.896394,,,storage,active,oth,,,,1977-09-01,,2700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21369,Cullen 11,Cullen,11,Northern Illinois Gas Co.,105,Livingston,,41.037381,-88.911044,,,storage,active,oth,,,,,,2546,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21371,White A 3,White A,3,Northern Illinois Gas Co.,105,Livingston,,41.041296,-88.930084,,,storage,active,oth,,,,1977-11-01,,2607,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21372,Kouacevich 1,Kouacevich,1,Northern Illinois Gas Co.,105,Livingston,,41.030404,-88.926671,,,storage,active,oth,,,,,,2612,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21373,Kouacevich 2,Kouacevich,2,Northern Illinois Gas Co.,105,Livingston,,41.02968,-88.921894,,,storage,active,oth,,,,1977-10-01,,2620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21376,Fienhold 105,Fienhold,105,Northern Illinois Gas Co.,105,Livingston,,40.85984,-88.541792,,,injection,active,swd,4510,1977-08-08,,1977-12-05,,2631,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21377,Fienhold 104,Fienhold,104,Northern Illinois Gas Co.,105,Livingston,,40.856893,-88.537517,,,injection,active,swd,,,,1977-12-01,,2620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21378,"White, A. 203","White, A.",203,Northern Illinois Gas Co.,105,Livingston,,41.04108,-88.92947,,,storage,active,oth,4511,1977-08-08,,1977-08-04,,420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21379,Fienhold 107,Fienhold,107,Northern Illinois Gas Co.,105,Livingston,,40.856079,-88.556225,,,injection,active,swd,,,,1977-12-01,,2594,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21380,Fienhold 106,Fienhold,106,Northern Illinois Gas Co.,105,Livingston,,40.853035,-88.546308,,,injection,active,swd,,,,,,2619,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21381,Swager 101,Swager,101,Northern Illinois Gas Co.,105,Livingston,,40.845907,-88.546054,,,test,active,well,48233,1992-04-22,,1992-08-28,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21389,Sixt L 7,Sixt L,7,Northern Illinois Gas Co.,105,Livingston,,41.040414,-88.921137,,,storage,active,oth,,,,,,2632,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21390,Feinhold 108,Feinhold,108,Northern Illinois Gas Co.,105,Livingston,,40.853332,-88.551096,,,storage,active,oth,,,,1978-10-01,,2623,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21391,Feinhold 109,Feinhold,109,Northern Illinois Gas Co.,105,Livingston,,40.859897,-88.537922,,,storage,active,oth,,,,,,2623,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21392,Vitzthum 101,Vitzthum,101,Northern Illinois Gas Co.,105,Livingston,,40.853059,-88.518594,,,test,active,well,,,,,,3566,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21398,Cornell City 1,Cornell City,1,Alco Oil & Gas Corp.,105,Livingston,,40.991636,-88.730776,,,unknown,unknown,oth,,,,,,99,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21403,Twin Creeks Birdie Hole 1,Twin Creeks Birdie Hole,1,"Schmitt, Donald E.",105,Livingston,,41.063764,-88.792253,,,other,dry,plug,8375,,,1979-11-15,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21608,Lloyd Farm 1,Lloyd Farm,1,"Lloyd, Kenneth",105,Livingston,,41.005258,-88.714898,,,unknown,plugged,plug,15757,1981-08-26,,1981-09-14,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21609,Hooper 201,Hooper,201,Northern Illinois Gas Co.,105,Livingston,,41.03226,-88.891997,,,test,active,well,46641,1991-11-27,,1991-12-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21801,"Harms, Ralph 1","Harms, Ralph",1,"Mitchell, George N. Drilling Co.",105,Livingston,,40.827335,-88.449496,,,other,dry,plug,39077,1986-09-30,,1986-10-19,,3002,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-21998,#K-40 K-40,#K-40,K-40,Lake's Oil Prod. Inc,105,Livingston,,40.700544,-88.529858,,,unknown,unknown,oth,,,,1967-12-31,,389,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-22088,Mortimore 102,Mortimore,102,Northern Illinois Gas Co.,105,Livingston,,40.874472,-88.542832,,,test,active,well,43359,1989-09-19,,1989-10-22,,2700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-22162,Gilman 401,Gilman,401,Northern Illinois Gas Co.,105,Livingston,,41.030273,-88.871902,,,test,active,well,44832,1991-01-23,,1990-08-13,,62,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-22163,Gilman 402,Gilman,402,Northern Illinois Gas Co.,105,Livingston,,41.030074,-88.871856,,,test,active,well,44833,1991-01-23,,1990-08-27,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-22164,Gilman 404,Gilman,404,Northern Illinois Gas Co.,105,Livingston,,41.027443,-88.871847,,,gas,active,well,44834,1991-01-23,,1990-11-20,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-22353,Gilman 202A,Gilman,202A,Northern Illinois Gas Company,105,Livingston,,41.030265,-88.872543,,,test,active,well,49239,1993-01-22,,1994-02-24,,590,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-22359,Cullen 12,Cullen,12,Northern Illinois Gas Company,105,Livingston,,41.036934,-88.90762,,,swd,active,swd,201229,1994-02-16,,1994-12-28,,4550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-22670,Fienhold 112,Fienhold,112,Northern Illinois Gas Co.,105,Livingston,,40.858017,-88.54015,,,storage,active,oth,53388,1997-11-10,,1998-01-23,,2626,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23060,"Tammen, Clara","Tammen, Clara",,IL State Geological Survey,105,Livingston,,40.884522,-88.814097,,,test,active,well,,,,2001-11-02,,13,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23061,Trainor,Trainor,,IL State Geological Survey,105,Livingston,,40.885324,-88.432739,,,test,active,well,,,,2001-11-02,,11,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23209,C-3-A,,C-3-A,Natural Gas Pipeline Co. of America,105,Livingston,,40.805296,-88.268711,,,test,plugged,plug,2803,1963-06-12,,1963-07-27,,870,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23279,Metropolitan Ins. Co.,Metropolitan Ins. Co.,,Woollen Bros Co,105,Livingston,,41.093595,-88.683027,,,oil,active,well,,,,,,2452,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23373,Chatsworth Bog,Chatsworth Bog,,IL State Geological Survey,105,Livingston,,40.676455,-88.3233,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23541,Defenbaugh,Defenbaugh,,IL State Geological Survey,105,Livingston,,41.032487,-88.852668,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23542,Nicor,Nicor,,IL State Geological Survey,105,Livingston,,41.030122,-88.871763,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23620,Nevada Township,Nevada Township,,IL State Geological Survey,105,Livingston,,41.077149,-88.486827,,,test,active,well,,,,2007-10-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23663,4,,4,Pittsburg & Midway Mining,105,Livingston,,41.076568,-88.824055,,,unknown,temp_abandoned,well,,,,1936-10-30,,7,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23800,MRAP1-14-x,MRAP1-14-x,,,105,Livingston,,40.67777,-88.320353,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-23861,Gilman 203,Gilman,203,Northern Illinois Gas Company,105,Livingston,,41.030546,-88.872077,,,storage,active,oth,66311,2020-10-22,,2021-01-27,,675,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-24030,Exploration Hole 16-A,Exploration Hole,16-A,,105,Livingston,,40.751161,-88.463406,,,test,active,well,,,,2016-10-11,,57,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-24031,Exploration Hole 16-B,Exploration Hole,16-B,,105,Livingston,,40.75212,-88.46367,,,test,active,well,,,,2016-10-12,,57,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-24032,Exploration Hole 16-C,Exploration Hole,16-C,,105,Livingston,,40.777012,-88.468584,,,test,active,well,,,,2016-10-11,,74,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-24033,Exploration Hole 16-D,Exploration Hole,16-D,,105,Livingston,,40.78261,-88.488395,,,test,active,well,,,,2016-10-11,,59,0,Illinois State Geological Survey (ILOIL),0
+IL,12-105-24034,Exploration Hole 16-E,Exploration Hole,16-E,,105,Livingston,,40.789069,-88.517286,,,test,active,well,,,,2016-10-10,,35,0,Illinois State Geological Survey (ILOIL),0

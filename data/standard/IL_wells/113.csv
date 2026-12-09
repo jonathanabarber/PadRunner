@@ -1,0 +1,608 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-113-00008,City,City,,Alco Oil & Gas Corp.,113,McLean,,40.326703,-88.968456,,,unknown,unknown,oth,,,,1900-01-01,,1315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00009,Waldon 2,Waldon,2,Alco Oil & Gas Corp.,113,McLean,,40.327506,-88.959952,,,unknown,unknown,oth,,,,1916-01-01,,1482,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00010,"Crawford, E. 1","Crawford, E.",1,Funks Grove Oil-Gas,113,McLean,,40.340212,-89.112714,,,other,dry,plug,,,,1941-05-30,,2115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00048,Hunter 1,Hunter,1,Ring & Kinsell Oil C,113,McLean,,40.457459,-88.51577,,,other,dry,plug,2427,1959-11-09,,1959-12-02,,2012,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00049,8-M,,8-M,Union Hill Gas Company,113,McLean,,40.354645,-88.46987,,,test,plugged,plug,227,1959-06-22,,1960-07-01,,1500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00050,20-M,,20-M,Union Hill Gas Company,113,McLean,,40.310958,-88.479115,,,test,plugged,plug,336,1959-07-28,,1959-08-01,,1795,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00052,"Roggy, E. E. 1","Roggy, E. E.",1,Union Hill Gas Company,113,McLean,,40.355561,-88.84439,,,test,plugged,plug,1015,1960-09-09,,,,934,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00053,"Rust, Adlai 1","Rust, Adlai",1,Union Hill Gas Company,113,McLean,,40.326664,-88.842489,,,test,plugged,plug,1005,1960-09-06,,1960-09-01,,1080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00054,"Scott, W. P. 1","Scott, W. P.",1,Union Hill Gas Company,113,McLean,,40.296884,-88.843088,,,test,plugged,plug,1002,1960-09-01,,1960-09-01,,1253,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00055,"Wollrab, F.W. 1","Wollrab, F.W.",1,Union Hill Gas Company,113,McLean,,40.286503,-88.86071,,,test,plugged,plug,1070,1960-10-03,,1960-10-01,,975,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00056,"Williams, C. U. 1","Williams, C. U.",1,Union Hill Gas Company,113,McLean,,40.329248,-88.68841,,,test,plugged,plug,1085,1960-10-11,,1960-10-01,,1272,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00057,"Trenkle, R. E. 1","Trenkle, R. E.",1,Union Hill Gas Company,113,McLean,,40.296236,-88.683736,,,test,plugged,plug,1108,1960-10-14,,1960-10-01,,1057,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00058,"Munster, H. P. 1","Munster, H. P.",1,Union Hill Gas Company,113,McLean,,40.332885,-88.726507,,,test,plugged,plug,1130,1960-10-21,,1960-10-01,,987,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00059,"Crumbaugh, L. A. 1","Crumbaugh, L. A.",1,Union Hill Gas Company,113,McLean,,40.354741,-88.69099,,,test,plugged,plug,1120,1960-10-18,,1960-10-01,,945,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00061,"Bane, Eugene 1","Bane, Eugene",1,Union Hill Gas Company,113,McLean,,40.398924,-88.688422,,,test,plugged,plug,1131,1960-10-24,,1960-10-01,,902,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00066,Pepsi Co,Pepsi Co,,,113,McLean,,40.456471,-89.002744,,,unknown,unknown,oth,,,,1961-05-01,,360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00067,"Bozarth, J. O. 1","Bozarth, J. O.",1,Union Hill Gas Company,113,McLean,,40.40767,-88.921502,,,test,plugged,plug,1454,1961-04-11,,1961-01-01,,785,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00068,"Erion, E. 1","Erion, E.",1,Union Hill,113,McLean,,40.433239,-88.946829,,,test,plugged,plug,,,,1961-01-01,,839,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00069,"Hall, H. 1","Hall, H.",1,Union Hill Gas Company,113,McLean,,40.386632,-88.946273,,,test,plugged,plug,1465,1961-04-14,,1961-04-01,,838,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00070,"Honor, L. 1","Honor, L.",1,Union Hill Gas Company,113,McLean,,40.377533,-88.863046,,,test,plugged,plug,,,,1961-04-01,,974,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00071,"Mecherle, G. J. 1","Mecherle, G. J.",1,Union Hill Gas Company,113,McLean,,40.487601,-88.844672,,,test,plugged,plug,1441,1961-03-31,,1961-04-01,,878,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00072,"Prosser, A.l. 1","Prosser, A.l.",1,Union Hill Gas Company,113,McLean,,40.370545,-88.90032,,,test,plugged,plug,1450,1961-04-05,,1961-04-01,,915,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00073,"Schroeder, E. 1","Schroeder, E.",1,Union Mining,113,McLean,,40.457672,-88.844771,,,test,plugged,plug,1424,1961-03-28,,,,930,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00074,"Silvey, E. H. 1","Silvey, E. H.",1,Union Hill Gas Company,113,McLean,,40.399796,-88.843387,,,test,plugged,plug,1240,1960-12-16,,1961-04-01,,1063,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00075,"Simpson, B. G. 1","Simpson, B. G.",1,Union Hill Gas Company,113,McLean,,40.42659,-88.843866,,,test,plugged,plug,1241,1960-12-19,,1961-03-01,,1499,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00076,"Stevenson, Adlai 1","Stevenson, Adlai",1,Union Hill Gas Company,113,McLean,,40.342442,-88.915652,,,test,plugged,plug,,,,1961-04-01,,894,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00078,"Bremer, Lyle","Bremer, Lyle",,No Company,113,McLean,,40.436072,-88.686994,,,gas,active,well,,,,1910-01-01,,170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00080,Freiburg 1,Freiburg,1,Rasmussen Roth,113,McLean,,40.426454,-88.575434,,,other,dry,plug,475,1962-04-06,,1962-06-20,,1269,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00088,"Williams Estate, C. U. 1","Williams Estate, C. U.",1,Schaefer Oil Company,113,McLean,,40.342265,-88.872811,,,other,dry,plug,271,1963-02-25,,1963-03-02,,933,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00089,Graning 1,Graning,1,Hill Production Co.,113,McLean,,40.356604,-88.844536,,,other,dry,plug,,,,1963-02-05,,943,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00090,"Waddle, Fred 1","Waddle, Fred",1,Schaefer Oil Company,113,McLean,,40.356925,-88.877851,,,other,dry,plug,270,1963-02-25,,1963-02-25,,899,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00091,Deneen Bros 1,Deneen Bros,1,Schaefer Oil Company,113,McLean,,40.362438,-88.892263,,,other,dry,plug,238,1963-02-15,,1963-02-20,,895,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00092,Sutherland 1,Sutherland,1,"Hill, W. C.",113,McLean,,40.324237,-88.931236,,,other,dry,plug,156,1963-01-30,,1963-03-08,,1216,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00093,"Reynolds, Tony 1","Reynolds, Tony",1,Hill Production Co.,113,McLean,,40.325622,-88.841605,,,other,dry,plug,430,1963-03-29,,1963-04-03,,1061,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00094,"Haas, Duane 1","Haas, Duane",1,Falese Oil Co.,113,McLean,,40.338382,-88.846684,,,other,dry,plug,472,1963-04-05,,1963-04-08,,1004,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00095,Nichols #1-A 1,Nichols #1-A,1,Gentles Drilling Co.,113,McLean,,40.312883,-88.993028,,,other,dry,plug,460,1963-04-03,,1963-04-14,,1585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00096,Donovan M.R. 1,Donovan M.R.,1,"Arnold, D. C.",113,McLean,,40.283561,-88.858153,,,other,dry,plug,,,,1963-05-22,,1188,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00097,"Baker, H. R. 1","Baker, H. R.",1,"Davis, C. G.",113,McLean,,40.31822,-89.09235,,,other,dry,plug,655,1963-04-30,,1963-05-19,,1485,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00098,Wolrad 1,Wolrad,1,,113,McLean,,40.290827,-88.858252,,,other,dry,plug,518,1963-04-11,,1963-05-23,,1202,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00099,"Crumbaugh, Ethel 1","Crumbaugh, Ethel",1,"Arnold, D. C.",113,McLean,,40.306751,-88.716193,,,other,dry,plug,875,1963-05-27,,1963-05-30,,1260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00100,Funk 1,Funk,1,"Davis, C. G.",113,McLean,,40.331341,-89.169938,,,other,dry,plug,873,1963-05-27,,1963-06-12,,1516,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00101,"Devary, Lee ""A"" 1","Devary, Lee ""A""",1,"Potsch, John P. Sr.",113,McLean,,40.449577,-88.94378,,,other,dry,plug,803,1963-05-15,,1963-06-10,,1570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00102,Rust 1,Rust,1,"Davis, C. G.",113,McLean,,40.355871,-89.009071,,,other,dry,plug,874,1963-05-27,,1963-06-29,,1565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00103,Prosser 1,Prosser,1,Schaefer Oil Company,113,McLean,,40.362473,-88.901833,,,other,dry,plug,1113,1963-06-28,,1963-07-05,,900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00104,Heironymus 1,Heironymus,1,"Haines, D. C.",113,McLean,,40.617728,-88.594559,,,other,dry,plug,924,1963-06-04,,1963-06-27,,1504,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00105,Stevenson 1,Stevenson,1,Northern Basin Oil,113,McLean,,40.349466,-88.917504,,,other,dry,plug,,,,1963-07-01,,956,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00109,"Brown, Charles","Brown, Charles",,Sniff I S,113,McLean,,40.310309,-88.956986,,,other,dry,plug,,,,1900-01-01,,262,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00112,Mourse,Mourse,,Alco Oil & Gas Corp.,113,McLean,,40.311104,-88.972238,,,unknown,unknown,oth,,,,,,81,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00115,Gardner,Gardner,,Sniff I S,113,McLean,,40.303962,-88.979083,,,unknown,unknown,oth,,,,,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00123,"Schmall, H. H.","Schmall, H. H.",,Woolen Brothers,113,McLean,,40.29545,-88.486075,,,unknown,unknown,oth,,,,1943-01-01,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00126,Wakefield 1,Wakefield,1,,113,McLean,,40.350329,-88.996923,,,unknown,unknown,oth,,,,1936-01-01,,341,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00127,Waldon 1,Waldon,1,McLean Coal Co.,113,McLean,,40.330367,-88.968547,,,unknown,unknown,oth,,,,1915-01-01,,2155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00134,Heyworth Test 6,Heyworth Test,6,"Burt, Luther R.",113,McLean,,40.311941,-88.977538,,,unknown,unknown,oth,,,,1935-01-01,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00139,McCullough,McCullough,,,113,McLean,,40.369207,-88.669619,,,unknown,unknown,oth,,,,1943-01-01,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00145,Stevenson H H,Stevenson H H,,,113,McLean,,40.472036,-88.965154,,,unknown,unknown,oth,,,,1943-01-01,,141,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00149,Nichols 1-B,Nichols,1-B,Gentles Drilling Co.,113,McLean,,40.287483,-88.981178,,,other,dry,plug,461,1963-04-03,,1963-06-18,,1640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00150,"Howes, Alfred 1","Howes, Alfred",1,Downs Oil & Gas,113,McLean,,40.422502,-88.864423,,,gas,plugged,plug,,,,1918-06-01,,1504,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00151,"Barrett, Earl M.","Barrett, Earl M.",,Bolliger,113,McLean,,40.420057,-88.898841,,,gas,active,well,,,,1946-02-01,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00165,"Plienes, Walter","Plienes, Walter",,"Swanson, L. F.",113,McLean,,40.455908,-88.620924,,,gas,active,well,,,,1941-01-01,,181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00179,"Barclay, Effie 1","Barclay, Effie",1,Unknown,113,McLean,,40.499914,-89.079611,,,gas,active,well,,,,1943-03-01,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00180,Oneill George,Oneill George,,,113,McLean,,40.499466,-88.776641,,,unknown,unknown,oth,,,,1939-01-01,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00196,Normal Theatre,Normal Theatre,,,113,McLean,,40.506902,-88.983562,,,unknown,unknown,oth,,,,1937-01-01,,267,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00199,Geiger J W,Geiger J W,,,113,McLean,,40.573689,-88.864456,,,unknown,unknown,oth,,,,1943-01-01,,66,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00204,"Bane, Earl","Bane, Earl",,Tipsword H,113,McLean,,40.487278,-88.696515,,,gas,active,well,,,,1957-03-01,,163,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00205,"Arrowsmith Dome - McGowan, J. 1","Arrowsmith Dome - McGowan, J.",1,"McLaughlin, John M.",113,McLean,,40.495066,-88.649924,,,other,dry,plug,,1942-04-13,,1942-11-03,,2261,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00206,"McGowan, J. 1-A","McGowan, J.",1-A,Minnesota Production Company,113,McLean,,40.495551,-88.650218,,,other,dry,plug,298,1946-03-01,,1946-04-14,,3510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00215,"Price, Todd 1","Price, Todd",1,"Naut, O. J. & Son",113,McLean,,40.567801,-89.229619,,,unknown,unknown,oth,,,,1948-01-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00218,"Stappenbeck, Amelia","Stappenbeck, Amelia",,Klein Walter,113,McLean,,40.542142,-89.181488,,,gas,active,well,,1941-07-11,,1941-07-01,,167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00219,Bostic Farm,Bostic Farm,,"Rush, Rufus",113,McLean,,40.530959,-89.207264,,,gas,active,well,,,,1945-01-01,,256,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00229,"Maurer, Russel D.","Maurer, Russel D.",,Klein Walter,113,McLean,,40.576516,-89.149911,,,gas,active,well,,,,1940-01-01,,145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00255,"Dolly, Geo. R. 1","Dolly, Geo. R.",1,Woollen Bros.,113,McLean,,40.301071,-88.760744,,,unknown,unknown,oth,,,,1945-07-01,,56,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00289,"Pleines, Fred","Pleines, Fred",,"Rush, Rufus",113,McLean,,40.475852,-89.161805,,,gas,active,well,,,,,,146,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00331,"Sutter, ""A"" 1","Sutter, ""A""",1,"Potsch, John P. Sr.",113,McLean,,40.489059,-88.903598,,,other,dry,plug,802,1963-05-15,,1963-06-17,,1545,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00332,"Zook"" A."" 1","Zook"" A.""",1,"Potsch, John P. Sr.",113,McLean,,40.449993,-88.921809,,,other,dry,plug,1055,1963-06-21,,1963-07-12,,1554,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00333,McLean County Farm 1,McLean County Farm,1,Zimmerman Ned,113,McLean,,40.408781,-88.997758,,,other,dry,plug,1194,1963-07-10,,1963-08-06,,1500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00334,Steege 1,Steege,1,Northern Basin Oil,113,McLean,,40.284265,-88.770972,,,unknown,temp_abandoned,well,,,,1963-08-05,,1270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00336,Yolton 1,Yolton,1,Wehner James H,113,McLean,,40.343873,-88.849135,,,other,dry,plug,1451,1963-08-15,,1963-08-16,,978,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00337,Brain 1,Brain,1,"Bolton, Leo",113,McLean,,40.36493,-88.861372,,,other,dry,plug,,,,1963-08-14,,954,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00338,"Paullin, W.A. 1","Paullin, W.A.",1,"Sanders, H. C.",113,McLean,,40.327707,-88.570925,,,other,dry,plug,1617,1963-09-09,,1963-09-16,,1214,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00339,"Smithson, Robert 1","Smithson, Robert",1,J A C Co,113,McLean,,40.43073,-88.724982,,,other,dry,plug,1755,1963-09-23,,1963-09-26,,981,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00340,"Brokaw, John 1","Brokaw, John",1,Pinney E & Schubart,113,McLean,,40.471915,-88.911582,,,other,dry,plug,1822,1963-10-03,,1963-10-07,,872,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00341,Buren 1,Buren,1,Atkins and Hale,113,McLean,,40.461982,-88.793617,,,other,dry,plug,1994,1963-10-23,,1963-10-30,,960,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00342,"O'Rourke, Freida 1","O'Rourke, Freida",1,"Bolton, Leo",113,McLean,,40.3657,-88.842184,,,other,dry,plug,1955,1963-10-18,,1963-10-22,,955,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00343,Mecherle 1,Mecherle,1,Garland & Hoovler,113,McLean,,40.361311,-88.93916,,,other,dry,plug,1962,1963-10-18,,1963-11-11,,1022,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00344,"Crumbaugh, Charles Comm. #1 1","Crumbaugh, Charles Comm. #1",1,Sutton R E,113,McLean,,40.35587,-88.717828,,,other,dry,plug,,,,1963-07-29,,1130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00345,Wight 1,Wight,1,Garland & Hoovler,113,McLean,,40.45092,-88.706147,,,other,dry,plug,2135,1963-11-07,,1963-11-18,,985,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00346,"Rees, E. 1","Rees, E.",1,"Bolin, Frank F.",113,McLean,,40.39432,-88.713176,,,other,dry,plug,2047,1963-10-28,,1963-11-21,,1080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00347,Abel 1,Abel,1,Garland & Hoovler,113,McLean,,40.457298,-88.864816,,,other,dry,plug,2115,1963-11-04,,1963-11-25,,835,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00348,Hall Farms 1,Hall Farms,1,Trans Am Land,113,McLean,,40.386068,-88.892583,,,other,dry,plug,,,,1963-12-04,,884,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00349,Reynolds 1,Reynolds,1,Garland & Hoovler,113,McLean,,40.500858,-88.594932,,,other,dry,plug,2223,1963-11-20,,1963-12-04,,959,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00350,Hall 1,Hall,1,Northern Basin Oil,113,McLean,,40.386698,-88.949791,,,other,dry,plug,,,,1963-11-16,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00351,"Dooley, W. 1","Dooley, W.",1,"Bolin, Frank F.",113,McLean,,40.385174,-88.715538,,,other,dry,plug,2048,1963-10-28,,1963-12-11,,1055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00352,Biven-McConnell Comm. 1,Biven-McConnell Comm.,1,Pliura V K,113,McLean,,40.321652,-88.770583,,,other,dry,plug,2232,1963-11-21,,1963-11-24,,1181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00353,Jacobs 1,Jacobs,1,Garland & Hoovler,113,McLean,,40.477485,-88.594678,,,other,dry,plug,2314,1963-12-04,,1963-12-13,,1016,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00354,"Mikel, Rex 1","Mikel, Rex",1,Trans Am Land,113,McLean,,40.389695,-88.878296,,,other,dry,plug,2412,1963-12-16,,1963-12-21,,900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00355,Oleson 1,Oleson,1,Garland & Hoovler,113,McLean,,40.337528,-88.696813,,,other,dry,plug,2357,1963-12-10,,1963-12-31,,1182,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00356,Adams 1,Adams,1,Northern Basin Oil,113,McLean,,40.36965,-88.915127,,,other,dry,plug,2477,1963-12-30,,1964-01-11,,904,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00357,Green 1,Green,1,Garland & Hoovler,113,McLean,,40.421319,-88.48715,,,other,dry,plug,2358,1963-12-10,,1964-01-11,,1029,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00358,McMackin 1,McMackin,1,Garland & Hoovler,113,McLean,,40.457283,-88.53731,,,other,dry,plug,14,1964-01-06,,1964-02-04,,1040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00359,"Hines, Donald 1-A","Hines, Donald",1-A,"Potsch, John P. Sr.",113,McLean,,40.437362,-88.900276,,,other,dry,plug,2401,1963-12-13,,1963-12-13,,863,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00360,"Woolrab, F.W. 1","Woolrab, F.W.",1,"McDermott, J. Ray Co.",113,McLean,,40.285365,-88.850991,,,other,dry,plug,117,1964-01-30,,1964-02-15,,1236,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00361,Fitzgerald 1,Fitzgerald,1,Garland & Hoovler,113,McLean,,40.552717,-88.698936,,,other,dry,plug,121,1964-01-30,,1964-02-27,,786,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00362,Stevenson 2,Stevenson,2,Northern Basin Oil,113,McLean,,40.355042,-88.912271,,,other,dry,plug,,,,1963-08-10,,897,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00363,"Holt, J.R. 1","Holt, J.R.",1,Zimmerman & Wartena,113,McLean,,40.343004,-88.685285,,,other,dry,plug,1331,1964-08-14,,1964-09-01,,1170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00364,Jones 1,Jones,1,Garland & Hoovler,113,McLean,,40.550481,-88.868373,,,other,dry,plug,312,1964-03-09,,1964-04-01,,808,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00365,Scholl 1,Scholl,1,Garland & Hoovler,113,McLean,,40.509218,-88.717897,,,other,dry,plug,120,1964-01-30,,1964-04-13,,838,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00366,Kline 1,Kline,1,Pliura V K,113,McLean,,40.331457,-88.753757,,,other,dry,plug,217,1964-02-17,,1964-02-21,,1201,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00367,"Roop, Frank 1","Roop, Frank",1,Schaefer Oil Company,113,McLean,,40.369743,-88.882801,,,other,dry,plug,520,1964-04-16,,1964-04-21,,927,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00368,Phillips 1,Phillips,1,Milton Keith H,113,McLean,,40.445493,-88.805426,,,other,dry,plug,306,1964-03-06,,1964-03-31,,916,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00369,"Bishop, Dean 1","Bishop, Dean",1,Pliura V K,113,McLean,,40.326819,-88.749134,,,other,dry,plug,419,1964-03-31,,1964-04-23,,1009,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00370,"Holferty, Alice 1","Holferty, Alice",1,Schaefer Oil Company,113,McLean,,40.347781,-88.896835,,,other,dry,plug,521,1964-04-16,,1964-05-03,,902,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00371,Moody 1,Moody,1,Cornbelt Oil Co.,113,McLean,,40.434382,-88.715523,,,other,dry,plug,261,1964-02-26,,1964-03-07,,1037,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00372,Dooley 1,Dooley,1,Garland & Hoovler,113,McLean,,40.361276,-88.696805,,,other,dry,plug,640,1964-05-06,,1964-05-14,,1156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00373,McLean Conserv. Area,McLean Conserv. Area,,Schuler C L,113,McLean,,40.413698,-88.726909,,,gas,active,well,,,,1964-05-01,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00374,Prosser 2,Prosser,2,Northern Basin Oil,113,McLean,,40.362389,-88.907014,,,other,dry,plug,,,,1964-05-25,,883,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00375,Deneen 1-A,Deneen,1-A,Schaefer Oil Company,113,McLean,,40.355106,-88.892151,,,other,dry,plug,729,1964-05-18,,1964-05-01,,640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00376,Franklin 1,Franklin,1,Garland & Hoovler,113,McLean,,40.320404,-88.884419,,,other,dry,plug,714,1964-05-14,,1964-05-25,,1037,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00377,Carter 1,Carter,1,Garland & Hoovler,113,McLean,,40.462713,-88.544445,,,other,dry,plug,853,1964-06-04,,1964-06-13,,1069,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00378,"Wollrab, Fred 1","Wollrab, Fred",1,Pliura V K,113,McLean,,40.361831,-88.793064,,,other,dry,plug,838,1964-06-02,,1964-06-24,,1092,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00379,"Dee, Maragaret, Nora 1","Dee, Maragaret, Nora",1,Pliura V K,113,McLean,,40.339585,-88.746558,,,other,dry,plug,636,1964-05-06,,1964-05-17,,1169,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00380,"Stauffer, Douglas","Stauffer, Douglas",,Tipsord & Stauffer,113,McLean,,40.410022,-88.716333,,,gas,active,well,,,,1964-07-01,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00381,Lott 1,Lott,1,Milton Keith H,113,McLean,,40.335423,-88.936243,,,other,dry,plug,1221,1964-07-29,,1964-08-06,,1202,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00382,"Dolly, G.R. 1","Dolly, G.R.",1,Northern Basin Oil,113,McLean,,40.296105,-88.759085,,,other,dry,plug,,,,1963-08-13,,801,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00383,Stevenson 3,Stevenson,3,Northern Basin Oil,113,McLean,,40.354983,-88.917234,,,other,dry,plug,,,,1963-09-11,,899,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00384,Berenz-Hanover Farm Trust 1,Berenz-Hanover Farm Trust,1,"Pinney, Earl T.",113,McLean,,40.427641,-88.82381,,,other,dry,plug,1887,1964-11-02,,1964-11-05,,972,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00385,West Township 1,West Township,1,Garland & Hoovler,113,McLean,,40.360926,-88.642401,,,other,dry,plug,,,,1964-11-10,,1075,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00386,"Crumbaugh, Charles 2","Crumbaugh, Charles",2,Milton Keith H,113,McLean,,40.36149,-88.724853,,,other,dry,plug,,,,1964-11-11,,1189,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00387,"Downs, Nellie C.""A."" 1","Downs, Nellie C.""A.""",1,"Potsch, John P. Sr.",113,McLean,,40.349643,-88.884884,,,other,dry,plug,2165,1964-12-15,,1964-12-21,,920,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00388,Adams 3,Adams,3,Northern Basin Oil,113,McLean,,40.366045,-88.907069,,,other,dry,plug,,,,1964-09-27,,888,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00389,"Hines, Ray 1","Hines, Ray",1,"Hines, Ray W.",113,McLean,,40.455667,-88.902917,,,other,dry,plug,1758,1965-11-12,,1965-11-26,,831,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00390,Pfitzemeyer 1,Pfitzemeyer,1,Zimmerman & Wartena,113,McLean,,40.344717,-88.677951,,,other,dry,plug,1898,1964-11-04,,1964-12-16,,1157,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00391,Adams 4,Adams,4,Northern Basin Oil,113,McLean,,40.373353,-88.90718,,,other,dry,plug,1826,1964-10-23,,1965-01-06,,885,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00392,LEX-1,,LEX-1,"Vickery Drlg. Co., Inc.",113,McLean,,40.667781,-88.808822,,,test,plugged,plug,4065,1964-11-17,,1964-11-30,,1162,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00393,"Tucker, William 1","Tucker, William",1,Ringger's Oil Co,113,McLean,,40.383763,-89.132511,,,other,dry,plug,107,1965-02-08,,1965-02-25,,1390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00394,"Base, John 1","Base, John",1,"Haines, D. C.",113,McLean,,40.459634,-88.637729,,,other,dry,plug,123,1965-02-15,,1965-02-22,,1050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00395,Stevenson 4,Stevenson,4,Northern Basin Oil,113,McLean,,40.356805,-88.917273,,,other,dry,plug,2478,1963-12-30,,1964-01-03,,917,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00399,LEX-3,,LEX-3,"Vickery Drlg. Co., Inc.",113,McLean,,40.603597,-88.778632,,,test,plugged,plug,4492,1965-07-22,,1965-08-01,,610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00400,Lex-4,,Lex-4,"Vickery Drlg. Co., Inc.",113,McLean,,40.588453,-88.745773,,,test,plugged,plug,4493,1965-07-02,,1965-08-22,,582,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00401,LEX-2,,LEX-2,"Vickery Drlg. Co., Inc.",113,McLean,,40.625336,-88.764772,,,test,plugged,plug,,,,1965-08-01,,619,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00402,31-M,,31-M,Peoples Gas Light & Coke Co.,113,McLean,,40.36913,-88.463295,,,test,plugged,plug,4529,1965-08-17,,1965-08-01,,1222,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00403,Lucas 1,Lucas,1,,113,McLean,,40.329849,-88.943301,,,other,dry,plug,1092,1965-07-29,,1965-08-03,,1550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00405,32-M,,32-M,Peoples Gas Light & Coke Co.,113,McLean,,40.382499,-88.460306,,,test,plugged,plug,4530,1965-08-17,,1965-09-23,,990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00406,"Donovan, M.R. 1","Donovan, M.R.",1,Michael Land & Lease Co.,113,McLean,,40.285372,-88.870172,,,other,dry,plug,1402,1965-09-20,,1965-10-03,,1225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00407,"Stubblefield, Olive 1","Stubblefield, Olive",1,,113,McLean,,40.36358,-89.139382,,,other,dry,plug,1658,1965-10-26,,1965-10-30,,1409,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00408,Hall 1-A,Hall,1-A,Northern Basin Oil,113,McLean,,40.386725,-88.949791,,,other,dry,plug,,,,1963-11-01,,909,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00409,"Rollins, Canna F. Estate 1","Rollins, Canna F. Estate",1,"Hill, A. G.",113,McLean,,40.40594,-89.110307,,,other,dry,plug,1897,1965-12-06,,1966-01-03,,1355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00410,Weber MC-2,Weber,MC-2,"Young Cores, Inc.",113,McLean,,40.531866,-88.902625,,,test,plugged,plug,,,,1964-11-01,,599,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00411,"Dee, James MC-4","Dee, James",MC-4,"Young Cores, Inc.",113,McLean,,40.546619,-88.784652,,,test,plugged,plug,,,,1964-11-01,,527,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00412,"Kemp, Glenn MC-5","Kemp, Glenn",MC-5,"Young Cores, Inc.",113,McLean,,40.624736,-88.724984,,,test,plugged,plug,,,,1964-11-01,,539,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00413,"Streid, John W. MC-3","Streid, John W.",MC-3,"Young Cores, Inc.",113,McLean,,40.72699,-88.782848,,,test,plugged,plug,,,,1964-11-10,,519,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00414,"Schmid, D. 1","Schmid, D.",1,Peoples Gas & Coke Co.,113,McLean,,40.753892,-88.603987,,,test,plugged,plug,4044,1964-11-12,,1964-12-01,,900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00415,"Mecherle ""A"" 1","Mecherle ""A""",1,"Potsch, John P. Sr.",113,McLean,,40.466447,-88.874417,,,other,dry,plug,584,1966-05-12,,1966-05-24,,828,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00416,"Stewart, V. 1","Stewart, V.",1,Peoples Gas & Coke Co.,113,McLean,,40.713671,-88.611046,,,test,plugged,plug,4659,1966-09-28,,1966-05-31,,1005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00417,C.U. Williams Trust 1,C.U. Williams Trust,1,"Harris, Lloyd A.",113,McLean,,40.31312,-88.881945,,,other,dry,plug,840,1966-06-23,,1966-07-11,,1056,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00418,"Stubblefield, Thaddeus Est. 1","Stubblefield, Thaddeus Est.",1,"Hill, A. G.",113,McLean,,40.407801,-89.107972,,,other,dry,plug,,,,1966-06-05,,1400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00419,Pierson 1,Pierson,1,Pliura V K,113,McLean,,40.358283,-88.818263,,,other,dry,plug,802,1966-06-20,,1966-06-29,,1002,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00420,Mathews 1,Mathews,1,Pliura V K,113,McLean,,40.319711,-88.756248,,,other,dry,plug,972,1966-07-11,,1966-07-23,,1144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00422,LEX-5,,LEX-5,"Vickery Drlg. Co., Inc.",113,McLean,,40.544887,-88.80611,,,test,active,well,5385,1966-08-04,,1966-08-01,,720,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00423,GRD-2,,GRD-2,"Vickery Drlg. Co., Inc.",113,McLean,,40.753389,-88.914365,,,test,plugged,plug,4388,1965-06-21,,1965-07-09,,536,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00424,"Kline, John 1","Kline, John",1,Zimmerman & Weeks,113,McLean,,40.328809,-88.758476,,,other,dry,plug,,,,1966-11-13,,1156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00427,"Huston, A 1","Huston, A",1,Peoples Gas & Coke Co.,113,McLean,,40.617026,-88.47905,,,test,plugged,plug,5499,1966-09-15,,1966-10-04,,1223,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00428,"Beyer, M. 1","Beyer, M.",1,Peoples Gas & Coke Co.,113,McLean,,40.61681,-88.516028,,,test,plugged,plug,5498,1966-09-15,,1966-10-21,,1266,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00429,"Sheppelman, C. 1","Sheppelman, C.",1,Peoples Gas & Coke Co.,113,McLean,,40.617451,-88.674608,,,test,plugged,plug,5551,1966-11-01,,1966-11-01,,1214,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00430,Lawndale Township 1,Lawndale Township,1,Peoples Gas & Coke Co.,113,McLean,,40.617249,-88.632162,,,test,plugged,plug,5552,1966-11-01,,1966-11-03,,1266,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00431,"Cox-Rudesill ""A"" 1","Cox-Rudesill ""A""",1,"Potsch, John P. Sr.",113,McLean,,40.466259,-88.855319,,,other,dry,plug,1999,1966-12-29,,1967-01-09,,774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00432,"Frank, Rose 1","Frank, Rose",1,"Garland, Robert F.",113,McLean,,40.486927,-88.879472,,,other,dry,plug,1982,1966-12-22,,1966-12-28,,865,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00433,"Wiley, J. 1","Wiley, J.",1,Peoples Gas & Coke Co.,113,McLean,,40.619346,-88.707009,,,test,plugged,plug,5562,1966-11-09,,1966-11-01,,1169,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00434,Huisinga (ML-1) 1,Huisinga (ML-1),1,"Vickery Drlg. Co., Inc.",113,McLean,,40.327066,-88.890828,,,test,plugged,plug,,,,1966-11-22,,919,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00435,"Williams, J.","Williams, J.",,owner,113,McLean,,40.426804,-88.932708,,,test,plugged,plug,,,,1966-01-01,,885,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00438,"Prosser, A.L. 3","Prosser, A.L.",3,Northern Basin Oil,113,McLean,,40.367965,-88.89715,,,other,dry,plug,,,,1971-11-22,,940,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00439,"Heins, I. 1","Heins, I.",1,Peoples Gas & Coke Co.,113,McLean,,40.694021,-88.717291,,,test,plugged,plug,4657,1965-09-28,,1966-03-22,,1081,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00440,"Wahls, M. 1","Wahls, M.",1,Peoples Gas & Coke Co.,113,McLean,,40.70548,-88.660161,,,test,plugged,plug,4661,1965-09-28,,1966-03-04,,1194,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00441,Taylor 1-A ML-5,Taylor 1-A,ML-5,"Vickery Drlg. Co., Inc.",113,McLean,,40.577462,-88.943562,,,test,plugged,plug,,,,1967-01-01,,1402,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00442,BH-2,,BH-2,"Vickery Drlg. Co., Inc.",113,McLean,,40.524845,-88.971124,,,test,plugged,plug,5751,1967-03-09,,1967-03-01,,1375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00443,BH-1,,BH-1,"Vickery Drlg. Co., Inc.",113,McLean,,40.62039,-88.931409,,,test,plugged,plug,5742,1967-03-06,,1967-03-01,,1343,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00444,BH-3,,BH-3,"Vickery Drlg. Co., Inc.",113,McLean,,40.619939,-88.897982,,,test,plugged,plug,5773,1967-04-10,,1967-04-01,,1413,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00445,BH-6,,BH-6,"Vickery Drlg. Co., Inc.",113,McLean,,40.6031,-88.889101,,,test,plugged,plug,5801,1967-05-15,,1967-05-01,,657,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00446,BH-5,,BH-5,"Vickery Drlg. Co., Inc.",113,McLean,,40.598586,-88.925761,,,test,plugged,plug,5796,1967-05-03,,1967-05-01,,724,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00447,BH-4,,BH-4,"Vickery Drlg. Co., Inc.",113,McLean,,40.58303,-88.885768,,,test,plugged,plug,5786,1967-04-24,,1967-05-01,,1417,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00448,BK-1,,BK-1,"Vickery Drlg. Co., Inc.",113,McLean,,40.710407,-88.890599,,,test,plugged,plug,5755,1967-03-13,,1967-04-12,,1206,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00449,ML-6,,ML-6,"Vickery Drlg. Co., Inc.",113,McLean,,40.67268,-88.919394,,,test,plugged,plug,,,,1967-01-19,,1117,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00450,"Wahls, E. 1","Wahls, E.",1,Peoples Gas & Coke Co.,113,McLean,,40.676,-88.660066,,,test,plugged,plug,4662,1965-09-28,,1966-06-04,,1070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00451,"Scott, F. W. 1","Scott, F. W.",1,Midwest Oil & Gas,113,McLean,,40.410431,-88.649481,,,other,dry,plug,146,1967-02-07,,1967-05-23,,1140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00452,"Cusey, Owen 1","Cusey, Owen",1,"Dodge, J. U.",113,McLean,,40.313173,-88.898556,,,other,dry,plug,810,1967-06-23,,1967-07-20,,1085,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00453,"Shaffer,Ivan 1","Shaffer,Ivan",1,"Russell, Alva B.",113,McLean,,40.375222,-88.902008,,,other,dry,plug,996,1967-07-27,,1967-08-05,,1146,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00454,BH-8,,BH-8,"Vickery Drlg. Co., Inc.",113,McLean,,40.57642,-88.929241,,,test,plugged,plug,5806,1967-05-22,,1967-06-01,,605,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00455,BH-11,,BH-11,"Vickery Drlg. Co., Inc.",113,McLean,,40.55033,-88.992426,,,test,plugged,plug,5842,1967-06-02,,1967-06-01,,1404,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00456,BH-10,,BH-10,"Vickery Drilling Co., Inc.",113,McLean,,40.561352,-88.935447,,,test,plugged,plug,5840,1967-06-02,,1967-06-01,,618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00457,BH-13,,BH-13,"Vickery Drlg. Co., Inc.",113,McLean,,40.566923,-88.902188,,,test,plugged,plug,5849,1967-06-08,,1967-06-01,,781,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00458,BH-12,,BH-12,"Vickery Drlg. Co., Inc.",113,McLean,,40.531963,-88.924505,,,test,plugged,plug,5841,1967-06-02,,1967-06-01,,838,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00459,Bk-4,,Bk-4,"Vickery Drlg. Co., Inc.",113,McLean,,40.653223,-88.936989,,,test,plugged,plug,5851,1967-06-12,,1967-06-29,,523,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00460,BH-15,,BH-15,"Vickery Drlg. Co., Inc.",113,McLean,,40.605533,-88.944976,,,test,plugged,plug,5854,1967-06-12,,1967-06-01,,784,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00461,BH-14,,BH-14,"Vickery Drlg. Co., Inc.",113,McLean,,40.57964,-89.003088,,,test,plugged,plug,5848,1967-06-08,,1967-06-01,,804,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00462,BH-7,,BH-7,"Vickery Drlg. Co., Inc.",113,McLean,,40.583623,-88.980149,,,test,plugged,plug,5803,1967-05-15,,1967-05-01,,691,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00463,BH-9,,BH-9,"Vickery Drlg. Co., Inc.",113,McLean,,40.593035,-88.903266,,,test,plugged,plug,5807,1967-05-22,,1967-06-01,,684,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00464,BH-21,,BH-21,"Vickery Drlg. Co., Inc.",113,McLean,,40.566934,-88.944815,,,test,plugged,plug,5919,1967-07-27,,1967-08-01,,609,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00465,BH-20,,BH-20,"Vickery Drlg. Co., Inc.",113,McLean,,40.570807,-88.967006,,,test,plugged,plug,5918,1967-07-27,,1967-08-01,,660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00466,BH-23,,BH-23,"Vickery Drlg. Co., Inc.",113,McLean,,40.591271,-88.94644,,,test,plugged,plug,5935,1967-08-14,,1967-08-01,,755,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00467,BK-29,,BK-29,"Vickery Drlg. Co., Inc.",113,McLean,,40.716847,-88.938555,,,test,plugged,plug,5926,1967-08-04,,1967-08-14,,463,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00468,BK-34,,BK-34,"Vickery Drlg. Co., Inc.",113,McLean,,40.723796,-88.949152,,,test,plugged,plug,5931,1967-08-04,,1967-08-15,,1301,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00469,BK-30,,BK-30,"Vickery Drlg. Co., Inc.",113,McLean,,40.732222,-88.890791,,,test,plugged,plug,5927,1967-08-04,,1967-08-20,,478,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00470,BK-31,,BK-31,"Vickery Drlg. Co., Inc.",113,McLean,,40.732631,-88.871805,,,test,plugged,plug,5928,1967-08-04,,1967-08-16,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00471,BK-32,,BK-32,"Vickery Drlg. Co., Inc.",113,McLean,,40.717981,-88.871565,,,test,plugged,plug,5929,1967-08-04,,1967-08-18,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00472,BK-33,,BK-33,"Vickery Drlg. Co., Inc.",113,McLean,,40.702883,-88.880874,,,test,plugged,plug,5930,1967-08-04,,1967-08-22,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00473,BH-16,,BH-16,"Vickery Drlg. Co., Inc.",113,McLean,,40.544378,-88.96325,,,test,plugged,plug,5855,1967-06-12,,1967-07-01,,763,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00474,BK-24,,BK-24,"Vickery Drlg. Co., Inc.",113,McLean,,40.663075,-88.930029,,,test,plugged,plug,5925,1967-08-04,,1967-08-01,,448,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00475,BK-12,,BK-12,"Vickery Drlg. Co., Inc.",113,McLean,,40.629621,-88.966386,,,test,plugged,plug,5880,1967-06-29,,1967-07-01,,1333,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00476,BK-25,,BK-25,"Vickery Drlg. Co., Inc.",113,McLean,,40.657418,-88.909325,,,test,plugged,plug,5920,1967-07-31,,1957-08-01,,472,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00477,BK-6,,BK-6,"Vickery Drlg. Co., Inc.",113,McLean,,40.647504,-88.899072,,,test,plugged,plug,5853,1967-06-12,,1967-07-01,,684,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00478,BH-19,,BH-19,"Vickery Drlg. Co., Inc.",113,McLean,,40.619656,-88.913185,,,test,plugged,plug,5876,1967-06-26,,1967-07-01,,695,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00479,BH-17,,BH-17,"Vickery Drlg. Co., Inc.",113,McLean,,40.590981,-88.919266,,,test,plugged,plug,5917,1967-07-27,,1967-08-01,,744,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00480,BK-11,,BK-11,"Vickery Drlg. Co., Inc.",113,McLean,,40.702563,-88.957217,,,test,plugged,plug,5879,1967-06-29,,1967-08-04,,1117,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00481,BK-18,,BK-18,"Vickery Drlg. Co., Inc.",113,McLean,,40.702324,-88.93789,,,test,plugged,plug,5900,1967-07-17,,1967-08-06,,447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00482,BK-10,,BK-10,"Vickery Drlg. Co., Inc.",113,McLean,,40.709564,-88.928862,,,test,plugged,plug,5878,1967-06-29,,1967-07-28,,1245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00483,BK-15,,BK-15,"Vickery Drlg. Co., Inc.",113,McLean,,40.687875,-88.947122,,,test,plugged,plug,5898,1967-07-12,,1967-07-21,,456,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00484,BK-8,,BK-8,"Vickery Drlg. Co., Inc.",113,McLean,,40.691331,-88.928244,,,test,plugged,plug,5869,1967-06-21,,1967-07-17,,538,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00485,BK-23,,BK-23,"Vickery Drlg. Co., Inc.",113,McLean,,40.680626,-88.92801,,,test,plugged,plug,5910,1967-07-20,,1967-08-08,,443,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00486,BK-9,,BK-9,"Vickery Drlg. Co., Inc.",113,McLean,,40.672592,-88.966022,,,test,plugged,plug,5875,1967-06-26,,1967-07-20,,1126,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00487,BK-3,,BK-3,"Vickery Drlg. Co., Inc.",113,McLean,,40.676649,-88.942991,,,test,active,well,5809,1967-05-22,,1967-05-29,,410,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00488,BK-21,,BK-21,"Vickery Drlg. Co., Inc.",113,McLean,,40.71741,-88.900102,,,test,plugged,plug,5908,1967-07-20,,1967-08-01,,493,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00489,BK-14,,BK-14,"Vickery Drlg. Co., Inc.",113,McLean,,40.722598,-88.919344,,,test,plugged,plug,5864,1967-07-10,,1967-07-19,,478,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00490,BK-27,,BK-27,"Vickery Drlg. Co., Inc.",113,McLean,,40.717156,-88.918966,,,test,plugged,plug,5913,1967-07-25,,1967-08-01,,463,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00491,BK-13,,BK-13,"Vickery Drlg. Co., Inc.",113,McLean,,40.69533,-88.918769,,,test,plugged,plug,5904,1967-07-19,,1967-07-23,,493,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00492,BK-16,,BK-16,"Vickery Drlg. Co., Inc.",113,McLean,,40.709887,-88.909488,,,test,plugged,plug,5902,1967-07-17,,1967-07-27,,476,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00493,BK-17,,BK-17,"Vickery Drlg. Co., Inc.",113,McLean,,40.702508,-88.918697,,,test,plugged,plug,5901,1967-07-17,,1967-07-29,,478,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00494,BK-26,,BK-26,"Vickery Drlg. Co., Inc.",113,McLean,,40.70971,-88.918894,,,test,plugged,plug,5912,1967-07-25,,1967-08-16,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00495,BK-2,,BK-2,"Vickery Drlg. Co., Inc.",113,McLean,,40.699287,-88.899448,,,test,plugged,plug,5808,1967-05-22,,1967-07-02,,1043,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00496,BK-20,,BK-20,"Vickery Drlg. Co., Inc.",113,McLean,,40.691882,-88.899331,,,test,plugged,plug,5907,1967-07-20,,1967-08-03,,493,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00497,BK-7,,BK-7,"Vickery Drlg. Co., Inc.",113,McLean,,40.684181,-88.909045,,,test,plugged,plug,5868,1967-06-21,,1967-07-06,,403,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00498,BK-19,,BK-19,"Vickery Drlg. Co., Inc.",113,McLean,,40.678928,-88.918131,,,test,plugged,plug,5906,1967-07-20,,1967-07-25,,448,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00499,BK-22,,BK-22,"Vickery Drlg. Co., Inc.",113,McLean,,40.673187,-88.899294,,,test,plugged,plug,5909,1967-07-20,,1967-08-06,,537,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00500,BK-5,,BK-5,"Vickery Drlg. Co., Inc.",113,McLean,,40.674008,-88.884974,,,test,plugged,plug,5852,1967-06-12,,1967-07-11,,1163,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00501,Wagner 1,Wagner,1,Northern Basin Oil,113,McLean,,40.367959,-88.894747,,,other,dry,plug,1179,1967-08-29,,1967-09-13,,1620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00509,Adams 5,Adams,5,Northern Basin Oil,113,McLean,,40.371601,-88.894798,,,other,dry,plug,,,,1969-12-18,,885,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00510,BK-28,,BK-28,"Vickery Drlg. Co., Inc.",113,McLean,,40.731728,-88.919532,,,test,plugged,plug,5914,1967-07-25,,1967-08-01,,477,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00511,BH-24,,BH-24,"Vickery Drlg. Co., Inc.",113,McLean,,40.57635,-88.958511,,,test,plugged,plug,5934,1967-08-14,,1967-08-01,,640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00512,BK-38,,BK-38,"Vickery Drlg. Co., Inc.",113,McLean,,40.649919,-88.955609,,,test,plugged,plug,5941,1967-08-16,,1967-08-01,,623,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00513,BH-22,,BH-22,"Vickery Drlg. Co., Inc.",113,McLean,,40.583972,-88.935059,,,test,plugged,plug,5937,1967-08-16,,1967-08-01,,767,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00514,BK-37,,BK-37,"Vickery Drlg. Co., Inc.",113,McLean,,40.740125,-88.873572,,,test,plugged,plug,,,,1967-08-27,,1251,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00515,BK-35,,BK-35,"Vickery Drlg. Co., Inc.",113,McLean,,40.667859,-88.925366,,,test,plugged,plug,5938,1967-08-16,,1967-08-20,,396,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00516,BK-36,,BK-36,"Vickery Drlg. Co., Inc.",113,McLean,,40.674429,-88.922749,,,test,plugged,plug,5939,1967-08-16,,1967-08-24,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00517,BH-25,,BH-25,"Vickery Drlg. Co., Inc.",113,McLean,,40.564906,-88.998961,,,test,plugged,plug,5954,1967-09-11,,1967-09-01,,820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00518,BH-26,,BH-26,"Vickery Drlg. Co., Inc.",113,McLean,,40.594767,-88.988444,,,test,plugged,plug,5975,1967-10-09,,1967-10-01,,980,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00519,BH-18,,BH-18,"Vickery Drlg. Co., Inc.",113,McLean,,40.583508,-89.022446,,,test,plugged,plug,5953,1967-09-11,,1967-09-01,,1458,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00520,BK-44,,BK-44,"Vickery Drlg. Co., Inc.",113,McLean,,40.634471,-88.920838,,,test,plugged,plug,5945,1967-08-16,,1967-09-01,,638,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00521,BK-42,,BK-42,"Vickery Drlg. Co., Inc.",113,McLean,,40.7314,-88.938752,,,test,plugged,plug,5943,1967-08-16,,1967-09-03,,485,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00522,BK-43,,BK-43,"Vickery Drlg. Co., Inc.",113,McLean,,40.739601,-88.919002,,,test,plugged,plug,5944,1967-08-16,,1967-09-11,,1225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00523,BK-41,,BK-41,"Vickery Drlg. Co., Inc.",113,McLean,,40.718189,-88.861893,,,test,plugged,plug,5936,1967-08-14,,1967-09-01,,1065,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00524,BK-39,,BK-39,"Vickery Drlg. Co., Inc.",113,McLean,,40.696669,-88.899387,,,test,plugged,plug,,,,1967-09-12,,773,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00525,BK-40,,BK-40,"Vickery Drlg. Co., Inc.",113,McLean,,40.673048,-88.922529,,,test,plugged,plug,,,,1967-08-30,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00528,"Anderson, J. 1","Anderson, J.",1,Northern Illinois Gas Company,113,McLean,,40.666307,-88.92231,,,test,active,well,64489,2015-03-12,,2016-06-14,,4062,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00533,Funk 1,Funk,1,owner,113,McLean,,40.708017,-88.918597,,,test,active,well,158,1968-02-28,,1968-04-03,,3871,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00534,"Cleary, R. 1","Cleary, R.",1,Northern Illinois Gas Co.,113,McLean,,40.72068,-88.938756,,,test,active,well,1814,1967-12-13,,,,3949,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00535,Houck 1,Houck,1,Northern Illinois Gas Co.,113,McLean,,40.703793,-88.919125,,,test,active,well,46049,1991-09-12,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00536,Furrow 1,Furrow,1,Northern Illinois Gas Co.,113,McLean,,40.684196,-88.922856,,,storage,active,oth,72,1968-02-05,,,,3896,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00537,BH-27,,BH-27,"Vickery Drlg. Co., Inc.",113,McLean,,40.569309,-88.940038,,,test,plugged,plug,6026,1968-03-11,,1968-03-01,,624,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00538,BH-30,,BH-30,"Vickery Drlg. Co., Inc.",113,McLean,,40.576259,-88.977512,,,test,plugged,plug,6034,1968-04-02,,1968-04-01,,670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00539,BH-29,,BH-29,"Vickery Drlg. Co., Inc.",113,McLean,,40.606211,-88.97452,,,test,plugged,plug,6028,1968-03-14,,1968-03-01,,940,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00540,BK-48,,BK-48,"Vickery Drlg. Co., Inc.",113,McLean,,40.666067,-88.923961,,,test,plugged,plug,6033,1968-04-02,,1968-04-01,,995,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00541,BH-28,,BH-28,"Vickery Drlg. Co., Inc.",113,McLean,,40.583652,-88.902891,,,test,plugged,plug,6027,1968-03-11,,1968-03-01,,710,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00542,BK-47,,BK-47,"Vickery Drlg. Co., Inc.",113,McLean,,40.70937,-88.937818,,,test,plugged,plug,6022,1968-03-01,,1968-03-13,,1035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00543,BK-45,,BK-45,"Vickery Drlg. Co., Inc.",113,McLean,,40.691462,-88.918852,,,test,plugged,plug,6020,1968-02-19,,1968-03-19,,984,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00544,BK-46,,BK-46,"Vickery Drlg. Co., Inc.",113,McLean,,40.676549,-88.927631,,,test,plugged,plug,6021,1968-03-01,,1968-03-07,,900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00546,"Sutter, Roy 1","Sutter, Roy",1,"Sagle, Albert",113,McLean,,40.317059,-88.611397,,,other,dry,plug,545,1968-06-03,,1968-06-15,,1245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00547,"Becker, Wesley 1","Becker, Wesley",1,"Miller & Pieroni, Etal",113,McLean,,40.40961,-89.11038,,,other,dry,plug,515,1968-05-27,,1968-06-25,,1360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00548,Prosser 3-A,Prosser,3-A,Northern Basin Oil,113,McLean,,40.367966,-88.897258,,,other,dry,plug,,,,1971-11-22,,940,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00549,CHE-1,,CHE-1,"Vickery Drlg. Co., Inc.",113,McLean,,40.708167,-88.756198,,,test,plugged,plug,6056,1968-06-07,,1968-06-15,,1055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00550,CHE-2,,CHE-2,"Vickery Drlg. Co., Inc.",113,McLean,,40.71288,-88.640982,,,test,plugged,plug,6058,1968-06-14,,1968-06-21,,1027,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00551,Furrow 4,Furrow,4,Northern Illinois Gas Co.,113,McLean,,40.677259,-88.923266,,,test,active,well,630,1968-06-13,,,,3393,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00552,CLK-1,,CLK-1,"Vickery Drlg. Co., Inc.",113,McLean,,40.624849,-88.829094,,,test,plugged,plug,6062,1968-06-24,,1968-07-01,,1033,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00553,CLK-2,,CLK-2,"Vickery Drlg. Co., Inc.",113,McLean,,40.660131,-88.8415,,,test,plugged,plug,6059,1968-06-17,,1968-06-01,,1180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00554,CLK-3,,CLK-3,"Vickery Drlg. Co., Inc.",113,McLean,,40.610822,-88.793241,,,test,plugged,plug,6092,1968-07-22,,1968-07-31,,619,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00555,CLK-4,,CLK-4,"Vickery Drlg. Co., Inc.",113,McLean,,40.632262,-88.793239,,,test,plugged,plug,6093,1968-07-22,,1968-08-04,,1147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00556,CLK-5,,CLK-5,"Vickery Drlg. Co., Inc.",113,McLean,,40.59621,-88.765477,,,test,plugged,plug,,,,1968-08-12,,1184,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00557,CLk-10,,CLk-10,"Vickery Drlg. Co., Inc.",113,McLean,,40.665323,-88.783586,,,test,plugged,plug,6096,1968-07-30,,1968-08-01,,1100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00559,"Anderson, O. 1","Anderson, O.",1,owner,113,McLean,,40.651232,-88.920976,,,test,active,well,997,1968-08-22,,1968-08-17,,4021,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00560,Hitch 2,Hitch,2,Northern Illinois Gas Co.,113,McLean,,40.691593,-88.933418,,,storage,active,oth,1092,1968-09-09,,1968-09-01,,3904,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00561,"Hitch, H. 1","Hitch, H.",1,Northern Illinois Gas Co.,113,McLean,,40.67995,-88.948012,,,test,active,well,688,1968-06-24,,1968-07-26,,3949,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00562,Furrow 2,Furrow,2,Northern Illinois Gas Co.,113,McLean,,40.677121,-88.923263,,,storage,active,oth,394,1968-05-03,,1968-05-01,,4071,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00563,Furrow 3,Furrow,3,Northern Illinois Gas Co.,113,McLean,,40.680163,-88.927586,,,injection,active,swd,557,1968-06-05,,,,3823,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00564,"Punke, C. 1","Punke, C.",1,Northern Illinois Gas Co.,113,McLean,,40.67718,-88.904405,,,test,active,well,278,1968-04-09,,1968-05-01,,4123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00565,CLK-8,,CLK-8,"Vickery Drlg. Co., Inc.",113,McLean,,40.659878,-88.784164,,,test,plugged,plug,6095,1968-07-30,,1968-08-01,,571,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00566,CLK-7,,CLK-7,"Vickery Drlg. Co., Inc.",113,McLean,,40.619039,-88.86502,,,test,plugged,plug,6097,1968-07-30,,1968-08-01,,600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00567,CLK-13,,CLK-13,"Vickery Drlg. Co., Inc.",113,McLean,,40.574566,-88.807889,,,test,plugged,plug,6102,1968-08-09,,1968-09-01,,659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00568,CLK-9,,CLK-9,"Vickery Drlg. Co., Inc.",113,McLean,,40.637723,-88.716603,,,test,plugged,plug,6101,1968-08-09,,1968-08-01,,1142,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00570,"Slade, Martha 1","Slade, Martha",1,"Haines, D. C.",113,McLean,,40.413873,-88.537486,,,other,dry,plug,1177,1968-09-24,,1968-10-04,,1110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00573,CLK-12,,CLK-12,"Vickery Drlg. Co., Inc.",113,McLean,,40.559289,-88.745313,,,test,plugged,plug,6119,1968-09-25,,1968-10-01,,1085,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00574,CLK-11,,CLK-11,"Vickery Drlg. Co., Inc.",113,McLean,,40.59315,-88.693313,,,test,plugged,plug,6118,1968-09-25,,1968-10-01,,1390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00612,"Schlosser, F. 1","Schlosser, F.",1,owner,113,McLean,,40.583952,-88.902671,,,test,active,well,996,1968-08-22,,1968-09-05,,4257,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00616,Carden 1,Carden,1,Northern Illinois Gas Co.,113,McLean,,40.534681,-88.963571,,,test,active,well,1100,1968-09-09,,,,4278,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00617,"Wallace, Benjamin 1","Wallace, Benjamin",1,DePoister Drilling Co.,113,McLean,,40.462259,-88.817024,,,other,dry,plug,,,,1968-08-22,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00620,CLK-14,,CLK-14,"Vickery Drlg. Co., Inc.",113,McLean,,40.643142,-88.865549,,,test,plugged,plug,6110,1968-08-27,,1968-09-01,,587,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00624,"Rader, Harry 1","Rader, Harry",1,"Lucas, R. H.",113,McLean,,40.529155,-89.045168,,,other,dry,plug,477,1969-06-05,,1969-06-16,,1182,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00626,Stephens 1,Stephens,1,owner,113,McLean,,40.580173,-88.983131,,,test,active,well,1512,1968-11-20,,1968-11-24,,4192,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00627,CLK-15,,CLK-15,"Vickery Drlg. Co., Inc.",113,McLean,,40.650924,-88.882176,,,test,plugged,plug,6187,1969-05-01,,1969-05-01,,1112,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00628,CLK-20,,CLK-20,"Vickery Drlg. Co., Inc.",113,McLean,,40.560043,-88.845665,,,test,plugged,plug,6192,1969-05-06,,1969-05-01,,1307,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00629,CLK-19,,CLK-19,"Vickery Drlg. Co., Inc.",113,McLean,,40.62927,-88.836724,,,test,plugged,plug,6191,1969-05-06,,1969-05-01,,482,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00630,CLK-18,,CLK-18,"Vickery Drlg. Co., Inc.",113,McLean,,40.626403,-88.812693,,,test,plugged,plug,6190,1969-05-06,,1969-05-01,,507,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00631,CLK-21,,CLK-21,"Vickery Drlg. Co., Inc.",113,McLean,,40.601703,-88.826459,,,test,plugged,plug,6193,1969-05-06,,1969-05-01,,542,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00632,CLK-16,,CLK-16,"Vickery Drlg. Co., Inc.",113,McLean,,40.642734,-88.800108,,,test,plugged,plug,6189,1969-05-06,,1969-05-01,,554,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00633,CLK-22,,CLK-22,"Vickery Drlg. Co., Inc.",113,McLean,,40.604283,-88.863263,,,test,plugged,plug,6194,1969-05-06,,1969-05-01,,662,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00634,CLK-17,,CLK-17,"Vickery Drlg. Co., Inc.",113,McLean,,40.590196,-88.845546,,,test,plugged,plug,6188,1969-05-02,,1969-05-01,,1224,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00635,BH-32,,BH-32,"Vickery Drlg. Co., Inc.",113,McLean,,40.561775,-88.963487,,,test,plugged,plug,6198,1969-05-12,,1969-05-01,,1174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00636,BH-31,,BH-31,"Vickery Drlg. Co., Inc.",113,McLean,,40.554407,-88.973177,,,test,plugged,plug,6197,1969-05-12,,1969-05-01,,777,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00637,BH-33,,BH-33,"Vickery Drlg. Co., Inc.",113,McLean,,40.568999,-88.953445,,,test,plugged,plug,6199,1969-05-12,,1969-05-01,,640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00638,CLK-23,,CLK-23,"Vickery Drlg. Co., Inc.",113,McLean,,40.530372,-88.785315,,,test,plugged,plug,6196,1969-05-12,,1969-05-01,,1262,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00639,CLK-29,,CLK-29,"Vickery Drlg. Co., Inc.",113,McLean,,40.580428,-88.75253,,,test,plugged,plug,6208,1969-05-23,,1969-06-04,,604,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00640,CLK-34,,CLK-34,"Vickery Drlg. Co., Inc.",113,McLean,,40.610525,-88.776457,,,test,plugged,plug,6223,1969-06-09,,1969-06-19,,1121,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00641,CLK-27,,CLK-27,"Vickery Drlg. Co., Inc.",113,McLean,,40.612381,-88.745208,,,test,plugged,plug,6217,1969-06-09,,1969-06-11,,527,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00642,CLK-30,,CLK-30,"Vickery Drlg. Co., Inc.",113,McLean,,40.610148,-88.715116,,,test,plugged,plug,6219,1969-06-09,,1969-06-16,,622,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00643,CLK-33,,CLK-33,"Vickery Drlg. Co., Inc.",113,McLean,,40.535128,-88.745363,,,test,plugged,plug,6222,1969-06-09,,1969-06-01,,602,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00644,CLK-28,,CLK-28,"Vickery Drlg. Co., Inc.",113,McLean,,40.577523,-88.719046,,,test,plugged,plug,6218,1969-06-09,,1969-06-13,,645,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00645,CLK-35,,CLK-35,"Vickery Drlg. Co., Inc.",113,McLean,,40.48725,-88.745003,,,test,plugged,plug,6228,1969-06-13,,1969-06-01,,1376,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00646,BH-34,,BH-34,"Vickery Drlg. Co., Inc.",113,McLean,,40.592908,-88.961718,,,test,plugged,plug,6224,1969-06-09,,1969-06-01,,736,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00647,CLK-32,,CLK-32,"Vickery Drlg. Co., Inc.",113,McLean,,40.603238,-88.756135,,,test,plugged,plug,,,,1969-06-01,,494,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00648,CLK-31,,CLK-31,"Vickery Drlg. Co., Inc.",113,McLean,,40.647055,-88.87049,,,test,plugged,plug,6220,1969-06-09,,1969-06-01,,561,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00649,CLK-37,,CLK-37,"Vickery Drlg. Co., Inc.",113,McLean,,40.545047,-88.733341,,,test,plugged,plug,6230,1969-06-13,,1969-06-01,,1170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00656,Grimes 1,Grimes,1,Northern Illinois Gas Co.,113,McLean,,40.572524,-88.944354,,,injection,active,swd,880,1968-07-29,,1968-08-03,,4234,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00657,CLK-26,,CLK-26,"Vickery Drlg. Co., Inc.",113,McLean,,40.524704,-88.745083,,,test,plugged,plug,6203,1969-05-15,,1969-06-01,,602,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00658,CLK-36,,CLK-36,"Vickery Drlg. Co., Inc.",113,McLean,,40.646132,-88.827239,,,test,plugged,plug,6229,1969-06-13,,1969-06-01,,527,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00661,CLK-40,,CLK-40,"Vickery Drlg. Co., Inc.",113,McLean,,40.505908,-88.745475,,,test,plugged,plug,6252,1969-07-03,,1969-07-01,,702,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00662,CLK-39,,CLK-39,"Vickery Drlg. Co., Inc.",113,McLean,,40.501412,-88.787197,,,test,plugged,plug,6251,1969-07-03,,1969-07-01,,781,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00663,CLK-42,,CLK-42,"Vickery Drlg. Co., Inc.",113,McLean,,40.641391,-88.818825,,,test,plugged,plug,6267,1969-07-16,,1969-07-01,,492,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00664,CLK-41,,CLK-41,"Vickery Drlg. Co., Inc.",113,McLean,,40.655195,-88.798873,,,test,plugged,plug,6266,1969-07-16,,1969-07-01,,1154,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00665,CLK-38,,CLK-38,"Vickery Drlg. Co., Inc.",113,McLean,,40.574388,-88.78443,,,test,plugged,plug,6250,1969-07-03,,1969-07-11,,1166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00672,"Rathbun, F. 1","Rathbun, F.",1,Peoples Gas & Coke Co.,113,McLean,,40.713734,-88.592938,,,test,plugged,plug,6210,1969-05-26,,1969-09-26,,980,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00673,CLK-43,,CLK-43,"Vickery Drlg. Co., Inc.",113,McLean,,40.596024,-88.807649,,,test,plugged,plug,6268,1969-07-16,,1969-07-01,,1102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00674,CLK-6,,CLK-6,"Vickery Drlg. Co., Inc.",113,McLean,,40.66329,-88.716943,,,test,plugged,plug,6299,1969-08-25,,1969-10-01,,1135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00675,CLK-45,,CLK-45,"Vickery Drlg. Co., Inc.",113,McLean,,40.646591,-88.756223,,,test,plugged,plug,6300,1969-08-25,,1969-09-01,,1127,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00676,C#K-44,,C#K-44,"Vickery Drlg. Co., Inc.",113,McLean,,40.6248,-88.745743,,,test,plugged,plug,6308,1969-09-04,,1969-09-01,,1300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00678,"Henning, M. M. 1","Henning, M. M.",1,Peoples Gas & Coke Co.,113,McLean,,40.698816,-88.6269,,,test,plugged,plug,6213,1969-06-02,,1969-10-02,,1048,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00679,"Brady, G. 1","Brady, G.",1,Peoples Gas & Coke Co.,113,McLean,,40.727915,-88.622942,,,test,plugged,plug,6211,1969-05-26,,1969-10-07,,970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00680,"Winterland, C. 1","Winterland, C.",1,Peoples Gas & Coke Co.,113,McLean,,40.677628,-88.602076,,,test,plugged,plug,6330,1969-10-06,,1969-10-11,,1110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00682,"Winterland, C. 2","Winterland, C.",2,Peoples Gas & Coke Co.,113,McLean,,40.658088,-88.579909,,,test,plugged,plug,6335,1969-10-14,,1969-10-28,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00684,"Bielfeldt, E. 1","Bielfeldt, E.",1,Peoples Gas & Coke Co.,113,McLean,,40.587537,-88.54979,,,test,plugged,plug,6350,1969-10-23,,1969-11-05,,1336,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00685,"Smith, M. 1","Smith, M.",1,Peoples Gas & Coke Co.,113,McLean,,40.456731,-88.593532,,,test,plugged,plug,6365,1969-10-31,,1969-11-01,,1010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00687,"Bane, W. 1","Bane, W.",1,Peoples Gas & Coke Co.,113,McLean,,40.456733,-88.67448,,,test,plugged,plug,6368,1969-11-07,,1969-11-01,,965,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00688,"O'Neall, G. 1","O'Neall, G.",1,Peoples Gas & Coke Co.,113,McLean,,40.457347,-88.763675,,,test,plugged,plug,6372,1969-11-13,,1969-11-24,,887,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00689,CLK-24,,CLK-24,"Vickery Drlg. Co., Inc.",113,McLean,,40.559419,-88.762441,,,test,plugged,plug,6201,1969-05-15,,1969-05-01,,582,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00690,CLK-47,,CLK-47,"Vickery Drlg. Co., Inc.",113,McLean,,40.54817,-88.745322,,,test,plugged,plug,6328,1969-10-06,,1969-10-01,,1105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00691,CLK-25,,CLK-25,"Vickery Drlg. Co., Inc.",113,McLean,,40.541156,-88.76427,,,test,plugged,plug,6202,1969-05-15,,1969-05-01,,598,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00692,CLK-48,,CLK-48,"Vickery Drlg. Co., Inc.",113,McLean,,40.522735,-88.71705,,,test,plugged,plug,6342,1969-10-17,,1969-10-01,,711,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00693,CLK-46,,CLK-46,"Vickery Drlg. Co., Inc.",113,McLean,,40.591711,-88.726816,,,test,plugged,plug,6324,1969-10-01,,1969-10-09,,1135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00694,CLK-49,,CLK-49,"Vickery Drlg. Co., Inc.",113,McLean,,40.588456,-88.752838,,,test,plugged,plug,6334,1969-10-10,,1969-10-20,,1081,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00698,BK-49,,BK-49,Northern Illinois Gas Co.,113,McLean,,40.72409,-88.923788,,,test,plugged,plug,6373,1969-11-17,,1969-11-24,,1220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00699,CLK-50,,CLK-50,"Vickery Drlg. Co., Inc.",113,McLean,,40.636024,-88.745747,,,test,plugged,plug,6353,1969-10-24,,1969-11-01,,1288,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00700,CLK-51,,CLK-51,Northern Illinois Gas Co.,113,McLean,,40.603181,-88.755828,,,test,plugged,plug,6354,1969-10-24,,1969-11-07,,1098,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00701,"Fortner, E. 1","Fortner, E.",1,owner,113,McLean,,40.590884,-88.944058,,,test,active,well,1390,1968-10-29,,1968-10-29,,4265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00702,"Hougham, L. 1","Hougham, L.",1,Peoples Gas & Coke Co.,113,McLean,,40.413098,-88.61229,,,test,plugged,plug,6376,1969-11-24,,1969-12-01,,1045,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00709,"Sutter, A. 1","Sutter, A.",1,Peoples Gas & Coke Co.,113,McLean,,40.505003,-88.764423,,,test,plugged,plug,6397,1969-12-09,,1969-12-01,,722,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00710,"Warsaw, G. 1","Warsaw, G.",1,Peoples Gas & Coke Co.,113,McLean,,40.437302,-88.526789,,,test,plugged,plug,6399,1969-12-09,,1969-12-01,,1020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00711,"Kerber, J. B. 1","Kerber, J. B.",1,Peoples Gas & Coke Co.,113,McLean,,40.523229,-88.783964,,,test,plugged,plug,6405,1969-12-19,,1969-12-01,,725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00713,"Stone, R. 1","Stone, R.",1,Peoples Gas & Coke Co.,113,McLean,,40.486588,-88.751934,,,test,plugged,plug,6407,1969-12-29,,1943-08-01,,769,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00714,"Hopt, E. 1","Hopt, E.",1,Peoples Gas & Coke Co.,113,McLean,,40.515505,-88.730891,,,test,plugged,plug,6406,1969-12-29,,1970-01-01,,800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00715,Grimes 2,Grimes,2,Northern Illinois Gas Co.,113,McLean,,40.569298,-88.93951,,,injection,active,swd,771,1969-08-14,,,,4100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00716,Grimes 3,Grimes,3,owner,113,McLean,,40.572359,-88.944348,,,test,active,well,772,1969-08-14,,1969-08-30,,3674,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00717,Bates 2,Bates,2,Northern Illinois Gas Co.,113,McLean,,40.572886,-88.954562,,,storage,active,oth,609,1969-07-09,,1969-08-03,,4135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00718,Bates 1,Bates,1,owner,113,McLean,,40.560962,-89.00264,,,test,plugged,plug,173,1969-03-27,,1969-05-18,,4350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00719,Hoopes 1,Hoopes,1,owner,113,McLean,,40.555712,-88.924818,,,test,active,well,276,1969-04-22,,1969-06-26,,4275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00720,"Beier, A. 1","Beier, A.",1,Peoples Gas & Coke Co.,113,McLean,,40.530414,-88.754784,,,test,plugged,plug,6409,1970-01-06,,1970-01-01,,598,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00738,Berenz 1,Berenz,1,owner,113,McLean,,40.649902,-88.871869,,,test,plugged,plug,1038,1969-10-14,,1969-01-01,,4112,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00741,"Cooke, E. W. 1","Cooke, E. W.",1,Northern Illinois Gas Co.,113,McLean,,40.625266,-88.827243,,,storage,active,oth,1222,1969-12-01,,1970-01-01,,4215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00742,Pyne 1,Pyne,1,Northern Illinois Gas Co.,113,McLean,,40.626106,-88.836867,,,storage,active,oth,872,1969-09-04,,1969-10-16,,4002,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00743,Cooke 3,Cooke,3,Northern Illinois Gas Co.,113,McLean,,40.625475,-88.832025,,,storage,active,oth,,,,1970-03-01,,4231,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00744,Cooke 2,Cooke,2,owner,113,McLean,,40.625337,-88.832022,,,test,active,well,92,1970-02-09,,,,3570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00745,"Moore, Mary J. 1","Moore, Mary J.",1,owner,113,McLean,,40.604945,-88.864763,,,test,active,well,1161,1969-11-13,,,,4195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00746,Gilmore 1,Gilmore,1,owner,113,McLean,,40.661892,-88.80045,,,test,active,well,873,1969-09-04,,1969-10-02,,4122,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00747,"Smith, J. D. 1","Smith, J. D.",1,Northern Illinois Gas Co.,113,McLean,,40.606245,-88.778029,,,test,active,well,1123,1969-11-03,,1969-11-13,,4125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00748,"Elbert, V. 1","Elbert, V.",1,Peoples Gas & Coke Co.,113,McLean,,40.553539,-88.745734,,,test,plugged,plug,6425,1970-04-28,,1970-05-01,,593,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00749,"Hefner, C. 1","Hefner, C.",1,Peoples Gas & Coke Co.,113,McLean,,40.573866,-88.750271,,,test,plugged,plug,6434,1970-05-05,,1970-05-14,,1064,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00750,"Heller, C. 1","Heller, C.",1,Peoples Gas & Coke Co.,113,McLean,,40.557088,-88.783914,,,test,plugged,plug,6433,1970-05-05,,1970-05-01,,629,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00751,"Jones, J. 1","Jones, J.",1,Peoples Gas & Coke Co.,113,McLean,,40.610398,-88.745722,,,test,plugged,plug,6438,1970-05-20,,1970-05-26,,537,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00752,"Malcom, J. G. 1","Malcom, J. G.",1,Peoples Gas & Coke Co.,113,McLean,,40.59184,-88.779884,,,test,plugged,plug,6445,1970-05-27,,1970-05-28,,557,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00771,Hitch 3,Hitch,3,Northern Illinois Gas Co.,113,McLean,,40.687986,-88.933121,,,storage,active,oth,1221,1969-12-01,,1970-04-01,,4036,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00772,"Wilson, Lloyd 1","Wilson, Lloyd",1,Northern Illinois Gas Co.,113,McLean,,40.688129,-88.928368,,,storage,active,oth,1220,1969-12-01,,1970-05-19,,4065,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00773,"Wilson, Lloyd 2","Wilson, Lloyd",2,Northern Illinois Gas Co.,113,McLean,,40.684415,-88.928283,,,storage,active,oth,1219,1969-12-01,,1970-06-12,,4050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00801,CLK-52,,CLK-52,Northern Illinois Gas Co.,113,McLean,,40.633007,-88.827512,,,test,plugged,plug,6589,1970-11-12,,1970-11-01,,1014,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00823,Reddel 1,Reddel,1,Northern Illinois Gas Co.,113,McLean,,40.565838,-88.93948,,,injection,active,swd,34,1971-01-14,,1971-05-01,,4305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00824,"Patton, V. 1","Patton, V.",1,owner,113,McLean,,40.701714,-88.956339,,,test,active,well,146,1971-03-10,,1971-04-26,,4130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00825,Grimes 4,Grimes,4,Northern Illinois Gas Co.,113,McLean,,40.572678,-88.939475,,,injection,active,swd,35,1971-01-14,,1971-02-01,,4309,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00826,Grimes 5,Grimes,5,Northern Illinois Gas Co.,113,McLean,,40.569293,-88.943077,,,injection,active,swd,36,1971-01-14,,1971-04-02,,4263,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00828,Furrow 5,Furrow,5,Northern Illinois Gas Co.,113,McLean,,40.687654,-88.923056,,,storage,active,oth,145,1971-03-10,,1971-05-01,,4092,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00838,"Hitch, H. 4","Hitch, H.",4,Northern Illinois Gas Co.,113,McLean,,40.694647,-88.933277,,,storage,active,oth,396,1971-05-25,,,,4068,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00846,"Hall, H. 1","Hall, H.",1,"Dodge, J. U.",113,McLean,,40.382412,-88.882966,,,other,dry,plug,710,1971-08-20,,1971-08-31,,889,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00847,CLK-53,,CLK-53,Northern Illinois Gas Co.,113,McLean,,40.624456,-88.819618,,,test,plugged,plug,6776,1971-09-20,,1971-09-01,,1011,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00848,"Oak Hill Farm, Inc. 1","Oak Hill Farm, Inc.",1,"Potsch, John P. Sr.",113,McLean,,40.448168,-88.874145,,,other,dry,plug,845,1971-10-01,,1971-10-07,,850,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00850,"Wilson, L. 4","Wilson, L.",4,Northern Illinois Gas Co.,113,McLean,,40.680089,-88.932805,,,storage,active,oth,394,1971-05-25,,1971-07-01,,4015,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00851,Feasley 1,Feasley,1,Northern Illinois Gas Co.,113,McLean,,40.565487,-88.945239,,,injection,active,swd,37,1971-01-14,,1971-06-06,,4281,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00853,"Stansbury, Eliza J. Trust #1 1","Stansbury, Eliza J. Trust #1",1,"Beaver, Harold R.",113,McLean,,40.352882,-88.832574,,,other,dry,plug,784,1971-09-16,,1971-10-01,,1025,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00854,"Wilson, M. 1","Wilson, M.",1,Northern Illinois Gas Co.,113,McLean,,40.691702,-88.927817,,,storage,active,oth,393,1971-05-25,,,,4050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00855,Lake Bloomington 1,Lake Bloomington,1,Northern Illinois Gas Co.,113,McLean,,40.678993,-88.92419,,,swd,active,swd,,,,,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00856,"Wilson, Lloyd 3","Wilson, Lloyd",3,Northern Illinois Gas Co.,113,McLean,,40.683726,-88.93296,,,storage,active,oth,395,1971-05-25,,1971-06-01,,4057,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00898,BK-50,,BK-50,Northern Illinois Gas Co.,113,McLean,,40.722398,-88.966934,,,test,plugged,plug,6845,1972-05-03,,1972-05-06,,1309,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00899,BK-51,,BK-51,Northern Illinois Gas Co.,113,McLean,,40.717153,-88.957682,,,test,plugged,plug,6846,1972-05-03,,1972-05-09,,1324,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00901,"Snow, William T. 1","Snow, William T.",1,"Potsch, John P. Sr.",113,McLean,,40.444179,-88.843111,,,other,dry,plug,558,1972-06-21,,1972-06-29,,889,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00905,CHN-3,,CHN-3,Northern Illinois Gas Co.,113,McLean,,40.683171,-88.707777,,,test,plugged,plug,6963,1972-07-25,,1972-07-31,,1250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00906,CHN-1,,CHN-1,Northern Illinois Gas Co.,113,McLean,,40.739791,-88.680284,,,test,plugged,plug,6965,1972-07-25,,1972-07-27,,1096,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00907,CHN-2,,CHN-2,Northern Illinois Gas Co.,113,McLean,,40.712135,-88.698878,,,test,plugged,plug,6964,1972-07-25,,1972-07-29,,995,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00911,"Hines, Ray 1","Hines, Ray",1,"Layten, Glen H.",113,McLean,,40.417296,-88.910627,,,other,dry,plug,758,1972-08-29,,1972-09-01,,907,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00913,CLK-59,,CLK-59,Northern Illinois Gas Co.,113,McLean,,40.61508,-88.829268,,,test,plugged,plug,7013,1972-08-29,,1972-09-01,,1235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00914,CLK-58,,CLK-58,Northern Illinois Gas Co.,113,McLean,,40.623776,-88.845029,,,test,plugged,plug,7012,1972-08-29,,1972-09-01,,1245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00915,CLK-60,,CLK-60,Northern Illinois Gas Co.,113,McLean,,40.632763,-88.809997,,,test,plugged,plug,7014,1972-08-29,,1972-09-01,,1205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00916,CLK-56,,CLK-56,Northern Illinois Gas Co.,113,McLean,,40.641222,-88.827367,,,test,plugged,plug,6999,1972-08-22,,1972-08-01,,1230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00917,CLK-57,,CLK-57,Northern Illinois Gas Co.,113,McLean,,40.640256,-88.855706,,,test,plugged,plug,7000,1972-08-22,,1972-08-01,,1235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00918,LK-55,,LK-55,Northern Illinois Gas Co.,113,McLean,,40.65475,-88.808285,,,test,plugged,plug,6998,1972-08-22,,1972-08-01,,1224,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00919,CLK-54,,CLK-54,Northern Illinois Gas Co.,113,McLean,,40.649761,-88.841719,,,test,plugged,plug,6997,1972-08-22,,1972-08-01,,1311,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00920,"Miller, G. 1","Miller, G.",1,owner,113,McLean,,40.652198,-88.951509,,,test,active,well,274,1972-04-06,,1972-01-01,,4172,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00921,Cleary Frank 1,Cleary Frank,1,owner,113,McLean,,40.722276,-88.966881,,,test,active,well,432,1972-05-19,,1972-05-30,,4115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00922,Sweeney 1,Sweeney,1,Northern Illinois Gas Co.,113,McLean,,40.675319,-88.93283,,,storage,active,oth,69,1972-01-24,,1972-05-01,,3895,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00923,Sweeney 2,Sweeney,2,Northern Illinois Gas Co.,113,McLean,,40.673029,-88.932218,,,storage,active,oth,68,1972-01-24,,,,3946,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00924,"Wilson, Lyle 5","Wilson, Lyle",5,Northern Illinois Gas Co.,113,McLean,,40.677185,-88.927944,,,storage,active,oth,70,1972-01-24,,1972-05-15,,3966,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00925,"Schlipf, H. 1","Schlipf, H.",1,owner,113,McLean,,40.710266,-88.90917,,,test,active,well,273,1972-04-06,,1972-05-08,,4050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00926,"Wilson, M. 2","Wilson, M.",2,Northern Illinois Gas Co.,113,McLean,,40.694936,-88.928015,,,storage,active,oth,66,1972-01-24,,1972-06-05,,3816,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00927,Sweeney 3,Sweeney,3,Northern Illinois Gas Co.,113,McLean,,40.673634,-88.927912,,,storage,active,oth,67,1972-01-24,,,,3894,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00928,Pyne 4,Pyne,4,Northern Illinois Gas Co.,113,McLean,,40.626152,-88.841063,,,storage,active,oth,204,1972-03-13,,1972-04-01,,4117,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00929,Pyne 3,Pyne,3,Northern Illinois Gas Co.,113,McLean,,40.629796,-88.841409,,,storage,active,oth,28,1972-01-12,,1972-03-09,,3935,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00930,Dady 2,Dady,2,Northern Illinois Gas Co.,113,McLean,,40.629678,-88.832165,,,storage,active,oth,30,1972-01-12,,1972-05-01,,4107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00931,Dady 1,Dady,1,Northern Illinois Gas Co.,113,McLean,,40.632909,-88.832232,,,storage,active,oth,29,1972-01-12,,,,4194,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00932,Finks 1,Finks,1,Northern Illinois Gas Co.,113,McLean,,40.622494,-88.836217,,,storage,active,oth,205,1972-03-13,,1972-04-01,,4133,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00938,"Benjamin, Kenneth T. 1","Benjamin, Kenneth T.",1,"Potsch, John P. Sr.",113,McLean,,40.457199,-88.857643,,,other,dry,plug,955,1972-10-25,,1972-11-09,,856,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00945,Feasley 2,Feasley,2,Northern Illinois Gas Co.,113,McLean,,40.564935,-88.958311,,,injection,active,swd,105,1972-02-07,,1972-08-02,,4145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00946,Grimes 7,Grimes,7,Northern Illinois Gas Co.,113,McLean,,40.569343,-88.935479,,,injection,active,swd,104,1972-02-07,,1972-08-15,,4115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00947,Grimes 6,Grimes,6,Northern Illinois Gas Co.,113,McLean,,40.57267,-88.935343,,,injection,active,swd,103,1972-02-07,,1972-07-20,,4148,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00948,Furrow 7,Furrow,7,Northern Illinois Gas Co.,113,McLean,,40.680797,-88.922903,,,injection,active,swd,872,1972-10-02,,1973-08-20,,3950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00949,CLK-61,,CLK-61,Rector & Stone Drlg. Co.,113,McLean,,40.609899,-88.749677,,,test,plugged,plug,,,,1972-12-09,,1215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00972,Reddel 2,Reddel,2,Northern Illinois Gas Co.,113,McLean,,40.565669,-88.935125,,,injection,active,swd,106,1972-02-07,,1972-09-01,,4142,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00973,McGuire 1,McGuire,1,Northern Illinois Gas Co.,113,McLean,,40.561406,-88.944971,,,injection,active,swd,107,1972-02-07,,1972-09-02,,4222,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00974,"Elbert, V. 1","Elbert, V.",1,Northern Illinois Gas Co.,113,McLean,,40.55915,-88.745134,,,unknown,temp_abandoned,well,111,1972-02-07,,1972-03-01,,3990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00980,BK-56,,BK-56,Northern Illinois Gas Co.,113,McLean,,40.731356,-88.928855,,,test,plugged,plug,,,,1973-03-12,,1042,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00981,BK-54,,BK-54,Northern Illinois Gas Co.,113,McLean,,40.715241,-88.909356,,,test,plugged,plug,7085,1973-03-05,,1973-03-10,,1022,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00982,BK-55,,BK-55,Northern Illinois Gas Co.,113,McLean,,40.716854,-88.928421,,,test,plugged,plug,7086,1973-03-05,,1973-03-14,,1045,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00983,BK-52,,BK-52,Northern Illinois Gas Co.,113,McLean,,40.718114,-88.880737,,,test,plugged,plug,,,,1973-02-18,,1155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00984,BK-53,,BK-53,Northern Illinois Gas Co.,113,McLean,,40.724475,-88.909498,,,test,plugged,plug,7082,1973-02-28,,1973-03-03,,1220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00985,"Ponder, Joseph W. 1","Ponder, Joseph W.",1,"Lahoil, Inc.",113,McLean,,40.439629,-88.931372,,,other,dry,plug,386,1973-05-31,,1973-06-04,,847,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00995,Shepard 1,Shepard,1,Northern Illinois Gas Co.,113,McLean,,40.695132,-88.937343,,,storage,active,oth,1119,1972-12-27,,1973-02-14,,3992,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00996,Hitch 5,Hitch,5,Northern Illinois Gas Co.,113,McLean,,40.691495,-88.937126,,,storage,active,oth,792,1972-09-12,,,,3997,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00997,"Hitch, H. 6","Hitch, H.",6,Northern Illinois Gas Co.,113,McLean,,40.683652,-88.937915,,,storage,active,oth,793,1972-09-12,,1972-10-01,,3970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00998,Klopfenstein 1,Klopfenstein,1,Northern Illinois Gas Co.,113,McLean,,40.68743,-88.938011,,,injection,active,swd,1065,1972-11-28,,1973-08-20,,3987,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-00999,Farrell 2,Farrell,2,Northern Illinois Gas Co.,113,McLean,,40.669182,-88.932572,,,injection,active,swd,1067,1972-11-28,,1973-08-20,,3985,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01000,"Wilson, L. 6","Wilson, L.",6,Northern Illinois Gas Co.,113,McLean,,40.679841,-88.937051,,,storage,active,oth,794,1972-09-12,,,,3935,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01001,Furrow 6,Furrow,6,Northern Illinois Gas Co.,113,McLean,,40.691276,-88.923127,,,injection,active,swd,937,1972-10-20,,1973-08-20,,3977,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01002,Furrow 8,Furrow,8,Northern Illinois Gas Co.,113,McLean,,40.687854,-88.918882,,,injection,active,swd,1066,1972-11-28,,1973-08-20,,3998,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01003,Wilson M 3,Wilson M,3,Northern Illinois Gas Co.,113,McLean,,40.694798,-88.928012,,,test,active,well,65,1972-01-24,,,,3420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01004,Farrell 1,Farrell,1,Northern Illinois Gas Co.,113,McLean,,40.669984,-88.927174,,,injection,active,swd,1064,1972-11-28,,1973-08-20,,3970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01008,CLK-63,,CLK-63,Rector & Stone Drlg. Co.,113,McLean,,40.648333,-88.808208,,,test,plugged,plug,7132,1973-05-10,,1973-05-01,,1342,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01009,CLK-62,,CLK-62,Rector & Stone Drlg. Co.,113,McLean,,40.644754,-88.859543,,,test,plugged,plug,7133,1973-05-10,,1973-05-01,,1295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01010,CLK-65,,CLK-65,"Vickery Drlg. Co., Inc.",113,McLean,,40.595928,-88.755102,,,test,plugged,plug,7137,1973-05-23,,1973-05-28,,1270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01011,CLK-64,,CLK-64,Rector & Stone Drlg. Co.,113,McLean,,40.574246,-88.750588,,,test,plugged,plug,7136,1973-05-23,,1973-05-26,,1250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01020,Spear 1,Spear,1,Northern Illinois Gas Co.,113,McLean,,40.561378,-88.940196,,,injection,active,swd,111,1973-03-09,,1973-06-05,,4209,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01021,Taylor 1,Taylor,1,Northern Illinois Gas Co.,113,McLean,,40.576815,-88.944395,,,injection,active,swd,54,1973-02-14,,1973-05-30,,4234,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01022,Taylor 2,Taylor,2,Northern Illinois Gas Co.,113,McLean,,40.576814,-88.939539,,,injection,active,swd,53,1973-02-14,,1973-07-01,,4214,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01023,Deneen 1,Deneen,1,Northern Illinois Gas Co.,113,McLean,,40.572685,-88.930491,,,injection,active,swd,96,1973-03-01,,1973-07-23,,4190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01024,Feasley 3,Feasley,3,Northern Illinois Gas Co.,113,McLean,,40.56923,-88.949055,,,injection,active,swd,97,1973-03-01,,1973-06-28,,4158,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01025,Pyne 2,Pyne,2,Northern Illinois Gas Co.,113,McLean,,40.63277,-88.836952,,,injection,active,swd,772,1973-09-20,,1973-10-08,,4220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01026,Finks 2,Finks,2,Northern Illinois Gas Co.,113,McLean,,40.622013,-88.83212,,,injection,active,swd,374,1973-05-24,,1973-12-05,,4219,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01027,Dady 3,Dady,3,Northern Illinois Gas Co.,113,McLean,,40.629949,-88.836193,,,injection,active,swd,373,1973-05-24,,1973-12-05,,4212,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01028,Cooke 4,Cooke,4,Northern Illinois Gas Co.,113,McLean,,40.628983,-88.827265,,,injection,active,swd,370,1973-05-24,,1973-08-30,,4232,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-01029,Cooke 5,Cooke,5,Northern Illinois Gas Co.,113,McLean,,40.62224,-88.827265,,,injection,active,swd,372,1973-05-24,,1973-01-01,,4097,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21035,Shepard 2,Shepard,2,Northern Illinois Gas Co.,113,McLean,,40.698896,-88.937555,,,storage,active,oth,287,1974-05-02,,1974-07-01,,3990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21036,"Wilson, V. 1","Wilson, V.",1,Northern Illinois Gas Co.,113,McLean,,40.698501,-88.928094,,,injection,active,swd,288,1974-05-02,,1975-07-14,,4037,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21037,Furrow 9,Furrow,9,Northern Illinois Gas Co.,113,McLean,,40.691377,-88.918936,,,injection,active,swd,289,1974-05-02,,1974-08-21,,4019,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21038,"Wilson, M. 4","Wilson, M.",4,Northern Illinois Gas Co.,113,McLean,,40.694985,-88.92381,,,injection,active,swd,286,1974-05-02,,1974-06-10,,3938,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21039,Furrow 10,Furrow,10,Northern Illinois Gas Co.,113,McLean,,40.684654,-88.918949,,,swd,active,swd,22830,1983-01-21,,1983-01-31,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21042,Bates 3,Bates,3,Northern Illinois Gas Co.,113,McLean,,40.576222,-88.95464,,,injection,active,swd,497,1974-06-07,,1974-11-10,,4137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21043,McGuire 2,McGuire,2,Northern Illinois Gas Co.,113,McLean,,40.576826,-88.930421,,,injection,active,swd,499,1974-06-07,,1974-09-01,,4119,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21044,Taylor 3,Taylor,3,Northern Illinois Gas Co.,113,McLean,,40.576827,-88.93528,,,injection,active,swd,498,1974-06-07,,1974-10-19,,4184,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21045,Brandt 1,Brandt,1,Northern Illinois Gas Co.,113,McLean,,40.628473,-88.81955,,,injection,plugged,plug,496,1974-06-07,,1974-06-01,,4130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21046,"Schlipf, E. 1","Schlipf, E.",1,Northern Illinois Gas Co.,113,McLean,,40.709778,-88.93772,,,injection,active,swd,646,1974-07-16,,1975-07-14,,4038,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21047,"Dolah, Van 1","Dolah, Van",1,owner,113,McLean,,40.641443,-88.800545,,,test,active,well,865,1974-09-13,,1974-09-14,,4235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21049,McKinney 1,McKinney,1,Northern Illinois Gas Co.,113,McLean,,40.576798,-88.950196,,,storage,active,oth,905,1974-09-23,,1974-12-06,,4183,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21050,Finke 3,Finke,3,Northern Illinois Gas Co.,113,McLean,,40.618785,-88.832154,,,injection,active,swd,903,1974-09-23,,1975-04-15,,4131,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21051,Pyne 5,Pyne,5,Northern Illinois Gas Co.,113,McLean,,40.622538,-88.841112,,,injection,active,swd,904,1974-09-23,,1975-04-10,,4151,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21055,BK-57,,BK-57,Northern Illinois Gas Co.,113,McLean,,40.694933,-88.947316,,,test,plugged,plug,7230,1974-11-04,,1974-11-10,,1218,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21060,BK-58,,BK-58,Northern Illinois Gas Co.,113,McLean,,40.698445,-88.947382,,,test,plugged,plug,7231,1974-11-13,,1974-11-17,,1234,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21074,BK-59,,BK-59,Northern Illinois Gas Co.,113,McLean,,40.70144,-88.94647,,,test,plugged,plug,7244,1975-01-17,,1975-01-21,,1245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21075,CLK-66,,CLK-66,Northern Illinois Gas Co.,113,McLean,,40.618141,-88.816718,,,test,plugged,plug,7245,1975-01-30,,1975-02-01,,1205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21076,CLK-67,,CLK-67,Northern Illinois Gas Co.,113,McLean,,40.610869,-88.807932,,,test,plugged,plug,7246,1975-01-30,,1975-02-01,,1055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21078,Taylor 4,Taylor,4,Northern Illinois Gas Co.,113,McLean,,40.580205,-88.944162,,,injection,active,swd,178,1975-02-24,,1975-04-29,,4230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21079,"Schlipf, A. 1","Schlipf, A.",1,owner,113,McLean,,40.722538,-88.91958,,,test,active,well,228,1975-03-07,,1975-07-14,,4057,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21081,"Wilson, M. 5","Wilson, M.",5,Northern Illinois Gas Co.,113,McLean,,40.695074,-88.918999,,,storage,active,oth,258,1975-03-19,,1975-07-14,,4030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21082,Feasley 4,Feasley,4,Northern Illinois Gas Co.,113,McLean,,40.565579,-88.948881,,,injection,active,swd,523,1975-05-20,,1975-05-24,,4195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21083,"Cooke, E. W. 6","Cooke, E. W.",6,Northern Illinois Gas Co.,113,McLean,,40.61873,-88.827263,,,injection,active,swd,521,1975-05-20,,1975-06-24,,4105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21084,Cooke 7,Cooke,7,owner,113,McLean,,40.63263,-88.827273,,,test,active,well,522,1975-05-20,,1975-07-23,,3527,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21103,Schuler Well 1,Schuler Well,1,owner,113,McLean,,40.691012,-88.899838,,,test,active,well,1226,1975-10-10,,1976-06-07,,4070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21105,"Snyder, Thomas","Snyder, Thomas",,"Layten, Glen H.",113,McLean,,40.423112,-88.90006,,,gas,active,well,,,,1975-10-01,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21109,"Patton, L. 1","Patton, L.",1,owner,113,McLean,,40.68726,-88.965883,,,test,active,well,1419,1975-11-17,,1975-11-21,,3990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21110,"Killian, R. 1","Killian, R.",1,owner,113,McLean,,40.569357,-88.953931,,,test,active,well,1449,1975-11-20,,1975-12-10,,3675,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21115,"Raycraft, E. 1","Raycraft, E.",1,Northern Illinois Gas Co.,113,McLean,,40.576749,-88.958873,,,storage,active,oth,1554,1975-12-12,,1976-10-17,,4162,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21117,"Killian, R. 2","Killian, R.",2,Northern Illinois Gas Co.,113,McLean,,40.564958,-88.953651,,,injection,active,swd,3643,1977-01-21,,1977-06-15,,4212,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21123,Taylor 5,Taylor,5,Northern Illinois Gas Co.,113,McLean,,40.580207,-88.939382,,,swd,active,swd,2032,1976-03-09,,1976-05-11,,5406,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21124,Mears 1,Mears,1,owner,113,McLean,,40.596407,-88.827213,,,test,active,well,2027,1976-03-09,,1976-05-06,,4260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21125,Pyne 6,Pyne,6,Northern Illinois Gas Co.,113,McLean,,40.627721,-88.838992,,,swd,active,swd,202240,2001-06-06,,2001-06-18,,5925,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21128,Franklin Farms 1,Franklin Farms,1,owner,113,McLean,,40.65151,-88.820442,,,test,plugged,plug,2225,1976-04-22,,1976-01-01,,4280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21139,Peine Well 1,Peine Well,1,Northern Illinois Gas Co.,113,McLean,,40.632754,-88.821901,,,storage,active,oth,2457,1976-06-04,,1977-05-01,,4033,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21140,Peine Well 2,Peine Well,2,Northern Illinois Gas Co.,113,McLean,,40.632673,-88.817857,,,injection,active,swd,2458,1976-06-04,,,,4120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21148,BK-60,,BK-60,DiKor Division of Serv-K,113,McLean,,40.718252,-88.833136,,,test,plugged,plug,7352,1976-07-20,,1976-07-14,,1240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21149,CLK-69,,CLK-69,Northern Illinois Gas Co.,113,McLean,,40.633984,-88.870091,,,test,plugged,plug,,,,1976-07-01,,1240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21150,CLK-68,,CLK-68,Northern Illinois Gas Co.,113,McLean,,40.588579,-88.783186,,,test,plugged,plug,7355,1976-07-29,,1976-08-03,,1125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21153,"MCConkey, ED 2","MCConkey, ED",2,Bollenbacher Fam. Trst.,113,McLean,,40.333614,-88.671022,,,other,dry,plug,3017,1976-09-17,,1976-09-24,,1203,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21158,Grimes 8,Grimes,8,Northern Illinois Gas Co.,113,McLean,,40.571027,-88.937423,,,injection,active,swd,3182,1976-10-18,,1977-06-13,,4203,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21159,Grimes 9,Grimes,9,Northern Illinois Gas Co.,113,McLean,,40.571015,-88.941909,,,injection,active,swd,3183,1976-10-18,,1977-05-26,,4114,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21160,Raycraft 2,Raycraft,2,Northern Illinois Gas Co.,113,McLean,,40.576746,-88.96361,,,injection,active,swd,3263,1976-11-01,,1977-06-29,,4213,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21161,Bates 4,Bates,4,Northern Illinois Gas Co.,113,McLean,,40.572952,-88.958813,,,injection,active,swd,3329,1976-11-15,,1977-06-17,,4230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21162,McGuire 3,McGuire,3,Northern Illinois Gas Co.,113,McLean,,40.561316,-88.948771,,,injection,active,swd,3330,1976-11-15,,1977-05-27,,4227,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21163,McGuire 4,McGuire,4,Northern Illinois Gas Co.,113,McLean,,40.56132,-88.953908,,,injection,active,swd,3331,1976-11-15,,1977-06-14,,4239,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21164,Raycraft 3,Raycraft,3,Northern Illinois Gas Co.,113,McLean,,40.579743,-88.954667,,,injection,active,swd,3332,1976-11-15,,1977-06-28,,4188,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21166,Moore 1,Moore,1,Northern Illinois Gas Co.,113,McLean,,40.633035,-88.845981,,,storage,active,oth,3628,1977-01-17,,1977-09-01,,4120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21167,Moore 2,Moore,2,Northern Illinois Gas Co.,113,McLean,,40.629374,-88.845947,,,storage,active,oth,3629,1977-01-17,,,,4132,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21168,Moore 3,Moore,3,Northern Illinois Gas Co.,113,McLean,,40.625712,-88.845916,,,storage,active,oth,3630,1977-01-17,,1977-08-01,,4114,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21169,Pyne 7,Pyne,7,Northern Illinois Gas Co.,113,McLean,,40.632778,-88.841424,,,storage,active,oth,3631,1977-01-17,,,,4098,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21173,Brokaw Well 1,Brokaw Well,1,Northern Illinois Gas Co.,113,McLean,,40.621575,-88.822478,,,injection,plugged,plug,3794,1977-03-11,,1977-08-01,,4115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21174,Brokaw Well 2,Brokaw Well,2,Northern Illinois Gas Co.,113,McLean,,40.618615,-88.822474,,,storage,active,oth,3795,1977-03-11,,1977-01-01,,4137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21176,Brokaw 3,Brokaw,3,Northern Illinois Gas Co.,113,McLean,,40.61508,-88.827208,,,storage,active,oth,3813,1977-03-17,,1977-08-01,,4142,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21177,Dawson Cemetery 1,Dawson Cemetery,1,Northern Illinois Gas Co.,113,McLean,,40.624746,-88.822099,,,storage,active,oth,3842,1977-03-25,,,,4125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21178,Finks 4,Finks,4,Northern Illinois Gas Co.,113,McLean,,40.618964,-88.836483,,,storage,active,oth,3911,1977-04-14,,1977-08-01,,4123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21187,Carlson-Norton Comm. #1 1,Carlson-Norton Comm. #1,1,"Atkins, E. F.",113,McLean,,40.390844,-88.734551,,,other,dry,plug,4266,1977-06-20,,1977-08-24,,1069,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21188,Pyne Well 8,Pyne Well,8,Northern IL Gas Co.,113,McLean,,40.626103,-88.837233,,,test,active,well,4589,1977-08-22,,1978-09-15,,1851,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21189,Pyne 9,Pyne,9,Northern IL Gas Co.,113,McLean,,40.626107,-88.837504,,,test,active,well,4590,1977-08-22,,,,3110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21190,Pyne 10,Pyne,10,Northern Illinois Gas Co.,113,McLean,,40.626111,-88.837776,,,storage,active,oth,4591,1977-08-22,,1978-10-01,,3310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21191,O'Neil 1,O'Neil,1,"Kuehling, Merle",113,McLean,,40.312461,-88.753918,,,other,dry,plug,4627,,,1977-09-28,,1182,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21207,Learned 1,Learned,1,Northern Illinois Gas Co.,113,McLean,,40.618893,-88.841563,,,storage,active,oth,5391,1978-03-01,,1978-09-01,,4176,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21208,Brokaw 4,Brokaw,4,Northern Illinois Gas Co.,113,McLean,,40.614586,-88.831554,,,storage,active,oth,5415,1978-03-08,,1978-09-26,,4170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21215,Kahle Glen 1,Kahle Glen,1,,113,McLean,,40.712458,-88.793658,,,unknown,unknown,oth,,,,1978-04-01,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21219,Johnson Walter 1 -57,Johnson Walter 1,-57,,113,McLean,,40.701716,-88.776825,,,unknown,unknown,oth,,,,1957-01-01,,107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21225,"Stack, M. 1","Stack, M.",1,Northern Illinois Gas Co.,113,McLean,,40.618017,-88.816897,,,storage,active,oth,5490,1978-04-13,,,,4124,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21226,"Hitch, H. 7","Hitch, H.",7,Northern Illinois Gas Co.,113,McLean,,40.69063,-88.942142,,,storage,active,oth,5592,1978-05-05,,1978-09-01,,4010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21227,Hany 1,Hany,1,Northern Illinois Gas Co.,113,McLean,,40.688027,-88.913169,,,storage,active,oth,5591,1978-05-05,,,,3988,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21228,Pyne 11,Pyne,11,Northern Illinois Gas Co.,113,McLean,,40.631669,-88.838871,,,storage,active,oth,5700,1978-05-24,,1978-09-01,,4079,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21229,BK-63,,BK-63,Northern Illinois Gas Co.,113,McLean,,40.708455,-88.98576,,,test,plugged,plug,,,,1978-06-02,,1360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21230,BK-62,BK-62,,Northern Illinois Gas Co.,113,McLean,,40.679439,-88.980283,,,test,plugged,plug,,,,1978-06-06,,1314,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21340,Moraine View St. Pk Test Hole,Moraine View St. Pk Test Hole,,"Swanson, Jean E.",113,McLean,,40.414714,-88.72871,,,gas,active,well,,,,1979-09-28,,304,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21342,Toohill 1,Toohill,1,"Atkins, John E.",113,McLean,,40.386927,-88.706067,,,other,dry,plug,8654,1979-11-15,,1980-01-16,,1055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21400,"Gaddy, Richard","Gaddy, Richard",,"Meyer, George J.",113,McLean,,40.667457,-88.890558,,,unknown,unknown,oth,43250,1975-11-21,,,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21430,"Milton, Keith 1","Milton, Keith",1,"Valley Resources, Inc.",113,McLean,,40.351305,-88.936576,,,other,dry,plug,29949,1984-05-25,,1984-06-27,,1770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21534,"Thompson, Ferne 1","Thompson, Ferne",1,"Kuehling, Merle",113,McLean,,40.418933,-88.871052,,,other,dry,plug,37862,1986-01-09,,1986-01-30,,909,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21538,"McLaughlin, Jim 1","McLaughlin, Jim",1,"McLaughlin, James",113,McLean,,40.321324,-88.732599,,,other,dry,plug,37462,1985-11-25,,1986-01-17,,1219,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21624,Oglesby 1,Oglesby,1,Northern Illinois Gas Co.,113,McLean,,40.561723,-88.987408,,,test,active,well,40955,1987-10-07,,1987-11-06,,4394,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21901,"Pfeiffer, Joseph Trust 1","Pfeiffer, Joseph Trust",1,"Vickery Drilling Co., Inc.",113,McLean,,40.441088,-89.077982,,,other,dry,plug,42511,1988-10-14,,1988-11-10,,1172,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21953,"Bloomingdale Farms, Inc. 1","Bloomingdale Farms, Inc.",1,"Vickery Drilling Co., Inc.",113,McLean,,40.450328,-89.071085,,,other,dry,plug,43298,1989-08-29,,1989-10-09,,1110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21954,Pyne Well 12,Pyne Well,12,Northern Illinois Gas Co.,113,McLean,,40.624121,-88.838993,,,storage,active,oth,43495,1989-10-27,,1989-11-17,,4114,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21956,Brokaw 5,Brokaw,5,Northern Illinois Gas Co.,113,McLean,,40.623824,-88.82499,,,storage,active,oth,43894,1990-03-22,,1990-04-27,,4150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21957,Brokaw Well 6,Brokaw Well,6,Northern Illinois Gas Co.,113,McLean,,40.620167,-88.824628,,,storage,active,oth,43893,1990-03-22,,1990-05-18,,4140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21958,"Wilson, L. 7","Wilson, L.",7,Northern Illinois Gas Co.,113,McLean,,40.690133,-88.931027,,,storage,active,oth,44011,1990-05-03,,1990-07-11,,3975,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21959,"Wilson, L. 8","Wilson, L.",8,Northern Illinois Gas Co.,113,McLean,,40.686003,-88.930445,,,storage,active,oth,44010,1990-05-03,,1990-06-20,,3991,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21960,"Wilson, L. 9","Wilson, L.",9,Northern Illinois Gas Co.,113,McLean,,40.68235,-88.930351,,,storage,active,oth,44012,1990-05-03,,1990-06-03,,3975,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21993,"Miller, Anna","Miller, Anna",,,113,McLean,,40.545945,-89.239734,,,gas,active,well,,,,1909-01-01,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21994,"Miller, Bert","Miller, Bert",,,113,McLean,,40.554994,-89.174693,,,gas,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21995,Yoder,Yoder,,,113,McLean,,40.545859,-89.176816,,,gas,active,well,,,,,,143,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-21998,"Witzig, Harry","Witzig, Harry",,"Bratt, Wm.",113,McLean,,40.529421,-89.179995,,,gas,active,well,,1947-07-10,,1947-07-25,,157,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22000,"Rokey, J. A. (Riley Farm)","Rokey, J. A. (Riley Farm)",,,113,McLean,,40.593685,-89.058794,,,gas,active,well,,,,1936-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22001,"Zimmerman, C. R.","Zimmerman, C. R.",,"Welter, George",113,McLean,,40.591334,-89.094176,,,gas,active,well,,,,1947-07-01,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22024,"Bowers, R. A.","Bowers, R. A.",,"Meents, Wayne F.",113,McLean,,40.314341,-89.175217,,,gas,active,well,,,,1921-01-01,,66,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22026,Hatchery,Hatchery,,Woollen Bros.,113,McLean,,40.311055,-88.97925,,,unknown,unknown,oth,,,,1935-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22058,"Kinsey, N. L.","Kinsey, N. L.",,"Bowers, Robert",113,McLean,,40.316024,-89.17437,,,unknown,unknown,oth,,,,1918-01-01,,133,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22059,"McReynolds, Lowell","McReynolds, Lowell",,"Rush, Rufus",113,McLean,,40.314417,-89.173955,,,gas,active,well,,,,1947-01-01,,67,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22062,"Bess, A. L.","Bess, A. L.",,,113,McLean,,40.484476,-89.126364,,,gas,active,well,,,,,,115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22063,"Bess, W. J.","Bess, W. J.",,,113,McLean,,40.486301,-89.121779,,,gas,active,well,,,,,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22098,Krug's Cabins,Krug's Cabins,,Schuler,113,McLean,,40.455448,-88.99237,,,gas,active,well,,,,1946-09-01,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22116,"Gerber, Elmer J.","Gerber, Elmer J.",,"Klein, Walter G.",113,McLean,,40.567468,-89.088607,,,gas,active,well,,,,1941-01-01,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22129,"Lott, Hally","Lott, Hally",,Woollen Bros.,113,McLean,,40.329906,-88.938491,,,unknown,unknown,oth,,,,,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22130,Spade,Spade,,"Sniff, I. S.",113,McLean,,40.338623,-88.977149,,,unknown,unknown,oth,,,,,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22137,"Graff, Paul","Graff, Paul",,"Schuler, H. L.",113,McLean,,40.459364,-88.96238,,,gas,active,well,,,,,,133,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22139,"Lembke, H. L.","Lembke, H. L.",,Bratt,113,McLean,,40.488888,-89.147242,,,gas,active,well,,,,1947-01-01,,170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22141,"Detweiler, Herman","Detweiler, Herman",,"Rush, Rufus",113,McLean,,40.494473,-89.125916,,,gas,active,well,,,,1918-01-01,,108,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22142,"McAnelly, Thomas","McAnelly, Thomas",,"Schuler, C. L.",113,McLean,,40.502195,-89.050207,,,gas,active,well,,,,1947-09-01,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22143,"Smith, George F.","Smith, George F.",,Tipsword,113,McLean,,40.489495,-89.04283,,,gas,active,well,,,,1938-01-01,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22160,"White, George","White, George",,"Rankin, Doc",113,McLean,,40.560352,-88.855234,,,gas,active,well,,,,1931-01-01,,94,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22229,"Hindenburg, C. W. 2G","Hindenburg, C. W.",2G,,113,McLean,,40.443169,-88.902252,,,unknown,unknown,oth,,,,1939-01-01,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22270,Highway Structure Test 1,Highway Structure Test,1,IL Div of Highways/Trans.,113,McLean,,40.474747,-88.990606,,,test,active,well,,,,,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22271,Shell Oil Co. B-4,Shell Oil Co.,B-4,Layne - Western Co.,113,McLean,,40.485073,-89.020158,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22276,Commercial Bldg. B-4,Commercial Bldg.,B-4,Layne - Western Co.,113,McLean,,40.459364,-88.96238,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22284,Highway Structure Test 12,Highway Structure Test,12,IL Div of Highways/Trans.,113,McLean,,40.423033,-88.952781,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22291,"Schwarzentruper, H. D.","Schwarzentruper, H. D.",,,113,McLean,,40.493585,-89.209793,,,gas,active,well,,,,1900-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22302,"Halsey, Alex","Halsey, Alex",,"Sniff, I. S.",113,McLean,,40.313806,-88.979982,,,unknown,unknown,oth,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22377,"Logan, G. C.","Logan, G. C.",,,113,McLean,,40.539549,-89.116439,,,gas,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22407,"Ill.State Univ.,Normal 16","Ill.State Univ.,Normal",16,Layne-Western Co.,113,McLean,,40.514423,-89.000375,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22412,"Brokaw Hospital., B-4 17","Brokaw Hospital., B-4",17,Layne-Western Co.,113,McLean,,40.498166,-88.990379,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22851,"Bowers, R. A.","Bowers, R. A.",,"Meents, Wayne F.",113,McLean,,40.314339,-89.175578,,,gas,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22853,"Deneen, Dr. Frank","Deneen, Dr. Frank",,,113,McLean,,40.457436,-88.893362,,,gas,active,well,,,,1918-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22854,"Garling, Carl","Garling, Carl",,,113,McLean,,40.429878,-88.921226,,,gas,active,well,,,,1908-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22855,"Thomas, John C.","Thomas, John C.",,Johnson,113,McLean,,40.442806,-88.899117,,,gas,active,well,,,,1920-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22856,Stanford Grain Elevator 4,Stanford Grain Elevator,4,Layne-Western Co.,113,McLean,,40.436007,-89.21921,,,test,active,well,,,,1966-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22857,Stanford Grain Elevator 5,Stanford Grain Elevator,5,Layne-Western Co.,113,McLean,,40.436007,-89.21921,,,test,active,well,,,,1966-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22858,Highway Structure Test 2,Highway Structure Test,2,IL Div of Highways/Trans.,113,McLean,,40.556032,-89.109739,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22859,Christian Church,Christian Church,,"Johnson, E. H. & Son",113,McLean,,40.509671,-88.987103,,,gas,active,well,,,,,,168,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22942,Furrow 11,Furrow,11,Northern Illinois Gas Co.,113,McLean,,40.683164,-88.918922,,,swd,active,swd,201479,1995-09-08,,1995-12-08,,5938,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-22960,Hickman 1,Hickman,1,Tellurian Ventura,113,McLean,,40.309524,-88.896886,,,other,dry,plug,50336,1994-05-10,,1994-06-10,,1116,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23011,Waddle 1,Waddle,1,West Bay Exploration Co.,113,McLean,,40.358781,-88.885045,,,other,dry,plug,50543,1994-09-21,,1994-11-05,,895,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23057,"Deneen, Daniel Trust 1","Deneen, Daniel Trust",1,West Bay Exploration Co.,113,McLean,,40.354174,-88.899326,,,other,dry,plug,50666,1994-11-30,,1995-01-09,,870,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23059,"Salley, Helen Trust 2","Salley, Helen Trust",2,West Bay Exploration Co.,113,McLean,,40.351335,-88.863542,,,other,dry,plug,50664,1994-11-30,,1994-12-30,,970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23119,Hart Trust 1,Hart Trust,1,West Bay Exploration Co.,113,McLean,,40.333184,-88.898934,,,other,dry,plug,50807,1995-03-10,,1995-03-31,,912,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23170,MTH-21,MTH-21,,IL State Geological Survey,113,McLean,,40.355486,-89.171082,,,test,active,well,,,,1993-10-12,,325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23291,State of IL McTaz 15,State of IL McTaz,15,"Albrecht, S. Dean",113,McLean,,40.377509,-89.245278,,,test,active,well,,,,1993-09-30,,313,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23324,Adams Land Corp. 22-1,Adams Land Corp.,22-1,"Trice, Cliff Oil & Gas Properties",113,McLean,,40.433331,-88.854997,,,other,dry,plug,52203,1996-11-04,,1996-11-22,,1506,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23361,Shirk 1,Shirk,1,"Ruesch Oil, Inc.",113,McLean,,40.336827,-88.894225,,,other,dry,plug,52706,1997-04-03,,1997-06-21,,921,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23385,Shirk 2,Shirk,2,"Ruesch Oil, Inc.",113,McLean,,40.33865,-88.891855,,,other,dry,plug,53038,1997-07-24,,1997-08-21,,872,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23386,Murray Farm Land Trust 8-1,Murray Farm Land Trust,8-1,"Trice, Cliff Oil & Gas Properties",113,McLean,,40.370169,-88.652265,,,other,dry,plug,52993,1997-07-09,,1997-07-16,,1250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23387,West Township Schools 16-1,West Township Schools,16-1,"Trice, Cliff Oil & Gas Properties",113,McLean,,40.367217,-88.637437,,,other,dry,plug,52992,1997-07-09,,1997-07-19,,1258,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23388,"Crumbaugh, J. T. Estate 18-1","Crumbaugh, J. T. Estate",18-1,"Trice, Cliff Oil & Gas Properties",113,McLean,,40.356465,-88.670944,,,other,dry,plug,52981,1997-07-08,,1997-07-23,,1250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23390,Adams Land 22-2,Adams Land,22-2,"Trice, Cliff Oil & Gas Properties",113,McLean,,40.437688,-88.862143,,,other,dry,plug,52990,1997-07-09,,1997-07-30,,980,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23391,"Graf, Carl 27-1","Graf, Carl",27-1,"Trice, Cliff Oil & Gas Properties",113,McLean,,40.427782,-88.851499,,,other,dry,plug,52991,1997-07-09,,1997-07-28,,1095,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23395,Snodgrass 1,Snodgrass,1,"Ruesch Oil, Inc.",113,McLean,,40.342289,-88.896709,,,other,dry,plug,53290,1997-10-21,,1997-11-24,,910,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23887,"Miller, Joseph","Miller, Joseph",,IL State Geological Survey,113,McLean,,40.30879,-88.814788,,,test,active,well,,,,2000-10-25,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23888,"Stubblefield, Ansel","Stubblefield, Ansel",,IL State Geological Survey,113,McLean,,40.307093,-89.196729,,,test,active,well,,,,2000-10-25,,12,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-23889,"Armstrong, Shirley","Armstrong, Shirley",,IL State Geological Survey,113,McLean,,40.601511,-88.81285,,,test,active,well,,,,2001-10-29,,9,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-24645,"Herzog, Beverly MCLN08-01","Herzog, Beverly",MCLN08-01,IL State Geological Survey,113,McLean,,40.295625,-88.539735,,,test,active,well,,,,,,247,0,Illinois State Geological Survey (ILOIL),0
+IL,12-113-24747,Reynold-Pugh 1,Reynold-Pugh,1,"Divining Intervention, LLC",113,McLean,,40.339827,-88.772635,,,other,dry,plug,60412,2010-01-14,,2010-04-08,,1180,0,Illinois State Geological Survey (ILOIL),0

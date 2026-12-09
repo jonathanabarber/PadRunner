@@ -1,0 +1,958 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-115-00001,"Hill, John H. 1","Hill, John H.",1,Macon Oil & Gas Co,115,Macon,,39.695833,-88.966619,,,other,dry,plug,,,,1900-01-01,,1276,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00002,"Hight, E. W. 1","Hight, E. W.",1,Gulf Refining Company,115,Macon,,39.667198,-88.95754,,,other,dry,plug,,,,1940-11-05,,1636,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00003,Parish 1,Parish,1,Lincoln Oil&Gas Co,115,Macon,,39.87665,-88.996066,,,other,dry,plug,,,,1924-01-01,,2040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00004,Sticker 1,Sticker,1,Meister Henry,115,Macon,,39.876835,-88.984422,,,other,dry,plug,,,,,,2092,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00005,Wilson 1,Wilson,1,Wilson Syndicate,115,Macon,,39.884153,-88.982165,,,other,dry,plug,,,,1900-01-01,,2282,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00006,"Rhodes, Wm. 1","Rhodes, Wm.",1,Eureka Oil Corp,115,Macon,,39.902091,-88.877962,,,other,dry,plug,,,,1940-01-01,,2248,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00007,Powers Addition,Powers Addition,,Powers Well,115,Macon,,39.864224,-88.934067,,,unknown,unknown,oth,,,,1907-01-01,,1175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00008,"Powers, Caroline 1","Powers, Caroline",1,Lincoln Oil Well Serv Co,115,Macon,,39.871281,-88.995194,,,other,dry,plug,,,,1922-01-01,,2066,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00009,"Powers, Geo. W. 2","Powers, Geo. W.",2,No Company,115,Macon,,39.85232,-88.998489,,,unknown,unknown,oth,,,,,,720,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00013,Peterson 1,Peterson,1,Werner Bros,115,Macon,,39.783297,-88.979899,,,other,dry,plug,,,,1938-01-01,,1085,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00014,"Cater, Lovina S. #1 1","Cater, Lovina S. #1",1,Williams J H,115,Macon,,39.750487,-89.012058,,,other,dry,plug,,,,1941-01-03,,2357,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00015,"Grady, T. C.","Grady, T. C.",,Alco Oil & Gas Corp.,115,Macon,,40.042932,-88.953797,,,unknown,unknown,oth,,,,,,626,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00016,Wilson 1,Wilson,1,Arcadia Refining Co.,115,Macon,,39.886072,-88.977511,,,other,dry,plug,,,,1900-01-01,,1862,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00017,"Veech, Sarah J. 1","Veech, Sarah J.",1,"Jarvis, S. D. etal",115,Macon,,39.857754,-88.823059,,,other,dry,plug,,,,1940-03-01,,2366,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00018,Bledsoe 1,Bledsoe,1,Atlantic Oil & Gas,115,Macon,,39.863172,-88.998508,,,other,dry,plug,,,,1922-01-01,,2062,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00019,Pfeiffer,Pfeiffer,,Powers G W,115,Macon,,39.874827,-88.997558,,,other,dry,plug,,,,,,804,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00020,"Powers, Caroline 2","Powers, Caroline",2,Lincoln Oil Well Serv Co,115,Macon,,39.871249,-88.997498,,,other,dry,plug,,,,1922-01-01,,2800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00024,"Dipper, John 1","Dipper, John",1,Unknown,115,Macon,,39.842279,-89.001933,,,other,dry,plug,,,,1939-04-07,,2125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00026,"Cook, L. W. #1 1","Cook, L. W. #1",1,Decatur Oil & Gas Co,115,Macon,,39.733786,-88.990228,,,other,dry,plug,,,,1939-01-01,,3175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00027,Keller #2 2,Keller #2,2,"Powers, Jack",115,Macon,,39.722512,-89.019313,,,unknown,unknown,oth,,,,,,1308,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00028,"Powers, J. 1","Powers, J.",1,Sun Oil Company,115,Macon,,39.898053,-89.019519,,,other,dry,plug,,,,1938-01-01,,2991,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00029,Stephenson 1,Stephenson,1,"Powers, C. G., Etal",115,Macon,,39.884453,-89.018405,,,other,dry,plug,,,,1924-12-01,,2109,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00030,"Riley, Anna #1 1","Riley, Anna #1",1,Margrave Bros,115,Macon,,39.735562,-88.983177,,,other,dry,plug,,,,1942-02-01,,1330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00031,Hanover-Jockisch Unit #1 1,Hanover-Jockisch Unit #1,1,Sun Production Co (Sun Oil),115,Macon,,39.767478,-89.128395,,,other,dry,plug,,,,1955-06-01,,2070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00032,"Jockisch, David 1","Jockisch, David",1,Hoosier Drilling Company,115,Macon,,39.780884,-89.046333,,,other,dry,plug,,,,1955-08-01,,2161,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00033,"Gouge, Iva 1","Gouge, Iva",1,"Cartmill, William",115,Macon,,39.835371,-89.062883,,,oil,plugged,plug,2602,1955-06-28,,1955-07-01,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00036,"Wagner, Lynn 1","Wagner, Lynn",1,Paco Petroleum Corp.,115,Macon,,39.866176,-88.768199,,,other,dry,plug,,,,1955-08-01,,2445,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00037,Chapman 1,Chapman,1,Walker Lester,115,Macon,,39.868801,-88.823229,,,oil,plugged,plug,,,,1955-08-01,,2331,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00038,"Shirey, Bryce L. 1","Shirey, Bryce L.",1,"Carroll, Dell",115,Macon,,39.866183,-88.772905,,,other,dry,plug,,,,1955-08-01,,2422,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00039,Vulgamott 1,Vulgamott,1,"Athene Development Company, Inc.",115,Macon,,39.859751,-88.767059,,,other,dry,plug,2835,1955-07-13,,1955-06-01,,2444,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00041,"Lindley, Ethel M. #1 1","Lindley, Ethel M. #1",1,,115,Macon,,39.709917,-88.982372,,,other,dry,plug,,,,1955-10-10,,2565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00042,"Heerdt, Catherine #1 1","Heerdt, Catherine #1",1,Hoosier Drilling Company,115,Macon,,39.774769,-89.133207,,,other,dry,plug,,,,1955-11-01,,2037,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00044,"Knap, Robert 1","Knap, Robert",1,Sun Oil Company,115,Macon,,39.890886,-89.191,,,other,dry,plug,,,,1956-02-10,,1790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00045,Shambaugh 1,Shambaugh,1,"Potsch, John P. Sr.",115,Macon,,39.864892,-88.840129,,,other,dry,plug,,,,1956-02-01,,2323,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00048,"Wise, Helen B. #1 1","Wise, Helen B. #1",1,V. S. & S. Drilling Co.,115,Macon,,39.764062,-89.111872,,,other,dry,plug,,,,1956-04-01,,2127,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00049,"Putsch, W. A. #1 1","Putsch, W. A. #1",1,R & R Drilling Co,115,Macon,,39.694563,-89.067614,,,other,dry,plug,,,,1956-05-01,,2318,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00050,"Krall, Clarence 1-A","Krall, Clarence",1-A,"Engle, George S.",115,Macon,,39.836964,-88.7729,,,other,dry,plug,,,,1956-08-14,,2488,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00051,Schwarze 1,Schwarze,1,Atkins & Hale,115,Macon,,39.912879,-88.92851,,,oil,plugged,plug,1825,1963-10-03,,1963-11-15,,2209,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00052,"Fold, Baby 3","Fold, Baby",3,"Barger Engineering, Inc.",115,Macon,,39.907458,-88.926099,,,oil,active,well,17334,1981-12-11,,1982-10-14,,2204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00053,Hawkins 2,Hawkins,2,Walker Lester,115,Macon,,39.868854,-88.820868,,,oil,plugged,plug,,,,1956-07-01,,2307,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00054,Troutman 1,Troutman,1,"Richardson, M. H.",115,Macon,,39.894618,-89.003232,,,other,dry,plug,3386,1956-09-12,,1956-09-01,,2625,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00055,Powers 1,Powers,1,Kewanee Oil Company,115,Macon,,39.912677,-89.021888,,,other,dry,plug,3537,1956-09-27,,1956-10-01,,2665,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00056,"Troutman, Elizabeth 1","Troutman, Elizabeth",1,"Cameron, W. A.",115,Macon,,39.886671,-89.073083,,,other,dry,plug,,,,1956-11-01,,2073,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00057,"Cottle, Naomi etal 1","Cottle, Naomi etal",1,"Robinson, Jack",115,Macon,,39.780583,-89.121507,,,other,dry,plug,737,1962-05-07,,1962-07-01,,1973,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00059,"Ross, Charles M. 1","Ross, Charles M.",1,"Myers, Theodore F.",115,Macon,,39.979456,-88.797566,,,other,dry,plug,,,,1957-05-16,,2130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00060,"Milnes, C. E. 1","Milnes, C. E.",1,Dell Carroll Oil Pro,115,Macon,,39.839279,-89.058348,,,oil,plugged,plug,1075,1957-05-11,,1957-07-16,,2076,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00061,Hirsch Community 1,Hirsch Community,1,Atkins & Hale,115,Macon,,39.925333,-88.878344,,,other,dry,plug,2062,1963-10-29,,1963-12-23,,2270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00062,"Crabtree, Elva A. #1 1","Crabtree, Elva A. #1",1,Dell Carroll Oil Pro,115,Macon,,39.842942,-89.058368,,,other,dry,plug,1815,1957-07-30,,1957-08-01,,2071,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00063,Moffett #1 1,Moffett #1,1,"Robinson, Jack",115,Macon,,39.780629,-89.114456,,,oil,plugged,plug,1788,1957-08-02,,1957-08-01,,1975,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00065,"Krall, A. F. 2","Krall, A. F.",2,Dell Carroll Oil Pro,115,Macon,,39.837496,-89.056064,,,oil,active,well,2134,1957-08-30,,1957-09-01,,2080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00066,"Albers, Edward #B-1 B-1","Albers, Edward #B-1",B-1,"Robinson, Jack",115,Macon,,39.778628,-89.11206,,,oil,plugged,plug,,,,1957-09-01,,1965,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00067,Schiwek-Albverson-Smith Com 1,Schiwek-Albverson-Smith Com,1,Dell Carroll Oil Pro,115,Macon,,39.830176,-89.056006,,,oil,plugged,plug,,,,1957-10-01,,2053,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00068,Chapman-Moffett Com. #1 1,Chapman-Moffett Com. #1,1,"Robinson, Jack",115,Macon,,39.780657,-89.109749,,,other,dry,plug,,,,1957-09-01,,2000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00069,Albers #2 2,Albers #2,2,"Robinson, Jack",115,Macon,,39.77695,-89.112033,,,oil,plugged,plug,,,,1957-11-01,,1952,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00070,"Damery, M. H. #2 2","Damery, M. H. #2",2,Mulberry Francis H,115,Macon,,39.771171,-89.128447,,,other,dry,plug,,,,1957-10-01,,2004,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00071,Davis 1,Davis,1,"Botts, Elton M. & Assoc.",115,Macon,,39.867977,-88.775243,,,other,dry,plug,,,,1957-10-01,,2422,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00072,Moffett 1,Moffett,1,Little Wabash Oil Co.,115,Macon,,39.788021,-89.114555,,,other,dry,plug,2785,1957-11-08,,1957-11-01,,1976,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00073,"Crabtree, W. B. #1 1","Crabtree, W. B. #1",1,Carter E M,115,Macon,,39.846566,-89.058381,,,other,dry,plug,,,,1957-11-01,,2105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00074,Hanks & Warner Comm. #1 1,Hanks & Warner Comm. #1,1,"Edwards, Ralph H.",115,Macon,,39.837384,-89.062974,,,oil,plugged,plug,2848,1957-11-08,,1958-01-21,,2060,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00075,"Schiwek ""B"" Comm. #1 1","Schiwek ""B"" Comm. #1",1,Dell Carroll Oil Pro,115,Macon,,39.833914,-89.051314,,,other,dry,plug,3015,1957-11-26,,1957-12-01,,2089,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00076,"Joynt, R. O. #1 1","Joynt, R. O. #1",1,"Knierim, Donald P.",115,Macon,,39.837571,-89.051338,,,other,dry,plug,3088,1957-12-05,,1957-12-01,,2107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00077,Hanks Comm 1,Hanks Comm,1,"Knierim, Donald P.",115,Macon,,39.83026,-89.051284,,,other,dry,plug,,,,1957-11-01,,2097,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00078,"Vogel, Charles Comm 1","Vogel, Charles Comm",1,Warnick & Bennett,115,Macon,,39.830096,-89.060575,,,other,dry,plug,,,,1958-01-01,,2059,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00079,Dummermuth #1 1,Dummermuth #1,1,"Robinson, Jack",115,Macon,,39.777004,-89.102611,,,other,dry,plug,,,,1957-12-01,,2002,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00080,"Albers, George O. Unit Well #3 3","Albers, George O. Unit Well #3",3,,115,Macon,,39.777896,-89.114411,,,other,dry,plug,,,,1957-12-01,,2007,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00082,Moffett #1-A 1-A,Moffett #1-A,1-A,Hannah J A,115,Macon,,39.780694,-89.111694,,,other,dry,plug,,,,1958-03-01,,1970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00083,"Krall, A. F. #3 3","Krall, A. F. #3",3,Dell Carroll Oil Pro,115,Macon,,39.835638,-89.058242,,,other,dry,plug,506,1958-04-07,,1958-04-01,,2095,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00084,"Jackson, James W. #1 1","Jackson, James W. #1",1,"Carroll, Dell",115,Macon,,39.850271,-89.053649,,,oil,plugged,plug,,,,1958-05-01,,2096,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00085,"Parish, L. R. 1","Parish, L. R.",1,"George, T. W. Trust",115,Macon,,39.892555,-89.034555,,,other,dry,plug,611,1958-04-25,,1958-05-01,,2060,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00086,"Milnes, C. E. #2 2","Milnes, C. E. #2",2,Dell Carroll Oil Pro,115,Macon,,39.84089,-89.056039,,,other,dry,plug,507,1958-04-07,,1958-04-01,,2089,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00087,Webb-Davis #1 1,Webb-Davis #1,1,Partlow & Cochonour,115,Macon,,39.83182,-89.072166,,,other,dry,plug,1215,1958-06-25,,1958-07-01,,2034,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00088,Griswold #1 1,Griswold #1,1,"Doran, Paul",115,Macon,,39.690949,-89.08177,,,other,dry,plug,,,,1950-03-01,,2342,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00089,McClure #1 1,McClure #1,1,Mitchell & Holman,115,Macon,,39.690872,-89.067476,,,other,dry,plug,,,,1949-04-01,,2336,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00090,McClure #1 1,McClure #1,1,"Slagter, Arthur J., Jr.",115,Macon,,39.687178,-89.067338,,,other,dry,plug,,,,1954-05-01,,2344,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00093,Day #2 2,Day #2,2,Day R A,115,Macon,,39.663032,-89.045502,,,other,dry,plug,,,,1951-12-18,,2411,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00094,"Day, R. A. #1 1","Day, R. A. #1",1,"Walton, Howard E.",115,Macon,,39.666769,-89.052696,,,other,dry,plug,,,,1954-08-10,,2379,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00095,"Russell, C. 1","Russell, C.",1,"Goffinet, J. Everett",115,Macon,,39.675469,-89.019028,,,other,dry,plug,,,,1951-06-01,,2447,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00096,"Porter, May O. 1","Porter, May O.",1,"Runyon, Floyd L.",115,Macon,,39.655223,-89.009297,,,other,dry,plug,,,,1949-04-19,,2420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00097,R V SNYDER 1,R V SNYDER,1,"Slagter, Arthur J., Jr.",115,Macon,,39.664453,-89.021254,,,other,dry,plug,,,,1954-06-01,,2490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00098,Pujol - Cundiff 1,Pujol - Cundiff,1,Atkins & Hale,115,Macon,,39.91999,-88.867584,,,other,dry,plug,2060,1963-10-29,,1963-11-26,,2240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00099,"Brown, Elva W. 1","Brown, Elva W.",1,Watters Oil & Gas Co.,115,Macon,,39.786997,-89.037027,,,oil,plugged,plug,42352,1988-08-26,,1988-09-21,,2240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00100,"Chapman, J. D. #1 1","Chapman, J. D. #1",1,"Welker Oil Co., Ltd.",115,Macon,,39.778862,-89.097868,,,other,dry,plug,,,,1953-05-26,,2535,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00101,"Albers, George O. Unit #1 1","Albers, George O. Unit #1",1,Sun Production Co (Sun Oil),115,Macon,,39.776881,-89.121452,,,oil,plugged,plug,,,,1954-09-01,,2005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00102,Albers George O 2,Albers George O,2,Sun Production Co (Sun Oil),115,Macon,,39.778793,-89.116774,,,oil,plugged,plug,,,,1954-11-01,,2021,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00103,"Damery, Joseph F. 1","Damery, Joseph F.",1,Fear & Duncan Oil Prod.,115,Macon,,39.77318,-89.1214,,,injection,plugged,plug,2892,1963-07-15,,1963-08-20,,3780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00104,Cottle #1 1,Cottle #1,1,"Kaufman, E.H.",115,Macon,,39.780544,-89.12386,,,other,dry,plug,,,,1954-06-01,,2013,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00105,"Heerdt, Catherine #1 1","Heerdt, Catherine #1",1,Sun Production Co (Sun Oil),115,Macon,,39.778458,-89.135588,,,oil,plugged,plug,,,,1954-07-01,,2052,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00106,Heerdt-Chapman Unit #1 1,Heerdt-Chapman Unit #1,1,Sun Production Co (Sun Oil),115,Macon,,39.778565,-89.130887,,,oil,active,well,,,,1954-04-30,,2036,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00107,Heerdt-Chapman Unit #2 2,Heerdt-Chapman Unit #2,2,Sun Production Co (Sun Oil),115,Macon,,39.774894,-89.128495,,,oil,active,well,,,,1954-11-30,,2027,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00108,"Scott, A. B. 1","Scott, A. B.",1,"Welker Oil Co., Ltd.",115,Macon,,39.780333,-89.133267,,,oil,plugged,plug,,,,1954-04-13,,1959,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00109,"Scott, Vernie 1","Scott, Vernie",1,"Welker Oil Co., Ltd.",115,Macon,,39.782099,-89.135623,,,oil,plugged,plug,,,,1954-06-09,,1972,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00110,"Usinger, June K. #2 2","Usinger, June K. #2",2,Sun Production Co (Sun Oil),115,Macon,,39.77502,-89.123787,,,oil,plugged,plug,,,,1954-07-01,,2008,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00111,"Damery, Merville H. #1 1","Damery, Merville H. #1",1,Sun Production Co (Sun Oil),115,Macon,,39.771313,-89.123735,,,oil,plugged,plug,,,,1954-02-01,,2020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00112,"Gemmer, Albert C. 1","Gemmer, Albert C.",1,"Mansfield, C. B.",115,Macon,,39.770807,-89.140216,,,oil,plugged,plug,2898,1957-11-14,,1957-11-17,,1998,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00113,"Usinger, June K. 1","Usinger, June K.",1,Sun Production Co (Sun Oil),115,Macon,,39.771378,-89.119021,,,other,dry,plug,,,,1954-03-01,,2040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00114,"Overmier, Lora #1 1","Overmier, Lora #1",1,,115,Macon,,39.756386,-89.130524,,,other,dry,plug,,,,1954-04-03,,2039,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00115,"Towson, Lyle 1 1","Towson, Lyle 1",1,"Lambert, Davis",115,Macon,,39.734635,-89.042824,,,other,dry,plug,,,,1954-06-28,,2287,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00116,Cobb,Cobb,,Alco Oil & Gas Corp.,115,Macon,,39.771002,-89.036864,,,other,dry,plug,,,,1922-01-01,,1936,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00117,Chapman-Heerdt #1 1,Chapman-Heerdt #1,1,Sun Production Co (Sun Oil),115,Macon,,39.780224,-89.137965,,,other,dry,plug,,,,1954-08-10,,1976,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00118,"Day, R. A. 1","Day, R. A.",1,"Fulk, Perry",115,Macon,,39.668611,-89.055088,,,other,dry,plug,,,,1949-04-05,,1267,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00119,"Shively, C. B. #1 1","Shively, C. B. #1",1,"Slagter, Arthur J., Jr.",115,Macon,,39.76271,-88.993448,,,other,dry,plug,,,,1949-08-01,,2370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00121,DeVore M. K. #1 1,DeVore M. K. #1,1,The Pure Oil Company,115,Macon,,39.741392,-89.009422,,,other,dry,plug,,,,1951-09-11,,2452,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00122,"Hogan, R. #1 1","Hogan, R. #1",1,Columbus Exploration,115,Macon,,39.735608,-88.99029,,,other,dry,plug,,,,1950-10-01,,1355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00123,"Hogan, Robert #1 1","Hogan, Robert #1",1,"Hardin, C. G.",115,Macon,,39.737466,-88.997524,,,other,dry,plug,,,,1955-03-01,,1437,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00124,"Riley, Agnes et al #1 1","Riley, Agnes et al #1",1,Columbus Exploration,115,Macon,,39.739233,-88.988079,,,other,dry,plug,,,,1951-03-01,,1400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00126,"Keller, Edward H. 1","Keller, Edward H.",1,,115,Macon,,39.721593,-89.0181,,,other,dry,plug,,,,1950-12-01,,2432,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00127,"Fath, Matilda #1 1","Fath, Matilda #1",1,Collins Brothers Oil Company,115,Macon,,39.701459,-89.010381,,,other,dry,plug,,,,1952-11-01,,2505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00128,Kepner #1 1,Kepner #1,1,"Doran, Paul",115,Macon,,39.712303,-89.008318,,,other,dry,plug,,,,1949-04-26,,2419,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00129,Rowe 1-A,Rowe,1-A,Atkins and Hale,115,Macon,,39.927656,-88.847561,,,other,dry,plug,2322,1963-12-04,,1963-12-14,,2271,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00130,"Fryman, Leroy 1","Fryman, Leroy",1,Bridges Basin Oil,115,Macon,,39.790227,-88.864205,,,other,dry,plug,,,,1949-08-01,,1385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00138,"Henneberry, Anna #1 1","Henneberry, Anna #1",1,Humble Oil & Refining Company,115,Macon,,39.72555,-88.813631,,,other,dry,plug,,,,1950-04-25,,2713,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00155,Bruce #1 1,Bruce #1,1,"McCumber, Don",115,Macon,,39.853584,-89.12649,,,other,dry,plug,,,,1954-11-01,,1927,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00169,"Krall, A. F. 1","Krall, A. F.",1,Dell Carroll Oil Pro,115,Macon,,39.837422,-89.060611,,,oil,plugged,plug,2255,1954-08-12,,1954-08-01,,2080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00170,"Watts, R. W. #1 1","Watts, R. W. #1",1,Dell Carroll Oil Pro,115,Macon,,39.841226,-89.051361,,,other,dry,plug,2662,1954-09-15,,1954-10-01,,2118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00176,Rhoderick 1,Rhoderick,1,Keystone Oil Company,115,Macon,,39.81578,-89.053413,,,other,dry,plug,,,,1954-10-01,,2090,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00180,Scroggin-Matthews Comm. 1,Scroggin-Matthews Comm.,1,Shulman Bros & Ohio Oil,115,Macon,,39.810068,-89.081474,,,other,dry,plug,,,,1954-05-04,,2010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00181,School,School,,,115,Macon,,39.746517,-89.000151,,,gas,plugged,plug,,,,1944-01-01,,135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00183,"Cottle, Ruth 1","Cottle, Ruth",1,Watson Ware,115,Macon,,39.78789,-89.128627,,,oil,plugged,plug,862,1964-06-05,,1964-06-01,,1943,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00184,"Brown, Charles E. 1","Brown, Charles E.",1,National Associated Petroleum Co.,115,Macon,,39.79181,-89.079075,,,other,dry,plug,,,,1955-02-01,,2085,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00185,"Morris, M. E.","Morris, M. E.",,Morris,115,Macon,,39.787727,-88.986925,,,gas,active,well,,,,1924-01-01,,112,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00186,"Heinkel, F. W.","Heinkel, F. W.",,Lentz Tony,115,Macon,,39.862799,-88.926439,,,unknown,unknown,oth,,,,1946-01-01,,58,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00216,"Hood, Paul 1","Hood, Paul",1,"Richardson, M. H.",115,Macon,,39.87481,-88.997591,,,oil,plugged,plug,2778,1954-09-24,,1954-10-09,,2037,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00217,Trump 1,Trump,1,"Welker Oil Co., Ltd.",115,Macon,,39.873065,-88.992957,,,oil,plugged,plug,,,,1953-09-08,,2052,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00263,Binkley 1,Binkley,1,Keystone Oil Company,115,Macon,,39.81838,-89.0253,,,other,dry,plug,,,,1955-01-01,,2115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00319,"Gammon, C. O.","Gammon, C. O.",,Pulliam & Reed,115,Macon,,39.811459,-88.994543,,,gas,active,well,,,,1948-12-09,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00329,"Blickenstaff, Cordia 1","Blickenstaff, Cordia",1,Richey Ancil A,115,Macon,,39.871053,-88.81135,,,oil,plugged,plug,,,,1954-11-01,,2300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00330,Harrouff 1,Harrouff,1,Walker Lester,115,Macon,,39.865174,-88.818414,,,oil,plugged,plug,,,,1954-06-01,,2281,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00331,Hawkins 1,Hawkins,1,Walker Lester,115,Macon,,39.869113,-88.813694,,,oil,plugged,plug,,,,1954-04-02,,2303,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00332,"Veech, Lewis 1","Veech, Lewis",1,Walker Lester,115,Macon,,39.865011,-88.823176,,,oil,plugged,plug,,,,1954-05-27,,2290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00333,Wheeler 1,Wheeler,1,Walker Lester,115,Macon,,39.878355,-88.823369,,,other,dry,plug,,,,1953-12-13,,2328,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00380,"Veech, Otto 1","Veech, Otto",1,"Runyon, Floyd L.",115,Macon,,39.86325,-88.820782,,,oil,plugged,plug,,,,1954-06-01,,2321,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00414,"Taylor, L. P. 1","Taylor, L. P.",1,Bernard-Clink,115,Macon,,39.821962,-88.9006,,,gas,active,well,,,,1954-11-01,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00418,"Wilkerson, D. F. 1","Wilkerson, D. F.",1,"Runyon, Floyd L.",115,Macon,,39.814464,-88.810696,,,other,dry,plug,,,,1951-03-01,,2523,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00420,Heckel 1,Heckel,1,"Robinson, H. F., Inc.",115,Macon,,39.808146,-88.883794,,,other,dry,plug,,,,1951-08-01,,2417,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00435,"Sievers, Ray 1","Sievers, Ray",1,"Johnson, Sr., Morris H. C.",115,Macon,,39.864127,-88.801766,,,other,dry,plug,,,,1954-07-01,,2388,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00436,"Wagner, W. H. 1","Wagner, W. H.",1,Stevens C,115,Macon,,39.864257,-88.792047,,,unknown,plugged,plug,,,,1955-01-25,,2334,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00444,Niantic City Test 1,Niantic City Test,1,Hayes & Sims Drlg,115,Macon,,39.863394,-89.161143,,,unknown,unknown,oth,,,,1941-04-01,,72,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00446,"Graves, Winfield W. 1","Graves, Winfield W.",1,Sun Oil Company,115,Macon,,39.872562,-89.185632,,,other,dry,plug,2339,1953-10-17,,1953-11-16,,2746,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00463,Royce 1,Royce,1,Richey Ancil A,115,Macon,,39.81822,-89.157448,,,other,dry,plug,,,,1954-06-01,,1879,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00467,"Brown, Robert 1","Brown, Robert",1,Nation Oil & Duncan,115,Macon,,39.9323,-89.046671,,,other,dry,plug,,,,1954-08-01,,2098,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00478,"Hamilton, M. C. et al 1","Hamilton, M. C. et al",1,Marathon Oil Company,115,Macon,,39.891973,-89.08993,,,other,dry,plug,,,,1950-10-01,,2113,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00482,"Parish, L. R. 1","Parish, L. R.",1,"Welker Oil Co., Ltd.",115,Macon,,39.888637,-89.056261,,,other,dry,plug,,,,1954-09-01,,2054,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00501,"Hamman, Esther 1","Hamman, Esther",1,"Proctor, Richard H.",115,Macon,,39.931808,-88.975518,,,other,dry,plug,,,,1954-09-01,,2103,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00504,"Merryman, G. R. 1","Merryman, G. R.",1,Richey Ancil A,115,Macon,,39.905588,-89.0009,,,other,dry,plug,,,,1954-11-01,,2023,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00509,"German, Blanche 1","German, Blanche",1,"Richardson, M. H.",115,Macon,,39.891215,-88.991586,,,other,dry,plug,,,,1954-12-01,,2080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00511,Moody-Friend Comm. 1,Moody-Friend Comm.,1,S & W Development Co,115,Macon,,39.878005,-89.02312,,,other,dry,plug,,,,1954-09-01,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00512,"Daut, P. J. 2","Daut, P. J.",2,"Runyon, Floyd L.",115,Macon,,39.880181,-89.000773,,,oil,plugged,plug,,,,1954-11-01,,1981,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00513,"Duncan, D. 1","Duncan, D.",1,"Runyon, Floyd L.",115,Macon,,39.880274,-88.996097,,,other,dry,plug,,,,1954-09-01,,2065,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00514,Lyster Comm 1,Lyster Comm,1,"Runyon, Floyd L.",115,Macon,,39.876659,-88.996055,,,oil,plugged,plug,,,,1954-09-01,,2061,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00515,"Trimby, Benjamin 1","Trimby, Benjamin",1,"Richardson, M. H.",115,Macon,,39.885645,-88.998527,,,oil,plugged,plug,,,,1954-10-01,,2074,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00516,"Duncan, Dora 1","Duncan, Dora",1,"Richardson, M. H.",115,Macon,,39.889654,-88.979835,,,other,dry,plug,,,,1954-11-01,,2106,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00518,"Hays, T. E. 1","Hays, T. E.",1,"Herring, Herman C.",115,Macon,,39.888001,-88.986887,,,other,dry,plug,,,,1952-05-01,,2101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00520,Keller 1,Keller,1,"Richardson, M. H.",115,Macon,,39.882437,-88.97747,,,other,dry,plug,,,,1954-10-01,,2105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00521,"Parish, Ruth 1","Parish, Ruth",1,"Runyon, Floyd L.",115,Macon,,39.876683,-88.991366,,,oil,plugged,plug,1971,1954-07-19,,1954-08-08,,2070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00535,Blenz 1,Blenz,1,"Unger, John",115,Macon,,39.924488,-88.81883,,,other,dry,plug,1771,1954-07-01,,1954-07-08,,2315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00539,Kuny 1,Kuny,1,"Myers, Theodore F.",115,Macon,,39.90854,-88.887617,,,other,dry,plug,1528,1954-06-10,,1954-07-13,,2226,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00540,"Stout, Bertha 1","Stout, Bertha",1,"Robinson, H. F., Inc.",115,Macon,,39.910499,-88.882891,,,other,dry,plug,,,,1955-02-01,,2239,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00543,"Phillips, Roy 1","Phillips, Roy",1,Atkins & Hale,115,Macon,,39.91815,-88.868776,,,other,dry,plug,2063,1963-10-29,,1963-12-19,,2275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00546,Hiser 1,Hiser,1,"Breeze, F. E. & Bayless",115,Macon,,39.896596,-88.844801,,,other,dry,plug,2230,1948-10-28,,1948-11-18,,2308,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00547,"Clements, Belle 1","Clements, Belle",1,"Davis, C. G.",115,Macon,,39.902947,-88.878037,,,other,dry,plug,,,,1947-05-06,,2344,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00548,Boyd 1,Boyd,1,"Davis, C. G.",115,Macon,,39.899509,-88.880339,,,other,dry,plug,,,,1946-08-01,,2282,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00549,"Boyd, A. T. 1","Boyd, A. T.",1,"Welker Oil Co., Ltd.",115,Macon,,39.901021,-88.894578,,,oil,plugged,plug,,,,1954-04-01,,2240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00550,"McKee, John H., Sr. 1","McKee, John H., Sr.",1,Costello Leonard J,115,Macon,,39.905957,-88.879867,,,other,dry,plug,,,,1946-12-01,,2251,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00558,Reas Bridge Park 1,Reas Bridge Park,1,Pearcy Ed B,115,Macon,,39.87983,-88.861798,,,unknown,unknown,oth,,,,1937-01-01,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00559,"Nickey, William H. 1","Nickey, William H.",1,National Associated Petroleum Co.,115,Macon,,39.885903,-88.811337,,,other,dry,plug,225,1954-12-10,,1954-12-21,,2331,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00563,McLaughlin 1,McLaughlin,1,"Myers, Theo",115,Macon,,39.919567,-88.755876,,,other,dry,plug,,,,1954-11-09,,2292,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00566,"Greenberg, Ike 1","Greenberg, Ike",1,"Richardson, M. H.",115,Macon,,39.888156,-88.763096,,,other,dry,plug,,,,1954-11-02,,2368,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00590,"Wilson, C. A. 1","Wilson, C. A.",1,"Richardson, M. H.",115,Macon,,40.031741,-88.835514,,,other,dry,plug,,,,1954-10-01,,2069,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00593,Brighton 1,Brighton,1,Tuley & Carter,115,Macon,,40.05417,-88.748721,,,other,dry,plug,,,,1949-05-01,,2200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00602,"Hiser, Milo","Hiser, Milo",,Alco Oil & Gas Corp.,115,Macon,,39.896508,-88.842476,,,unknown,unknown,oth,,,,1948-11-01,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00605,"Miller, Carroll (Leland Bandy)","Miller, Carroll (Leland Bandy)",,Alco Oil & Gas Corp.,115,Macon,,39.770912,-88.999598,,,gas,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00609,"Pollack, M. D. etal 1","Pollack, M. D. etal",1,"Roth, A. N. & Bartelmay, R.",115,Macon,,39.88363,-88.982541,,,other,dry,plug,101,1949-01-17,,1949-02-01,,2176,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00611,"Mathews, J. P. 1","Mathews, J. P.",1,"Mansfield, Harold L.",115,Macon,,39.814742,-89.065119,,,other,dry,plug,1540,1958-07-31,,1958-08-01,,2040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00612,"Gulick, O. R. #1 1","Gulick, O. R. #1",1,"Knierim, Donald P.",115,Macon,,39.868857,-89.032219,,,oil,plugged,plug,2355,1958-10-20,,1959-03-10,,2026,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00613,"Jockisch, Albert 1","Jockisch, Albert",1,Reeter & Hirstein,115,Macon,,39.767595,-89.123698,,,oil,plugged,plug,,,,1958-10-01,,1970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00614,"Usinger, J. K. #1 1","Usinger, J. K. #1",1,"Kuykendall, Jack D.",115,Macon,,39.771358,-89.121378,,,other,dry,plug,,,,1958-11-01,,2024,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00617,"Brown, Carl S. et al #1 1","Brown, Carl S. et al #1",1,Lincoln Oil Well Serv Co,115,Macon,,39.773258,-89.092967,,,other,dry,plug,2180,1964-12-18,,1965-01-04,,2068,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00618,Rowe,Rowe,,"Burt, Luther R.",115,Macon,,39.877494,-88.882787,,,gas,active,well,,,,1933-01-01,,88,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00620,"Krall, Clarence 1","Krall, Clarence",1,"Engle, George S.",115,Macon,,39.836917,-88.772897,,,other,dry,plug,,,,1956-06-01,,2450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00621,Drill Hole M-32,Drill Hole,M-32,Sun Production Co (Sun Oil),115,Macon,,39.829943,-89.174008,,,test,plugged,plug,,,,1953-01-01,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00627,Smith-Burns-Hobbs Comm. 1,Smith-Burns-Hobbs Comm.,1,Reeter & Hirstein,115,Macon,,39.797359,-89.069649,,,other,dry,plug,2868,1958-12-16,,1958-12-01,,2110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00632,Albers #3 3,Albers #3,3,"Robinson, Jack",115,Macon,,39.775128,-89.112,,,other,dry,plug,,,,1959-02-01,,1997,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00633,"Phillips, Roy 1","Phillips, Roy",1,Stoker & Botts,115,Macon,,39.665527,-88.969421,,,other,dry,plug,556,1959-04-16,,1959-05-01,,2516,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00634,Mills estate 1,Mills estate,1,"Richardson, M. H.",115,Macon,,39.766891,-88.778286,,,other,dry,plug,550,1959-04-15,,1959-05-26,,2263,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00635,Alsup #1 1,Alsup #1,1,"Eager, Charles W.",115,Macon,,39.853968,-89.04675,,,oil,plugged,plug,70,1959-01-09,,1959-04-01,,2070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00636,Alsup #2 2,Alsup #2,2,"Eager, Charles W.",115,Macon,,39.854042,-89.043046,,,oil,plugged,plug,1033,1959-06-16,,1959-06-01,,2076,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00639,Sawyer & Gulick Comm. 1,Sawyer & Gulick Comm.,1,"Carroll, Dell",115,Macon,,39.867489,-89.034674,,,injection,active,swd,20568,1982-09-07,,1982-09-07,,2029,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00640,Usinger #1 1,Usinger #1,1,"Robinson, Jack",115,Macon,,39.776842,-89.123813,,,oil,plugged,plug,,,,1960-03-01,,1949,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00641,Trimble #1 1,Trimble #1,1,"Jordan, James",115,Macon,,39.72578,-89.127479,,,other,dry,plug,871,1960-05-05,,1960-05-01,,2145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00642,"Travis, Ida M. #1 1","Travis, Ida M. #1",1,Dell Carroll Oil Pro,115,Macon,,39.8512,-89.046753,,,oil,active,well,1463,1960-07-12,,1960-07-01,,2081,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00643,"Krall, A. F. #4 4","Krall, A. F. #4",4,Dell Carroll Oil Pro,115,Macon,,39.83561,-89.055965,,,other,dry,plug,1464,1960-07-12,,1960-07-01,,2117,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00644,Whitley Consolidated 1,Whitley Consolidated,1,Pure Oil Company,115,Macon,,39.815348,-89.095595,,,oil,plugged,plug,1752,1960-08-08,,1960-08-01,,2002,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00645,"Mathews, J. D. 1","Mathews, J. D.",1,"Kaufman, E.H.",115,Macon,,39.817437,-89.074509,,,other,dry,plug,2080,1960-09-15,,1960-09-01,,2016,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00646,"Hoppe, Stella #1 1","Hoppe, Stella #1",1,"Robison, H. F.",115,Macon,,39.727343,-89.063972,,,other,dry,plug,1609,1960-07-25,,1960-09-01,,2260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00647,"Jackson, James W. #2 1","Jackson, James W. #2",1,Dell Carroll Oil Pro,115,Macon,,39.850331,-89.049119,,,other,dry,plug,,,,1960-09-01,,2089,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00648,"Whitley, Mabel 3","Whitley, Mabel",3,Atkins and Hale,115,Macon,,39.811605,-89.100286,,,oil,plugged,plug,2068,1962-10-11,,1962-10-12,,2022,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00649,"Rothwell, E. K. 1","Rothwell, E. K.",1,"Texaco, Inc.",115,Macon,,39.81722,-89.093218,,,oil,plugged,plug,1912,1962-09-19,,1962-09-01,,2064,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00650,I-8,,I-8,Illinois Power Co.,115,Macon,,39.88097,-89.16228,,,test,plugged,plug,,,,1957-06-01,,825,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00651,I-6,I-6,,Illinois Power Co.,115,Macon,,39.879111,-89.196779,,,test,plugged,plug,,,,1957-04-01,,797,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00652,I-4,,I-4,Illinois Power Co.,115,Macon,,39.843645,-89.193953,,,test,plugged,plug,,,,1957-04-01,,805,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00653,"Hall, Alonzo 1","Hall, Alonzo",1,"Cole, Clyde",115,Macon,,39.806074,-89.105385,,,other,dry,plug,2446,1960-10-27,,1960-11-01,,1980,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00657,Sensebaugh 1,Sensebaugh,1,"Jordan, James",115,Macon,,39.862369,-88.794409,,,other,dry,plug,2856,1960-12-16,,1961-04-01,,2342,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00658,"Alsup, Raymond 1","Alsup, Raymond",1,Collins Brothers Oil Company,115,Macon,,39.813363,-89.104965,,,other,dry,plug,1981,1962-10-01,,1962-09-30,,2024,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00659,Clifton 1,Clifton,1,Triple G Oil Company Ltd.,115,Macon,,39.810116,-89.074041,,,unknown,unknown,oth,29538,1984-04-27,,,,2024,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00660,Coppenbarger 1,Coppenbarger,1,Jordan J,115,Macon,,39.806123,-89.138261,,,other,dry,plug,270,1961-02-27,,1961-03-22,,1875,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00663,"Milnes, C. E. ""A Lease"" #1 1","Milnes, C. E. ""A Lease"" #1",1,Dell Carroll Oil Pro,115,Macon,,39.844848,-89.053748,,,other,dry,plug,1244,1961-07-10,,1961-07-01,,2094,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00664,"Albers, Edward #4 4","Albers, Edward #4",4,"Robinson, Jack",115,Macon,,39.775094,-89.116715,,,oil,plugged,plug,,,,1961-06-01,,1949,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00665,"Bell, Glen 1","Bell, Glen",1,"Myers, Theo",115,Macon,,39.896811,-88.820973,,,other,dry,plug,1839,1961-09-12,,1961-09-01,,2296,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00667,McClure 1,McClure,1,"Fawcett, John W.",115,Macon,,39.867616,-88.804149,,,oil,plugged,plug,1899,1961-09-19,,1961-09-01,,2326,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00668,"Damery, J. #2 2","Damery, J. #2",2,Fear & Duncan Oil Prod.,115,Macon,,39.775077,-89.119076,,,oil,active,well,1588,1961-08-15,,1961-08-01,,1956,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00669,Damery #1 1,Damery #1,1,"Robinson, Jack",115,Macon,,39.771395,-89.11666,,,other,dry,plug,2205,1961-10-18,,1961-10-01,,1987,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00670,Albers #5 5,Albers #5,5,"Robinson, Jack",115,Macon,,39.776923,-89.115568,,,other,dry,plug,,,,1961-10-01,,1972,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00671,"Harrouff, Emma 1","Harrouff, Emma",1,Hawkins Wm E,115,Macon,,39.865276,-88.816053,,,other,dry,plug,2470,1961-11-14,,1961-11-01,,2320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00676,Albers #6 6,Albers #6,6,"Robinson, Jack",115,Macon,,39.778775,-89.119135,,,other,dry,plug,,,,1962-05-01,,1973,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00677,Chapman-Cottle Com #1 1,Chapman-Cottle Com #1,1,"Robinson, Jack",115,Macon,,39.78044,-89.128566,,,oil,plugged,plug,736,1962-05-07,,1962-06-01,,2537,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00678,"Syford, Constance #1 1","Syford, Constance #1",1,National Associated Petroleum Co.,115,Macon,,39.674247,-89.071797,,,other,dry,plug,1125,1962-06-19,,1962-07-24,,2406,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00679,Phillips 1,Phillips,1,"Tully, Buddy",115,Macon,,39.81717,-89.095581,,,other,dry,plug,1526,1964-09-11,,1964-09-28,,1996,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00680,"Derr, Charles E. 1","Derr, Charles E.",1,National Associated Petroleum Co.,115,Macon,,39.846254,-88.751666,,,other,dry,plug,,,,1962-07-01,,2496,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00681,Dipper 1,Dipper,1,Atkins and Hale,115,Macon,,39.813562,-89.093232,,,oil,active,well,,,,1962-08-01,,2057,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00683,Whitley 1,Whitley,1,Atkins and Hale,115,Macon,,39.811694,-89.095598,,,oil,plugged,plug,,,,1962-08-01,,2038,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00684,"Koonce, Clarence 1","Koonce, Clarence",1,Atkins and Hale,115,Macon,,39.808104,-89.092054,,,oil,plugged,plug,1729,1962-08-29,,1962-09-01,,2034,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00685,Kraft 1,Kraft,1,Atkins and Hale,115,Macon,,39.791745,-89.087297,,,other,dry,plug,1730,1962-08-29,,1962-09-01,,2101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00686,Dipper 2,Dipper,2,Atkins and Hale,115,Macon,,39.813607,-89.090913,,,other,dry,plug,,,,1962-09-01,,2094,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00687,Matthews Community 1,Matthews Community,1,"Mansfield, C. B.",115,Macon,,39.815583,-89.081535,,,other,dry,plug,,,,1962-09-01,,2043,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00688,Dipper 3,Dipper,3,Atkins & Hale,115,Macon,,39.810698,-89.088539,,,oil,plugged,plug,1828,1962-09-11,,1962-10-01,,2051,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00689,Hardy 1,Hardy,1,H & J Dev. Co.,115,Macon,,39.8228,-89.07909,,,other,dry,plug,1943,1962-09-24,,1962-10-01,,2042,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00690,"Dipper, D. D. 1","Dipper, D. D.",1,The Texas Company,115,Macon,,39.811785,-89.090905,,,swd,plugged,plug,906,1963-06-03,,1963-06-01,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00691,Zarcone 1,Zarcone,1,"Richardson, M. H.",115,Macon,,39.86024,-89.020612,,,other,dry,plug,2010,1962-10-04,,1962-10-01,,2071,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00692,Cooper 1,Cooper,1,"Mansfield, C. B.",115,Macon,,39.824616,-89.081313,,,oil,plugged,plug,,,,1962-10-14,,2016,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00693,"Troutman, C. S. Est 1","Troutman, C. S. Est",1,Dell Carroll Oil Pro,115,Macon,,39.851436,-89.027597,,,other,dry,plug,1974,1962-10-01,,1962-10-10,,2099,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00694,"Allen, et al 1","Allen, et al",1,"Lichtenberger, Robert",115,Macon,,39.822973,-89.062824,,,other,dry,plug,1735,1962-08-30,,1962-10-01,,2088,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00695,"Dipper, D. D. 2","Dipper, D. D.",2,The Texas Company,115,Macon,,39.811741,-89.093235,,,oil,plugged,plug,,,,1962-11-01,,2071,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00696,Pure-Whitley 1,Pure-Whitley,1,Atkins and Hale,115,Macon,,39.807959,-89.100304,,,other,dry,plug,2092,1962-10-15,,1962-10-01,,2004,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00697,"Davis, Lucy K. #1 1","Davis, Lucy K. #1",1,Dell Carroll Oil Pro,115,Macon,,39.842871,-89.062998,,,oil,plugged,plug,1973,1962-10-01,,1962-10-01,,2075,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00698,"Crabtree, Elva 3","Crabtree, Elva",3,Dell Carroll Oil Pro,115,Macon,,39.843927,-89.060642,,,other,dry,plug,2148,1962-10-22,,1962-11-20,,2089,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00699,Roby #1 1,Roby #1,1,Atkins and Hale,115,Macon,,39.824531,-89.09076,,,other,dry,plug,2271,1962-11-07,,1962-11-01,,2030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00700,Whitley Unit 1-A,Whitley Unit,1-A,Fulk Oil Company,115,Macon,,39.813515,-89.095594,,,oil,plugged,plug,2,1963-01-02,,1963-02-01,,2018,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00701,Clary 1,Clary,1,Law David,115,Macon,,39.80829,-89.07441,,,other,dry,plug,2232,1962-10-31,,1962-11-08,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00702,Korenwald 1,Korenwald,1,"Buechler, Garold O.",115,Macon,,39.798738,-89.112057,,,oil,plugged,plug,2210,1962-10-29,,1962-11-10,,1967,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00703,Millikin Est 1,Millikin Est,1,Ware Watson,115,Macon,,39.797003,-89.107407,,,oil,plugged,plug,2304,1962-11-13,,1962-11-20,,1962,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00704,Usinger #3 3,Usinger #3,3,"Robinson, Jack",115,Macon,,39.773135,-89.123758,,,oil,plugged,plug,,,,1962-12-01,,1949,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00705,Bourne 1,Bourne,1,"Carter Oil Prop., Inc.",115,Macon,,39.817572,-89.055767,,,oil,plugged,plug,16402,1981-10-09,,1985-01-22,,2065,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00706,Roby 2,Roby,2,"Centurian Oil, Inc.",115,Macon,,39.825465,-89.087196,,,oil,active,well,1823,1966-11-21,,1967-03-15,,2046,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00707,Swickard 1,Swickard,1,"McKinney, Etal",115,Macon,,39.79704,-89.102738,,,other,dry,plug,,,,1963-01-21,,2008,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00708,Koonce-Whitley Community 1,Koonce-Whitley Community,1,Atkins and Hale,115,Macon,,39.808042,-89.095597,,,other,dry,plug,,,,1963-02-01,,2027,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00709,Rothwell 1,Rothwell,1,"Mansfield, C. B.",115,Macon,,39.817281,-89.090186,,,other,dry,plug,,,,1963-02-23,,2072,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00710,Swickard 2,Swickard,2,"McKinney, Etal",115,Macon,,39.798889,-89.100348,,,other,dry,plug,324,1963-03-08,,1963-03-17,,1999,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00711,Kraft 1,Kraft,1,"Lichtenberger, Robert",115,Macon,,39.792973,-89.112131,,,oil,plugged,plug,126,1963-01-22,,1963-02-19,,1995,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00712,"Sutherland, H. E. 1","Sutherland, H. E.",1,The Pure Oil Company,115,Macon,,39.894302,-89.209774,,,other,dry,plug,580,1963-04-22,,1963-05-02,,1805,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00713,Millikin Estate 2,Millikin Estate,2,Ware Watson,115,Macon,,39.796989,-89.109769,,,other,dry,plug,,,,1963-05-10,,1978,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00714,Millikin Estate 3,Millikin Estate,3,Ware Watson,115,Macon,,39.796312,-89.112088,,,other,dry,plug,,,,1963-05-18,,1970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00715,Rowe 1,Rowe,1,"Jarvis, Vernon D.",115,Macon,,39.924058,-88.842759,,,other,dry,plug,979,1964-06-25,,1964-07-16,,2291,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00716,Millikin Estate 2-A,Millikin Estate,2-A,Ware Watson,115,Macon,,39.796363,-89.109776,,,oil,plugged,plug,,,,1963-05-26,,1967,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00717,Korenwald 1,Korenwald,1,Ware Watson,115,Macon,,39.798825,-89.10739,,,oil,plugged,plug,,,,1963-05-18,,1977,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00718,Blickenstaff 1,Blickenstaff,1,Atkins & Hale,115,Macon,,39.872911,-88.811368,,,other,dry,plug,830,1963-05-22,,1963-06-07,,2335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00719,"Powers, Jack H. 1","Powers, Jack H.",1,HLN Oil Development,115,Macon,,39.90895,-89.024222,,,other,dry,plug,1028,1963-06-19,,1963-06-01,,2025,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00720,Spent Community 1,Spent Community,1,Atkins & Hale,115,Macon,,39.919132,-88.846465,,,other,dry,plug,954,1963-06-07,,1963-06-16,,2278,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00722,"Blair, J. T. 1","Blair, J. T.",1,Steward Oil,115,Macon,,39.896324,-89.191069,,,other,dry,plug,1261,1963-07-17,,1963-07-31,,1786,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00723,"Ivens, Ralph #1 1","Ivens, Ralph #1",1,"Smith, Henry P.",115,Macon,,39.673687,-88.995688,,,other,dry,plug,1405,1963-08-08,,1963-08-16,,2527,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00724,"Moffett, Warnick 1","Moffett, Warnick",1,"Funderburk, E. A.",115,Macon,,39.793427,-89.105123,,,other,dry,plug,,,,1963-08-16,,1996,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00725,"Cooper, Albert Estate 2","Cooper, Albert Estate",2,Dell Carroll Oil Pro,115,Macon,,39.826427,-89.074415,,,oil,plugged,plug,1855,1963-10-07,,1963-10-30,,2025,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00726,"Travis, Ida M. #2 2","Travis, Ida M. #2",2,Dell Carroll Oil Pro,115,Macon,,39.846778,-89.04676,,,other,dry,plug,,,,1963-10-21,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00727,Schwarze 2,Schwarze,2,Atkins and Hale,115,Macon,,39.909162,-88.930827,,,oil,plugged,plug,2059,1963-10-29,,1963-11-05,,2179,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00728,Lash 1,Lash,1,Atkins and Hale,115,Macon,,39.726542,-88.997087,,,other,dry,plug,1992,1963-10-23,,1963-11-17,,2463,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00730,Kraft 1,Kraft,1,"Ratliff Oil Prod., Inc.",115,Macon,,39.792717,-89.109814,,,other,dry,plug,2258,1963-11-26,,1963-12-08,,1990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00731,"Daily, W. H. 1","Daily, W. H.",1,"Bell, Kenneth C.",115,Macon,,39.916221,-89.193437,,,other,dry,plug,164,1964-02-06,,1964-02-13,,1813,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00732,Stroh Comm. 1,Stroh Comm.,1,Atkins and Hale,115,Macon,,39.9148,-88.924982,,,other,dry,plug,,,,1964-03-22,,2220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00736,Cottle 1,Cottle,1,Ware Watson,115,Macon,,39.789257,-89.123926,,,other,dry,plug,,,,1964-06-16,,1979,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00737,Albers #7 7,Albers #7,7,Pickering Everett,115,Macon,,39.777925,-89.109699,,,oil,plugged,plug,,,,1964-09-01,,1971,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00738,Casey 1,Casey,1,Atkins and Hale,115,Macon,,39.911178,-88.923779,,,other,dry,plug,1383,1964-08-20,,1964-09-08,,2193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00739,Roos-Kuny 1,Roos-Kuny,1,Atkins and Hale,115,Macon,,39.910357,-88.889992,,,other,dry,plug,2061,1963-10-29,,1963-12-04,,2229,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00740,"Wright, A. 1","Wright, A.",1,"Barger Engineering, Inc.",115,Macon,,39.876636,-88.998419,,,other,dry,plug,31785,1984-09-14,,1984-09-20,,1141,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00741,Drill Hole M-53,Drill Hole,M-53,Sun Production Co (Sun Oil),115,Macon,,39.873313,-89.198352,,,test,plugged,plug,,,,1953-01-01,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00742,Drill Hole M-52,Drill Hole,M-52,Sun Production Co (Sun Oil),115,Macon,,39.858689,-89.198783,,,test,plugged,plug,,,,1953-01-01,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00743,"Forden, Byron #1 1","Forden, Byron #1",1,Sun Production Co (Sun Oil),115,Macon,,39.686416,-89.026538,,,test,plugged,plug,,,,1954-04-28,,297,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00744,"Haake, Lenna E. 1","Haake, Lenna E.",1,Sun Production Co (Sun Oil),115,Macon,,39.697952,-88.978669,,,test,plugged,plug,,,,1954-03-08,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00745,"Stott, Dr. #1 1","Stott, Dr. #1",1,Sun Production Co (Sun Oil),115,Macon,,39.683935,-88.996939,,,test,plugged,plug,,,,1954-03-15,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00746,"Tomlinson, T. W. #1 1","Tomlinson, T. W. #1",1,Sun Production Co (Sun Oil),115,Macon,,39.698116,-88.98778,,,test,plugged,plug,,,,1954-04-28,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00747,"Brown, L. #1 1","Brown, L. #1",1,Sun Production Co (Sun Oil),115,Macon,,39.679432,-88.978436,,,test,plugged,plug,,,,1954-03-17,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00748,M-35-53,,M-35-53,Sun Production Co (Sun Oil),115,Macon,,39.787825,-89.038396,,,test,plugged,plug,,,,1953-02-20,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00749,M-11-53,,M-11-53,Sun Production Co (Sun Oil),115,Macon,,39.779897,-89.048031,,,test,plugged,plug,,,,1953-01-11,,232,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00750,M-9-52,,M-9-52,Sun Production Co (Sun Oil),115,Macon,,39.7873,-89.066365,,,test,plugged,plug,,,,1952-12-19,,238,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00751,M-2-52,,M-2-52,Sun Production Co (Sun Oil),115,Macon,,39.779825,-89.103668,,,test,plugged,plug,,,,1952-12-16,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00752,M-8-52,,M-8-52,Sun Production Co (Sun Oil),115,Macon,,39.78554,-89.08494,,,test,plugged,plug,,,,1952-12-01,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00753,M-4-52,,M-4-52,Sun Production Co (Sun Oil),115,Macon,,39.785435,-89.118111,,,test,plugged,plug,,,,1952-12-13,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00754,M-26-53,,M-26-53,Sun Production Co (Sun Oil),115,Macon,,39.787091,-89.104078,,,test,plugged,plug,,,,1953-01-30,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00755,M-27-53,,M-27-53,Sun Production Co (Sun Oil),115,Macon,,39.77952,-89.131987,,,test,plugged,plug,,,,1953-01-30,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00756,M-6-52,,M-6-52,Sun Production Co (Sun Oil),115,Macon,,39.757834,-89.103352,,,test,plugged,plug,,,,1952-12-16,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00757,"Damery, JF & GH (M-2-52) #1 1","Damery, JF & GH (M-2-52) #1",1,Sun Production Co (Sun Oil),115,Macon,,39.77233,-89.122478,,,test,plugged,plug,,,,1952-11-28,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00758,"Himstedt, J H & E #1 1","Himstedt, J H & E #1",1,Sun Production Co (Sun Oil),115,Macon,,39.779166,-89.141386,,,test,plugged,plug,,,,1952-12-05,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00759,M-10-53,,M-10-53,Sun Production Co (Sun Oil),115,Macon,,39.772138,-89.066255,,,test,plugged,plug,,,,1953-01-05,,258,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00760,M-12-52,M-12-52,,Sun Production Co (Sun Oil),115,Macon,,39.771687,-89.028758,,,test,plugged,plug,,,,1953-01-15,,306,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00761,"Overmier, Lora #1 1","Overmier, Lora #1",1,Sun Production Co (Sun Oil),115,Macon,,39.757217,-89.131664,,,test,plugged,plug,,,,1952-11-25,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00762,M-34-53,,M-34-53,Sun Production Co (Sun Oil),115,Macon,,39.741997,-89.065458,,,test,plugged,plug,,,,1953-03-12,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00763,M-3-57,,M-3-57,Sun Production Co (Sun Oil),115,Macon,,39.713742,-89.041066,,,test,plugged,plug,,,,1957-04-13,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00764,M-2-57,,M-2-57,Sun Production Co (Sun Oil),115,Macon,,39.706439,-89.064281,,,test,plugged,plug,,,,1957-04-12,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00765,M-49-53,,M-49-53,Sun Production Co (Sun Oil),115,Macon,,39.780256,-88.999915,,,test,plugged,plug,,,,1953-04-16,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00766,M-45-53,,M-45-53,Sun Production Co (Sun Oil),115,Macon,,39.769391,-88.999598,,,test,plugged,plug,,,,1953-03-26,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00767,"Jacobs, M. G. 1","Jacobs, M. G.",1,Sun Production Co (Sun Oil),115,Macon,,39.755494,-88.961573,,,test,plugged,plug,,,,1954-01-16,,360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00768,"Graf, Frank H. 1","Graf, Frank H.",1,Sun Production Co (Sun Oil),115,Macon,,39.756284,-88.980156,,,test,plugged,plug,,,,1954-02-02,,377,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00769,"Bollhorst, R. J. 1","Bollhorst, R. J.",1,Sun Production Co (Sun Oil),115,Macon,,39.74114,-88.961412,,,test,plugged,plug,,,,1954-03-02,,375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00770,"Wise, C. F. 2","Wise, C. F.",2,Sun Production Co (Sun Oil),115,Macon,,39.719067,-88.960255,,,test,plugged,plug,,,,1954-03-01,,375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00771,"Davis, R. B. 1","Davis, R. B.",1,Sun Production Co (Sun Oil),115,Macon,,39.727285,-88.979348,,,test,plugged,plug,,,,1954-03-12,,360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00772,"Mathias, W. R. 1","Mathias, W. R.",1,Sun Production Co (Sun Oil),115,Macon,,39.698497,-88.997432,,,test,plugged,plug,,,,1954-02-26,,340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00773,"Davis, Lena E. 1","Davis, Lena E.",1,Sun Production Co (Sun Oil),115,Macon,,39.712659,-88.996472,,,test,plugged,plug,,,,1954-03-10,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00774,"Towson, Fred C. 1","Towson, Fred C.",1,Sun Production Co (Sun Oil),115,Macon,,39.697505,-88.959757,,,test,plugged,plug,,,,1954-02-04,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00775,"Wise, C. F. #1 1","Wise, C. F. #1",1,Sun Production Co (Sun Oil),115,Macon,,39.712396,-88.978769,,,test,plugged,plug,,,,1954-02-24,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00776,"Moore, W. I. 1 (M-8-54","Moore, W. I.",1 (M-8-54,Sun Production Co (Sun Oil),115,Macon,,39.696379,-88.922091,,,test,plugged,plug,,,,1954-02-11,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00777,"Henry, R. 1","Henry, R.",1,Sun Production Co (Sun Oil),115,Macon,,39.755127,-88.894125,,,test,plugged,plug,,,,1954-01-30,,420,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00778,McGaughey #1 1,McGaughey #1,1,Sun Production Co (Sun Oil),115,Macon,,39.763012,-88.81369,,,test,plugged,plug,,,,1954-02-22,,271,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00779,"Price, E. L. 1","Price, E. L.",1,Sun Production Co (Sun Oil),115,Macon,,39.725797,-88.922649,,,test,plugged,plug,,,,1954-01-27,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00780,Boy's Home 1,Boy's Home,1,Sun Production Co (Sun Oil),115,Macon,,39.725972,-88.888018,,,test,plugged,plug,,,,1954-02-17,,285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00781,"Smith, F. D. 2","Smith, F. D.",2,Sun Production Co (Sun Oil),115,Macon,,39.72667,-88.850399,,,test,plugged,plug,,,,1954-02-15,,305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00782,"Montgomery, H. A. 1","Montgomery, H. A.",1,Sun Production Co (Sun Oil),115,Macon,,39.697102,-88.886822,,,test,plugged,plug,,,,1954-02-09,,435,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00783,"Smith, F. D. 1","Smith, F. D.",1,Sun Production Co (Sun Oil),115,Macon,,39.697114,-88.849419,,,test,plugged,plug,,,,1954-02-12,,290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00784,M-30-53,,M-30-53,Sun Production Co (Sun Oil),115,Macon,,39.860282,-89.04783,,,test,plugged,plug,,,,1953-02-11,,270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00785,M-39-53,M-39-53,,Sun Production Co (Sun Oil),115,Macon,,39.874901,-89.066682,,,test,plugged,plug,,,,1953-02-09,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00786,M-21-53,M-21-53,,Sun Production Co (Sun Oil),115,Macon,,39.874232,-89.103774,,,test,plugged,plug,,,,1953-02-07,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00787,M-18-53,,M-18-53,Sun Production Co (Sun Oil),115,Macon,,39.846341,-89.10372,,,test,plugged,plug,,,,1953-02-05,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00788,M-29-53,,M-29-53,Sun Production Co (Sun Oil),115,Macon,,39.833137,-89.043014,,,test,plugged,plug,,,,1953-02-13,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00789,M-17-53,,M-17-53,Sun Production Co (Sun Oil),115,Macon,,39.830842,-89.104144,,,test,plugged,plug,,,,1953-02-04,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00790,M-24-53,,M-24-53,Sun Production Co (Sun Oil),115,Macon,,39.844576,-89.122535,,,test,plugged,plug,,,,1953-02-01,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00791,M-25-53,,M-25-53,Sun Production Co (Sun Oil),115,Macon,,39.816288,-89.141913,,,test,plugged,plug,,,,1953-02-21,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00792,M-14-53,,M-14-53,Sun Production Co (Sun Oil),115,Macon,,39.804349,-89.053686,,,test,plugged,plug,,,,1953-01-20,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00793,M-16-53,,M-16-53,Sun Production Co (Sun Oil),115,Macon,,39.816101,-89.101073,,,test,plugged,plug,,,,1953-01-22,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00794,M-15-53,,M-15-53,Sun Production Co (Sun Oil),115,Macon,,39.790634,-89.132244,,,test,plugged,plug,,,,1953-01-29,,135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00795,M-28-52,,M-28-52,Sun Production Co (Sun Oil),115,Macon,,39.787825,-89.127411,,,test,plugged,plug,,,,1953-01-18,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00796,M-7-52,,M-7-52,Sun Production Co (Sun Oil),115,Macon,,39.799112,-89.099219,,,test,plugged,plug,,,,1952-12-14,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00797,M-1-57,,M-1-57,Sun Production Co (Sun Oil),115,Macon,,39.795156,-89.047432,,,test,plugged,plug,,,,1957-04-16,,225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00798,M-13-53,,M-13-53,Sun Production Co (Sun Oil),115,Macon,,39.795038,-89.037923,,,test,plugged,plug,,,,1953-01-15,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00799,M-36-53,,M-36-53,Sun Production Co (Sun Oil),115,Macon,,39.817586,-89.028848,,,test,plugged,plug,,,,1953-02-14,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00800,M-37-53,,M-37-53,Sun Production Co (Sun Oil),115,Macon,,39.809718,-89.005124,,,test,plugged,plug,,,,1953-02-24,,290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00801,M-38-53,,M-38-53,Sun Production Co (Sun Oil),115,Macon,,39.806514,-89.02724,,,test,plugged,plug,,,,1953-02-01,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00802,M-55-53,,M-55-53,Sun Production Co (Sun Oil),115,Macon,,39.86972,-89.179953,,,test,plugged,plug,,,,1953-06-02,,290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00803,M-42-53,,M-42-53,Sun Production Co (Sun Oil),115,Macon,,39.79645,-89.019068,,,test,plugged,plug,,,,1953-03-09,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00804,M-43-53,,M-43-53,Sun Production Co (Sun Oil),115,Macon,,39.792811,-88.99068,,,test,plugged,plug,,,,1953-03-07,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00805,M-40-53,,M-40-53,Sun Production Co (Sun Oil),115,Macon,,39.80371,-88.969853,,,test,plugged,plug,,,,1953-03-05,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00806,M-54-53,,M-54-53,Sun Production Co (Sun Oil),115,Macon,,39.873698,-89.161427,,,test,plugged,plug,,,,1953-05-20,,330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00808,Patterson 1,Patterson,1,Tabor Purvis,115,Macon,,39.997876,-89.039494,,,other,dry,plug,490,1965-04-27,,1965-05-01,,1955,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00809,Rothwell 1A,Rothwell,1A,"Robison, H. F.",115,Macon,,39.817267,-89.090902,,,other,dry,plug,,,,1965-03-24,,2042,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00812,M-47-53,,M-47-53,Sun Production Co (Sun Oil),115,Macon,,39.84422,-89.198548,,,test,plugged,plug,,,,1953-04-14,,306,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00813,M-46-53,,M-46-53,Sun Production Co (Sun Oil),115,Macon,,39.821105,-89.201069,,,test,plugged,plug,,,,1953-04-11,,301,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00814,"Blair, J. 1 (M-3-56)","Blair, J.",1 (M-3-56),Sun Production Co (Sun Oil),115,Macon,,39.902767,-89.189607,,,test,plugged,plug,,,,1956-07-27,,800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00815,"Daily, C. E. M-1-56","Daily, C. E.",M-1-56,Sun Production Co (Sun Oil),115,Macon,,39.911602,-89.199066,,,test,plugged,plug,,,,1956-06-12,,797,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00816,"Knap, R. M-2-56 1","Knap, R. M-2-56",1,Sun Production Co (Sun Oil),115,Macon,,39.895351,-89.180396,,,test,plugged,plug,,,,1956-07-18,,750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00817,"Campbell, Ellen B. M-57-53","Campbell, Ellen B.",M-57-53,Sun Production Co (Sun Oil),115,Macon,,39.896173,-89.162469,,,test,plugged,plug,,,,1953-06-16,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00818,M-50-53,,M-50-53,Sun Production Co (Sun Oil),115,Macon,,39.902517,-89.18991,,,test,plugged,plug,,,,1953-04-23,,470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00819,M-51-53,,M-51-53,Sun Production Co (Sun Oil),115,Macon,,39.88826,-89.198926,,,test,plugged,plug,,,,1953-05-11,,310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00820,M-56-53,,M-56-53,Sun Production Co (Sun Oil),115,Macon,,39.89013,-89.180598,,,test,plugged,plug,,,,1953-06-11,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00821,"Sutherland, Helen M-58-53 1","Sutherland, Helen M-58-53",1,Sun Production Co (Sun Oil),115,Macon,,39.894967,-89.217823,,,test,plugged,plug,,,,1953-10-01,,840,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00822,Daniel 1,Daniel,1,Atkins and Hale,115,Macon,,39.904602,-88.93076,,,other,dry,plug,936,1965-07-07,,1965-08-02,,2191,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00823,"Haynes, Elwood 1","Haynes, Elwood",1,"Hill, A. G.",115,Macon,,39.971623,-88.985386,,,other,dry,plug,863,1965-06-25,,1965-07-13,,1957,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00824,Chapman #1 1,Chapman #1,1,"Funderburk, E. A.",115,Macon,,39.784382,-89.097987,,,other,dry,plug,1690,1965-10-28,,1965-11-09,,2046,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00825,Shirey 2,Shirey,2,"Richardson, M. H.",115,Macon,,39.869822,-88.770503,,,other,dry,plug,1876,1965-12-02,,1965-12-15,,2383,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00826,Cooper-Pumphrey 1,Cooper-Pumphrey,1,"Marquand, Boyd C.",115,Macon,,39.826403,-89.077841,,,oil,plugged,plug,1861,1965-12-01,,1965-12-22,,2068,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00827,"Scott, Artie B. 1","Scott, Artie B.",1,Pioneer Oil & Gas Co.,115,Macon,,39.781241,-89.133277,,,oil,plugged,plug,,,,1965-12-22,,1957,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00828,"Brown, Helen E. et al 1","Brown, Helen E. et al",1,Collins Brothers Oil Company,115,Macon,,39.947991,-89.123289,,,other,dry,plug,2006,1965-12-28,,1966-01-11,,1926,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00830,"Chapman, J. D. #1 1","Chapman, J. D. #1",1,"Funderburk, E. A.",115,Macon,,39.782563,-89.102719,,,other,dry,plug,50,1966-02-02,,1966-03-04,,2018,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00831,Cooper-Pumphrey 2,Cooper-Pumphrey,2,"Marquand, Boyd C.",115,Macon,,39.826402,-89.081266,,,other,dry,plug,27,1966-01-27,,1966-02-10,,2042,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00833,"Young, John E. 1","Young, John E.",1,Kin-Ark Oil Co,115,Macon,,39.883722,-89.007902,,,other,dry,plug,1095,1966-07-26,,1966-07-30,,1999,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00834,"Rowe, M. B. 1","Rowe, M. B.",1,Sun Production Co (Sun Oil),115,Macon,,39.754426,-88.923908,,,test,plugged,plug,,,,1954-01-25,,373,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00836,"O'Dell, J. 1","O'Dell, J.",1,Kin-Ark Oil Co,115,Macon,,39.657137,-88.997718,,,other,dry,plug,1648,1966-10-24,,1966-10-30,,1550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00837,"Kingdon, Albert 1","Kingdon, Albert",1,Collins Assoc. Oil Co.,115,Macon,,39.933014,-88.854739,,,other,dry,plug,336,1969-05-05,,1969-05-09,,2250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00838,Stroh 1-A,Stroh,1-A,M. & N. Oil Company,115,Macon,,39.914632,-88.930883,,,oil,plugged,plug,271,1972-04-06,,1972-04-20,,2139,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00839,Roby 4,Roby,4,"Centurian Oil, Inc.",115,Macon,,39.828185,-89.088322,,,oil,plugged,plug,298,1967-03-15,,1967-05-01,,2054,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00840,Roby 3,Roby,3,"Centurian Oil, Inc.",115,Macon,,39.826347,-89.090724,,,oil,plugged,plug,56,1967-01-17,,1967-02-25,,2030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00841,Wilder 1,Wilder,1,"Rand, Tim Oil Corp.",115,Macon,,39.885608,-89.000817,,,other,dry,plug,,,,1967-05-29,,2031,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00842,Roby 5,Roby,5,"Centurian Oil, Inc.",115,Macon,,39.830001,-89.085902,,,oil,plugged,plug,594,1967-05-16,,1967-07-19,,2075,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00843,Roby 6,Roby,6,"Centurian Oil, Inc.",115,Macon,,39.829973,-89.090649,,,oil,plugged,plug,752,1967-06-12,,1967-06-30,,2044,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00844,#11-27 1127,#11-27,1127,"Phillips Petroleum, Co.",115,Macon,,39.684369,-89.063647,,,test,active,well,,,,,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00845,#10-17 1017,#10-17,1017,"Phillips Petroleum, Co.",115,Macon,,39.674565,-88.994514,,,test,active,well,,,,,,480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00847,10-21,,10-21,"Phillips Petroleum, Co.",115,Macon,,39.667438,-88.904461,,,test,active,well,,,,,,531,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00848,#11-31,#11-31,,"Phillips Petroleum, Co.",115,Macon,,39.682465,-88.848987,,,test,active,well,,,,,,457,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00849,10-19,,10-19,"Phillips Petroleum, Co.",115,Macon,,39.741175,-88.961232,,,test,active,well,,,,,,501,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00850,11-35,,11-35,"Phillips Petroleum, Co.",115,Macon,,39.744762,-88.841196,,,test,active,well,,,,,,623,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00851,10-20,,10-20,"Phillips Petroleum, Co.",115,Macon,,39.740657,-88.888594,,,test,active,well,,,,,,600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00852,11-38,11-38,,"Phillips Petroleum, Co.",115,Macon,,39.763974,-88.769915,,,test,active,well,,,,,,670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00853,11-29,,11-29,"Phillips Petroleum, Co.",115,Macon,,39.804382,-88.93466,,,test,active,well,,,,,,410,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00854,11-30,,11-30,"Phillips Petroleum, Co.",115,Macon,,39.808493,-88.857898,,,test,active,well,,,,,,538,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00855,Roby 7,Roby,7,"Centurian Oil, Inc.",115,Macon,,39.829957,-89.093037,,,other,dry,plug,1026,1967-08-02,,1967-09-02,,1984,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00868,Rothwell 1,Rothwell,1,Aladdin Oil Dev. Co.,115,Macon,,39.820979,-89.086134,,,other,dry,plug,,,,1967-12-14,,2033,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00879,Dipper 1-DH,Dipper,1-DH,Atkins and Hale,115,Macon,,39.815395,-89.093232,,,other,dry,plug,,,,1968-07-01,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00881,Stroh 2,Stroh,2,Mardi Oil Co.,115,Macon,,39.91646,-88.9309,,,other,dry,plug,813,1968-07-18,,1968-08-18,,2186,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00882,Beatty #1 1,Beatty #1,1,Geo-Prospectors Inc,115,Macon,,39.81707,-89.100259,,,other,dry,plug,,,,1968-09-17,,1989,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00883,Hoffman #1 1,Hoffman #1,1,"Amgo, Inc.",115,Macon,,39.831825,-89.07895,,,other,dry,plug,,,,1968-10-09,,2052,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00884,Beadleston 1,Beadleston,1,Collins Assoc. Oil Co.,115,Macon,,39.93472,-88.861854,,,other,dry,plug,1279,1968-10-08,,1968-10-23,,2246,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00917,Stroh 3,Stroh,3,Mardi Oil Co.,115,Macon,,39.914698,-88.928528,,,oil,plugged,plug,1469,1968-11-13,,1969-07-11,,2147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00927,M-48-53,,M-48-53,Sun Production Co (Sun Oil),115,Macon,,39.836903,-89.217149,,,test,active,well,,,,1953-01-01,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-00993,"Schwarze, Vivian 3A","Schwarze, Vivian",3A,"Hale, Richard D.",115,Macon,,39.910989,-88.930845,,,oil,plugged,plug,1162,1970-12-09,,1971-04-26,,2155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01016,Rothwell 1-D,Rothwell,1-D,"Dodge, J. U.",115,Macon,,39.81813,-89.093206,,,other,dry,plug,,,,1972-06-07,,2006,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01017,Schwarze 4,Schwarze,4,Hale Oil Co.,115,Macon,,39.910923,-88.93321,,,other,dry,plug,,,,1972-06-12,,2154,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01018,Hyde Park Corp. 1,Hyde Park Corp.,1,Hyde Park Corp.,115,Macon,,39.79753,-88.969252,,,test,active,well,,,,1972-06-18,,3440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01022,Core Hole 137,Core Hole,137,"Carter Oil Co., The",115,Macon,,39.697016,-88.830086,,,unknown,unknown,oth,,,,1940-01-01,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01023,Core Hole 138,Core Hole,138,"Carter Oil Co., The",115,Macon,,39.761918,-88.891155,,,unknown,unknown,oth,,,,1940-01-01,,530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01034,Core Hole 197,Core Hole,197,"Carter Oil Co., The",115,Macon,,39.845745,-88.754615,,,test,active,well,,,,1940-01-01,,1626,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01037,Gordon 1,Gordon,1,"Farrar, Fletcher F.",115,Macon,,39.655829,-89.095353,,,other,dry,plug,976,1972-10-31,,1972-11-22,,2365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01044,Hedges #1 1,Hedges #1,1,Comanche Oil (now Atlantic Energy),115,Macon,,39.685011,-89.045999,,,unknown,plugged,plug,244,1973-04-26,,1973-05-29,,2429,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01045,"Burt, J. W.","Burt, J. W.",,Alco Oil & Gas Corp.,115,Macon,,39.766382,-88.981715,,,gas,plugged,plug,,,,1900-01-01,,148,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01047,Core Prospect Ill. A-10,Core Prospect Ill.,A-10,Pure Oil Co.,115,Macon,,40.05329,-88.90854,,,test,plugged,plug,,,,1940-09-26,,1194,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01048,Illinois Prospect A-3,Illinois Prospect,A-3,Pure Oil Co.,115,Macon,,40.01735,-88.803657,,,test,active,well,,,,1940-07-01,,1225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01049,Illinois Prospect A-2,Illinois Prospect,A-2,,115,Macon,,40.01261,-88.792341,,,test,active,well,,,,1940-07-01,,810,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01053,Collins #1 1,Collins #1,1,Comanche Oil (now Atlantic Energy),115,Macon,,39.681381,-89.042368,,,other,dry,plug,,,,1973-10-17,,2380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01057,"Hogan, Terry 1-73","Hogan, Terry",1-73,"Baker, E. C. & Sons",115,Macon,,39.750221,-88.997621,,,gas,active,well,,,,1973-06-21,,131,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-01058,"Maxey, C. E.","Maxey, C. E.",,"Mashburn, Bruce",115,Macon,,39.901431,-88.83442,,,gas,active,well,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21060,Flack-Brown Comm. 1,Flack-Brown Comm.,1,"Welker, Emerson",115,Macon,,39.878327,-88.825791,,,oil,plugged,plug,,,,1974-06-13,,2282,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21081,Dipper 1-A,Dipper,1-A,Atkins and Hale,115,Macon,,39.809905,-89.093235,,,other,dry,plug,,,,1974-05-09,,2054,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21082,Schwarze 1-A,Schwarze,1-A,Triple G Oil Company Ltd.,115,Macon,,39.912811,-88.930866,,,oil,plugged,plug,16743,1981-11-02,,1974-05-22,,2142,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21083,King 1,King,1,"Welker, Emerson",115,Macon,,39.878196,-88.837729,,,other,dry,plug,,,,1975-04-21,,2291,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21084,Sheffer 1,Sheffer,1,"Welker, Emerson",115,Macon,,39.885878,-88.839885,,,other,dry,plug,718,1974-07-31,,1974-08-09,,2272,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21090,Pumphrey-Cooper 1,Pumphrey-Cooper,1,"Marquand, Boyd C.",115,Macon,,39.824975,-89.081411,,,oil,plugged,plug,,,,1974-12-17,,2044,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21091,"King, Frank 1A","King, Frank",1A,"Welker, Emerson",115,Macon,,39.878189,-88.838445,,,other,dry,plug,,,,1974-10-25,,2292,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21093,SCHWARTZ 2,SCHWARTZ,2,Triple G Oil Company Ltd.,115,Macon,,39.912742,-88.933228,,,oil,active,well,,,,1975-02-03,,2147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21094,Pumphrey-Cooper 2-A,Pumphrey-Cooper,2-A,"Marquand, Boyd C.",115,Macon,,39.830001,-89.076742,,,other,dry,plug,,,,1975-01-19,,2090,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21097,Roby & Miller 1,Roby & Miller,1,Northwestern Oil Co.,115,Macon,,39.866901,-89.039481,,,oil,plugged,plug,17,1975-01-09,,1975-07-04,,2028,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21098,Phillips 1,Phillips,1,Triple G Oil Company Ltd.,115,Macon,,39.912607,-88.937946,,,oil,plugged,plug,125,1975-01-30,,1975-03-23,,2155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21100,Phillips 2,Phillips,2,Triple G Oil Company Ltd.,115,Macon,,39.911627,-88.940244,,,oil,active,well,,,,1975-10-25,,2145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21101,"Hill, Howard 1","Hill, Howard",1,"Corley, W. A.",115,Macon,,39.788817,-89.036547,,,oil,plugged,plug,485,1975-05-14,,1975-08-08,,2195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21110,"Hill, Howard 2","Hill, Howard",2,"Corley, W. A.",115,Macon,,39.788865,-89.031824,,,other,dry,plug,1032,1975-09-03,,1975-09-08,,2167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21115,Usinger #1 1,Usinger #1,1,Comanche Oil (now Atlantic Energy),115,Macon,,39.773973,-89.126125,,,oil,plugged,plug,,,,1976-06-17,,1945,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21119,"Brown, Carl S. #1 1","Brown, Carl S. #1",1,"Corley, W. A.",115,Macon,,39.77893,-89.027583,,,other,dry,plug,1901,1976-01-28,,1976-02-03,,2216,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21120,Phillips 3,Phillips,3,Triple G Oil Company Ltd.,115,Macon,,39.912469,-88.942617,,,unknown,unknown,oth,18137,1982-03-01,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21121,"Hill, Allie R. 1","Hill, Allie R.",1,"Corley, W. A.",115,Macon,,39.788793,-89.038905,,,oil,plugged,plug,485,1975-05-14,,1976-05-20,,2195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21122,"Jockisch, Louis S. 1","Jockisch, Louis S.",1,"Corley, W. A.",115,Macon,,39.786974,-89.039389,,,other,dry,plug,2020,,,1976-03-16,,2167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21127,"Hill, Allie R. 2","Hill, Allie R.",2,Watters Oil & Gas Co.,115,Macon,,39.790615,-89.03895,,,injection,active,swd,41494,1988-01-21,,1988-04-01,,2193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21130,Bafford #1 1,Bafford #1,1,Comanche Oil (now Atlantic Energy),115,Macon,,39.723958,-89.127439,,,other,dry,plug,2258,1976-04-28,,1976-08-04,,2125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21132,Cooper-Pumphrey 1,Cooper-Pumphrey,1,"Cooper, Carl E.",115,Macon,,39.82464,-89.06892,,,oil,plugged,plug,2454,,,1976-11-22,,2022,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21134,Waste Treatment Well 1,Waste Treatment Well,1,"Staley, A. E. Manfct. Co",115,Macon,,39.8493,-88.927026,,,swd,active,swd,,,,1976-07-28,,504,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21135,"Edgecombe, Arthur","Edgecombe, Arthur",,Beasley,115,Macon,,39.802908,-88.966363,,,injection,active,swd,45678,1976-03-25,,1976-05-10,,42,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21138,"Hill, Chester R. & Allie R. 1","Hill, Chester R. & Allie R.",1,"Corley, W. A.",115,Macon,,39.796377,-89.034339,,,oil,plugged,plug,2924,1976-08-30,,1976-11-01,,2201,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21139,"Hill, Allie 3","Hill, Allie",3,"Corley, W. A.",115,Macon,,39.788772,-89.041266,,,other,dry,plug,2997,,,1976-09-25,,2161,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21143,"Hockaday, Nola May 1","Hockaday, Nola May",1,Triple G Oil Company Ltd.,115,Macon,,39.914288,-88.942635,,,oil,plugged,plug,3056,,,1977-05-09,,2156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21146,Heerdt #1 1,Heerdt #1,1,Comanche Oil (now Atlantic Energy),115,Macon,,39.776716,-89.128518,,,other,dry,plug,,,,1976-12-02,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21150,1,,1,A. & H. Engineering Company,115,Macon,,39.79972,-89.106228,,,test,active,well,,,,1976-01-01,,1286,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21151,Flach 1,Flach,1,Bollenbacher Fam. Trst.,115,Macon,,39.901672,-89.034531,,,other,dry,plug,3775,,,1977-03-25,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21152,Phillips 4,Phillips,4,Triple G Oil Company Ltd.,115,Macon,,39.910645,-88.942599,,,oil,active,well,3865,,,1978-02-16,,2170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21164,"Miller, Herman 1","Miller, Herman",1,Texas Pacific Oil Co.,115,Macon,,39.814734,-89.143403,,,other,dry,plug,4134,1977-05-27,,1977-06-21,,2220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21165,"Hockaday, Nola Mae 2","Hockaday, Nola Mae",2,Triple G Oil Company Ltd.,115,Macon,,39.916113,-88.942649,,,oil,plugged,plug,4175,1977-06-03,,1978-01-03,,2168,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21171,Medusa Aggregates Co,Medusa Aggregates Co,,"Baker, E. C. & Sons",115,Macon,,39.765115,-88.985502,,,gas,active,well,58114,,,1977-04-01,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21177,Hockaday Comm. 3,Hockaday Comm.,3,Triple G Oil Company Ltd.,115,Macon,,39.914153,-88.947303,,,other,dry,plug,4892,,,1978-04-16,,2144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21178,"Hill, Howard 3","Hill, Howard",3,"Corley, W. Andrew",115,Macon,,39.790639,-89.036588,,,oil,active,well,4959,,,1978-05-12,,2175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21182,Hockaday 4,Hockaday,4,Triple G Oil Company Ltd.,115,Macon,,39.917868,-88.944965,,,oil,plugged,plug,5387,1978-02-28,,1978-06-14,,2155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21183,"Hill, Allie Comm. 1","Hill, Allie Comm.",1,"Corley, W. A.",115,Macon,,39.792461,-89.03663,,,oil,plugged,plug,5433,,,1978-04-04,,2180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21184,Hockaday 5,Hockaday,5,Triple G Oil Company Ltd.,115,Macon,,39.917935,-88.942667,,,oil,plugged,plug,5515,1978-04-18,,1980-06-12,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21186,Krall 5,Krall,5,"Carroll, Dell",115,Macon,,39.83746,-89.058248,,,oil,active,well,5714,1978-05-25,,1978-08-01,,2080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21187,Phillips 5,Phillips,5,Triple G Oil Company Ltd.,115,Macon,,39.909378,-88.937911,,,oil,active,well,5749,,,1978-12-03,,2174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21188,Phillips 6,Phillips,6,Triple G Oil Company Ltd.,115,Macon,,39.9081,-88.940261,,,oil,active,well,5750,,,1978-11-18,,2167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21192,"Hill, Allie Comm. 2","Hill, Allie Comm.",2,"Corley, W. Andrew",115,Macon,,39.793453,-89.034266,,,other,dry,plug,6063,1978-07-26,,1978-08-29,,2203,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21193,"Hill, Howard 6","Hill, Howard",6,"Corley, W. Andrew",115,Macon,,39.792588,-89.031881,,,oil,active,well,6064,,,1978-10-10,,2194,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21194,Hill Unit WS- 1,Hill Unit,WS- 1,Watters Oil & Gas Co.,115,Macon,,39.790663,-89.034227,,,water_supply,plugged,plug,3742,1987-12-16,,1988-04-12,,2000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21195,"Hill, Howard & Christine 1-C","Hill, Howard & Christine",1-C,"Corley, W. A.",115,Macon,,39.797919,-89.039117,,,other,dry,plug,6288,,,1978-09-20,,2158,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21196,Hubble 1,Hubble,1,Triple G Oil Company Ltd.,115,Macon,,39.914495,-88.935601,,,oil,plugged,plug,6313,,,1978-12-27,,2153,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21201,Hockaday 6,Hockaday,6,Triple G Oil Company Ltd.,115,Macon,,39.917794,-88.94732,,,oil,plugged,plug,8548,1979-10-31,,1980-07-17,,2144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21203,Phillips 9,Phillips,9,Triple G Oil Company Ltd.,115,Macon,,39.908034,-88.942523,,,oil,active,well,6523,,,1979-05-13,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21204,Hubble 2,Hubble,2,Triple G Oil Company Ltd.,115,Macon,,39.916325,-88.935626,,,oil,plugged,plug,6527,1978-10-13,,1979-11-22,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21205,Phillips 7,Phillips,7,Triple G Oil Company Ltd.,115,Macon,,39.905318,-88.937857,,,oil,active,well,6526,,,1979-05-30,,2159,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21206,Phillips 8,Phillips,8,Triple G Oil Company Ltd.,115,Macon,,39.905249,-88.940177,,,oil,active,well,6525,,,1979-05-23,,2144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21207,"Brown, Earl 1","Brown, Earl",1,"Watters, Charles",115,Macon,,39.7896,-89.138045,,,oil,plugged,plug,6637,,,1979-05-31,,1942,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21275,"Ellison, Ralph 1","Ellison, Ralph",1,"Watters, Charles",115,Macon,,39.794496,-89.027185,,,other,dry,plug,6811,,,1979-01-10,,2159,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21288,"Doyle, Lee 1","Doyle, Lee",1,"Watters, Charles",115,Macon,,39.789623,-89.135687,,,other,dry,plug,7333,1979-05-14,,1979-07-09,,1924,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21290,Miller 1,Miller,1,"Carey, John Oil Co., Inc",115,Macon,,39.788524,-89.055571,,,other,dry,plug,7440,1979-05-31,,1979-06-13,,2202,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21293,Phillips 10,Phillips,10,Triple G Oil Company Ltd.,115,Macon,,39.90518,-88.942539,,,oil,active,well,7507,,,1980-08-26,,2141,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21294,Phillips 11,Phillips,11,Triple G Oil Company Ltd.,115,Macon,,39.903353,-88.942503,,,oil,active,well,7508,,,1979-08-26,,2146,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21295,Phillips 12,Phillips,12,Triple G Oil Company Ltd.,115,Macon,,39.907965,-88.944889,,,oil,active,well,7509,,,1980-11-13,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21302,"Price, Raymond Community 1","Price, Raymond Community",1,"Watters, Charles",115,Macon,,39.792688,-89.022457,,,other,dry,plug,7530,1979-06-18,,1979-06-26,,2195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21303,"East, Earl Brown 1","East, Earl Brown",1,"Watters, Charles",115,Macon,,39.800932,-89.079049,,,other,dry,plug,,,,1979-07-14,,2046,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21304,"Jacobs, Carroll","Jacobs, Carroll",,"Hanks, Thomas R.",115,Macon,,39.801968,-89.028037,,,unknown,unknown,oth,,,,1979-05-14,,86,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21305,"Johnston, Gary L. 1","Johnston, Gary L.",1,"Watters, Charles",115,Macon,,39.806254,-89.093235,,,oil,plugged,plug,7924,,,1979-02-15,,2158,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21306,"Zindel, Royal Wesley 1","Zindel, Royal Wesley",1,"Watters, Charles",115,Macon,,39.799996,-89.0297,,,other,dry,plug,7927,,,1979-08-29,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21325,Hubbel 3,Hubbel,3,Triple G Oil Company Ltd.,115,Macon,,39.92165,-88.94034,,,oil,active,well,8002,,,1980-05-10,,2137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21326,Snow 1,Snow,1,Triple G Oil Company Ltd.,115,Macon,,39.892533,-88.938357,,,oil,plugged,plug,8050,1979-09-04,,1980-04-04,,2165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21327,Campbell #1 1,Campbell #1,1,Comanche Oil (now Atlantic Energy),115,Macon,,39.868722,-89.039452,,,oil,active,well,8173,,,1979-12-08,,2048,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21328,Roby-Miller #1-C 1-C,Roby-Miller #1-C,1-C,Comanche Oil (now Atlantic Energy),115,Macon,,39.866809,-89.044271,,,oil,active,well,8172,,,1980-02-18,,2042,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21329,"Johnston, Gary et al 2","Johnston, Gary et al",2,"Watters, Charles",115,Macon,,39.808125,-89.090884,,,oil,plugged,plug,8562,,,1980-01-30,,2044,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21330,Loeb-Phillips Comm. 1,Loeb-Phillips Comm.,1,Triple G Oil Company Ltd.,115,Macon,,39.907896,-88.947255,,,oil,active,well,8618,,,1980-03-31,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21331,SCHWARZE TRUST 1,SCHWARZE TRUST,1,Triple G Oil Company Ltd.,115,Macon,,39.912676,-88.93558,,,oil,active,well,8773,,,1980-02-07,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21332,Hubbel 4,Hubbel,4,Triple G Oil Company Ltd.,115,Macon,,39.918141,-88.93564,,,oil,active,well,8922,,,1980-04-21,,2141,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21338,A.D.M. 1,A.D.M.,1,Archer Daniels Midland,115,Macon,,39.868894,-88.894475,,,other,dry,plug,9057,1980-01-09,,1980-02-19,,2315,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21339,"Oldweiler, Eugenia 1","Oldweiler, Eugenia",1,Triple G Oil Company Ltd.,115,Macon,,39.92193,-88.930956,,,oil,plugged,plug,9156,1980-01-23,,1980-07-05,,2137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21340,Hubble 5,Hubble,5,Triple G Oil Company Ltd.,115,Macon,,39.919966,-88.935661,,,oil,active,well,9158,,,1980-06-15,,2145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21341,Pense 1,Pense,1,Triple G Oil Company Ltd.,115,Macon,,39.914901,-88.921444,,,oil,active,well,9157,,,1980-06-07,,2170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21342,"Cavender, Oma 1","Cavender, Oma",1,Triple G Oil Company Ltd.,115,Macon,,39.897818,-88.944729,,,oil,plugged,plug,9154,,,1980-05-26,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21343,"Cavender, Oma 2","Cavender, Oma",2,Triple G Oil Company Ltd.,115,Macon,,39.89789,-88.942367,,,oil,plugged,plug,9155,,,1980-05-27,,2152,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21355,Bafford 1,Bafford,1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.7294,-89.129869,,,other,dry,plug,9433,1980-03-03,,1980-03-31,,2115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21356,"Brown, Rex L. #1 1","Brown, Rex L. #1",1,"Watters, Charles",115,Macon,,39.831806,-89.088276,,,other,dry,plug,,,,1980-04-28,,2057,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21357,Franklin 1,Franklin,1,Triple G Oil Company Ltd.,115,Macon,,39.80559,-89.145446,,,other,dry,plug,9558,,,1980-07-29,,1830,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21358,Schwarze Childrens Trust 3,Schwarze Childrens Trust,3,Triple G Oil Company Ltd.,115,Macon,,39.908301,-88.933167,,,oil,active,well,9561,,,1980-09-26,,2177,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21359,Schwarze Childrens Trust 4,Schwarze Childrens Trust,4,Triple G Oil Company Ltd.,115,Macon,,39.90837,-88.930837,,,oil,active,well,9560,,,1980-09-26,,2175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21360,Schwarze Childrens Trust 5,Schwarze Childrens Trust,5,Triple G Oil Company Ltd.,115,Macon,,39.908463,-88.928464,,,oil,active,well,9559,1980-03-28,,1980-09-26,,2181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21361,"Schwarze, Juanita 1","Schwarze, Juanita",1,Triple G Oil Company Ltd.,115,Macon,,39.937372,-88.90952,,,oil,plugged,plug,9562,1980-03-28,,1981-01-15,,2181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21362,"Dingman, Lyle D. Community #1 1","Dingman, Lyle D. Community #1",1,"Watters, Charles",115,Macon,,39.863011,-89.049084,,,oil,plugged,plug,9581,1980-03-31,,1980-07-03,,2054,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21363,"Schwarze, Vivian 1","Schwarze, Vivian",1,Triple G Oil Company Ltd.,115,Macon,,39.914665,-88.929711,,,oil,active,well,9602,,,1980-10-10,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21364,Bear Hybrid Corn Co. 1,Bear Hybrid Corn Co.,1,Triple G Oil Company Ltd.,115,Macon,,39.872393,-89.039395,,,oil,active,well,9688,1980-04-17,,1980-08-06,,2035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21365,Schwarze Childrens Trust 2,Schwarze Childrens Trust,2,Triple G Oil Company Ltd.,115,Macon,,39.909447,-88.935545,,,oil,active,well,9689,1980-04-17,,1980-09-01,,2179,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21366,"Hill, Howard #1 1","Hill, Howard #1",1,"Carey, John Oil Co., Inc",115,Macon,,39.743853,-89.119606,,,other,dry,plug,9870,,,1980-11-10,,2112,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21367,"Garver, Edward L. #1 1","Garver, Edward L. #1",1,"Watters, Charles",115,Macon,,39.864832,-89.049072,,,oil,plugged,plug,9998,1980-05-16,,1980-07-18,,2040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21368,"Davis, Virginia M. #1 1","Davis, Virginia M. #1",1,"Watters, Charles",115,Macon,,39.859481,-89.041976,,,other,dry,plug,10106,,,1980-06-16,,2049,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21370,"Burt, Mary B. & Smith, Roberta etal 1","Burt, Mary B. & Smith, Roberta etal",1,"Watters, Charles",115,Macon,,39.800133,-89.022617,,,other,dry,plug,10172,1980-06-02,,1980-12-30,,2161,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21371,McKinley 1,McKinley,1,Triple G Oil Company Ltd.,115,Macon,,39.936588,-88.926238,,,other,dry,plug,10260,,,1981-04-30,,2136,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21372,Demange 1,Demange,1,Triple G Oil Company Ltd.,115,Macon,,39.921785,-88.935682,,,other,dry,plug,10261,,,1980-08-25,,2170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21373,"Schwarze, Vivian 2","Schwarze, Vivian",2,Triple G Oil Company Ltd.,115,Macon,,39.916495,-88.929725,,,oil,active,well,10263,1980-06-11,,1980-10-07,,2155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21374,"Schwarze, Vivian 4","Schwarze, Vivian",4,Triple G Oil Company Ltd.,115,Macon,,39.920111,-88.930935,,,oil,active,well,10290,1980-06-12,,1980-10-13,,2151,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21375,"Schwarze, Vivian 3","Schwarze, Vivian",3,Triple G Oil Company Ltd.,115,Macon,,39.918281,-88.930918,,,oil,active,well,10291,1980-06-12,,1980-10-13,,2155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21376,Henderson 1,Henderson,1,Triple G Oil Company Ltd.,115,Macon,,39.893263,-88.935234,,,oil,plugged,plug,10264,1980-06-11,,1980-11-23,,2178,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21377,"Fombelle, Hubert 1","Fombelle, Hubert",1,Triple G Oil Company Ltd.,115,Macon,,39.922711,-88.916755,,,oil,plugged,plug,10262,1980-06-11,,1981-05-02,,2174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21378,Chenoweth 1,Chenoweth,1,Triple G Oil Company Ltd.,115,Macon,,39.936273,-88.938251,,,other,dry,plug,10332,1980-06-19,,1981-05-06,,2143,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21379,"Tomlinson, Hester #1 1","Tomlinson, Hester #1",1,"Kinderhook Oil & Gas,Inc",115,Macon,,39.691765,-88.986544,,,other,dry,plug,10400,,,1980-07-01,,2551,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21380,Mimms #1 1,Mimms #1,1,Wycliff & Company,115,Macon,,39.85925,-89.053832,,,oil,plugged,plug,10464,1980-06-30,,1981-02-04,,2070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21381,French 1,French,1,"Davis, C. G.",115,Macon,,39.90625,-88.880462,,,other,dry,plug,10444,,,1980-07-15,,2294,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21382,"Hissong, Ellis","Hissong, Ellis",,Woollen Brothers,115,Macon,,39.86914,-88.76283,,,unknown,unknown,oth,,,,1949-01-01,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21383,Shimer 1,Shimer,1,"Kaufman, E. H.",115,Macon,,39.865851,-88.999553,,,other,dry,plug,10963,1980-08-14,,1980-08-30,,2090,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21384,Roby-Miller #2-C 2-C,Roby-Miller #2-C,2-C,Comanche Oil (now Atlantic Energy),115,Macon,,39.864945,-89.046708,,,oil,active,well,11156,,,1980-10-08,,2060,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21385,Roby-Miller #3-C 3-C,Roby-Miller #3-C,3-C,Comanche Oil (now Atlantic Energy),115,Macon,,39.86305,-89.044356,,,oil,active,well,11155,,,1980-10-02,,2064,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21386,"Parish, Gerald 1","Parish, Gerald",1,Comanche Oil (now Atlantic Energy),115,Macon,,39.866699,-89.053655,,,oil,plugged,plug,11157,1980-08-29,,1980-10-20,,2055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21387,"Miller, Herman 1","Miller, Herman",1,Triple G Oil Company Ltd.,115,Macon,,39.814731,-89.143578,,,other,dry,plug,11278,,,1981-03-18,,1857,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21388,Campbelll #2 2,Campbelll #2,2,Comanche Oil (now Atlantic Energy),115,Macon,,39.870498,-89.041865,,,oil,active,well,11552,,,1980-11-26,,2040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21389,"Thompson, Georgia C. #1 1","Thompson, Georgia C. #1",1,"Watters, Charles",115,Macon,,39.817155,-89.141118,,,other,dry,plug,11584,,,1980-11-02,,1828,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21390,Wilcox 1,Wilcox,1,"Kaufman, E.H.",115,Macon,,39.865739,-89.004278,,,other,dry,plug,11583,,,1980-11-13,,2061,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21391,Campbell #3 3,Campbell #3,3,Comanche Oil (now Atlantic Energy),115,Macon,,39.868633,-89.044248,,,oil,active,well,11674,,,1981-01-13,,2045,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21392,Sawyer & Gulick Comm. #2 2,Sawyer & Gulick Comm. #2,2,"Carroll, Dell Oil Prop.",115,Macon,,39.865122,-89.037093,,,oil,active,well,11725,,,1980-12-20,,2054,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21393,Dingman 1,Dingman,1,Comanche Oil (now Atlantic Energy),115,Macon,,39.876066,-89.03935,,,oil,active,well,11664,1980-10-10,,1980-12-15,,2022,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21394,Lehn 1,Lehn,1,Comanche Oil (now Atlantic Energy),115,Macon,,39.87611,-89.032257,,,other,dry,plug,11675,1980-10-14,,1980-10-19,,1988,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21395,"Hayes, Wayne 1","Hayes, Wayne",1,"Watters, Charles",115,Macon,,39.867323,-89.027537,,,oil,plugged,plug,11831,,,1981-02-10,,2060,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21396,Hockaday 7,Hockaday,7,Triple G Oil Company Ltd.,115,Macon,,39.91773,-88.949626,,,oil,plugged,plug,11837,1980-10-22,,1981-01-02,,2140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21397,Hockaday 8,Hockaday,8,Triple G Oil Company Ltd.,115,Macon,,39.915977,-88.947317,,,oil,plugged,plug,11838,1980-11-22,,1981-01-15,,2146,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21398,Loeb Phillips 2,Loeb Phillips,2,Triple G Oil Company Ltd.,115,Macon,,39.912331,-88.947288,,,oil,active,well,11813,,,1981-04-08,,2155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21399,Loeb Phillips 3,Loeb Phillips,3,Triple G Oil Company Ltd.,115,Macon,,39.910507,-88.947274,,,oil,plugged,plug,11814,1980-10-21,,1981-04-10,,2155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21400,Pense 2,Pense,2,Triple G Oil Company Ltd.,115,Macon,,39.916742,-88.921457,,,oil,active,well,11834,1980-10-22,,1981-08-26,,2187,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21401,Pense 3,Pense,3,Triple G Oil Company Ltd.,115,Macon,,39.918561,-88.921471,,,oil,plugged,plug,11836,1980-10-22,,1981-08-26,,2180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21402,"Schwartz, Vivian 5","Schwartz, Vivian",5,Triple G Oil Company Ltd.,115,Macon,,39.916602,-88.926179,,,oil,active,well,11833,1980-10-22,,1981-06-10,,2170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21403,"Schwarze, Vivian 6","Schwarze, Vivian",6,Triple G Oil Company Ltd.,115,Macon,,39.920257,-88.92621,,,oil,active,well,11839,1980-10-22,,1981-07-10,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21405,Bear Hybrid #1-A 1-A,Bear Hybrid #1-A,1-A,Decatur Petroleum Co.,115,Macon,,39.872364,-89.041846,,,oil,active,well,11906,,,1981-06-14,,2023,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21406,"Bear, R. #1 1","Bear, R. #1",1,Decatur Petroleum Co.,115,Macon,,39.872422,-89.037027,,,oil,active,well,11907,,,1981-07-14,,2030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21407,"Hirsch, E. & P. 1","Hirsch, E. & P.",1,Triple G Oil Company Ltd.,115,Macon,,39.916103,-88.878221,,,oil,active,well,11910,1980-10-27,,1981-05-31,,2230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21412,"Gulick, Herb 1","Gulick, Herb",1,"Carroll, Dell Oil Prop.",115,Macon,,39.866664,-89.058383,,,unknown,temp_abandoned,well,12103,1980-11-12,,1981-09-09,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21413,Lehn 2,Lehn,2,Comanche Oil (now Atlantic Energy),115,Macon,,39.876079,-89.036985,,,other,dry,plug,12134,1980-11-13,,1980-12-06,,2025,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21414,Campbell #4 4,Campbell #4,4,Comanche Oil (now Atlantic Energy),115,Macon,,39.870481,-89.046672,,,oil,active,well,12220,,,1981-03-18,,2058,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21415,Dingman-Parish Community 1,Dingman-Parish Community,1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.868486,-89.05839,,,oil,plugged,plug,12226,,,1981-05-01,,2038,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21416,"Parish, G 7","Parish, G",7,Comanche Oil Corporation,115,Macon,,39.868505,-89.056026,,,oil,plugged,plug,21950,1982-11-13,,1983-06-08,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21417,"Parish, Gerald 3","Parish, Gerald",3,Comanche Oil (now Atlantic Energy),115,Macon,,39.869432,-89.053717,,,oil,plugged,plug,12333,1980-11-26,,1981-03-19,,2055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21418,"Parish, Gerald 2","Parish, Gerald",2,Comanche Oil (now Atlantic Energy),115,Macon,,39.866683,-89.056019,,,oil,active,well,26898,1983-10-06,,1981-03-26,,2110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21419,"Parish, James 1","Parish, James",1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.868539,-89.051355,,,oil,active,well,,,,1981-01-15,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21420,"Parish, James 2","Parish, James",2,"Pawnee Oil & Gas, Inc.",115,Macon,,39.87418,-89.049012,,,oil,plugged,plug,12224,,,1981-04-25,,2021,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21421,"Parish, James 3","Parish, James",3,Pawnee Oil Corp.,115,Macon,,39.876033,-89.044175,,,oil,active,well,12223,1980-11-19,,1981-05-01,,2040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21422,Dingman 2,Dingman,2,Comanche Oil (now Atlantic Energy),115,Macon,,39.876048,-89.041811,,,oil,plugged,plug,12221,1980-11-19,,1981-03-23,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21423,Dingman 3,Dingman,3,Comanche Oil (now Atlantic Energy),115,Macon,,39.879723,-89.039351,,,oil,plugged,plug,12219,1980-11-19,,1981-05-01,,2040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21424,Hockaday 9,Hockaday,9,Triple G Oil Company Ltd.,115,Macon,,39.915908,-88.949615,,,oil,plugged,plug,12321,1980-11-25,,1981-04-05,,2155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21425,Rohrkasse 1,Rohrkasse,1,"Barger Engineering, Inc.",115,Macon,,39.915337,-88.937974,,,oil,active,well,12199,,,1981-01-02,,2175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21426,Casey 1,Casey,1,"Barger Engineering, Inc.",115,Macon,,39.899775,-88.940073,,,oil,active,well,12198,1980-11-18,,1981-05-01,,2175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21427,Structure Test 80-C-2,Structure Test,80-C-2,"Hydrocarbon Survey, Inc.",115,Macon,,40.010839,-88.841638,,,unknown,drilling,well,7588,1980-11-17,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-21428,80-C-3,,80-C-3,"Hydrocarbon Survey, Inc.",115,Macon,,40.017671,-88.8509,,,unknown,drilling,well,7589,1980-11-17,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-21429,80-C-1,,80-C-1,"Hydrocarbon Survey, Inc.",115,Macon,,40.017297,-88.86991,,,unknown,drilling,well,7587,1980-11-17,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-21430,80-C-5,,80-C-5,"Hydrocarbon Survey, Inc.",115,Macon,,40.009982,-88.879505,,,unknown,drilling,well,7591,1980-11-17,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-21431,Structure Test 80-C-4,Structure Test,80-C-4,"Hydrocarbon Survey, Inc.",115,Macon,,40.003253,-88.851224,,,unknown,drilling,well,7590,1980-11-17,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-21432,80-C-70,80-C-70,,"Hydrocarbon Survey, Inc.",115,Macon,,39.995521,-88.860654,,,unknown,unknown,oth,7592,1980-11-17,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21433,Merriman #1 1,Merriman #1,1,Comanche Oil (now Atlantic Energy),115,Macon,,39.87199,-89.082901,,,other,dry,plug,12378,,,1981-01-29,,2015,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21434,Beatty 1,Beatty,1,Pawnee Oil Corp.,115,Macon,,39.822646,-89.095503,,,unknown,temp_abandoned,well,55379,2001-10-04,,2001-09-24,,2034,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21435,"Parish, Gerald 5","Parish, Gerald",5,Comanche Oil (now Atlantic Energy),115,Macon,,39.883298,-89.046614,,,other,dry,plug,12380,,,1981-01-06,,2026,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21436,Parrish-Garver Comm. 1,Parrish-Garver Comm.,1,Collins & Associates,115,Macon,,39.866718,-89.051356,,,oil,active,well,28522,1984-01-06,,1984-05-27,,2140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21437,Gaston 1,Gaston,1,"Bianucci, Ray Management",115,Macon,,39.862576,-89.018275,,,other,dry,plug,12452,,,1981-04-09,,2080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21438,McKay 1,McKay,1,"Robertson, Harold",115,Macon,,39.921376,-88.949651,,,other,dry,plug,12417,1980-12-08,,1980-12-21,,2110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21440,Bartel 1,Bartel,1,"Randall, Russ, Inc.",115,Macon,,39.867035,-88.820839,,,oil,active,well,12707,,,1981-04-19,,2326,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21441,Demange 2,Demange,2,Triple G Oil Company Ltd.,115,Macon,,39.921859,-88.933319,,,oil,plugged,plug,12573,1980-12-22,,1981-07-11,,2166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21442,"Oldweiler, E. 2","Oldweiler, E.",2,Triple G Oil Company Ltd.,115,Macon,,39.922004,-88.928597,,,oil,plugged,plug,13365,1981-03-06,,1981-09-26,,2155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21443,Schwarze-Pense Comm. 1,Schwarze-Pense Comm.,1,Triple G Oil Company Ltd.,115,Macon,,39.916671,-88.923823,,,oil,active,well,12572,,,1981-07-27,,2183,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21444,Schwarze-Pense Community 2,Schwarze-Pense Community,2,Triple G Oil Company Ltd.,115,Macon,,39.920334,-88.923843,,,oil,active,well,12571,1980-12-22,,1981-09-28,,2892,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21445,Decatur Park District 1,Decatur Park District,1,Triple G Oil Company Ltd.,115,Macon,,39.890603,-88.942257,,,oil,plugged,plug,12576,1980-12-22,,1981-06-12,,2175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21446,Pierce 1,Pierce,1,"Hydrocarbon Survey, Inc.",115,Macon,,40.009402,-88.859386,,,other,dry,plug,12599,1980-12-22,,1981-03-03,,2080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21447,Rohrkasse 2,Rohrkasse,2,"Barger Engineering, Inc.",115,Macon,,39.915268,-88.940276,,,oil,active,well,12743,1981-01-07,,1981-03-26,,2163,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21448,Rohrkasse 3,Rohrkasse,3,"Barger Engineering, Inc.",115,Macon,,39.918983,-88.938017,,,oil,plugged,plug,12747,1981-01-07,,1981-04-08,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21449,Rohrkasse 4,Rohrkasse,4,"Barger Engineering, Inc.",115,Macon,,39.918917,-88.940311,,,oil,plugged,plug,12748,1981-01-07,,1981-01-21,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21452,Casey 4,Casey,4,"Barger Engineering, Inc.",115,Macon,,39.89614,-88.939998,,,oil,active,well,12746,,,1981-03-02,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21453,Cottle Comm. 1,Cottle Comm.,1,Pawnee Oil Corp.,115,Macon,,39.786105,-89.126279,,,injection,active,swd,200740,1991-11-27,,1992-06-25,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21454,"Hays, Martha L. 1","Hays, Martha L.",1,Watters Oil & Gas Co.,115,Macon,,39.865225,-89.032361,,,swd,active,swd,201066,1993-04-13,,1994-04-30,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21456,Robey-Miller 1-B,Robey-Miller,1-B,Comanche Oil (now Atlantic Energy),115,Macon,,39.864989,-89.041926,,,oil,plugged,plug,12873,1981-01-19,,1981-07-07,,2059,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21457,Macon County Materials 1,Macon County Materials,1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.807895,-89.111652,,,other,dry,plug,12872,,,1981-01-27,,1941,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21458,"Garver, E. Jr., & N. G. 1","Garver, E. Jr., & N. G.",1,"Watters, Charles",115,Macon,,39.872974,-89.018458,,,other,dry,plug,12899,1980-01-20,,1981-02-14,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21459,"Gulick, O. R. Estate #2 2","Gulick, O. R. Estate #2",2,"Carroll, Dell Oil Prop.",115,Macon,,39.870601,-89.037057,,,oil,plugged,plug,12968,,,1981-08-26,,2030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21460,Doss-Gepford 1,Doss-Gepford,1,"Barger Engineering, Inc.",115,Macon,,39.876002,-89.049001,,,oil,active,well,12954,,,1981-05-20,,2020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21461,Bear Hybrid #2-A 2-A,Bear Hybrid #2-A,2-A,Decatur Petroleum Co.,115,Macon,,39.872303,-89.04666,,,oil,active,well,13110,,,1981-06-14,,2030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21462,"Hostetler, W. B. & J. C. 1","Hostetler, W. B. & J. C.",1,"Watters, Charles",115,Macon,,39.831795,-89.090639,,,other,dry,plug,13082,1981-02-03,,1981-03-27,,2015,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21463,Bear Hybrid #2 2,Bear Hybrid #2,2,Triple G Oil Company Ltd.,115,Macon,,39.872332,-89.04421,,,oil,active,well,13114,,,1981-06-10,,2018,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21464,Sawyer-Gulick Community 3,Sawyer-Gulick Community,3,"Carroll, Dell Oil Prop.",115,Macon,,39.863301,-89.037173,,,unknown,plugged,plug,200210,1989-06-30,,,,2060,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21465,"Bear, Robt. #2 2","Bear, Robt. #2",2,Decatur Petroleum Co.,115,Macon,,39.872454,-89.034581,,,oil,active,well,13347,,,1981-06-14,,2030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21466,Beery 1,Beery,1,Decatur Petroleum Co.,115,Macon,,39.90898,-89.019491,,,other,dry,plug,13348,1981-03-04,,1981-03-09,,1976,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21467,"Walston, Leroy Community 1","Walston, Leroy Community",1,North Shore Oil Co.,115,Macon,,39.897124,-88.948583,,,other,dry,plug,13349,,,1981-03-22,,2153,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21468,Hughes-Norfleet 1,Hughes-Norfleet,1,"Lynch, W.H. Oil Prod.",115,Macon,,39.892412,-88.942468,,,oil,plugged,plug,13434,,,1981-03-17,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21469,Kath Comm. 1,Kath Comm.,1,Decatur Petroleum Co.,115,Macon,,39.883846,-88.999256,,,other,dry,plug,13393,1981-03-10,,1981-03-18,,1981,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21470,"Albert, Keith 1","Albert, Keith",1,Triple G Oil Company Ltd.,115,Macon,,39.932827,-88.931105,,,other,dry,plug,13559,,,1981-05-13,,2133,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21471,"Hirsch, E & P 1","Hirsch, E & P",1,"Bianucci, Ray Management",115,Macon,,39.916519,-88.878221,,,other,dry,plug,12451,1980-12-10,,1981-04-01,,2230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21472,"Barnett, Vernie J. 1","Barnett, Vernie J.",1,"Lane, Virgil",115,Macon,,39.885111,-88.979793,,,other,dry,plug,13539,1981-03-20,,1981-03-27,,2145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21473,Jacobs Well #1 1,Jacobs Well #1,1,Harness Oil Properties,115,Macon,,39.758095,-88.959465,,,other,dry,plug,13624,1981-03-30,,1981-04-11,,2459,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21474,"Parish, Howard 1","Parish, Howard",1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.864722,-89.06303,,,other,dry,plug,13693,,,1981-04-09,,2060,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21475,"Parish, James 4","Parish, James",4,"Pawnee Oil & Gas, Inc.",115,Macon,,39.868555,-89.049048,,,oil,active,well,13694,,,1981-05-10,,2055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21476,Randle 1,Randle,1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.872118,-89.07008,,,other,dry,plug,13695,,,1981-06-04,,2014,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21477,Pritchett #1 1,Pritchett #1,1,Comanche Oil (now Atlantic Energy),115,Macon,,39.867786,-89.141938,,,other,dry,plug,13697,,,1981-06-13,,1790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21478,Dingman 4,Dingman,4,Comanche Oil (now Atlantic Energy),115,Macon,,39.8797,-89.041805,,,oil,plugged,plug,13699,,,1981-07-01,,2013,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21479,Lehn 3,Lehn,3,Comanche Oil (now Atlantic Energy),115,Macon,,39.877923,-89.036984,,,oil,plugged,plug,13696,1981-04-02,,1981-05-23,,2026,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21480,Lehn 4,Lehn,4,Comanche Oil (now Atlantic Energy),115,Macon,,39.879745,-89.036986,,,oil,plugged,plug,13698,1981-04-02,,1981-06-02,,2011,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21481,"Gulick, Herb #2 2","Gulick, Herb #2",2,"Carroll, Dell Oil Prop.",115,Macon,,39.864843,-89.058377,,,oil,plugged,plug,13576,,,1981-07-28,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21482,Jurg-Padrutt 1,Jurg-Padrutt,1,Triple G Oil Company Ltd.,115,Macon,,39.920898,-88.916738,,,oil,plugged,plug,14030,1981-04-27,,1981-09-22,,2180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21483,Robey-Miller #5-C 5-C,Robey-Miller #5-C,5-C,Comanche Oil (now Atlantic Energy),115,Macon,,39.8632,-89.039538,,,oil,active,well,14052,,,1981-07-08,,2073,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21484,"Parish, Gerald 6","Parish, Gerald",6,Comanche Oil (now Atlantic Energy),115,Macon,,39.872244,-89.05371,,,oil,plugged,plug,14053,1981-04-29,,1981-07-25,,2021,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21485,"Games, Lee 1","Games, Lee",1,C & H Oil & Gas,115,Macon,,39.90317,-89.058634,,,other,dry,plug,14080,1981-05-01,,1981-06-30,,1969,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21486,"Hoffman, Howard #2 2","Hoffman, Howard #2",2,"Watters, Charles",115,Macon,,39.835474,-89.0744,,,oil,active,well,14415,,,1981-07-14,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21487,"Dalton, John S. 1","Dalton, John S.",1,"Watters, Charles",115,Macon,,39.880169,-89.003137,,,other,dry,plug,14414,1981-05-27,,1982-02-12,,2024,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21488,Staley-Butts 1,Staley-Butts,1,Decatur Petroleum Co.,115,Macon,,39.891266,-88.989225,,,other,dry,plug,14486,1981-06-03,,1981-06-21,,2052,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21489,"Phillips, Loeb 4","Phillips, Loeb",4,Triple G Oil Company Ltd.,115,Macon,,39.907827,-88.949617,,,oil,plugged,plug,14609,1981-06-12,,1982-06-29,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21490,Pense 4,Pense,4,Triple G Oil Company Ltd.,115,Macon,,39.920402,-88.921488,,,oil,active,well,14610,1981-06-12,,1981-10-10,,2170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21491,Fombelle 2,Fombelle,2,Triple G Oil Company Ltd.,115,Macon,,39.924533,-88.916776,,,other,dry,plug,14611,1981-06-12,,1981-11-19,,2141,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21492,Stein 1,Stein,1,"Bianucci, Ray Management",115,Macon,,39.869144,-89.027489,,,oil,plugged,plug,14806,1981-06-24,,1981-07-27,,2035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21493,Powers 1,Powers,1,"Carey, John Oil Co., Inc",115,Macon,,39.883436,-89.034537,,,other,dry,plug,15167,,,1981-07-28,,2200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21494,"Schwarze, R. D. 1","Schwarze, R. D.",1,Triple G Oil Company Ltd.,115,Macon,,39.900583,-88.916509,,,other,dry,plug,15262,,,1981-09-09,,2187,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21495,Hurst #1 1,Hurst #1,1,"Carey, John Oil Co., Inc",115,Macon,,39.859131,-89.067624,,,other,dry,plug,15300,,,1981-08-18,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21496,Richardson 1,Richardson,1,"John Carey Oil Co., Inc.",115,Macon,,39.846476,-89.067641,,,oil,plugged,plug,15332,1981-07-28,,1981-10-31,,2087,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21497,"Breyfogle, Paul 1","Breyfogle, Paul",1,"Marquand, Charles L.",115,Macon,,39.831823,-89.074375,,,oil,plugged,plug,15441,1981-08-03,,1981-10-05,,2075,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21498,Kraft 1,Kraft,1,Blackland Oil Co.,115,Macon,,39.791606,-89.114511,,,other,dry,plug,15444,,,1981-08-12,,1986,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21500,"Dingman, Lyle Communitized #2 2","Dingman, Lyle Communitized #2",2,"Watters, Charles",115,Macon,,39.862992,-89.051408,,,other,dry,plug,15594,,,1981-08-23,,2047,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21501,"Hoffman, Howard 3","Hoffman, Howard",3,Watters Oil & Gas Co.,115,Macon,,39.839134,-89.07442,,,oil,active,well,41296,1987-11-23,,1988-01-28,,2066,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21504,"Lehn, Melvin 5","Lehn, Melvin",5,Comanche Oil (now Atlantic Energy),115,Macon,,39.880678,-89.03444,,,oil,plugged,plug,15614,,,1981-11-17,,2000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21505,"Lehn, Melvin 6","Lehn, Melvin",6,Comanche Oil (now Atlantic Energy),115,Macon,,39.879789,-89.032075,,,oil,plugged,plug,15615,,,1981-11-17,,2002,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21510,Baby Fold 1,Baby Fold,1,"Barger Engineering, Inc.",115,Macon,,39.909594,-88.926118,,,oil,active,well,15773,1981-08-26,,1981-10-30,,2196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21511,"Brown, Rex L. Communitized #2 2","Brown, Rex L. Communitized #2",2,"Watters, Charles",115,Macon,,39.831822,-89.085884,,,other,dry,plug,15938,,,1981-10-11,,2033,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21512,"Oldweiler, Eugenia 3","Oldweiler, Eugenia",3,Triple G Oil Company Ltd.,115,Macon,,39.922076,-88.926231,,,oil,plugged,plug,16104,1981-09-18,,1981-12-15,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21514,Stein 2,Stein,2,"Bianucci, Ray Management",115,Macon,,39.87083,-89.027446,,,other,dry,plug,16115,,,1981-09-24,,2020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21518,"Lehn, Melvin 7","Lehn, Melvin",7,Comanche Oil (now Atlantic Energy),115,Macon,,39.88167,-89.029716,,,oil,plugged,plug,16226,1981-09-30,,1981-11-22,,2002,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21520,"Gulick, O. R. Estate #3-A 3-A","Gulick, O. R. Estate #3-A",3-A,"Carroll, Dell Oil Prop.",115,Macon,,39.868765,-89.037087,,,oil,active,well,28989,1984-02-27,,1984-05-20,,2028,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21521,"Gulick, Herb #3 3","Gulick, Herb #3",3,"Carroll, Dell Oil Prop.",115,Macon,,39.863021,-89.058371,,,other,dry,plug,16353,,,1982-05-23,,2038,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21522,Bourne 2,Bourne,2,"Carter Oil Prop., Inc.",115,Macon,,39.819358,-89.055792,,,unknown,plugged,plug,16403,1981-10-09,,1982-04-06,,2092,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21523,Robey-Miller #6-C 6-C,Robey-Miller #6-C,6-C,Comanche Oil (now Atlantic Energy),115,Macon,,39.861378,-89.039568,,,oil,plugged,plug,16406,1981-10-13,,1981-11-17,,2080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21524,Cundiff 1,Cundiff,1,"Davis, C. G.",115,Macon,,39.901374,-88.878011,,,other,dry,plug,16442,1981-10-14,,1981-11-07,,2285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21525,Sawyer-Gulick Comm. #4 4,Sawyer-Gulick Comm. #4,4,Dell Carroll Oil Pro,115,Macon,,39.861452,-89.037203,,,oil,active,well,16499,1981-10-19,,1981-11-09,,2060,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21526,Bafford 1,Bafford,1,"John Carey Oil Co., Inc.",115,Macon,,39.738455,-89.127822,,,oil,plugged,plug,16660,1981-10-28,,1981-11-04,,2084,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21527,"Hays, Martha #2 2","Hays, Martha #2",2,"Watters, Charles",115,Macon,,39.863403,-89.032399,,,oil,active,well,16725,,,1981-12-05,,2055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21528,Brown 1,Brown,1,"John Carey Oil Co., Inc.",115,Macon,,39.839139,-89.069838,,,oil,plugged,plug,16825,1981-11-06,,1982-05-22,,2079,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21529,McGrath & McNeill 1,McGrath & McNeill,1,"Watters, Charles",115,Macon,,39.85963,-89.037215,,,oil,plugged,plug,16951,1981-11-17,,1982-05-24,,2065,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21530,Schwartz Childrens Trust 6,Schwartz Childrens Trust,6,Triple G Oil Company Ltd.,115,Macon,,39.911047,-88.928496,,,oil,active,well,17235,1981-12-04,,1982-03-05,,2180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21544,Baby Fold 2,Baby Fold,2,"Barger Engineering, Inc.",115,Macon,,39.911444,-88.926135,,,oil,active,well,17333,1981-12-11,,1982-12-18,,2188,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21545,"Hays, Martha #3 3","Hays, Martha #3",3,"Watters, Charles",115,Macon,,39.861598,-89.032436,,,oil,active,well,17434,,,1982-02-19,,2051,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21546,Milne #1 1,Milne #1,1,North Shore Oil Co.,115,Macon,,39.839243,-89.060621,,,other,dry,plug,17419,1981-12-17,,1982-02-06,,2075,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21547,Fortney Community #1 1,Fortney Community #1,1,"Carey, John Oil Co., Inc",115,Macon,,39.835472,-89.076762,,,oil,active,well,17383,,,1982-05-05,,2042,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21548,Fortney Community #2 2,Fortney Community #2,2,"Carey, John Oil Co., Inc",115,Macon,,39.835469,-89.079125,,,oil,active,well,17384,,,1982-09-23,,2054,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21549,Hickory Point 1,Hickory Point,1,Champaign Valley Res.,115,Macon,,39.917247,-88.970738,,,other,dry,plug,17405,1981-12-15,,1982-02-20,,2064,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21550,Davis 1,Davis,1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.859557,-89.039576,,,oil,plugged,plug,17501,,,1982-05-13,,2080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21551,Griswold - M. N. B. #1 1,Griswold - M. N. B. #1,1,"John Carey Oil Co., Inc.",115,Macon,,39.742016,-89.127882,,,oil,plugged,plug,17692,1982-01-11,,1982-09-03,,2038,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21552,Security Savings & Loan 1,Security Savings & Loan,1,"Barger Engineering, Inc.",115,Macon,,39.896275,-88.935296,,,oil,active,well,17839,1982-01-20,,1982-09-30,,2185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21553,Elwood 1,Elwood,1,Pawnee Oil Corp.,115,Macon,,39.848931,-89.029956,,,oil,plugged,plug,17897,1982-01-26,,1983-03-03,,2135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21554,Macon Seed 1,Macon Seed,1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.855941,-89.039564,,,oil,plugged,plug,17898,1982-01-27,,1982-05-13,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21555,Chapman 1,Chapman,1,Pawnee Oil Corp.,115,Macon,,39.786245,-89.105153,,,oil,plugged,plug,17952,1982-02-02,,1982-05-07,,2046,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21556,Roby-Miller 1-P,Roby-Miller,1-P,"Pawnee Oil & Gas, Inc.",115,Macon,,39.824467,-89.095478,,,oil,plugged,plug,17954,1982-02-02,,1982-06-20,,2010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21557,Rothwell 1,Rothwell,1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.822676,-89.09314,,,oil,plugged,plug,17953,1982-02-02,,1982-06-21,,2040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21558,Henderson Community 2,Henderson Community,2,Triple G Oil Company Ltd.,115,Macon,,39.894514,-88.933085,,,oil,plugged,plug,18021,1982-02-11,,1982-05-03,,2185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21559,Chapman 2,Chapman,2,Pawnee Oil Corp.,115,Macon,,39.786254,-89.102791,,,oil,plugged,plug,18047,1982-02-17,,1982-05-07,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21560,Massey 1,Massey,1,Triple G Oil Company Ltd.,115,Macon,,39.829435,-89.008726,,,other,dry,plug,18131,1982-03-01,,1982-10-27,,2130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21561,Phillips 14,Phillips,14,Triple G Oil Company Ltd.,115,Macon,,39.910576,-88.944908,,,oil,active,well,18130,1982-03-01,,1982-04-29,,2165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21562,"Cox, B. #1 1","Cox, B. #1",1,Jasper Well Service,115,Macon,,39.74386,-89.137494,,,other,dry,plug,18331,1982-03-31,,1982-04-13,,2028,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21563,"Hayes, Wayne 2","Hayes, Wayne",2,"Watters, Charles",115,Macon,,39.86395,-89.027628,,,other,dry,plug,18474,1982-04-16,,1982-04-26,,2056,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21564,Gardner-West 1,Gardner-West,1,R & M Oil Prod. Corp.,115,Macon,,39.996702,-88.917173,,,other,dry,plug,18441,1982-04-13,,1982-04-30,,2082,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21565,"Gulick, O. R. Estate 4","Gulick, O. R. Estate",4,"Carroll, Dell Oil Prop.",115,Macon,,39.868811,-89.034587,,,injection,active,swd,200208,1989-06-30,,1989-06-20,,2020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21566,Sawyer-Gulick Comm. #5 5,Sawyer-Gulick Comm. #5,5,Dell Carroll Oil Pro,115,Macon,,39.865165,-89.034726,,,oil,active,well,18619,1982-04-27,,1982-06-05,,2043,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21567,"Gulick, Helen 1","Gulick, Helen",1,"Carroll, Dell Oil Prop.",115,Macon,,39.859703,-89.034812,,,unknown,plugged,plug,200209,1989-06-30,,,,2071,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21568,Johnson Communitized 1,Johnson Communitized,1,"Watters, Charles",115,Macon,,39.859777,-89.032451,,,oil,plugged,plug,18694,1982-04-30,,1982-05-22,,2090,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21569,"Oldweiler, Eugenia 4","Oldweiler, Eugenia",4,Triple G Oil Company Ltd.,115,Macon,,39.92215,-88.923868,,,oil,plugged,plug,18693,1982-04-30,,1982-06-18,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21570,"Oldweiler, Eugenia 5","Oldweiler, Eugenia",5,Triple G Oil Company Ltd.,115,Macon,,39.922221,-88.921505,,,oil,plugged,plug,18692,1982-04-30,,1983-01-08,,2177,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21571,"Griswald, M.N.B. #2 2","Griswald, M.N.B. #2",2,"John Carey Oil Co., Inc.",115,Macon,,39.745611,-89.12561,,,oil,plugged,plug,18846,1982-05-14,,1982-05-25,,2055,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21572,McClure #1 1,McClure #1,1,"Carey, John Oil Co., Inc",115,Macon,,39.742009,-89.125522,,,oil,active,well,18845,1982-05-14,,1982-08-24,,2043,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21573,Clifton 1,Clifton,1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.810121,-89.073254,,,other,dry,plug,18861,1982-05-11,,1982-05-19,,2037,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21574,Damery Community 1,Damery Community,1,"John Carey Oil Co., Inc.",115,Macon,,39.748421,-89.116209,,,other,dry,plug,19018,1982-05-24,,1982-06-01,,2081,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21576,Stein 1-A,Stein,1-A,Triple G Oil Company Ltd.,115,Macon,,39.869372,-89.023121,,,other,dry,plug,19162,,,1982-07-13,,2035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21577,Dipper Comm. #1 1,Dipper Comm. #1,1,"Watters, Charles",115,Macon,,39.857963,-89.032438,,,other,dry,plug,19204,1982-06-07,,1982-06-15,,2071,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21578,"Gulick, Helen #2","Gulick, Helen #2",,,115,Macon,,39.856091,-89.034814,,,unknown,unknown,oth,,,,1982-06-21,,2056,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21579,Griswold Community #1 1,Griswold Community #1,1,"John Carey Oil Co., Inc.",115,Macon,,39.740232,-89.130244,,,oil,plugged,plug,19472,1982-06-25,,1983-01-03,,2044,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21580,Barding 1,Barding,1,"Carey, John Oil Co., Inc",115,Macon,,39.825155,-89.034711,,,other,dry,plug,19533,,,1982-07-24,,2115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21581,Allen 1,Allen,1,"Jordan, James",115,Macon,,39.723841,-89.136815,,,other,dry,plug,19637,1982-07-08,,1982-07-19,,2083,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21582,Bafford #2 2,Bafford #2,2,"John Carey Oil Co., Inc.",115,Macon,,39.738448,-89.129002,,,other,dry,plug,19725,1982-07-14,,1982-07-20,,2081,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21583,"Hoffman, Howard A. 1-A","Hoffman, Howard A.",1-A,"Watters, Charles",115,Macon,,39.83365,-89.076748,,,oil,plugged,plug,19752,1982-07-16,,1982-08-25,,2054,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21584,Cox 1-A,Cox,1-A,Triple G Oil Company Ltd.,115,Macon,,39.743865,-89.139918,,,other,dry,plug,20401,1982-08-25,,1982-10-30,,2013,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21585,Richardson 2,Richardson,2,"John Carey Oil Co., Inc.",115,Macon,,39.84646,-89.070004,,,oil,plugged,plug,19908,1982-07-26,,1982-11-16,,2083,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21586,Tallman 1,Tallman,1,"Watters, Charles",115,Macon,,39.795639,-88.966146,,,other,dry,plug,19912,1982-07-26,,1982-08-02,,2293,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21587,"Hoffman, Howard A. #2-A 2-A","Hoffman, Howard A. #2-A",2-A,"Watters, Charles",115,Macon,,39.833647,-89.079111,,,oil,plugged,plug,20137,,,1982-08-11,,2049,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21588,Bliler #1 1,Bliler #1,1,"John Carey Oil Co., Inc.",115,Macon,,39.742136,-89.111274,,,oil,plugged,plug,20311,1982-08-19,,1982-10-04,,2072,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21589,"Hollar, Susannah D. #1 1","Hollar, Susannah D. #1",1,"Watters, Charles",115,Macon,,39.83909,-89.085953,,,other,dry,plug,20252,,,1982-08-20,,2029,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21590,Casey-Hatch-Snow Community 1,Casey-Hatch-Snow Community,1,"Barger Engineering, Inc.",115,Macon,,39.894343,-88.938802,,,oil,plugged,plug,20381,1982-08-23,,1982-10-08,,2167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21591,Griswold - M. N. B. SWD 1,Griswold - M. N. B. SWD,1,"John Carey Oil Co., Inc.",115,Macon,,39.741959,-89.127114,,,swd,active,swd,21094,1982-10-08,,1983-07-08,,3252,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21592,Lutz #1 1,Lutz #1,1,Triple G Oil Company Ltd.,115,Macon,,39.850149,-89.063006,,,oil,active,well,20588,,,1983-01-14,,2120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21593,Richardson 1,Richardson,1,R. L. R. Development Corp.,115,Macon,,39.929988,-89.104267,,,other,dry,plug,20749,1982-09-17,,1982-09-21,,1990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21594,Fortney Community #3 3,Fortney Community #3,3,"Carey, John Oil Co., Inc",115,Macon,,39.835466,-89.081341,,,oil,active,well,20827,,,1982-11-22,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21595,Richardson Communitzed 1,Richardson Communitzed,1,R. L. R. Development Corp.,115,Macon,,39.937538,-89.073022,,,other,dry,plug,20822,1982-09-22,,1982-09-25,,1947,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21596,"Griswald, M.N.B. Community 2","Griswald, M.N.B. Community",2,"John Carey Oil Co., Inc.",115,Macon,,39.743838,-89.127926,,,oil,plugged,plug,20882,1982-09-27,,1983-03-07,,2043,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21597,"Damery, L. #1 1","Damery, L. #1",1,"John Carey Oil Co., Inc.",115,Macon,,39.740289,-89.115975,,,oil,active,well,20936,1982-09-29,,1983-09-10,,2125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21599,Williams #1 1,Williams #1,1,"Nelms Bros. Oil Properties, Inc",115,Macon,,39.742195,-89.10654,,,other,dry,plug,21007,1982-10-05,,1982-10-16,,2200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21601,Roby-Miller #7-C 7-C,Roby-Miller #7-C,7-C,Comanche Oil (now Atlantic Energy),115,Macon,,39.861155,-89.046732,,,oil,active,well,21032,1982-10-06,,1983-05-11,,2073,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21602,Brown - Hamilton 1,Brown - Hamilton,1,Patillo Oil Properties,115,Macon,,39.734871,-89.108784,,,other,dry,plug,21112,1982-10-12,,1982-10-15,,2093,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21603,"Buzan, Howard 1","Buzan, Howard",1,County Exploration & Prod. Inc.,115,Macon,,39.731246,-89.1158,,,other,dry,plug,21209,1982-10-18,,1982-10-24,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21604,Dingman 5,Dingman,5,Comanche Oil (now Atlantic Energy),115,Macon,,39.879679,-89.044169,,,oil,active,well,21111,,,1983-06-08,,2035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21605,Osbernville Grain #1 1,Osbernville Grain #1,1,"John Carey Oil Co., Inc.",115,Macon,,39.73843,-89.120683,,,oil,plugged,plug,21503,1982-10-29,,1982-12-20,,2152,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21606,Roby-Miller 2-P,Roby-Miller,2-P,Pawnee Oil Corp.,115,Macon,,39.826289,-89.095449,,,other,dry,plug,21491,1982-10-28,,1982-11-14,,2017,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21607,Roby-Miller 3-P,Roby-Miller,3-P,"Pawnee Oil & Gas, Inc.",115,Macon,,39.824498,-89.093115,,,oil,plugged,plug,21492,,,1982-11-22,,2053,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21608,Scherer 1,Scherer,1,Triple G Oil Company Ltd.,115,Macon,,39.824403,-89.100196,,,oil,active,well,23510,1983-03-29,,1983-08-18,,2010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21609,Bafford-Wilcox Community 1,Bafford-Wilcox Community,1,"John Carey Oil Co., Inc.",115,Macon,,39.734788,-89.132414,,,other,dry,plug,21589,1982-11-04,,1982-11-10,,2138,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21610,"Parish, G. #8 8","Parish, G. #8",8,Comanche Oil (now Atlantic Energy),115,Macon,,39.874133,-89.056041,,,oil,active,well,21535,,,1983-06-08,,2020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21615,"Pistorius, M. Comm. #1 1","Pistorius, M. Comm. #1",1,"Carey, John Oil Co., Inc",115,Macon,,39.743848,-89.13271,,,other,dry,plug,21673,1982-11-08,,1982-11-15,,2146,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21617,"Damery, M. #1 1","Damery, M. #1",1,"John Carey Oil Co., Inc.",115,Macon,,39.740252,-89.120712,,,oil,plugged,plug,21768,1982-11-12,,1983-04-08,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21618,Stookey #1 1,Stookey #1,1,"Carey, John Oil Co., Inc",115,Macon,,39.853622,-89.0769,,,other,dry,plug,21766,,,1982-11-21,,2180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21620,"Hill, H. 2","Hill, H.",2,"Carey, John Oil Co., Inc.",115,Macon,,39.745632,-89.120844,,,oil,plugged,plug,21797,1982-11-15,,1984-06-09,,2132,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21621,Klepzig Community 1,Klepzig Community,1,Triple G Oil Company Ltd.,115,Macon,,39.89836,-88.925909,,,oil,plugged,plug,21851,1982-11-18,,1983-05-15,,2200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21622,Kick 1,Kick,1,Pawnee Oil Corp.,115,Macon,,39.850506,-89.039578,,,other,dry,plug,22080,1982-12-01,,1983-02-01,,2102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21623,Pistorius 1,Pistorius,1,Pawnee Oil Corp.,115,Macon,,39.743958,-89.111321,,,other,dry,plug,22285,1982-12-14,,1983-03-01,,2175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21624,"Bear, Robert #3 3","Bear, Robert #3",3,Decatur Petroleum Co.,115,Macon,,39.868879,-89.030965,,,oil,plugged,plug,22317,1982-12-17,,1984-01-31,,2016,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21625,Lutz 2,Lutz,2,Triple G Oil Company Ltd.,115,Macon,,39.850094,-89.067636,,,oil,plugged,plug,22322,1982-12-27,,1983-07-05,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21626,"Bear, Robert #4 4","Bear, Robert #4",4,Decatur Petroleum Co.,115,Macon,,39.874294,-89.031492,,,other,dry,plug,22316,1982-12-17,,1983-11-16,,1990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21628,Bliler 2,Bliler,2,Pawnee Oil Corp.,115,Macon,,39.742167,-89.1089,,,swd,plugged,plug,22990,1983-02-04,,1983-02-24,,2116,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21629,"Brown, Charles & Wilma #1 1","Brown, Charles & Wilma #1",1,Triple G Oil Company Ltd.,115,Macon,,39.782563,-89.097947,,,other,dry,plug,22650,1983-01-07,,1983-02-08,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21630,Hoyt Community #2 2,Hoyt Community #2,2,"Carey, John Oil Co., Inc",115,Macon,,39.843717,-89.068678,,,other,dry,plug,22578,,,1983-01-20,,2102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21634,Taylorville Aquifer Study TA-3,Taylorville Aquifer Study,TA-3,owner,115,Macon,,39.73299,-89.022687,,,test,active,well,0,,,1980-07-11,,165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21636,Taylorville Aquifer Study TA-6,Taylorville Aquifer Study,TA-6,owner,115,Macon,,39.785608,-88.967296,,,test,active,well,,,,1980-07-17,,145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21638,Evans 1,Evans,1,Pawnee Oil Corp.,115,Macon,,39.755605,-89.067004,,,other,dry,plug,23026,1983-02-08,,1983-02-14,,2239,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21639,"Buzan, Howard #2 2","Buzan, Howard #2",2,County Exploration & Production,115,Macon,,39.733084,-89.118213,,,oil,plugged,plug,22928,1983-01-31,,1983-03-22,,2140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21640,Bliler 1,Bliler,1,Pawnee Oil Corp.,115,Macon,,39.740323,-89.111241,,,oil,plugged,plug,23222,1983-02-28,,1983-04-12,,2080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21641,"Damery, Paul #1 1","Damery, Paul #1",1,"Carey, John Oil Co., Inc",115,Macon,,39.743927,-89.113681,,,other,dry,plug,23371,1983-03-15,,1983-03-22,,2129,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21642,Dummermuth #1,Dummermuth #1,,,115,Macon,,39.730987,-89.064068,,,oil,plugged,plug,,,,1983-04-27,,2289,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21643,"Dalton, John 2","Dalton, John",2,Watters Oil & Gas Co.,115,Macon,,39.87657,-89.005738,,,other,dry,plug,23770,1983-04-21,,1983-05-13,,2028,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21644,"Gulick, O. R. Estate 5","Gulick, O. R. Estate",5,"Carroll, Dell Oil Prop.",115,Macon,,39.87066,-89.03239,,,water_supply,plugged,plug,4129,1989-05-08,,1989-07-14,,1101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21645,"Pistorious, V. 1","Pistorious, V.",1,"John Carey Oil Co., Inc.",115,Macon,,39.756818,-89.099921,,,other,dry,plug,24589,1983-06-15,,1983-06-20,,2172,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21646,Pistorius etal 1,Pistorius etal,1,Watters Oil & Gas Co.,115,Macon,,39.813408,-89.114359,,,oil,plugged,plug,38765,1986-07-24,,1986-09-02,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21647,McClure Community #1 1,McClure Community #1,1,"John Carey Oil Co., Inc.",115,Macon,,39.740241,-89.124248,,,oil,plugged,plug,24867,1983-07-01,,1984-02-20,,2137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21648,"Cooper, Carl E. et al 1-A","Cooper, Carl E. et al",1-A,Watters Oil & Gas Co.,115,Macon,,39.830008,-89.082358,,,other,dry,plug,24882,,,1983-10-04,,2064,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21650,Harrison-Oliver Community 1,Harrison-Oliver Community,1,Triple G Oil Company Ltd.,115,Macon,,39.89304,-88.921076,,,other,dry,plug,24944,1983-07-07,,1983-09-13,,2500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21651,"Noland, Christina 1","Noland, Christina",1,Watters Oil & Gas Co.,115,Macon,,39.876278,-89.012478,,,oil,active,well,24884,1983-07-05,,1983-07-27,,2169,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21652,"Dalton, John 3","Dalton, John",3,Watters Oil & Gas Co.,115,Macon,,39.878393,-89.005485,,,other,dry,plug,24883,1983-07-05,,1983-07-15,,2027,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21653,Allen 2,Allen,2,"Jordan, James",115,Macon,,39.727673,-89.120498,,,other,dry,plug,25442,1983-08-02,,1983-08-17,,2170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21654,Scherer 2,Scherer,2,Triple G Oil Company Ltd.,115,Macon,,39.82437,-89.102551,,,oil,active,well,25364,,,1983-12-02,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21655,Alsup-Goodrich Comm. 1,Alsup-Goodrich Comm.,1,"Carey, John Oil Co., Inc",115,Macon,,39.823144,-89.044142,,,other,dry,plug,25725,1983-08-11,,1983-08-17,,2136,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21657,"Alsup, Raymond 1","Alsup, Raymond",1,Watters Oil & Gas Co.,115,Macon,,39.813408,-89.111997,,,oil,plugged,plug,25158,,,1987-04-06,,1971,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21659,Graves 1,Graves,1,Watters Oil & Gas Co.,115,Macon,,39.874595,-89.015979,,,oil,active,well,25726,,,1983-09-15,,2070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21660,"Nolan, Christina 2","Nolan, Christina",2,Watters Oil & Gas Co.,115,Macon,,39.878094,-89.01248,,,other,dry,plug,25431,1983-08-01,,1983-08-15,,2075,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21661,"Dalton, John 4","Dalton, John",4,Watters Oil & Gas Co.,115,Macon,,39.87653,-89.010116,,,oil,active,well,25429,1983-08-01,,1983-08-16,,2085,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21662,Dalton 5-WI,Dalton,5-WI,"IBEX Geological Consultants, Inc.",115,Macon,,39.878319,-89.010118,,,injection,active,swd,202610,2004-08-31,,2005-01-14,,2085,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21663,"Bear, Robert #1 1","Bear, Robert #1",1,Triple G Oil Company Ltd.,115,Macon,,39.852024,-89.056012,,,oil,plugged,plug,26101,,,1984-03-06,,2180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21665,"Bear, Robert 2","Bear, Robert",2,"Great Northern Oil Co., Ltd.",115,Macon,,39.852082,-89.051386,,,other,dry,plug,37494,1985-12-02,,1986-04-07,,2073,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21666,Garver 2-A,Garver,2-A,Watters Oil & Gas Co.,115,Macon,,39.874646,-89.013615,,,other,dry,plug,25807,,,1983-09-05,,2074,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21667,"Friend, Ezra 1","Friend, Ezra",1,"Niemeyer, Stephen M.",115,Macon,,39.876237,-89.017207,,,oil,active,well,25840,1983-08-18,,1983-08-31,,2102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21669,"Dalton, John WS-1","Dalton, John",WS-1,Watters Oil & Gas Co.,115,Macon,,39.876551,-89.007791,,,water_supply,plugged,plug,44996,1991-03-29,,1991-07-17,,2045,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21672,Reising 1,Reising,1,"Kaufman, E.H.",115,Macon,,39.874729,-89.009036,,,other,dry,plug,26368,1983-09-13,,1983-09-18,,2090,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21674,Shimer 2,Shimer,2,"John Carey Oil Co., Inc.",115,Macon,,39.869272,-89.008942,,,oil,plugged,plug,26565,1983-09-22,,1983-12-28,,2084,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21675,Garver 3-A,Garver,3-A,Watters Oil & Gas Co.,115,Macon,,39.872953,-89.016094,,,other,dry,plug,26736,,,1983-10-09,,2089,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21676,Blomeley 1,Blomeley,1,"Carey, John Oil Co., Inc",115,Macon,,39.83433,-89.185713,,,other,dry,plug,26761,1983-09-30,,1983-10-09,,2670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21678,Friend 2,Friend,2,"Niemeyer, Stephen M.",115,Macon,,39.876216,-89.019568,,,oil,active,well,26631,1983-09-26,,1983-11-02,,2127,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21679,"Nolan, Christine 3","Nolan, Christine",3,Watters Oil & Gas Co.,115,Macon,,39.876533,-89.014841,,,injection,active,swd,200645,1991-07-15,,1991-07-16,,2075,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21680,"Dalton, John 7","Dalton, John",7,Watters Oil & Gas Co.,115,Macon,,39.88011,-89.010123,,,other,dry,plug,26737,1983-09-29,,1983-10-20,,2031,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21681,"Dalton, John 8","Dalton, John",8,Watters Oil & Gas Co.,115,Macon,,39.880136,-89.007784,,,other,dry,plug,26738,1983-09-29,,1983-10-15,,2070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21682,Hill Estate 1,Hill Estate,1,Pawnee Oil Corp.,115,Macon,,39.824359,-89.104914,,,oil,plugged,plug,45913,1991-08-21,,1991-08-21,,1945,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21687,Beatty 2,Beatty,2,Pawnee Oil Corp.,115,Macon,,39.822548,-89.102558,,,oil,active,well,27457,,,1984-12-14,,2003,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21688,Beatty 3,Beatty,3,"Pawnee Oil & Gas, Inc.",115,Macon,,39.820738,-89.100228,,,oil,active,well,27459,,,1984-01-27,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21689,Beatty 4,Beatty,4,"Pawnee Oil & Gas, Inc.",115,Macon,,39.822612,-89.097851,,,oil,active,well,27458,,,1984-07-05,,2057,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21690,Robey-Miller 4-P,Robey-Miller,4-P,"Pawnee Oil & Gas, Inc.",115,Macon,,39.824434,-89.097833,,,oil,plugged,plug,27460,,,1984-04-26,,2008,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21691,Scherer 3-A,Scherer,3-A,Triple G Oil Company Ltd.,115,Macon,,39.828044,-89.102541,,,other,dry,plug,27733,1983-11-17,,1984-02-06,,2011,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21694,Stein 1,Stein,1,Decatur Petroleum Co.,115,Macon,,39.874492,-89.020558,,,other,dry,plug,27516,,,1983-12-21,,2043,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21701,Cottle 2,Cottle,2,Pawnee Oil Corp.,115,Macon,,39.784208,-89.126253,,,oil,active,well,28308,1983-12-20,,1984-05-07,,2020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21702,Cox 1-B,Cox,1-B,Pawnee Oil Corp.,115,Macon,,39.745612,-89.139909,,,other,dry,plug,28022,1983-11-30,,1984-01-07,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21703,Garver 1,Garver,1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.866734,-89.04906,,,oil,active,well,28309,,,1984-05-29,,2175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21704,"Parish, Gerald #9 9","Parish, Gerald #9",9,Comanche Oil (now Atlantic Energy),115,Macon,,39.864788,-89.054832,,,oil,plugged,plug,27957,,,1984-03-13,,2110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21706,Beatty 5,Beatty,5,"Pawnee Oil & Gas, Inc.",115,Macon,,39.818955,-89.097882,,,oil,active,well,28310,,,1984-07-01,,2021,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21707,Beatty 6,Beatty,6,"Pawnee Oil & Gas, Inc.",115,Macon,,39.818875,-89.102568,,,oil,active,well,28311,,,1984-02-01,,2010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21708,Parr Trust 1,Parr Trust,1,Western Reserves Oil Co.,115,Macon,,39.970502,-88.882864,,,other,dry,plug,28140,1983-12-09,,1984-01-05,,2165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21709,Chapman 3,Chapman,3,Pawnee Oil Corp.,115,Macon,,39.784412,-89.107478,,,oil,plugged,plug,28789,1984-02-01,,1984-06-16,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21710,Dipper & Holderness 1,Dipper & Holderness,1,Watters Oil & Gas Co.,115,Macon,,39.815309,-89.128679,,,other,dry,plug,29000,,,1984-05-02,,1945,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21711,Wattley #1 1,Wattley #1,1,Triple G Oil Company Ltd.,115,Macon,,39.850209,-89.058376,,,oil,active,well,29100,1984-03-14,,1984-05-21,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21712,Wattley #2 2,Wattley #2,2,Triple G Oil Company Ltd.,115,Macon,,39.850179,-89.060739,,,oil,active,well,29101,1984-03-14,,1984-11-30,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21713,"Ennis, Arthur 1","Ennis, Arthur",1,Watters Oil & Gas Co.,115,Macon,,39.846377,-89.090762,,,other,dry,plug,29321,1984-04-10,,1984-05-14,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21714,Davis #1 1,Davis #1,1,Triple G Oil Company Ltd.,115,Macon,,39.848327,-89.063007,,,oil,active,well,29341,1984-04-12,,1984-09-01,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21715,Davis #2 2,Davis #2,2,Triple G Oil Company Ltd.,115,Macon,,39.848297,-89.065274,,,oil,active,well,29340,1984-04-12,,1985-05-02,,2090,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21716,"Hazen, Velma 1","Hazen, Velma",1,Watters Oil & Gas Co.,115,Macon,,39.904284,-88.975355,,,other,dry,plug,29322,1984-04-10,,1984-05-08,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21717,Garver Communitized 1-A,Garver Communitized,1-A,Watters Oil & Gas Co.,115,Macon,,39.867506,-89.018363,,,other,dry,plug,29477,,,1984-06-21,,2062,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21719,Pistorius 2-A,Pistorius,2-A,Watters Oil & Gas Co.,115,Macon,,39.811569,-89.114362,,,other,dry,plug,29885,1984-05-23,,1984-06-11,,1977,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21720,Stahl 1,Stahl,1,Jordan Oil & Gas Co.,115,Macon,,39.910856,-89.021872,,,other,dry,plug,29871,1984-05-23,,1984-06-03,,2200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21721,"Butt, Howard 1","Butt, Howard",1,Watters Oil & Gas Co.,115,Macon,,39.9042,-88.980043,,,oil,plugged,plug,29999,1984-06-01,,1984-07-03,,2071,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21722,Hopkins 1,Hopkins,1,"Carey, John Oil Co., Inc",115,Macon,,39.782846,-89.053418,,,other,dry,plug,30277,1984-06-13,,1984-06-22,,2225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21725,"Hill, Allie 1-A","Hill, Allie",1-A,Watters Oil & Gas Co.,115,Macon,,39.794339,-89.035494,,,other,dry,plug,30667,1984-07-10,,1984-07-14,,2219,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21726,"Hill, Allie R. 4","Hill, Allie R.",4,Watters Oil & Gas Co.,115,Macon,,39.792443,-89.038992,,,other,dry,plug,30366,1984-06-21,,1984-06-28,,2200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21728,Lake Decatur Sediments,Lake Decatur Sediments,,IL State Water Survey,115,Macon,,39.810756,-88.93589,,,test,active,well,,,,1956-07-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21735,Jockisch 1,Jockisch,1,"Carey, John Oil Co., Inc",115,Macon,,39.780837,-89.039322,,,other,dry,plug,30772,1984-07-17,,1984-07-22,,2200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21736,"Barnett, Richey 1","Barnett, Richey",1,"Baldwin, Don H.",115,Macon,,39.870728,-88.828071,,,oil,active,well,30868,1984-07-23,,1984-11-03,,2375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21737,"Butt, Howard 2","Butt, Howard",2,Watters Oil & Gas Co.,115,Macon,,39.902334,-88.982361,,,other,dry,plug,31134,1984-08-06,,1984-08-15,,2082,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21738,"Moore, J. & B. 1","Moore, J. & B.",1,"Carey, John Oil Co., Inc",115,Macon,,39.891018,-89.172458,,,other,dry,plug,31250,1984-08-13,,1984-08-15,,2378,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21740,"Koonce, Carroll L. et al 1-A","Koonce, Carroll L. et al",1-A,Watters Oil & Gas Co.,115,Macon,,39.802657,-89.088507,,,other,dry,plug,31408,1984-08-23,,1984-09-01,,2000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21741,"Berry, Francis 1","Berry, Francis",1,Modern Explorations,115,Macon,,39.878785,-88.78456,,,other,dry,plug,31397,1984-08-22,,1984-09-17,,2360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21742,"Koonce, Carroll et al 2-A","Koonce, Carroll et al",2-A,Watters Oil & Gas Co.,115,Macon,,39.803391,-89.093237,,,other,dry,plug,31586,1984-09-04,,1984-09-08,,1979,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21743,"Hill, Allie R. 5","Hill, Allie R.",5,Watters Oil & Gas Co.,115,Macon,,39.790589,-89.041326,,,oil,active,well,31585,1984-09-04,,1984-10-04,,2193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21744,"Wright, A. 2","Wright, A.",2,"Barger Engineering, Inc.",115,Macon,,39.876718,-88.998419,,,oil,plugged,plug,31888,1984-09-21,,1984-10-18,,2123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21745,"Hill, Allie R. 6","Hill, Allie R.",6,Watters Oil & Gas Co.,115,Macon,,39.790559,-89.043702,,,other,dry,plug,32064,1984-10-03,,1984-11-02,,2179,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21746,"Nolan, Christina 4","Nolan, Christina",4,Watters Oil & Gas Co.,115,Macon,,39.881728,-89.013669,,,other,dry,plug,32063,1984-10-03,,1984-10-12,,2025,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21747,Wattley #3 3,Wattley #3,3,Triple G Oil Company Ltd.,115,Macon,,39.84836,-89.060647,,,oil,active,well,32248,1984-10-15,,1985-07-23,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21748,"Dalton, John 9","Dalton, John",9,Watters Oil & Gas Co.,115,Macon,,39.876595,-89.003105,,,oil,active,well,32172,1984-10-10,,1984-11-08,,2060,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21749,"Dalton, John 10","Dalton, John",10,Watters Oil & Gas Co.,115,Macon,,39.878392,-89.003121,,,oil,active,well,32173,1984-10-10,,1984-10-31,,2051,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21837,Mimms #2 2,Mimms #2,2,Energy One 1984-1,115,Macon,,39.859287,-89.049104,,,oil,plugged,plug,32326,1984-10-22,,1984-10-10,,2090,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21838,Mimms #3 3,Mimms #3,3,Energy One 1984-1,115,Macon,,39.857447,-89.051472,,,oil,plugged,plug,32327,1984-10-22,,1984-11-11,,2130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21839,Mimms #4 4,Mimms #4,4,Energy One 1984-1,115,Macon,,39.855644,-89.04911,,,oil,plugged,plug,32328,1984-10-22,,1984-11-14,,2125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21840,Rothwell 1-B,Rothwell,1-B,"Basin Exploration, Inc.",115,Macon,,39.820857,-89.093165,,,unknown,plugged,plug,32545,1984-11-07,,1985-07-25,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21843,Anderson 1,Anderson,1,Power Explorations,115,Macon,,39.931948,-88.793869,,,other,dry,plug,33245,1984-12-27,,1985-01-09,,2310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21845,Plankenhorn Comm. 1,Plankenhorn Comm.,1,Watters Oil & Gas Co.,115,Macon,,39.906059,-88.977703,,,other,dry,plug,33377,1985-01-16,,1985-01-24,,2064,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21847,Friend 3,Friend,3,"Niemeyer, Stephen M.",115,Macon,,39.878061,-89.017209,,,other,dry,plug,33428,1985-01-21,,1985-03-24,,2068,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21848,"Eads, R. 1","Eads, R.",1,"Carey, John Oil Co., Inc",115,Macon,,39.886078,-88.794242,,,other,dry,plug,33512,1985-02-01,,1985-02-11,,2391,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21849,Brown #1-A 1-A,Brown #1-A,1-A,"Carey, John Oil Co., Inc",115,Macon,,39.736482,-89.049958,,,other,dry,plug,33830,1985-02-21,,1985-03-12,,2331,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21850,Hubble 1,Hubble,1,"John Carey Oil Co., Inc.",115,Macon,,39.789387,-89.001281,,,other,dry,plug,33595,1985-02-11,,1985-02-20,,2350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21852,Batthauer Community 1,Batthauer Community,1,Triple G Oil Company Ltd.,115,Macon,,39.898497,-88.921199,,,oil,plugged,plug,33859,1985-02-26,,1986-02-17,,2223,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21856,Beatty 9,Beatty,9,"Pawnee Oil & Gas, Inc.",115,Macon,,39.818861,-89.104931,,,oil,active,well,34307,1985-04-15,,1985-05-09,,2005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21859,Hughes-Robinson Tr.C 1,Hughes-Robinson Tr.C,1,Petra Oil. Ltd.,115,Macon,,39.891077,-88.998589,,,other,dry,plug,34804,1985-05-23,,1985-09-05,,2045,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21860,Beatty 12,Beatty,12,"Pawnee Oil & Gas, Inc.",115,Macon,,39.817051,-89.111988,,,oil,active,well,34826,1985-05-24,,1985-07-23,,2000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21873,Pistorius #4-A 4-A,Pistorius #4-A,4-A,Watters Oil & Gas Co.,115,Macon,,39.817065,-89.11435,,,other,dry,plug,36172,1985-08-06,,1985-08-23,,1949,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21874,"Alsup, Raymond 2","Alsup, Raymond",2,Watters Oil & Gas Co.,115,Macon,,39.81523,-89.111994,,,oil,plugged,plug,36173,1985-08-06,,1985-08-27,,1940,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21875,Pistorius 5-A,Pistorius,5-A,Watters Oil & Gas Co.,115,Macon,,39.815243,-89.114357,,,oil,plugged,plug,36171,1985-08-06,,1985-10-15,,1948,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21880,"Reising, Richard et al Comm 1","Reising, Richard et al Comm",1,Watters Oil & Gas Co.,115,Macon,,39.874772,-89.00291,,,other,dry,plug,36268,1985-08-14,,1985-09-07,,2028,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21883,"Alsup, Raymond 3","Alsup, Raymond",3,Watters Oil & Gas Co.,115,Macon,,39.815214,-89.109654,,,oil,plugged,plug,36760,1985-09-23,,1985-10-17,,1941,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21884,"Alsup, Raymond 4","Alsup, Raymond",4,Watters Oil & Gas Co.,115,Macon,,39.815198,-89.107292,,,other,dry,plug,36752,1985-09-23,,1985-10-07,,1976,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21888,Durflinger 1,Durflinger,1,Watters Oil & Gas Co.,115,Macon,,39.825667,-89.148348,,,other,dry,plug,36960,1985-10-07,,1985-10-30,,1874,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21889,Beatty 10,Beatty,10,"Pawnee Oil & Gas, Inc.",115,Macon,,39.817019,-89.107282,,,oil,active,well,37233,1985-10-31,,1986-01-15,,2005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21890,Beatty 11,Beatty,11,Pawnee Oil Corp.,115,Macon,,39.817035,-89.109644,,,oil,active,well,37234,1985-10-31,,1987-01-09,,1980,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21893,Kraft 1,Kraft,1,"Pawnee Oil & Gas, Inc.",115,Macon,,39.780612,-89.116803,,,other,dry,plug,37837,1986-01-07,,1986-04-09,,2020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21901,Moore 1,Moore,1,Jordan Oil & Gas Co.,115,Macon,,39.890962,-89.184052,,,other,dry,plug,38699,1986-07-09,,1986-07-24,,1800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21909,Bliler #4 4,Bliler #4,4,Triple G Oil Company Ltd.,115,Macon,,39.738501,-89.111209,,,other,dry,plug,38781,1986-07-29,,1987-03-09,,2102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21930,"Jackson, Nelson et al 1","Jackson, Nelson et al",1,Watters Oil & Gas Co.,115,Macon,,39.960027,-88.869242,,,other,dry,plug,40365,1987-06-30,,1987-08-01,,2161,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21935,Garber 1,Garber,1,Jasper Oil Company,115,Macon,,39.875011,-88.801826,,,oil,plugged,plug,40488,1987-07-27,,1987-10-27,,2339,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21972,"Kornewald, R 1","Kornewald, R",1,"Jason Recovery System, Ltd.",115,Macon,,39.800607,-89.105484,,,oil,plugged,plug,41301,1987-11-23,,1988-02-24,,1995,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-21973,"Kornewald, R. 2","Kornewald, R.",2,"Jason Recovery System, Ltd.",115,Macon,,39.800594,-89.107309,,,unknown,plugged,plug,41302,1987-11-23,,1988-09-28,,1992,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22035,"Hill, Allie Community 1-B","Hill, Allie Community",1-B,Watters Oil & Gas Co.,115,Macon,,39.792339,-89.036627,,,unknown,plugged,plug,41942,1988-05-25,,1988-06-16,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22042,Dunn 1,Dunn,1,"Great Northern Oil Co., Ltd.",115,Macon,,39.813427,-89.10028,,,oil,active,well,42172,1988-07-08,,1988-11-03,,2010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22055,"Snow, James #1 1","Snow, James #1",1,"White, Carl",115,Macon,,39.765963,-88.973088,,,other,dry,plug,42403,1988-09-14,,1988-09-25,,2435,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22082,Dunn 2,Dunn,2,"Great Northern Oil Co., Ltd.",115,Macon,,39.815201,-89.102585,,,oil,active,well,42654,1988-12-13,,1989-02-01,,2015,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22115,Dunn 3,Dunn,3,"Great Northern Oil Co., Ltd.",115,Macon,,39.811649,-89.097924,,,oil,active,well,42823,1989-02-27,,1989-07-12,,2026,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22127,Cottle Community 3,Cottle Community,3,Pawnee Oil Corp.,115,Macon,,39.782389,-89.126231,,,oil,active,well,44430,1990-09-21,,1990-11-20,,2040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22128,Doty-Bliler 1-P,Doty-Bliler,1-P,Pawnee Oil Corp.,115,Macon,,39.741182,-89.114794,,,other,dry,plug,44670,1990-11-21,,1991-11-30,,2098,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22253,"Engham, George","Engham, George",,Schwarthout,115,Macon,,39.935719,-89.073043,,,unknown,unknown,oth,,,,,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22257,"Forster, George","Forster, George",,Woollen Brothers,115,Macon,,39.855726,-89.007704,,,unknown,unknown,oth,,,,,,170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22263,"Janvrin, Lynn","Janvrin, Lynn",,,115,Macon,,39.883916,-88.993825,,,gas,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22264,Rowe,Rowe,,,115,Macon,,39.920348,-88.84512,,,gas,active,well,,,,,,93,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22326,IL-3026,IL-3026,,Equitable Resources Exploration,115,Macon,,39.843741,-89.15423,,,other,dry,plug,49460,1993-04-30,,1993-05-13,,2200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22500,"Barnard, N. 1","Barnard, N.",1,Eastern American Energy Corp.,115,Macon,,39.75902,-89.077146,,,other,dry,plug,51064,1995-07-12,,1995-08-07,,2620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22598,Dunn etal 1-28,Dunn etal,1-28,Dart Oil & Gas Corp.,115,Macon,,39.811259,-89.102547,,,other,dry,plug,52765,1997-04-28,,1997-06-21,,2080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22599,Lake Decatur Sediments,Lake Decatur Sediments,,IL State Water Survey,115,Macon,,39.853537,-88.882457,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22600,Lake Decatur Sediments,Lake Decatur Sediments,,IL State Water Survey,115,Macon,,39.84975,-88.891818,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22601,Decatur Airport 1,Decatur Airport,1,Lentz Tony,115,Macon,,39.839199,-88.867989,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22608,Lake Decatur Sediments,Lake Decatur Sediments,,IL State Water Survey,115,Macon,,39.910018,-88.853402,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22609,Lake Decatur Sediments,Lake Decatur Sediments,,IL State Water Survey,115,Macon,,39.884349,-88.8629,,,test,active,well,,,,,,45,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22610,Lake Decatur Sediments,Lake Decatur Sediments,,IL State Water Survey,115,Macon,,39.884349,-88.8629,,,test,active,well,,,,,,2,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22616,Lake Decatur Sediments,Lake Decatur Sediments,,IL State Water Survey,115,Macon,,39.816194,-88.93828,,,test,active,well,,,,,,1,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22630,Illinois Prospect A-1,Illinois Prospect,A-1,Pure Oil Company,115,Macon,,39.953539,-88.828765,,,test,active,well,,1940-07-24,,,,1194,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22817,Dunn Heirs - RGL 1,Dunn Heirs - RGL,1,"Lockwood, Ronald G.",115,Macon,,39.807754,-89.102577,,,other,dry,plug,54313,1999-12-29,,2000-01-10,,2028,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22921,Bunselmeyer 05-1S,Bunselmeyer,05-1S,"Lincoln Oil & Gas, L.L.C.",115,Macon,,39.95074,-88.994239,,,other,dry,plug,55044,2001-04-10,,2001-04-20,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22923,Bunselmeyer 05-1N,Bunselmeyer,05-1N,"Lincoln Oil & Gas, L.L.C.",115,Macon,,39.95749,-89.010164,,,other,dry,plug,55041,2001-04-10,,2001-04-24,,2106,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22927,Lehn 19-01,Lehn,19-01,"Lincoln Oil & Gas, L.L.C.",115,Macon,,39.907109,-89.018292,,,other,dry,plug,55086,2001-04-27,,2001-05-12,,2150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22928,McClure 19-01,McClure,19-01,"Lincoln Oil & Gas, L.L.C.",115,Macon,,39.916448,-89.018748,,,other,dry,plug,55087,2001-04-27,,2001-05-07,,2125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22931,Westerman 32-2,Westerman,32-2,"Lincoln Oil & Gas, L.L.C.",115,Macon,,39.968665,-88.997105,,,other,dry,plug,55066,2001-04-20,,2001-05-01,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22968,Soy Capital Agricultural Serv,Soy Capital Agricultural Serv,,IL State Geological Survey,115,Macon,,39.724588,-88.821472,,,test,active,well,,,,2000-10-16,,10,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-22969,"Penhallegon, Helen","Penhallegon, Helen",,IL State Geological Survey,115,Macon,,40.009528,-88.821598,,,test,active,well,,,,2000-10-26,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23161,Waite 1,Waite,1,"MDM Energy, Inc.",115,Macon,,39.722072,-89.133246,,,other,dry,plug,56499,2004-05-13,,2004-08-19,,2138,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23162,"Beery, A. 1","Beery, A.",1,"MDM Energy, Inc.",115,Macon,,39.909853,-89.016955,,,other,dry,plug,56500,2004-05-13,,2004-08-16,,2096,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23365,Jordan 1,Jordan,1,"Headington Oil, Ltd. Ptnrshp",115,Macon,,39.754823,-89.114063,,,oil,active,well,59213,2008-01-03,,2008-07-15,,2045,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23378,Archer Daniels Midland MMV-01B,Archer Daniels Midland,MMV-01B,Illinois State Geological Survey,115,Macon,,39.877266,-88.892197,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23390,ADM MMV-02S,ADM,MMV-02S,Illinois State Geological Survey,115,Macon,,39.88261,-88.906438,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23392,ADM MMV-03S,ADM,MMV-03S,Illinois State Geological Survey,115,Macon,,39.883872,-88.897101,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23393,ADM MMV-04S,ADM,MMV-04S,Illinois State Geological Survey,115,Macon,,39.881135,-88.897136,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23394,ADM MMV-04UG,ADM,MMV-04UG,Illinois State Geological Survey,115,Macon,,39.881118,-88.89712,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23395,ADM MMV-04P,ADM,MMV-04P,Illinois State Geological Survey,115,Macon,,39.88109,-88.897099,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23396,ADM MMV-04B,ADM,MMV-04B,Illinois State Geological Survey,115,Macon,,39.880681,-88.897106,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23397,ADM MMV-07UG,ADM,MMV-07UG,Illinois State Geological Survey,115,Macon,,39.87617,-88.897724,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23398,ADM MMV-05S,ADM,MMV-05S,Illinois State Geological Survey,115,Macon,,39.879638,-88.889172,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23399,ADM MMV-08UG,ADM,MMV-08UG,Illinois State Geological Survey,115,Macon,,39.875701,-88.889442,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23400,ADM MMV-08S,ADM,MMV-08S,Illinois State Geological Survey,115,Macon,,39.87569,-88.889384,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23401,ADM MMV-09S,ADM,MMV-09S,Illinois State Geological Survey,115,Macon,,39.871505,-88.877254,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23405,"Pistorius, J. 1","Pistorius, J.",1,"Ramsey Herndon, LLC",115,Macon,,39.751344,-89.100971,,,other,dry,plug,59901,2008-11-18,,2008-12-18,,2081,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23415,CCS Well 1,CCS Well,1,Archer Daniels Midland,115,Macon,,39.876928,-88.893448,,,unknown,drilling,well,UIC-012-ADM,2008-12-23,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23438,Geophysical Monitoring Well 1,Geophysical Monitoring Well,1,Archer Daniels Midland,115,Macon,,39.877041,-88.893955,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23455,Cooper Trust 1,Cooper Trust,1,"Stewart Producers, Inc.",115,Macon,,39.729232,-88.954887,,,other,dry,plug,60678,2010-06-29,,2010-07-29,,2600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23460,Verification Well 1,Verification Well,1,Archer Daniels Midland,115,Macon,,39.879795,-88.893359,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23464,Richards Trust 1,Richards Trust,1,Minard Run Oil Company,115,Macon,,39.694546,-89.036946,,,other,dry,plug,60860,2010-10-07,,2010-10-15,,2476,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23465,"Hocking, S. 1","Hocking, S.",1,Minard Run Oil Company,115,Macon,,39.7183,-89.08497,,,other,dry,plug,60861,2010-10-07,,2010-10-20,,2290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23466,"Hill, W. 1","Hill, W.",1,Minard Run Oil Company,115,Macon,,39.802978,-89.057957,,,other,dry,plug,60858,2010-10-07,,2010-10-25,,2199,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23467,"Abel, T. H. 1","Abel, T. H.",1,Minard Run Oil Company,115,Macon,,39.861515,-89.19747,,,other,dry,plug,60859,2010-10-07,,2010-10-31,,2570,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23470,Bowman 1,Bowman,1,"Production Energy, LLC",115,Macon,,39.783151,-89.012806,,,oil,active,well,60998,2010-12-13,,2011-04-25,,2340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23474,Bowman 2,Bowman,2,"Production Energy, LLC",115,Macon,,39.78492,-89.01168,,,oil,active,well,61118,2011-04-07,,2011-05-06,,2273,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23475,Butterfield 1,Butterfield,1,"Production Energy, LLC",115,Macon,,39.781264,-89.010661,,,oil,active,well,61159,2011-04-22,,2011-05-15,,2320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23476,Butterfield 2,Butterfield,2,"Production Energy, LLC",115,Macon,,39.779443,-89.010365,,,oil,active,well,61153,2011-04-18,,2011-05-15,,2320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23487,CMC Farms 1,CMC Farms,1,"Swits, Gary D.",115,Macon,,39.777716,-89.012664,,,other,dry,plug,61310,2011-07-01,,2011-07-19,,2313,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23488,Miller 1,Miller,1,"Swits, Gary D.",115,Macon,,39.783037,-89.008116,,,oil,active,well,61315,2011-07-01,,2011-11-21,,2305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23490,ADM MVA-11LG,ADM MVA-11LG,,Illinois State Geological Survey,115,Macon,,39.889612,-88.88595,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23491,MVA-11UG,MVA-11UG,,Illinois State Geological Survey,115,Macon,,39.889344,-88.883668,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23493,ADM MVA-13LG,ADM MVA-13LG,,Illinois State Geological Survey,115,Macon,,39.883453,-88.87988,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23494,MVA-13-UG,MVA-13-UG,,Illinois State Geological Survey,115,Macon,,39.882057,-88.883471,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23495,MVA-13B,MVA-13B,,Illinois State Geological Survey,115,Macon,,39.882057,-88.883471,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23496,ADM MVA-10UG,ADM MVA-10UG,,Illinois State Geological Survey,115,Macon,,39.892654,-88.896509,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23497,"Hibbard, J. 1","Hibbard, J.",1,"Reef Production, LLC",115,Macon,,39.779756,-89.015265,,,other,dry,plug,61532,2011-09-30,,2011-10-03,,2310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23501,Richland Community College MNA-10B,Richland Community College,MNA-10B,Illinois State Geological Survey,115,Macon,,39.889113,-88.893121,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23502,Richland Community College MVA-10LG,Richland Community College,MVA-10LG,Illinois State Geological Survey,115,Macon,,39.889113,-88.893121,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23503,ADM MVA 12B,ADM,MVA 12B,Illinois State Geological Survey,115,Macon,,39.882057,-88.883471,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23504,ADM MVA12UG,ADM,MVA12UG,Illinois State Geological Survey,115,Macon,,39.882057,-88.883471,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23505,ADM MVA12LG,ADM,MVA12LG,Illinois State Geological Survey,115,Macon,,39.882057,-88.883471,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23506,Bowman 3,Bowman,3,"Production Energy, LLC",115,Macon,,39.782895,-89.011634,,,swd,active,swd,203664,2011-10-14,,2011-12-02,,2100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23507,Church 2,Church,2,"Production Energy, LLC",115,Macon,,39.783235,-89.015152,,,oil,plugged,plug,61579,2011-10-19,,2012-07-23,,2320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23508,Jones-Mowery-Miller 1,Jones-Mowery-Miller,1,"Swits, Gary D.",115,Macon,,39.786676,-89.010628,,,oil,active,well,61559,2011-10-07,,2011-11-29,,2366,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23509,Stocks 2,Stocks,2,"Sundog Oil, LLC",115,Macon,,39.760168,-88.854766,,,oil,active,well,61571,2011-10-14,,2011-11-15,,3835,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23511,Casner 2,Casner,2,"Sundog Oil, LLC",115,Macon,,39.787276,-88.795527,,,oil,active,well,61603,2011-11-02,,2011-12-03,,1870,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23512,Casner 1,Casner,1,"Sundog Oil, LLC",115,Macon,,39.787257,-88.797875,,,unknown,temp_abandoned,well,61604,2011-11-02,,2011-11-27,,2650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23516,Winters 1,Winters,1,"Production Energy, LLC",115,Macon,,39.773629,-88.988964,,,other,dry,plug,61706,2011-12-16,,2012-01-06,,2431,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23518,Winters 3,Winters,3,"Production Energy, LLC",115,Macon,,39.770007,-88.987755,,,other,dry,plug,61720,2011-12-21,,2012-03-15,,2463,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23519,Casner 4,Casner,4,"Sundog Oil, LLC",115,Macon,,39.789144,-88.79566,,,swd,active,swd,203761,2012-03-21,,2012-03-20,,3474,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23534,Hudson 1,Hudson,1,"Pioneer Oil Co., Inc.",115,Macon,,39.770048,-89.000745,,,other,dry,plug,61740,2012-01-09,,2012-01-27,,2400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23535,Casner 10,Casner,10,"Sundog Oil, LLC",115,Macon,,39.785465,-88.795467,,,unknown,unknown,oth,61769,2012-02-09,,2012-02-25,,1777,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23536,Casner 9,Casner,9,"Sundog Oil, LLC",115,Macon,,39.785446,-88.797815,,,unknown,temp_abandoned,well,61760,2012-02-01,,2012-02-07,,1870,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23537,Kater 1,Kater,1,"Production Energy, LLC",115,Macon,,39.777818,-89.010448,,,oil,active,well,61870,2012-03-19,,2012-07-12,,2350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23538,Bromley 1,Bromley,1,"Bi-Petro, Inc.",115,Macon,,39.716554,-88.903427,,,other,dry,plug,61889,2012-03-27,,2012-04-09,,2580,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23548,Hannah 2,Hannah,2,"Sundog Oil, LLC",115,Macon,,39.805209,-89.040661,,,unknown,unknown,oth,62954,2013-06-20,,2014-01-30,,2820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23552,Verification Well 2,Verification Well,2,Archer Daniels Midland,115,Macon,,39.891875,-88.89201,,,unknown,drilling,well,11171,2012-06-08,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23553,Aschauer 1,Aschauer,1,"Production Energy, LLC",115,Macon,,39.78452,-88.99165,,,other,dry,plug,62222,2012-08-02,,2012-08-28,,2380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23555,Church 3,Church,3,"Production Energy, LLC",115,Macon,,39.78344,-89.017681,,,other,dry,plug,62293,2012-08-29,,2012-09-04,,2320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23594,Geophysical Monitoring 2,Geophysical Monitoring,2,"Pioneer Oil Co., Inc.",115,Macon,,39.884702,-88.887092,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23598,Four of Us 1,Four of Us,1,"Blackwater Energy, LLC",115,Macon,,39.751278,-89.09517,,,oil,active,well,62383,2012-10-23,,2012-12-18,,2130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23599,Barnard 1,Barnard,1,"Blackwater Energy, LLC",115,Macon,,39.753089,-89.095205,,,oil,active,well,62468,2012-11-15,,2013-02-01,,2160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23600,Four of Us 2,Four of Us,2,"Blackwater Energy, LLC",115,Macon,,39.74945,-89.095134,,,unknown,unknown,oth,62591,2013-01-07,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23601,Snow Comm. 1,Snow Comm.,1,R K Petroleum Corp.,115,Macon,,39.775583,-88.9962,,,other,dry,plug,62734,2013-03-20,,2013-06-16,,2400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23602,Long 1,Long,1,"Crows Point Exploration, LTD.",115,Macon,,39.908227,-88.908968,,,oil,active,well,62741,2013-03-22,,2013-07-15,,2260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23603,Long 2-A,Long,2-A,"Crows Point Exploration, LTD.",115,Macon,,39.906439,-88.904247,,,oil,active,well,63179,2013-10-08,,2014-09-02,,2289,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23604,"South Shores, Inc. Community 1","South Shores, Inc. Community",1,"Benchmark Properties, Ltd.",115,Macon,,39.792795,-88.790514,,,other,dry,plug,62762,2013-04-05,,2013-06-22,,2775,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23662,Young 1,Young,1,"Altum Energy, LLC",115,Macon,,39.681378,-89.060338,,,other,dry,plug,62821,2013-05-03,,,,1950,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23664,Gorden 1,Gorden,1,R K Petroleum Corp.,115,Macon,,39.661367,-89.102817,,,other,dry,plug,62855,2013-05-17,,2013-06-12,,2400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23666,Tosh 2,Tosh,2,"Sundog Oil, LLC",115,Macon,,39.780936,-88.9841,,,unknown,unknown,oth,62861,2013-05-23,,2013-10-30,,3000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23667,Tosh 3,Tosh,3,"Sundog Oil, LLC",115,Macon,,39.782735,-88.984153,,,unknown,unknown,oth,62862,2013-05-23,,2013-11-08,,3000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23668,Tosh 4,Tosh,4,"Sundog Oil, LLC",115,Macon,,39.784533,-88.984206,,,unknown,unknown,oth,62863,2013-05-23,,2013-11-20,,3000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23669,Bender 1,Bender,1,R K Petroleum Corp.,115,Macon,,39.904317,-89.122683,,,other,dry,plug,62856,2013-05-17,,2013-06-26,,2050,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23670,Four of Us Trust 58-8,Four of Us Trust,58-8,"Piap Oil, Inc.",115,Macon,,39.758511,-89.111889,,,other,dry,plug,62924,2013-06-13,,2013-06-29,,2090,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23671,Hannah 4,Hannah,4,"Sundog Oil, LLC",115,Macon,,39.808774,-89.044945,,,unknown,unknown,oth,62951,2013-06-20,,2014-01-30,,3202,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23674,Damery 3,Damery,3,"Altum Energy, LLC",115,Macon,,39.679045,-89.05553,,,other,dry,plug,63046,2013-07-30,,,,2417,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23675,Hannah 3,Hannah,3,"Sundog Oil, LLC",115,Macon,,39.807007,-89.041668,,,unknown,unknown,oth,63003,2013-07-09,,2014-01-30,,2790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23693,Four of Us Trust 22-17,Four of Us Trust,22-17,"Piap Oil, Inc.",115,Macon,,39.754796,-89.118929,,,unknown,plugged,plug,63128,2013-09-17,,2013-09-25,,2135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23694,Bradshaw 1,Bradshaw,1,"Blackwater Energy, LLC",115,Macon,,39.881763,-88.856369,,,other,dry,plug,63106,2013-09-09,,2013-10-06,,2970,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23695,Diamond E Partnership 18-1,Diamond E Partnership,18-1,"Benchmark Properties, Ltd.",115,Macon,,39.756539,-89.123658,,,other,dry,plug,63170,2013-10-04,,2013-11-04,,2045,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23696,Marietta 1,Marietta,1,"MDM Energy, Inc.",115,Macon,,39.880924,-88.844513,,,other,dry,plug,63201,2013-10-16,,2013-12-21,,2370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23698,Pistorius Family 53-17,Pistorius Family,53-17,"Piap Oil, Inc.",115,Macon,,39.753057,-89.111786,,,other,dry,plug,63232,2013-11-06,,2013-11-18,,2105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23710,Gordon 1,Gordon,1,"Goodman Oil, Inc.",115,Macon,,39.665003,-89.102898,,,oil,plugged,plug,64134,2014-10-24,,2015-04-21,,2335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23712,"Bangert, Sharon R. 1","Bangert, Sharon R.",1,Penneco Oil Company,115,Macon,,39.855748,-89.05155,,,oil,active,well,64209,2014-11-24,,2015-04-20,,2240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23713,CCS 2,CCS,2,"Pioneer Oil Co., Inc.",115,Macon,,39.884902,-88.887996,,,test,active,well,,2014-12-01,,,,7192,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23728,Arends 1,Arends,1,Performance Plus Consulting,115,Macon,,39.882077,-88.825543,,,other,dry,plug,64568,2015-06-04,,2016-05-01,,2525,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23750,Damery etal 1,Damery etal,1,"Benchmark Properties, Ltd.",115,Macon,,39.741698,-89.121025,,,oil,active,well,64636,2015-07-10,,2016-03-20,,2165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23754,Rutherford 1,Rutherford,1,Long Creek Energy LLC,115,Macon,,39.826493,-88.82749,,,oil,plugged,plug,64818,2015-12-01,,2015-12-17,,2869,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23755,Rutherford 3,Rutherford,3,Long Creek Energy LLC,115,Macon,,39.823337,-88.825081,,,oil,plugged,plug,64960,2016-05-20,,2016-06-28,,3238,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23781,Gaitros 1,Gaitros,1,"Gaitros Oil, LLC",115,Macon,,39.809296,-88.798883,,,other,dry,plug,65068,2016-09-02,,2016-09-21,,3327,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23782,ISGS Powerprobe 1,ISGS Powerprobe,1,IL State Geological Survey,115,Macon,,39.880824,-88.89646,,,test,active,well,,,,,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23783,ISGS Powerprobe 2,ISGS Powerprobe,2,IL State Geological Survey,115,Macon,,39.877151,-88.896904,,,test,active,well,,,,,,48,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23784,ISGS Powerprobe 3,ISGS Powerprobe,3,IL State Geological Survey,115,Macon,,39.877151,-88.896904,,,test,active,well,,,,,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23785,Pistorius 1-29,Pistorius,1-29,"Pioneer Oil Co., Inc.",115,Macon,,39.813525,-89.116877,,,other,dry,plug,65113,2016-11-04,,2016-11-19,,2042,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23816,ISGS S09,ISGS,S09,IL State Geological Survey,115,Macon,,39.87365,-88.91658,,,test,plugged,plug,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23817,ISGS S06,ISGS,S06,IL State Geological Survey,115,Macon,,39.873603,-88.916609,,,test,plugged,plug,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23818,ISGS S04-05,ISGS,S04-05,IL State Geological Survey,115,Macon,,39.87151,-88.877145,,,test,plugged,plug,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23819,ISGS,ISGS,,IL State Geological Survey,115,Macon,,39.891257,-88.916518,,,test,plugged,plug,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23872,Gulick Estate 6,Gulick Estate,6,"Countrymark Energy Resources, LLC",115,Macon,,39.870529,-89.03555,,,oil,active,well,65992,2019-06-11,,2019-11-06,,2299,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23874,Schwarze Community 7,Schwarze Community,7,Podolsky Oil Co.,115,Macon,,39.910869,-88.935566,,,oil,active,well,65649,2018-07-30,,2019-06-26,,2215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-115-23989,Verification Well 3-A,Verification Well,3-A,Archer Daniels Midland,115,Macon,,39.900631,-88.902956,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-115-23990,Verification Well 3-B,Verification Well,3-B,,115,Macon,,39.9008,-88.902814,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1

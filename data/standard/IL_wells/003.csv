@@ -1,0 +1,66 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-003-00005,Newell Glenn 1,Newell Glenn,1,Stalcup H B,003,Alexander,,37.273736,-89.26458,,,other,dry,plug,1724,1956-05-16,,1956-06-18,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00006,Smith 1,Smith,1,Vick Oil Company,003,Alexander,,37.0416,-89.325174,,,other,dry,plug,2888,1950-10-31,,1952-03-10,,1828,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00007,Ozark Farm Co,Ozark Farm Co,,Ozark Farm,003,Alexander,,37.313107,-89.240634,,,unknown,unknown,oth,,,,,,213,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00008,"Pearce, C.","Pearce, C.",,Schneider Drlg,003,Alexander,,37.326113,-89.374039,,,other,dry,plug,,,,1946-11-01,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00010,"Vick, Roy","Vick, Roy",,Schneider Drlg,003,Alexander,,37.25252,-89.316196,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00012,Missouri Pacific R.R.,Missouri Pacific R.R.,,Wise C S,003,Alexander,,37.257849,-89.441171,,,test,active,well,,,,,,600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00014,Ferris,Ferris,,Schneider Drlg,003,Alexander,,37.239207,-89.320451,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00015,Miller,Miller,,Schneider Drlg,003,Alexander,,37.213573,-89.319879,,,unknown,unknown,oth,,,,,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00016,"Hodges, Geo","Hodges, Geo",,Cairo Oil & Mineral,003,Alexander,,37.176403,-89.29864,,,unknown,unknown,oth,,,,1913-01-01,,1774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00019,"Vick, Clyde","Vick, Clyde",,Schneider Drlg,003,Alexander,,37.170659,-89.354725,,,unknown,unknown,oth,,,,,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00020,Hodges 1,Hodges,1,Arnold & Middleton,003,Alexander,,37.166945,-89.299062,,,other,dry,plug,,1939-11-24,,1940-07-12,,2101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00021,"Minton, Ralph W. 1","Minton, Ralph W.",1,Whitebread & Kipping,003,Alexander,,37.234215,-89.444158,,,unknown,plugged,plug,,1941-11-03,,1942-01-01,,515,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00022,"Minton, Ralph W. 2","Minton, Ralph W.",2,Whitebread & Kipping,003,Alexander,,37.234201,-89.444158,,,unknown,plugged,plug,803,1943-06-11,,1944-02-01,,1465,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00023,"Minton, Ralph W. 3","Minton, Ralph W.",3,J. E. Rimer,003,Alexander,,37.234132,-89.444082,,,unknown,unknown,oth,2087,1945-12-11,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00024,Russek 1,Russek,1,Midwestern Development Co.,003,Alexander,,37.220039,-89.434363,,,unknown,plugged,plug,943,1947-06-19,,1947-10-01,,1020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00026,"Petty, Prindle And Vick 1","Petty, Prindle And Vick",1,Prindle & Vick,003,Alexander,,37.112057,-89.366485,,,unknown,unknown,oth,1581,1950-07-06,,1950-09-05,,1048,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00027,Landsen Bros.,Landsen Bros.,,Schneider Drlg,003,Alexander,,37.115424,-89.342634,,,unknown,unknown,oth,,,,1946-01-01,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00051,U.S. Forest Service,U.S. Forest Service,,Layne & Western Co.,003,Alexander,,37.322991,-89.318286,,,test,active,well,,,,,,133,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-00053,U.S. Forest Service,U.S. Forest Service,,"Layne Western Co., Inc.",003,Alexander,,37.30085,-89.367767,,,test,active,well,,,,,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20256,U.S. Government,U.S. Government,,Unknown,003,Alexander,,37.062656,-89.185594,,,test,active,well,,,,,,149,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20576,Thebes Project THT-1,Thebes Project,THT-1,Union Pacific Resources - Minerals,003,Alexander,,37.211095,-89.46099,,,test,active,well,,,,1993-10-18,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20577,Thebes Project THT-5,Thebes Project,THT-5,Union Pacific Resources - Minerals,003,Alexander,,37.213071,-89.459757,,,test,active,well,,,,1993-01-01,,57,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20578,Thebes Project THT-6,Thebes Project,THT-6,Union Pacific Resources - Minerals,003,Alexander,,37.214973,-89.46163,,,test,active,well,,,,1993-01-01,,64,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20579,Thebes Project THT-7,Thebes Project,THT-7,Union Pacific Resources - Minerals,003,Alexander,,37.215663,-89.461709,,,test,active,well,,,,1993-10-19,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20580,Thebes Project THT-8,Thebes Project,THT-8,Union Pacific Resources - Minerals,003,Alexander,,37.215536,-89.460174,,,test,active,well,,,,1993-10-19,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20581,Thebes Project THT-29,Thebes Project,THT-29,owner,003,Alexander,,37.215597,-89.46045,,,test,active,well,,,,1993-11-03,,46,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20582,Thebes Project THT-30,Thebes Project,THT-30,Union Pacific Resources - Minerals,003,Alexander,,37.215716,-89.46093,,,test,active,well,,,,1993-11-03,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20583,Thebes Project THT-31,Thebes Project,THT-31,Union Pacific Resources - Minerals,003,Alexander,,37.215779,-89.461275,,,test,active,well,,,,1993-11-04,,38,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20584,Thebes Project THT-32,Thebes Project,THT-32,Union Pacific Resources - Minerals,003,Alexander,,37.21563,-89.461451,,,test,active,well,,,,1993-11-04,,61,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20585,Thebes Project THT-33,Thebes Project,THT-33,Union Pacific Resources - Minerals,003,Alexander,,37.215653,-89.462486,,,test,active,well,,,,1993-11-05,,28,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20586,Thebes Project THT-34,Thebes Project,THT-34,owner,003,Alexander,,37.212329,-89.461218,,,test,active,well,,,,1993-01-01,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20587,Thebes Project THT-36,Thebes Project,THT-36,Union Pacific Resources - Minerals,003,Alexander,,37.211518,-89.462091,,,test,active,well,,,,1993-01-01,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20618,Shawnee National Forest 97Il0,Shawnee National Forest,97Il0,U S Dept Agriculture,003,Alexander,,37.275367,-89.350795,,,test,active,well,,,,,,36,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20621,Thebes Core 1174+00,Thebes Core,1174+00,IL Dept. of Transportation,003,Alexander,,37.2393,-89.4531,,,test,active,well,,,,1989-08-29,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20622,"Bennett, Wate 1","Bennett, Wate",1,IL State Geological Survey,003,Alexander,,37.32303,-89.233083,,,test,active,well,,,,,,68,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20627,Thebes Olive Branch 1062,Thebes Olive Branch 1062,,Illinois State Geological Survey,003,Alexander,,37.216165,-89.439909,,,test,active,well,,,,1993-01-16,,34,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20632,"Mowery, Dale 3","Mowery, Dale",3,IL State Geological Survey,003,Alexander,,37.316632,-89.219739,,,test,active,well,,,,,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20633,Highway Structure 4,Highway Structure,4,IL Dept. of Transportation,003,Alexander,,37.040037,-89.205746,,,test,active,well,,,,,,152,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20635,"Mowery, Dale 1","Mowery, Dale",1,IL State Geological Survey,003,Alexander,,37.315583,-89.213999,,,test,active,well,,,,,,24,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20636,"Mowery, Dale 2","Mowery, Dale",2,IL State Geological Survey,003,Alexander,,37.314741,-89.212935,,,test,active,well,,,,,,35,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20654,Sammons Creek,Sammons Creek,,IL State Geological Survey,003,Alexander,,37.236258,-89.404102,,,test,active,well,,,,1997-06-01,,31,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20680,"Hill, Ken","Hill, Ken",,IL State Geological Survey,003,Alexander,,37.176564,-89.423425,,,test,active,well,,,,,,170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20696,"Hill, Ken 2","Hill, Ken",2,Illinois State Geological Survey,003,Alexander,,37.171533,-89.427752,,,test,active,well,,,,2003-01-12,,106,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20708,"Lettis, Wm. & Assoc. B-1","Lettis, Wm. & Assoc.",B-1,IL State Geological Survey,003,Alexander,,37.23246,-89.29732,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20709,"Lettis, Wm. & Assoc. B-2","Lettis, Wm. & Assoc.",B-2,IL State Geological Survey,003,Alexander,,37.23247,-89.29709,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20710,"Lettis, Wm. & Assoc. B-3","Lettis, Wm. & Assoc.",B-3,IL State Geological Survey,003,Alexander,,37.23245,-89.29682,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20711,"Lettis, Wm. & Assoc. W-4","Lettis, Wm. & Assoc.",W-4,IL State Geological Survey,003,Alexander,,37.23247,-89.29771,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20712,"Lettis, Wm. & Assoc. B-5","Lettis, Wm. & Assoc.",B-5,IL State Geological Survey,003,Alexander,,37.23365,-89.30188,,,test,active,well,,,,2010-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20713,"Lettis, Wm. & Assoc. B-6","Lettis, Wm. & Assoc.",B-6,IL State Geological Survey,003,Alexander,,37.23347,-89.30143,,,test,active,well,,,,2010-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20714,"Lettis, Wm. & Assoc. B-7","Lettis, Wm. & Assoc.",B-7,IL State Geological Survey,003,Alexander,,37.23352,-89.30165,,,test,active,well,,,,2010-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20715,"Lettis, Wm. & Assoc. B-8","Lettis, Wm. & Assoc.",B-8,Illinois State Geological Survey,003,Alexander,,37.23341,-89.30122,,,test,active,well,,,,2010-01-01,,48,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20716,"Lettis, Wm. & Assoc. B-9","Lettis, Wm. & Assoc.",B-9,IL State Geological Survey,003,Alexander,,37.23343,-89.30138,,,test,active,well,,,,2010-01-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20717,"Lettis, Wm. & Assoc. B-10","Lettis, Wm. & Assoc.",B-10,IL State Geological Survey,003,Alexander,,37.23249,-89.29632,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20718,"Lettis, Wm. & Assoc. B-11","Lettis, Wm. & Assoc.",B-11,IL State Geological Survey,003,Alexander,,37.23248,-89.2959,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20719,"Lettis, Wm. & Assoc. Corp. B-12","Lettis, Wm. & Assoc. Corp.",B-12,IL State Geological Survey,003,Alexander,,37.233333,-89.301389,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20720,"Lettis, Wm. & Assoc. Corp. B-13","Lettis, Wm. & Assoc. Corp.",B-13,IL State Geological Survey,003,Alexander,,37.233333,-89.301111,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20721,"Lettis, Wm. & Assoc. Corp. B-14","Lettis, Wm. & Assoc. Corp.",B-14,IL State Geological Survey,003,Alexander,,37.233333,-89.301111,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20722,"Lettis, Wm. & Assoc. Corp. B-15","Lettis, Wm. & Assoc. Corp.",B-15,Illinois State Geological Survey,003,Alexander,,37.233333,-89.301111,,,test,active,well,,,,,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20723,"Lettis, Wm. & Assoc. Corp. B-16","Lettis, Wm. & Assoc. Corp.",B-16,IL State Geological Survey,003,Alexander,,37.233333,-89.301389,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20724,"Lettis, Wm. & Assoc. Corp. B-17","Lettis, Wm. & Assoc. Corp.",B-17,IL State Geological Survey,003,Alexander,,37.233333,-89.301389,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20725,"Lettis, Wm. & Assoc. Corp. B-18","Lettis, Wm. & Assoc. Corp.",B-18,IL State Geological Survey,003,Alexander,,37.233056,-89.300833,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20726,Union Pacific Resoures TH-28,Union Pacific Resoures,TH-28,Diversified Drilling Service,003,Alexander,,37.207709,-89.459361,,,test,active,well,,,,1993-11-08,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20728,"Thebes well / Schlamer, Sam","Thebes well / Schlamer, Sam",,IL State Geological Survey,003,Alexander,,37.235265,-89.411182,,,test,active,well,,,,2014-08-11,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20729,"McFarland, Tom 1","McFarland, Tom",1,IL State Geological Survey,003,Alexander,,37.228137,-89.383672,,,test,active,well,,,,2016-08-10,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-003-20730,"McFarland, Tom 2","McFarland, Tom",2,IL State Geological Survey,003,Alexander,,37.222994,-89.384637,,,test,active,well,,,,2017-07-17,,,0,Illinois State Geological Survey (ILOIL),0

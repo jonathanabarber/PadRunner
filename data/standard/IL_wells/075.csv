@@ -1,0 +1,728 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-075-00002,Dooley Martin 1,Dooley Martin,1,"White, T., Etal",075,Iroquois,,40.73444,-87.688357,,,other,dry,plug,,,,1938-01-01,,1096,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00004,Rabe 1,Rabe,1,Cummings Chas & Son,075,Iroquois,,40.718704,-87.838073,,,unknown,unknown,oth,,,,,,208,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00005,Kroll A,Kroll A,,Jensen Jim,075,Iroquois,,40.878151,-88.109722,,,unknown,unknown,oth,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00011,A LUNDBERG 1,A LUNDBERG,1,"Beebe, C. C.",075,Iroquois,,40.610504,-87.763498,,,unknown,temp_abandoned,well,,,,1955-12-13,,850,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00018,Wa-2,Wa-2,,Newton & Clemens,075,Iroquois,,40.75516,-87.741412,,,test,plugged,plug,,,,,,1108,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00022,JENSEN 1,JENSEN,1,"Ball, Sam",075,Iroquois,,40.968127,-88.104791,,,other,dry,plug,,,,1958-11-11,,565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00024,BELL 1,BELL,1,"Affeld, John J.",075,Iroquois,,40.609685,-87.75505,,,other,dry,plug,,,,1960-03-02,,1310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00026,Wa-20,,Wa-20,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.828963,-87.845321,,,test,plugged,plug,,,,,,870,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00027,Northern IL Gas WA-6,Northern IL Gas,WA-6,Olson Well & Pump Co,075,Iroquois,,40.684632,-87.782082,,,test,active,well,,1959-07-28,,1959-07-01,,990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00028,Wa-8,Wa-8,,Newton & Clemens,075,Iroquois,,40.702956,-87.764301,,,test,plugged,plug,,,,,,980,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00029,Wa-12,,Wa-12,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.77012,-87.844019,,,test,plugged,plug,,,,,,869,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00030,Wa-11,Wa-11,,Newton & Clemens,075,Iroquois,,40.742367,-87.804123,,,test,plugged,plug,,,,,,952,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00031,WA #5,WA #5,,Newton & Clemens,075,Iroquois,,40.648362,-87.752884,,,oil,plugged,plug,,,,,,256,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00032,Wa-7-A,Wa-7-A,,Newton & Clemens,075,Iroquois,,40.756953,-87.795877,,,test,plugged,plug,,,,,,985,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00033,Wa-22,,Wa-22,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.822066,-87.845305,,,test,plugged,plug,,,,,,973,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00034,Wa-15,,Wa-15,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.757251,-87.786258,,,test,plugged,plug,,,,,,821,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00035,Wa-17,,Wa-17,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.800026,-87.844028,,,test,plugged,plug,,,,,,854,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00036,WA-18,,WA-18,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.796651,-87.898929,,,test,plugged,plug,,,,,,931,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00037,Wa-19,,Wa-19,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.814265,-87.845641,,,test,plugged,plug,,,,,,885,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00039,Wa-14,,Wa-14,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.770586,-87.825151,,,test,plugged,plug,,,,,,855,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00040,Wa-26,,Wa-26,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.768895,-87.882469,,,test,plugged,plug,,,,,,892,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00041,Wa-25,,Wa-25,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.796669,-87.826062,,,test,plugged,plug,,,,,,875,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00042,Wa-24,Wa-24,,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.75736,-87.767387,,,test,active,well,,,,,,937,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00043,Wa 10,Wa 10,,Newton & Clemens,075,Iroquois,,40.767124,-87.824633,,,test,plugged,plug,,,,,,885,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00044,Wa-9,Wa-9,,Newton & Clemens,075,Iroquois,,40.774211,-87.786422,,,test,active,well,,,,1959-09-01,,929,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00045,Wa-23,,Wa-23,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.727276,-87.86159,,,test,active,well,,,,1960-03-01,,957,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00046,"Taden, John 1","Taden, John",1,"Vickery Drilling Co., Inc.",075,Iroquois,,40.756424,-87.787269,,,storage,plugged,plug,479,1960-03-17,,1960-05-01,,3475,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00047,Taden John 2,Taden John,2,Northern Illinois Gas Co.,075,Iroquois,,40.753724,-87.786157,,,injection,active,swd,,,,,,1390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00048,Condit 1,Condit,1,Northern Illinois Gas Co.,075,Iroquois,,40.807361,-87.884132,,,test,active,well,,,,,,3585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00049,Taden 3,Taden,3,Northern Illinois Gas Co.,075,Iroquois,,40.757126,-87.789824,,,injection,active,swd,,,,,,1407,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00050,Wa-36,,Wa-36,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.785363,-87.834982,,,test,active,well,,,,,,836,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00051,Wa-32,,Wa-32,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.742015,-87.82416,,,test,plugged,plug,,,,,,902,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00052,Wa-31,,Wa-31,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.756168,-87.843461,,,test,plugged,plug,,,,,,897,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00053,Wa-30,,Wa-30,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.754993,-87.863546,,,test,plugged,plug,,,,,,886,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00054,Wa-27,,Wa-27,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.785034,-87.845306,,,test,plugged,plug,,,,,,840,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00055,Wa-29,,Wa-29,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.78603,-87.805709,,,test,plugged,plug,,,,,,1016,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00056,Wa-28,,Wa-28,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.785962,-87.826114,,,test,plugged,plug,,,,,,848,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00057,Wa-72,,Wa-72,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.797603,-87.921565,,,test,plugged,plug,,,,,,770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00058,Wa-71,,Wa-71,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.783578,-87.902129,,,test,plugged,plug,,,,,,744,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00059,Wa-70,,Wa-70,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.769235,-87.900766,,,test,plugged,plug,,,,,,909,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00060,Wa-43,,Wa-43,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.763907,-87.815196,,,test,plugged,plug,,,,,,713,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00061,Rife 1,Rife,1,Northern Illinois Gas Co.,075,Iroquois,,40.77819,-87.82558,,,unknown,unknown,oth,,,,,,1399,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00062,Taden 4,Taden,4,Northern Illinois Gas Co.,075,Iroquois,,40.75722,-87.786342,,,test,active,well,,,,,,1392,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00063,Rife 3,Rife,3,Northern Illinois Gas Co.,075,Iroquois,,40.778021,-87.830056,,,unknown,unknown,oth,,,,,,1399,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00064,Rife 2,Rife,2,Northern Illinois Gas Co.,075,Iroquois,,40.774614,-87.825369,,,unknown,unknown,oth,,,,,,1400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00065,Wessel Fred,Wessel Fred,,Northern Illinois Gas Co.,075,Iroquois,,40.763985,-87.805679,,,test,active,well,,,,,,1439,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00066,Wa-38,,Wa-38,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.743723,-87.785646,,,test,plugged,plug,,,,,,740,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00067,Wa-42,,Wa-42,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.764521,-87.796053,,,test,plugged,plug,,,,,,715,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00068,Wa-34,,Wa-34,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.757747,-87.776427,,,test,plugged,plug,,,,,,721,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00069,Wa-33,,Wa-33,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.741965,-87.76651,,,test,plugged,plug,,,,,,864,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00070,Wa-57,,Wa-57,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.77009,-87.862437,,,test,plugged,plug,,,,,,744,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00071,Wa-56,,Wa-56,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.762387,-87.805697,,,test,plugged,plug,,,,,,722,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00072,Wa-52,,Wa-52,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.74159,-87.844336,,,test,plugged,plug,,,,,,783,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00073,Wa-54,,Wa-54,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.814032,-87.863985,,,test,plugged,plug,,,,,,780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00074,Wa-46,,Wa-46,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.778106,-87.825691,,,test,active,well,,,,,,691,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00075,Wa-39,,Wa-39,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.749948,-87.795164,,,test,plugged,plug,,,,,,732,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00076,Wa-35,,Wa-35,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.75753,-87.756893,,,test,plugged,plug,,,,,,931,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00077,Wa-53,,Wa-53,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.728896,-87.766015,,,test,plugged,plug,,,,,,911,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00078,Wa-48,,Wa-48,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.770938,-87.834339,,,test,active,well,,,,,,724,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00079,Wa-49,,Wa-49,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.777654,-87.854288,,,test,plugged,plug,,,,,,734,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00080,Wa-47,,Wa-47,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.777836,-87.844698,,,test,plugged,plug,,,,,,712,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00081,Wa-44,,Wa-44,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.756694,-87.80502,,,test,plugged,plug,,,,,,747,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00082,Wa-61,,Wa-61,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.726882,-87.842214,,,test,active,well,,,,1960-06-01,,922,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00083,Wa-63,,Wa-63,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.740971,-87.881301,,,test,plugged,plug,,,,,,915,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00084,Wa-73,,Wa-73,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.811757,-87.921823,,,test,plugged,plug,,,,,,84,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00085,Wa-50,,Wa-50,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.792315,-87.854284,,,test,plugged,plug,,,,,,723,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00086,Wa-58,,Wa-58,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.754974,-87.882802,,,test,plugged,plug,,,,,,774,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00087,Wa-55,,Wa-55,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.785529,-87.88433,,,test,plugged,plug,,,,,,770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00088,Wa-40,,Wa-40,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.757338,-87.785973,,,test,plugged,plug,,,,,,710,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00089,Rife 4,Rife,4,Northern Illinois Gas Co.,075,Iroquois,,40.777987,-87.830783,,,test,active,well,,,,,,475,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00090,Taden 5,Taden,5,Northern IL Gas Co.,075,Iroquois,,40.756396,-87.786221,,,test,active,well,1657,1960-07-27,,1960-08-01,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00091,Wa-60,,Wa-60,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.727133,-87.823479,,,test,plugged,plug,,,,,,787,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00092,WA-67,,WA-67,"Vickery Drilling Co., Inc.",075,Iroquois,,40.807052,-87.834071,,,test,active,well,897,1960-07-14,,,,790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00093,Wa-74,,Wa-74,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.827687,-87.902256,,,test,active,well,,,,1960-08-01,,910,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00094,Wa-51,,Wa-51,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.792946,-87.835456,,,test,plugged,plug,,,,,,697,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00095,WA-68,,WA-68,"Vickery Drilling Co., Inc.",075,Iroquois,,40.793416,-87.815827,,,test,active,well,,,,1960-07-01,,803,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00096,WA-75,,WA-75,Olson Well & Pump Co,075,Iroquois,,40.829119,-87.864071,,,test,active,well,,1960-07-14,,1960-07-01,,942,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00097,Wa-66,,Wa-66,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.814823,-87.828992,,,test,plugged,plug,,,,,,803,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00098,WA-41,,WA-41,Vickery Drilling Co.,075,Iroquois,,40.764733,-87.785993,,,test,active,well,,1960-07-14,,1960-07-01,,700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00099,Wa-64,,Wa-64,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.713454,-87.784271,,,test,plugged,plug,,,,,,955,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00100,WA-65,,WA-65,Olson Well & Pump Co,075,Iroquois,,40.735607,-87.775593,,,test,active,well,,1960-06-30,,1960-08-01,,752,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00101,Wa-80,,Wa-80,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.743081,-87.767375,,,test,plugged,plug,,,,,,725,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00102,Wa-59,,Wa-59,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.736032,-87.756198,,,test,plugged,plug,,,,,,743,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00103,Wa-76,,Wa-76,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.765628,-87.77668,,,test,plugged,plug,,,,,,772,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00104,Wa-77,,Wa-77,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.783288,-87.92162,,,test,plugged,plug,,,,,,925,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00105,WA-37,,WA-37,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.771233,-87.798087,,,test,plugged,plug,998,1960-08-31,,1960-09-01,,715,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00106,Wa-79,,Wa-79,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.755385,-87.9004,,,test,plugged,plug,,,,,,900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00107,WA-69,,WA-69,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.77872,-87.810675,,,test,plugged,plug,1010,1960-09-07,,1960-09-01,,740,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00109,Wa-62,,Wa-62,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.726399,-87.871088,,,test,active,well,,,,1960-09-01,,832,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00110,Wa-82,,Wa-82,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.734259,-87.736365,,,test,plugged,plug,,,,,,820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00111,Wa-78A,,Wa-78A,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.769329,-87.92179,,,test,plugged,plug,,,,,,900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00112,Wa-83,,Wa-83,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.748613,-87.756944,,,test,plugged,plug,,,,,,785,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00113,U-13,U-13,,Union Mining,075,Iroquois,,40.954942,-88.073907,,,test,plugged,plug,,,,,,441,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00114,U-17,,U-17,Union Hill Gas Company,075,Iroquois,,40.867051,-88.07161,,,test,plugged,plug,,,,,,309,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00115,U-19,,U-19,Union Hill Gas Company,075,Iroquois,,40.896654,-88.053804,,,test,plugged,plug,,,,,,488,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00116,U-15,,U-15,Union Hill Gas Company,075,Iroquois,,40.89606,-88.073292,,,test,plugged,plug,,,,,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00117,U-20,,U-20,Union Hill Gas Company,075,Iroquois,,40.895853,-88.101872,,,test,plugged,plug,,,,,,649,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00118,U-23,,U-23,Union Hill Gas Company,075,Iroquois,,40.925341,-88.093676,,,test,plugged,plug,,,,,,425,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00119,U-22,,U-22,Union Hill Gas Company,075,Iroquois,,40.935172,-88.093152,,,test,plugged,plug,,,,,,414,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00120,U-21,,U-21,Union Hill Gas Company,075,Iroquois,,40.940404,-88.073873,,,test,plugged,plug,,,,,,457,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00121,U-24,U-24,,Union Hill Gas Company,075,Iroquois,,40.836994,-88.080862,,,test,active,well,,,,,,555,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00122,Taden 8,Taden,8,Northern Illinois Gas Co.,075,Iroquois,,40.75362,-87.790281,,,test,active,well,,,,,,1198,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00124,Taden 6,Taden,6,Northern Illinois Gas Co.,075,Iroquois,,40.757173,-87.787922,,,test,active,well,,,,,,1093,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00125,H-1,H-1,,Northern Illinois Gas Co.,075,Iroquois,,40.520139,-87.691315,,,test,plugged,plug,,,,,,485,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00126,H-3,,H-3,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.546075,-87.660743,,,test,plugged,plug,,,,,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00127,H-2,,H-2,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.549839,-87.693163,,,test,plugged,plug,,,,,,461,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00128,H-4,,H-4,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.488568,-87.707524,,,test,plugged,plug,,,,,,551,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00129,H-6,,H-6,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.574677,-87.693819,,,test,plugged,plug,,,,,,404,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00130,H-7,,H-7,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.574834,-87.732096,,,test,plugged,plug,,,,,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00131,H-8,,H-8,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.603739,-87.69451,,,test,plugged,plug,,,,,,396,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00132,H-9,,H-9,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.61801,-87.695376,,,test,plugged,plug,,,,,,409,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00133,IR-2,,IR-2,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.901405,-87.615755,,,test,plugged,plug,,,,,,1030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00134,Ir-3,,Ir-3,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.876109,-87.688556,,,test,plugged,plug,,,,,,1029,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00135,Ir-1,,Ir-1,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.855868,-87.615573,,,test,plugged,plug,,,,,,1061,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00136,H-5,,H-5,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.490381,-87.65247,,,test,plugged,plug,,,,,,615,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00137,Taden 7,Taden,7,Northern Illinois Gas Co.,075,Iroquois,,40.757168,-87.788103,,,test,active,well,,,,,,3450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00138,Thompson Otis 1,Thompson Otis,1,Northern Illinois Gas Co.,075,Iroquois,,40.756953,-87.795877,,,test,active,well,,,,,,879,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00139,Rife 5,Rife,5,Northern Illinois Gas Co.,075,Iroquois,,40.778043,-87.828081,,,test,active,well,,,,,,1201,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00140,Sommer 1,Sommer,1,Northern Illinois Gas Co.,075,Iroquois,,40.781882,-87.825763,,,storage,active,oth,,,,,,1020,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00141,Rife 7,Rife,7,Northern Illinois Gas Co.,075,Iroquois,,40.778063,-87.827358,,,test,active,well,,,,,,1002,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00142,Rife 6,Rife,6,Northern Illinois Gas Co.,075,Iroquois,,40.778055,-87.827721,,,test,active,well,,,,,,1112,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00143,Wessels H 1,Wessels H,1,Northern Illinois Gas Co.,075,Iroquois,,40.785354,-87.834989,,,test,active,well,,,,,,874,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00144,Sharp 1,Sharp,1,Northern Illinois Gas Co.,075,Iroquois,,40.770443,-87.825209,,,test,active,well,,,,,,880,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00145,Moore 1,Moore,1,Northern Illinois Gas Co.,075,Iroquois,,40.785061,-87.845436,,,test,active,well,,,,,,880,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00146,Sommer 2,Sommer,2,Northern Illinois Gas Co.,075,Iroquois,,40.781744,-87.825759,,,storage,active,oth,,,,,,550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00147,Wa-3,Wa-3,,Newton & Clemens,075,Iroquois,,40.755843,-87.824474,,,test,plugged,plug,,,,,,885,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00148,Van Antwerp Rose 1,Van Antwerp Rose,1,Newton & Clemens,075,Iroquois,,40.731675,-87.794247,,,test,plugged,plug,,,,,,908,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00149,Wa-78,,Wa-78,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.767949,-87.92087,,,test,plugged,plug,,,,,,111,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00150,Wa-21,,Wa-21,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.802426,-87.807173,,,test,plugged,plug,,,,,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00151,Wa 4,Wa 4,,Newton & Clemens,075,Iroquois,,40.78522,-87.863789,,,test,plugged,plug,,,,,,863,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00153,Fi-1,,Fi-1,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.833406,-87.941549,,,test,plugged,plug,,,,,,750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00154,Fi-3,,Fi-3,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.80805,-88.06096,,,test,active,well,,,,,,590,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00155,Fi-2,,Fi-2,"Vickery Drlg. Co., Inc.",075,Iroquois,,40.869359,-87.980798,,,test,plugged,plug,,,,,,640,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00156,Chandler 1,Chandler,1,Peoples Gas & Coke Co.,075,Iroquois,,40.895544,-88.111563,,,test,active,well,,,,1965-05-01,,498,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00157,Crane F 1,Crane F,1,Peoples Gas & Coke Co.,075,Iroquois,,40.924699,-88.121029,,,test,active,well,,,,1965-05-01,,688,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00160,Atkinson T 1,Atkinson T,1,Peoples Gas & Coke Co.,075,Iroquois,,40.851649,-88.128218,,,test,active,well,,,,1966-01-01,,585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00161,Swartz 1,Swartz,1,"McDaniel, R. H.",075,Iroquois,,40.512211,-87.596973,,,other,dry,plug,780,1967-06-19,,1967-06-28,,1535,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00174,Rife 8,Rife,8,Northern Illinois Gas Co.,075,Iroquois,,40.77478,-87.825398,,,storage,active,oth,,,,,,1444,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00175,Brumshagan 1,Brumshagan,1,Northern Illinois Gas Co.,075,Iroquois,,40.785143,-87.835427,,,storage,active,oth,,,,,,1456,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00194,Wessels H 2,Wessels H,2,Northern Illinois Gas Co.,075,Iroquois,,40.78187,-87.830475,,,storage,active,oth,,,,,,1406,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00216,Fas 323 Bridge 1,Fas 323 Bridge,1,,075,Iroquois,,40.712626,-87.729265,,,unknown,unknown,oth,,,,,,69,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00230,Brumshagan 2,Brumshagan,2,Northern Illinois Gas Co.,075,Iroquois,,40.781744,-87.835272,,,storage,active,oth,,,,,,1458,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00239,Cissna Park Vill Of,Cissna Park Vill Of,,,075,Iroquois,,40.560397,-87.896826,,,test,active,well,,,,1945-01-01,,145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00240,Divine 1,Divine,1,"Carpenter, Jas. T.",075,Iroquois,,40.498918,-87.964887,,,test,active,well,,,,1930-07-01,,72,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00241,Eversole Hardy,Eversole Hardy,,"Bolliger, John & Sons",075,Iroquois,,40.676915,-88.008966,,,test,active,well,,,,1944-01-01,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00245,Fisher Orville,Fisher Orville,,"Bolliger, John & Sons",075,Iroquois,,40.613291,-87.590606,,,test,active,well,,,,1946-01-01,,40,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00246,Callahan Joe,Callahan Joe,,,075,Iroquois,,40.686183,-87.676233,,,test,active,well,,,,1943-01-01,,79,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00247,Adsit Esther L,Adsit Esther L,,,075,Iroquois,,40.610456,-87.741963,,,test,active,well,,,,1943-01-01,,122,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00248,Howmes Wm,Howmes Wm,,,075,Iroquois,,40.655899,-87.687625,,,test,active,well,,,,1943-01-01,,81,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00250,Crow A F 1,Crow A F,1,"Bolliger, John & Sons",075,Iroquois,,40.6806,-87.697794,,,unknown,unknown,oth,,,,,,133,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00253,,,,Milford Canning,075,Iroquois,,40.639154,-87.693753,,,test,plugged,plug,,,,,,77,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00254,,,,Milford Canning,075,Iroquois,,40.63472,-87.691247,,,test,plugged,plug,,,,,,90,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00255,,,,Milford Canning,075,Iroquois,,40.63472,-87.691247,,,test,plugged,plug,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00256,Milford Canning 1,Milford Canning,1,"Layne Western Co., Inc.",075,Iroquois,,40.632259,-87.693455,,,test,active,well,,,,,,66,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00257,Milford Canning 10,Milford Canning,10,"Layne Western Co., Inc.",075,Iroquois,,40.635829,-87.69363,,,test,active,well,,,,1938-01-01,,78,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00258,Milford Canning 11,Milford Canning,11,"Layne Western Co., Inc.",075,Iroquois,,40.635829,-87.69363,,,test,active,well,,,,1938-01-01,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00259,Milford Canning 14,Milford Canning,14,"Layne Western Co., Inc.",075,Iroquois,,40.635829,-87.69363,,,test,active,well,,,,1938-01-01,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00260,Milford Canning 2,Milford Canning,2,"Layne Western Co., Inc.",075,Iroquois,,40.631124,-87.69435,,,test,active,well,,,,,,67,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00263,Milford City 1,Milford City,1,"Layne Western Co., Inc.",075,Iroquois,,40.626856,-87.698007,,,test,active,well,,,,,,64,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00267,Behrens 1,Behrens,1,Robinson & Puckett,075,Iroquois,,40.641821,-87.872824,,,other,dry,plug,,,,1942-01-09,,935,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00268,Dewey Nels,Dewey Nels,,Iroquois Oil Company,075,Iroquois,,40.594783,-87.824248,,,unknown,unknown,oth,,,,,,837,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00273,Newman John,Newman John,,"Bolliger, John & Sons",075,Iroquois,,40.770717,-87.527873,,,unknown,unknown,oth,,,,,,104,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00276,Sheldon City,Sheldon City,,Alco Oil & Gas Corp.,075,Iroquois,,40.769547,-87.564646,,,unknown,unknown,oth,,,,,,1770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00278,,,,Alco Oil & Gas Corp.,075,Iroquois,,40.770827,-87.559053,,,test,plugged,plug,,,,,,1600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00279,Sheldon City 1,Sheldon City,1,Mills T G,075,Iroquois,,40.770172,-87.565078,,,test,plugged,plug,,,,,,241,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00287,Cavitt W 1,Cavitt W,1,Alco Oil & Gas Corp.,075,Iroquois,,40.731205,-87.671419,,,unknown,unknown,oth,,,,,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00290,Lockhart S.M. 1,Lockhart S.M.,1,"Deitrick, John, Etal",075,Iroquois,,40.729898,-87.731224,,,other,dry,plug,,,,1942-02-27,,1042,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00291,Woodland Tract 1,Woodland Tract,1,Tuthill Bldg Matl,075,Iroquois,,40.723552,-87.729733,,,test,active,well,,,,1948-01-01,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00292,Woodland Tract 2,Woodland Tract,2,Tuthill Bldg Matl,075,Iroquois,,40.728078,-87.731129,,,test,active,well,,,,1948-01-01,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00293,Woodland Tract 3,Woodland Tract,3,Tuthill Bldg Matl,075,Iroquois,,40.728306,-87.721559,,,test,active,well,,,,1948-01-01,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00294,Woodland Tract 4,Woodland Tract,4,Tuthill Bldg Matl,075,Iroquois,,40.727293,-87.725096,,,test,active,well,,,,1948-01-01,,54,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00310,Gannon T.M. 1,Gannon T.M.,1,Whitlow J D,075,Iroquois,,40.848671,-87.737381,,,other,dry,plug,,,,1940-08-16,,1485,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00311,Wagner John,Wagner John,,,075,Iroquois,,40.842426,-87.729806,,,unknown,unknown,oth,,,,,,538,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00316,McCullen A B,McCullen A B,,,075,Iroquois,,40.780208,-87.738655,,,unknown,unknown,oth,,,,1936-01-01,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00319,C C C Camp Gilman,C C C Camp Gilman,,,075,Iroquois,,40.8005,-87.865456,,,unknown,unknown,oth,,,,,,111,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00321,King J. Heirs 1,King J. Heirs,1,"Baines, Don Drlg. Co.",075,Iroquois,,40.902471,-88.086576,,,other,dry,plug,,,,1951-01-30,,534,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00322,Cole W G,Cole W G,,French Ira & Sons,075,Iroquois,,40.853686,-88.033205,,,unknown,unknown,oth,,,,,,108,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00342,,,,Alco Oil & Gas Corp.,075,Iroquois,,40.998949,-88.027556,,,unknown,unknown,oth,,,,,,128,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00343,,,,Alco Oil & Gas Corp.,075,Iroquois,,40.992196,-88.045893,,,unknown,unknown,oth,,,,,,123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00344,Nat Gas Storage Co 77,Nat Gas Storage Co,77,,075,Iroquois,,40.992477,-88.05378,,,test,plugged,plug,,,,,,403,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00345,Natl Gas Storage Co 101,Natl Gas Storage Co,101,,075,Iroquois,,40.995252,-88.084993,,,test,plugged,plug,,,,,,292,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00346,Natl Gas Storage Co 56,Natl Gas Storage Co,56,,075,Iroquois,,40.991808,-88.095742,,,test,plugged,plug,,,,,,414,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00347,Natl Gas Storage Co 80,Natl Gas Storage Co,80,,075,Iroquois,,40.985274,-88.095285,,,test,plugged,plug,,,,,,408,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00348,Natl Gas Storage Co 87,Natl Gas Storage Co,87,,075,Iroquois,,40.983643,-88.104026,,,test,plugged,plug,,,,,,433,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00349,WADLEIGH 1-A,WADLEIGH,1-A,Natural Gas Pipeline Co. of America,075,Iroquois,,40.991334,-88.079805,,,other,dry,plug,,,,1974-07-29,,504,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00350,Wadleigh Lee 2,Wadleigh Lee,2,Unknown,075,Iroquois,,40.988207,-88.092582,,,test,active,well,,,,,,2835,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00351,Natl Gas Storage Co 90,Natl Gas Storage Co,90,,075,Iroquois,,40.969551,-88.093913,,,test,plugged,plug,,,,,,410,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00353,Natl Gas Storage Co 70,Natl Gas Storage Co,70,,075,Iroquois,,40.984243,-88.060247,,,test,plugged,plug,,,,,,385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00354,Natl Gas Storage Co 71,Natl Gas Storage Co,71,,075,Iroquois,,40.984034,-88.072304,,,test,plugged,plug,,,,,,333,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00356,Natl Gas Storage Co 79,Natl Gas Storage Co,79,,075,Iroquois,,40.974315,-88.056083,,,test,plugged,plug,,,,,,428,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00447,Clauson School,Clauson School,,Jensen,075,Iroquois,,40.839624,-88.030732,,,unknown,unknown,oth,,,,,,148,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00448,Tommen H,Tommen H,,Jensen John,075,Iroquois,,40.847839,-88.016955,,,unknown,unknown,oth,,,,,,159,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00450,Soatofth Otto,Soatofth Otto,,Jensen,075,Iroquois,,40.841413,-88.033528,,,unknown,unknown,oth,,,,,,147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00452,Kidd John,Kidd John,,Jensen Jim,075,Iroquois,,40.837787,-88.064089,,,unknown,unknown,oth,,,,,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00453,Kides School,Kides School,,Jensen,075,Iroquois,,40.839101,-88.069009,,,unknown,unknown,oth,,,,,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00454,Shedick Henry,Shedick Henry,,Jensen Jim,075,Iroquois,,40.841133,-88.057219,,,unknown,unknown,oth,,,,,,196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00455,Gilbert-Miles-Fowler,Gilbert-Miles-Fowler,,Jensen Jim,075,Iroquois,,40.845866,-88.073018,,,unknown,unknown,oth,,,,,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00456,Mills Bob,Mills Bob,,Jensen Jim,075,Iroquois,,40.838818,-88.083513,,,unknown,unknown,oth,,,,,,144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00457,Meents Frank,Meents Frank,,Jensen,075,Iroquois,,40.836654,-88.08222,,,unknown,unknown,oth,,,,,,172,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00458,Oster Harry,Oster Harry,,Jensen Jim,075,Iroquois,,40.833314,-88.06979,,,unknown,unknown,oth,,,,,,295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00459,Clauson C E,Clauson C E,,Jensen Jim,075,Iroquois,,40.836177,-88.033308,,,unknown,unknown,oth,,,,,,170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00460,Tammen Henry,Tammen Henry,,Jensen,075,Iroquois,,40.837123,-88.048443,,,unknown,unknown,oth,,,,,,185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00461,Wilkins George,Wilkins George,,Jensen Jim,075,Iroquois,,40.83102,-88.051837,,,unknown,unknown,oth,,,,,,185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00462,Johnson R,Johnson R,,Jensen Jim,075,Iroquois,,40.810337,-88.019808,,,unknown,unknown,oth,,,,,,297,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00463,Siebring Ed,Siebring Ed,,Jensen Lars,075,Iroquois,,40.823491,-88.023583,,,unknown,unknown,oth,,,,,,183,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00464,Elliot W,Elliot W,,Jensen Jim,075,Iroquois,,40.815954,-88.05139,,,unknown,unknown,oth,,,,,,161,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00465,Gerdis Henry,Gerdis Henry,,Jensen,075,Iroquois,,40.822847,-88.041708,,,unknown,unknown,oth,,,,,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00466,Kerns Chorlis,Kerns Chorlis,,Jensen Jim,075,Iroquois,,40.809002,-88.033991,,,unknown,unknown,oth,,,,,,201,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00467,Childs,Childs,,Jensen,075,Iroquois,,40.794352,-88.045653,,,unknown,unknown,oth,,,,,,301,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00468,Herr,Herr,,Jensen,075,Iroquois,,40.796019,-88.034259,,,unknown,unknown,oth,,,,,,207,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00469,Borchers,Borchers,,Jensen Jim,075,Iroquois,,40.808653,-88.027811,,,unknown,unknown,oth,,,,,,205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00470,Ferichs,Ferichs,,Jensen Jim,075,Iroquois,,40.809153,-88.014688,,,unknown,unknown,oth,,,,,,147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00472,Danforth Est,Danforth Est,,Jensen Lars,075,Iroquois,,40.811538,-88.009873,,,unknown,unknown,oth,,,,,,286,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00473,Raymond,Raymond,,Jensen Jim,075,Iroquois,,40.861188,-87.693668,,,unknown,unknown,oth,,,,,,226,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00474,Gannon Raymond,Gannon Raymond,,,075,Iroquois,,40.856629,-87.744761,,,unknown,unknown,oth,,,,,,194,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00475,Cemetery,Cemetery,,Jensen Jim,075,Iroquois,,40.781957,-87.696977,,,unknown,unknown,oth,,,,,,510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00476,Lovelass Minnie,Lovelass Minnie,,,075,Iroquois,,40.855218,-87.821626,,,unknown,unknown,oth,,,,,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00477,Plato School,Plato School,,,075,Iroquois,,40.857089,-87.864116,,,unknown,unknown,oth,,,,,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00478,Comstock C H Est,Comstock C H Est,,Alco Oil & Gas Corp.,075,Iroquois,,40.844335,-87.884033,,,unknown,unknown,oth,,,,,,144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00479,Boron Bill,Boron Bill,,Jensen Jim,075,Iroquois,,40.840048,-87.865537,,,unknown,unknown,oth,,,,,,164,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00480,Labointy Tom,Labointy Tom,,Jensen Jim,075,Iroquois,,40.835209,-87.865328,,,other,dry,plug,,,,,,301,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00481,Diol J C,Diol J C,,Hitchings & Gilmon,075,Iroquois,,40.841577,-87.884083,,,unknown,unknown,oth,,,,,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00482,Blessman,Blessman,,Zecker,075,Iroquois,,40.829598,-87.856377,,,unknown,unknown,oth,,,,,,162,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00483,Ash Lon,Ash Lon,,Jensen Lars,075,Iroquois,,40.825862,-87.835004,,,unknown,unknown,oth,,,,,,218,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00484,Liberty Loan Schl,Liberty Loan Schl,,,075,Iroquois,,40.828007,-87.863472,,,unknown,unknown,oth,,,,,,143,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00485,Menigoz Jules,Menigoz Jules,,,075,Iroquois,,40.82874,-87.858156,,,unknown,unknown,oth,,,,,,292,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00486,Ortman F A,Ortman F A,,Jensen Jim,075,Iroquois,,40.817251,-87.883225,,,unknown,unknown,oth,,,,,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00491,Dashner George,Dashner George,,Dickey Ed,075,Iroquois,,40.85033,-87.925214,,,unknown,unknown,oth,,,,,,152,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00492,Ortman Est,Ortman Est,,Jensen,075,Iroquois,,40.849974,-87.939486,,,unknown,unknown,oth,,,,,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00493,Cole Fred,Cole Fred,,Jensen,075,Iroquois,,40.840997,-87.942733,,,unknown,unknown,oth,,,,,,215,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00494,Heines,Heines,,Jensen,075,Iroquois,,40.851038,-87.944072,,,unknown,unknown,oth,,,,,,205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00501,Merkle Chris,Merkle Chris,,Jensen Jim,075,Iroquois,,40.854107,-87.990518,,,unknown,unknown,oth,,,,,,252,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00504,Wilkin Henry,Wilkin Henry,,Jensen Jim,075,Iroquois,,40.833591,-87.980818,,,unknown,unknown,oth,,,,,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00507,Mients John,Mients John,,Jensen Lars,075,Iroquois,,40.829188,-87.974729,,,unknown,unknown,oth,,,,,,247,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00508,Miners John,Miners John,,Jensen Jim,075,Iroquois,,40.832936,-87.970139,,,unknown,unknown,oth,,,,,,167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00509,Reiner Eden,Reiner Eden,,Jensen John,075,Iroquois,,40.838867,-87.950787,,,unknown,unknown,oth,,,,,,560,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00510,Merkle School,Merkle School,,Jensen Jim,075,Iroquois,,40.839736,-87.9404,,,unknown,unknown,oth,,,,,,204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00511,Beland W,Beland W,,Jensen Jim,075,Iroquois,,40.839283,-87.903502,,,unknown,unknown,oth,,,,,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00512,Freirchs Dick,Freirchs Dick,,Decker Ed,075,Iroquois,,40.828418,-87.901821,,,unknown,unknown,oth,,,,,,193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00513,Mitchell G,Mitchell G,,Jensen L,075,Iroquois,,40.820599,-87.902445,,,unknown,unknown,oth,,,,,,156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00515,Wright F C,Wright F C,,Alco Oil & Gas Corp.,075,Iroquois,,40.812851,-87.925661,,,unknown,unknown,oth,,,,,,507,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00516,,,,Alco Oil & Gas Corp.,075,Iroquois,,40.812851,-87.925661,,,unknown,unknown,oth,,,,,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00517,Gerdis Henry 1,Gerdis Henry,1,Jensen Jim,075,Iroquois,,40.816897,-87.959901,,,unknown,unknown,oth,,,,,,212,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00518,Schroeder Henry,Schroeder Henry,,Jensen,075,Iroquois,,40.820093,-87.96003,,,unknown,unknown,oth,,,,,,243,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00519,Danforth City Of 1,Danforth City Of,1,Jensen,075,Iroquois,,40.821592,-87.979023,,,unknown,unknown,oth,,,,,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00520,Henrich George,Henrich George,,Jensen Jim,075,Iroquois,,40.824938,-87.961759,,,unknown,unknown,oth,,,,,,211,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00521,Henrich Tom,Henrich Tom,,Jensen Jim,075,Iroquois,,40.824671,-87.973413,,,unknown,unknown,oth,,,,,,225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00522,Johnson Orv,Johnson Orv,,Jensen Jim,075,Iroquois,,40.8184,-87.969749,,,unknown,unknown,oth,,,,,,259,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00524,Schmidt Otto,Schmidt Otto,,Jensen Jim,075,Iroquois,,40.8184,-87.969749,,,unknown,unknown,oth,,,,,,177,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00525,Seibold Wilkins,Seibold Wilkins,,,075,Iroquois,,40.814514,-87.978031,,,unknown,unknown,oth,,,,,,235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00526,Chousen Charles,Chousen Charles,,Jensen Jim,075,Iroquois,,40.824515,-87.980436,,,unknown,unknown,oth,,,,,,178,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00527,Brumbach Almon 1,Brumbach Almon,1,Decker Ed,075,Iroquois,,40.799493,-87.978144,,,unknown,unknown,oth,,,,,,382,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00528,Richords,Richords,,Jensen Jim,075,Iroquois,,40.783257,-87.94203,,,unknown,unknown,oth,,,,,,165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00533,Bremmer L,Bremmer L,,Jensen Jim,075,Iroquois,,40.937586,-88.030431,,,unknown,unknown,oth,,,,,,74,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00534,Cotter Richard,Cotter Richard,,Jensen Lars,075,Iroquois,,40.933376,-88.028596,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00535,School Dist 26,School Dist 26,,Jensen Jim,075,Iroquois,,40.92651,-88.034635,,,unknown,unknown,oth,,,,,,158,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00536,Berns Andy,Berns Andy,,Jensen Jim,075,Iroquois,,40.929996,-88.039832,,,unknown,unknown,oth,,,,,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00537,Berns Arnold,Berns Arnold,,Jensen Jim,075,Iroquois,,40.929996,-88.039832,,,unknown,unknown,oth,,,,,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00538,Frake Jens,Frake Jens,,Jensen Jim,075,Iroquois,,40.929638,-88.051199,,,unknown,unknown,oth,,,,,,101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00539,Frake Mike,Frake Mike,,Jensen Lars,075,Iroquois,,40.929638,-88.051199,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00540,Sill-Weaver,Sill-Weaver,,Jensen Lars,075,Iroquois,,40.934189,-88.045025,,,unknown,unknown,oth,,,,,,114,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00541,Widholm School,Widholm School,,Jensen Lars,075,Iroquois,,40.93331,-88.063809,,,unknown,unknown,oth,,,,,,123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00542,Blake & Wise,Blake & Wise,,Jensen Lars,075,Iroquois,,40.925602,-88.093122,,,unknown,unknown,oth,,,,,,62,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00543,Douning Ed,Douning Ed,,Jensen Lars,075,Iroquois,,40.93917,-88.11111,,,unknown,unknown,oth,,,,,,162,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00545,Comstock Julia,Comstock Julia,,Jensen L,075,Iroquois,,40.918596,-88.083322,,,unknown,unknown,oth,,,,,,56,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00546,Jensen Jens,Jensen Jens,,Alco Oil & Gas Corp.,075,Iroquois,,40.915262,-88.058934,,,unknown,unknown,oth,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00547,Stroul Henry,Stroul Henry,,Jensen Jim,075,Iroquois,,40.922072,-88.068462,,,unknown,unknown,oth,,,,,,107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00549,Kelly Kate,Kelly Kate,,Jensen Jim,075,Iroquois,,40.926184,-88.029907,,,unknown,unknown,oth,,,,,,92,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00550,Leisers Bros,Leisers Bros,,,075,Iroquois,,40.907697,-88.054525,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00551,Hanson Andrew,Hanson Andrew,,Jensen Jim,075,Iroquois,,40.897087,-88.073816,,,unknown,unknown,oth,,,,,,71,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00552,Hanson Hans,Hanson Hans,,Jensen Jim,075,Iroquois,,40.908133,-88.074348,,,unknown,unknown,oth,,,,,,64,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00553,Keigon Mrs,Keigon Mrs,,Jensen Jim,075,Iroquois,,40.909268,-88.110814,,,unknown,unknown,oth,,,,,,143,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00555,Chandler A H,Chandler A H,,Alco Oil & Gas Corp.,075,Iroquois,,40.889151,-88.112397,,,unknown,unknown,oth,,,,,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00556,Comstock C H,Comstock C H,,Jensen Lars,075,Iroquois,,40.89209,-88.092394,,,unknown,unknown,oth,,,,,,77,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00557,Henrys Dick,Henrys Dick,,Johnson Brothers,075,Iroquois,,40.883,-88.099184,,,unknown,unknown,oth,,,,,,110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00558,Welsh Rob,Welsh Rob,,Jensen Jim,075,Iroquois,,40.884656,-88.102328,,,unknown,unknown,oth,,,,,,129,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00560,Labeau Emily,Labeau Emily,,Jensen Jim,075,Iroquois,,40.887173,-88.070466,,,unknown,unknown,oth,,,,,,79,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00561,Doc Geiger'S Sister,Doc Geiger'S Sister,,Alco Oil & Gas Corp.,075,Iroquois,,40.902824,-88.027466,,,unknown,unknown,oth,,,,,,77,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00562,Clary Thomas,Clary Thomas,,Alco Oil & Gas Corp.,075,Iroquois,,40.90659,-88.064984,,,unknown,unknown,oth,,,,,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00563,Hartman Bill,Hartman Bill,,Jensen Lars,075,Iroquois,,40.897675,-88.099563,,,unknown,unknown,oth,,,,,,102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00564,Gringrich Fred,Gringrich Fred,,Jensen Jim,075,Iroquois,,40.882503,-88.076288,,,unknown,unknown,oth,,,,,,87,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00565,Steadman Nellie,Steadman Nellie,,Jensen Lars,075,Iroquois,,40.896095,-88.060563,,,unknown,unknown,oth,,,,,,79,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00566,Schnemon John,Schnemon John,,Johnson Brothers,075,Iroquois,,40.88269,-88.035558,,,unknown,unknown,oth,,,,,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00567,Reid,Reid,,Jensen Lars,075,Iroquois,,40.889623,-88.02725,,,unknown,unknown,oth,,,,,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00568,Reynolds Tom,Reynolds Tom,,Jensen Lars,075,Iroquois,,40.893934,-88.016008,,,unknown,unknown,oth,,,,,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00569,Clauson Bill,Clauson Bill,,Jensen,075,Iroquois,,40.880765,-88.017614,,,unknown,unknown,oth,,,,,,68,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00570,Clauson Charles,Clauson Charles,,Jensen Jim,075,Iroquois,,40.875268,-88.024667,,,unknown,unknown,oth,,,,,,122,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00571,Cleary Ed,Cleary Ed,,Jensen Jim,075,Iroquois,,40.880447,-88.041582,,,unknown,unknown,oth,,,,,,67,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00573,Monk Harm,Monk Harm,,Jensen Lars,075,Iroquois,,40.878734,-88.088825,,,unknown,unknown,oth,,,,,,155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00574,Sutter Henry,Sutter Henry,,Jensen Jim,075,Iroquois,,40.867109,-88.084589,,,unknown,unknown,oth,,,,,,135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00575,Alberts Dave,Alberts Dave,,Jensen Lars,075,Iroquois,,40.879343,-88.09907,,,unknown,unknown,oth,,,,,,116,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00576,Brinkman School,Brinkman School,,Jensen Lars,075,Iroquois,,40.873432,-88.119847,,,unknown,unknown,oth,,,,,,205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00577,Montelius,Montelius,,Jensen Lars,075,Iroquois,,40.853596,-88.112374,,,unknown,unknown,oth,,,,,,227,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00578,Montelius John,Montelius John,,Jensen Jim,075,Iroquois,,40.859381,-88.127893,,,unknown,unknown,oth,,,,,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00579,Gingerich Fred,Gingerich Fred,,,075,Iroquois,,40.866171,-88.073049,,,unknown,unknown,oth,,,,,,295,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00580,Neeland,Neeland,,Jensen Jim,075,Iroquois,,40.865986,-88.086004,,,unknown,unknown,oth,,,,,,141,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00581,Neeland Bros,Neeland Bros,,Jensen Lars,075,Iroquois,,40.855948,-88.072199,,,unknown,unknown,oth,,,,,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00582,Grinrich Charles,Grinrich Charles,,Jensen Lars,075,Iroquois,,40.853552,-88.05418,,,unknown,unknown,oth,,,,,,109,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00583,Spitz Jake,Spitz Jake,,Jensen Lars,075,Iroquois,,40.866792,-88.069791,,,unknown,unknown,oth,,,,,,134,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00584,Goldenstein C,Goldenstein C,,Johnson Brothers,075,Iroquois,,40.861957,-88.050624,,,unknown,unknown,oth,,,,,,102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00585,Henry Rohr Mrs,Henry Rohr Mrs,,Johnson Brothers,075,Iroquois,,40.86624,-88.022065,,,unknown,unknown,oth,,,,,,103,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00586,Found Alf,Found Alf,,Jensen Jim,075,Iroquois,,40.94063,-88.004376,,,unknown,unknown,oth,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00587,Peters Sade,Peters Sade,,,075,Iroquois,,40.930434,-88.01527,,,unknown,unknown,oth,,,,,,74,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00588,Comstock G,Comstock G,,,075,Iroquois,,40.910453,-88.012376,,,unknown,unknown,oth,,,,,,60,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00589,Dieter Joe,Dieter Joe,,Jensen Jim,075,Iroquois,,40.904553,-88.003424,,,unknown,unknown,oth,,,,,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00590,Eibin Frank,Eibin Frank,,Jensen Lars,075,Iroquois,,40.903082,-88.01351,,,unknown,unknown,oth,,,,,,94,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00591,Wallace Tom,Wallace Tom,,Alco Oil & Gas Corp.,075,Iroquois,,40.887033,-88.000623,,,unknown,unknown,oth,,,,,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00592,Wallace J,Wallace J,,Jensen Jim,075,Iroquois,,40.875405,-88.000647,,,unknown,unknown,oth,,,,,,74,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00593,Clausen Charlie,Clausen Charlie,,Jensen Jim,075,Iroquois,,40.857937,-88.000252,,,unknown,unknown,oth,,,,,,78,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00594,Studt Wm,Studt Wm,,Alco Oil & Gas Corp.,075,Iroquois,,40.868382,-88.000211,,,unknown,unknown,oth,,,,,,115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00596,Perrigo A F,Perrigo A F,,Alco Oil & Gas Corp.,075,Iroquois,,40.948079,-87.541488,,,unknown,unknown,oth,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00597,Lambert Francis,Lambert Francis,,Jensen Lars,075,Iroquois,,40.947753,-87.574849,,,unknown,unknown,oth,,,,,,178,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00598,Dummie E D,Dummie E D,,Jensen Lars,075,Iroquois,,40.946398,-87.635224,,,unknown,unknown,oth,,,,,,193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00601,Pilon Fred,Pilon Fred,,Longton,075,Iroquois,,40.931934,-87.622371,,,unknown,unknown,oth,,,,,,115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00602,Strand Mary,Strand Mary,,Alco Oil & Gas Corp.,075,Iroquois,,40.923414,-87.563747,,,unknown,unknown,oth,,,,,,83,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00604,Swanson,Swanson,,Alco Oil & Gas Corp.,075,Iroquois,,40.919063,-87.540995,,,unknown,unknown,oth,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00605,Askew Walter,Askew Walter,,Alco Oil & Gas Corp.,075,Iroquois,,40.912465,-87.598225,,,unknown,unknown,oth,,,,,,126,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00606,Anderson A G,Anderson A G,,Alco Oil & Gas Corp.,075,Iroquois,,40.893058,-87.573005,,,unknown,unknown,oth,,,,,,167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00607,Meyer Mrs,Meyer Mrs,,Roediger Ben,075,Iroquois,,40.88718,-87.597792,,,unknown,unknown,oth,,,,,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00608,Winslow Wm,Winslow Wm,,Alco Oil & Gas Corp.,075,Iroquois,,40.87894,-87.651569,,,unknown,unknown,oth,,,,,,145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00609,Gernon Anna,Gernon Anna,,Jensen Lars,075,Iroquois,,40.869803,-87.644654,,,unknown,unknown,oth,,,,,,181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00610,Askew Harry,Askew Harry,,Alco Oil & Gas Corp.,075,Iroquois,,40.871635,-87.63349,,,unknown,unknown,oth,,,,,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00613,Bord Geo,Bord Geo,,Alco Oil & Gas Corp.,075,Iroquois,,40.873253,-87.597645,,,unknown,unknown,oth,,,,,,214,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00614,Bord John H,Bord John H,,Alco Oil & Gas Corp.,075,Iroquois,,40.871047,-87.587812,,,unknown,unknown,oth,,,,,,168,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00615,Buswell R L,Buswell R L,,Alco Oil & Gas Corp.,075,Iroquois,,40.868096,-87.563863,,,unknown,unknown,oth,,,,,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00616,Gurteen Dr,Gurteen Dr,,Jensen Lars,075,Iroquois,,40.934867,-87.676892,,,unknown,unknown,oth,,,,,,135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00617,Boron L H,Boron L H,,Leveque Wm,075,Iroquois,,40.943781,-87.731733,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00618,Ortman H A,Ortman H A,,Tunks James H,075,Iroquois,,40.940893,-87.741142,,,unknown,unknown,oth,,,,,,107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00619,Miller A M,Miller A M,,Leveque Wm,075,Iroquois,,40.925654,-87.752098,,,unknown,unknown,oth,,,,,,119,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00620,Pearson Henry,Pearson Henry,,Tunks James H,075,Iroquois,,40.925846,-87.768595,,,unknown,unknown,oth,,,,,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00621,Tegg Bros,Tegg Bros,,,075,Iroquois,,40.92682,-87.768975,,,unknown,unknown,oth,,,,,,88,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00622,Demeir Joe,Demeir Joe,,Jensen Jim,075,Iroquois,,40.92583,-87.710631,,,unknown,unknown,oth,,,,,,147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00623,Bieron E,Bieron E,,Langton,075,Iroquois,,40.920255,-87.677347,,,unknown,unknown,oth,,,,,,155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00624,Odonald Mort,Odonald Mort,,,075,Iroquois,,40.915141,-87.65449,,,unknown,unknown,oth,,,,,,188,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00625,Euckner Mrs,Euckner Mrs,,Leveque Wm,075,Iroquois,,40.91201,-87.721314,,,unknown,unknown,oth,,,,,,155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00626,Tatro Henry,Tatro Henry,,Leveque Wm,075,Iroquois,,40.915905,-87.725872,,,unknown,unknown,oth,,,,,,256,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00627,,,,,075,Iroquois,,40.913968,-87.726231,,,unknown,unknown,oth,,,,,,132,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00628,Vanderporten,Vanderporten,,Tunks James H,075,Iroquois,,40.915905,-87.725872,,,unknown,unknown,oth,,,,,,98,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00629,Ortman H A,Ortman H A,,Alco Oil & Gas Corp.,075,Iroquois,,40.910042,-87.750988,,,unknown,unknown,oth,,,,,,84,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00630,Potnaude Eugene,Potnaude Eugene,,,075,Iroquois,,40.878583,-87.764892,,,unknown,unknown,oth,,,,,,237,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00631,Raymond W H,Raymond W H,,Jensen Jim,075,Iroquois,,40.882364,-87.760032,,,unknown,unknown,oth,,,,,,134,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00632,Broult School,Broult School,,,075,Iroquois,,40.93938,-87.81873,,,unknown,unknown,oth,,,,,,53,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00633,Brault Philop,Brault Philop,,,075,Iroquois,,40.942609,-87.828656,,,unknown,unknown,oth,,,,,,96,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00635,Coilteak Erwin,Coilteak Erwin,,,075,Iroquois,,40.939775,-87.84869,,,unknown,unknown,oth,,,,,,72,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00636,Farthier Mrs,Farthier Mrs,,,075,Iroquois,,40.938675,-87.857193,,,unknown,unknown,oth,,,,,,88,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00637,Mathy Victor,Mathy Victor,,,075,Iroquois,,40.93145,-87.873789,,,unknown,unknown,oth,,,,,,94,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00638,Ponton & Thomas,Ponton & Thomas,,,075,Iroquois,,40.944977,-87.86739,,,unknown,unknown,oth,,,,,,98,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00639,Demier Pete,Demier Pete,,Jensen Jim,075,Iroquois,,40.92176,-87.868231,,,unknown,unknown,oth,,,,,,78,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00640,Ducal Paul,Ducal Paul,,Jensen L,075,Iroquois,,40.926328,-87.879773,,,unknown,unknown,oth,,,,,,129,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00641,Rabideau Eugene,Rabideau Eugene,,,075,Iroquois,,40.927636,-87.861944,,,unknown,unknown,oth,,,,,,88,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00642,Delante & Schultz,Delante & Schultz,,,075,Iroquois,,40.931619,-87.83726,,,unknown,unknown,oth,,,,,,81,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00644,Ponton Fred,Ponton Fred,,,075,Iroquois,,40.924016,-87.811259,,,unknown,unknown,oth,,,,,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00645,Savoie Philip,Savoie Philip,,,075,Iroquois,,40.918346,-87.822174,,,unknown,unknown,oth,,,,,,81,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00646,Ponton Charles Mrs,Ponton Charles Mrs,,,075,Iroquois,,40.927035,-87.797061,,,unknown,unknown,oth,,,,,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00647,Tegge Bros-Leclaire,Tegge Bros-Leclaire,,,075,Iroquois,,40.931926,-87.807766,,,unknown,unknown,oth,,,,,,94,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00648,Burnham,Burnham,,Tunks James H,075,Iroquois,,40.918571,-87.780667,,,unknown,unknown,oth,,,,,,72,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00649,Tegge-Kempey,Tegge-Kempey,,,075,Iroquois,,40.907454,-87.775192,,,unknown,unknown,oth,,,,,,86,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00650,Lecocq,Lecocq,,Jensen Jim,075,Iroquois,,40.903563,-87.807018,,,unknown,unknown,oth,,,,,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00651,Lecocq,Lecocq,,,075,Iroquois,,40.903497,-87.807016,,,unknown,unknown,oth,,,,,,92,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00652,Trodeau Emile,Trodeau Emile,,,075,Iroquois,,40.912137,-87.827805,,,unknown,unknown,oth,,,,,,122,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00653,Vad Tony,Vad Tony,,,075,Iroquois,,40.910167,-87.818311,,,unknown,unknown,oth,,,,,,111,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00655,L'Erable School,L'Erable School,,,075,Iroquois,,40.903216,-87.845755,,,unknown,unknown,oth,,,,,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00656,Dufre Clarence,Dufre Clarence,,,075,Iroquois,,40.909398,-87.856908,,,unknown,unknown,oth,,,,,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00657,Clement Gus,Clement Gus,,,075,Iroquois,,40.914003,-87.848573,,,unknown,unknown,oth,,,,,,67,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00658,Ponton Mrs,Ponton Mrs,,Jimsen Jim,075,Iroquois,,40.909398,-87.856908,,,unknown,unknown,oth,,,,,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00659,Lanoue David,Lanoue David,,,075,Iroquois,,40.905453,-87.880609,,,unknown,unknown,oth,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00661,Coosh Isadore,Coosh Isadore,,,075,Iroquois,,40.897203,-87.846201,,,unknown,unknown,oth,,,,,,97,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00662,Boudreau Peter,Boudreau Peter,,,075,Iroquois,,40.896154,-87.80848,,,unknown,unknown,oth,,,,,,83,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00663,Hubert John,Hubert John,,,075,Iroquois,,40.897301,-87.820388,,,unknown,unknown,oth,,,,,,123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00664,Iroquois Sand & Gr 1,Iroquois Sand & Gr,1,,075,Iroquois,,40.901874,-87.821644,,,unknown,unknown,oth,,,,,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00665,Sand & Gravel Co,Sand & Gravel Co,,,075,Iroquois,,40.900884,-87.825238,,,unknown,unknown,oth,,,,,,97,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00666,Toune Michael,Toune Michael,,Tunks James H,075,Iroquois,,40.884856,-87.803318,,,unknown,unknown,oth,,,,,,168,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00667,Ford,Ford,,Jensen Jim,075,Iroquois,,40.884399,-87.822628,,,unknown,unknown,oth,,,,,,163,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00669,Rosenberger,Rosenberger,,,075,Iroquois,,40.876655,-87.841801,,,unknown,unknown,oth,,,,,,113,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00671,Lemenager John,Lemenager John,,,075,Iroquois,,40.881804,-87.866209,,,unknown,unknown,oth,,,,,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00672,Changeron Joe,Changeron Joe,,Jensen Jim,075,Iroquois,,40.871682,-87.883294,,,unknown,unknown,oth,,,,,,174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00673,Beland Joe,Beland Joe,,,075,Iroquois,,40.872368,-87.864143,,,unknown,unknown,oth,,,,,,162,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00674,Spench Joe,Spench Joe,,,075,Iroquois,,40.860173,-87.846397,,,unknown,unknown,oth,,,,,,193,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00675,Hill A W,Hill A W,,Jensen Jim,075,Iroquois,,40.866201,-87.817467,,,unknown,unknown,oth,,,,,,196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00676,St Peters Mrs,St Peters Mrs,,Jensen Jim,075,Iroquois,,40.872427,-87.827055,,,unknown,unknown,oth,,,,,,157,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00677,Morel Charles,Morel Charles,,Jensen Jim,075,Iroquois,,40.931493,-87.895809,,,unknown,unknown,oth,,,,,,77,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00678,Girald E,Girald E,,Jensen Jim,075,Iroquois,,40.930167,-87.910168,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00679,Prate Clara,Prate Clara,,Jensen Lars,075,Iroquois,,40.930241,-87.907624,,,unknown,unknown,oth,,,,,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00680,Anderson Frank,Anderson Frank,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00681,Anderson & Wilson,Anderson & Wilson,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,84,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00682,Behrends,Behrends,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00683,Bernord Henry,Bernord Henry,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00684,Bertrand Mary,Bertrand Mary,,Jensen Jim,075,Iroquois,,40.943561,-87.929236,,,unknown,unknown,oth,,,,,,96,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00685,Banzet,Banzet,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,109,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00686,Brock & Maddox,Brock & Maddox,,,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,87,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00687,Brock Geo,Brock Geo,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00688,Broult Peter,Broult Peter,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,94,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00689,Broult Wilfred,Broult Wilfred,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,124,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00690,Clair,Clair,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,97,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00691,Vlge Of Clifton,Vlge Of Clifton,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,114,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00692,Vlge Of Clifton,Vlge Of Clifton,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00693,Clifton School,Clifton School,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00694,Collette L,Collette L,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,99,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00695,Congregatnl Church,Congregatnl Church,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00696,Cordosi Oil Station,Cordosi Oil Station,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00697,Emerson & Hobson,Emerson & Hobson,,,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,94,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00698,Flanagan,Flanagan,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00699,Geirke Bill,Geirke Bill,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,124,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00700,Gleason John,Gleason John,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00701,Gravelle Joe,Gravelle Joe,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,149,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00702,Gravelle T Mrs,Gravelle T Mrs,,,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,106,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00703,Henrotin Julis Est,Henrotin Julis Est,,,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,95,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00704,Hobson Frank,Hobson Frank,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00705,Jensen Jim,Jensen Jim,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00706,Jensen M,Jensen M,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00707,Johnson Henry,Johnson Henry,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00708,Laurent Ben,Laurent Ben,,,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00709,Louridson O,Louridson O,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,103,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00710,Louridson O,Louridson O,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,98,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00711,Madison Peter,Madison Peter,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00712,Motby Fred,Motby Fred,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00713,Meents Harold,Meents Harold,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,92,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00714,Meyers Anna,Meyers Anna,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00715,Morel A L & Son,Morel A L & Son,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,132,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00716,Morel Henry,Morel Henry,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,111,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00717,Murphy John,Murphy John,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00718,Reed Millie,Reed Millie,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,103,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00719,Robidean,Robidean,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,97,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00720,Ruese Louis,Ruese Louis,,,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,106,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00721,Gill Charles,Gill Charles,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,68,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00722,Lewis Wm,Lewis Wm,,Jensen Lars,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00723,Vanwick-Wallus,Vanwick-Wallus,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,99,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00724,Walton S D,Walton S D,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00725,Williams Mrs,Williams Mrs,,Jensen Jim,075,Iroquois,,40.936404,-87.934016,,,unknown,unknown,oth,,,,,,129,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00726,Cummings R F,Cummings R F,,Jensen Lars,075,Iroquois,,40.932038,-87.958137,,,unknown,unknown,oth,,,,,,94,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00727,Hendron Bros,Hendron Bros,,Jensen Lars,075,Iroquois,,40.941371,-87.976086,,,unknown,unknown,oth,,,,,,97,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00731,Brown School,Brown School,,Jensen,075,Iroquois,,40.916478,-87.986826,,,unknown,unknown,oth,,,,,,276,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00732,Meents Frank,Meents Frank,,Jensen Lars,075,Iroquois,,40.912889,-87.996749,,,unknown,unknown,oth,,,,,,148,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00733,Hobson Rob,Hobson Rob,,Jensen,075,Iroquois,,40.924457,-87.967803,,,unknown,unknown,oth,,,,,,86,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00734,Clowman Ed,Clowman Ed,,Jensen,075,Iroquois,,40.91504,-87.946916,,,unknown,unknown,oth,,,,,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00735,Wright Pete,Wright Pete,,Jensen,075,Iroquois,,40.927504,-87.96236,,,unknown,unknown,oth,,,,,,71,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00736,Beardsley Wm,Beardsley Wm,,Jensen,075,Iroquois,,40.926394,-87.935192,,,unknown,unknown,oth,,,,,,152,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00738,Oneile John,Oneile John,,Jensen,075,Iroquois,,40.929324,-87.915487,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00739,Jensen Nels,Jensen Nels,,Jensen,075,Iroquois,,40.916295,-87.898112,,,unknown,unknown,oth,,,,,,123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00740,Meents John,Meents John,,Jensen,075,Iroquois,,40.90091,-87.9187,,,unknown,unknown,oth,,,,,,134,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00741,Domby Frank,Domby Frank,,Jensen Lars,075,Iroquois,,40.908787,-87.942104,,,unknown,unknown,oth,,,,,,174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00742,Paskin Joe,Paskin Joe,,Jensen Jim,075,Iroquois,,40.900395,-87.949166,,,unknown,unknown,oth,,,,,,186,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00743,Devries Ike,Devries Ike,,Jensen Jim,075,Iroquois,,40.904152,-87.974632,,,unknown,unknown,oth,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00744,Walton F B,Walton F B,,Jensen Jim,075,Iroquois,,40.906049,-87.972237,,,unknown,unknown,oth,,,,,,167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00745,Mathy Victor,Mathy Victor,,,075,Iroquois,,40.911807,-88.000005,,,unknown,unknown,oth,,,,,,151,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00746,Waembir Frank,Waembir Frank,,,075,Iroquois,,40.898313,-87.995935,,,unknown,unknown,oth,,,,,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00747,Reynolds Tom,Reynolds Tom,,Alco Oil & Gas Corp.,075,Iroquois,,40.892921,-87.984038,,,unknown,unknown,oth,,,,,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00748,Fruin Jerry,Fruin Jerry,,Jensen Jim,075,Iroquois,,40.886293,-87.964866,,,unknown,unknown,oth,,,,,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00749,Clausen H,Clausen H,,Jensen Lars,075,Iroquois,,40.88579,-87.951482,,,unknown,unknown,oth,,,,,,188,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00750,Fruin Tom,Fruin Tom,,,075,Iroquois,,40.885205,-87.955756,,,unknown,unknown,oth,,,,,,158,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00751,Houghton,Houghton,,Jensen Lars,075,Iroquois,,40.897375,-87.960072,,,unknown,unknown,oth,,,,,,170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00752,Keck Ed,Keck Ed,,Jensen Jim,075,Iroquois,,40.885205,-87.955756,,,unknown,unknown,oth,,,,,,178,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00753,Poskin Joe,Poskin Joe,,,075,Iroquois,,40.896585,-87.928779,,,unknown,unknown,oth,,,,,,154,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00755,Poskin Joe,Poskin Joe,,,075,Iroquois,,40.886773,-87.92006,,,unknown,unknown,oth,,,,,,153,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00756,Raboin A,Raboin A,,,075,Iroquois,,40.900951,-87.890688,,,unknown,unknown,oth,,,,,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00757,Medore Lanoue Schl,Medore Lanoue Schl,,,075,Iroquois,,40.879147,-87.894696,,,unknown,unknown,oth,,,,,,149,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00758,Mulligan John,Mulligan John,,Jensen Lars,075,Iroquois,,40.875347,-87.917813,,,oil,active,well,,,,,,152,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00759,Ponton Elmer,Ponton Elmer,,Alco Oil & Gas Corp.,075,Iroquois,,40.874667,-87.913998,,,unknown,unknown,oth,,,,,,132,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00760,Meents Carl,Meents Carl,,Alco Oil & Gas Corp.,075,Iroquois,,40.884471,-87.934482,,,unknown,unknown,oth,,,,,,126,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00761,L Ed,L Ed,,Presser Joe,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00762,Allmen Fred,Allmen Fred,,Jensen Jim,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00763,Beavins R,Beavins R,,,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,206,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00764,Keck Fred,Keck Fred,,Jensen Jim,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,162,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00765,Livery Barn,Livery Barn,,Jensen Jim,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,178,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00766,Burns&Voight Garage,Burns&Voight Garage,,,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,172,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00767,Bushman E D,Bushman E D,,Jensen,075,Iroquois,,40.877359,-87.952533,,,other,dry,plug,,,,,,336,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00768,Catholic Church,Catholic Church,,Jensen,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,201,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00769,Cleary Jerry,Cleary Jerry,,Johnson Brothers,075,Iroquois,,40.875796,-87.957943,,,unknown,unknown,oth,,,,,,152,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00770,Cleary Oil Station,Cleary Oil Station,,Johnson Brothers,075,Iroquois,,40.879606,-87.955619,,,unknown,unknown,oth,,,,,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00771,Clifton & Anderson,Clifton & Anderson,,Jensen Jim,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00772,Cloke & William,Cloke & William,,Jensen Lars,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,153,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00773,Comstock Clint,Comstock Clint,,Jensen Jim,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,171,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00774,Farmers Elevator,Farmers Elevator,,Jensen Lars,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,198,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00775,Fronville Eugene,Fronville Eugene,,,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00776,Genrich Charles,Genrich Charles,,,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00778,Jensen Jens,Jensen Jens,,Jensen Lars,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,183,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00779,Hanson Hans,Hanson Hans,,Jensen Jim,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00780,Harms Andrew,Harms Andrew,,Jensen Lars,075,Iroquois,,40.881853,-87.958728,,,unknown,unknown,oth,,,,,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00781,Lemenager Art,Lemenager Art,,Jensen Jim,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00782,McCann John,McCann John,,Jensen Lars,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00784,Mulligan John,Mulligan John,,Jensen Lars,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,189,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00785,Peters Mrs,Peters Mrs,,Jensen Jim,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00786,Philips John,Philips John,,Jensen Jim,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,163,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00787,Philips & Morel H,Philips & Morel H,,,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,164,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00788,Ruckrigel,Ruckrigel,,Jensen Jim,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,154,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00789,School Dist 33,School Dist 33,,Jensen Lars,075,Iroquois,,40.877359,-87.952533,,,unknown,unknown,oth,,,,,,362,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00790,Danforth A H,Danforth A H,,Jensen Jim,075,Iroquois,,40.877693,-87.972967,,,unknown,unknown,oth,,,,,,126,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00791,Jensen Jen,Jensen Jen,,Jensen Jim,075,Iroquois,,40.883763,-87.982978,,,unknown,unknown,oth,,,,,,198,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00792,Klumker George,Klumker George,,Jensen Jim,075,Iroquois,,40.868016,-87.998565,,,unknown,unknown,oth,,,,,,85,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00793,Kuiper-Merkle,Kuiper-Merkle,,Jensen Jim,075,Iroquois,,40.855229,-87.984135,,,unknown,unknown,oth,,,,,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00794,Fruint Mrs,Fruint Mrs,,Jensen Jim,075,Iroquois,,40.869662,-87.950005,,,unknown,unknown,oth,,,,,,144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00795,George Harold,George Harold,,Jensen Lars,075,Iroquois,,40.868719,-87.960718,,,unknown,unknown,oth,,,,,,232,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00796,Meents Remmer,Meents Remmer,,Alco Oil & Gas Corp.,075,Iroquois,,40.868719,-87.960718,,,unknown,unknown,oth,,,,,,135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00797,Ortman Carl,Ortman Carl,,Jensen,075,Iroquois,,40.86905,-87.933236,,,unknown,unknown,oth,,,,,,145,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00798,Merkle Emma,Merkle Emma,,Alco Oil & Gas Corp.,075,Iroquois,,40.869924,-87.919991,,,unknown,unknown,oth,,,,,,214,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00799,Enudde Albert,Enudde Albert,,,075,Iroquois,,40.861454,-87.88506,,,unknown,unknown,oth,,,,,,144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00800,Petit Adolph Mrs,Petit Adolph Mrs,,,075,Iroquois,,40.858136,-87.888154,,,unknown,unknown,oth,,,,,,166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00801,Wadleigh School,Wadleigh School,,Jensen Lars,075,Iroquois,,40.98405,-88.104563,,,unknown,unknown,oth,,,,,,188,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00802,,,,Alco Oil & Gas Corp.,075,Iroquois,,40.996988,-88.130756,,,unknown,unknown,oth,,,,,,184,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00803,Wadlugh Cherry,Wadlugh Cherry,,Jensen Lars,075,Iroquois,,40.991097,-88.114218,,,unknown,unknown,oth,,,,,,171,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00804,Walsh Geo E,Walsh Geo E,,Jensen,075,Iroquois,,40.971159,-88.111194,,,unknown,unknown,oth,,,,,,219,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00805,Costigan John,Costigan John,,Jensen Lars,075,Iroquois,,40.984309,-88.049966,,,unknown,unknown,oth,,,,,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00806,Milks Mrs,Milks Mrs,,Jensen Jim,075,Iroquois,,40.970943,-88.046931,,,unknown,unknown,oth,,,,,,83,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00807,Seidentop Fred,Seidentop Fred,,Jenson,075,Iroquois,,40.976754,-88.032537,,,unknown,unknown,oth,,,,,,61,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00808,Mollnex,Mollnex,,Jenson Jim,075,Iroquois,,40.956192,-88.031028,,,unknown,unknown,oth,,,,,,62,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00809,Seidentop Henry,Seidentop Henry,,Jensen Jim,075,Iroquois,,40.969125,-88.046889,,,unknown,unknown,oth,,,,,,81,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00810,Walsh Rob,Walsh Rob,,Jensen,075,Iroquois,,40.959389,-88.082742,,,unknown,unknown,oth,,,,,,155,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00811,Walker School,Walker School,,Jensen,075,Iroquois,,40.952205,-88.115458,,,unknown,unknown,oth,,,,,,204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00812,Walton,Walton,,Jensen,075,Iroquois,,40.947043,-88.1031,,,unknown,unknown,oth,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00813,Leiser W,Leiser W,,Jensen Lars,075,Iroquois,,40.953719,-88.092279,,,unknown,unknown,oth,,,,,,124,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00814,Adams School,Adams School,,Jensen,075,Iroquois,,40.947977,-88.064199,,,unknown,unknown,oth,,,,,,65,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00816,Berns Andy,Berns Andy,,Jensen Jim,075,Iroquois,,40.955703,-88.028469,,,unknown,unknown,oth,,,,,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00817,Fruin Jerry,Fruin Jerry,,Jensen,075,Iroquois,,40.95351,-88.016643,,,unknown,unknown,oth,,,,,,115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00818,Schults Charles,Schults Charles,,Jensen,075,Iroquois,,40.981639,-88.002132,,,unknown,unknown,oth,,,,,,147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00819,Commings Ed,Commings Ed,,Jensen Jim,075,Iroquois,,40.9454,-88.002028,,,unknown,unknown,oth,,,,,,172,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00821,Holy Family Church,Holy Family Church,,Jensen Lars,075,Iroquois,,40.953422,-87.653884,,,unknown,unknown,oth,,,,,,188,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00822,Francoure O,Francoure O,,,075,Iroquois,,40.954539,-87.653188,,,unknown,unknown,oth,,,,,,116,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00823,Larean F S,Larean F S,,Jensen Lars,075,Iroquois,,40.953452,-87.652431,,,unknown,unknown,oth,,,,,,129,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00824,Herscher Ed,Herscher Ed,,Jensen Lars,075,Iroquois,,40.964582,-87.620415,,,unknown,unknown,oth,,,,,,89,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00831,Syrer Bill,Syrer Bill,,,075,Iroquois,,40.995076,-87.752033,,,unknown,unknown,oth,,,,,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00833,Chanor Meddie,Chanor Meddie,,Jensen Lars,075,Iroquois,,40.988229,-87.727417,,,unknown,unknown,oth,,,,,,102,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00834,Allain Charlie,Allain Charlie,,,075,Iroquois,,40.981584,-87.698207,,,unknown,unknown,oth,,,,,,116,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00835,Boron F,Boron F,,Tunks James H,075,Iroquois,,40.985483,-87.712606,,,unknown,unknown,oth,,,,,,47,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00836,Savorie E,Savorie E,,Tunks James H,075,Iroquois,,40.973896,-87.708014,,,unknown,unknown,oth,,,,,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00837,Tegge E D,Tegge E D,,,075,Iroquois,,40.970155,-87.70801,,,unknown,unknown,oth,,,,,,63,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00838,Clement Fred,Clement Fred,,"Beaumont-Erable, L.",075,Iroquois,,40.970004,-87.716374,,,unknown,unknown,oth,,,,,,43,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00840,Evangelical Church,Evangelical Church,,,075,Iroquois,,40.970476,-87.717472,,,unknown,unknown,oth,,,,,,43,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00841,Hanson Bill,Hanson Bill,,,075,Iroquois,,40.97028,-87.716378,,,unknown,unknown,oth,,,,,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00842,Hoople,Hoople,,Leveque Wm,075,Iroquois,,40.970035,-87.714193,,,unknown,unknown,oth,,,,,,44,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00843,Remmenson,Remmenson,,Jensen Lars,075,Iroquois,,40.970004,-87.716374,,,unknown,unknown,oth,,,,,,98,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00844,Schultz Will,Schultz Will,,,075,Iroquois,,40.968301,-87.719988,,,unknown,unknown,oth,,,,,,48,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00845,Tegge Ed,Tegge Ed,,,075,Iroquois,,40.96751,-87.717432,,,unknown,unknown,oth,,,,,,49,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00846,Tegge Ed-Reginer,Tegge Ed-Reginer,,,075,Iroquois,,40.952736,-87.751524,,,unknown,unknown,oth,,,,,,118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00847,Snow Fred Mrs,Snow Fred Mrs,,Jensen Lars,075,Iroquois,,40.959853,-87.712914,,,unknown,unknown,oth,,,,,,70,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00848,Forten,Forten,,Jensen Lars,075,Iroquois,,40.953635,-87.656436,,,unknown,unknown,oth,,,,,,184,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00850,Longton,Longton,,Longton-Beaverville,075,Iroquois,,40.954771,-87.655016,,,unknown,unknown,oth,,,,,,133,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00851,Maurie Fred,Maurie Fred,,Jensen Lars,075,Iroquois,,40.953643,-87.656072,,,unknown,unknown,oth,,,,,,110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00853,Genshaw Charlie,Genshaw Charlie,,Alco Oil & Gas Corp.,075,Iroquois,,40.993863,-87.823568,,,unknown,unknown,oth,,,,,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00854,Franklin Roy,Franklin Roy,,Alco Oil & Gas Corp.,075,Iroquois,,40.99694,-87.847673,,,unknown,unknown,oth,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00855,Konow John,Konow John,,Alco Oil & Gas Corp.,075,Iroquois,,40.989961,-87.884797,,,unknown,unknown,oth,,,,,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00857,School,School,,Alco Oil & Gas Corp.,075,Iroquois,,40.981863,-87.876497,,,unknown,unknown,oth,,,,,,83,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00858,Schultz Louis,Schultz Louis,,Monger,075,Iroquois,,40.989272,-87.833251,,,unknown,unknown,oth,,,,,,125,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00859,Sevearinger D V,Sevearinger D V,,Jensen Lars,075,Iroquois,,40.9765,-87.796581,,,unknown,unknown,oth,,,,,,55,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00860,Lesch Will,Lesch Will,,,075,Iroquois,,40.96557,-87.780113,,,unknown,unknown,oth,,,,,,58,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00861,Clobby School,Clobby School,,,075,Iroquois,,40.968523,-87.818535,,,unknown,unknown,oth,,,,,,104,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00862,Lucas Geo,Lucas Geo,,,075,Iroquois,,40.963119,-87.816185,,,unknown,unknown,oth,,,,,,53,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00863,Winteroth,Winteroth,,Jensen Jim,075,Iroquois,,40.960313,-87.873501,,,unknown,unknown,oth,,,,,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00864,Benjamin D R,Benjamin D R,,Jensen Lars,075,Iroquois,,40.949165,-87.871431,,,unknown,unknown,oth,,,,,,115,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00865,Wanthier Simmion,Wanthier Simmion,,,075,Iroquois,,40.953135,-87.847872,,,unknown,unknown,oth,,,,,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00866,Miller Henry,Miller Henry,,,075,Iroquois,,40.951793,-87.835427,,,unknown,unknown,oth,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00867,Tunks,Tunks,,Henrichs Wm,075,Iroquois,,40.958331,-87.823708,,,unknown,unknown,oth,,,,,,57,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00868,Holdorith John,Holdorith John,,,075,Iroquois,,40.946985,-87.818497,,,unknown,unknown,oth,,,,,,52,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00869,Demier Gilbert,Demier Gilbert,,,075,Iroquois,,40.950407,-87.813665,,,unknown,unknown,oth,,,,,,103,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00870,Leader John,Leader John,,Jensen Jim,075,Iroquois,,40.947354,-87.791862,,,unknown,unknown,oth,,,,,,81,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00871,Shroeder,Shroeder,,,075,Iroquois,,40.947757,-87.775122,,,unknown,unknown,oth,,,,,,67,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00872,Bottcher,Bottcher,,"Berns, A.",075,Iroquois,,40.989215,-87.889245,,,unknown,unknown,oth,,,,,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00875,Larooch E S,Larooch E S,,,075,Iroquois,,40.998193,-87.911679,,,unknown,unknown,oth,,,,,,87,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00877,Schultz L C,Schultz L C,,,075,Iroquois,,41.002276,-87.912717,,,unknown,unknown,oth,,,,,,112,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00878,Hasker Ed,Hasker Ed,,Jensen,075,Iroquois,,40.988612,-87.928151,,,unknown,unknown,oth,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00879,Lucow Mrs,Lucow Mrs,,Jensen Jim,075,Iroquois,,40.98799,-87.938217,,,unknown,unknown,oth,,,,,,137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00880,Lukow Bill,Lukow Bill,,,075,Iroquois,,40.987991,-87.938289,,,unknown,unknown,oth,,,,,,78,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00881,,,,Alco Oil & Gas Corp.,075,Iroquois,,40.999387,-88.000836,,,unknown,unknown,oth,,,,,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00882,Nation O,Nation O,,Jensen John,075,Iroquois,,40.973895,-87.982763,,,unknown,unknown,oth,,,,,,133,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00883,Hanson C H,Hanson C H,,Jensen Jim,075,Iroquois,,40.972615,-87.980181,,,unknown,unknown,oth,,,,,,78,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00884,Fleming Joe E,Fleming Joe E,,Jensen,075,Iroquois,,40.985091,-87.951195,,,unknown,unknown,oth,,,,,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00885,Shroeder John,Shroeder John,,,075,Iroquois,,40.984276,-87.919611,,,unknown,unknown,oth,,,,,,110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00886,Sutton Henry,Sutton Henry,,Jensen Lars,075,Iroquois,,40.965532,-87.90381,,,unknown,unknown,oth,,,,,,107,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00887,Marshal Est,Marshal Est,,Jensen Lars,075,Iroquois,,40.959097,-87.934068,,,unknown,unknown,oth,,,,,,113,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00888,Schroeder John,Schroeder John,,Jensen Lars,075,Iroquois,,40.959759,-87.953358,,,unknown,unknown,oth,,,,,,57,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00889,Brock Geo,Brock Geo,,Jensen Jim,075,Iroquois,,40.95727,-87.96449,,,unknown,unknown,oth,,,,,,58,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00890,Liggott Oley,Liggott Oley,,Jensen Jim,075,Iroquois,,40.960101,-87.987771,,,unknown,unknown,oth,,,,,,75,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00891,Topleff Burt,Topleff Burt,,Jensen Jim,075,Iroquois,,40.959369,-87.984134,,,unknown,unknown,oth,,,,,,62,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00892,Olderwade E D,Olderwade E D,,Jensen Jim,075,Iroquois,,40.954254,-88.000595,,,unknown,unknown,oth,,,,,,58,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00893,Smith Charles,Smith Charles,,Jensen Jim,075,Iroquois,,40.94514,-88.000204,,,unknown,unknown,oth,,,,,,279,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00894,Hepworth Geo,Hepworth Geo,,Jensen Jim,075,Iroquois,,40.956641,-87.97267,,,unknown,unknown,oth,,,,,,66,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00895,Leggot James,Leggot James,,Jensen,075,Iroquois,,40.956617,-87.973584,,,unknown,unknown,oth,,,,,,61,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00896,Thompson John,Thompson John,,Jensen Lars,075,Iroquois,,40.955243,-87.963036,,,unknown,unknown,oth,,,,,,73,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00897,Walton,Walton,,Jensen Jim,075,Iroquois,,40.944359,-87.94452,,,unknown,unknown,oth,,,,,,110,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00898,Brown Charlie,Brown Charlie,,Jensen Jim,075,Iroquois,,40.94361,-87.942333,,,unknown,unknown,oth,,,,,,101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00899,Shelton,Shelton,,Jensen Jim,075,Iroquois,,40.944614,-87.932774,,,unknown,unknown,oth,,,,,,80,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00900,Heller School,Heller School,,Jensen Lars,075,Iroquois,,40.951577,-87.914754,,,unknown,unknown,oth,,,,,,101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00901,Heller Bill,Heller Bill,,Jensen,075,Iroquois,,40.946243,-87.904868,,,unknown,unknown,oth,,,,,,120,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00902,Walton Hannah,Walton Hannah,,Jensen & Clifton,075,Iroquois,,40.945396,-87.915071,,,unknown,unknown,oth,,,,,,149,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00911,Rock Rd Constr,Rock Rd Constr,,,075,Iroquois,,40.574929,-88.059221,,,other,dry,plug,,,,,,328,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00914,Owings 1,Owings,1,Northern Illinois Gas Co.,075,Iroquois,,40.728993,-87.751885,,,test,plugged,plug,1229,1969-12-03,,1970-01-24,,4088,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00915,Brumshagen 4,Brumshagen,4,Northern Illinois Gas Co.,075,Iroquois,,40.785011,-87.840261,,,storage,active,oth,,,,,,3665,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00916,Hummel 1,Hummel,1,Northern Illinois Gas Co.,075,Iroquois,,40.741668,-87.824197,,,test,active,well,,,,,,3915,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00917,Taden 9,Taden,9,Northern Illinois Gas Co.,075,Iroquois,,40.757142,-87.786703,,,injection,plugged,plug,,,,1990-12-27,,3876,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00918,Harroun 1,Harroun,1,Northern Illinois Gas Co.,075,Iroquois,,40.777249,-87.882868,,,test,plugged,plug,66,1970-01-29,,1970-02-08,,4005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00924,Hungness 1,Hungness,1,Northern Illinois Gas Co.,075,Iroquois,,40.758036,-87.767388,,,test,active,well,,,,,,4005,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00925,Ahrends 1,Ahrends,1,Northern Illinois Gas Co.,075,Iroquois,,40.767382,-87.808064,,,test,active,well,,,,,,3880,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00926,Taden 10(210),Taden,10(210),Northern Illinois Gas Co.,075,Iroquois,,40.753526,-87.786205,,,storage,plugged,plug,98,1970-02-13,,1970-06-09,,3887,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00941,Clifton 201,Clifton,201,Northern Illinois Gas Co.,075,Iroquois,,40.778132,-87.806178,,,test,active,well,,,,,,3905,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00942,Martin S L 201,Martin S L,201,Northern Illinois Gas Co.,075,Iroquois,,40.786168,-87.796743,,,test,active,well,,,,,,4151,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00988,Biedenhorn Joe 9,Biedenhorn Joe,9,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.984258,-88.001595,,,test,active,well,,,,1972-06-01,,377,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00992,Laroche Trust 32,Laroche Trust,32,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.989875,-87.833931,,,test,active,well,,,,1972-07-01,,553,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00993,Classen 37,Classen,37,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.852857,-88.054383,,,test,active,well,,,,1972-07-01,,90,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00994,Rudin 1,Rudin,1,Peoples Gas & Coke Co.,075,Iroquois,,40.52918,-87.936175,,,test,active,well,,,,1972-08-01,,490,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00995,Niemann 1,Niemann,1,Peoples Gas & Coke Co.,075,Iroquois,,40.571256,-87.997297,,,test,active,well,,,,1972-08-01,,339,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00996,Mumm 1,Mumm,1,Peoples Gas & Coke Co.,075,Iroquois,,40.527644,-87.821287,,,test,active,well,,,,1972-08-01,,545,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00997,Winger 1,Winger,1,Peoples Gas & Coke Co.,075,Iroquois,,40.531071,-87.764994,,,test,active,well,,,,1972-08-01,,548,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00998,Rudin Ben 1,Rudin Ben,1,Peoples Gas & Coke Co.,075,Iroquois,,40.568273,-87.938449,,,test,active,well,,,,1972-08-01,,365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-00999,Rentsch 1,Rentsch,1,Peoples Gas & Coke Co.,075,Iroquois,,40.528848,-87.884359,,,test,active,well,,,,1972-08-01,,523,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01000,Shuper 1,Shuper,1,Peoples Gas & Coke Co.,075,Iroquois,,40.621513,-87.824195,,,test,active,well,,,,1972-08-01,,418,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01001,McCray 1,McCray,1,Peoples Gas & Coke Co.,075,Iroquois,,40.573562,-87.829306,,,test,active,well,,,,1972-08-01,,458,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01002,Luebchow 1,Luebchow,1,Peoples Gas Light & Coke Co.,075,Iroquois,,40.615266,-87.940424,,,test,active,well,,,,1972-08-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01003,Iroquois Co Hunt 40,Iroquois Co Hunt,40,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.994173,-87.598893,,,test,active,well,,,,1972-08-01,,698,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01004,Braden John 1,Braden John,1,Peoples Gas & Coke Co.,075,Iroquois,,40.603402,-87.720908,,,test,active,well,,,,1972-08-01,,510,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01005,Morts Stephen 1,Morts Stephen,1,Peoples Gas & Coke Co.,075,Iroquois,,40.574867,-87.731513,,,test,active,well,,,,1972-08-01,,461,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01006,Shue 1,Shue,1,Peoples Gas & Coke Co.,075,Iroquois,,40.61551,-87.998122,,,test,active,well,,,,1972-08-01,,875,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01007,Neven 21,Neven,21,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.944772,-87.88583,,,test,active,well,,,,1972-08-01,,518,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01008,Classen 37A,Classen,37A,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.852788,-88.054425,,,test,active,well,,,,1972-07-01,,403,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01009,Lockhart 1,Lockhart,1,Peoples Gas & Coke Co.,075,Iroquois,,40.575063,-87.641757,,,test,active,well,,,,1972-08-01,,523,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01010,Totheroh 1,Totheroh,1,Peoples Gas & Coke Co.,075,Iroquois,,40.537993,-87.597224,,,test,active,well,,,,1972-08-01,,660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01011,Scherer 1,Scherer,1,Peoples Gas & Coke Co.,075,Iroquois,,40.522889,-87.548423,,,test,active,well,,,,1972-08-01,,659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01012,Sumner 1,Sumner,1,Peoples Gas & Coke Co.,075,Iroquois,,40.689389,-87.545093,,,test,active,well,,,,1972-08-01,,386,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01013,Handy 1,Handy,1,Peoples Gas & Coke Co.,075,Iroquois,,40.655624,-87.592642,,,test,active,well,,,,1972-08-01,,339,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01014,"Williams, Dorothy 1","Williams, Dorothy",1,Peoples Gas & Coke Co.,075,Iroquois,,40.654634,-87.658712,,,test,active,well,,,,1972-08-01,,364,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01015,Keen 1,Keen,1,Peoples Gas & Coke Co.,075,Iroquois,,40.632475,-87.56235,,,test,active,well,,,,1972-08-01,,398,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01016,Anderson 1,Anderson,1,Peoples Gas & Coke Co.,075,Iroquois,,40.603959,-87.647702,,,test,active,well,,,,1972-08-01,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01017,Harling 54,Harling,54,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.941497,-88.007595,,,test,active,well,,,,1972-08-01,,347,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01018,Wilson Harley 44,Wilson Harley,44,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.991589,-87.656054,,,test,active,well,,,,1972-08-01,,685,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01019,Sterrenberg 22,Sterrenberg,22,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.946777,-87.828056,,,test,active,well,,,,1972-08-01,,593,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01021,Lukow Bros 10,Lukow Bros,10,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.989221,-87.943795,,,test,active,well,,,,1972-09-01,,482,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01022,Konow John 38,Konow John,38,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.991946,-87.885915,,,test,active,well,,,,1974-09-01,,559,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01023,Koester 50,Koester,50,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.810314,-87.996279,,,test,active,well,,,,1972-09-01,,624,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01024,Fielding 1,Fielding,1,Peoples Gas & Coke Co.,075,Iroquois,,40.577946,-87.535086,,,test,active,well,,,,1972-09-01,,519,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01025,Stuckey 36,Stuckey,36,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.904131,-87.767813,,,test,active,well,,,,1972-09-01,,760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01026,McCord 42,McCord,42,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.944851,-87.711287,,,test,active,well,,,,1972-09-01,,722,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01027,Poskin 47,Poskin,47,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.899565,-87.943032,,,test,active,well,,,,1972-09-01,,495,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01028,Nichoalds 70,Nichoalds,70,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.68437,-87.936449,,,test,active,well,,,,1972-10-01,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01029,Smith 69,Smith,69,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.679207,-87.983946,,,test,active,well,,,,1972-10-01,,276,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01030,Nagele 61,Nagele,61,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.73355,-87.535985,,,test,active,well,,,,1972-09-01,,290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01031,Swartz 1,Swartz,1,Peoples Gas & Coke Co.,075,Iroquois,,40.576156,-87.597534,,,test,active,well,,,,1972-10-01,,505,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01032,Layden Richard 1,Layden Richard,1,Peoples Gas & Coke Co.,075,Iroquois,,40.491794,-87.63266,,,test,active,well,,,,1972-09-01,,616,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01033,Jansen 1,Jansen,1,Peoples Gas & Coke Co.,075,Iroquois,,40.618099,-87.722396,,,test,active,well,,,,1972-11-01,,415,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01034,Sterrenberg 45,Sterrenberg,45,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.951966,-87.599417,,,test,active,well,,,,1972-10-01,,750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01035,Pruitt 1,Pruitt,1,Peoples Gas & Coke Co.,075,Iroquois,,40.559866,-87.692207,,,test,active,well,,,,1972-10-01,,423,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01037,Delamore 1,Delamore,1,Peoples Gas & Coke Co.,075,Iroquois,,40.532647,-88.115759,,,test,active,well,,,,1972-10-01,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01038,Ballinger 1,Ballinger,1,Peoples Gas & Coke Co.,075,Iroquois,,40.530971,-88.0012,,,test,active,well,,,,1972-10-01,,460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01039,Dodd 1,Dodd,1,Peoples Gas & Coke Co.,075,Iroquois,,40.55644,-87.975748,,,test,active,well,,,,1972-10-01,,410,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01040,Maxwell 1,Maxwell,1,Peoples Gas & Coke Co.,075,Iroquois,,40.530276,-87.974497,,,test,active,well,,,,1972-10-01,,425,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01041,Pruitt 2,Pruitt,2,Peoples Gas & Coke Co.,075,Iroquois,,40.560125,-87.711742,,,test,active,well,,,,1972-11-01,,428,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01042,Roeder 1,Roeder,1,Peoples Gas & Coke Co.,075,Iroquois,,40.614721,-88.067442,,,test,active,well,,,,1972-11-01,,946,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01043,Glover 1,Glover,1,Peoples Gas & Coke Co.,075,Iroquois,,40.630853,-87.71134,,,test,active,well,,,,1972-11-01,,395,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01044,Webster 74,Webster,74,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.774982,-87.604919,,,test,active,well,,,,1972-10-01,,255,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01045,Natl Realty Inest 72-20,Natl Realty Inest 72-20,,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.943794,-87.943489,,,test,active,well,,,,1972-11-01,,500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01046,Neal 27,Neal,27,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.90187,-87.712474,,,test,active,well,,,,1972-11-01,,800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01047,Whitman 56,Whitman,56,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.909953,-88.127404,,,test,active,well,,,,1972-11-01,,480,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01048,Eimen 25,Eimen,25,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.853678,-87.999161,,,test,active,well,,,,1972-12-01,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01051,Benson 1,Benson,1,Peoples Gas & Coke Co.,075,Iroquois,,40.648224,-88.073646,,,test,active,well,,,,1972-12-01,,929,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01052,Leonard 67,Leonard,67,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.859119,-87.767758,,,test,active,well,,,,1973-01-01,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01053,Peters Pearl O 39,Peters Pearl O,39,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.858389,-87.826433,,,test,active,well,,,,1973-01-01,,820,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01054,Patnaude 29,Patnaude,29,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.855147,-87.884819,,,test,active,well,,,,1973-01-01,,740,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01055,Sparenberg 59,Sparenberg,59,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.808956,-88.066304,,,test,active,well,,,,1973-01-01,,524,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01056,Blackwood 33,Blackwood,33,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.897935,-88.000307,,,test,active,well,,,,1973-01-01,,520,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01059,Anderson 63,Anderson,63,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.894212,-87.530804,,,test,active,well,,,,1973-01-01,,849,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01060,McCarty 65,McCarty,65,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.865072,-87.553154,,,test,active,well,,,,1973-02-01,,857,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01061,Coney 71,Coney,71,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.82298,-87.614854,,,test,active,well,,,,1973-02-01,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01062,Disosway 66,Disosway,66,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.821061,-87.535897,,,test,active,well,,,,1973-02-01,,860,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01064,Johnson 68,Johnson,68,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.673484,-88.107977,,,test,active,well,,,,1973-03-01,,814,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01065,Burton 62,Burton,62,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.732046,-87.593527,,,test,active,well,,,,1973-02-01,,360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01066,Iroquois Co 76,Iroquois Co,76,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.688702,-87.591991,,,test,active,well,,,,1973-02-01,,413,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01067,Eastburn 80,Eastburn,80,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.774701,-87.652738,,,test,active,well,,,,1973-03-01,,376,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01072,Zeedyk 55,Zeedyk,55,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.7203,-88.114544,,,test,active,well,,,,1974-03-01,,850,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01073,Kirkham 64,Kirkham,64,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.771161,-88.107355,,,test,active,well,,,,1973-03-01,,790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01074,Frerichs 31,Frerichs,31,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.764655,-87.999932,,,test,active,well,,,,1973-03-01,,730,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01075,Truitt 52,Truitt,52,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.765093,-88.04976,,,test,active,well,,,,1973-03-01,,726,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01076,Olson 73A,Olson,73A,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.677954,-88.046005,,,test,active,well,,,,1973-03-01,,818,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01077,Schmole 57A,Schmole,57A,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.714335,-88.059352,,,test,active,well,,,,1973-04-01,,780,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01079,Shrimplin 72A,Shrimplin,72A,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.777125,-87.545258,,,test,active,well,,,,1973-05-01,,270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01080,"Minier, P. W. Tr. 72-84","Minier, P. W. Tr.",72-84,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.685173,-87.657001,,,test,active,well,,,,1973-04-01,,440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01081,Henrichs 82,Henrichs,82,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.681607,-87.88644,,,test,active,well,,,,1973-04-01,,850,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01082,Gibson 81,Gibson,81,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.722189,-88.007374,,,test,active,well,,,,1973-04-01,,870,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01083,Duis 75,Duis,75,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.685919,-87.711295,,,test,active,well,,,,1973-04-01,,246,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01084,Johnson 83,Johnson,83,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.687241,-87.651331,,,test,active,well,,,,1973-05-01,,331,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01085,Zumwalt 72,Zumwalt,72,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.791957,-87.535886,,,test,active,well,,,,1973-04-01,,150,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01086,Gingrich 79,Gingrich,79,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.906416,-87.652295,,,test,active,well,,,,1973-05-01,,802,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01087,Buchan 43,Buchan,43,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.949516,-87.649837,,,test,active,well,,,,1973-05-01,,775,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01088,Baron 60,Baron,60,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.985006,-87.713237,,,test,active,well,,,,1973-05-01,,674,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01089,Loveless 51,Loveless,51,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.951955,-87.541352,,,test,active,well,,,,1973-05-01,,760,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01090,Iroquois Co Hunt 41,Iroquois Co Hunt,41,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.99533,-87.543054,,,test,active,well,,,,1973-05-01,,701,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01091,Schroeder 35,Schroeder,35,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.948141,-87.77362,,,test,active,well,,,,1973-05-01,,620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01093,Lamoue Philip 46,Lamoue Philip,46,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.906894,-87.885404,,,test,active,well,,,,1973-05-01,,602,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01094,Weber 23,Weber,23,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.855386,-87.942176,,,test,active,well,,,,1973-05-01,,700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-01095,Meister Andrew 15,Meister Andrew,15,"Hydrocarbon Survey, Inc.",075,Iroquois,,40.880792,-88.120747,,,test,active,well,,,,1973-05-01,,450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21120,Costigan E O-1,Costigan E,O-1,Natural Gas Pipeline Co. of America,075,Iroquois,,40.984018,-88.074856,,,test,plugged,plug,1031,1973-11-27,,1974-01-22,,525,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21121,35,35,,IL Central R R,075,Iroquois,,40.767571,-87.995768,,,unknown,unknown,oth,,,,1900-01-01,,1745,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21124,Wadleigh A O-1,Wadleigh A,O-1,Natural Gas Pipeline Co. of America,075,Iroquois,,40.991336,-88.079769,,,test,active,well,,,,,,504,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21137,FANNING 1,FANNING,1,"Gordon, John D.",075,Iroquois,,40.594458,-87.824705,,,other,dry,plug,,,,1975-04-29,,840,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21139,Littell 201,Littell,201,Northern Illinois Gas Co.,075,Iroquois,,40.818103,-87.850023,,,test,active,well,,,,,,3930,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21142,Warns 1,Warns,1,"Botts, Elton M. & Assoc.",075,Iroquois,,40.696395,-87.985925,,,other,dry,plug,,,,1975-07-22,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21288,White O-1,White,O-1,Natural Gas Pipeline Co. of America,075,Iroquois,,40.991696,-88.065268,,,test,active,well,2404,1976-05-27,,1976-08-19,,545,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21292,Garfield Wm 2,Garfield Wm,2,,075,Iroquois,,40.721443,-87.684109,,,test,active,well,,,,1973-05-01,,113,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21382,"Jones, Jim","Jones, Jim",,"Clark, Richard J.",075,Iroquois,,40.826269,-87.750011,,,unknown,unknown,oth,75898,1978-11-08,,1978-06-24,,132,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21383,"Monical, Ralph","Monical, Ralph",,"Clark, Richard J.",075,Iroquois,,40.817022,-87.755014,,,unknown,unknown,oth,80931,1978-11-08,,1978-10-23,,158,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21385,"Sebring, Gae 1","Sebring, Gae",1,"Jensen, Ken",075,Iroquois,,40.803129,-87.748858,,,unknown,unknown,oth,89415,1974-11-26,,1974-09-10,,137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21386,"Kottkam, Jerry 1","Kottkam, Jerry",1,"Bolliger, J. & Sons",075,Iroquois,,40.80409,-87.744441,,,unknown,unknown,oth,89333,1979-09-21,,1979-09-21,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-21546,Meyer 1,Meyer,1,Eaton Well Drlg. Co.,075,Iroquois,,40.594266,-87.825354,,,other,dry,plug,18049,1982-02-17,,1982-10-14,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-22834,Thompson,Thompson,,Wehling Well Works Inc.,075,Iroquois,,40.995617,-87.526547,,,test,active,well,,,,1987-09-15,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-22835,MVEast5,MVEast5,,ISGS,075,Iroquois,,40.523888,-87.526379,,,unknown,unknown,oth,,,,1994-08-25,,338,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23152,"Walton, John & Nola","Walton, John & Nola",,IL State Geological Survey,075,Iroquois,,40.588303,-88.050844,,,test,active,well,,,,2001-11-05,,13,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23155,"Rosenberger, Arthur","Rosenberger, Arthur",,IL State Geological Survey,075,Iroquois,,40.584738,-87.656844,,,test,active,well,,,,2001-11-13,,9,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23156,Legris,Legris,,IL State Geological Survey,075,Iroquois,,40.873427,-88.035141,,,test,active,well,,,,2001-11-02,,21,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23157,"Gagnon, John","Gagnon, John",,IL State Geological Survey,075,Iroquois,,40.874969,-87.659609,,,test,active,well,,,,2001-11-05,,6,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23196,Harling 48,Harling,48,,075,Iroquois,,40.902902,-87.827462,,,test,active,well,,,,,,260,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23199,Wadleigh Lee,Wadleigh Lee,,Anderson,075,Iroquois,,40.987811,-88.112307,,,oil,active,well,,,,,,1340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23684,"Goldenstien, Gloria","Goldenstien, Gloria",,IL State Geological Survey,075,Iroquois,,40.797114,-87.977659,,,test,active,well,,,,,,28,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23685,Danforth Township,Danforth Township,,IL State Geological Survey,075,Iroquois,,40.817982,-87.988645,,,test,active,well,,,,2007-10-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23691,Mann MF-1,Mann,MF-1,IL State Geological Survey,075,Iroquois,,40.761816,-87.981101,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23692,Mann MF-2,Mann,MF-2,IL State Geological Survey,075,Iroquois,,40.762385,-87.979889,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23693,Adams AF-1,Adams,AF-1,IL State Geological Survey,075,Iroquois,,40.792108,-87.96871,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23713,Markgraf Stone Co. B-2-96,Markgraf Stone Co.,B-2-96,Raimonde & Sons,075,Iroquois,,40.904334,-88.084225,,,test,active,well,,,,,,216,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23757,Boring DAN11-01A,Boring,DAN11-01A,IL State Geological Survey,075,Iroquois,,40.822,-88.989,,,test,active,well,,,,2011-04-29,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23758,Boring DAN11-01B,Boring,DAN11-01B,IL State Geological Survey,075,Iroquois,,40.8225,-88.989,,,test,active,well,,,,,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23759,Boring DAN11-02A,Boring,DAN11-02A,IL State Geological Survey,075,Iroquois,,40.822,-88.989,,,test,active,well,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23760,Boring DAN 11-02B,Boring,DAN 11-02B,IL State Geological Survey,075,Iroquois,,40.8222,-88.989,,,test,active,well,,,,,,19,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23948,MRAP1-14 Bor. 1,MRAP1-14,Bor. 1,IL State Geological Survey,075,Iroquois,,40.647809,-87.651068,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23949,MRAP1-14 Bor. 2,MRAP1-14,Bor. 2,IL State Geological Survey,075,Iroquois,,40.93562,-87.59319,,,test,active,well,,,,,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23950,MRAP1-14 Bor 3,MRAP1-14,Bor 3,IL State Geological Survey,075,Iroquois,,40.92843,-87.94896,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23951,MRAP1-14 Bor. 4,MRAP1-14,Bor. 4,IL State Geological Survey,075,Iroquois,,40.983413,-87.790236,,,test,active,well,,,,,,25,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23952,MRAP1-14 Bor. 6,MRAP1-14,Bor. 6,IL State Geological Survey,075,Iroquois,,40.936,-87.593,,,test,active,well,,,,,,20,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23953,MRAP1-14 Bor. 7,MRAP1-14,Bor. 7,IL State Geological Survey,075,Iroquois,,40.825872,-87.653336,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23954,MRAP1-14 9,MRAP1-14,9,IL State Geological Survey,075,Iroquois,,40.6972,-87.52629,,,test,active,well,,,,,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-23957,MRAP1-14 Bor. 14,MRAP1-14,Bor. 14,IL State Geological Survey,075,Iroquois,,40.518995,-87.585232,,,test,active,well,,,,,,15,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-24309,Mann Farm MF-1,Mann Farm,MF-1,,075,Iroquois,,40.8221,-87.9894,,,test,active,well,,,,,,30,0,Illinois State Geological Survey (ILOIL),0
+IL,12-075-24310,Mann Farm MF-2,Mann Farm,MF-2,,075,Iroquois,,40.8221,-87.9876,,,test,active,well,,,,,,19,0,Illinois State Geological Survey (ILOIL),0

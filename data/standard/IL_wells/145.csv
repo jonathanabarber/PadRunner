@@ -1,0 +1,618 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+IL,12-145-00001,Helms 1,Helms,1,Young Oil & Refining,145,Perry,,38.127195,-89.277144,,,other,dry,plug,,,,1934-01-01,,1191,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-00012,Warren Max 1,Warren Max,1,Leschen Oil Co,145,Perry,,38.09374,-89.292213,,,unknown,unknown,oth,,,,1912-01-01,,1540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-00041,Dry Sophia,Dry Sophia,,Midvalley Oil Co,145,Perry,,38.057514,-89.347991,,,unknown,unknown,oth,,,,1900-01-01,,1660,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-00043,Harris 1,Harris,1,Midvalley Oil Co,145,Perry,,38.048096,-89.327512,,,unknown,unknown,oth,,,,1911-10-31,,1364,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-00078,Halliday Estate,Halliday Estate,,IL Central Coal & Salt,145,Perry,,38.033529,-89.250197,,,unknown,unknown,oth,,,,1903-01-01,,3600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-00101,Finley D T 1,Finley D T,1,DuQuoin Land & Farming,145,Perry,,37.997314,-89.202599,,,other,dry,plug,,,,1910-01-01,,1465,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-00133,Ward J H,Ward J H,,OHIO OIL CO.,145,Perry,,38.029305,-89.277121,,,unknown,unknown,oth,,,,,,1597,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-00792,Huggins D9,Huggins,D9,Truax Traer Coal Co.,145,Perry,,38.016867,-89.294038,,,unknown,unknown,oth,,,,1929-01-01,,50,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-01952,Forester J H 1,Forester J H,1,Forester J H,145,Perry,,38.03347,-89.242106,,,unknown,unknown,oth,,,,1937-01-01,,1486,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-01953,Roe C H Jr 1,Roe C H Jr,1,OHIO OIL CO.,145,Perry,,38.069357,-89.372111,,,unknown,unknown,oth,,,,1931-06-01,,1433,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-01994,Harska 1,Harska,1,Sooner Production,145,Perry,,38.166804,-89.473421,,,other,dry,plug,,,,1939-01-01,,1580,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-01996,Perfection Coal 1,Perfection Coal,1,Eason Oil Co.,145,Perry,,38.004731,-89.227828,,,other,dry,plug,,,,1938-01-01,,1828,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-01997,Kimzey W R,Kimzey W R,,Simmel L C Etal,145,Perry,,38.115326,-89.245155,,,other,dry,plug,,,,1938-01-01,,1584,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-01998,Provart 1,Provart,1,"Fields, Bert, Etal",145,Perry,,38.054111,-89.190468,,,other,dry,plug,,,,1938-01-01,,2636,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02002,Rheinecker 1,Rheinecker,1,"Blankenship, G.H.",145,Perry,,38.041984,-89.527974,,,other,dry,plug,,,,1939-07-01,,1349,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02007,Brostmeyer,Brostmeyer,,Gilliam Drilling Company,145,Perry,,38.121994,-89.447462,,,unknown,unknown,oth,,,,,,1610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02010,Broleman 1,Broleman,1,Kingwood Oil Co.,145,Perry,,38.17118,-89.23592,,,other,dry,plug,,,,1939-09-01,,1703,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02012,Bejma 1,Bejma,1,"Perry Oil Co., Inc.",145,Perry,,38.178255,-89.260473,,,other,dry,plug,48990,1992-09-23,,1992-11-09,,3001,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02014,"Bruns, H. 1","Bruns, H.",1,Magnolia Petroleum Company,145,Perry,,38.180531,-89.417025,,,other,dry,plug,,,,1940-03-01,,1671,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02016,Kimsey 1,Kimsey,1,"Simmel, Louis C.",145,Perry,,38.096399,-89.270295,,,other,dry,plug,,,,1939-01-01,,1581,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02017,Truax-Traer Coal 1,Truax-Traer Coal,1,"Adkins, E. S.",145,Perry,,38.058034,-89.273128,,,other,dry,plug,,,,1939-10-01,,1610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02018,Harris John 1,Harris John,1,DuQuoin Oil,145,Perry,,38.050811,-89.326304,,,unknown,unknown,oth,,,,1930-01-01,,1361,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02023,Coen J O 1,Coen J O,1,"Slagter, Arthur J., Jr.",145,Perry,,38.028739,-89.207058,,,other,dry,plug,,,,1946-07-01,,1739,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02024,Hahn Estate 1,Hahn Estate,1,Magnolia Petroleum Company,145,Perry,,37.964651,-89.309779,,,other,dry,plug,822,1945-06-07,,1945-06-20,,2008,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02025,United Elec Coal 1,United Elec Coal,1,Amerada Pet. Corp.,145,Perry,,37.992834,-89.300875,,,other,dry,plug,,,,1938-01-01,,1769,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02026,Orange Bird 1,Orange Bird,1,Producers Pipeline Company,145,Perry,,38.09139,-89.365203,,,other,dry,plug,,,,1948-08-01,,1575,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02027,Harris 3,Harris,3,Midvalley Oil Co,145,Perry,,38.047167,-89.326376,,,unknown,unknown,oth,,,,1912-01-01,,1580,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02029,Marlow Raymond 1,Marlow Raymond,1,Kingwood Oil Co.,145,Perry,,38.087426,-89.314088,,,other,dry,plug,,,,1941-07-01,,1608,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02030,Miller F Mark 1,Miller F Mark,1,"McBride, W. C. Inc.",145,Perry,,38.060339,-89.257142,,,other,dry,plug,,,,1942-07-01,,1620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02031,Marlow S C 1,Marlow S C,1,"Texas Company, The",145,Perry,,38.098538,-89.314188,,,other,dry,plug,,,,1944-09-01,,1688,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02032,"Malinski, W. 1","Malinski, W.",1,"Texas Company, The",145,Perry,,38.113033,-89.260856,,,other,dry,plug,,,,1942-06-01,,3087,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02033,Majewski 1,Majewski,1,"Thor Petroleum, Inc.",145,Perry,,38.116973,-89.212787,,,other,dry,plug,37674,1985-12-20,,1940-08-01,,3185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02034,"Matlavish, J. 1","Matlavish, J.",1,"Texas Co., The",145,Perry,,38.136372,-89.267706,,,other,dry,plug,236,1943-02-16,,1943-03-19,,4119,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02035,Chapman Oliver 1,Chapman Oliver,1,"Illinois Exploration, Inc.",145,Perry,,38.154656,-89.307892,,,other,dry,plug,,,,1942-03-01,,1731,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02036,Malinski 1,Malinski,1,"Blankenship, G.H.",145,Perry,,38.169217,-89.26755,,,other,dry,plug,,1940-11-04,,1940-11-01,,1337,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02037,Schubert J A-1,Schubert J,A-1,Shell Oil Company,145,Perry,,38.158719,-89.285199,,,other,dry,plug,,,,1942-03-01,,3014,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02038,Bathon Estate 1,Bathon Estate,1,"Blankenship, G.H.",145,Perry,,38.179293,-89.304325,,,other,dry,plug,,,,1940-11-01,,1325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02039,Prusacki Katie 1,Prusacki Katie,1,Thompson Drilling Company,145,Perry,,38.182063,-89.265106,,,unknown,plugged,plug,,,,1940-11-01,,1303,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02040,Suchomski M 1,Suchomski M,1,Sohio Petroleum Company,145,Perry,,38.206892,-89.344111,,,other,dry,plug,,,,1944-07-01,,1444,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02041,Eiffert M 1,Eiffert M,1,The Texas Company,145,Perry,,38.136363,-89.254077,,,other,dry,plug,,,,1943-07-01,,1597,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02042,Roundtree 1,Roundtree,1,"Broadus, J. J.",145,Perry,,38.141993,-89.231987,,,other,dry,plug,,,,1939-08-01,,1419,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02043,Bagwell J H 1,Bagwell J H,1,Harsh James N,145,Perry,,38.146049,-89.220634,,,other,dry,plug,,,,1942-06-01,,1368,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02044,Gee Knox 1,Gee Knox,1,Big Chief Drilling,145,Perry,,38.141208,-89.182789,,,other,dry,plug,,,,1943-10-01,,1674,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02045,George Herbert H 1,George Herbert H,1,"Blankenship, G.H.",145,Perry,,38.161566,-89.179904,,,other,dry,plug,,,,1941-11-01,,1613,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02046,"Majewski, Anna 1","Majewski, Anna",1,Magnolia Petroleum Company,145,Perry,,38.164311,-89.192543,,,oil,plugged,plug,,1942-03-25,,1942-04-28,,1140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02047,"Restoff, William 1","Restoff, William",1,Magnolia Petroleum Company,145,Perry,,38.173835,-89.15888,,,other,dry,plug,,1942-07-08,,1942-07-01,,1904,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02048,Wyciskalla Nicholas 1,Wyciskalla Nicholas,1,"Blankenship, G.H.",145,Perry,,38.192564,-89.174008,,,other,dry,plug,,,,1942-03-01,,1703,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02049,"Eater, Harold 1","Eater, Harold",1,"Baldridge, N. A.",145,Perry,,38.189663,-89.239433,,,other,dry,plug,3333,1956-09-07,,1956-09-12,,1625,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02050,Walden E C 1,Walden E C,1,Collins Brothers Oil Company,145,Perry,,38.19693,-89.250937,,,other,dry,plug,,,,1947-06-01,,1355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02051,Schwind J W 1,Schwind J W,1,The Texas Company,145,Perry,,38.200617,-89.23917,,,other,dry,plug,,,,1945-11-01,,1646,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02107,,,,Sohio Petroleum Company,145,Perry,,38.113487,-89.261484,,,unknown,unknown,oth,,,,,,208,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02138,Eater Alva 1,Eater Alva,1,"Zicos, George",145,Perry,,38.185493,-89.180966,,,other,dry,plug,,,,1952-03-01,,1254,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02139,Toedte Comm 1,Toedte Comm,1,Brains & Wheelock,145,Perry,,38.082047,-89.325631,,,other,dry,plug,,,,1955-05-01,,1587,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02140,Spenger 1,Spenger,1,"Beadleston, John",145,Perry,,38.106152,-89.25241,,,other,dry,plug,,,,1955-06-01,,1618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02141,Montgomery Community 1,Montgomery Community,1,"Brians, Robin H.",145,Perry,,38.074691,-89.321105,,,other,dry,plug,,,,1955-08-01,,1426,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02142,Traux-Traer Coal 1,Traux-Traer Coal,1,Barwell G A,145,Perry,,38.060314,-89.546172,,,other,dry,plug,,,,1955-08-01,,2765,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02143,Nowakowski Frank 1,Nowakowski Frank,1,"Rutherford, Homer",145,Perry,,38.182249,-89.269757,,,other,dry,plug,,,,1955-10-01,,1312,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02144,"Shotte, Roy 1","Shotte, Roy",1,"Strickland, Frank L.",145,Perry,,38.13631,-89.565752,,,other,dry,plug,,,,1955-10-01,,2630,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02145,Truax-Naumer 1,Truax-Naumer,1,"Duncan, Walter",145,Perry,,38.050701,-89.319368,,,other,dry,plug,,,,1955-11-01,,1585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02146,Mathis 1,Mathis,1,Kimzey Charles A,145,Perry,,38.173223,-89.428253,,,other,dry,plug,,,,1955-12-01,,1500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02147,JENKEL 1,JENKEL,1,"Miller, Gene, Inc.",145,Perry,,38.153031,-89.433259,,,other,dry,plug,,,,1955-12-01,,2863,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02148,Roznowski Walter 1,Roznowski Walter,1,Whittaker H L,145,Perry,,38.162056,-89.267727,,,other,dry,plug,,,,1955-12-01,,1137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02149,Ervin Mathew 1,Ervin Mathew,1,"Lowery, Robert D.",145,Perry,,38.174192,-89.537378,,,other,dry,plug,,,,1955-12-01,,1375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02150,Liszewski Peter 1,Liszewski Peter,1,Higgins&Whittinghill,145,Perry,,38.20573,-89.191987,,,other,dry,plug,,,,1956-03-01,,1667,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02151,Shurtz-Philbrick 1,Shurtz-Philbrick,1,"Robison, H. F.",145,Perry,,38.146902,-89.21716,,,other,dry,plug,,,,1956-02-01,,1530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02153,Stein Mamie 1,Stein Mamie,1,"Dunnill, John E.",145,Perry,,38.141763,-89.263092,,,oil,active,well,,,,1956-05-01,,1600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02154,Casner-Duncan 1,Casner-Duncan,1,"Rutherford, Homer",145,Perry,,38.17673,-89.269816,,,other,dry,plug,,,,1956-05-01,,1319,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02155,"BECK, W 1","BECK, W",1,Kohlbrecker Joe,145,Perry,,38.146792,-89.535428,,,other,dry,plug,,,,1956-04-01,,2714,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02156,Eater 1,Eater,1,"Bradshaw, J. R.",145,Perry,,38.190974,-89.185153,,,other,dry,plug,,,,1956-05-01,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02157,L M & O Motor Co. 1,L M & O Motor Co.,1,Little Wabash Oil Co.,145,Perry,,38.188303,-89.288136,,,other,dry,plug,,,,1956-07-01,,1512,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02158,Blythe William L 1,Blythe William L,1,"Zicos, George",145,Perry,,38.161433,-89.207686,,,other,dry,plug,,,,1956-07-01,,1332,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02160,Dalman John 2,Dalman John,2,"Zicos, George",145,Perry,,38.161238,-89.211603,,,other,dry,plug,,,,1956-08-07,,1181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02161,"Brown, Gilbert Etal 1","Brown, Gilbert Etal",1,"Lindsay, Theodore R.",145,Perry,,38.021042,-89.142626,,,other,dry,plug,,,,1956-08-21,,2783,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02162,Thompson Leonard 1,Thompson Leonard,1,"Gentles, Albert",145,Perry,,38.185007,-89.341658,,,other,dry,plug,,,,1956-06-01,,1400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02163,Schwind J W 1,Schwind J W,1,"Self, Eddie M.",145,Perry,,38.198795,-89.239211,,,other,dry,plug,,,,1956-06-01,,1365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02164,Cizick 1-B,Cizick,1-B,Whittaker & Boswell,145,Perry,,38.162175,-89.272472,,,other,dry,plug,,,,1956-06-01,,1342,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02165,Wiepiewski Leo 1,Wiepiewski Leo,1,"Zicos, George",145,Perry,,38.170741,-89.195775,,,other,dry,plug,,,,1956-07-01,,1355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02166,Reidelberger-Greer 1,Reidelberger-Greer,1,"Zicos, George",145,Perry,,38.163349,-89.212255,,,other,dry,plug,,,,1956-07-29,,1344,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02167,Matlavish Adam 1,Matlavish Adam,1,"Strickland, Frank L.",145,Perry,,38.130835,-89.265414,,,other,dry,plug,,,,1956-07-01,,1340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02168,Luchinski John 1,Luchinski John,1,March Drilling Co.,145,Perry,,38.15774,-89.174303,,,other,dry,plug,,,,1956-09-01,,1302,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02169,Diagger Antoine 1,Diagger Antoine,1,"Dunnill, John F.",145,Perry,,38.143673,-89.265392,,,other,dry,plug,,,,1956-09-01,,1491,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02170,Crawford William K 1,Crawford William K,1,National Associated Petroleum Co.,145,Perry,,38.003853,-89.362138,,,test,plugged,plug,,,,1956-10-01,,1732,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02171,Dalman John 1,Dalman John,1,"Zicos, George",145,Perry,,38.16148,-89.209993,,,other,dry,plug,,,,1956-09-01,,1175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02172,Malan Alfred Comm 1,Malan Alfred Comm,1,"Stelle, John Associates",145,Perry,,38.126866,-89.224568,,,other,dry,plug,,,,1956-11-01,,1511,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02173,Murry C E 1,Murry C E,1,National Associated Petroleum Co.,145,Perry,,38.06836,-89.126707,,,test,plugged,plug,,,,1956-11-01,,2850,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02174,Terry Leona 1,Terry Leona,1,National Associated Petroleum Co.,145,Perry,,38.149284,-89.270083,,,other,dry,plug,,,,1956-12-01,,1588,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02175,Kaul 1,Kaul,1,"Obering, Earnest A.",145,Perry,,38.199581,-89.29737,,,oil,active,well,,,,1957-01-02,,4044,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02177,Sherman 1,Sherman,1,"Carter, James E.",145,Perry,,38.122332,-89.199077,,,other,dry,plug,,,,1956-12-01,,1471,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02180,Ratajozyk Emil 1,Ratajozyk Emil,1,"Carter, James E.",145,Perry,,38.135799,-89.201247,,,other,dry,plug,,,,1956-11-01,,1634,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02182,Mandel 1,Mandel,1,Canter Drilling Co.,145,Perry,,38.126691,-89.208408,,,other,dry,plug,,,,1957-01-01,,1407,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02183,Blythe Kenneth 1,Blythe Kenneth,1,Estate of N.A. Baldridge,145,Perry,,38.156023,-89.219344,,,other,dry,plug,,,,1957-01-01,,1332,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02184,Bagwill J H 1,Bagwill J H,1,Clyde Bassett,145,Perry,,38.145164,-89.221804,,,oil,active,well,,,,1956-12-01,,1184,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02187,Stockton Gosper 1,Stockton Gosper,1,Canter Drilling Co.,145,Perry,,38.143346,-89.221823,,,oil,active,well,,,,1957-05-28,,1168,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02188,Leich A E 1,Leich A E,1,"Texas Company, The",145,Perry,,38.182289,-89.508909,,,other,dry,plug,,,,1942-09-01,,1691,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02189,Bicket Jh 1,Bicket Jh,1,National Associated Petroleum Co.,145,Perry,,38.170686,-89.49515,,,other,dry,plug,,,,1957-03-01,,2792,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02195,Gaddis Earl 1,Gaddis Earl,1,"VanHoorebeke, Herbert",145,Perry,,38.157753,-89.210082,,,other,dry,plug,,,,1957-06-01,,1190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02200,Reidelberger 1,Reidelberger,1,"Dare, Leo",145,Perry,,38.16329,-89.209409,,,other,dry,plug,,,,1957-06-25,,1190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02205,Robinson Browning 1,Robinson Browning,1,"Bassett, Clyde",145,Perry,,38.111538,-89.219937,,,other,dry,plug,,,,1957-03-01,,1371,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02209,Pyramid Coal 1,Pyramid Coal,1,Amerada Pet. Corp.,145,Perry,,38.02493,-89.42165,,,other,dry,plug,,,,1938-01-01,,1643,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02211,"Rekosh, Ted 1","Rekosh, Ted",1,"Dunnill, John F.",145,Perry,,38.134415,-89.260799,,,other,dry,plug,,,,1957-05-01,,2985,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02226,Lynch Robert G 1,Lynch Robert G,1,Canter Drilling Co.,145,Perry,,38.143379,-89.22413,,,other,dry,plug,,,,1957-06-01,,1316,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02235,Woodside Marshall 1,Woodside Marshall,1,Canter Drilling Co.,145,Perry,,38.148837,-89.224056,,,other,dry,plug,,,,1957-06-01,,1311,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02236,W C Blythe Com 1,W C Blythe Com,1,"VanHoorebeke, Herbert",145,Perry,,38.137999,-89.221938,,,oil,active,well,,,,1957-08-06,,1208,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02237,Heape 1,Heape,1,"Hopkins, Dale Gulf",145,Perry,,38.087776,-89.252323,,,other,dry,plug,,,,1957-08-01,,3044,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02238,Stockton G G 1,Stockton G G,1,Chapman C B,145,Perry,,38.148939,-89.230936,,,other,dry,plug,,,,1957-08-01,,1186,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02239,Skelly 1,Skelly,1,Hill Arthur C,145,Perry,,38.109619,-89.300417,,,other,dry,plug,,,,1957-08-01,,1605,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02240,"Kellerman, Raymond 1","Kellerman, Raymond",1,Skiles Oil Corporation,145,Perry,,38.155457,-89.47009,,,other,dry,plug,,,,1957-09-01,,2806,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02241,Wynn Pruda A 1,Wynn Pruda A,1,Estate of N.A. Baldridge,145,Perry,,38.094891,-89.222259,,,other,dry,plug,,,,1957-08-18,,1500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02242,Malan Taylor Cook 1,Malan Taylor Cook,1,Hammack & Hoorebeke,145,Perry,,38.132395,-89.22441,,,oil,plugged,plug,,,,1958-01-21,,1328,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02243,"Blythe, W. C. 1","Blythe, W. C.",1,"Finite Resources, Ltd.",145,Perry,,38.13783,-89.219523,,,swd,active,swd,200916,1992-08-05,,1992-08-01,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02244,Gallant Hazel Comm 1,Gallant Hazel Comm,1,Hammack & Hoorebeke,145,Perry,,38.139713,-89.221889,,,other,dry,plug,,,,1957-08-01,,1325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02245,Bathon William A 1,Bathon William A,1,Topf W L,145,Perry,,38.186639,-89.29952,,,other,dry,plug,,,,1957-08-01,,1500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02271,Rybacki-Lamczyk Com 1,Rybacki-Lamczyk Com,1,Inland Oil Co,145,Perry,,38.205202,-89.313735,,,other,dry,plug,,,,1957-10-01,,1389,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02272,Stockton 1,Stockton,1,Indiana Farm Bureau Coop. Assoc.,145,Perry,,38.135978,-89.217374,,,other,dry,plug,,,,1957-08-30,,1171,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02273,Stockton Gosper 1,Stockton Gosper,1,"Pouch, A. J. & Co.",145,Perry,,38.13968,-89.219576,,,oil,active,well,,,,1957-09-10,,1162,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02276,Malkowicz Joseph 1,Malkowicz Joseph,1,"Wood, Charles",145,Perry,,38.2024,-89.246143,,,other,dry,plug,,,,1957-11-01,,1358,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02278,Weipiewski Leo 1,Weipiewski Leo,1,Hammack & Hoorebeke,145,Perry,,38.170916,-89.216673,,,other,dry,plug,,,,1957-11-01,,1395,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02279,Blythe Etal Comm 1,Blythe Etal Comm,1,Hammack & Hoorebeke,145,Perry,,38.136125,-89.221994,,,oil,plugged,plug,,,,1957-10-01,,1160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02287,Brocalle Glenn Comm 1,Brocalle Glenn Comm,1,Hammack & Hoorebeke,145,Perry,,38.136477,-89.223835,,,oil,plugged,plug,,,,1958-04-01,,1170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02288,Philbrick-Shurtz 1,Philbrick-Shurtz,1,"Pouch, A. J. & Co.",145,Perry,,38.141469,-89.21723,,,other,dry,plug,,,,1957-10-01,,1173,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02290,Pelker Adam J 1,Pelker Adam J,1,"Wood, Charles",145,Perry,,38.178997,-89.285789,,,other,dry,plug,,,,1957-10-01,,1352,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02291,Ragland George 1,Ragland George,1,Loudon Pipeline Company,145,Perry,,38.128266,-89.189969,,,other,dry,plug,,,,1957-12-09,,1431,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02292,Van Hoorebeke Comm 1,Van Hoorebeke Comm,1,Canter Drilling Co.,145,Perry,,38.141502,-89.219537,,,oil,plugged,plug,,,,1957-10-15,,1161,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02293,Ogrzewalla John 1,Ogrzewalla John,1,"Dunbar, Price",145,Perry,,38.173439,-89.283658,,,other,dry,plug,,,,1958-01-01,,1293,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02387,Terry Lena 1,Terry Lena,1,"Gutermuth, Clarence A.",145,Perry,,38.141907,-89.270009,,,other,dry,plug,,,,1958-11-01,,1285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02388,Miss Valley Trust 1,Miss Valley Trust,1,"Andrews, Paul",145,Perry,,38.142707,-89.360352,,,test,plugged,plug,,,,1958-11-01,,724,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02402,Anderson 1,Anderson,1,Weder Herbert R,145,Perry,,38.140102,-89.25849,,,other,dry,plug,,,,1958-05-01,,1582,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02403,Hampleman & Blythe 2,Hampleman & Blythe,2,Hammack & Hoorebeke,145,Perry,,38.136094,-89.219855,,,oil,plugged,plug,,,,1958-04-01,,1167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02404,Callis Olga 1,Callis Olga,1,"Gutermuth, Clarence A.",145,Perry,,38.164197,-89.267227,,,other,dry,plug,,,,1958-05-01,,1419,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02412,Hampleman & Blythe 3,Hampleman & Blythe,3,Hammack & Hoorebeke,145,Perry,,38.134189,-89.222051,,,other,dry,plug,,,,1958-05-01,,1180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02413,"Hampleman, Blythe Community 4","Hampleman, Blythe Community",4,"Hammack, Dean",145,Perry,,38.134162,-89.219737,,,unknown,plugged,plug,610,1959-12-23,,,,1175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02414,"Bishop, Hallan L. 1","Bishop, Hallan L.",1,National Petroleum Corp.,145,Perry,,38.07659,-89.234016,,,other,dry,plug,1058,1958-06-09,,1958-06-18,,3068,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02415,Smelter J,Smelter J,,"ANDREWS, PAUL",145,Perry,,38.186065,-89.274369,,,other,dry,plug,,,,1958-06-01,,1330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02416,Meyer 1,Meyer,1,Lawless David J,145,Perry,,38.217628,-89.522388,,,test,plugged,plug,,,,1958-05-01,,1280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02418,Rountree 1,Rountree,1,Estate of N.A. Baldridge,145,Perry,,38.141755,-89.23764,,,other,dry,plug,,,,1958-06-01,,1324,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02419,Stein 1,Stein,1,Vaughn Mary,145,Perry,,38.14186,-89.249214,,,other,dry,plug,,,,1958-06-01,,1290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02420,Fisher Herman 1,Fisher Herman,1,"Dull, Joe A.",145,Perry,,38.195131,-89.243982,,,other,dry,plug,,,,1958-08-01,,1351,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02422,MARSHALL SARAH E 1,MARSHALL SARAH E,1,"Baldridge, N. A. Drlg.",145,Perry,,38.148801,-89.221749,,,other,dry,plug,,,,1958-07-04,,1151,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02423,Stockton 2,Stockton,2,Canter Drilling Co.,145,Perry,,38.14331,-89.219512,,,oil,plugged,plug,,,,1958-07-22,,1164,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02424,Marlow & Lemmon 1,Marlow & Lemmon,1,Hammack & Hoorebeke,145,Perry,,38.133631,-89.223919,,,oil,plugged,plug,,,,1958-07-22,,1169,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02425,Moore 1,Moore,1,Hoorebeke & Boswell,145,Perry,,38.132529,-89.238016,,,other,dry,plug,,,,1958-08-01,,1336,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02426,Bagwell 2,Bagwell,2,Canter Drilling Co.,145,Perry,,38.145139,-89.220016,,,injection,active,swd,1264,1960-12-30,,1961-01-01,,1152,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02428,Feltmeyer Frank 1,Feltmeyer Frank,1,"ANDREWS, PAUL",145,Perry,,38.15005,-89.36719,,,other,dry,plug,,,,1958-11-01,,1358,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02429,Branum Etal Comm,Branum Etal Comm,,Hammack & Hoorebeke,145,Perry,,38.1349,-89.223708,,,oil,plugged,plug,,,,1958-09-30,,1167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02430,Naliborski 1,Naliborski,1,Lawless & Bauer,145,Perry,,38.138598,-89.224173,,,other,dry,plug,,,,1958-09-01,,1187,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02431,Diagger 1,Diagger,1,"Gutermuth, Clarence A.",145,Perry,,38.141812,-89.265399,,,oil,plugged,plug,,,,1958-10-01,,1080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02463,Bender 1,Bender,1,"Perry Oil Co., Inc.",145,Perry,,38.15178,-89.378867,,,other,dry,plug,42651,1988-12-09,,1988-12-18,,3001,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02468,Knapp 1,Knapp,1,"Graham, Herman S.",145,Perry,,38.12371,-89.256323,,,other,dry,plug,,,,1949-11-01,,1477,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02469,"Mann, Philip 1","Mann, Philip",1,Kingwood Oil Co.,145,Perry,,38.107332,-89.368674,,,other,dry,plug,,,,1952-05-01,,2965,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02470,Cowley George 1,Cowley George,1,Inland Oil Co,145,Perry,,38.104336,-89.328103,,,other,dry,plug,,,,1952-07-14,,1413,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02471,Bird Orange 1,Bird Orange,1,Glenwood Oil Company,145,Perry,,38.093511,-89.358241,,,other,dry,plug,,,,1955-03-01,,1268,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02472,Johnson Thomas 1,Johnson Thomas,1,Eastern Petroleum Company,145,Perry,,38.050811,-89.326297,,,other,dry,plug,,,,1951-12-01,,1340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02473,Hincke H W & G E 1,Hincke H W & G E,1,Kingwood Oil Co.,145,Perry,,38.032086,-89.414476,,,other,dry,plug,,,,1950-01-01,,1385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02474,Pyramid Coal 1,Pyramid Coal,1,Peak Drilling Co.,145,Perry,,38.01956,-89.426552,,,other,dry,plug,,,,1951-11-01,,3134,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02475,McIntyre Clyde 1,McIntyre Clyde,1,"Byers, D. E. L.",145,Perry,,37.954962,-89.384466,,,other,dry,plug,,,,1941-10-01,,1792,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02476,"Edgar, Gill 1","Edgar, Gill",1,Mattern Ed C,145,Perry,,37.967485,-89.49456,,,other,dry,plug,1983,1947-11-03,,1947-12-11,,1565,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02477,Tkaczyk 1,Tkaczyk,1,"Winn, C. R.",145,Perry,,38.204253,-89.236669,,,other,dry,plug,,,,1947-09-01,,1332,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02478,Wisniewski Stanley 1,Wisniewski Stanley,1,"Reeves, E.C. Estate of",145,Perry,,38.200623,-89.234433,,,other,dry,plug,,,,1951-10-01,,1337,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02479,Chapman 1,Chapman,1,Kelorma Oil,145,Perry,,38.185949,-89.197354,,,other,dry,plug,,,,1951-05-01,,1657,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02480,Eater Alva 1,Eater Alva,1,Cummings N A,145,Perry,,38.189194,-89.185241,,,other,dry,plug,,,,1948-08-01,,1462,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02481,"Restoff, R 1","Restoff, R",1,"Texas Company, The",145,Perry,,38.171763,-89.152071,,,other,dry,plug,,,,1950-11-16,,2542,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02482,Wesolowski Stanley F 1,Wesolowski Stanley F,1,"Duncan, Walter",145,Perry,,38.174208,-89.170217,,,other,dry,plug,,,,1952-05-01,,1141,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02483,Zmudzinski August 9,Zmudzinski August,9,"Glass, Theo G.",145,Perry,,38.170747,-89.179528,,,other,dry,plug,,,,1952-08-31,,1166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02484,Eater H C 1,Eater H C,1,"Zicos, George",145,Perry,,38.183778,-89.185527,,,other,dry,plug,,,,1952-08-01,,1343,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02485,Wepiewski 1,Wepiewski,1,"McNeill, W. L.",145,Perry,,38.170709,-89.198146,,,other,dry,plug,,,,1951-04-25,,1183,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02486,Rusiewski M A 2,Rusiewski M A,2,"McNeill, W. L.",145,Perry,,38.172732,-89.207346,,,other,dry,plug,,,,1951-08-01,,1224,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02487,Kaul Louis 1,Kaul Louis,1,"Harsh, James N.",145,Perry,,38.158012,-89.186939,,,other,dry,plug,1662,1944-09-09,,1944-10-01,,1303,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02488,Bagwill 2,Bagwill,2,Illinois Lease Operating,145,Perry,,38.167009,-89.177411,,,injection,plugged,plug,1986,1961-12-05,,1961-12-06,,1111,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02489,Herschel George 1,Herschel George,1,Harsh James N,145,Perry,,38.161451,-89.175314,,,other,dry,plug,,,,1944-10-19,,1276,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02490,Zelasko Frances 1,Zelasko Frances,1,Townes Paul L,145,Perry,,38.208402,-89.281499,,,other,dry,plug,,,,1952-12-01,,1626,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02491,Bronke Jos Comm 1,Bronke Jos Comm,1,"Doran, Paul",145,Perry,,38.193647,-89.279113,,,other,dry,plug,,,,1948-03-01,,1492,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02492,Wisniewski 1,Wisniewski,1,Sanders-Fye Drilling Co.,145,Perry,,38.189502,-89.267418,,,other,dry,plug,,,,1952-09-01,,1585,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02493,Bejma Etal 1,Bejma Etal,1,Stephens Oil Co,145,Perry,,38.180162,-89.262814,,,other,dry,plug,,,,1951-09-01,,1335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02494,Casner-Duncan 1,Casner-Duncan,1,Canter Drilling Co.,145,Perry,,38.171149,-89.267572,,,other,dry,plug,,,,1954-09-01,,1345,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02495,Casner-Duncan 1,Casner-Duncan,1,Miami Operating Company,145,Perry,,38.176954,-89.276845,,,other,dry,plug,,,,1950-09-01,,1500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02496,Hammack 1,Hammack,1,"Hardin, C. G.",145,Perry,,38.164268,-89.283893,,,other,dry,plug,,,,1953-03-01,,2912,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02497,Bednarkewicz Anton 1,Bednarkewicz Anton,1,"Blankenship, G.H.",145,Perry,,38.164117,-89.277162,,,other,dry,plug,,,,1940-12-01,,1381,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02498,"CZERWINSKI, FELIX 1","CZERWINSKI, FELIX",1,"Horton, Leo V., Etal",145,Perry,,38.15842,-89.267788,,,other,dry,plug,,,,1952-09-01,,3040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02499,Malinski E F 1,Malinski E F,1,"Glass, Theo G.",145,Perry,,38.169264,-89.265211,,,other,dry,plug,,,,1953-12-01,,1153,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02500,"Ibendahl, William 1","Ibendahl, William",1,Lewis & Pickens,145,Perry,,38.211515,-89.425481,,,other,dry,plug,,,,1953-09-01,,1363,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02501,"Glenn, M. E. 1","Glenn, M. E.",1,Mid-Continent Petrol,145,Perry,,38.195253,-89.432652,,,other,dry,plug,381,1950-02-21,,1950-03-30,,2852,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02502,"McKinistry, Raymond 1","McKinistry, Raymond",1,"Schafer, Granholm and Ruthy",145,Perry,,38.195214,-89.41485,,,other,dry,plug,2872,1949-12-11,,1949-01-01,,2837,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02503,Boyd 1,Boyd,1,"Doran, Paul",145,Perry,,38.196426,-89.392519,,,other,dry,plug,,,,1948-10-01,,1633,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02505,Scott O E 1,Scott O E,1,Jet Oil Company,145,Perry,,38.180808,-89.446684,,,other,dry,plug,,,,1954-09-01,,1620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02506,Jausel H 1,Jausel H,1,Magnolia Petroleum Company,145,Perry,,38.179536,-89.469506,,,other,dry,plug,,,,1945-06-26,,1624,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02507,Steed 1,Steed,1,Falcon Seaboard Drlg,145,Perry,,38.164421,-89.453805,,,other,dry,plug,,,,1951-06-01,,1549,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02508,Geistdoerfer 1,Geistdoerfer,1,"Schoonmaker, George C.",145,Perry,,38.163694,-89.40423,,,other,dry,plug,,,,1950-08-01,,1690,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02509,"Loos, J.H. 1","Loos, J.H.",1,The Pure Oil Company,145,Perry,,38.140473,-89.456649,,,other,dry,plug,,,,1951-10-01,,2840,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02510,Hendricksn-Zimmerman 1,Hendricksn-Zimmerman,1,"Weinert, H.H., Estate",145,Perry,,38.209335,-89.572343,,,other,dry,plug,,,,1950-08-01,,2531,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02511,Geggie Robert J 1,Geggie Robert J,1,National Associated Petroleum Co.,145,Perry,,38.214947,-89.581964,,,other,dry,plug,,,,1948-09-01,,2421,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02512,Garrett 1,Garrett,1,George & Wrather Oil,145,Perry,,38.194671,-89.551186,,,other,dry,plug,,,,1950-09-01,,2703,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02513,"Guenther, Elmer 1","Guenther, Elmer",1,Kingwood Oil Co.,145,Perry,,38.166672,-89.48829,,,other,dry,plug,,,,1952-08-01,,2801,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02514,Sprague,Sprague,,Jet Oil Company,145,Perry,,38.202487,-89.508613,,,other,dry,plug,,,,1953-10-01,,1472,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02515,"Schwartzkopf, E. E. 1","Schwartzkopf, E. E.",1,The Pure Oil Company,145,Perry,,38.181447,-89.490389,,,other,dry,plug,,,,1951-10-01,,3776,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02516,Hood 1,Hood,1,Artnell Company,145,Perry,,38.180113,-89.591445,,,other,dry,plug,,,,1953-05-01,,2659,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02517,Stielh 1,Stielh,1,"Krohn, William H.",145,Perry,,38.165598,-89.574814,,,other,dry,plug,,,,1953-04-01,,2668,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02518,"Ernest, J A 1","Ernest, J A",1,National Associated Petroleum Co.,145,Perry,,38.172793,-89.500927,,,oil,plugged,plug,2019,1948-09-20,,1948-12-14,,3735,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02519,"Monti, M 1","Monti, M",1,"Texas Company, The",145,Perry,,38.159883,-89.497668,,,other,dry,plug,,,,1944-09-01,,2868,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02520,Brueggemann 1,Brueggemann,1,Big Chief Drilling,145,Perry,,38.114285,-89.50033,,,other,dry,plug,,,,1942-11-01,,1577,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02521,Mayer. E. J. 1,Mayer. E. J.,1,"Engle, George S.",145,Perry,,38.076531,-89.529513,,,other,dry,plug,,,,1952-05-01,,2665,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02522,Schwartz 1,Schwartz,1,Jet Oil Company,145,Perry,,38.062612,-89.489967,,,other,dry,plug,,,,1953-08-01,,2835,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02523,Pinckneyville City Park 1,Pinckneyville City Park,1,"Blankenship, G.H.",145,Perry,,38.08975,-89.372294,,,other,dry,plug,,1940-07-09,,1940-08-01,,2933,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02524,Baudison Consolidated 1,Baudison Consolidated,1,"Rudy, J. W., Estate of",145,Perry,,38.073211,-89.372495,,,other,dry,plug,,,,1954-12-01,,1497,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02525,Pyramid Coal Company 1,Pyramid Coal Company,1,Pyramid Coal Corp.,145,Perry,,38.046373,-89.395922,,,other,dry,plug,,,,1939-10-01,,1647,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02526,Traux-Traer Coal 1,Traux-Traer Coal,1,Howell J V Etal,145,Perry,,38.046338,-89.393796,,,other,dry,plug,,,,1953-04-01,,2982,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02530,Biesk Mike 1,Biesk Mike,1,"Pearson, C. E.",145,Perry,,38.169357,-89.258202,,,other,dry,plug,,,,1958-12-01,,1325,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02531,Foertson 1,Foertson,1,Sherman Oil,145,Perry,,38.178793,-89.430783,,,other,dry,plug,,,,1959-01-01,,1402,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02538,Fox,Fox,,"Bauer, J. E.",145,Perry,,38.206646,-89.483097,,,other,dry,plug,,,,1959-06-01,,1075,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02539,Robinson & Ibendahl 1,Robinson & Ibendahl,1,Hammack Dean,145,Perry,,38.115223,-89.231514,,,other,dry,plug,,,,1959-07-01,,1350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02540,Schwind & Wood C P 1,Schwind & Wood C P,1,"Wood, Charles",145,Perry,,38.204244,-89.241399,,,other,dry,plug,,,,1959-08-01,,1327,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02542,Weipiewski 1,Weipiewski,1,Estate of N.A. Baldridge,145,Perry,,38.20519,-89.180468,,,other,dry,plug,,,,1959-07-01,,1385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02545,Eater H C 1,Eater H C,1,Homer Ruthford,145,Perry,,38.187375,-89.185333,,,unknown,plugged,plug,,,,1959-11-01,,1330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02546,Greer Dale R 1,Greer Dale R,1,,145,Perry,,37.973851,-89.420621,,,test,plugged,plug,,,,1959-08-01,,1500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02547,Jenkel 1,Jenkel,1,"BIBY, DALE",145,Perry,,38.054458,-89.326243,,,other,dry,plug,,,,1959-07-01,,1358,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02561,"McBride, W.C., 1","McBride, W.C.,",1,"Development Associates, Inc.",145,Perry,,38.139202,-89.528398,,,other,dry,plug,,,,1959-11-01,,2779,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02627,Newborn Joseph Etal 1,Newborn Joseph Etal,1,"Lindsay, Theodore R.",145,Perry,,38.155983,-89.193964,,,other,dry,plug,,,,1960-03-01,,1308,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02628,Traux Unit 1,Traux Unit,1,Kewanee Oil Company,145,Perry,,38.039764,-89.511057,,,other,dry,plug,622,1960-04-11,,1960-05-03,,2810,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02629,Zielinski Thaddeus 1,Zielinski Thaddeus,1,"Lindsay, Theodore R.",145,Perry,,38.118629,-89.194494,,,other,dry,plug,,,,1960-05-01,,1428,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02630,Schwarz Comm 1,Schwarz Comm,1,"Moran, E. F., Inc.",145,Perry,,38.055501,-89.501235,,,other,dry,plug,,,,1960-06-01,,1538,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02632,Blyth Willis 2,Blyth Willis,2,"Van Hoorebeke, Herbert",145,Perry,,38.137807,-89.217846,,,other,dry,plug,,,,1960-06-01,,1181,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02633,Roe Heirs 1,Roe Heirs,1,"BIBY, DALE C.",145,Perry,,38.093216,-89.330372,,,other,dry,plug,,,,1960-07-01,,1370,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02636,Robb Jessie 1,Robb Jessie,1,"Development Associates, Inc.",145,Perry,,38.130535,-89.540621,,,other,dry,plug,,,,1960-09-01,,1454,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02637,Majewski George 1,Majewski George,1,"Krohn, William H.",145,Perry,,38.117203,-89.217609,,,other,dry,plug,,,,1960-10-18,,1390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02639,Lipe 1,Lipe,1,Kewanee Oil & Gas,145,Perry,,38.066064,-89.480925,,,other,dry,plug,2925,1960-12-23,,1961-01-10,,2843,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02641,Pincknyville Test 2,Pincknyville Test,2,"Texaco, Inc.",145,Perry,,37.989555,-89.446958,,,test,plugged,plug,,,,1946-11-01,,1228,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02643,Nesbitt Helen B 1,Nesbitt Helen B,1,"Hays, Rodgers W.",145,Perry,,38.14864,-89.194104,,,other,dry,plug,,,,1961-07-01,,1198,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02646,Woodside James O 1,Woodside James O,1,"Self, Eddie M.",145,Perry,,38.150571,-89.219421,,,oil,plugged,plug,1733,,,1961-10-18,,1174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02647,Blythe 1 W. I.,Blythe,1 W. I.,"Self, Eddie M.",145,Perry,,38.152393,-89.2194,,,swd,plugged,plug,2791,1963-06-06,,1961-11-15,,1190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02648,Philbrick 1,Philbrick,1,"Self, Eddie M.",145,Perry,,38.150529,-89.217114,,,other,dry,plug,,,,1961-11-01,,1164,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02649,Stockton Etal 1,Stockton Etal,1,"Self, Eddie M.",145,Perry,,38.134089,-89.225284,,,other,dry,plug,,,,1961-12-10,,1171,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02650,Fisher Community 1,Fisher Community,1,"Self, Eddie M.",145,Perry,,38.150612,-89.221725,,,oil,plugged,plug,,,,1962-01-01,,1170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02656,Hempleman 3,Hempleman,3,Baldridge Oil Co.,145,Perry,,38.11422,-89.208389,,,swd,active,swd,200086,1988-10-24,,1988-11-03,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02657,Behnken 1,Behnken,1,Central Oil Company,145,Perry,,38.100912,-89.360623,,,other,dry,plug,2475,1962-11-30,,1962-12-04,,1256,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02659,Peska 2,Peska,2,IL Lease Operating,145,Perry,,38.167062,-89.173949,,,oil,plugged,plug,,,,1962-11-01,,1093,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02660,"Keene, J. 1","Keene, J.",1,Central,145,Perry,,38.099256,-89.369891,,,other,dry,plug,,,,1963-07-05,,700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02697,Wiepiewski Leo 1,Wiepiewski Leo,1,"Zicos, George",145,Perry,,38.176471,-89.193135,,,other,dry,plug,,,,1948-08-01,,1196,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02698,Collins H & F 1,Collins H & F,1,Broad & Hayes,145,Perry,,38.20077,-89.210876,,,other,dry,plug,,,,1939-08-01,,1275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02699,Schwind 1,Schwind,1,"Self, Eddie M.",145,Perry,,38.200617,-89.238995,,,other,dry,plug,,,,1952-07-01,,1317,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02700,"Ibendahl, Calvin 1","Ibendahl, Calvin",1,Canter Drilling Co.,145,Perry,,38.105953,-89.217639,,,other,dry,plug,,,,1963-09-18,,1180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02701,Peabody Coal Co. 1,Peabody Coal Co.,1,National Associated Petroleum Co.,145,Perry,,37.951065,-89.205039,,,other,dry,plug,1857,1963-10-07,,1963-11-12,,2574,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02702,Bathon Fred 1,Bathon Fred,1,"Hildreth, Y. E.",145,Perry,,38.184834,-89.307737,,,other,dry,plug,,,,1964-01-01,,1300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02703,Nehring Frank E 1,Nehring Frank E,1,"Baker, B. A.",145,Perry,,38.211426,-89.250705,,,other,dry,plug,,,,1947-02-01,,1406,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02704,Skorczewski Michael 1,Skorczewski Michael,1,"Allen, W. O.",145,Perry,,38.192983,-89.189828,,,other,dry,plug,,,,1949-10-08,,1359,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02705,Stelmar 1,Stelmar,1,"Glass, Theo G.",145,Perry,,38.187539,-89.190083,,,other,dry,plug,,,,1952-08-01,,1235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02706,"Novitski, Edward S. 1","Novitski, Edward S.",1,"Beadleston, John",145,Perry,,38.177994,-89.174571,,,other,dry,plug,1485,1952-08-06,,1952-07-25,,1170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02707,Pestka 2A,Pestka,2A,"Self, Eddie M.",145,Perry,,38.170519,-89.17031,,,other,dry,plug,,,,1952-06-04,,1157,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02708,Zmudzinski August 1,Zmudzinski August,1,Doran & Glass,145,Perry,,38.172493,-89.174858,,,oil,active,well,,,,1952-02-26,,1133,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02709,Zmudzinski August 2,Zmudzinski August,2,"Glass, Theodore G.",145,Perry,,38.170635,-89.174954,,,oil,active,well,,,,1952-03-30,,1130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02710,Zmudzinski 3,Zmudzinski,3,Illinois Lease Operating,145,Perry,,38.170691,-89.177258,,,injection,plugged,plug,1984,1961-12-04,,1961-12-06,,1133,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02711,Zmudzinski August 4,Zmudzinski August,4,"Glass, Theo G.",145,Perry,,38.170579,-89.172685,,,oil,active,well,,,,1952-04-20,,1134,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02712,Zmudzinski August 5,Zmudzinski August,5,"Glass, Theo G.",145,Perry,,38.172442,-89.172603,,,oil,plugged,plug,,,,1952-04-30,,1144,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02713,"ZMUDZINSKI, AUGUST 6","ZMUDZINSKI, AUGUST",6,Illinois Lease Operating,145,Perry,,38.174261,-89.172521,,,injection,active,swd,1981,1961-12-05,,1961-12-06,,1153,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02714,Zmudzinski 7,Zmudzinski,7,Illinois Lease Operating,145,Perry,,38.174314,-89.174762,,,injection,plugged,plug,1982,1961-12-05,,1961-12-09,,1156,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02715,Zmudzinski 8,Zmudzinski,8,Illinois Lease Operating,145,Perry,,38.17251,-89.177163,,,injection,plugged,plug,1983,1961-12-05,,1961-12-06,,1139,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02716,Wiepiewski Leo 1,Wiepiewski Leo,1,"Larsen, Arthur",145,Perry,,38.170806,-89.191092,,,other,dry,plug,,,,1952-06-01,,1191,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02717,Blythe Wm 1,Blythe Wm,1,"Brummett, Don",145,Perry,,38.161423,-89.200738,,,other,dry,plug,,,,1952-12-12,,1185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02718,"Majewski, Anna 2","Majewski, Anna",2,Magnolia Petroleum Company,145,Perry,,38.16716,-89.191297,,,oil,plugged,plug,,1942-04-29,,1942-05-26,,1135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02719,Majewski Anna 3,Majewski Anna,3,Magnolia Petroleum Company,145,Perry,,38.167224,-89.186583,,,other,dry,plug,,,,1942-06-01,,1630,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02720,"Majewski, Anna 3-A","Majewski, Anna",3-A,"Teter, T. C.",145,Perry,,38.165244,-89.191319,,,oil,plugged,plug,2395,1948-10-18,,1949-01-11,,1143,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02721,J Newborn-C Kern Com 1,J Newborn-C Kern Com,1,Bump Oil Co.,145,Perry,,38.165215,-89.195973,,,other,dry,plug,,,,1952-06-01,,1139,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02722,Newborn Ben 1,Newborn Ben,1,Harsh James N,145,Perry,,38.163335,-89.196034,,,oil,plugged,plug,,,,1942-01-01,,1530,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02723,Newborn Jos 1,Newborn Jos,1,"Conrey, T. M.",145,Perry,,38.161554,-89.193783,,,other,dry,plug,,,,1948-10-01,,1209,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02724,Bagwill 1,Bagwill,1,"Glass, Theodore G.",145,Perry,,38.168869,-89.177344,,,oil,plugged,plug,,,,1952-08-22,,1123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02725,Stanley George 1,Stanley George,1,"Glass, Theodore G.",145,Perry,,38.165074,-89.172895,,,gas,plugged,plug,,,,1953-01-01,,3085,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02726,Luchinski John,Luchinski John,,Harsh James N,145,Perry,,38.156026,-89.180118,,,other,dry,plug,,,,1943-04-01,,1440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02727,Majewski Stanley 1,Majewski Stanley,1,Collins Brothers Oil Company,145,Perry,,38.165245,-89.179762,,,oil,plugged,plug,,,,1953-04-01,,1141,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02728,Mamell 1,Mamell,1,"Glass, Theo G.",145,Perry,,38.168701,-89.170455,,,other,dry,plug,,,,1952-06-01,,1137,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02729,Newborn-George 1,Newborn-George,1,"Glass, Theo G.",145,Perry,,38.16488,-89.170595,,,other,dry,plug,,,,1953-05-01,,1167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02730,PESKA 1,PESKA,1,Illinois Lease Operating,145,Perry,,38.166952,-89.175107,,,injection,plugged,plug,1985,1961-12-05,,1961-12-06,,1123,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02731,Kirkpatrick 1,Kirkpatrick,1,"Self, Eddie M.",145,Perry,,38.147338,-89.258392,,,other,dry,plug,,,,1946-08-01,,1310,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02732,Eiffert 1,Eiffert,1,"Reeves, E.C. Estate of",145,Perry,,38.13636,-89.253815,,,other,dry,plug,,,,1953-11-03,,1499,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02733,Bronke John 1,Bronke John,1,Harsh James N,145,Perry,,38.203225,-89.297426,,,other,dry,plug,,,,1942-11-20,,1343,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02734,Callis Olga 1,Callis Olga,1,"Beadleston, John",145,Perry,,38.165691,-89.267663,,,other,dry,plug,,,,1955-02-01,,1335,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02735,"Cizick, A F 1","Cizick, A F",1,Canter Drilling Co.,145,Perry,,38.165751,-89.269971,,,other,dry,plug,1684,1954-06-23,,1954-10-01,,1135,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02736,Rojek Walter 1,Rojek Walter,1,"Reeves, E.C. Estate of",145,Perry,,38.167573,-89.269937,,,other,dry,plug,,,,1954-08-01,,1533,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02737,Albers Willie 1,Albers Willie,1,Stevens H I,145,Perry,,38.127362,-89.335397,,,other,dry,plug,,,,1942-01-01,,1446,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02738,Matlavish John 1,Matlavish John,1,"Doran, Thomas S.",145,Perry,,38.132592,-89.260801,,,other,dry,plug,,,,1951-10-01,,1593,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02739,"Crawford, W.K. 1","Crawford, W.K.",1,Southwestern Oil & Gas,145,Perry,,38.14781,-89.454127,,,other,dry,plug,,,,1945-12-01,,1750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02740,Hendrikson-Zimmerman 1,Hendrikson-Zimmerman,1,"Griffith, Wilbur L.",145,Perry,,38.209598,-89.572165,,,other,dry,plug,,,,1952-05-01,,445,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02741,"Thornton, Alfred 1","Thornton, Alfred",1,Perrine & Perrine,145,Perry,,38.205695,-89.555686,,,other,dry,plug,,,,1950-11-01,,3000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02742,Thornton Frances 1,Thornton Frances,1,Thornton Alfred,145,Perry,,38.214878,-89.560192,,,other,dry,plug,,,,1949-10-01,,770,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02744,Fulk Ray,Fulk Ray,,"Ruwaldt, E. J. Drilling",145,Perry,,38.181519,-89.527299,,,other,dry,plug,,,,1941-07-01,,1437,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02745,Winthrop 1,Winthrop,1,Werner & Kluzek,145,Perry,,38.113235,-89.151108,,,other,dry,plug,,,,1947-09-23,,2811,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02746,"Jackson, James H 1","Jackson, James H",1,Stanolind Oil & Gas,145,Perry,,38.118377,-89.176142,,,other,dry,plug,,1942-12-22,,1943-01-01,,1755,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02748,Krone Wm F 1,Krone Wm F,1,Craft C R etal,145,Perry,,38.083613,-89.173882,,,other,dry,plug,,,,1948-10-01,,1800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02749,Opp John,Opp John,,Magnolia Petroleum Company,145,Perry,,38.112437,-89.35307,,,test,plugged,plug,,,,1943-08-01,,973,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02750,Vortriede Chris 1,Vortriede Chris,1,Magnolia Petroleum Company,145,Perry,,38.100779,-89.349024,,,test,plugged,plug,,,,1943-09-01,,945,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02751,Ritchey 1,Ritchey,1,Magnolia Petroleum Company,145,Perry,,38.168533,-89.362547,,,test,active,well,,,,1940-07-01,,1406,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02752,Pick Charles 1,Pick Charles,1,Magnolia Petroleum Company,145,Perry,,38.081375,-89.349935,,,test,plugged,plug,,,,1943-08-01,,1003,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02754,Harris J H 2,Harris J H,2,Midvalley Oil Co,145,Perry,,38.044347,-89.318347,,,unknown,unknown,oth,,,,,,1440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02755,Brostmeyer 1,Brostmeyer,1,"Robinson, Carl etal",145,Perry,,38.121994,-89.447438,,,other,dry,plug,,,,1939-01-01,,1610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02756,Young J H 2,Young J H,2,Magnolia Petroleum Company,145,Perry,,38.105037,-89.452677,,,test,active,well,,,,1940-08-01,,1470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02757,Gruner 1,Gruner,1,"Robinson, Carl etal",145,Perry,,38.090552,-89.394883,,,other,dry,plug,,,,1940-08-01,,1720,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02759,Bender 3-1,Bender,3-1,Magnolia Petroleum Company,145,Perry,,38.120368,-89.481539,,,test,active,well,,,,1940-08-01,,1424,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02760,Blair 4-1,Blair,4-1,Magnolia Petroleum Company,145,Perry,,38.08788,-89.55817,,,test,active,well,,,,1940-09-01,,1273,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02761,"Barwell, Eva 1","Barwell, Eva",1,"Barwell, Glen",145,Perry,,38.071615,-89.561967,,,other,dry,plug,,,,1954-06-01,,2689,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02762,Hunter 1,Hunter,1,Magnolia Petroleum Company,145,Perry,,38.06181,-89.592602,,,test,active,well,,,,1940-10-01,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02763,Sprague F 1,Sprague F,1,Schaefer E J,145,Perry,,38.054882,-89.550913,,,other,dry,plug,,,,1939-01-01,,1400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02766,Halliday Estate 10,Halliday Estate,10,Alco Oil & Gas Corp.,145,Perry,,38.033529,-89.250197,,,unknown,unknown,oth,,,,,,1965,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02787,Armstrong Heirs 1,Armstrong Heirs,1,Magnolia Petroleum Company,145,Perry,,38.016167,-89.458711,,,other,dry,plug,,,,1945-06-01,,1699,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02788,Pyramid Coal Co 1,Pyramid Coal Co,1,"Adkins, E. S.",145,Perry,,38.019317,-89.417133,,,other,dry,plug,,,,1941-12-01,,1538,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02790,Brown Glenn 1,Brown Glenn,1,Soper John E,145,Perry,,38.026439,-89.525609,,,other,dry,plug,,,,1946-11-01,,1434,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02796,"Majewski, John 1-SWD","Majewski, John",1-SWD,"Oelze Equipment Co., L.L.C.",145,Perry,,38.160752,-89.183387,,,swd,active,swd,203538,2011-03-15,,2011-04-27,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02797,"Majewski, Pauline 1","Majewski, Pauline",1,The Texas Company,145,Perry,,38.164268,-89.178644,,,oil,plugged,plug,797,1964-05-26,,1964-07-10,,4285,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02798,BERGER 5-SWD,BERGER,5-SWD,Saxton Oil Co.,145,Perry,,38.160752,-89.187992,,,swd,active,swd,24347,1983-06-02,,1983-06-07,,90,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02799,George Va Nct-1 1,George Va Nct-1,1,"Texaco, Inc.",145,Perry,,38.160512,-89.174196,,,oil,plugged,plug,,,,1964-07-20,,4280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02800,Knope 1,Knope,1,"Frederking, W. T.",145,Perry,,37.961058,-89.556633,,,other,dry,plug,1070,1964-07-08,,1964-08-11,,1401,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02802,"Suchomski, Mike 1","Suchomski, Mike",1,"Sherman, Clarence",145,Perry,,38.20142,-89.341723,,,other,dry,plug,,,,1964-09-13,,1397,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02803,Majewski John 2,Majewski John,2,The Texas Company,145,Perry,,38.164377,-89.183049,,,oil,active,well,,,,1964-09-08,,4287,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02804,Shell Unit 1,Shell Unit,1,The Texas Company,145,Perry,,38.160627,-89.178786,,,oil,plugged,plug,,,,1964-08-15,,4240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02805,Bowe Etal 1,Bowe Etal,1,"Donnewald, James H.",145,Perry,,38.093224,-89.247823,,,other,dry,plug,,,,1964-11-28,,1290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02806,"Kuberski, S 1","Kuberski, S",1,"Wood, Chas. P. Oil Prop.",145,Perry,,38.211533,-89.238927,,,other,dry,plug,,,,1964-12-29,,1340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02807,"Heape, Robert 1","Heape, Robert",1,"McBride, W. C. Inc.",145,Perry,,38.099225,-89.184231,,,other,dry,plug,2037,1964-11-23,,1965-01-07,,4529,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02808,Corden 1,Corden,1,"Baldridge, N. A. Drlg.",145,Perry,,38.096889,-89.249801,,,other,dry,plug,,,,1964-08-16,,1382,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02809,"Schleperd, A. 1","Schleperd, A.",1,"Sherman, Clarence",145,Perry,,38.015604,-89.271626,,,other,dry,plug,,,,1965-05-20,,1600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02810,Miller 1,Miller,1,"Sherman, Clarence",145,Perry,,38.154602,-89.413224,,,other,dry,plug,,,,1965-05-31,,1336,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02811,"QUALLS, JOHN B-1","QUALLS, JOHN",B-1,National Associated Petroleum Co.,145,Perry,,38.122089,-89.180731,,,other,dry,plug,,,,1965-05-22,,1618,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02812,"Callis, Olga 2","Callis, Olga",2,"Gutermuth, Harvey F.",145,Perry,,38.165628,-89.26525,,,oil,plugged,plug,,,,1965-04-30,,2911,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02813,Frassato 1,Frassato,1,"Santoro Oil Company, Inc.",145,Perry,,38.165799,-89.509211,,,other,dry,plug,,,,1965-08-14,,1620,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02814,Majewski 4A,Majewski,4A,"Teter, T. C.",145,Perry,,38.163465,-89.18904,,,other,dry,plug,,,,1965-08-28,,1134,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02815,"Ernest, Albert L. 1","Ernest, Albert L.",1,"Santoro Oil Company, Inc.",145,Perry,,38.174571,-89.499682,,,oil,plugged,plug,1198,1965-08-18,,1965-09-30,,3704,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02816,Naumer-Henderson 1,Naumer-Henderson,1,"Baldridge, N. A. Drlg.",145,Perry,,38.054243,-89.314652,,,other,dry,plug,,,,1965-12-28,,1400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02817,"Tanner, W.C. 1","Tanner, W.C.",1,"McHale, Frank M.",145,Perry,,38.052591,-89.323961,,,other,dry,plug,,,,1966-05-13,,1345,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02823,Knop,Knop,,Gwin Drilling,145,Perry,,37.958602,-89.518786,,,unknown,unknown,oth,,,,1954-01-29,,189,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02824,Quillman,Quillman,,Gwin Drilling,145,Perry,,37.963821,-89.502978,,,unknown,unknown,oth,,,,1954-04-14,,100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02826,Luthy,Luthy,,Gwin Drilling,145,Perry,,37.963824,-89.503152,,,unknown,unknown,oth,,,,1955-12-28,,419,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02829,Belinski 1,Belinski,1,Willhite J N,145,Perry,,38.210511,-89.297553,,,other,dry,plug,,,,1966-10-20,,1350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02830,Ayrshire Collers 1,Ayrshire Collers,1,"Santoro Oil Company, Inc.",145,Perry,,38.149602,-89.449459,,,other,dry,plug,,,,1965-11-18,,3800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02843,Hampleman 1,Hampleman,1,"Evans, Charles T.",145,Perry,,38.107794,-89.210731,,,other,dry,plug,,,,1967-04-18,,1374,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02844,Smiley L C 1,Smiley L C,1,Sun Production Co (Sun Oil),145,Perry,,38.164036,-89.353981,,,test,plugged,plug,,,,1952-11-18,,180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02845,Kellerman Leo 2,Kellerman Leo,2,Sun Production Co (Sun Oil),145,Perry,,38.152876,-89.366105,,,test,plugged,plug,,,,1952-11-15,,140,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02846,Kellerman Leo 1,Kellerman Leo,1,Sun Production Co (Sun Oil),145,Perry,,38.174633,-89.370729,,,test,plugged,plug,,,,1952-11-12,,240,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02847,"Reidelberger, Loren 1","Reidelberger, Loren",1,Sun Production Co (Sun Oil),145,Perry,,38.160229,-89.380178,,,test,plugged,plug,,,,1952-11-14,,170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02848,"Barrow, Norman 1","Barrow, Norman",1,Sun Production Co (Sun Oil),145,Perry,,38.147365,-89.471576,,,test,plugged,plug,,,,1955-07-01,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02849,"Barrow, Norman 2","Barrow, Norman",2,Sun Production Co (Sun Oil),145,Perry,,38.158079,-89.480193,,,test,plugged,plug,,,,1955-07-06,,212,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02850,"Kellerman, Ray & P. 1","Kellerman, Ray & P.",1,Sun Production Co (Sun Oil),145,Perry,,38.155325,-89.463835,,,test,plugged,plug,,,,1955-07-02,,261,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02851,Jenkel Elmer 1,Jenkel Elmer,1,Sun Production Co (Sun Oil),145,Perry,,38.131703,-89.375434,,,test,plugged,plug,,,,1952-11-16,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02852,Perry County Rd Comm 1,Perry County Rd Comm,1,Sun Production Co (Sun Oil),145,Perry,,38.136347,-89.480749,,,test,plugged,plug,,,,1955-08-31,,175,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02853,Core Hole 3,Core Hole,3,"Phillips Petroleum, Co.",145,Perry,,38.123353,-89.513099,,,test,plugged,plug,,,,1956-03-07,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02854,Core Hole 5,Core Hole,5,"Phillips Petroleum, Co.",145,Perry,,38.115684,-89.507147,,,test,plugged,plug,,,,1956-03-01,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02855,Core Hole 1,Core Hole,1,"Phillips Petroleum, Co.",145,Perry,,38.131235,-89.53663,,,test,plugged,plug,,,,1956-03-02,,365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02856,Core Hole 2,Core Hole,2,"Phillips Petroleum, Co.",145,Perry,,38.123822,-89.550622,,,test,plugged,plug,,,,1956-03-05,,320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02857,Core Hole 6,Core Hole,6,"Phillips Petroleum, Co.",145,Perry,,38.116403,-89.54156,,,test,plugged,plug,,,,1956-03-03,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02858,Core Hole 32,Core Hole,32,Phillips Petroleum Co.,145,Perry,,38.124481,-89.564682,,,test,plugged,plug,,,,1956-04-09,,390,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02859,Core Hole 8,Core Hole,8,"Phillips Petroleum, Co.",145,Perry,,38.116791,-89.578908,,,test,plugged,plug,,,,1956-03-09,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02860,Core Hole 39,Core Hole,39,"Phillips Petroleum, Co.",145,Perry,,38.110051,-89.592426,,,test,plugged,plug,,,,1956-04-23,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02861,Core Hole 7,Core Hole,7,"Phillips Petroleum, Co.",145,Perry,,38.116325,-89.560062,,,test,plugged,plug,,,,1956-03-06,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02862,Core Hole 9,Core Hole,9,"Phillips Petroleum, Co.",145,Perry,,38.109374,-89.569054,,,test,plugged,plug,,,,1956-03-12,,275,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02863,Core Hole 10,Core Hole,10,"Phillips Petroleum, Co.",145,Perry,,38.1083,-89.541412,,,test,plugged,plug,,,,1956-03-27,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02864,Core Hole 41,Core Hole,41,"Phillips Petroleum, Co.",145,Perry,,38.103543,-89.554539,,,test,plugged,plug,,,,1956-04-26,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02865,Core Hole 11,Core Hole,11,"Phillips Petroleum, Co.",145,Perry,,38.108249,-89.527572,,,test,plugged,plug,,,,1956-03-01,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02866,Core Hole 31,Core Hole,31,"Phillips Petroleum, Co.",145,Perry,,38.108316,-89.50955,,,test,plugged,plug,,,,1956-04-01,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02867,Core Hole 20,Core Hole,20,Phillips Petroleum Co.,145,Perry,,38.08628,-89.50457,,,test,plugged,plug,,,,1956-03-01,,205,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02868,Core Hole 30,Core Hole,30,Phillips Petroleum Co.,145,Perry,,38.100361,-89.518217,,,test,plugged,plug,,,,1956-03-26,,410,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02869,Core Hole 37,Core Hole,37,Phillips Petroleum Co.,145,Perry,,38.089812,-89.518323,,,test,plugged,plug,,,,1956-04-01,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02870,Core Hole 12,Core Hole,12,Phillips Petroleum Co.,145,Perry,,38.099358,-89.520666,,,test,plugged,plug,,,,1956-04-02,,380,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02871,Core Hole 13,Core Hole,13,Phillips Petroleum Co.,145,Perry,,38.09755,-89.532054,,,test,plugged,plug,,,,1956-03-17,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02872,Core Hole 15,Core Hole,15,"Phillips Petroleum, Co.",145,Perry,,38.101939,-89.564627,,,test,plugged,plug,,,,1956-04-01,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02873,Core Hole 18,Core Hole,18,"Phillips Petroleum, Co.",145,Perry,,38.087343,-89.556161,,,test,plugged,plug,,,,1956-03-21,,395,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02874,Core Hole 40,Core Hole,40,"Phillips Petroleum, Co.",145,Perry,,38.094286,-89.556013,,,test,plugged,plug,,,,1956-04-01,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02875,Core Hole 16,Core Hole,16,"Phillips Petroleum, Co.",145,Perry,,38.102206,-89.579049,,,test,plugged,plug,,,,1956-04-05,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02876,Core Hole 17,Core Hole,17,"Phillips Petroleum, Co.",145,Perry,,38.087192,-89.57414,,,test,plugged,plug,,,,1956-03-15,,350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02877,Core Hole 23,Core Hole,23,"Phillips Petroleum, Co.",145,Perry,,38.080019,-89.565135,,,test,plugged,plug,,,,1956-04-03,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02878,Core Hole 14,Core Hole,14,"Phillips Petroleum, Co.",145,Perry,,38.086265,-89.546786,,,test,plugged,plug,,,,1956-03-01,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02879,Core Hole 22,Core Hole,22,"Phillips Petroleum, Co.",145,Perry,,38.081582,-89.540555,,,test,plugged,plug,,,,1956-03-25,,410,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02880,Core Hole 25,Core Hole,25,"Phillips Petroleum, Co.",145,Perry,,38.072675,-89.556021,,,test,plugged,plug,,,,1956-03-23,,395,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02881,Core Hole 19,Core Hole,19,"Phillips Petroleum, Co.",145,Perry,,38.08646,-89.532346,,,test,plugged,plug,,,,1956-03-12,,230,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02882,Core Hole 21,Core Hole,21,"Phillips Petroleum, Co.",145,Perry,,38.078588,-89.528539,,,test,plugged,plug,,,,1956-03-13,,195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02883,Core Hole 26,Core Hole,26,"Phillips Petroleum, Co.",145,Perry,,38.071928,-89.519478,,,test,plugged,plug,,,,1956-04-16,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02884,Core Hole 36,Core Hole,36,"Phillips Petroleum, Co.",145,Perry,,38.074646,-89.504563,,,test,plugged,plug,,,,1956-04-13,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02885,Core Hole 35,Core Hole,35,"Phillips Petroleum, Co.",145,Perry,,38.071619,-89.518755,,,test,active,well,,,,1956-04-01,,365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02886,Core Hole 27,Core Hole,27,"Phillips Petroleum, Co.",145,Perry,,38.065414,-89.528859,,,test,plugged,plug,,,,1956-03-24,,365,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02887,Core Hole 33,Core Hole,33,"Phillips Petroleum, Co.",145,Perry,,38.072065,-89.542726,,,test,plugged,plug,,,,1956-04-17,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02888,Core Hole 38,Core Hole,38,"Phillips Petroleum, Co.",145,Perry,,38.065191,-89.556127,,,test,plugged,plug,,,,1956-04-24,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02889,Core-Hole 24,Core-Hole,24,"Phillips Petroleum, Co.",145,Perry,,38.0727,-89.574324,,,test,plugged,plug,,,,1956-04-19,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02890,Core Hole 29,Core Hole,29,"Phillips Petroleum, Co.",145,Perry,,38.057478,-89.575021,,,test,plugged,plug,,,,1956-03-20,,345,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02891,Core Hole 28,Core Hole,28,"Phillips Petroleum, Co.",145,Perry,,38.053965,-89.556907,,,test,plugged,plug,,,,1956-03-19,,405,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02892,Core Hole 34,Core Hole,34,"Phillips Petroleum, Co.",145,Perry,,38.053843,-89.538148,,,test,plugged,plug,,,,1956-04-20,,400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02899,McBride W C 1,McBride W C,1,"Evans, Charles T.",145,Perry,,38.14285,-89.201088,,,other,dry,plug,,,,1968-05-04,,1197,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02902,Morgenstern 1,Morgenstern,1,"Newcomb, Cecil W.",145,Perry,,38.084019,-89.238742,,,other,dry,plug,,,,1968-06-17,,1281,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02904,"Winn - McBride, Virgil A. 1","Winn - McBride, Virgil A.",1,"Dunnill, John F.",145,Perry,,38.098512,-89.210748,,,other,dry,plug,750,1968-07-08,,1968-07-13,,1265,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02907,"Loos, Frederick 1","Loos, Frederick",1,"Pessina, Louis A.",145,Perry,,37.992147,-89.436327,,,other,dry,plug,,,,1968-08-05,,1500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02913,Corden Eldridge 1,Corden Eldridge,1,"Newcomb, Cecil W.",145,Perry,,38.093162,-89.238555,,,other,dry,plug,,,,1968-09-30,,1290,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02914,P-1,,P-1,Sun Production Co (Sun Oil),145,Perry,,38.197371,-89.587416,,,test,plugged,plug,,,,1968-11-27,,270,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02928,Hitt-Hess Comm 1,Hitt-Hess Comm,1,"Terra, Inc.",145,Perry,,38.104066,-89.206131,,,other,dry,plug,,,,1969-09-12,,1330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02931,"HITT, JOHN 1","HITT, JOHN",1,Cypress Oil & Gas Co.,145,Perry,,38.102129,-89.199221,,,other,dry,plug,,,,1969-12-04,,1165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02932,Miller 1,Miller,1,"Bixby, Leonard E.",145,Perry,,38.145458,-89.584281,,,other,dry,plug,,,,1969-12-09,,2592,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02933,"Klotz, K.G. 1","Klotz, K.G.",1,"Oilfield Research, Inc.",145,Perry,,38.201283,-89.378818,,,other,dry,plug,,,,1970-01-14,,3195,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02941,"Hampleman, Russell 1","Hampleman, Russell",1,Cypress Oil & Gas Co.,145,Perry,,38.107771,-89.206126,,,other,dry,plug,,,,1970-08-16,,1167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02946,Hampleman 1,Hampleman,1,"Bixby, K. R.",145,Perry,,38.113309,-89.208399,,,oil,active,well,,,,1970-07-30,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02947,"Hampleman, Irl 1","Hampleman, Irl",1,"Newcomb, Cecil W.",145,Perry,,38.111496,-89.21072,,,other,dry,plug,,,,1970-09-07,,1185,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02950,Hampleman 2,Hampleman,2,"Bixby, Leonard E.",145,Perry,,38.113298,-89.20609,,,other,dry,plug,,,,1970-08-26,,1165,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02951,"Sherman, Raymond 1","Sherman, Raymond",1,"Morris, Carroll",145,Perry,,38.1151,-89.203755,,,other,dry,plug,,,,1970-09-19,,1188,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02952,ZIELINSKI 1,ZIELINSKI,1,Gutermuth Juanita,145,Perry,,38.113318,-89.210702,,,oil,plugged,plug,,,,1970-10-01,,1166,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02954,FISHER 1,FISHER,1,"Farrar, Fletcher F.",145,Perry,,38.189642,-89.248759,,,other,dry,plug,,,,1970-11-28,,1360,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02997,MAJEWSKI 1,MAJEWSKI,1,"Bixby, Leonard E.",145,Perry,,38.117698,-89.212554,,,oil,plugged,plug,,,,1971-02-01,,1163,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-02999,Ibensahl 1,Ibensahl,1,Guthermuth Juainta,145,Perry,,38.111516,-89.215329,,,other,dry,plug,,,,1971-02-17,,1192,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03000,BLYTHE 1,BLYTHE,1,"Sherman, Ernest",145,Perry,,38.120787,-89.207953,,,other,dry,plug,,,,1971-03-18,,1385,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03004,"ZIELINSKI, S 2-A","ZIELINSKI, S",2-A,"Baldridge, N. A. Drlg.",145,Perry,,38.115151,-89.212987,,,other,dry,plug,,,,1971-06-07,,1173,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03005,"Hampleman, I. 1-A","Hampleman, I.",1-A,"Newcomb, Cecil W.",145,Perry,,38.104092,-89.210743,,,other,dry,plug,,,,1971-06-13,,1190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03012,Rusiewski 1,Rusiewski,1,"Bixby, Leonard E.",145,Perry,,38.120629,-89.215261,,,other,dry,plug,,,,1971-08-29,,1173,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03013,HAMPLEMAN 3,HAMPLEMAN,3,"Bixby, Leonard E.",145,Perry,,38.111473,-89.206111,,,other,dry,plug,,,,1971-06-01,,1178,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03017,"Epplin, C. L. 1","Epplin, C. L.",1,The Texas Company,145,Perry,,37.982806,-89.408993,,,other,dry,plug,886,1971-10-13,,1971-10-20,,1800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03021,BLYTH 1-A,BLYTH,1-A,"Gutermuth, Harvey F.",145,Perry,,38.120617,-89.212955,,,other,dry,plug,,,,1975-07-01,,1180,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03022,MAJEWSKI 1-A,MAJEWSKI,1-A,"Gutermuth, Harvey F.",145,Perry,,38.116962,-89.210663,,,other,dry,plug,,,,1975-06-30,,1163,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03023,"ZIELINSKI, S 1-A","ZIELINSKI, S",1-A,"Baldridge, N. A. Drlg.",145,Perry,,38.115143,-89.210786,,,oil,active,well,,,,1972-01-01,,1154,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03105,BRONKE 1,BRONKE,1,"Yocum, George F.",145,Perry,,38.187833,-89.241787,,,other,dry,plug,,,,1972-10-17,,1337,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03113,Geacomo 1,Geacomo,1,Cochrane Pres,145,Perry,,38.141773,-89.424296,,,other,dry,plug,,,,1939-09-01,,3118,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03126,Bauersachs Community 1,Bauersachs Community,1,"Sherman, Ernest",145,Perry,,38.098851,-89.482422,,,other,dry,plug,,,,1973-07-08,,2943,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-03150,"HOLLIDAY, WP 1","HOLLIDAY, WP",1,,145,Perry,,37.986757,-89.159983,,,other,dry,plug,,,,1916-08-07,,1641,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23150,Williams 1,Williams,1,Adobe Investments Corp.,145,Perry,,38.118758,-89.391703,,,other,dry,plug,856,1973-10-15,,1973-11-27,,3865,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23199,"RAUSCHKOLB, GEORGE 1","RAUSCHKOLB, GEORGE",1,"Brehm, C. E. Drilling & Producing",145,Perry,,38.182838,-89.454381,,,other,dry,plug,,,,1974-12-18,,1562,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23207,Ibendahl 32X-8,Ibendahl,32X-8,Juniper Petroleum Corp.,145,Perry,,38.105986,-89.22455,,,other,dry,plug,109,1975-01-28,,1975-02-25,,4350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23209,Wisniewski Etal 12X-8,Wisniewski Etal,12X-8,Juniper Petroleum Corp.,145,Perry,,38.194914,-89.232138,,,other,dry,plug,,,,1975-03-20,,4209,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23211,Crawford 1,Crawford,1,Pollack Brothers Oil Producers,145,Perry,,38.146215,-89.465766,,,other,dry,plug,,,,1975-05-18,,1322,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23224,Ernest 1,Ernest,1,"Chandler & Assoc., Inc.",145,Perry,,38.171268,-89.509103,,,other,dry,plug,,,,1975-08-08,,3750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23233,Valerius Community 1,Valerius Community,1,"Fulk, Perry",145,Perry,,37.996498,-89.481985,,,other,dry,plug,,,,1975-10-09,,1809,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23234,"Poiter, Joseph Unit 1","Poiter, Joseph Unit",1,"Beeson, Richard W.",145,Perry,,38.061787,-89.443747,,,other,dry,plug,1198,1975-10-07,,1975-12-23,,7057,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23245,Majewski 4,Majewski,4,"Thompson, George A.",145,Perry,,38.165329,-89.188965,,,gas,plugged,plug,1140,1975-09-24,,1975-11-06,,1173,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23252,Ferrero 1,Ferrero,1,Bufay Oil Company,145,Perry,,38.142065,-89.442602,,,other,dry,plug,,,,1975-11-12,,2841,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23254,MAJEWSKI 2,MAJEWSKI,2,"Bixby, Leonard E.",145,Perry,,38.115162,-89.215304,,,other,dry,plug,,,,1976-08-03,,1199,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23255,Pick 1,Pick,1,"Total Leonard, Inc.",145,Perry,,38.076822,-89.353636,,,other,dry,plug,1348,1975-10-31,,1975-11-19,,4070,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23258,Szarek 1,Szarek,1,Biby Dale C,145,Perry,,38.056478,-89.333127,,,other,dry,plug,,,,1975-12-19,,1403,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23259,Kuberski 53-5,Kuberski,53-5,Juniper Petroleum Corp.,145,Perry,,38.209639,-89.229539,,,other,dry,plug,1491,,,1975-12-24,,1606,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23287,Pasziewicz 1,Pasziewicz,1,"Donnewald, James H.",145,Perry,,38.214937,-89.461407,,,other,dry,plug,2837,,,1976-09-05,,1340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23294,LISENBY 1,LISENBY,1,"Oelze, Elmer Jr.",145,Perry,,38.150432,-89.178133,,,other,dry,plug,3058,,,1976-10-03,,1261,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23295,WALTERS 1,WALTERS,1,"Oelze, Elmer Jr.",145,Perry,,38.092996,-89.21077,,,other,dry,plug,3059,,,1976-10-07,,1117,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23330,Lavada-Mydler 1,Lavada-Mydler,1,"Wood, Charles",145,Perry,,38.211087,-89.196657,,,other,dry,plug,,,,1976-12-22,,1375,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23334,Blythe 1,Blythe,1,"Donnewald, James H.",145,Perry,,38.135931,-89.49567,,,other,dry,plug,3682,,,1977-06-04,,1550,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23346,Rybacki A-1,Rybacki,A-1,C. E. Brehm Drilling & Prod.,145,Perry,,38.202822,-89.29304,,,other,dry,plug,3847,1977-03-29,,1977-04-26,,4010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23372,Boatsman Bank 1,Boatsman Bank,1,"Donnewald, James H.",145,Perry,,38.141356,-89.491056,,,other,dry,plug,4513,,,1977-10-08,,2841,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23384,B. S. #4 Disposal Well 1,B. S. #4 Disposal Well,1,Consolidation Coal Co.,145,Perry,,38.04767,-89.539905,,,injection,active,swd,5437,1978-03-20,,1978-04-26,,82,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23385,McBride W.C. 1,McBride W.C.,1,"Oelze, Elmer Jr.",145,Perry,,38.070809,-89.213207,,,other,dry,plug,5576,,,1978-05-24,,4314,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23388,Hepp Frank D Jr,Hepp Frank D Jr,,"Hepp, Frank, Jr.",145,Perry,,38.032902,-89.579355,,,gas,active,well,,,,1978-04-12,,105,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23393,Bozsa 1,Bozsa,1,"Donnewald, James H.",145,Perry,,38.210501,-89.527197,,,other,dry,plug,6283,,,1978-09-19,,1470,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23517,Duncan-McVey 1,Duncan-McVey,1,"Oelze, Elmer Jr.",145,Perry,,38.17502,-89.274512,,,other,dry,plug,7626,1979-07-02,,1979-09-02,,4057,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23520,Bruns 1,Bruns,1,"Oelze, Elmer Jr.",145,Perry,,37.99039,-89.450211,,,other,dry,plug,7763,1979-07-25,,1979-08-06,,2940,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23521,Rybacki 1,Rybacki,1,"Pogo Petroleum, Inc.",145,Perry,,38.198629,-89.294592,,,oil,active,well,7883,1979-08-10,,1979-11-09,,4018,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23527,"Coen, Helen 1","Coen, Helen",1,The Texas Company,145,Perry,,38.030571,-89.21401,,,other,dry,plug,8314,,,1979-11-20,,4615,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23593,Dalman 1,Dalman,1,"Smalley, Peter",145,Perry,,38.160968,-89.21053,,,other,dry,plug,9020,1980-01-04,,1980-03-11,,1169,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23669,Kaul 1,Kaul,1,"Pogo Petroleum, Inc.",145,Perry,,38.194914,-89.293847,,,other,dry,plug,9496,1980-03-20,,1980-05-29,,4031,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23703,"Lunnemann, Jacob 1","Lunnemann, Jacob",1,"Evans, Charles T.",145,Perry,,38.105785,-89.452093,,,other,dry,plug,9622,1980-04-09,,1980-06-25,,635,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23704,"Burning Star, Mine 1 # 4","Burning Star, Mine",1 # 4,Consolidation Coal Co.,145,Perry,,38.040637,-89.543172,,,water_supply,active,ws,9648,,,1980-04-14,,124,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23705,ROJEK 1,ROJEK,1,"Oelze, Elmer Jr.",145,Perry,,38.167627,-89.272,,,other,dry,plug,9877,,,1980-06-29,,1177,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23706,"Bird, Orange 1","Bird, Orange",1,"Oelze, Elmer Jr.",145,Perry,,38.08982,-89.360508,,,other,dry,plug,10243,,,1980-06-24,,2875,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23731,"Ohlau etal, Arthur 1","Ohlau etal, Arthur",1,Ark Land Company,145,Perry,,38.006645,-89.54886,,,other,dry,plug,11401,,,1981-02-24,,2900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23905,"Fisher, Ray 1","Fisher, Ray",1,"Bixby, Leonard E.",145,Perry,,38.149742,-89.223766,,,other,dry,plug,11570,1980-10-02,,1983-01-18,,1204,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23910,RITTER 1,RITTER,1,"Sherman, Ernest",145,Perry,,38.170323,-89.385631,,,other,dry,plug,12017,1980-11-07,,1980-11-14,,2963,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-23997,Hagene 1,Hagene,1,"Sherman, Ernest",145,Perry,,38.178677,-89.418748,,,other,dry,plug,12814,1981-01-12,,1981-01-19,,2819,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24001,Foertsch 1,Foertsch,1,"Sherman, Ernest",145,Perry,,38.203387,-89.53683,,,other,dry,plug,13866,1981-04-14,,1981-04-17,,2758,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24002,"Grabowski, John 1","Grabowski, John",1,"Dunnill, John E.",145,Perry,,38.165434,-89.226139,,,other,dry,plug,13938,1981-04-20,,1981-04-24,,1500,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24005,Schubert 1,Schubert,1,"Sherman, Ernest",145,Perry,,38.183136,-89.383364,,,other,dry,plug,14583,1981-06-10,,1981-06-18,,3030,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24006,Thompson Earl Etal 1,Thompson Earl Etal,1,"Small & Higgins, Inc.",145,Perry,,38.110995,-89.182996,,,other,dry,plug,15130,1981-07-15,,1981-07-21,,1675,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24008,"Vancil, J. B. 1","Vancil, J. B.",1,"James, Jesse A.",145,Perry,,38.166468,-89.327547,,,other,dry,plug,15972,1981-09-10,,1984-10-30,,1414,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24009,Downing 1,Downing,1,"Sherman, Ernest",145,Perry,,38.199145,-89.459383,,,other,dry,plug,15941,1981-09-08,,1981-10-05,,3101,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24010,Foertsch 1,Foertsch,1,"Sherman, Ernest",145,Perry,,38.175107,-89.430545,,,other,dry,plug,15940,1981-09-08,,1981-10-14,,2817,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24011,KELLERMAN 1,KELLERMAN,1,"Sherman, Ernest",145,Perry,,38.162806,-89.378814,,,other,dry,plug,15942,1981-09-08,,1981-10-08,,1578,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24249,Greer 1,Greer,1,"Sherman, Ernest",145,Perry,,38.174617,-89.39956,,,other,dry,plug,16710,1981-10-30,,1981-11-07,,1616,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24250,Fisher 1,Fisher,1,GECO,145,Perry,,38.150543,-89.221728,,,other,dry,plug,16844,1981-11-09,,1981-11-22,,1171,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24251,KELLERMAN B 1,KELLERMAN B,1,"Sherman, Ernest",145,Perry,,38.175569,-89.376372,,,other,dry,plug,16876,1981-11-13,,1981-12-09,,1657,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24252,FELTMEYER E 1,FELTMEYER E,1,"Tussey, Chester",145,Perry,,38.136392,-89.258492,,,other,dry,plug,17108,1981-11-24,,1982-01-12,,1300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24253,THOMAS 1,THOMAS,1,"Sherman, Ernest",145,Perry,,38.20268,-89.44856,,,other,dry,plug,17099,1981-11-24,,1981-12-01,,2832,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24304,"Radake, Adam 1","Radake, Adam",1,"Texaco, Inc.",145,Perry,,38.157294,-89.161155,,,unknown,plugged,plug,17444,1981-12-18,,1982-04-09,,8100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24305,"Skorczewski, M. 1","Skorczewski, M.",1,"Sherman, Ernest",145,Perry,,38.183226,-89.163131,,,other,dry,plug,17853,1982-01-22,,1982-02-14,,3300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24402,Davis 1,Davis,1,"Mezo, James F. Oil Company",145,Perry,,37.9587,-89.268045,,,other,dry,plug,18122,1982-02-26,,1982-04-27,,3588,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24403,BOCHANTIN 1,BOCHANTIN,1,"Sherman, Ernest",145,Perry,,38.171883,-89.304272,,,other,dry,plug,18386,1982-04-06,,1982-04-22,,3041,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24404,FISHER DENNIS 2,FISHER DENNIS,2,GECO,145,Perry,,38.146979,-89.221774,,,oil,active,well,18623,1982-04-27,,1982-06-25,,1164,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24405,GRETEN 1,GRETEN,1,"Sherman, Ernest",145,Perry,,38.168292,-89.32527,,,other,dry,plug,18673,1982-04-29,,1982-05-02,,1440,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24419,H & M Land Co. 2,H & M Land Co.,2,"Sherman, Ernest",145,Perry,,38.17007,-89.318425,,,other,dry,plug,18760,1982-05-06,,1982-05-06,,1610,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24420,Consolidation Coal 1,Consolidation Coal,1,"Gallagher, Victor R.",145,Perry,,38.054198,-89.287008,,,other,dry,plug,18731,1982-05-06,,1982-06-18,,4250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24421,GRETEN 2,GRETEN,2,"Sherman, Ernest",145,Perry,,38.171898,-89.327478,,,other,dry,plug,18842,1982-05-14,,1982-05-14,,1300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24422,HEISNER 1,HEISNER,1,"Sherman, Ernest",145,Perry,,38.175623,-89.320744,,,other,dry,plug,18878,1982-05-11,,1982-05-12,,1340,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24423,Hagene 1,Hagene,1,Eagle Production Co.,145,Perry,,38.168288,-89.329826,,,other,dry,plug,18888,1982-05-17,,1982-06-17,,1286,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24424,Moore 1,Moore,1,H.D.B. Investments,145,Perry,,38.118294,-89.285419,,,other,dry,plug,18991,1982-05-20,,1987-04-06,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24426,GRETEN 3,GRETEN,3,"Sherman, Ernest",145,Perry,,38.171897,-89.322957,,,other,dry,plug,19676,1982-07-09,,1982-07-13,,1302,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24427,H & M LAND 2,H & M LAND,2,"Sherman, Ernest",145,Perry,,38.166456,-89.311364,,,other,dry,plug,19679,1982-07-09,,1982-07-16,,1300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24428,Rusiewski 1,Rusiewski,1,Eagle Production Co.,145,Perry,,38.120767,-89.21526,,,other,dry,plug,19760,1982-07-16,,1982-09-04,,1170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24430,SKORCZEWSKI MIKE 1,SKORCZEWSKI MIKE,1,"Sherman, Ernest",145,Perry,,38.18659,-89.156242,,,other,dry,plug,20345,1982-08-20,,1982-08-31,,3279,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24431,SKORCZEWSKI WALTER 1,SKORCZEWSKI WALTER,1,"Sherman, Ernest",145,Perry,,38.183122,-89.160823,,,other,dry,plug,20344,1982-08-20,,1982-09-14,,3100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24432,"BRANDON, MO 1","BRANDON, MO",1,Hoskins John E,145,Perry,,38.146876,-89.25782,,,other,dry,plug,20312,1982-08-19,,1982-09-13,,1174,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24433,Bruno 1,Bruno,1,West City Feed & Fuel Co,145,Perry,,38.148374,-89.428715,,,other,dry,plug,20263,1982-08-17,,1987-01-06,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24434,LAMCZYK AUGUST 1,LAMCZYK AUGUST,1,"Sherman, Ernest",145,Perry,,38.210605,-89.323053,,,other,dry,plug,20979,1982-10-01,,1982-10-02,,1342,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24435,"Woodside, Myrtle 1","Woodside, Myrtle",1,"Oelze, Elmer Jr.",145,Perry,,38.204369,-89.415528,,,other,dry,plug,20958,1982-09-30,,1982-10-25,,1484,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24436,Rusiewski 2,Rusiewski,2,Eagle Production Co.,145,Perry,,38.122459,-89.217588,,,other,dry,plug,21227,1982-10-19,,1985-07-19,,1183,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24437,Giacomo 1,Giacomo,1,West City Feed & Fuel Co,145,Perry,,38.14523,-89.410697,,,other,dry,plug,21498,1982-10-28,,1987-04-07,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24438,Albers 1,Albers,1,"Monjeb Minerals, Inc.",145,Perry,,38.072501,-89.275104,,,other,dry,plug,22058,1982-11-30,,1982-12-20,,1696,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24474,Moore 2,Moore,2,H.D.B. Investments,145,Perry,,38.116764,-89.286727,,,unknown,plugged,plug,22717,1983-01-13,,1983-01-23,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24710,George 1,George,1,"Hurst, Richard & Carolyn",145,Perry,,38.132276,-89.222104,,,unknown,plugged,plug,22923,1983-01-28,,,,1164,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24711,BERGER 1,BERGER,1,Saxton Oil Co.,145,Perry,,38.161641,-89.189111,,,other,dry,plug,23164,1983-02-22,,1983-03-08,,1245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24712,George 1,George,1,"Hurst, Richard & Carolyn",145,Perry,,38.16147,-89.191451,,,unknown,plugged,plug,23668,1983-04-13,,1984-05-01,,1161,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24713,MARR 1,MARR,1,"Sherman, Ernest",145,Perry,,38.164695,-89.318373,,,other,dry,plug,23710,1983-04-15,,1983-06-20,,3100,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24715,Vancil 2,Vancil,2,"James, Jesse A.",145,Perry,,38.16647,-89.325278,,,unknown,plugged,plug,23943,1983-05-04,,1984-05-16,,1400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24717,Reidelberger 1,Reidelberger,1,Summers Oil Co.,145,Perry,,38.161379,-89.203074,,,other,dry,plug,24345,1983-06-02,,1983-06-10,,1201,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24720,SAXTON-BERGER 3,SAXTON-BERGER,3,Saxton Oil Co.,145,Perry,,38.159826,-89.186877,,,oil,active,well,24235,,,1983-07-21,,1170,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24966,Restoff 1,Restoff,1,Saxton Oil Co.,145,Perry,,38.172386,-89.170295,,,oil,plugged,plug,25221,1983-07-20,,1983-10-15,,1200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24968,"Buschschulte, L.J. 1","Buschschulte, L.J.",1,"Oelze, Elmer Jr.",145,Perry,,38.104294,-89.540707,,,other,dry,plug,25234,1983-07-21,,1983-08-23,,2670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-24969,Greer 1,Greer,1,"Sherman, Ernest",145,Perry,,37.975667,-89.420581,,,other,dry,plug,25194,1983-07-19,,1983-07-22,,1540,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-25820,KRUMMRICH 1,KRUMMRICH,1,Universal Resources Corp.,145,Perry,,38.182574,-89.279052,,,other,dry,plug,26179,,,1983-09-21,,1600,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-25821,"Davis, A. 1","Davis, A.",1,"Sherman, Ernest",145,Perry,,38.152903,-89.426343,,,other,dry,plug,26048,1983-08-29,,1983-09-02,,1485,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-25995,Restoff 3,Restoff,3,Saxton Oil Co.,145,Perry,,38.170522,-89.170377,,,swd,plugged,plug,26877,1983-10-06,,1983-10-09,,921,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-25999,Feik 1,Feik,1,Okj Inc,145,Perry,,38.146372,-89.340688,,,other,dry,plug,26809,1983-10-03,,1983-11-26,,1680,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26000,"Bruno, James 1","Bruno, James",1,"Greenwood, Ronnie",145,Perry,,38.149369,-89.435612,,,other,dry,plug,27055,1983-10-13,,1983-10-22,,1320,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26448,MILLER MARK 1,MILLER MARK,1,"Oelze, Elmer Jr.",145,Perry,,37.993169,-89.161264,,,other,dry,plug,29972,1984-05-30,,1984-06-10,,2826,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26449,Hampleman 1,Hampleman,1,River King Oil Co.,145,Perry,,38.107772,-89.206476,,,oil,plugged,plug,30332,1984-06-18,,1984-09-01,,1147,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26450,"Rudolph, R. 1","Rudolph, R.",1,"Self, Eddie M.",145,Perry,,38.200893,-89.239165,,,oil,plugged,plug,30543,1984-07-02,,1984-07-31,,1314,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26481,Bronke 1,Bronke,1,"Interstate Exploration Fund, Inc.",145,Perry,,38.201403,-89.297393,,,oil,plugged,plug,32014,1984-10-01,,1984-11-02,,4000,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26771,"Rudolph, R. 2","Rudolph, R.",2,"Self, Eddie M.",145,Perry,,38.202434,-89.239128,,,oil,plugged,plug,32288,1984-10-18,,1985-06-21,,1326,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26772,Hampleman-Walters 1,Hampleman-Walters,1,"Barger Engineering, Inc.",145,Perry,,38.098498,-89.208456,,,other,dry,plug,32459,1984-10-31,,1984-12-20,,2400,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26773,Bronke 1-A,Bronke,1-A,Interstate Expl. Fund,145,Perry,,38.201403,-89.297568,,,other,dry,plug,32706,1984-11-16,,1984-12-19,,1350,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26916,"Sobczak, M. 1","Sobczak, M.",1,"Self, Eddie M.",145,Perry,,38.200611,-89.241479,,,oil,plugged,plug,35678,1985-07-03,,1985-09-19,,1313,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26917,"Rudolph, R. 3-SWD","Rudolph, R.",3-SWD,"Self, Eddie M.",145,Perry,,38.201531,-89.236724,,,swd,plugged,plug,38256,1986-04-07,,1986-04-11,,1319,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-26919,Bejma 2,Bejma,2,"Sherman, Clarence",145,Perry,,38.213095,-89.215372,,,other,dry,plug,36174,1985-08-06,,1985-09-02,,5504,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-27031,Scott 1,Scott,1,Century Oil Co.,145,Perry,,38.155753,-89.488505,,,other,dry,plug,37590,1985-12-13,,1985-12-30,,2825,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-27032,Stern 1,Stern,1,Orion Petro Corp.,145,Perry,,38.211697,-89.413283,,,other,dry,plug,37655,1985-12-19,,1986-01-12,,1330,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-27523,Bytnar 1,Bytnar,1,"Sherman, Ernest",145,Perry,,38.178402,-89.265135,,,other,dry,plug,38707,1986-07-10,,1986-08-23,,2992,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-27581,WILLOW CREEK 1,WILLOW CREEK,1,"Sublett, James D.",145,Perry,,38.150363,-89.207892,,,other,dry,plug,39059,1986-09-26,,1986-10-15,,1225,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-27582,Novak 1,Novak,1,"Sherman, Ernest",145,Perry,,38.185117,-89.367247,,,other,dry,plug,39092,1986-10-03,,1986-10-14,,3065,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-27776,Sprague Etal 1,Sprague Etal,1,"Sherman, Ernest",145,Perry,,38.198352,-89.520417,,,other,dry,plug,39297,1986-10-31,,1986-11-09,,2722,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28108,Sprague 2,Sprague,2,"Sherman, Ernest",145,Perry,,38.197081,-89.511041,,,other,dry,plug,40020,1987-04-29,,1987-05-01,,1528,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28109,Mikelaski 1,Mikelaski,1,"Sherman, Ernest",145,Perry,,38.207669,-89.503828,,,other,dry,plug,40067,1987-05-08,,1987-05-10,,1460,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28110,Paszkiewicz 1,Paszkiewicz,1,"Beaver Oil Co., Inc.",145,Perry,,38.197694,-89.527469,,,other,dry,plug,40566,1987-08-11,,1987-08-19,,2791,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28149,CA-01,,CA-01,Arch Minerals of IL,145,Perry,,38.036347,-89.487989,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28150,001,,001,Arch Minerals of IL,145,Perry,,38.034546,-89.484597,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28151,002,,002,Arch Minerals of IL,145,Perry,,38.032738,-89.483495,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28152,003,,003,Arch Minerals of IL,145,Perry,,38.023163,-89.47193,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28153,004,,004,Arch Minerals of IL,145,Perry,,38.057868,-89.504061,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28154,005,,005,Arch Minerals of IL,145,Perry,,38.056846,-89.500626,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28155,GA-002,,GA-002,Arch Minerals of IL,145,Perry,,38.003871,-89.463013,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28156,GA-01,,GA-01,Arch Minerals of IL,145,Perry,,38.036347,-89.487989,,,unknown,unknown,oth,,,,,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28232,"McIntire, Alec","McIntire, Alec",,Alco Oil & Gas Corp.,145,Perry,,38.044504,-89.587693,,,unknown,unknown,oth,,,,1916-01-01,,42,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28265,Farthing etal 1,Farthing etal,1,"Frederking, W. T.",145,Perry,,38.074335,-89.272765,,,other,dry,plug,41752,1988-04-14,,1988-04-25,,1372,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28454,Chapman-Fallert 1,Chapman-Fallert,1,"Perry Oil Co., Inc.",145,Perry,,38.205799,-89.423286,,,other,dry,plug,42186,1988-07-11,,1988-07-16,,2783,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28456,Foertsch 1,Foertsch,1,"Perry Oil Co., Inc.",145,Perry,,38.178793,-89.430783,,,unknown,plugged,plug,42257,1988-08-01,,1988-08-01,,2753,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28457,Chapman-Fallert 2,Chapman-Fallert,2,"Perry Oil Co., Inc.",145,Perry,,38.214142,-89.423116,,,other,dry,plug,42400,1988-09-12,,1988-09-20,,2900,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28462,Atkins 1-P,Atkins,1-P,Pawnee Oil Corp.,145,Perry,,38.033903,-89.149459,,,other,dry,plug,42688,1988-12-20,,1989-04-18,,2750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28465,Foertsch 2,Foertsch,2,"Perry Oil Co., Inc.",145,Perry,,38.186108,-89.425781,,,other,dry,plug,42785,1989-01-26,,1989-02-03,,2790,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28472,Ibendahl 1,Ibendahl,1,"Perry Oil Co., Inc.",145,Perry,,38.20794,-89.430103,,,other,dry,plug,42992,1989-05-19,,1989-05-29,,1532,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28473,Foertsch 3,Foertsch,3,"Perry Oil Co., Inc.",145,Perry,,38.176921,-89.425857,,,other,dry,plug,43217,1989-08-07,,1989-08-16,,2803,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28474,Consolidated Coal 1,Consolidated Coal,1,"Knowlton, Tom E.",145,Perry,,38.115516,-89.372108,,,other,dry,plug,43337,1989-09-13,,1989-09-17,,1750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28477,Rigdon-Ferrero 1,Rigdon-Ferrero,1,"Perry Oil Co., Inc.",145,Perry,,38.171359,-89.419337,,,other,dry,plug,43621,1989-12-06,,1989-12-14,,2800,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28478,Hass 1,Hass,1,"Farrar Oil Co., Inc.",145,Perry,,38.206709,-89.288358,,,other,dry,plug,43751,1990-01-16,,1990-02-10,,4035,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28505,Staszczuk 1-1,Staszczuk,1-1,Jordan Oil & Gas Co.,145,Perry,,38.202979,-89.154735,,,other,dry,plug,44125,1990-06-27,,1990-07-17,,2200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28506,Siadek 1,Siadek,1,"Perry Oil Co., Inc.",145,Perry,,38.081934,-89.443102,,,other,dry,plug,44183,1990-07-12,,1990-07-30,,3011,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28507,Wagner 2-1,Wagner,2-1,Jordan Oil & Gas Co.,145,Perry,,38.20286,-89.150139,,,other,dry,plug,44214,1990-07-26,,1990-08-01,,2200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28508,Radake 1-12,Radake,1-12,Jordan Oil & Gas Co.,145,Perry,,38.197668,-89.159519,,,unknown,temp_abandoned,well,44313,1990-08-29,,1991-11-01,,2202,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28509,"Schubert, C. 1","Schubert, C.",1,"Perry Oil Co., Inc.",145,Perry,,38.162645,-89.294401,,,other,dry,plug,44312,1990-08-28,,1990-09-10,,2958,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28510,Eater 2-12,Eater,2-12,Jordan Oil & Gas Co.,145,Perry,,38.197784,-89.164363,,,other,dry,plug,44434,1990-09-24,,1990-10-06,,1700,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28514,Fain 1,Fain,1,"Perry Oil Co., Inc.",145,Perry,,38.155261,-89.290741,,,other,dry,plug,44737,1990-12-11,,1990-11-06,,1583,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28518,"Rehmus, G. 1","Rehmus, G.",1,"Piap Oil, Inc.",145,Perry,,38.201276,-89.160548,,,other,dry,plug,44829,1991-01-15,,1991-06-16,,1810,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28519,Heisner-Bathon 1,Heisner-Bathon,1,"Perry Oil Co., Inc.",145,Perry,,38.168234,-89.297025,,,other,dry,plug,45435,1991-05-30,,1991-06-18,,2863,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28526,Fisher Community 1,Fisher Community,1,"Wood Energy, Inc.",145,Perry,,38.152145,-89.203263,,,other,dry,plug,48248,1992-04-22,,1992-05-22,,1355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28527,Dudek etal 1,Dudek etal,1,Meridian Oil & Gas,145,Perry,,38.194119,-89.162995,,,other,dry,plug,48529,1992-07-20,,1992-08-07,,1650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28528,Greer-Seiber etal 1,Greer-Seiber etal,1,"Perry Oil Co., Inc.",145,Perry,,38.187593,-89.501847,,,other,dry,plug,49137,1992-11-25,,1993-06-24,,3958,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28529,McConachie 2,McConachie,2,"Coilco Enterprises, Inc.",145,Perry,,38.097717,-89.579963,,,other,dry,plug,49652,1993-06-11,,1993-08-26,,2625,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28530,"Birchler, Harris 2","Birchler, Harris",2,"Coilco Enterprises, Inc.",145,Perry,,38.101507,-89.58453,,,other,dry,plug,49706,1993-06-28,,1993-07-07,,1132,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28531,Krisby 1,Krisby,1,"Coilco Enterprises, Inc.",145,Perry,,38.097677,-89.577658,,,other,dry,plug,49803,1993-08-13,,1993-10-01,,1069,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28532,"Loos, Charlie 2","Loos, Charlie",2,"Coilco Enterprises, Inc.",145,Perry,,38.093972,-89.577748,,,other,dry,plug,49822,1993-08-24,,1993-10-01,,54,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28533,"Shaw, Elizabeth 1","Shaw, Elizabeth",1,"Coilco Enterprises, Inc.",145,Perry,,38.122831,-89.538359,,,other,dry,plug,50194,1994-03-11,,1994-06-22,,3650,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28550,"Dalman, G. 1","Dalman, G.",1,"Vickery, Robert B.",145,Perry,,38.208779,-89.306791,,,other,dry,plug,51321,1995-11-01,,1995-12-06,,4010,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28551,H & R Farms 1,H & R Farms,1,"Finite Resources, Ltd.",145,Perry,,38.01137,-89.204233,,,other,dry,plug,51450,1995-12-15,,1996-02-02,,5249,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28771,Duquoin North 1,Duquoin North,1,Scope Operating Co.,145,Perry,,38.109907,-89.25645,,,other,dry,plug,52642,1997-03-24,,1997-04-16,,4200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28818,Ogilvie 1,Ogilvie,1,"Evans, C. T. & C. T. Evans Trust",145,Perry,,38.132605,-89.504947,,,other,dry,plug,53206,1997-09-24,,1997-11-18,,3675,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28851,Foertsch (Jasper Oil/Nyvatex Oil) 1-16,Foertsch (Jasper Oil/Nyvatex Oil),1-16,"Jasper Oil Producers, Inc.",145,Perry,,38.178834,-89.435196,,,unknown,plugged,plug,54055,1999-07-14,,1999-07-21,,2850,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28875,Radake 3,Radake,3,"Oelze Equipment Co., L.L.C.",145,Perry,,38.195817,-89.158394,,,swd,active,swd,202367,2002-07-10,,2002-07-15,,1603,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28876,Radake 2,Radake,2,"Oelze Equipment Co., L.L.C.",145,Perry,,38.197639,-89.158364,,,oil,active,well,54754,2000-10-02,,2000-10-20,,1619,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28877,Rehmus 1,Rehmus,1,"Oelze Equipment Co., L.L.C.",145,Perry,,38.199737,-89.158309,,,oil,active,well,54870,2000-11-29,,2001-07-31,,1655,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28878,Wagner 1,Wagner,1,"Oelze Equipment Co., L.L.C.",145,Perry,,38.199405,-89.156012,,,oil,active,well,54869,2000-11-29,,2001-08-23,,1670,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28879,Radake 4,Radake,4,"Oelze Equipment Co., L.L.C.",145,Perry,,38.197583,-89.155951,,,oil,active,well,54858,2000-11-17,,2001-08-16,,1466,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28880,"IDOA, DuQuoin Fairgrounds","IDOA, DuQuoin Fairgrounds",,IL State Geological Survey,145,Perry,,37.979585,-89.208011,,,test,active,well,,,,1998-11-16,,16,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28881,Arch of Illinois,Arch of Illinois,,IL State Geological Survey,145,Perry,,37.984185,-89.576625,,,test,active,well,,,,1998-11-16,,17,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28882,Shaglee Unit 1,Shaglee Unit,1,Howard Energy Corp.,145,Perry,,38.130749,-89.556569,,,other,dry,plug,55398,2001-10-19,,2001-11-24,,6062,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28885,Core Hole 14-20,Core Hole,14-20,Gulf Oil Corporation,145,Perry,,38.213167,-89.220046,,,test,active,well,,,,,,322,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28891,Core Hole 14-17,Core Hole,14-17,Gulf Oil Corporation,145,Perry,,38.20054,-89.257939,,,test,active,well,,,,,,255,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28892,Core Hole 14-22,Core Hole,14-22,Gulf Oil Corporation,145,Perry,,38.200611,-89.2415,,,test,active,well,,,,,,255,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28893,Core Hole 14-7,Core Hole,14-7,Gulf Oil Corporation,145,Perry,,38.213214,-89.276911,,,test,active,well,,,,,,255,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28894,Core Hole 14-11,Core Hole,14-11,Gulf Oil Corporation,145,Perry,,38.21293,-89.31608,,,test,active,well,,,,,,190,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28895,Core Hole 14-24,Core Hole,14-24,Gulf Oil Corporation,145,Perry,,38.186832,-89.313811,,,test,active,well,,,,,,250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28896,Core Hole 14-28,Core Hole,14-28,Gulf Oil Corporation,145,Perry,,38.199724,-89.313718,,,test,active,well,,,,,,245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28897,Core Hole 14-23,Core Hole,14-23,Gulf Oil Corporation,145,Perry,,38.186169,-89.276698,,,test,active,well,,,,,,252,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28898,Core Hole 14-27,Core Hole,14-27,Gulf Oil Corporation,145,Perry,,38.170958,-89.260522,,,test,active,well,,,,,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28899,Core Hole 14-25,Core Hole,14-25,Gulf Oil Corporation,145,Perry,,38.171918,-89.329765,,,test,active,well,,,,,,235,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28900,Core Hole 14-31,Core Hole,14-31,Gulf Oil Corporation,145,Perry,,38.155047,-89.279644,,,test,active,well,,,,,,220,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28901,Stern 1,Stern,1,Lundy & Winkler,145,Perry,,38.200872,-89.450552,,,other,dry,plug,,,,,,1630,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28903,Core Hole 14-41,Core Hole,14-41,Gulf Oil Corporation,145,Perry,,38.111805,-89.258603,,,test,active,well,,,,,,200,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28905,Core Hole 14-47,Core Hole,14-47,Gulf Oil Corporation,145,Perry,,38.05268,-89.241562,,,test,active,well,,,,,,103,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28906,Core Hole 14-40,Core Hole,14-40,Gulf Oil Corporation,145,Perry,,38.113268,-89.293596,,,test,active,well,,,,,,167,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28907,Core Hole 14-39,Core Hole,14-39,Gulf Oil Corporation,145,Perry,,38.126178,-89.351427,,,test,active,well,,,,,,130,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28908,Core Hole 14-42,Core Hole,14-42,Gulf Oil Corporation,145,Perry,,38.113663,-89.335048,,,test,active,well,,,,,,445,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28909,Core Hole 14-45,Core Hole,14-45,Gulf Oil Corporation,145,Perry,,38.083549,-89.261175,,,test,active,well,,,,,,160,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28910,Core Hole 14-43,Core Hole,14-43,Gulf Oil Corporation,145,Perry,,38.084019,-89.337222,,,test,active,well,,,,,,493,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28911,Core Hole 14-44,Core Hole,14-44,Gulf Oil Corporation,145,Perry,,38.081664,-89.295693,,,test,active,well,,,,,,203,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28912,Hole B.S. 2-R-775,Hole B.S.,2-R-775,Consolidation Coal Co.,145,Perry,,38.056223,-89.273168,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-145-28913,Core Hole 14-46,Core Hole,14-46,Gulf Oil Corporation,145,Perry,,38.05775,-89.298439,,,test,active,well,,,,,,473,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28914,Core Hole 14-50,Core Hole,14-50,Gulf Oil Corporation,145,Perry,,38.054606,-89.33317,,,test,active,well,,,,,,415,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28918,Brueggeman 1,Brueggeman,1,"Texas Company, The",145,Perry,,38.129328,-89.499222,,,unknown,unknown,oth,,,,,,1383,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28920,Core Hole 14-49,Core Hole,14-49,Gulf Oil Corporation,145,Perry,,38.023519,-89.335887,,,test,active,well,,,,,,280,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28921,Core Hole 14-48,Core Hole,14-48,Gulf Oil Corporation,145,Perry,,38.022868,-89.296757,,,test,active,well,,,,,,300,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28922,Pyramid 1,Pyramid,1,"Texas Company, The",145,Perry,,38.010429,-89.432905,,,test,active,well,,,,,,1245,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28923,Epplin 1,Epplin,1,"Texas Company, The",145,Perry,,37.996621,-89.450985,,,unknown,unknown,oth,,,,,,1499,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28924,Hole J.R. 7565,Hole J.R. 7565,,Consolidation Coal Co.,145,Perry,,38.041715,-89.55946,,,unknown,drilling,well,,,,,,,0,Illinois State Geological Survey (ILOIL),1
+IL,12-145-28928,"Engelhardt, Jim 1","Engelhardt, Jim",1,Illinois State Geological Survey,145,Perry,,37.959081,-89.390708,,,test,active,well,,,,2005-03-01,,386,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28929,"Weatherford, Mary Jane","Weatherford, Mary Jane",,Illinois State Geological Survey,145,Perry,,37.967155,-89.411848,,,test,active,well,,,,2005-04-01,,305,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28931,Perry 1-A,Perry,1-A,"BPI Energy, Inc.",145,Perry,,38.182546,-89.43755,,,gas,plugged,plug,58226,2006-08-22,,2006-09-08,,496,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28932,Filipsic 1,Filipsic,1,Howard Energy Corp.,145,Perry,,38.179738,-89.539568,,,other,dry,plug,58745,2007-05-22,,2007-06-18,,3722,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28933,Bronke 3,Bronke,3,"Oelze Equipment Co., L.L.C.",145,Perry,,38.201442,-89.301978,,,oil,active,well,58930,2007-08-16,,2008-01-10,,4017,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28934,Majewski 3,Majewski,3,"Oelze Equipment Co., L.L.C.",145,Perry,,38.159818,-89.182273,,,oil,active,well,58980,2007-09-07,,2007-12-27,,4355,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28935,Grabowski 1,Grabowski,1,"Oelze Equipment Co., L.L.C.",145,Perry,,38.197819,-89.302098,,,oil,active,well,59055,2007-10-10,,2009-07-22,,4080,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28941,Wagner 2-SWD,Wagner,2-SWD,"Oelze Equipment Co., L.L.C.",145,Perry,,38.201188,-89.155954,,,injection,active,swd,203580,2011-05-25,,2011-07-15,,,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28947,Restoff 1,Restoff,1,"Oelze Equipment Co., L.L.C.",145,Perry,,38.16499,-89.174837,,,oil,active,well,60235,2009-09-29,,2009-10-16,,4450,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28948,"Majewski, David 1","Majewski, David",1,"Oelze Equipment Co., L.L.C.",145,Perry,,38.16518,-89.17989,,,oil,active,well,60305,2009-10-23,,2009-11-12,,4445,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28972,Nowacki 1,Nowacki,1,"Oelze Equipment Co., L.L.C.",145,Perry,,38.15795,-89.17981,,,oil,active,well,60645,2010-06-16,,2010-10-19,,4430,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28973,Niedbalski 1,Niedbalski,1,"Oelze Equipment Co., L.L.C.",145,Perry,,38.19568,-89.29976,,,oil,active,well,60686,2010-07-12,,2010-10-12,,3990,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28974,G1,,G1,SW Illinois Oil & Gas Exploration,145,Perry,,38.18065,-89.440217,,,other,dry,plug,60838,2010-09-24,,2010-11-02,,1750,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-28976,Bronke 4,Bronke,4,"Oelze Equipment Co., L.L.C.",145,Perry,,38.201303,-89.298591,,,oil,active,well,63528,2014-04-10,,2014-06-02,,4040,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-29003,Bagwill 1,Bagwill,1,Canter Drilling Co.,145,Perry,,38.14442,-89.22282,,,swd,active,swd,8944,1957-06-05,,,,920,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-29013,Opps 1-20,Opps,1-20,"KWR Ventures, L.L.C.",145,Perry,,38.072808,-89.227021,,,other,dry,plug,66275,2020-08-04,,2021-02-21,,1250,0,Illinois State Geological Survey (ILOIL),0
+IL,12-145-29016,Heiman 1,Heiman,1,"KWR Ventures, L.L.C.",145,Perry,,38.083829,-89.227112,,,other,dry,plug,66500,2021-10-04,,2022-01-01,,1557,0,Illinois State Geological Survey (ILOIL),0
