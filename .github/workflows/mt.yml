@@ -1,0 +1,36 @@
+name: Montana wells (nightly)
+on:
+  schedule: [{ cron: "7 12 * * *" }]      # ~6:07 AM Central; Wells.zip changes ~monthly, nothing is committed on days it does not
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
+jobs:
+  mt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download Montana BOGC wells (free, GIS file rebuilt ~monthly)
+        run: |
+          mkdir -p mt_raw
+          if curl -sSfLR --retry 4 --retry-delay 30 -A "Mozilla/5.0 PadRunner" -o mt_raw/Wells.zip https://bogfiles.dnrc.mt.gov/GISData/WellSurface/Wells.zip && unzip -l mt_raw/Wells.zip | grep -qi "wells.shp"; then
+            echo "FILE=mt_raw/Wells.zip" >> "$GITHUB_ENV"
+          else
+            echo "::warning::Wells.zip download failed - using the BOGC map service (may be older)"
+            python ingest/mt_download.py mt_raw/wells.json
+            echo "FILE=mt_raw/wells.json" >> "$GITHUB_ENV"
+          fi
+          ls -la mt_raw
+      - name: Standard well table + app files
+        run: |
+          python ingest/std_mt.py "$FILE"
+          python ingest/build_app.py
+      - name: Save changes
+        run: |
+          git config user.name padrunner-bot; git config user.email actions@users.noreply.github.com
+          git add -A data/standard docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Montana wells $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done
