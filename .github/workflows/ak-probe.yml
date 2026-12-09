@@ -6,41 +6,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Data page links
-        run: |
-          curl -sSL -m 60 -A "PadRunner (github.com/jonathanabarber/PadRunner)" -o p.html -w "HTTP %{http_code}\n" https://www.commerce.alaska.gov/web/aogcc/Data
-          grep -oiE 'href="[^"]*"' p.html | grep -iE "download|csv|xls|zip|accdb|mdb|miner|well" | sort -u | head -40
-      - name: AOGCC map service
+      - run: |
+          B=https://maps.commerce.alaska.gov/server/rest/services/AOGCC/AOGCC_SQL_Test/MapServer
+          for l in 1 5 9; do python ingest/arcgis_dump.py $B/$l ak_raw/$l.json 2000 2>&1 | grep -v "^  [0-9]*/"; done
+          python ingest/std_ak.py ak_raw
+      - name: Stats
         run: |
           python - <<'PY'
-          import json, urllib.request, urllib.parse, datetime
-          def g(u, **p):
-              q = u + "?" + urllib.parse.urlencode(dict(p, f="json"))
-              try: return json.load(urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": "PadRunner (github.com/jonathanabarber/PadRunner)"}), timeout=120))
-              except Exception as e: return {"ERR": str(e)}
-          for B in ("https://maps.commerce.alaska.gov/server/rest/services/AOGCC", ):
-              d = g(B); print("folder", [s["name"] + ":" + s["type"] for s in d.get("services", [])], d.get("ERR") or d.get("error"))
-              for s in d.get("services", []):
-                  u = f"https://maps.commerce.alaska.gov/server/rest/services/{s['name']}/{s['type']}"
-                  m = g(u); print("svc", u, [(l["id"], l["name"]) for l in m.get("layers", [])][:12])
-                  for l in m.get("layers", [])[:6]:
-                      L = f"{u}/{l['id']}"; c = g(L + "/query", where="1=1", returnCountOnly="true").get("count")
-                      if not c or c < 3000: continue
-                      lm = g(L); print("  layer", L, l["name"], "count", c, "maxRec", lm.get("maxRecordCount"))
-                      print("  fields", [(f["name"], f["type"].replace("esriFieldType", "")) for f in lm.get("fields") or []])
-                      for f in (g(L + "/query", where="1=1", outFields="*", resultRecordCount=1, outSR=4269).get("features") or []): print("  sample", f)
-                      for f in lm.get("fields") or []:
-                          n = f["name"]
-                          if f["type"] == "esriFieldTypeDate":
-                              st = g(L + "/query", where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": n, "outStatisticFieldName": "mx"}]))
-                              try: v = list(st["features"][0]["attributes"].values())[0]; print("  max", n, v and datetime.datetime.utcfromtimestamp(v / 1000))
-                              except Exception: pass
-                          elif f["type"] == "esriFieldTypeString" and any(k in n.lower() for k in ("stat", "class", "type")):
-                              st = g(L + "/query", where="1=1", groupByFieldsForStatistics=n, outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": n, "outStatisticFieldName": "n"}]))
-                              if "features" in st:
-                                  rows = [tuple({k.upper(): v for k, v in x["attributes"].items()}.get(k) for k in (n.upper(), "N")) for x in st["features"]]
-                                  print("  codes", n, sorted(rows, key=lambda t: -(t[1] or 0))[:30])
-                      break
+          import glob, csv, collections, json
+          rows = [r for p in glob.glob("data/standard/AK_wells/*.csv") for r in csv.DictReader(open(p))]
+          C = collections.Counter
+          print("rows", len(rows), "areas", sorted(C((r["county_code"], r["county"]) for r in rows).items()))
+          print("status", C(r["status"] for r in rows).most_common()); print("type", C(r["type"] for r in rows).most_common()); print("kind", C(r["kind"] for r in rows).most_common())
+          for l in ("1", "5", "9"):
+              raw = json.load(open(f"ak_raw/{l}.json")); print("layer", l, len(raw), C(f["a"].get("WellStatus") for f in raw).most_common(25))
+          print("names", [(r["name"], r["lease"], r["well_no"], r["api"], r["permit_no"]) for r in rows[:5]])
           PY
