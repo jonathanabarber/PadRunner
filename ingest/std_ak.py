@@ -1,4 +1,4 @@
-"""Alaska Oil and Gas Conservation Commission wells (AOGCC public map service) -> data/standard/AK_wells/ (per borough code)
+"""Alaska Oil and Gas Conservation Commission wells (AOGCC public map service) -> data/standard/AK_wells/ (per API area code)
 Source: https://maps.commerce.alaska.gov/server/rest/services/AOGCC/AOGCC_SQL_Test/MapServer
         surface-hole layers 1 (exploration), 5 (development), 9 (service/injection)
 Download: python ingest/arcgis_dump.py <layer url> ak_raw/<1|5|9>.json 2000   (one file per layer)
@@ -17,9 +17,13 @@ def classify(status, layer):
     if s in ("P&A", "PA"): return "plugged", None
     if s.startswith("SUSP"): return "inactive", None
     if s in ("SI", "SHUT-IN"): return "shut_in", None
+    if s == "OBSW": return "active", "test"
+    if s in ("WTRSP", "WSW"): return "active", "water_supply"
+    if s in ("GSTOR",) or s.endswith("G-GS"): return "active", "storage"
+    if s == "GEOTH": return "active", "service"
+    if s in ("SPLUG",): return "plugged", None
     if "DSPL" in s or "DISP" in s: return "active", "swd"
     if "INJ" in s or s in ("WAGIN", "MWAG"): return "active", "injection"
-    if "GS" in s and "-" in s: return "active", "storage"
     if "OIL" in s or s.endswith("O"): return "active", "oil"
     if "GAS" in s: return "active", "gas"
     if "WS" in s or "WATER" in s: return "active", "water_supply"
@@ -60,13 +64,16 @@ def convert(files):
             best[key] = (main_bore, row)
     return [r for _, r in best.values()], skipped
 
-BOROUGH = {"029": "North Slope", "185": "North Slope", "103": "Kenai Peninsula", "122": "Kenai Peninsula", "133": "Kenai Peninsula",
-           "009": "Cook Inlet (offshore)", "283": "Kenai Peninsula", "231": "Kenai Peninsula", "287": "North Slope", "089": "North Slope"}
+def area(la, lo):
+    """AOGCC API 'county' codes are not boroughs: name the area by location instead."""
+    if la >= 68: return "North Slope"
+    if 59 <= la < 62.5 and -154.5 <= lo <= -148.5: return "Cook Inlet / Kenai"
+    return "Interior & other"
 
 def main(folder="ak_raw", out="data/standard/AK_wells"):
     files = glob.glob(os.path.join(folder, "*.json"))
     rows, skipped = convert(files)
-    for r in rows: r["county"] = BOROUGH.get(r["county_code"], f"Area {r['county_code']}")
+    for r in rows: r["county"] = area(r["lat"], r["lon"])
     if len(rows) < 2000:
         sys.exit(f"AK wells: only {len(rows)} rows from {folder} - refusing to overwrite")
     h = hashlib.sha1(json.dumps(sorted(json.dumps(r, sort_keys=True) for r in rows)).encode()).hexdigest()
