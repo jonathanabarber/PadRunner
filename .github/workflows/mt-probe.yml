@@ -1,0 +1,31 @@
+name: TEMP Montana probe (delete before merge)
+on: { push: { branches: [add-montana] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python ingest/mt_download.py mt_raw/wells.json
+      - run: python ingest/std_mt.py mt_raw/wells.json
+      - name: Stats
+        run: |
+          python - <<'PY'
+          import json, glob, csv, collections
+          f = json.load(open("mt_raw/wells.json"))
+          print("raw", len(f)); print("sample", f[0]); print("sample2", f[-1])
+          rows = [r for p in glob.glob("data/standard/MT_wells/*.csv") for r in csv.DictReader(open(p))]
+          C = collections.Counter
+          print("rows", len(rows), "counties", len({r["county_code"] for r in rows}))
+          print("status", C(r["status"] for r in rows).most_common()); print("type", C(r["type"] for r in rows).most_common())
+          print("kind", C(r["kind"] for r in rows).most_common()); print("recent", C(r["recent"] for r in rows), "horiz", C(r["horizontal"] for r in rows))
+          print("unmapped counties", C(r["county_code"] for r in rows if r["county"] == r["county_code"]))
+          print("raw status", C(x["a"].get("status") for x in f).most_common())
+          print("newest completions", sorted((r["completion_date"] for r in rows if r["completion_date"]), reverse=True)[:5])
+          print("permits", [(r["api"], r["name"], r["operator"]) for r in rows if r["status"] == "permit"][:8])
+          print("sample rows", [{k: r[k] for k in ("api","name","lease","well_no","operator","county","field","status","type","kind","completion_date","td","horizontal")} for r in rows[:3]])
+          PY
+      - run: python ingest/build_app.py 2>&1 | tail -3
