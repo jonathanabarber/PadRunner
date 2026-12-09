@@ -1,0 +1,823 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+OH,34-087-20001,1ST HUNTINGTON NAT BK; FRANKLIN E & D 2,1ST HUNTINGTON NAT BK; FRANKLIN E & D,2,,087,Lawrence,OHIO SHALE,38.465449,-82.479173,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20002,HUNT C 1,HUNT C,1,,087,Lawrence,OHIO SHALE,38.506888,-82.403628,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20003,CAMBRIA CLAY PRODUCTS CO 1,CAMBRIA CLAY PRODUCTS CO,1,,087,Lawrence,SALT SAND,38.813619,-82.588,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20004,CAMBRIA CLAY PRODUCTS & SL DAVID 2-D-1,CAMBRIA CLAY PRODUCTS & SL DAVID,2-D-1,,087,Lawrence,,38.817459,-82.592525,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20005,CAMBRIA CLAY PROD CO 2,CAMBRIA CLAY PROD CO,2,,087,Lawrence,CLINTON SAND,38.82113,-82.585121,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20006,BRAMMER MELISSA 1,BRAMMER MELISSA,1,,087,Lawrence,OHIO SHALE,38.506048,-82.409902,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20007,CAROLINA CLAY PRODUCTS CO 3,CAROLINA CLAY PRODUCTS CO,3,,087,Lawrence,CLINTON SAND,38.811022,-82.579585,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20010,HOWELL W 1,HOWELL W,1,,087,Lawrence,CLINTON SAND,38.817748,-82.595105,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20011,STOUT A 1,STOUT A,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.46718,-82.483423,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20012,SL DAVID CAMBRIA CLAY PRO 2,SL DAVID CAMBRIA CLAY PRO,2,,087,Lawrence,CLINTON SAND,38.8203,-82.589956,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20013,CAMBRIA CLAY PRODUCTS CO 4,CAMBRIA CLAY PRODUCTS CO,4,,087,Lawrence,CLINTON SAND,38.821983,-82.583321,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20014,WATSON M 1,WATSON M,1,,087,Lawrence,CLINTON SAND,38.828129,-82.589397,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20015,,,,,087,Lawrence,BEREA SANDSTONE,38.808548,-82.587527,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20016,FRANKLIN D 1,FRANKLIN D,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.457423,-82.475851,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20017,CULBUTSON ES 1,CULBUTSON ES,1,,087,Lawrence,CLINTON SAND,38.77851,-82.612871,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20018,GARDNER M O 2,GARDNER M O,2,MYERS DRILLING COMPANY INC,087,Lawrence,,38.461021,-82.468625,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20019,DICKINSON & CULBERTSON 1,DICKINSON & CULBERTSON,1,,087,Lawrence,OHIO SHALE,38.653145,-82.649604,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20020,CAMBRIA CLAY PRODS 7-C-5,CAMBRIA CLAY PRODS,7-C-5,,087,Lawrence,CLINTON SAND,38.820506,-82.590658,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20021,JOHN F KEENEY (JENKINS) 1,JOHN F KEENEY (JENKINS),1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.469262,-82.474209,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20022,SUITER ASA K. 1,SUITER ASA K.,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.450339,-82.474897,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20023,KEENEY SHEMAN 1,KEENEY SHEMAN,1,,087,Lawrence,OHIO SHALE,38.485347,-82.464922,,,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20024,MCMAHON GLENNA 1,MCMAHON GLENNA,1,,087,Lawrence,,38.508036,-82.421469,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20025,NORTH KENOVA LAND CO. 3,NORTH KENOVA LAND CO.,3,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.430004,-82.48778,,,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20026,ADKINS LEONA 1-6656-G,ADKINS LEONA,1-6656-G,,087,Lawrence,OHIO SHALE,38.442318,-82.461745,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20027,CAMBRIA 3,CAMBRIA,3,KENOIL LLC,087,Lawrence,CLINTON SAND,38.81226,-82.590918,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20028,GILLETT OTHO 1,GILLETT OTHO,1,RUGGLES LILLIAN,087,Lawrence,OHIO SHALE,38.468178,-82.463457,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20029,CAMBRIA 6,CAMBRIA,6,,087,Lawrence,CLINTON SAND,38.811728,-82.586176,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20030,WARD EMMA KEENEY 1,WARD EMMA KEENEY,1,,087,Lawrence,OHIO SHALE,38.487297,-82.482251,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20031,J.M. TEMPLETON (RICH) 1,J.M. TEMPLETON (RICH),1,BRADY RESOURCES INC.,087,Lawrence,OHIO SHALE,38.478636,-82.4646,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20032,MINERAL PRODUCTS 1,MINERAL PRODUCTS,1,,087,Lawrence,MAXTON SAND,38.622221,-82.633235,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20033,BRAMMER E L 1,BRAMMER E L,1,,087,Lawrence,OHIO SHALE,38.503844,-82.449259,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20034,J B RICH 1,J B RICH,1,DAY LARRY,087,Lawrence,OHIO SHALE,38.479624,-82.447425,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20035,LANG-KEENEY 1,LANG-KEENEY,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.47642,-82.475586,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20036,SCHNEIDER JACOB 1,SCHNEIDER JACOB,1,,087,Lawrence,OHIO SHALE,38.51003,-82.472392,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20037,E P WINTERS (SCHNEIDER) 1,E P WINTERS (SCHNEIDER),1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.494014,-82.474504,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20038,MINERALS PROD CO 2,MINERALS PROD CO,2,,087,Lawrence,CLINTON SAND,38.60519,-82.630474,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20039,BRAMMER HEIRS 1,BRAMMER HEIRS,1,,087,Lawrence,OHIO SHALE,38.505871,-82.444055,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20040,PRATT 1,PRATT,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.491542,-82.458117,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20041,DEFFINGWELL CLYDE 1,DEFFINGWELL CLYDE,1,,087,Lawrence,ONONDAGA LIMESTONE,38.498605,-82.462089,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20042,TEMPLETON P A 1,TEMPLETON P A,1,,087,Lawrence,OHIO SHALE,38.484934,-82.447652,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20043,CARRICO-TEMPLETON 1,CARRICO-TEMPLETON,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.480318,-82.453597,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20044,SIMON L DAVID & CAMBRIA CLAY PRODS 4,SIMON L DAVID & CAMBRIA CLAY PRODS,4,,087,Lawrence,PENNSYLVANIAN,38.811276,-82.589102,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20045,PRATT EL 1,PRATT EL,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.519947,-82.47164,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20046,ELLIS HATTIE 1,ELLIS HATTIE,1,SMITH RONALD DBA CHIPCO,087,Lawrence,OHIO SHALE,38.493189,-82.46634,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20047,JAMES T. SMITH # 6900 1,JAMES T. SMITH # 6900,1,SMITH JOHN,087,Lawrence,HURON SHALE MEMBER,38.47616,-82.450456,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20048,JOHN L TEMPLETON (FORGEY) 1,JOHN L TEMPLETON (FORGEY),1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.511753,-82.440486,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20049,JAMES A PRATT 1,JAMES A PRATT,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.505544,-82.464238,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20050,B H QUESTAL 1,B H QUESTAL,1,KIRK ANTHONY & LOUISE,087,Lawrence,OHIO SHALE,38.485163,-82.456378,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20052,ELLIS G& J 1,ELLIS G& J,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.469851,-82.424504,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20053,BRAMMER MERRELL M 1,BRAMMER MERRELL M,1,,087,Lawrence,OHIO SHALE,38.505686,-82.45438,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20054,CAMBRIA CLAY PROD 7,CAMBRIA CLAY PROD,7,,087,Lawrence,BEREA SANDSTONE,38.807045,-82.588546,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20055,FERGUSON GARNET 1,FERGUSON GARNET,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.476025,-82.456743,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20056,DUNFEE W A 1,DUNFEE W A,1,,087,Lawrence,OHIO SHALE,38.517251,-82.415298,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20059,BRAMMER R C HEIRS 1,BRAMMER R C HEIRS,1,,087,Lawrence,OHIO SHALE,38.507249,-82.449578,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20060,SIMON L DAVID & CAMBRIA CLAY PRODS 18 18-D-10,SIMON L DAVID & CAMBRIA CLAY PRODS 18,18-D-10,,087,Lawrence,BEREA SANDSTONE,38.809156,-82.593181,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20061,CLAY CAMBIRA PRODS 19-C-1 7,CLAY CAMBIRA PRODS 19-C-1,7,,087,Lawrence,SALT SAND,38.810111,-82.58623,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20062,O' NEIL THOMAS E 4,O' NEIL THOMAS E,4,,087,Lawrence,OHIO SHALE,38.552964,-82.46333,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20063,ELLIS BLANCH & JOHN 1,ELLIS BLANCH & JOHN,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.4893,-82.436592,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20065,SIMON L DAVID & CAMBRIA CLAY PRODS 23 11,SIMON L DAVID & CAMBRIA CLAY PRODS 23,11,,087,Lawrence,SALT SAND,38.809807,-82.585409,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20066,MOULTON D A 1-7164-G,MOULTON D A,1-7164-G,,087,Lawrence,CLINTON SAND,38.712675,-82.572906,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20067,J HOLLIDAY GOODALL & FREEMAN 1,J HOLLIDAY GOODALL & FREEMAN,1,,087,Lawrence,OHIO SHALE,38.497776,-82.44201,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20068,HENDERSON E 1,HENDERSON E,1,,087,Lawrence,CLINTON SAND,38.685833,-82.537651,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20069,MOULTON DA TRUSTEE 2,MOULTON DA TRUSTEE,2,,087,Lawrence,CLINTON SAND,38.71211,-82.58085,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20071,MOULTON T 3,MOULTON T,3,,087,Lawrence,CLINTON SAND,38.705608,-82.572299,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20072,RODGER CB ETAL 1-7279-G,RODGER CB ETAL,1-7279-G,,087,Lawrence,CLINTON SAND,38.723755,-82.566584,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20073,MOULTON T 4,MOULTON T,4,,087,Lawrence,CLINTON SAND,38.706072,-82.584638,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20074,THOMPSON W 1,THOMPSON W,1,,087,Lawrence,,38.670368,-82.582672,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20075,MOULTON DA TRUSTEE 5-7380-G,MOULTON DA TRUSTEE,5-7380-G,,087,Lawrence,SANDSTONE,38.711204,-82.587742,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20078,COLE JOHN ETAL 1-7451-G 1,COLE JOHN ETAL 1-7451-G,1,,087,Lawrence,CLINTON SAND,38.720587,-82.578788,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20079,MOULTON JH TRUSTEE 1,MOULTON JH TRUSTEE,1,,087,Lawrence,,38.70749,-82.592759,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20080,MARCUM ELEANOR ETAL 1-7617-G,MARCUM ELEANOR ETAL,1-7617-G,,087,Lawrence,SLATE,38.727892,-82.576108,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20082,STEWART MINNIE L 1,STEWART MINNIE L,1,,087,Lawrence,CLINTON SAND,38.720077,-82.547104,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20083,DANIELS PEARL C 1,DANIELS PEARL C,1,,087,Lawrence,OHIO SHALE,38.478755,-82.420118,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20085,DULANEY ELIJAH 1,DULANEY ELIJAH,1,,087,Lawrence,CLINTON SAND,38.728929,-82.570343,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20086,STRAIGHT JOHN L 1-7732-G 1,STRAIGHT JOHN L 1-7732-G,1,,087,Lawrence,CLINTON SAND,38.73069,-82.580391,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20087,REHME MARGARET 1,REHME MARGARET,1,,087,Lawrence,,38.739367,-82.579616,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20088,ADKINS MJ 1,ADKINS MJ,1,,087,Lawrence,,38.51416,-82.389885,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20089,STRAIGHT JNO P 2-7825 2,STRAIGHT JNO P 2-7825,2,,087,Lawrence,CLINTON SAND,38.729277,-82.586874,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20091,JOHN H EARLES (GOODALL) 1,JOHN H EARLES (GOODALL),1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.530803,-82.461778,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20092,BAME & FAULKER 1,BAME & FAULKER,1,,087,Lawrence,ANGOLA SHALE MEMBER,38.545413,-82.473186,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20094,HOLSCHUH WILLIAM D 1,HOLSCHUH WILLIAM D,1,,087,Lawrence,,38.560401,-82.452282,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20095,COFFMAN GLORIA H 1-7896-G,COFFMAN GLORIA H,1-7896-G,,087,Lawrence,,38.726589,-82.556176,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20096,THE MINERAL PRODUCTS COMPANY 4-7966 4,THE MINERAL PRODUCTS COMPANY 4-7966,4,,087,Lawrence,,38.623177,-82.597544,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20098,US DEPT OF AGRICULTURE 1,US DEPT OF AGRICULTURE,1,,087,Lawrence,CLINTON SAND,38.716363,-82.576919,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20099,SMITH JOSIE ETAL 2,SMITH JOSIE ETAL,2,,087,Lawrence,CLINTON SAND,38.719273,-82.572128,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20101,CABLE ELMER 1,CABLE ELMER,1,,087,Lawrence,,38.727978,-82.551154,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20102,SIMON L DAVID & CAMBRIA CLAY PRODS 19,SIMON L DAVID & CAMBRIA CLAY PRODS,19,,087,Lawrence,BEREA SANDSTONE,38.80677,-82.596153,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20103,MOULTON D A 1,MOULTON D A,1,,087,Lawrence,CLINTON SAND,38.719215,-82.591919,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20104,CAMBRIA CLAY PROD CO 13,CAMBRIA CLAY PROD CO,13,,087,Lawrence,CLINTON SAND,38.830649,-82.578129,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20105,CAMBRIA CLAY PRODUCTS CO 14,CAMBRIA CLAY PRODUCTS CO,14,,087,Lawrence,CLINTON SAND,38.835557,-82.579697,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20106,S. DAVID & CAMBRIA CLAY PROD. 20,S. DAVID & CAMBRIA CLAY PROD.,20,,087,Lawrence,ONONDAGA LIMESTONE,38.800677,-82.589005,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20107,WILLIS 1,WILLIS,1,,087,Lawrence,CLINTON SAND,38.719351,-82.597804,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20108,WILLIS SIMEON S 2,WILLIS SIMEON S,2,,087,Lawrence,CLINTON SAND,38.723547,-82.599842,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20109,IRISH & RILEY 3,IRISH & RILEY,3,,087,Lawrence,CLINTON SAND,38.721754,-82.586616,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20110,SHRIVER WB 1,SHRIVER WB,1,,087,Lawrence,OHIO SHALE,38.460053,-82.377627,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20111,CAMBRIA CLAY PROD CO 17,CAMBRIA CLAY PROD CO,17,,087,Lawrence,CLINTON SAND,38.816517,-82.582149,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20112,CULBERTSON 1,CULBERTSON,1,,087,Lawrence,CLINTON SAND,38.759121,-82.582215,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20114,CAMBRIA CLAY PRODUCTS CO. 19,CAMBRIA CLAY PRODUCTS CO.,19,,087,Lawrence,CLINTON SAND,38.798901,-82.61076,,,gas,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20115,MOULTON 2,MOULTON,2,,087,Lawrence,,38.727033,-82.601022,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20116,CULBERTSON ALICE 1,CULBERTSON ALICE,1,,087,Lawrence,CLINTON SAND,38.756366,-82.590341,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20117,U.S.A. 1,U.S.A.,1,,087,Lawrence,,38.603596,-82.649639,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20119,MOULTON 3,MOULTON,3,,087,Lawrence,CLINTON SAND,38.723747,-82.606453,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20120,COLLINS ESTATE 1,COLLINS ESTATE,1,,087,Lawrence,CLINTON SAND,38.741641,-82.637066,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20121,MILLER 1,MILLER,1,,087,Lawrence,CLINTON SAND,38.762184,-82.566887,,,gas,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20122,HUDDLE ESTATE INC 1,HUDDLE ESTATE INC,1,,087,Lawrence,,38.585404,-82.594371,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20123,MINERAL PRODUCTS CO. 1,MINERAL PRODUCTS CO.,1,,087,Lawrence,,38.610496,-82.580512,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20125,VANMETER 3,VANMETER,3,,087,Lawrence,,38.612027,-82.593791,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20126,ELLIS 2,ELLIS,2,,087,Lawrence,OHIO SHALE,38.466746,-82.354947,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20127,SNELL 1,SNELL,1,,087,Lawrence,OHIO SHALE,38.455577,-82.501275,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20128,MOOTZ HRS. 1,MOOTZ HRS.,1,,087,Lawrence,OHIO SHALE,38.554849,-82.468993,,,other,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20131,PRATT MAGGIE 1,PRATT MAGGIE,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.47685,-82.483627,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20133,HOLSCHUH JACOB 1,HOLSCHUH JACOB,1,,087,Lawrence,OHIO SHALE,38.563757,-82.452577,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20134,RILEY E L 1,RILEY E L,1,,087,Lawrence,OHIO SHALE,38.46153,-82.394942,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20136,RILEY EVERITT 2,RILEY EVERITT,2,,087,Lawrence,OHIO SHALE,38.455177,-82.40763,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20137,MURDOCK 1,MURDOCK,1,,087,Lawrence,OHIO SHALE,38.530998,-82.431553,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20138,HOLSHUCH WM D 4,HOLSHUCH WM D,4,MYERS DRILLING COMPANY INC,087,Lawrence,,38.559023,-82.471334,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20142,HOLSCHUH WILLIAM D 1,HOLSCHUH WILLIAM D,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.563201,-82.464842,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20144,WILSON JESSE 1,WILSON JESSE,1,MYERS DRILLING COMPANY INC,087,Lawrence,CLINTON SAND,38.566486,-82.468555,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20145,LEWIS GEORGE 1,LEWIS GEORGE,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.52089,-82.45723,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20146,MUSGRAVES H E 1,MUSGRAVES H E,1,,087,Lawrence,CLINTON SAND,38.575496,-82.476113,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20147,SHEETS 1A,SHEETS,1A,ALTEX INC,087,Lawrence,CLINTON GROUP,38.582975,-82.476355,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20148,WHITE DEWEY E ETAL 1,WHITE DEWEY E ETAL,1,,087,Lawrence,OHIO SHALE,38.570041,-82.479213,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20149,BOWEN HENRY C 1,BOWEN HENRY C,1,,087,Lawrence,OHIO SHALE,38.592515,-82.480959,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20150,LAFAN AT & RE 1,LAFAN AT & RE,1,,087,Lawrence,OHIO SHALE,38.558936,-82.464033,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20151,MURNAHAN 1,MURNAHAN,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.586661,-82.468098,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20152,MOULTER HENRY 1,MOULTER HENRY,1,MYERS DRILLING COMPANY INC,087,Lawrence,CLINTON SAND,38.551282,-82.479844,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20153,G. HARTWIG 1,G. HARTWIG,1,,087,Lawrence,CLINTON SAND,38.559088,-82.520074,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20154,HAYES FRANK O 1,HAYES FRANK O,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.556742,-82.471695,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20155,FLEIHMAN EARL ?,FLEIHMAN EARL,?,,087,Lawrence,CLINTON SAND,38.57891,-82.470917,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20156,OWEN MAYBERRY MAYBERRY GAS CO 1,OWEN MAYBERRY MAYBERRY GAS CO,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.538517,-82.433661,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20157,BOWEN JOHN W 1,BOWEN JOHN W,1,MYERS DRILLING COMPANY INC,087,Lawrence,ANGOLA SHALE MEMBER,38.57105,-82.463723,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20158,MARCUM WW 1,MARCUM WW,1,,087,Lawrence,OHIO SHALE,38.458291,-82.531983,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20159,STEENBERGEN 2,STEENBERGEN,2,,087,Lawrence,,38.578739,-82.79213,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20160,BERRY NEVADA & C E 1,BERRY NEVADA & C E,1,MYERS DRILLING COMPANY INC,087,Lawrence,CLINTON SAND,38.548823,-82.486352,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20162,IRONTON BRINE 4,IRONTON BRINE,4,,087,Lawrence,,38.665607,-82.662518,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20163,HOPKINS CHAS W 1,HOPKINS CHAS W,1,,087,Lawrence,OHIO SHALE,38.554967,-82.482669,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20164,SMITH DELIA & VERNA 1,SMITH DELIA & VERNA,1,,087,Lawrence,OHIO SHALE,38.57611,-82.472177,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20167,MAYBERRY OWEN ETAL 2,MAYBERRY OWEN ETAL,2,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.544578,-82.435805,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20168,COLE ROBERT L 1,COLE ROBERT L,1,,087,Lawrence,SLATE,38.44793,-82.571158,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20169,BELCHER EB 1,BELCHER EB,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.538741,-82.436705,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20170,MEAD PAPER CO. (CAMBRIA CLAY PRODUCTS) W-1,MEAD PAPER CO. (CAMBRIA CLAY PRODUCTS),W-1,ALTIER BROTHERS INC,087,Lawrence,CLINTON SAND,38.825916,-82.604614,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20171,WILLIAM COBURN 1,WILLIAM COBURN,1,,087,Lawrence,CLINTON SAND,38.71789,-82.482966,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20172,TAYLOR NE 1,TAYLOR NE,1,,087,Lawrence,CLINTON SAND,38.661202,-82.462087,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20173,MEAD PAPER CO. (CAMBRIA CLAY PRODUCTS) W-2,MEAD PAPER CO. (CAMBRIA CLAY PRODUCTS),W-2,ALTIER BROTHERS INC,087,Lawrence,CLINTON SAND,38.817255,-82.602724,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20174,PAYNE A J 1,PAYNE A J,1,,087,Lawrence,,38.731344,-82.483801,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20175,HARRELL FRANK 1,HARRELL FRANK,1,,087,Lawrence,CLINTON SAND,38.664491,-82.482453,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20176,RILEY 1,RILEY,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.658127,-82.504362,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20177,WIETKI ALMA 1,WIETKI ALMA,1,,087,Lawrence,CLINTON SAND,38.633545,-82.491191,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20178,JETT WIILIAM R 1,JETT WIILIAM R,1,,087,Lawrence,CLINTON SAND,38.655027,-82.490306,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20179,LANG HERBERT ET AL 1,LANG HERBERT ET AL,1,MYERS DRILLING COMPANY INC,087,Lawrence,CLINTON SAND,38.523171,-82.464369,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20180,MONARK-REDDEN 1,MONARK-REDDEN,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.594005,-82.473959,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20181,USA 1-A,USA,1-A,,087,Lawrence,CLINTON SAND,38.717696,-82.602806,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20182,HANSEN WM P 1-B,HANSEN WM P,1-B,,087,Lawrence,CLINTON SAND,38.721465,-82.526633,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20183,DALTON & HANNA 1,DALTON & HANNA,1,,087,Lawrence,CLINTON SAND,38.745452,-82.544148,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20184,USA 1-C,USA,1-C,,087,Lawrence,,38.756824,-82.536143,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20185,DALTON CL 1,DALTON CL,1,,087,Lawrence,CLINTON SAND,38.700018,-82.47221,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20186,CALLICOAT (MAYNARD) 1,CALLICOAT (MAYNARD),1,,087,Lawrence,CLINTON SAND,38.601426,-82.463436,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20188,PETRIE-READLER 1,PETRIE-READLER,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.59099,-82.476097,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20191,FLEIHMAN 1,FLEIHMAN,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.590344,-82.482196,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20192,BAILEY RAYMOND 1,BAILEY RAYMOND,1,,087,Lawrence,OHIO SHALE,38.415999,-82.569657,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20193,IRA G. LEFFINGWELL 3,IRA G. LEFFINGWELL,3,HOLROYD PRODUCTION CO,087,Lawrence,CLINTON SAND,38.552495,-82.46362,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20194,TAYLOR CURTIS E ETAL 1,TAYLOR CURTIS E ETAL,1,,087,Lawrence,ONONDAGA LIMESTONE,38.657745,-82.469092,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20196,BARRY 1,BARRY,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.565219,-82.465191,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20197,MOOTZ DONALD & CLARA 1,MOOTZ DONALD & CLARA,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.555517,-82.468759,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20198,FARLEY 1,FARLEY,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.586319,-82.472243,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20199,GLEN HOLSCHUN 1,GLEN HOLSCHUN,1,HOLROYD PRODUCTION CO,087,Lawrence,HURON SHALE MEMBER,38.561333,-82.453772,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20200,TUTWILER JO 1,TUTWILER JO,1,,087,Lawrence,,38.535436,-82.473077,,,unknown,unknown,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20201,ELCESSOR MARIE 1,ELCESSOR MARIE,1,,087,Lawrence,CLINTON SAND,38.553215,-82.45063,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20202,GLEN HOLSCHUH 2,GLEN HOLSCHUH,2,HOLROYD PRODUCTION CO,087,Lawrence,CLINTON SAND,38.564434,-82.44952,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20203,FLIEHMAN FRED 1,FLIEHMAN FRED,1,HERRELL JAMES & TRACY,087,Lawrence,CLINTON SAND,38.558714,-82.475859,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20204,WILBURN WILSON 1,WILBURN WILSON,1,HOLROYD PRODUCTION CO,087,Lawrence,CLINTON SAND,38.596594,-82.477488,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20205,C. C. CROUCH 1,C. C. CROUCH,1,HOLROYD PRODUCTION CO,087,Lawrence,CLINTON SAND,38.568413,-82.444796,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20206,BUCKLEW FARM 1,BUCKLEW FARM,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.565404,-82.481694,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20207,HOBSTETTER HENRY 1,HOBSTETTER HENRY,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.570209,-82.484491,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20208,THORNTON 1,THORNTON,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.573312,-82.441775,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20209,EASTHOM 1,EASTHOM,1,REYNOLDS JAMES B,087,Lawrence,CLINTON SAND,38.570881,-82.439723,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20210,M. RILEY 1,M. RILEY,1,,087,Lawrence,OHIO SHALE,38.458243,-82.400646,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20211,DILLON 1,DILLON,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,HURON SHALE MEMBER,38.567459,-82.450549,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20212,SMITH 1,SMITH,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.571648,-82.45371,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20213,THORNTON FLOYD & HELEN 2,THORNTON FLOYD & HELEN,2,,087,Lawrence,UPPER DEVONIAN UNDIFFERENTIATED,38.577507,-82.439773,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20214,ROSE & LUSHER EVERHART 1,ROSE & LUSHER EVERHART,1,EVERHART ROSE & KENNETH,087,Lawrence,CLINTON SAND,38.558245,-82.568941,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20215,TUTWILER J O 1,TUTWILER J O,1,,087,Lawrence,,38.538868,-82.47287,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20216,BUCHAM BERNARD & NANCY 1,BUCHAM BERNARD & NANCY,1,,087,Lawrence,,38.575142,-82.456907,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20217,CULBERTSON BURCH 1,CULBERTSON BURCH,1,CGAS EXPLORATION,087,Lawrence,CLINTON SAND,38.756943,-82.550373,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20218,WEBB THOMAS C 1,WEBB THOMAS C,1,,087,Lawrence,,38.547962,-82.582039,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20219,CAMBRIA CLAY 1-A,CAMBRIA CLAY,1-A,,087,Lawrence,BEEKMANTOWN DOLOMITE,38.605727,-82.642907,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20220,HIGGINS D. 1,HIGGINS D.,1,MURPHY OIL COMPANY INC,087,Lawrence,,38.572614,-82.373968,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20221,R. & V. BURCHAM 1,R. & V. BURCHAM,1,,087,Lawrence,CLINTON SAND,38.577246,-82.371616,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20222,O.C. & C.E. COLLINS 1,O.C. & C.E. COLLINS,1,,087,Lawrence,SALINA UNDIFFERENTIATED,38.711957,-82.5969,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20223,BURCHAM RAY 2,BURCHAM RAY,2,,087,Lawrence,,38.57543,-82.37283,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20224,ELLIS GLEN ETAL 1,ELLIS GLEN ETAL,1,MYERS DRILLING COMPANY INC,087,Lawrence,CLINTON SAND,38.517622,-82.456962,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20225,STEVENS EVA 1,STEVENS EVA,1,,087,Lawrence,OHIO SHALE,38.518814,-82.449451,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20226,STEVENS EVA ETAL 2,STEVENS EVA ETAL,2,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.519761,-82.449447,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20227,WRIGHT LOWELL 1,WRIGHT LOWELL,1,MYERS DRILLING COMPANY INC,087,Lawrence,CLINTON SAND,38.522836,-82.448851,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20228,BALDWIN 1,BALDWIN,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.578766,-82.457089,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20229,COLUMBIA GAS TRANSMISSION CORP. NA,COLUMBIA GAS TRANSMISSION CORP.,NA,COLUMBIA GAS TRANSMISSION LLC,087,Lawrence,,38.404468,-82.540629,,,test,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20230,DANIELS HOUSTON 1,DANIELS HOUSTON,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.518301,-82.438998,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20231,JEFFERYS HUDSON 1-11,JEFFERYS HUDSON,1-11,FORTUNE GAS & OIL,087,Lawrence,CLINTON SAND,38.57053,-82.727908,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20233,TAYLOR NEAL & ROBERT 3,TAYLOR NEAL & ROBERT,3,SMITH RONALD DBA CHIPCO,087,Lawrence,CLINTON SAND,38.66054,-82.468013,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20234,CRAWFORD R 1,CRAWFORD R,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.663289,-82.488673,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20235,HILL LUCILLE 1,HILL LUCILLE,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.667751,-82.495852,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20236,TAYLOR N 2,TAYLOR N,2,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.648715,-82.468413,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20237,RENFROE CHARLES 1,RENFROE CHARLES,1,SMITH RONALD DBA CHIPCO,087,Lawrence,CLINTON SAND,38.676328,-82.470633,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20238,TAYLOR N 1,TAYLOR N,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.652882,-82.4646,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20239,MILLER CECIL & CLARA 1,MILLER CECIL & CLARA,1,SMITH RONALD DBA CHIPCO,087,Lawrence,CLINTON SAND,38.669728,-82.442091,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20241,MCQUAID CLEO 1,MCQUAID CLEO,1,MYERS DRILLING COMPANY INC,087,Lawrence,CLINTON SAND,38.450352,-82.453791,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20242,LANG HERBERT 1,LANG HERBERT,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.525041,-82.476461,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20243,MILLER J & G 1,MILLER J & G,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.687757,-82.474954,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20244,SHEPHERD RHONDA & ARLENE 1,SHEPHERD RHONDA & ARLENE,1,SMITH RONALD DBA CHIPCO,087,Lawrence,CLINTON SAND,38.677837,-82.464502,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20245,FLIEHMAN HENRY & ANNIE 1,FLIEHMAN HENRY & ANNIE,1,,087,Lawrence,,38.681176,-82.467079,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20246,HERRELL HELEN 1,HERRELL HELEN,1,,087,Lawrence,,38.679211,-82.50787,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20247,BELVILLE T & R 1,BELVILLE T & R,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.676734,-82.452156,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20249,RENFROE C & G 2,RENFROE C & G,2,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.666278,-82.469499,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20250,RENFROE CHARLES & GENEVA 3,RENFROE CHARLES & GENEVA,3,ENERVEST OPERATING LLC,087,Lawrence,CLINTON SAND,38.668226,-82.463036,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20251,POSTON EDWARD & VALLIEM 1,POSTON EDWARD & VALLIEM,1,PIN OAK PETROLEUM INC,087,Lawrence,CLINTON SAND,38.698164,-82.517987,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20253,FRANK PRATT 1,FRANK PRATT,1,EASTERN AMER ENERGY CORP,087,Lawrence,CLINTON SAND,38.469132,-82.59138,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20254,PRATT JOHN CARL & SUSIE 1,PRATT JOHN CARL & SUSIE,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.47919,-82.48713,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20255,HOLDERBY & SPECK 1,HOLDERBY & SPECK,1,,087,Lawrence,OHIO SHALE,38.630253,-82.636951,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20256,U.S. GOVT. WAYNE NATIONAL FOREST 1,U.S. GOVT. WAYNE NATIONAL FOREST,1,,087,Lawrence,,38.609254,-82.648024,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20257,CLIFFORD A LANGDON 20613-T,CLIFFORD A LANGDON,20613-T,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.497859,-82.521541,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20258,HAROLD WINTERS 20612-T,HAROLD WINTERS,20612-T,PETRO QUEST INC,087,Lawrence,BIG LIME,38.493771,-82.577088,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20259,USA 1,USA,1,,087,Lawrence,BEREA SANDSTONE,38.72687,-82.596139,,,oil,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20260,JOSEPH ANDRE 1,JOSEPH ANDRE,1,PIN OAK PETROLEUM INC,087,Lawrence,CLINTON SAND,38.58923,-82.618998,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20262,UNITED STATES OF AMERICA 1,UNITED STATES OF AMERICA,1,ORPHAN WELL PROGRAM,087,Lawrence,BEREA SANDSTONE,38.575675,-82.715392,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20263,BOWEN AKA SHARON SILICA CO 1,BOWEN AKA SHARON SILICA CO,1,ENERGY SEARCH INC,087,Lawrence,CLINTON SAND,38.666808,-82.607922,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20264,DRUMMOND 1,DRUMMOND,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.613454,-82.510378,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20265,PINKSTON UNIT 1,PINKSTON UNIT,1,,087,Lawrence,CLINTON SAND,38.686583,-82.646547,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20266,USA CLAY UNIT 1,USA CLAY UNIT,1,WAYNE NATIONAL FOREST USDA,087,Lawrence,CLINTON SAND,38.76392,-82.496724,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20268,COLLINS O.C. JUANITA C.E. & WANDA 2,COLLINS O.C. JUANITA C.E. & WANDA,2,PIN OAK PETROLEUM INC,087,Lawrence,BEREA SANDSTONE,38.728996,-82.610296,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20269,TROUT ELIZABETH 1,TROUT ELIZABETH,1,MYERS DRILLING COMPANY INC,087,Lawrence,CLINTON SAND,38.478073,-82.431488,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20270,CALLICOAT NORMAN DALE 1,CALLICOAT NORMAN DALE,1,FLEMISTER NEILL C JR,087,Lawrence,,38.725972,-82.560484,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20271,MARQUETTE CO. 1,MARQUETTE CO.,1,KOSMOS CEMENT,087,Lawrence,OHIO SHALE,38.68322,-82.679583,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20272,HOWARD CHARLES AND LENA 1-A,HOWARD CHARLES AND LENA,1-A,BUCK CREEK OIL & GAS,087,Lawrence,,38.544781,-82.471246,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20273,CHARLES & LENA HOWARD # 2A 2-A,CHARLES & LENA HOWARD # 2A,2-A,BUCK CREEK OIL & GAS,087,Lawrence,,38.543573,-82.469113,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20274,PRATT JOHN CARL 1,PRATT JOHN CARL,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.485093,-82.502569,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20275,ADKINS JAMES 1,ADKINS JAMES,1,CHESAPEAKE APPALACHIA LLC,087,Lawrence,OHIO SHALE,38.50529,-82.550552,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20276,AVERILL BRAMMER 1,AVERILL BRAMMER,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.499704,-82.513636,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20277,F. MILLER 1,F. MILLER,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.505411,-82.534706,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20278,F. BRYANT 1,F. BRYANT,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.496072,-82.530973,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20279,RONK HV & H 1,RONK HV & H,1,4M ENTERPRISE LLC,087,Lawrence,OHIO SHALE,38.473241,-82.395274,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20280,SMITH JT & H K 1,SMITH JT & H K,1,4M ENTERPRISE LLC,087,Lawrence,OHIO SHALE,38.48288,-82.461612,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20284,DORIS DINGUS #1 KP6 1,DORIS DINGUS #1 KP6,1,DINGUS JAY,087,Lawrence,OHIO SHALE,38.481798,-82.512104,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20285,G. DERIFIELD #1 KP12 1,G. DERIFIELD #1 KP12,1,PETTY HAROLD & MARY,087,Lawrence,OHIO SHALE,38.492507,-82.505818,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20286,BRAMMER PERRY 1,BRAMMER PERRY,1,SMITH RONALD DBA CHIPCO,087,Lawrence,OHIO SHALE,38.490624,-82.560595,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20287,PENNINGTON LARRY J 1,PENNINGTON LARRY J,1,,087,Lawrence,,38.508401,-82.583932,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20288,JOHN HOLTON 1,JOHN HOLTON,1,DORAN & ASSOCIATES,087,Lawrence,OHIO SHALE,38.52334,-82.508023,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20289,E. SITE 1,E. SITE,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.507251,-82.492366,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20290,CARL HESSON 1,CARL HESSON,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.492863,-82.491494,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20291,ARNOLD MELVIN 1,ARNOLD MELVIN,1,PEMBERTON DEBRA,087,Lawrence,OHIO SHALE,38.523825,-82.592639,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20292,BERKLEY L. BRUCE 1,BERKLEY L. BRUCE,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.496743,-82.567239,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20293,WILBUR D. KEENEY 1,WILBUR D. KEENEY,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.488059,-82.492962,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20294,ASBURY RALPH 1,ASBURY RALPH,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.514744,-82.524411,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20295,SARK DELBERT 1,SARK DELBERT,1,SMITH RONALD DBA CHIPCO,087,Lawrence,OHIO SHALE,38.507727,-82.564733,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20297,BURCH BEN 1,BURCH BEN,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.516245,-82.552615,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20298,BILLY J. COLLINS 1-513,BILLY J. COLLINS,1-513,COLLINS BILLY J,087,Lawrence,OHIO SHALE,38.478572,-82.372038,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20299,DONALD WILSON 1,DONALD WILSON,1,GOODERHAM DAVID,087,Lawrence,OHIO SHALE,38.492039,-82.515949,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20300,R.C. DUDDING 1,R.C. DUDDING,1,CHESAPEAKE APPALACHIA LLC,087,Lawrence,OHIO SHALE,38.495598,-82.550573,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20302,SYLVIA MELVIN 1,SYLVIA MELVIN,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.51928,-82.57446,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20304,JUNE A. SENNEY 1,JUNE A. SENNEY,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.51568,-82.484747,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20305,MARTIN 1,MARTIN,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.697334,-82.474478,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20306,RECE 1,RECE,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.583236,-82.437614,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20308,DAVY & DIXIE TURNER # 6001 1,DAVY & DIXIE TURNER # 6001,1,TURNER DIXIE,087,Lawrence,CLINTON SAND,38.501999,-82.378041,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20309,PENNINGTON LARRY J 1A,PENNINGTON LARRY J,1A,SMITH RONALD DBA CHIPCO,087,Lawrence,OHIO SHALE,38.508538,-82.584093,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20312,FLICHMAN 1,FLICHMAN,1,R & M WELL SERVICE INC,087,Lawrence,,38.558252,-82.471425,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20314,HERSCHEL & ANNA ROACH 1,HERSCHEL & ANNA ROACH,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.668496,-82.451128,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20315,R & M WELL SERVICE INC. 1,R & M WELL SERVICE INC.,1,R & M WELL SERVICE INC,087,Lawrence,,38.565378,-82.566101,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20316,J. E. & D. J. SCHNEIDER 1,J. E. & D. J. SCHNEIDER,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.536705,-82.458384,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20320,J. KERMIT HOWELL 1,J. KERMIT HOWELL,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.483493,-82.543613,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20323,ISSAC YANCY 1A,ISSAC YANCY,1A,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.516386,-82.541921,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20325,TIM BRYANT 1,TIM BRYANT,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.500065,-82.596243,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20331,DONALD JACK 1,DONALD JACK,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.484571,-82.338912,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20332,RUSSELL FULLER 1,RUSSELL FULLER,1,MARK RESOURCES CORP,087,Lawrence,,38.466663,-82.334308,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20333,JOHN V. HOLTON 2,JOHN V. HOLTON,2,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.522124,-82.512927,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20335,RUSSEL FULLER 1,RUSSEL FULLER,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.466663,-82.334378,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20336,ENEAL & MERLE TAYLOR 1,ENEAL & MERLE TAYLOR,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.657928,-82.458979,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20338,T.R. HUMPHREYS 1,T.R. HUMPHREYS,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.460455,-82.449663,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20339,L.B. CLARK 1,L.B. CLARK,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,OHIO SHALE,38.487523,-82.400598,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20340,SHARON SILICA 5,SHARON SILICA,5,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.607139,-82.506528,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20342,SHARON SILICA 2,SHARON SILICA,2,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.602883,-82.509152,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20345,ADKINS 1,ADKINS,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.621938,-82.48576,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20346,RIGGLE 1,RIGGLE,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.591983,-82.510655,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20347,SHARON SILICA 7,SHARON SILICA,7,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.618616,-82.509259,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20349,THE GREEN GATES FARM INC. 1,THE GREEN GATES FARM INC.,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.58119,-82.525624,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20350,C.E. WILSON 1,C.E. WILSON,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.643739,-82.4836,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20351,P. PAYNE UNIT 1,P. PAYNE UNIT,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.634258,-82.452797,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20352,HUMPHREYS 1,HUMPHREYS,1,ENERVEST OPERATING LLC,087,Lawrence,CLINTON SAND,38.570429,-82.499495,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20353,HAYDEN 1,HAYDEN,1,JONES WALTER CONSTRUCTION,087,Lawrence,,38.439572,-82.361635,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20354,MARY M. SCHNEIDER ET-AL. 1,MARY M. SCHNEIDER ET-AL.,1,PRATT EDWARD A,087,Lawrence,OHIO SHALE,38.484131,-82.480579,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20357,MERRILL & DEBORAH TRIPLETT 1,MERRILL & DEBORAH TRIPLETT,1,OHIO CASUALTY INS CO,087,Lawrence,OHIO SHALE,38.6626,-82.47435,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20362,KENNETH V. & MARY ANN ATER 1,KENNETH V. & MARY ANN ATER,1,MOURNING JAMES & CAROL,087,Lawrence,OHIO SHALE,38.506571,-82.429015,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20363,MARY BELLVILLE 1,MARY BELLVILLE,1,KENOIL LLC,087,Lawrence,,38.62457,-82.465229,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20364,BERTHA M. BURNETT 1,BERTHA M. BURNETT,1,KENOIL LLC,087,Lawrence,CLINTON SAND,38.633218,-82.461024,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20365,E. CADE 1,E. CADE,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.562161,-82.528555,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20366,SHARON SILICA 8,SHARON SILICA,8,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.619121,-82.569656,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20367,B. ROBINSON 1,B. ROBINSON,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.655104,-82.523621,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20368,R. LUNSFORD 1,R. LUNSFORD,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.698898,-82.527034,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20369,BELVILLE MINING CO. 1,BELVILLE MINING CO.,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.681246,-82.492559,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20371,BELVILLE MINING CO. 3,BELVILLE MINING CO.,3,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.67694,-82.482591,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20372,BELVILLE MINING CO. 4,BELVILLE MINING CO.,4,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.680477,-82.484502,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20373,O. BRADLEY 1,O. BRADLEY,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.7495,-82.551299,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20374,T. BALMER 1,T. BALMER,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.635776,-82.513357,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20375,LAMBERT R 1,LAMBERT R,1,ENERVEST OPERATING LLC,087,Lawrence,CLINTON SAND,38.581365,-82.567355,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20382,JERRY & REBECCA BUFFINGTON 1,JERRY & REBECCA BUFFINGTON,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.506968,-82.452706,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20383,JOHN & FAYE BLAKE 1,JOHN & FAYE BLAKE,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.509075,-82.398821,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20384,JOHN & GRACE LANG 1,JOHN & GRACE LANG,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.511305,-82.450169,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20385,H. ROBERT GILLEN 1,H. ROBERT GILLEN,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.513738,-82.393817,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20386,SILICA SHARON 14,SILICA SHARON,14,ENERVEST OPERATING LLC,087,Lawrence,CLINTON SAND,38.598572,-82.612821,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20390,PAYNE PEARL V (ERP # 1) 2,PAYNE PEARL V (ERP # 1),2,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.633984,-82.452797,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20393,STEPHENS RUSSELL & ELLA 1,STEPHENS RUSSELL & ELLA,1,SMITH RONALD DBA CHIPCO,087,Lawrence,OHIO SHALE,38.511832,-82.411904,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20394,J. TARPLEY 1,J. TARPLEY,1,HIGGINS WALTER & KARLA,087,Lawrence,MAXTON SAND,38.54816,-82.479635,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20395,H. ROWE HOFFMAN 1,H. ROWE HOFFMAN,1,EQUITY OIL & GAS FUNDS INC,087,Lawrence,CLINTON SAND,38.592854,-82.456952,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20396,CAMBRIA PRODUCTS CO. 2,CAMBRIA PRODUCTS CO.,2,MITCHELL ENERGY CORP,087,Lawrence,CLINTON SAND,38.837,-82.593018,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20397,P. PAYNE 4,P. PAYNE,4,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.635219,-82.453146,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20398,P. PAYNE 6,P. PAYNE,6,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.632171,-82.453008,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20399,P. PAYNE 5,P. PAYNE,5,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.633269,-82.451152,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20400,GEORGE T. HERRELL {ERP#1} 1,GEORGE T. HERRELL {ERP#1},1,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.630812,-82.452607,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20401,KEITH D. ROBINSON {ERP#1} 1,KEITH D. ROBINSON {ERP#1},1,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.63253,-82.456123,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20402,DENNIS R. MILLER 1,DENNIS R. MILLER,1,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.631686,-82.451832,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20403,HERRELL GEO T 2,HERRELL GEO T,2,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.629316,-82.452975,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20404,PEARL V. PAYNE {ERP#1} 1,PEARL V. PAYNE {ERP#1},1,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.632664,-82.449647,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20405,HAYES TIMMY & KAREN 1,HAYES TIMMY & KAREN,1,,087,Lawrence,,38.627221,-82.452945,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20406,TRIPLETT MERILL JR 1CR,TRIPLETT MERILL JR,1CR,,087,Lawrence,,38.664221,-82.475957,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20407,BELVILLE MINING 1CR,BELVILLE MINING,1CR,BRASEL R GENE,087,Lawrence,1ST COW RUN SANDSTONE,38.679626,-82.48762,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20409,PINKERMAN E 1,PINKERMAN E,1,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.632416,-82.446392,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20410,D. MILLER {ERP#1} 2,D. MILLER {ERP#1},2,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.630001,-82.450314,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20411,BUEL JUSTICE 1,BUEL JUSTICE,1,MITCHELL ENERGY CORP,087,Lawrence,1ST COW RUN SANDSTONE,38.635456,-82.431022,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20412,MILLER D 3,MILLER D,3,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.631236,-82.450278,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20413,PAYNE P 7,PAYNE P,7,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.6339,-82.449647,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20414,PAYNE PEARL V 3,PAYNE PEARL V,3,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.633683,-82.455598,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20415,E. PINKERMAN {ERP#1} 2,E. PINKERMAN {ERP#1},2,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.63118,-82.446673,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20416,E. PINKERMAN {ERP#1} 3,E. PINKERMAN {ERP#1},3,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.633487,-82.446496,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20417,E. NEAL TAYLOR 1,E. NEAL TAYLOR,1,MITCHELL ENERGY CORP,087,Lawrence,1ST COW RUN SANDSTONE,38.649599,-82.43661,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20419,JAMES L. HAMM 1,JAMES L. HAMM,1,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.628763,-82.443945,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20420,EDWARD PINKERMAN 6,EDWARD PINKERMAN,6,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.629249,-82.447764,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20421,KEITH D. ROBINSON 2,KEITH D. ROBINSON,2,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.631349,-82.455949,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20422,PEARL V. PAYNE {ERP#1} 9,PEARL V. PAYNE {ERP#1},9,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.635273,-82.449611,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20423,EDWARD PINKERMAN 4,EDWARD PINKERMAN,4,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.635134,-82.44702,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20424,EDWARD PINKERMAN {ERP#1} 7,EDWARD PINKERMAN {ERP#1},7,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.633981,-82.446671,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20425,GEORGE T. HERRELL 3,GEORGE T. HERRELL,3,MITCHELL ENERGY CORP,087,Lawrence,1ST COW RUN SANDSTONE,38.630031,-82.455915,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20426,PEARL V. PAYNE 10,PEARL V. PAYNE,10,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.636508,-82.44898,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20427,STEPHEN SCOTT & JAMI D. COLEGROVE 2,STEPHEN SCOTT & JAMI D. COLEGROVE,2,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.627906,-82.443681,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20428,EDWARD PINKERMAN 8,EDWARD PINKERMAN,8,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.637743,-82.446738,,,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20429,STEPHEN SCOTT & JAMI D. COLEGROVE 1,STEPHEN SCOTT & JAMI D. COLEGROVE,1,MITCHELL ENERGY CORP,087,Lawrence,1ST COW RUN SANDSTONE,38.627909,-82.443791,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20430,PEARL V. PAYNE {ERP#1} 11,PEARL V. PAYNE {ERP#1},11,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.637881,-82.448593,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20432,EDWARD PINKERMAN {ERP#1} 10,EDWARD PINKERMAN {ERP#1},10,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.635627,-82.443939,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20433,EDWARD PINKERMAN 11,EDWARD PINKERMAN,11,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.636533,-82.443063,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20434,JAMES L. HAMM {ERP#1} 3,JAMES L. HAMM {ERP#1},3,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.633347,-82.441071,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20435,EDWARD PINKERMAN {ERP#1} 12,EDWARD PINKERMAN {ERP#1},12,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.639115,-82.445967,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20436,EDWARD PINKERMAN {ERP#1} 14,EDWARD PINKERMAN {ERP#1},14,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.637878,-82.443552,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20437,PEARL V. PAYNE 12,PEARL V. PAYNE,12,MITCHELL ENERGY CORP,087,Lawrence,MAXTON SAND,38.639254,-82.449468,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20438,PEARL V. PAYNE {ERP#1} 14,PEARL V. PAYNE {ERP#1},14,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.636646,-82.451745,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20439,JOHNSON DAVID A. (ERP#1) 1,JOHNSON DAVID A. (ERP#1),1,ENERGY SEARCH INC,087,Lawrence,1ST COW RUN SANDSTONE,38.635405,-82.438548,,,swd,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20440,JAMES L. HAMM 4,JAMES L. HAMM,4,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.6347,-82.441297,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20441,CHARLES P. SHEPHERD 1,CHARLES P. SHEPHERD,1,MITCHELL ENERGY CORP,087,Lawrence,,38.675221,-82.445835,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20442,JOHNSON DAVID A 3,JOHNSON DAVID A,3,ENERGY SEARCH INC,087,Lawrence,1ST COW RUN SANDSTONE,38.633538,-82.438515,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20443,PINKERMAN E 5,PINKERMAN E,5,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.634035,-82.444011,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20444,HOFFMAN 1,HOFFMAN,1,HOLROYD PRODUCTION CO,087,Lawrence,,38.651277,-82.441931,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20445,H. R. HOFFMAN 2,H. R. HOFFMAN,2,MARK RESOURCES CORP,087,Lawrence,,38.61355,-82.440212,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20446,JAMES L. HAMM UNIT 2,JAMES L. HAMM UNIT,2,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.631554,-82.440673,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20447,EDWARD PINKERMAN 15,EDWARD PINKERMAN,15,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.639279,-82.443761,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20449,JOHNSON DAVID A. (ERP #1) 2,JOHNSON DAVID A. (ERP #1),2,ENERGY SEARCH INC,087,Lawrence,1ST COW RUN SANDSTONE,38.631561,-82.438797,,,swd,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20450,JAMES L. HAMM {ERP#1} 5,JAMES L. HAMM {ERP#1},5,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.63656,-82.441593,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20451,JETT LENA 1,JETT LENA,1,ENERGY SEARCH INC,087,Lawrence,OHIO SHALE,38.65821,-82.502419,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20452,ALVIN ESTEP 1,ALVIN ESTEP,1,MITCHELL ENERGY CORP,087,Lawrence,,38.635407,-82.443869,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20454,KEVIN WILSON B-1,KEVIN WILSON,B-1,MITCHELL ENERGY CORP,087,Lawrence,,38.641995,-82.440293,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20455,DONALD W. MOOTZ 1,DONALD W. MOOTZ,1,MITCHELL ENERGY CORP,087,Lawrence,1ST COW RUN SANDSTONE,38.549916,-82.472747,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20456,DAVID A. JOHNSON 4,DAVID A. JOHNSON,4,MITCHELL ENERGY CORP,087,Lawrence,1ST COW RUN SANDSTONE,38.631284,-82.434947,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20457,CAMBRIA PRODUCTS 1,CAMBRIA PRODUCTS,1,MITCHELL ENERGY CORP,087,Lawrence,1ST COW RUN SANDSTONE,38.613916,-82.587019,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20458,BERNADINE ESTEP 1,BERNADINE ESTEP,1,MITCHELL ENERGY CORP,087,Lawrence,,38.557879,-82.358258,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20459,PAYNE 15,PAYNE,15,4M ENTERPRISE LLC,087,Lawrence,MAXTON SAND,38.633901,-82.451747,,,water_supply,active,ws,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20460,ROBERT S. CRAWFORD 2,ROBERT S. CRAWFORD,2,MITCHELL ENERGY CORP,087,Lawrence,,38.663152,-82.488813,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20461,MAYER J {ERP#1} 1,MAYER J {ERP#1},1,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.627666,-82.447026,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20462,KITE-SAUNDERS 1,KITE-SAUNDERS,1,MITCHELL ENERGY CORP,087,Lawrence,,38.553045,-82.467361,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20463,CAMBRIA PRODUCTS 3,CAMBRIA PRODUCTS,3,MITCHELL ENERGY CORP,087,Lawrence,,38.615343,-82.58702,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20464,U.S.A. 1,U.S.A.,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.614412,-82.527211,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20465,ROBERT JUSTICE 1,ROBERT JUSTICE,1,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.640071,-82.435114,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20466,MUISE 1,MUISE,1,BUCKEYE OIL PRODUCING CO,087,Lawrence,1ST COW RUN SANDSTONE,38.59529,-82.438481,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20467,PINKERMAN E {ERP#1} 9,PINKERMAN E {ERP#1},9,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.63247,-82.444362,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20468,J. HAMM {ERP#1} 6,J. HAMM {ERP#1},6,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.629641,-82.442124,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20469,DILLEY 1,DILLEY,1,SUMMIT PETROLEUM INC,087,Lawrence,1ST COW RUN SANDSTONE,38.641524,-82.432241,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20472,WARD MAE 1,WARD MAE,1,ENERGY SEARCH INC,087,Lawrence,SALT SAND,38.616922,-82.500789,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20473,SCHNEIDER J 1,SCHNEIDER J,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.62603,-82.492739,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20474,MOOTZ K 1,MOOTZ K,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.612135,-82.519652,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20476,PINKERMAN EDWARD {ERP#1} 16,PINKERMAN EDWARD {ERP#1},16,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.629862,-82.445134,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20477,HAMM J 8,HAMM J,8,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.637492,-82.438967,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20478,HAMM J 7,HAMM J,7,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.638042,-82.441242,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20479,MAYER J 2,MAYER J,2,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.626654,-82.447398,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20480,PLUMLEY J 1,PLUMLEY J,1,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.62814,-82.450034,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20481,KRAFT 1,KRAFT,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.612631,-82.494455,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20482,DRUMMOND E UNIT 2,DRUMMOND E UNIT,2,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.612082,-82.503624,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20483,GREEN GATE FARMS 2,GREEN GATE FARMS,2,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.581792,-82.532865,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20484,GREEN GATE FARMS 3,GREEN GATE FARMS,3,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.581809,-82.518331,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20485,WARD MAE 1A,WARD MAE,1A,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.616922,-82.500789,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20486,BROWN D 1,BROWN D,1,ENERGY SEARCH INC,087,Lawrence,Clinton,38.672075,-82.48517,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20487,TAYLOR R. 5,TAYLOR R.,5,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.66166,-82.451903,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20488,TAYLOR R. 4,TAYLOR R.,4,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.653196,-82.472043,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20489,WALKER G. 1,WALKER G.,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.591832,-82.491588,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20490,SILICA UNIT 15,SILICA UNIT,15,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.616913,-82.515803,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20491,MOOTZ K. 2 AR-B39,MOOTZ K.,2 AR-B39,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.618465,-82.493317,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20492,FLIEHMAN 1 AR-D68,FLIEHMAN,1 AR-D68,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.682369,-82.474133,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20494,ROACH H 2 AR-D72,ROACH H,2 AR-D72,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.670969,-82.455504,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20495,SHARON SILICA 16 AR-B18,SHARON SILICA,16 AR-B18,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.607551,-82.49953,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20496,ADKINS 2 AR-B102,ADKINS,2 AR-B102,ENERGY SEARCH INC,087,Lawrence,Clinton,38.619631,-82.48021,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20497,BALMER UNIT 2AR-C42,BALMER UNIT,2AR-C42,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.63185,-82.508403,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20498,WILSON 2-GR13,WILSON,2-GR13,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.639731,-82.437431,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20499,HAMM(ERP#1) 9-GR4,HAMM(ERP#1),9-GR4,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.631835,-82.442507,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20500,PINKERMAN 17-GR6,PINKERMAN,17-GR6,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.628984,-82.444668,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20501,PINKERMAN 19 GR-5,PINKERMAN,19 GR-5,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.629933,-82.444574,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20502,WARD MAY 2 AR-B25,WARD MAY,2 AR-B25,ENERGY SEARCH INC,087,Lawrence,Clinton,38.623476,-82.5038,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20503,COLEGROVE B & R 2 AR B-30,COLEGROVE B & R,2 AR B-30,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.610021,-82.481333,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20504,HAMM 12 GR-15,HAMM,12 GR-15,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.632522,-82.439881,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20505,HAMM 10 GR-16,HAMM,10 GR-16,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.630873,-82.442136,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20506,MINERAL LAWRENCE 1-ARA14,MINERAL LAWRENCE,1-ARA14,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.585791,-82.509902,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20507,FAULKNER J 1-ARB29,FAULKNER J,1-ARB29,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.621003,-82.47419,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20508,MAYER 3 GR-8,MAYER,3 GR-8,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.626611,-82.444608,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20509,MAYER 4 GR-18,MAYER,4 GR-18,4M ENTERPRISE LLC,087,Lawrence,Cow Run,38.627589,-82.445755,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20510,MAY WARD 2A-ARB25,MAY WARD,2A-ARB25,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.623852,-82.504703,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20511,ADKINS 2A-ARB102,ADKINS,2A-ARB102,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.619865,-82.480966,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20512,WTW LTD. 1-ARB20,WTW LTD.,1-ARB20,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.606672,-82.515136,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20513,BALMER UNIT 3 ARC 1,BALMER UNIT,3 ARC 1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.630219,-82.516548,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20514,FULLER D 2 ARC 53,FULLER D,2 ARC 53,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.628968,-82.50233,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20515,NORRIS J UNIT 1 ARA15,NORRIS J UNIT,1 ARA15,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.577718,-82.514657,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20516,FULLER D 1 ARB24,FULLER D,1 ARB24,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.627128,-82.50933,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20517,HAMM 11-GR2,HAMM,11-GR2,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.634438,-82.442624,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20518,PINKERMAN 18-GR1,PINKERMAN,18-GR1,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.634551,-82.445494,,,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20519,HAMM(ERP#1) 14-GR11,HAMM(ERP#1),14-GR11,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.638826,-82.438791,,,swd,active,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20520,JUSTICE 2-GR12,JUSTICE,2-GR12,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.638133,-82.436631,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20521,WILSON 3-GR10,WILSON,3-GR10,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.640096,-82.440683,,,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20522,PINKERMAN 20-GR9,PINKERMAN,20-GR9,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.640791,-82.443119,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20523,HAMM 15-GR3,HAMM,15-GR3,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.633301,-82.442548,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20524,PLUMLEY J 2-GR7,PLUMLEY J,2-GR7,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.626678,-82.448801,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20525,WILSON E 4,WILSON E,4,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.641222,-82.437486,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20526,WILSON H 1-ARB114,WILSON H,1-ARB114,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.61418,-82.474945,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20528,BALMER UNIT 4-ARC43,BALMER UNIT,4-ARC43,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.635171,-82.521128,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20529,WIETEKI A 1-ARB24,WIETEKI A,1-ARB24,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.622586,-82.516312,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20530,BOWLING C 1-ARB22,BOWLING C,1-ARB22,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.6115,-82.533509,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20531,TAYLOR R 6-ARC59,TAYLOR R,6-ARC59,ENERGY SEARCH INC,087,Lawrence,CLINTON SAND,38.65442,-82.453309,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20533,HERRELL P 1-ARB115,HERRELL P,1-ARB115,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.604133,-82.493931,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20534,DICKESS T & B 1,DICKESS T & B,1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.574654,-82.530658,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20535,ROBINSON UNIT 2-ARD62,ROBINSON UNIT,2-ARD62,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.660569,-82.523255,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20537,HOLSCHUH 1,HOLSCHUH,1,DIVERSIFIED PRODUCTION LLC,087,Lawrence,OHIO SHALE,38.473678,-82.467994,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20540,ROACH H 3 ARC118,ROACH H,3 ARC118,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.665021,-82.446137,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20541,SCHNEIDER J 2-ARB 26,SCHNEIDER J,2-ARB 26,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.631988,-82.496204,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20542,HERRELL P 2 ARB17,HERRELL P,2 ARB17,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.60019,-82.50158,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20543,MALONE 1 ARF 105,MALONE,1 ARF 105,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.69939,-82.535058,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20544,BROWN G 2-ARB116,BROWN G,2-ARB116,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.614003,-82.485426,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20545,ASBURY R 1-ARE97,ASBURY R,1-ARE97,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.747828,-82.559275,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20546,PINKERMAN A 100-ARC120,PINKERMAN A,100-ARC120,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.676605,-82.44065,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20547,HERRELL G L 4-ARD88,HERRELL G L,4-ARD88,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.658209,-82.528958,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20548,ESTEP 1-ARB28,ESTEP,1-ARB28,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.62473,-82.478833,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20551,MCCARTY UNIT 1-ARB19,MCCARTY UNIT,1-ARB19,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.608924,-82.490431,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20552,HILL L 2-ARD84,HILL L,2-ARD84,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.672468,-82.498388,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20553,TAYLOR N & R 7-ARC58,TAYLOR N & R,7-ARC58,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.645464,-82.463783,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20554,TAYLOR 8-ARC44,TAYLOR,8-ARC44,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.640115,-82.50803,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20556,ADKINS C 4-ARB40,ADKINS C,4-ARB40,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.630613,-82.47795,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20557,DAVIS P 1-ARB27,DAVIS P,1-ARB27,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.628484,-82.484618,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20561,WILLIAMS E 2-GRX202,WILLIAMS E,2-GRX202,PILLAR ENERGY LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.624058,-82.44595,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20562,WILLAMS E 1-GRX201,WILLAMS E,1-GRX201,PILLAR ENERGY LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.624695,-82.447553,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20563,PLUMLEY J 3-GR20,PLUMLEY J,3-GR20,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.625349,-82.448743,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20564,MAYER 6-GR19,MAYER,6-GR19,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.625414,-82.446222,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20565,LAWRENCE MINERALS 3-ARA111,LAWRENCE MINERALS,3-ARA111,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.580684,-82.50775,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20567,REID W F 3-GRX200,REID W F,3-GRX200,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.624263,-82.449996,,,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20568,FULLER D 3-ARA107,FULLER D,3-ARA107,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.604014,-82.48652,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20569,WISEMAN C E 1-ARFX223,WISEMAN C E,1-ARFX223,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.693887,-82.535682,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20570,TORRENCE ENERGY 1-ARD69,TORRENCE ENERGY,1-ARD69,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.657961,-82.517914,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20571,HERRELL UNIT 3-ARA112,HERRELL UNIT,3-ARA112,ENERGY SEARCH INC,087,Lawrence,Clinton,38.595058,-82.500579,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20572,SHIPLEY K & P 1-ARCX209,SHIPLEY K & P,1-ARCX209,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.641271,-82.500527,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20575,COLEGROVE R 3-ARA10,COLEGROVE R,3-ARA10,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.604722,-82.478237,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20576,HUMPHREY UNIT 2-ARA108,HUMPHREY UNIT,2-ARA108,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.574625,-82.505126,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20578,MALONE O 4-ARFX222,MALONE O,4-ARFX222,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.699313,-82.541869,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20579,COBURN A 2-ARFX234,COBURN A,2-ARFX234,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.724683,-82.486911,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20580,MUSGRAVE 2-ARAX2,MUSGRAVE,2-ARAX2,ENERGY SEARCH INC,087,Lawrence,Clinton,38.58234,-82.495622,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20581,HALE-DUST 1-ARA3,HALE-DUST,1-ARA3,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.586819,-82.521411,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20582,BETTS 2-ARA6,BETTS,2-ARA6,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.580944,-82.478951,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20583,HARTWIG 1-ARAX21,HARTWIG,1-ARAX21,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.567598,-82.526459,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20584,HERRELL 4-ARAX11,HERRELL,4-ARAX11,ENERGY SEARCH INC,087,Lawrence,Clinton,38.599297,-82.487906,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20586,DICKESS 2-ARAX300,DICKESS,2-ARAX300,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.575506,-82.524363,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20590,HOFFMAN 1-ARBX220,HOFFMAN,1-ARBX220,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.634786,-82.473608,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20591,MALONE 5-ARFX226,MALONE,5-ARFX226,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.704112,-82.537839,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20592,PAYNE 100-ARBX205,PAYNE,100-ARBX205,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.63688,-82.468198,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20594,HERRELL G L 5-D230,HERRELL G L,5-D230,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.660464,-82.534163,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20595,GUE LOIS UNIT 1,GUE LOIS UNIT,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.522555,-82.426919,38.518776,-82.429167,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20596,HERRELL P 6-A9,HERRELL P,6-A9,4M ENTERPRISE LLC,087,Lawrence,OHIO SHALE,38.595538,-82.484065,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20597,LANG D 1,LANG D,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.485969,-82.47129,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20599,MAYS J 1-E96,MAYS J,1-E96,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.743659,-82.549946,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20602,OWENS G 3-D104,OWENS G,3-D104,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.697047,-82.487057,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20604,HUMPHREYS G 3-ARA105,HUMPHREYS G,3-ARA105,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.569814,-82.506706,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20605,HERRELL G L 7-D61,HERRELL G L,7-D61,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.65292,-82.529467,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20606,TAYLOR G 100-FX238,TAYLOR G,100-FX238,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.706232,-82.544207,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20607,HALL O 1-AX3,HALL O,1-AX3,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.578104,-82.499967,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20608,RENFROE C 5-ARD65,RENFROE C,5-ARD65,4M ENTERPRISE LLC,087,Lawrence,CLINTON GROUP,38.675931,-82.476657,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20609,HARTWIG UNIT 2-AX22,HARTWIG UNIT,2-AX22,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.559554,-82.522609,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20611,FULLER UNIT 4-A300,FULLER UNIT,4-A300,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.600549,-82.48221,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20612,WILSON H UNIT 3-B119,WILSON H UNIT,3-B119,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.612353,-82.468909,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20614,MALONE O 6-X239,MALONE O,6-X239,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.708354,-82.538041,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20615,MANNS 1,MANNS,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.438253,-82.420355,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20617,PAYNE A B ETAL 101-DS83,PAYNE A B ETAL,101-DS83,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.691597,-82.48443,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20618,PAYNE A B ETAL 102-DS84,PAYNE A B ETAL,102-DS84,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.692996,-82.478193,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20621,POWERS R & M 1-FX240,POWERS R & M,1-FX240,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.711687,-82.546524,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20624,HERRELL P 4-AARAX11,HERRELL P,4-AARAX11,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.599396,-82.487938,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20625,CHAFFINS 1-SY33-1,CHAFFINS,1-SY33-1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.691284,-82.550451,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20626,BELVILLE UNIT 6-ARFX233,BELVILLE UNIT,6-ARFX233,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.730285,-82.496494,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20629,WILLIAMS P ETAL 3-LA11-1,WILLIAMS P ETAL,3-LA11-1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.56933,-82.513239,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20630,WILLIAMS T & B 100-SY251,WILLIAMS T & B,100-SY251,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.702552,-82.480906,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20631,FRENCH J & V 2-SY29-2,FRENCH J & V,2-SY29-2,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.704535,-82.5564,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20632,FRENCH J & V 1-SY28-1,FRENCH J & V,1-SY28-1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.703023,-82.549111,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20634,PAYNE B & P 103-SY361,PAYNE B & P,103-SY361,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.68518,-82.484666,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20635,SOUTH POINT UNIT 1,SOUTH POINT UNIT,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.418122,-82.547282,38.410745,-82.546289,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20636,MURDOCK D & V 1,MURDOCK D & V,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.532078,-82.428409,38.527577,-82.431336,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20637,LUNSFORD UNIT 2-SY351,LUNSFORD UNIT,2-SY351,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.696046,-82.494414,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20640,ROBERTS/REED 1-SY32-1,ROBERTS/REED,1-SY32-1,4M ENTERPRISE LLC,087,Lawrence,CLINTON SAND,38.699547,-82.554714,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20643,JOHNSON J UNIT 1,JOHNSON J UNIT,1,BAKERWELL INC,087,Lawrence,CLINTON SAND,38.42651,-82.559284,38.425895,-82.559301,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20643,JOHNSON J UNIT 1,JOHNSON J UNIT,1,BAKERWELL INC,087,Lawrence,Lower Huron Shale,38.42651,-82.559284,38.420117,-82.55694,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20644,HUMPHREY UNIT 5,HUMPHREY UNIT,5,ENERGY SEARCH INC,087,Lawrence,Devonian Shale,38.572599,-82.501453,38.57021,-82.500579,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20645,LEDCO (LAWRENCE ECONOMIC DEVELOPMENT) 1,LEDCO (LAWRENCE ECONOMIC DEVELOPMENT),1,NYTIS EXPLORATION COMPANY LLC,087,Lawrence,Devonian Shale,38.427768,-82.587812,38.429641,-82.591587,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20645,LEDCO 2,LEDCO,2,DIVERSIFIED PRODUCTION LLC,087,Lawrence,LOWER HURON,38.427768,-82.587812,38.431355,-82.590902,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20648,BURCHAM-LOVE UNIT 26,BURCHAM-LOVE UNIT,26,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.524242,-82.389097,38.521122,-82.393987,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20649,DINGUS 1-SD-00,DINGUS,1-SD-00,4M ENTERPRISE LLC,087,Lawrence,OHIO SHALE,38.473122,-82.498028,,,test,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20649,DINGUS UNIT 1-SD-01,DINGUS UNIT,1-SD-01,4M ENTERPRISE LLC,087,Lawrence,OHIO SHALE,38.473122,-82.498028,38.46678,-82.49464,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20649,DINGUS UNIT 1-SD-02,DINGUS UNIT,1-SD-02,4M ENTERPRISE LLC,087,Lawrence,OHIO SHALE,38.473122,-82.498028,38.466533,-82.496893,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20649,DINGUS 1-SD-03,DINGUS,1-SD-03,4M ENTERPRISE LLC,087,Lawrence,OHIO SHALE,38.473122,-82.498028,38.466574,-82.499145,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20649,DINGUS 1-SD-O4,DINGUS,1-SD-O4,4M ENTERPRISE LLC,087,Lawrence,OHIO SHALE,38.473122,-82.498028,38.469635,-82.499302,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20651,BROCK P UNIT 1,BROCK P UNIT,1,BROCK PERRY,087,Lawrence,OHIO SHALE,38.423557,-82.536354,38.417716,-82.538487,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20652,FULKS D UNIT 1,FULKS D UNIT,1,BAKERWELL INC,087,Lawrence,OHIO SHALE,38.438197,-82.502549,38.432404,-82.498004,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20655,LEDCO 4,LEDCO,4,DIVERSIFIED PRODUCTION LLC,087,Lawrence,LOWER HURON,38.432695,-82.582858,38.427677,-82.581005,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20670,LAWRENCE ECONOMIC DEVELOPMENT LEDCO #5,LAWRENCE ECONOMIC DEVELOPMENT,LEDCO #5,DIVERSIFIED PRODUCTION LLC,087,Lawrence,LOWER HURON,38.427535,-82.587832,38.422733,-82.588301,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20671,PINKERMAN E. GR3,PINKERMAN E.,GR3,4M ENTERPRISE LLC,087,Lawrence,2ND COW RUN SANDSTONE,38.637099,-82.445226,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20672,PINKERMAN E. GR4,PINKERMAN E.,GR4,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.633084,-82.448149,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20673,PINKERMAN E. GR2,PINKERMAN E.,GR2,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.639009,-82.44247,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20674,WILSON E. GR1,WILSON E.,GR1,4M ENTERPRISE LLC,087,Lawrence,1ST COW RUN SANDSTONE,38.640405,-82.438947,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20675,JUSTICE & WATSON 1-3630,JUSTICE & WATSON,1-3630,KNOX ENERGY INC.,087,Lawrence,BEREA SANDSTONE,38.623619,-82.426571,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20678,JOHNSON 1,JOHNSON,1,ENHANCED ENERGY PARTNERS CORPORATION,087,Lawrence,First Cow Run,38.600122,-82.44283,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-20681,MARTIN 1,MARTIN,1,ENHANCED ENERGY PARTNERS CORPORATION,087,Lawrence,1Stcowrunsandstone,38.592208,-82.453254,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60001,THE MINERAL PROD CO 2-4629 2,THE MINERAL PROD CO 2-4629,2,,087,Lawrence,CLINTON SAND,38.624999,-82.576329,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60002,3,,3,,087,Lawrence,KEENER SAND,38.614398,-82.588083,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60003,THE MINERAL PROD CO 1-2417 1,THE MINERAL PROD CO 1-2417,1,,087,Lawrence,MEDINA SAND,38.614014,-82.588181,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60004,MOULTON H,MOULTON H,,,087,Lawrence,,38.707783,-82.641913,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60005,WELLSTON IRON FURNACE CO 1,WELLSTON IRON FURNACE CO,1,,087,Lawrence,,38.678463,-82.687183,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60006,WILLARD 3,WILLARD,3,,087,Lawrence,BEREA SANDSTONE,38.657096,-82.647553,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60007,4,,4,,087,Lawrence,,38.654877,-82.649877,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60008,WILLARD 2,WILLARD,2,,087,Lawrence,,38.651374,-82.640931,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60009,2,,2,,087,Lawrence,,38.650486,-82.639833,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60010,JEFFREYS W M 1,JEFFREYS W M,1,,087,Lawrence,OHIO SHALE,38.606509,-82.712215,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60011,USA 2,USA,2,,087,Lawrence,,38.627771,-82.662001,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60012,CARLYLE GEO E 3,CARLYLE GEO E,3,,087,Lawrence,CLINTON SAND,38.609543,-82.605637,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60013,,,,,087,Lawrence,BEREA SANDSTONE,38.661806,-82.654718,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60014,U.S.A. 1,U.S.A.,1,,087,Lawrence,,38.603596,-82.649639,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60015,WILLARD 1,WILLARD,1,,087,Lawrence,,38.662271,-82.654095,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60016,1,,1,,087,Lawrence,,38.482535,-82.534341,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60017,BOWMAN G C 1,BOWMAN G C,1,,087,Lawrence,CLINTON SAND,38.413183,-82.559007,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60018,NORTH KENOVA DEV CO 2,NORTH KENOVA DEV CO,2,,087,Lawrence,OHIO SHALE,38.421809,-82.497676,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60019,KISER F M 1,KISER F M,1,,087,Lawrence,,38.560477,-82.761725,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60020,JEFFREYS WM 2,JEFFREYS WM,2,,087,Lawrence,RED MEDINA,38.569934,-82.709149,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60021,JEFFREYS WM 1,JEFFREYS WM,1,,087,Lawrence,,38.567508,-82.71265,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60023,HECLA IRON & MINING CO 4,HECLA IRON & MINING CO,4,,087,Lawrence,CLINTON SAND,38.558548,-82.59086,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60025,BELVILLE WS 1,BELVILLE WS,1,,087,Lawrence,ONONDAGA LIMESTONE,38.631792,-82.469874,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60026,1,,1,,087,Lawrence,CLINTON SAND,38.631834,-82.460744,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60027,,,,,087,Lawrence,,38.624084,-82.466254,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60028,1,,1,,087,Lawrence,,38.605345,-82.466949,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60029,BOSTER T #1 33,BOSTER T #1,33,,087,Lawrence,BEREA SANDSTONE,38.669178,-82.377418,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60030,4,,4,,087,Lawrence,,38.456584,-82.591587,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60031,KNULL T A 3,KNULL T A,3,,087,Lawrence,OHIO SHALE,38.457249,-82.587112,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60032,2,,2,,087,Lawrence,,38.455566,-82.583604,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60033,NICHOLSON MARGARET ETAL 1,NICHOLSON MARGARET ETAL,1,,087,Lawrence,,38.476722,-82.614732,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60034,BAKER 2,BAKER,2,,087,Lawrence,BEREA SANDSTONE,38.488671,-82.575825,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60035,ADKINS ON ICE CREEK SOUTH OF DEARING 1,ADKINS ON ICE CREEK SOUTH OF DEARING,1,,087,Lawrence,SQUAW SAND,38.48602,-82.577289,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60036,1,,1,,087,Lawrence,,38.499571,-82.612103,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60037,IRONTON PORTLAND CEMENT 14,IRONTON PORTLAND CEMENT,14,,087,Lawrence,,38.513594,-82.570281,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60038,IRONTON PORTLAND CEMENT 12,IRONTON PORTLAND CEMENT,12,,087,Lawrence,CLINTON SAND,38.521256,-82.579865,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60039,IRONTON PORTLAND CEMENT CO 13,IRONTON PORTLAND CEMENT CO,13,,087,Lawrence,CLINTON SAND,38.511241,-82.625038,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60040,HECLA CO 6,HECLA CO,6,,087,Lawrence,CLINTON SAND,38.527302,-82.626171,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60041,7,,7,,087,Lawrence,CLINTON SAND,38.536803,-82.625639,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60042,HECLA CO 3,HECLA CO,3,,087,Lawrence,CLINTON SAND,38.536052,-82.616353,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60043,CLAY JC 1,CLAY JC,1,,087,Lawrence,MEDINA SAND,38.52383,-82.559666,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60044,HECLA CO 8,HECLA CO,8,,087,Lawrence,BEREA SANDSTONE,38.536139,-82.605621,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60045,,,,,087,Lawrence,,38.507151,-82.621061,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60046,BAKER W 1,BAKER W,1,,087,Lawrence,BEREA SANDSTONE,38.493605,-82.57437,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60047,FIRST NALT BANK HUNTINGON WVA 1,FIRST NALT BANK HUNTINGON WVA,1,,087,Lawrence,OHIO SHALE,38.451548,-82.581717,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60048,ARRINGTON G & G 1,ARRINGTON G & G,1,,087,Lawrence,OHIO SHALE,38.488292,-82.322296,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60049,ICE LEROY HEIRS 1,ICE LEROY HEIRS,1,,087,Lawrence,OHIO SHALE,38.444587,-82.360487,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60050,SMITH C A 1,SMITH C A,1,,087,Lawrence,OHIO SHALE,38.438268,-82.372069,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60051,MCCOWN BF 1,MCCOWN BF,1,,087,Lawrence,OHIO SHALE,38.442747,-82.355813,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60052,CHAFIN DON 1,CHAFIN DON,1,,087,Lawrence,,38.495955,-82.313211,,,other,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60053,TURLEY MRS CH & MIDDLE PADDY CREEK WELL 1,TURLEY MRS CH & MIDDLE PADDY CREEK WELL,1,,087,Lawrence,,38.48096,-82.356941,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60054,HAGER FB 1,HAGER FB,1,,087,Lawrence,,38.446065,-82.328584,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60055,ALLEN FL 1,ALLEN FL,1,,087,Lawrence,OHIO SHALE,38.438704,-82.366175,,,other,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60056,JUSTICE SCOTT 1,JUSTICE SCOTT,1,,087,Lawrence,OHIO SHALE,38.439537,-82.356172,,,other,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60057,STULTZ 1,STULTZ,1,,087,Lawrence,CLINTON SAND,38.440231,-82.351171,,,other,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60058,ROBINSON EVA V 1,ROBINSON EVA V,1,,087,Lawrence,OHIO SHALE,38.447781,-82.371235,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60059,DARLING CHARLES 1,DARLING CHARLES,1,,087,Lawrence,OHIO SHALE,38.447774,-82.367628,,,other,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60060,ASH 1,ASH,1,,087,Lawrence,OHIO SHALE,38.454787,-82.356103,,,other,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60061,MCCOWN 1,MCCOWN,1,,087,Lawrence,OHIO SHALE,38.443861,-82.352878,,,other,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60062,HANNER WM L & JOHN H 1,HANNER WM L & JOHN H,1,,087,Lawrence,OHIO SHALE,38.444754,-82.338547,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60063,MARSHALL O. ASH 1,MARSHALL O. ASH,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.452477,-82.362658,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60064,KAISER CREIGHTON 1,KAISER CREIGHTON,1,,087,Lawrence,OHIO SHALE,38.492337,-82.306844,,,gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60065,FARLEY CHAS,FARLEY CHAS,,,087,Lawrence,BEREA SANDSTONE,38.475424,-82.334137,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60066,MILLER 1,MILLER,1,MILLER MICHAEL,087,Lawrence,OHIO SHALE,38.452649,-82.359477,,,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60067,HAYDEN 1,HAYDEN,1,,087,Lawrence,OHIO SHALE,38.4404,-82.360778,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60068,LAWRENCE CO 1,LAWRENCE CO,1,,087,Lawrence,OHIO SHALE,38.445357,-82.356956,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60069,RAY NANCE 1,RAY NANCE,1,,087,Lawrence,OHIO SHALE,38.443868,-82.369176,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60071,JACKSON RICHARD G 1,JACKSON RICHARD G,1,,087,Lawrence,OHIO SHALE,38.517502,-82.30729,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60072,SIMMS FRANK 1,SIMMS FRANK,1,,087,Lawrence,OHIO SHALE,38.462476,-82.348541,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60073,ROBINSON AC 1,ROBINSON AC,1,,087,Lawrence,OHIO SHALE,38.452994,-82.349979,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60074,EATON L D 1,EATON L D,1,,087,Lawrence,OHIO SHALE,38.455415,-82.34123,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60075,GENERAL REALTY & INVESTMENT CO 1,GENERAL REALTY & INVESTMENT CO,1,,087,Lawrence,OHIO SHALE,38.451598,-82.334933,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60076,GUTHRIE HB 1,GUTHRIE HB,1,,087,Lawrence,OHIO SHALE,38.443125,-82.336441,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60077,CULBERTSON E S 1,CULBERTSON E S,1,,087,Lawrence,,38.774771,-82.574608,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60078,HANDLEY H.L. 1,HANDLEY H.L.,1,DECKER WELL SERVICE LLC,087,Lawrence,Medina,38.733029,-82.519949,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60079,QUEEN J W 1,QUEEN J W,1,,087,Lawrence,,38.736717,-82.556935,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60080,IRISH AND RILEY 1-7856-G,IRISH AND RILEY,1-7856-G,,087,Lawrence,CLINTON SAND,38.726168,-82.580876,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60081,RICHENDOLLAR GEORGE 1-2490-G,RICHENDOLLAR GEORGE,1-2490-G,,087,Lawrence,MEDINA SAND,38.722915,-82.55672,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60082,WOLLUM GEORGE 1,WOLLUM GEORGE,1,,087,Lawrence,,38.704393,-82.503272,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60083,SMITH JACOB 1,SMITH JACOB,1,,087,Lawrence,BIG LIME,38.717854,-82.567272,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60084,RUCKER D W 1-4892-G,RUCKER D W,1-4892-G,,087,Lawrence,MEDINA SAND,38.715455,-82.556195,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60085,IRISH & RILEY 2-7857 2,IRISH & RILEY 2-7857,2,,087,Lawrence,CLINTON SAND,38.717378,-82.582005,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60086,COOPER LJ 1,COOPER LJ,1,,087,Lawrence,CLINTON SAND,38.720987,-82.526812,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60087,BLACK HARRISON G 1,BLACK HARRISON G,1,,087,Lawrence,OHIO SHALE,38.492421,-82.406845,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60088,SINGER & GOODALL 1,SINGER & GOODALL,1,,087,Lawrence,OHIO SHALE,38.494246,-82.40564,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60089,GERLACK J W 1,GERLACK J W,1,,087,Lawrence,,38.484362,-82.467878,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60090,DAY 1,DAY,1,,087,Lawrence,OHIO SHALE,38.483433,-82.411607,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60091,ADA HAWTHORNE 1,ADA HAWTHORNE,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.479803,-82.404566,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60092,SMITH HARRY M 1,SMITH HARRY M,1,,087,Lawrence,OHIO SHALE,38.463312,-82.377912,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60093,DANIELS P V 2,DANIELS P V,2,,087,Lawrence,OHIO SHALE,38.466092,-82.390298,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60094,DANIELS P V 1,DANIELS P V,1,,087,Lawrence,OHIO SHALE,38.457584,-82.390813,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60095,DILLON 1,DILLON,1,,087,Lawrence,OHIO SHALE,38.457999,-82.382946,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60096,BAILEY SE & M 1,BAILEY SE & M,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.466979,-82.405966,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60097,PRATT P& Z 1,PRATT P& Z,1,,087,Lawrence,OHIO SHALE,38.457105,-82.408853,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60098,REYNOLDS W W 1,REYNOLDS W W,1,,087,Lawrence,OHIO SHALE,38.458733,-82.39548,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60099,IRON CITY SAVINGS BANK 1-705671,IRON CITY SAVINGS BANK,1-705671,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.464873,-82.458028,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60100,HENSON JB SR 1,HENSON JB SR,1,,087,Lawrence,OHIO SHALE,38.453738,-82.454358,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60101,1,,1,,087,Lawrence,OHIO SHALE,38.452491,-82.441404,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60102,BOOTH 1,BOOTH,1,ODOT-PR,087,Lawrence,OHIO SHALE,38.446081,-82.437758,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60103,EATON 1,EATON,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.447192,-82.447519,,,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60104,EATON JP 1,EATON JP,1,,087,Lawrence,OHIO SHALE,38.452278,-82.443569,,,other,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60105,EATON L M 1,EATON L M,1,,087,Lawrence,OHIO SHALE,38.456076,-82.445651,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60106,2,,2,,087,Lawrence,OHIO SHALE,38.448665,-82.44397,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60107,WHITELEY 1,WHITELEY,1,,087,Lawrence,DEVONIAN,38.455225,-82.396414,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60108,SUITER W J HEIRS 1,SUITER W J HEIRS,1,,087,Lawrence,OHIO SHALE,38.447519,-82.408191,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60109,SUITER R W 1,SUITER R W,1,,087,Lawrence,OHIO SHALE,38.442394,-82.399208,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60110,SUITER RW 1,SUITER RW,1,,087,Lawrence,,38.442783,-82.411462,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60111,DANIEL M C 1,DANIEL M C,1,,087,Lawrence,,38.442801,-82.4031,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60112,1,,1,,087,Lawrence,,38.450588,-82.399724,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60113,EATON ETTA 1,EATON ETTA,1,,087,Lawrence,OHIO SHALE,38.45286,-82.384113,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60114,3,,3,,087,Lawrence,OHIO SHALE,38.447105,-82.383784,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60115,EATON HEIRS 3,EATON HEIRS,3,,087,Lawrence,OHIO SHALE,38.446711,-82.387929,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60116,KITTS FLORENCE 1,KITTS FLORENCE,1,,087,Lawrence,OHIO SHALE,38.444379,-82.378237,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60117,MORGAN B T 1,MORGAN B T,1,,087,Lawrence,OHIO SHALE,38.441879,-82.388631,,,other,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60118,EATON WO 1,EATON WO,1,,087,Lawrence,OHIO SHALE,38.43615,-82.392019,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60119,1,,1,,087,Lawrence,OHIO SHALE,38.435424,-82.388076,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60120,EATON ETAL 1,EATON ETAL,1,,087,Lawrence,OHIO SHALE,38.439247,-82.383741,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60121,,,,,087,Lawrence,OHIO SHALE,38.440828,-82.389111,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60122,1,,1,,087,Lawrence,OHIO SHALE,38.440719,-82.375817,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60123,SMITH M V 1,SMITH M V,1,,087,Lawrence,,38.439782,-82.375557,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60124,TEXAS CURRY,TEXAS CURRY,,,087,Lawrence,,38.439627,-82.390457,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60125,1,,1,,087,Lawrence,OHIO SHALE,38.440568,-82.405732,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60126,ELLIS MARTIN 1,ELLIS MARTIN,1,,087,Lawrence,OHIO SHALE,38.44045,-82.396258,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60127,KITTS MRS FRITZ 1,KITTS MRS FRITZ,1,,087,Lawrence,OHIO SHALE,38.438913,-82.396546,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60128,1,,1,,087,Lawrence,OHIO SHALE,38.438595,-82.399709,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60129,EDGERTON LAND CO. 1-5731-G,EDGERTON LAND CO.,1-5731-G,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.43613,-82.427699,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60130,MANN (GHOLSON) 1,MANN (GHOLSON),1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.43425,-82.423655,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60131,EDGERTON LAND CO 1,EDGERTON LAND CO,1,,087,Lawrence,OHIO SHALE,38.432791,-82.426372,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60132,EATON 3,EATON,3,ODOT-PR,087,Lawrence,,38.442252,-82.447177,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60133,GALLAGHER J.B. 1,GALLAGHER J.B.,1,SMITH RONALD DBA CHIPCO,087,Lawrence,OHIO SHALE,38.442981,-82.450325,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60134,NORTH KENOVA LAND COMPANY 1,NORTH KENOVA LAND COMPANY,1,,087,Lawrence,OHIO SHALE,38.419265,-82.485887,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60135,EATON 1-A,EATON,1-A,,087,Lawrence,OHIO SHALE,38.457176,-82.437696,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60136,THE FIRST HUNTINGTON NATIONAL BANK 1,THE FIRST HUNTINGTON NATIONAL BANK,1,MYERS DRILLING COMPANY INC,087,Lawrence,OHIO SHALE,38.46172,-82.474638,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60138,1,,1,,087,Lawrence,BIG LIME,38.445891,-82.39125,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60139,SMITH MV 2,SMITH MV,2,,087,Lawrence,OHIO SHALE,38.446621,-82.374529,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60140,CLARK 1,CLARK,1,,087,Lawrence,ONONDAGA LIMESTONE,38.494901,-82.400479,,,other,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60142,EATON HEIRS 2,EATON HEIRS,2,,087,Lawrence,OHIO SHALE,38.443564,-82.384404,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60143,MANN'S 2,MANN'S,2,MANNS L DALE & CAROLYN C,087,Lawrence,,38.442719,-82.414632,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60144,STATE OF OHIO 1,STATE OF OHIO,1,PETRO QUEST INC,087,Lawrence,OHIO SHALE,38.460007,-82.433779,,,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60145,BROWNING AY 1,BROWNING AY,1,,087,Lawrence,,38.43915,-82.400072,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60146,BELFONT IRON CO 1,BELFONT IRON CO,1,,087,Lawrence,,38.541043,-82.687525,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60147,1,,1,,087,Lawrence,,38.530916,-82.682646,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60148,THE HECLA CO 1,THE HECLA CO,1,,087,Lawrence,CLINTON SAND,38.546196,-82.632225,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60149,HECLA CO 5,HECLA CO,5,,087,Lawrence,SANDSTONE,38.543775,-82.621638,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60150,HECLA CO 2,HECLA CO,2,,087,Lawrence,,38.54358,-82.619431,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60151,,,,,087,Lawrence,,38.523486,-82.632766,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60152,,,,,087,Lawrence,,38.521825,-82.627755,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60153,3,,3,,087,Lawrence,,38.520421,-82.644699,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60154,IRONTON PORTLAND CEMENT 9,IRONTON PORTLAND CEMENT,9,,087,Lawrence,,38.515017,-82.63895,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60155,,,,,087,Lawrence,,38.519328,-82.651638,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60156,GEIL A 1,GEIL A,1,,087,Lawrence,OHIO SHALE,38.511311,-82.651243,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60157,7,,7,,087,Lawrence,,38.50663,-82.649067,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60158,BOWMAN J 7,BOWMAN J,7,,087,Lawrence,,38.50649,-82.64513,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60159,,,,,087,Lawrence,,38.54153,-82.642543,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60160,2,,2,,087,Lawrence,CLINTON SAND,38.540896,-82.637718,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60161,,,,,087,Lawrence,,38.548175,-82.635508,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60162,3,,3,,087,Lawrence,MAXTON SAND,38.544724,-82.619895,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60163,4,,4,,087,Lawrence,,38.541306,-82.620134,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60164,5-3096,,5-3096,,087,Lawrence,MAXTON SAND,38.543334,-82.607663,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60165,IRONTON PORTLAND CEMENT 5,IRONTON PORTLAND CEMENT,5,,087,Lawrence,CLINTON SAND,38.519097,-82.652077,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60166,,,,,087,Lawrence,,38.518292,-82.652268,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60167,,,,,087,Lawrence,OHIO SHALE,38.51703,-82.649441,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60168,,,,,087,Lawrence,,38.511213,-82.632806,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60169,GEIL ANDREW 1,GEIL ANDREW,1,,087,Lawrence,OHIO SHALE,38.514171,-82.649788,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60170,4,,4,,087,Lawrence,OHIO SHALE,38.51101,-82.652549,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60171,6,,6,,087,Lawrence,,38.51106,-82.647818,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60172,REMY J & C M 1,REMY J & C M,1,,087,Lawrence,BEREA SANDSTONE,38.502715,-82.632461,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60173,,,,,087,Lawrence,,38.501617,-82.630496,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60174,REMY 1,REMY,1,,087,Lawrence,OHIO SHALE,38.496504,-82.635755,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60175,1,,1,,087,Lawrence,,38.497467,-82.631131,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60176,1,,1,,087,Lawrence,OHIO SHALE,38.494267,-82.630035,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60177,HECLA CO 1,HECLA CO,1,,087,Lawrence,CLINTON SAND,38.539968,-82.641974,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60178,ALPHA PORTLAND CMT CO 8,ALPHA PORTLAND CMT CO,8,,087,Lawrence,BEREA SANDSTONE,38.52126,-82.647829,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60179,1,,1,,087,Lawrence,CLINTON SAND,38.547564,-82.634157,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60180,HECLA CO. 7,HECLA CO.,7,,087,Lawrence,CLINTON SAND,38.538028,-82.627588,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60181,1,,1,,087,Lawrence,OHIO SHALE,38.516792,-82.65289,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60182,IRONTON PORTLAND CEMENT 10,IRONTON PORTLAND CEMENT,10,,087,Lawrence,BEREA SANDSTONE,38.511081,-82.635308,,,other,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60183,IRONTON PORTLAND CEMENT 11,IRONTON PORTLAND CEMENT,11,,087,Lawrence,CLINTON SAND,38.50895,-82.633528,,,other,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60184,IRONTON PORTLAND CEMENT 1,IRONTON PORTLAND CEMENT,1,,087,Lawrence,GORDON SAND,38.512485,-82.654237,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60185,,,,,087,Lawrence,,38.833139,-82.627636,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60186,6,,6,,087,Lawrence,CLINTON SAND,38.823183,-82.583087,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60187,7,,7,,087,Lawrence,CLINTON SAND,38.820056,-82.579244,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60188,2,,2,,087,Lawrence,CLINTON SAND,38.820438,-82.582379,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60189,YORK LEVI D 1,YORK LEVI D,1,,087,Lawrence,CLINTON SAND,38.828903,-82.619618,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60190,47,,47,,087,Lawrence,STRAY CLINTON,38.807306,-82.602021,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60191,12,,12,,087,Lawrence,MAXTON SAND,38.812286,-82.589872,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60192,SIMON L DAVID & CAMBIRA CLAY PRO 14,SIMON L DAVID & CAMBIRA CLAY PRO,14,,087,Lawrence,PENNSYLVANIAN,38.812248,-82.589297,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60193,4,,4,,087,Lawrence,CLINTON SAND,38.811203,-82.580059,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60194,,,,,087,Lawrence,CLINTON SAND,38.811351,-82.591703,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60195,18,,18,,087,Lawrence,SALT SAND,38.810328,-82.593232,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60196,SIMON L DAVID & CAMBRIA CLAY PRODS 8 16-D-8,SIMON L DAVID & CAMBRIA CLAY PRODS 8,16-D-8,,087,Lawrence,SALT SAND,38.809053,-82.59058,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60197,30,,30,,087,Lawrence,HAMDEN SAND,38.808369,-82.594882,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60198,6,,6,,087,Lawrence,BEREA SANDSTONE,38.806117,-82.588331,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60199,CAMBRIA 6,CAMBRIA,6,,087,Lawrence,BEREA SANDSTONE,38.807478,-82.589069,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60200,SIMON L DAVID & CAMBRIA CLAY PRODS 9,SIMON L DAVID & CAMBRIA CLAY PRODS,9,,087,Lawrence,,38.807194,-82.591599,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60201,33,,33,,087,Lawrence,,38.806118,-82.590317,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60202,11,,11,,087,Lawrence,SALT SAND,38.810898,-82.591046,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60203,,,,,087,Lawrence,,38.563778,-82.467818,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60204,3,,3,,087,Lawrence,,38.569916,-82.475135,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60205,1,,1,,087,Lawrence,BEREA SANDSTONE,38.574718,-82.453948,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60206,BURCHAM J 1,BURCHAM J,1,,087,Lawrence,,38.553245,-82.386901,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60207,1,,1,,087,Lawrence,OHIO SHALE,38.552657,-82.456679,,,gas,unknown,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60208,,,,,087,Lawrence,BEREA SANDSTONE,38.556409,-82.453114,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60209,2,,2,,087,Lawrence,OHIO SHALE,38.56224,-82.465213,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60210,3,,3,,087,Lawrence,,38.559652,-82.470778,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60211,,,,,087,Lawrence,,38.559415,-82.468823,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60212,1,,1,,087,Lawrence,,38.554408,-82.460469,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60213,1,,1,,087,Lawrence,,38.557204,-82.476328,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60214,1,,1,,087,Lawrence,,38.549454,-82.481124,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60215,1,,1,,087,Lawrence,,38.554388,-82.479791,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60216,,,,,087,Lawrence,,38.553828,-82.470025,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60217,,,,,087,Lawrence,,38.551555,-82.47011,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60218,BAME W H 3,BAME W H,3,,087,Lawrence,,38.547066,-82.47072,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60219,5,,5,,087,Lawrence,,38.546297,-82.469535,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60220,,,,,087,Lawrence,,38.544034,-82.469487,,,other,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60221,1,,1,,087,Lawrence,,38.54496,-82.462904,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60222,,,,,087,Lawrence,,38.542335,-82.461783,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60223,1,,1,,087,Lawrence,,38.538519,-82.471003,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60224,2,,2,,087,Lawrence,,38.542572,-82.456455,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60225,1,,1,,087,Lawrence,OHIO SHALE,38.530386,-82.435591,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60226,1,,1,,087,Lawrence,OHIO SHALE,38.525204,-82.424666,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60227,1,,1,,087,Lawrence,BEREA SANDSTONE,38.520367,-82.45463,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60228,1,,1,,087,Lawrence,OHIO SHALE,38.504603,-82.424831,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60229,1,,1,,087,Lawrence,,38.507707,-82.391292,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60230,1,,1,,087,Lawrence,,38.543349,-82.456402,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60231,O'NEIL T,O'NEIL T,,,087,Lawrence,,38.552696,-82.466382,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60232,1,,1,,087,Lawrence,,38.562634,-82.462279,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60233,4,,4,,087,Lawrence,OHIO SHALE,38.556099,-82.472203,,,gas,unknown,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60234,BAME WH 2,BAME WH,2,,087,Lawrence,,38.547659,-82.47173,,,unknown,unknown,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60235,HOGES SARAH JANE 2,HOGES SARAH JANE,2,,087,Lawrence,,38.55905,-82.478846,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60236,5,,5,,087,Lawrence,OHIO SHALE,38.567142,-82.469782,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60237,4,,4,,087,Lawrence,,38.56608,-82.470401,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60238,2,,2,,087,Lawrence,,38.567002,-82.468309,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60239,2,,2,,087,Lawrence,,38.558801,-82.470516,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60240,,,,,087,Lawrence,,38.543279,-82.469613,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60241,,,,,087,Lawrence,,38.543167,-82.469173,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60242,,,,,087,Lawrence,,38.54292,-82.469722,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60243,,,,,087,Lawrence,,38.546539,-82.47049,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60244,1,,1,,087,Lawrence,,38.557768,-82.470586,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60245,5,,5,,087,Lawrence,,38.556638,-82.472573,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60246,,,,,087,Lawrence,,38.556236,-82.468496,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60247,,,,,087,Lawrence,,38.555758,-82.466825,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60248,,,,,087,Lawrence,,38.555854,-82.466339,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60249,12,,12,,087,Lawrence,,38.554888,-82.469951,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60250,,,,,087,Lawrence,,38.553123,-82.470581,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60251,,,,,087,Lawrence,,38.55237,-82.470152,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60252,,,,,087,Lawrence,,38.550152,-82.470754,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60253,,,,,087,Lawrence,,38.549842,-82.470817,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60254,Donald Mootz 3,Donald Mootz,3,,087,Lawrence,,38.549314,-82.470976,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60255,2,,2,,087,Lawrence,,38.549471,-82.469726,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60256,1,,1,,087,Lawrence,,38.549311,-82.468296,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60257,,,,,087,Lawrence,,38.548795,-82.470345,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60258,,,,,087,Lawrence,,38.548499,-82.470307,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60259,,,,,087,Lawrence,,38.548257,-82.47009,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60260,,,,,087,Lawrence,,38.547873,-82.46994,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60261,,,,,087,Lawrence,,38.54737,-82.469773,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60262,,,,,087,Lawrence,,38.547694,-82.469573,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60263,1,,1,,087,Lawrence,,38.547947,-82.470356,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60264,HENDERSON CORA 1,HENDERSON CORA,1,,087,Lawrence,OHIO SHALE,38.511052,-82.411674,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60265,OTIS ELCESSOR 1,OTIS ELCESSOR,1,KENOIL LLC,087,Lawrence,CLINTON SAND,38.642346,-82.458568,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60266,1,,1,,087,Lawrence,,38.545503,-82.630657,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60267,,,,,087,Lawrence,,38.498471,-82.645975,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60268,,,,,087,Lawrence,,38.507899,-82.629973,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60269,,,,,087,Lawrence,,38.511157,-82.631471,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60270,NANCE ERNEST 1,NANCE ERNEST,1,,087,Lawrence,SHALE,38.526235,-82.427328,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60271,7,,7,,087,Lawrence,CLINTON SAND,38.835196,-82.577601,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60272,2,,2,,087,Lawrence,BEREA SANDSTONE,38.810214,-82.584567,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60273,,,,,087,Lawrence,SALT SAND,38.808014,-82.588302,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60274,FULKS DDH69B-12,FULKS,DDH69B-12,,087,Lawrence,,38.555844,-82.355815,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60275,MORNET DDH69B-13,MORNET,DDH69B-13,,087,Lawrence,,38.528746,-82.468246,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60276,IRONTON MINE BH-1,IRONTON MINE,BH-1,,087,Lawrence,,38.516715,-82.644562,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60277,IRONTON MINE BH-2,IRONTON MINE,BH-2,,087,Lawrence,,38.518492,-82.650507,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60278,IRONTON MINE BH-3,IRONTON MINE,BH-3,,087,Lawrence,,38.519716,-82.658723,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60279,UNKNOWN 1,UNKNOWN,1,,087,Lawrence,,38.65415,-82.531299,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60280,1,,1,,087,Lawrence,,38.626417,-82.431283,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60281,2,,2,,087,Lawrence,,38.641146,-82.409346,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60282,3,,3,,087,Lawrence,,38.639867,-82.435054,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60283,4,,4,,087,Lawrence,,38.594979,-82.437894,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60284,6,,6,,087,Lawrence,,38.650966,-82.418524,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60285,MINERAL PRODUCTS 3,MINERAL PRODUCTS,3,ORPHAN WELL PROGRAM,087,Lawrence,,38.60551,-82.626734,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60286,MINERAL PRODUCTS 4,MINERAL PRODUCTS,4,,087,Lawrence,,38.613312,-82.632659,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60287,"WADDLE, THOMAS 1","WADDLE, THOMAS",1,,087,Lawrence,,38.50345,-82.633092,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60288,"TOLER, TEDDY & TINA 1","TOLER, TEDDY & TINA",1,,087,Lawrence,,38.517759,-82.644089,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60289,"FRALEY, DANIEL AND SHANA 1","FRALEY, DANIEL AND SHANA",1,,087,Lawrence,,38.517219,-82.640551,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60299,Fliehman 1,Fliehman,1,,087,Lawrence,,38.558313,-82.470795,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60300,W.M. JEFFREYS #2,W.M. JEFFREYS,#2,,087,Lawrence,,38.60862,-82.710367,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60301,Donald Mootz 1,Donald Mootz,1,,087,Lawrence,,38.550567,-82.470455,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-60302,REMY 2,REMY,2,,087,Lawrence,,38.49614,-82.63262,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-087-90017,O'NEIL,O'NEIL,,,087,Lawrence,,38.534628,-82.470564,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0

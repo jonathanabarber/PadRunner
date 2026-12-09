@@ -1,0 +1,911 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+OH,34-143-20001,HETRICK NOAH T 1,HETRICK NOAH T,1,,143,Sandusky,,41.440739,-83.055754,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20002,,,,,143,Sandusky,CLINTON SAND,41.267408,-83.249675,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20003,JOHNSON JULIA C 1,JOHNSON JULIA C,1,,143,Sandusky,,41.299691,-83.336597,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20006,SCHMALTZ HENRY 1,SCHMALTZ HENRY,1,,143,Sandusky,TRENTON LIMESTONE,41.400278,-83.280639,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20008,GABEL CLOTILDA M 1,GABEL CLOTILDA M,1,,143,Sandusky,TRENTON LIMESTONE,41.327282,-83.205121,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20009,BRUNS DONALD 1,BRUNS DONALD,1,,143,Sandusky,TRENTON LIMESTONE,41.456826,-83.353534,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20010,G. GILMORE 1,G. GILMORE,1,,143,Sandusky,CLINTON SAND,41.312595,-83.149455,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20011,STULTZ RALPH 1,STULTZ RALPH,1,,143,Sandusky,TRENTON LIMESTONE,41.370993,-83.232658,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20012,SHEPARD LEROY 8,SHEPARD LEROY,8,,143,Sandusky,,41.339463,-83.221658,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20013,MURPHY ROBERT & MILDRED 1,MURPHY ROBERT & MILDRED,1,,143,Sandusky,TRENTON LIMESTONE,41.268176,-83.200849,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20014,BEATTY HW 1,BEATTY HW,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,TRENTON LIMESTONE,41.445385,-83.281617,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20016,PETTIBONE VERA 1,PETTIBONE VERA,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.313979,-83.239336,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20020,HUMMEL SF 3,HUMMEL SF,3,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,TRENTON LIMESTONE,41.311095,-83.275302,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20021,BOWE LD 7,BOWE LD,7,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,TRENTON LIMESTONE,41.257505,-83.408792,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20022,PENNSYLVANIA RAILROAD 1,PENNSYLVANIA RAILROAD,1,,143,Sandusky,,41.451824,-83.368842,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20025,ROOT DONALD 1,ROOT DONALD,1,,143,Sandusky,TRENTON LIMESTONE,41.381234,-83.177101,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20030,STATE OF OHIO 1,STATE OF OHIO,1,,143,Sandusky,,41.412761,-83.148044,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20034,LYONS CARMON 5,LYONS CARMON,5,,143,Sandusky,,41.25809,-83.316815,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20035,WYANT WILBUR 1,WYANT WILBUR,1,,143,Sandusky,,41.261204,-83.311536,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20036,BOWE OTTIS L 26,BOWE OTTIS L,26,,143,Sandusky,TRENTON LIMESTONE,41.270991,-83.404787,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20037,PETTIBONE VERA 2,PETTIBONE VERA,2,,143,Sandusky,TRENTON LIMESTONE,41.311803,-83.239628,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20038,LAWRENCE JAMES & A 1,LAWRENCE JAMES & A,1,,143,Sandusky,,41.363646,-83.406348,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20039,WALDEN WILLIAM 1,WALDEN WILLIAM,1,,143,Sandusky,TRENTON LIMESTONE,41.324199,-83.219943,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20040,BEATTY H W 1,BEATTY H W,1,,143,Sandusky,TRENTON LIMESTONE,41.450115,-83.281484,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20042,LYON CARMON 7,LYON CARMON,7,,143,Sandusky,TRENTON LIMESTONE,41.255242,-83.317042,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20043,WYANT WILBUR 2,WYANT WILBUR,2,FRANTZ ENTERPRISES LTD.,143,Sandusky,TRENTON LIMESTONE,41.258935,-83.31656,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20044,NEEB JULIUS 1,NEEB JULIUS,1,,143,Sandusky,TRENTON LIMESTONE,41.369942,-83.263605,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20046,MAUCH 1,MAUCH,1,MAUCH FARMS,143,Sandusky,TRENTON LIMESTONE,41.359315,-83.30732,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20048,MICHAEL-HISTORICAL SOC. 1,MICHAEL-HISTORICAL SOC.,1,JONES WALTER CONSTRUCTION,143,Sandusky,,41.344699,-83.116492,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20050,NEEB JULIUS 2,NEEB JULIUS,2,,143,Sandusky,TRENTON LIMESTONE,41.369997,-83.270313,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20052,STULTS C C 1,STULTS C C,1,,143,Sandusky,TRENTON LIMESTONE,41.364872,-83.24004,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20054,KIRSCH JOHN 1,KIRSCH JOHN,1,,143,Sandusky,TRENTON LIMESTONE,41.383191,-83.29659,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20055,LAWRENCE JAMES & A 1,LAWRENCE JAMES & A,1,,143,Sandusky,,41.363683,-83.402997,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20056,RINEHART CLIFF ETAL 1,RINEHART CLIFF ETAL,1,,143,Sandusky,TRENTON LIMESTONE,41.332727,-83.292122,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20057,REINHARD CLIFF ET AL 2,REINHARD CLIFF ET AL,2,,143,Sandusky,,41.32598,-83.288968,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20060,KOHLER RICHARD 1,KOHLER RICHARD,1,,143,Sandusky,TRENTON LIMESTONE,41.354851,-83.380021,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20061,KONESKY JOHN & ANNA 1,KONESKY JOHN & ANNA,1,,143,Sandusky,TRENTON LIMESTONE,41.414167,-83.410604,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20062,ORTMAN JOHN ET AL 1,ORTMAN JOHN ET AL,1,,143,Sandusky,TRENTON LIMESTONE,41.3882,-83.410907,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20064,OBERMYER EDW 5,OBERMYER EDW,5,,143,Sandusky,TRENTON LIMESTONE,41.452094,-83.348661,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20065,S & A H ELMER--STATZ FARM 1,S & A H ELMER--STATZ FARM,1,,143,Sandusky,TRENTON LIMESTONE,41.427017,-83.274856,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20066,DAVIS ARTHUR 1,DAVIS ARTHUR,1,,143,Sandusky,TRENTON LIMESTONE,41.398789,-83.407048,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20067,SMITH RALPH D 1,SMITH RALPH D,1,,143,Sandusky,TRENTON LIMESTONE,41.288417,-83.283513,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20068,WIRKNER MARTIN & N 2,WIRKNER MARTIN & N,2,,143,Sandusky,TRENTON LIMESTONE,41.327616,-83.254884,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20069,COUNCIL 2280 FOUNDATION INC. 1,COUNCIL 2280 FOUNDATION INC.,1,,143,Sandusky,,41.383249,-83.316645,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20070,GABEL CARL 5,GABEL CARL,5,,143,Sandusky,TRENTON LIMESTONE,41.328584,-83.228861,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20071,RHODA DALE 1,RHODA DALE,1,,143,Sandusky,,41.382702,-83.222629,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20072,SCHWARTZ LINDA 1,SCHWARTZ LINDA,1,,143,Sandusky,TRENTON LIMESTONE,41.416458,-83.278107,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20074,CARNICOM ED & ETHEL 1,CARNICOM ED & ETHEL,1,,143,Sandusky,TRENTON LIMESTONE,41.283242,-83.288174,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20075,GUOSONBURG CLUB CO 1,GUOSONBURG CLUB CO,1,,143,Sandusky,TRENTON LIMESTONE,41.389755,-83.300726,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20076,DAVIS ARTHUR 1,DAVIS ARTHUR,1,,143,Sandusky,TRENTON LIMESTONE,41.388878,-83.415779,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20077,V & I HAFF 1,V & I HAFF,1,The East Ohio Gas Company dba Enbridge Gas Ohio,143,Sandusky,,41.354278,-82.912681,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20078,HUFF ROBERT B 1,HUFF ROBERT B,1,,143,Sandusky,TRENTON LIMESTONE,41.270679,-83.41303,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20079,HELENA SCHOOL GROUNDS 1,HELENA SCHOOL GROUNDS,1,,143,Sandusky,TRENTON LIMESTONE,41.340611,-83.288714,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20080,YENAUR THOMAS 1,YENAUR THOMAS,1,,143,Sandusky,TRENTON LIMESTONE,41.403515,-83.28005,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20081,FASSETT MAE 1,FASSETT MAE,1,,143,Sandusky,TRENTON LIMESTONE,41.257685,-83.41899,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20083,HAVENS MARTHA 1,HAVENS MARTHA,1,,143,Sandusky,TRENTON LIMESTONE,41.356908,-83.200149,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20084,KLINGMAN LEOTA 1,KLINGMAN LEOTA,1,,143,Sandusky,TRENTON LIMESTONE,41.26392,-83.370557,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20085,BURNS D R 1,BURNS D R,1,,143,Sandusky,TRENTON LIMESTONE,41.456241,-83.353921,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20087,TIMMONS HOMER S & MARY E 1,TIMMONS HOMER S & MARY E,1,,143,Sandusky,TRENTON LIMESTONE,41.341548,-83.218665,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20092,HUMBURG FRANK & IRENE 1,HUMBURG FRANK & IRENE,1,,143,Sandusky,TRENTON LIMESTONE,41.345492,-83.21252,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20093,WIDMER MRS WENDEL 1,WIDMER MRS WENDEL,1,,143,Sandusky,TRENTON LIMESTONE,41.341217,-83.221171,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20094,AGNESS JAMES 1,AGNESS JAMES,1,,143,Sandusky,TRENTON LIMESTONE,41.327127,-83.346875,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20095,PHILLIPS N & M 2,PHILLIPS N & M,2,,143,Sandusky,,41.268339,-83.402437,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20098,WASSERMAN 1,WASSERMAN,1,,143,Sandusky,TRENTON LIMESTONE,41.282385,-83.291443,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20101,LIBBE ED 1,LIBBE ED,1,,143,Sandusky,TRENTON LIMESTONE,41.486623,-83.389207,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20102,LIBBE ED 2,LIBBE ED,2,,143,Sandusky,,41.48475,-83.390051,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20103,TELENTO 1,TELENTO,1,,143,Sandusky,,41.263182,-83.171902,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20104,LEHMAN ROBERT 1,LEHMAN ROBERT,1,,143,Sandusky,,41.285776,-83.365531,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20105,RUTH PALMER & ZERA 1,RUTH PALMER & ZERA,1,,143,Sandusky,TRENTON LIMESTONE,41.342851,-83.303483,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20108,MACICJEWESKI S & A 1,MACICJEWESKI S & A,1,,143,Sandusky,,41.349057,-83.263297,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20109,CUNNINGHAM JAMES 1,CUNNINGHAM JAMES,1,,143,Sandusky,TRENTON LIMESTONE,41.271161,-83.155624,,,gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20110,DERAN HERBERT 1,DERAN HERBERT,1,,143,Sandusky,,41.272407,-83.159569,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20111,LANGERMAN CARL 1,LANGERMAN CARL,1,,143,Sandusky,TRENTON LIMESTONE,41.367781,-83.2525,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20112,BEATTY HOWARD W 1-B,BEATTY HOWARD W,1-B,,143,Sandusky,TRENTON LIMESTONE,41.360347,-83.287395,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20113,OVERMEYER ROSCOE 5,OVERMEYER ROSCOE,5,,143,Sandusky,TRENTON LIMESTONE,41.39549,-83.261067,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20114,GIBSONBURG CLUB CO 1,GIBSONBURG CLUB CO,1,,143,Sandusky,TRENTON LIMESTONE,41.371846,-83.304359,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20116,WILLOUGHBY R K & D J 1,WILLOUGHBY R K & D J,1,,143,Sandusky,,41.274293,-83.200088,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20117,E. & D. AVERS 1,E. & D. AVERS,1,,143,Sandusky,,41.435604,-83.280253,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20118,GABEL CARL 1,GABEL CARL,1,,143,Sandusky,,41.312728,-83.220119,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20119,DEJSNER RICHARD 1,DEJSNER RICHARD,1,,143,Sandusky,TRENTON LIMESTONE,41.396396,-83.402408,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20120,DAVIS ARTHUR 2,DAVIS ARTHUR,2,,143,Sandusky,TRENTON LIMESTONE,41.393839,-83.4108,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20122,STRAUSMYER RUTH 1,STRAUSMYER RUTH,1,,143,Sandusky,TRENTON LIMESTONE,41.375369,-83.256829,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20123,CUNNINGHAM J 2,CUNNINGHAM J,2,,143,Sandusky,,41.273868,-83.150244,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20124,MEGGITT 1,MEGGITT,1,,143,Sandusky,CLINTON SAND,41.427936,-82.892611,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20125,NIESET LP 1,NIESET LP,1,,143,Sandusky,TRENTON LIMESTONE,41.383387,-83.318527,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20126,R C RECKER 1,R C RECKER,1,,143,Sandusky,,41.260977,-83.182421,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20127,MAUGER 1,MAUGER,1,,143,Sandusky,CLINTON SAND,41.364616,-83.186274,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20131,CARNICOM ED & E 4,CARNICOM ED & E,4,,143,Sandusky,TRENTON LIMESTONE,41.284694,-83.28364,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20132,DAVIES FRANCIS 1,DAVIES FRANCIS,1,,143,Sandusky,,41.370749,-83.402777,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20133,MILLER D & D 1,MILLER D & D,1,,143,Sandusky,,41.316298,-83.099497,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20134,LILLEY A,LILLEY,A,,143,Sandusky,,41.376691,-83.22969,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20136,MILLER D & D 2,MILLER D & D,2,,143,Sandusky,,41.316268,-83.103734,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20137,HAVENS 1,HAVENS,1,,143,Sandusky,,41.314567,-83.307422,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20138,WOBSER H W 1,WOBSER H W,1,,143,Sandusky,,41.359527,-82.91855,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20139,PETER WAGNER 1,PETER WAGNER,1,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.379644,-83.210777,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20140,TRICK 1,TRICK,1,,143,Sandusky,,41.412981,-83.042835,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20141,MIARER 1,MIARER,1,,143,Sandusky,,41.383727,-83.190979,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20144,WASSERMAN ZD & E 2,WASSERMAN ZD & E,2,,143,Sandusky,TRENTON LIMESTONE,41.282309,-83.287286,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20145,KIRSCH RICHARD 2,KIRSCH RICHARD,2,,143,Sandusky,TRENTON LIMESTONE,41.384406,-83.283099,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20146,ALESHIRE E RAY 1,ALESHIRE E RAY,1,,143,Sandusky,,41.372249,-83.34185,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20147,P. KERBEL 1,P. KERBEL,1,,143,Sandusky,,41.437754,-83.316445,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20148,LOGENBACH 1,LOGENBACH,1,CHIEF PETROLEUM INC,143,Sandusky,,41.347901,-83.222402,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20149,DEPNER RICHARD 2,DEPNER RICHARD,2,,143,Sandusky,TRENTON LIMESTONE,41.398874,-83.402198,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20150,DEPNER RICHARD 3,DEPNER RICHARD,3,,143,Sandusky,TRENTON LIMESTONE,41.397662,-83.402353,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20151,DEPNER RICHARD 4,DEPNER RICHARD,4,,143,Sandusky,TRENTON LIMESTONE,41.39771,-83.405419,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20153,MILLER D & D 3,MILLER D & D,3,,143,Sandusky,,41.314712,-83.096803,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20154,MILLER D & D 4,MILLER D & D,4,,143,Sandusky,CLINTON SAND,41.31809,-83.099543,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20155,MATHEWS DONALD & HAUBERT FREDA J 1,MATHEWS DONALD & HAUBERT FREDA J,1,,143,Sandusky,TRENTON LIMESTONE,41.381972,-83.314771,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20156,MATHEWS DONALD & HAUBER FREDA J 2,MATHEWS DONALD & HAUBER FREDA J,2,,143,Sandusky,TRENTON LIMESTONE,41.381911,-83.312846,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20157,BASIC INC 2,BASIC INC,2,,143,Sandusky,,41.370387,-83.304509,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20158,DENNIS JOHN L 4,DENNIS JOHN L,4,,143,Sandusky,TRENTON LIMESTONE,41.268695,-83.317751,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20159,WILLIAMS MERLIN & BARBARA 1,WILLIAMS MERLIN & BARBARA,1,,143,Sandusky,,41.365711,-83.396303,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20160,SUTER GEORGE J & EVELYN 1,SUTER GEORGE J & EVELYN,1,,143,Sandusky,,41.380921,-83.280441,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20161,SUTER GEORGE & EVELYN J 2,SUTER GEORGE & EVELYN J,2,,143,Sandusky,,41.380875,-83.282033,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20162,SUTER GEORGE & EVELYN J 3,SUTER GEORGE & EVELYN J,3,,143,Sandusky,,41.378682,-83.280447,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20163,SUTER GEORGE & EVELYN J 4,SUTER GEORGE & EVELYN J,4,,143,Sandusky,,41.378617,-83.282279,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20164,WAGGONER OLIVE 1,WAGGONER OLIVE,1,,143,Sandusky,TRENTON LIMESTONE,41.406568,-83.208222,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20165,WIDMER M LIPSTROW 1,WIDMER M LIPSTROW,1,,143,Sandusky,TRENTON LIMESTONE,41.33929,-83.216306,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20166,WOODVILLE LIME & CHEMICAL CO 1,WOODVILLE LIME & CHEMICAL CO,1,,143,Sandusky,,41.457854,-83.35222,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20167,WOODVILLE LIME & CHEMICAL CO 2,WOODVILLE LIME & CHEMICAL CO,2,,143,Sandusky,,41.45907,-83.352225,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20168,WOODVILLE LIME & CHEMICAL CO 3,WOODVILLE LIME & CHEMICAL CO,3,,143,Sandusky,,41.460428,-83.352202,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20169,WOODVILLE LIME & CHEMICAL CO 4,WOODVILLE LIME & CHEMICAL CO,4,,143,Sandusky,,41.457835,-83.348808,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20170,HOCANDOEL VICTOR 1,HOCANDOEL VICTOR,1,,143,Sandusky,TRENTON LIMESTONE,41.398692,-83.310528,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20171,MATHEWS DONALD 1,MATHEWS DONALD,1,,143,Sandusky,,41.380564,-83.312786,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20172,DAVIES FRANCIS 1,DAVIES FRANCIS,1,PAUL JAMES H SR,143,Sandusky,TRENTON LIMESTONE,41.363433,-83.392016,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20173,LONG LLOYD 6,LONG LLOYD,6,,143,Sandusky,TRENTON LIMESTONE,41.394772,-83.262983,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20174,WELLING DELTON H & LEONARD A 1,WELLING DELTON H & LEONARD A,1,,143,Sandusky,,41.378252,-83.262565,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20175,DAVES RONALD C 1,DAVES RONALD C,1,,143,Sandusky,,41.39122,-83.405264,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20176,DAVES RC 2,DAVES RC,2,,143,Sandusky,,41.396007,-83.407342,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20177,DAVES R C 3,DAVES R C,3,,143,Sandusky,,41.398695,-83.409212,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20178,DAVES RC 4,DAVES RC,4,,143,Sandusky,,41.398763,-83.410726,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20179,BOLEN EDGAR & LUCILLE 1,BOLEN EDGAR & LUCILLE,1,,143,Sandusky,,41.352499,-83.224034,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20180,BOLEN EDGAR & LUCILLE 2,BOLEN EDGAR & LUCILLE,2,,143,Sandusky,,41.354498,-83.223797,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20181,BOLEN EDGAR & LUCILLE 3,BOLEN EDGAR & LUCILLE,3,,143,Sandusky,,41.355629,-83.223777,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20182,BOLEN EDGAR & LUCILLE 4,BOLEN EDGAR & LUCILLE,4,,143,Sandusky,,41.3576,-83.223813,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20183,BOLEN EDGAR & LUCILLE 5,BOLEN EDGAR & LUCILLE,5,,143,Sandusky,,41.35882,-83.22363,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20184,BOLEN EDGAR & LUCILLE 6,BOLEN EDGAR & LUCILLE,6,,143,Sandusky,,41.356313,-83.227205,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20185,BOLEN 7,BOLEN,7,,143,Sandusky,,41.36982,-83.226688,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20186,BOLEN EDGAR & LUCILLE 8,BOLEN EDGAR & LUCILLE,8,,143,Sandusky,,41.367876,-83.226783,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20187,DAVIES FRANCIS 2,DAVIES FRANCIS,2,PAUL JAMES H SR,143,Sandusky,TRENTON LIMESTONE,41.372327,-83.395489,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20188,WELLING D & L 2,WELLING D & L,2,,143,Sandusky,,41.379669,-83.263255,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20189,SAMM HELEN 1,SAMM HELEN,1,,143,Sandusky,,41.333253,-83.411988,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20190,SAMM HELEN 2,SAMM HELEN,2,,143,Sandusky,,41.332807,-83.410387,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20191,SAMM HELEN 3,SAMM HELEN,3,,143,Sandusky,,41.33071,-83.412044,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20192,REINBOLT HERBERT 1,REINBOLT HERBERT,1,,143,Sandusky,,41.370377,-83.328104,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20193,REINBOLT HERBERT 2,REINBOLT HERBERT,2,,143,Sandusky,,41.370327,-83.326614,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20194,REINBOLT HERBERT 3,REINBOLT HERBERT,3,,143,Sandusky,,41.371547,-83.324231,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20195,REINBOLT HERBERT 4,REINBOLT HERBERT,4,,143,Sandusky,,41.370311,-83.321163,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20196,HOFFMAN BERNARD 1,HOFFMAN BERNARD,1,,143,Sandusky,TRENTON LIMESTONE,41.333047,-83.241411,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20197,DENNIS JOHN L 3,DENNIS JOHN L,3,,143,Sandusky,,41.268722,-83.319374,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20198,DENNIS JOHN L 1,DENNIS JOHN L,1,,143,Sandusky,,41.267669,-83.321587,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20199,DENNIS JOHN L 2,DENNIS JOHN L,2,,143,Sandusky,,41.268836,-83.321485,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20200,FRIAR ROLLIE 1,FRIAR ROLLIE,1,,143,Sandusky,,41.410509,-83.235476,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20201,LONG L 7,LONG L,7,,143,Sandusky,,41.394372,-83.265398,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20202,LONG LLOYD 8,LONG LLOYD,8,,143,Sandusky,,41.394403,-83.261054,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20203,WELLING D & L 3,WELLING D & L,3,,143,Sandusky,,41.380686,-83.261405,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20204,KLINE JOY H 3,KLINE JOY H,3,,143,Sandusky,,41.264214,-83.383504,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20205,KLINE JOY H 1,KLINE JOY H,1,,143,Sandusky,,41.266379,-83.382191,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20206,KLINE JOY H 2,KLINE JOY H,2,,143,Sandusky,,41.267174,-83.382656,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20207,HOFFMAN BERNARD 2,HOFFMAN BERNARD,2,,143,Sandusky,,41.330023,-83.242521,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20208,NIESET LAWRENCE P ET AL 2,NIESET LAWRENCE P ET AL,2,,143,Sandusky,,41.381908,-83.318429,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20209,NIESET LAWRENCE P 3,NIESET LAWRENCE P,3,,143,Sandusky,,41.381684,-83.316294,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20210,OHIO LIQUID DISPOSAL INC. 1,OHIO LIQUID DISPOSAL INC.,1,,143,Sandusky,PEEKER SAND,41.371219,-82.981271,,,swd,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20211,CHALFIN LUELLA LEHMANN 3,CHALFIN LUELLA LEHMANN,3,,143,Sandusky,,41.262783,-83.368778,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20212,CHALFIN CARL JR 6,CHALFIN CARL JR,6,,143,Sandusky,,41.265064,-83.371027,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20213,CHALFIN LUELLA LEHMANN 2,CHALFIN LUELLA LEHMANN,2,,143,Sandusky,,41.262667,-83.370363,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20214,CHALFIN LUELLA LEHMANN 1,CHALFIN LUELLA LEHMANN,1,,143,Sandusky,,41.265167,-83.36969,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20215,CHALFIN LUELLLA LEHMANN 4,CHALFIN LUELLLA LEHMANN,4,,143,Sandusky,Trenton,41.262811,-83.366581,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20216,CHALFIN CARL JR 5,CHALFIN CARL JR,5,,143,Sandusky,,41.258592,-83.373146,,,oil,unknown,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20217,CHALFIN CARL 9,CHALFIN CARL,9,,143,Sandusky,,41.258543,-83.374575,,,oil,unknown,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20218,CLYDE & JOYCE SHAMMO FARM 5,CLYDE & JOYCE SHAMMO FARM,5,,143,Sandusky,,41.354026,-83.380655,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20219,SHAMMO CLYDE & JOYCE FARM 4,SHAMMO CLYDE & JOYCE FARM,4,,143,Sandusky,,41.353865,-83.382328,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20220,CLYDE & JOYCE SHAMMO FARM 3,CLYDE & JOYCE SHAMMO FARM,3,,143,Sandusky,,41.353592,-83.383883,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20221,SHAMMO CLYDE & JOYCE 2,SHAMMO CLYDE & JOYCE,2,,143,Sandusky,,41.353624,-83.385898,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20222,CLYDE & JOYCE SHAMMO FARM 6,CLYDE & JOYCE SHAMMO FARM,6,,143,Sandusky,,41.355367,-83.380807,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20223,HETRICK A D 1,HETRICK A D,1,,143,Sandusky,,41.362112,-83.193793,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20224,OHIO LIQUID DISPOSAL INC. 2,OHIO LIQUID DISPOSAL INC.,2,,143,Sandusky,,41.371197,-82.983307,,,swd,inactive,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20225,OHIO LIQUID DISPOSAL INC. 3,OHIO LIQUID DISPOSAL INC.,3,,143,Sandusky,,41.368401,-82.980529,,,swd,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20226,OHIO LIQUID DISPOSAL INC. 4,OHIO LIQUID DISPOSAL INC.,4,,143,Sandusky,,41.368778,-82.976939,,,swd,inactive,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20227,BAST ROBERT 1,BAST ROBERT,1,,143,Sandusky,,41.452378,-83.339052,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20228,MAGRUM VINCENT & RUTH 1,MAGRUM VINCENT & RUTH,1,PAUL JAMES H SR,143,Sandusky,TRENTON LIMESTONE,41.386019,-83.296366,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20229,THE J E BAKER CO 17,THE J E BAKER CO,17,,143,Sandusky,,41.321748,-83.269325,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20230,THE JE BAKER CO 14,THE JE BAKER CO,14,,143,Sandusky,,41.315028,-83.274813,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20231,THE J E BAKER CO 13,THE J E BAKER CO,13,,143,Sandusky,,41.31886,-83.272736,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20232,THE JE BAKER CO 15,THE JE BAKER CO,15,,143,Sandusky,,41.313379,-83.275147,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20233,THE J E BAKER CO 16,THE J E BAKER CO,16,,143,Sandusky,,41.325606,-83.271577,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20235,OHIO LIQUID DISPOSAL INC 1A,OHIO LIQUID DISPOSAL INC,1A,,143,Sandusky,,41.3715,-82.982348,,,swd,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20236,WORKMAN REV MARTIN L & KAREN 1,WORKMAN REV MARTIN L & KAREN,1,,143,Sandusky,,41.327593,-83.168541,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20237,OHIO LIQUID DISPOSAL INC 5,OHIO LIQUID DISPOSAL INC,5,,143,Sandusky,,41.371582,-82.990885,,,swd,inactive,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20238,OHIO LIQUID DISPOSAL INC 6,OHIO LIQUID DISPOSAL INC,6,,143,Sandusky,,41.373324,-82.985356,,,swd,inactive,swd,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20239,CARR 1,CARR,1,,143,Sandusky,,41.379531,-83.27576,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20240,WALTER & IRENE CAMPER 1,WALTER & IRENE CAMPER,1,D & C NIESET FARMS LLC,143,Sandusky,TRENTON LIMESTONE,41.484519,-83.353187,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20241,TIM YOUNKER 1A,TIM YOUNKER,1A,HICKMAN BRUCE & CHRISTINA,143,Sandusky,,41.396024,-83.308242,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20242,LINKE 1,LINKE,1,D & C NIESET FARMS LLC,143,Sandusky,TRENTON LIMESTONE,41.47278,-83.413466,,,other,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20243,SANDWISCH 1,SANDWISCH,1,JONES WALTER CONSTRUCTION,143,Sandusky,,41.475944,-83.371713,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20244,LEROY GARN 1,LEROY GARN,1,JONES WALTER CONSTRUCTION,143,Sandusky,,41.367329,-83.342359,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20245,MICHAEL-HISTORICAL SOC. #,MICHAEL-HISTORICAL SOC. #,,JONES WALTER CONSTRUCTION,143,Sandusky,,41.348775,-83.187009,,,other,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20248,KENNETH ROHDE 1,KENNETH ROHDE,1,GLORY OIL CO INC,143,Sandusky,TREMPEALEAU FORMATION,41.257043,-82.981457,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20249,THERON WAGNER 1,THERON WAGNER,1,JONES WALTER CONSTRUCTION,143,Sandusky,,41.344551,-83.184207,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20250,METZER 2,METZER,2,ASHLAND DRILLING CO INC,143,Sandusky,,41.419674,-83.002202,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20251,METZER 1,METZER,1,ASHLAND DRILLING CO INC,143,Sandusky,,41.415397,-83.003766,,,other,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20252,MICHAEL 1,MICHAEL,1,ASHLAND DRILLING CO INC,143,Sandusky,,41.346214,-83.184294,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20253,MARTIN MARIETTA 1,MARTIN MARIETTA,1,HARMEYER RICHARD G,143,Sandusky,,41.470035,-83.352123,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20254,MARTIN MARIETTA 2,MARTIN MARIETTA,2,MARTIN MARIETTA MAG SPEC,143,Sandusky,,41.471461,-83.352324,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20255,G. GINGRICH 1,G. GINGRICH,1,HARMEYER RICHARD G,143,Sandusky,,41.383172,-83.301251,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20256,L. HUFF 1,L. HUFF,1,BAKERWELL SERV RIGS INC,143,Sandusky,,41.294254,-83.358338,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20257,L. HUFF 2,L. HUFF,2,BAKERWELL SERV RIGS INC,143,Sandusky,,41.294294,-83.356653,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20258,L. HUFF 3,L. HUFF,3,BAKERWELL SERV RIGS INC,143,Sandusky,,41.29256,-83.3584,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20259,L. HUFF 4,L. HUFF,4,BAKERWELL SERV RIGS INC,143,Sandusky,,41.291645,-83.355145,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20260,L. HUFF 5,L. HUFF,5,BAKERWELL SERV RIGS INC,143,Sandusky,,41.293007,-83.355061,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20261,GRABER 1,GRABER,1,PETRO EVALUATION SERVICES INC,143,Sandusky,,41.26906,-83.400086,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20262,GRABER 2,GRABER,2,PETRO EVALUATION SERVICES INC,143,Sandusky,,41.27082,-83.403202,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20263,GRABER 3,GRABER,3,PETRO EVALUATION SERVICES INC,143,Sandusky,,41.273861,-83.403899,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20264,TIMOTHY M YOUNKER 1,TIMOTHY M YOUNKER,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,TRENTON LIMESTONE,41.398509,-83.306177,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20265,MAGRUM RALPH 1,MAGRUM RALPH,1,MAGRUM RALPH G,143,Sandusky,TRENTON LIMESTONE,41.375289,-83.269818,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20266,MAGRUM RALPH 2,MAGRUM RALPH,2,MAGRUM RALPH G,143,Sandusky,TRENTON LIMESTONE,41.3753,-83.268178,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20267,MAGRUM RALPH 3,MAGRUM RALPH,3,MAGRUM RALPH G,143,Sandusky,TRENTON LIMESTONE,41.373711,-83.269708,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20268,MAGRUM RALPH 4,MAGRUM RALPH,4,MAGRUM RALPH G,143,Sandusky,TRENTON LIMESTONE,41.373859,-83.268162,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20269,MAGRUM RALPH 5,MAGRUM RALPH,5,MAGRUM RALPH G,143,Sandusky,TRENTON LIMESTONE,41.375312,-83.266357,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20270,MAGRUM RALPH 6,MAGRUM RALPH,6,MAGRUM RALPH G,143,Sandusky,TRENTON LIMESTONE,41.372777,-83.265781,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20271,DUTTON JAMES 1,DUTTON JAMES,1,DUTTON JAMES L,143,Sandusky,,41.392948,-83.349241,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20272,HOFFMAN WILBUR 1,HOFFMAN WILBUR,1,HOFFMAN WILBER,143,Sandusky,,41.356338,-83.302016,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20273,MARIETTA MARTIN 1,MARIETTA MARTIN,1,MMM SPECIALTIES INC,143,Sandusky,TRENTON LIMESTONE,41.456754,-83.352074,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20274,MARTIN MARIETTA MAGNESIA SPEC 2,MARTIN MARIETTA MAGNESIA SPEC,2,MMM SPECIALTIES INC,143,Sandusky,TRENTON LIMESTONE,41.455393,-83.352046,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20275,MARIETTA MARTIN 3,MARIETTA MARTIN,3,MMM SPECIALTIES INC,143,Sandusky,TRENTON LIMESTONE,41.453966,-83.352093,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20276,WOODPOINTE DEVELOPMENT LTD 1,WOODPOINTE DEVELOPMENT LTD,1,WOODPOINT DEVT. LTD.,143,Sandusky,,41.455202,-83.379474,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20277,WOODPOINTE DEVELOPMENT LTD 2,WOODPOINTE DEVELOPMENT LTD,2,WOODPOINT DEVT. LTD.,143,Sandusky,,41.454551,-83.377083,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20278,SCOTT WILLIAM AND QUEEN,SCOTT WILLIAM AND QUEEN,,BRADNER OIL CO INC,143,Sandusky,TRENTON LIMESTONE,41.338617,-83.11425,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20279,TOM KISER 1,TOM KISER,1,KISER TOM,143,Sandusky,Trenton,41.293043,-83.322515,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20280,KISER TOM 2,KISER TOM,2,KISER TOM,143,Sandusky,Trenton,41.296613,-83.316075,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20281,RUPKE KATHRYN 1,RUPKE KATHRYN,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.366241,-83.355308,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20282,FORK JOHN 1,FORK JOHN,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.366791,-83.353606,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20283,DOW EDWARD 1,DOW EDWARD,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.253263,-83.249434,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20284,HOLLEY LYNN 1,HOLLEY LYNN,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.419421,-83.310066,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20285,HOLLEY LYNN 2,HOLLEY LYNN,2,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.421153,-83.313566,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20286,HOLLEY LYNN 3,HOLLEY LYNN,3,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.422671,-83.313475,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20287,HOLLEY LYNN 4,HOLLEY LYNN,4,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.429583,-83.315727,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20288,SWARTZ JIM 1,SWARTZ JIM,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.402711,-83.236391,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20289,SHAFER JOHN 2,SHAFER JOHN,2,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.355432,-83.296385,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20290,SHAFER JOHN 1,SHAFER JOHN,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.355182,-83.298523,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20291,HARR MARK 2,HARR MARK,2,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.425041,-83.291855,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20292,HARR MARK 1,HARR MARK,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.423402,-83.291893,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20293,GREEN KEN 1,GREEN KEN,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.458081,-83.340956,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20294,OBERMYER PAUL 1,OBERMYER PAUL,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.424811,-83.308834,,,water_supply,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20295,WENDT 1,WENDT,1,WENDT MARK,143,Sandusky,Trenton,41.434061,-83.287726,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20296,KONESKY EMIL 1,KONESKY EMIL,1,KONESKY EMIL,143,Sandusky,Trenton,41.449223,-83.387938,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20297,SHAFER JOHN 3,SHAFER JOHN,3,FRANTZ ENTERPRISES LTD.,143,Sandusky,Trenton,41.263582,-83.308284,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20298,KEEGAN E UNIT 1,KEEGAN E UNIT,1,Eco Power Crypto LLC,143,Sandusky,TRENTON LIMESTONE,41.325376,-82.887577,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20299,SHETENHELM TRUST 1,SHETENHELM TRUST,1,GEOPETRO LLC,143,Sandusky,Trenton Thru Trempealeau,41.264192,-83.083115,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20300,KEEGAN E 2,KEEGAN E,2,Eco Power Crypto LLC,143,Sandusky,UTICA SHALE,41.326973,-82.879598,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20301,KEEGAN L 3,KEEGAN L,3,Eco Power Crypto LLC,143,Sandusky,UTICA SHALE,41.328766,-82.885121,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20302,DEAN K 1,DEAN K,1,Eco Power Crypto LLC,143,Sandusky,UTICA SHALE,41.318865,-82.89115,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20303,WADE C 1,WADE C,1,Eco Power Crypto LLC,143,Sandusky,UTICA SHALE,41.348669,-82.890978,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20304,KEEGAN E UNIT 4,KEEGAN E UNIT,4,ENERVEST OPERATING LLC,143,Sandusky,Queenston Through Copper Ridge,41.323436,-82.882549,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20305,KEEGAN UNIT 5,KEEGAN UNIT,5,Eco Power Crypto LLC,143,Sandusky,UTICA SHALE,41.331031,-82.880845,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20306,HARTLEY D 1,HARTLEY D,1,Eco Power Crypto LLC,143,Sandusky,Queenston Through Copper Ridge,41.327369,-82.892402,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20308,KEEGAN E UNIT 4A,KEEGAN E UNIT,4A,Eco Power Crypto LLC,143,Sandusky,UTICA SHALE,41.323562,-82.882542,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20312,B.T. WEICKERT UNIT 1,B.T. WEICKERT UNIT,1,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.421368,-83.10394,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20313,C.A.WEICKERT UNIT 1,C.A.WEICKERT UNIT,1,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.421265,-83.096285,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20314,G & V STIGER UNIT 1,G & V STIGER UNIT,1,M & M ROYALTY LTD,143,Sandusky,Trenton-Mt. Simon,41.420268,-83.106956,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20315,K WEIKERT UNIT 1,K WEIKERT UNIT,1,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.42517,-83.093017,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20316,K & B KING UNIT 1,K & B KING UNIT,1,FO ENERGY LLC,143,Sandusky,Trenton Thru Mt. Simon,41.423478,-83.108667,,,unknown,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20318,C A WEICKERT UNIT 2,C A WEICKERT UNIT,2,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.424547,-83.102164,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20319,F & V WEIKERT 1,F & V WEIKERT,1,FO ENERGY LLC,143,Sandusky,Trenton Thru Mt. Simon,41.419752,-83.098922,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20320,DAVIES 1,DAVIES,1,PORTAGE VALLEY OPERATING LLC,143,Sandusky,Trenton,41.372393,-83.4046,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20321,C A WEICKERT 3-H,C A WEICKERT,3-H,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.419823,-83.095798,41.426039,-83.10279,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20322,WEICKERT 4-H,WEICKERT,4-H,FO ENERGY LLC,143,Sandusky,Trenton,41.422864,-83.102725,41.413918,-83.108341,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20323,BUEHLER UNIT 1-K,BUEHLER UNIT,1-K,FO ENERGY LLC,143,Sandusky,Trenton-Knox,41.444653,-83.105467,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20324,K & B KING UNIT 2,K & B KING UNIT,2,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.420713,-83.091999,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20325,BERGER 1,BERGER,1,FO ENERGY LLC,143,Sandusky,Trenton,41.446713,-83.113584,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20327,NIESET WELL 1,NIESET WELL,1,UNIVERSAL EXPLORATION INC,143,Sandusky,Trenton,41.350727,-83.211426,,,other,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20329,BL HETRICK UNIT #1,BL HETRICK,UNIT #1,FO ENERGY LLC,143,Sandusky,Trenton,41.445983,-83.121318,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20330,WEICKERT FARMS UNIT #1,WEICKERT FARMS,UNIT #1,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.428048,-83.09766,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20331,STIGER-KING ETAL 1,STIGER-KING ETAL,1,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.419858,-83.11842,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20333,WEICKERT FARMS UNIT 2,WEICKERT FARMS UNIT,2,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.427988,-83.100671,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20335,BERGER 2,BERGER,2,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.44458,-83.11212,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20336,RISCH-KING UNIT 1,RISCH-KING UNIT,1,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.427954,-83.088337,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20337,BURSIEK 1,BURSIEK,1,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.434639,-83.163238,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-20338,K AND B KING 6,K AND B KING,6,FO ENERGY LLC,143,Sandusky,TRENTON LIMESTONE,41.418786,-83.090997,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60002,RINEHART JOHN 3,RINEHART JOHN,3,,143,Sandusky,TRENTON LIMESTONE,41.332883,-83.294203,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60003,RINEHART JOHN 4,RINEHART JOHN,4,,143,Sandusky,TRENTON LIMESTONE,41.32775,-83.292739,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60004,SLOMA CLARENCE P 1,SLOMA CLARENCE P,1,,143,Sandusky,TRENTON LIMESTONE,41.327007,-83.281614,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60005,SLOMAN CLARENCE P 2,SLOMAN CLARENCE P,2,,143,Sandusky,TRENTON LIMESTONE,41.326984,-83.279746,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60006,SLOMA CLARENCE 3,SLOMA CLARENCE,3,,143,Sandusky,TRENTON LIMESTONE,41.330538,-83.271227,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60007,SLOMA CLARENCE 9,SLOMA CLARENCE,9,,143,Sandusky,TRENTON LIMESTONE,41.331505,-83.269523,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60008,TIMMONS HOMER S 3,TIMMONS HOMER S,3,,143,Sandusky,TRENTON LIMESTONE,41.338416,-83.222622,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60009,TIMMONS HOMER S 4,TIMMONS HOMER S,4,,143,Sandusky,TRENTON LIMESTONE,41.339009,-83.221274,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60010,TIMMONS HOMER S 5,TIMMONS HOMER S,5,,143,Sandusky,TRENTON LIMESTONE,41.340021,-83.224574,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60011,TIMMONS HOMER S 2,TIMMONS HOMER S,2,,143,Sandusky,TRENTON LIMESTONE,41.340134,-83.223577,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60012,BAKER JE CO 3,BAKER JE CO,3,,143,Sandusky,TRENTON LIMESTONE,41.323666,-83.273932,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60013,JE BAKER CO 6,JE BAKER CO,6,,143,Sandusky,TRENTON LIMESTONE,41.322338,-83.275569,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60014,JE BAKER CO 5,JE BAKER CO,5,,143,Sandusky,TRENTON LIMESTONE,41.322426,-83.273946,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60015,JE BAKER CO 7,JE BAKER CO,7,,143,Sandusky,TRENTON LIMESTONE,41.320961,-83.275411,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60016,J E BAKER CO 8,J E BAKER CO,8,,143,Sandusky,TRENTON LIMESTONE,41.320489,-83.274131,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60017,JE BAKER CO 9,JE BAKER CO,9,,143,Sandusky,TRENTON LIMESTONE,41.318431,-83.274056,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60018,BAKER JE CO 11,BAKER JE CO,11,,143,Sandusky,TRENTON LIMESTONE,41.317867,-83.275495,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60019,JE BAKER CO 10,JE BAKER CO,10,,143,Sandusky,TRENTON LIMESTONE,41.317936,-83.277188,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60020,JE BAKER CO 16,JE BAKER CO,16,,143,Sandusky,TRENTON LIMESTONE,41.314617,-83.277273,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60021,DR ROE 3,DR ROE,3,,143,Sandusky,TRENTON LIMESTONE,41.302503,-83.281563,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60022,DR ROE 17,DR ROE,17,,143,Sandusky,TRENTON LIMESTONE,41.302404,-83.273758,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60023,DR ROE 6,DR ROE,6,,143,Sandusky,TRENTON LIMESTONE,41.299483,-83.273844,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60024,DR ROE 5,DR ROE,5,,143,Sandusky,TRENTON LIMESTONE,41.297817,-83.273842,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60025,HOFFMAN FL 3,HOFFMAN FL,3,,143,Sandusky,TRENTON LIMESTONE,41.29935,-83.267542,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60026,HOFFMAN FL 2,HOFFMAN FL,2,,143,Sandusky,TRENTON LIMESTONE,41.300727,-83.267543,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60027,HOFFMAN FL 1,HOFFMAN FL,1,,143,Sandusky,TRENTON LIMESTONE,41.302046,-83.267428,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60028,WASSERMAN G 1,WASSERMAN G,1,,143,Sandusky,TRENTON LIMESTONE,41.291702,-83.28475,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60029,WASSERMAN 3,WASSERMAN,3,,143,Sandusky,TRENTON LIMESTONE,41.289483,-83.285429,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60030,WASSERMAN 4,WASSERMAN,4,,143,Sandusky,TRENTON LIMESTONE,41.287863,-83.283448,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60031,CARNICOM ED & ETHEL 3,CARNICOM ED & ETHEL,3,,143,Sandusky,TRENTON LIMESTONE,41.285927,-83.286398,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60032,CARNICOM ED & ETHEL 2,CARNICOM ED & ETHEL,2,,143,Sandusky,TRENTON LIMESTONE,41.285848,-83.287976,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60033,STULTZ & MOLL 3,STULTZ & MOLL,3,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,TRENTON LIMESTONE,41.293758,-83.281943,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60034,DIBERT CC 2,DIBERT CC,2,,143,Sandusky,TRENTON LIMESTONE,41.290958,-83.282029,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60035,DIBERT CC 1,DIBERT CC,1,,143,Sandusky,TRENTON LIMESTONE,41.290903,-83.279139,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60036,DIEBERT CC 5,DIEBERT CC,5,,143,Sandusky,TRENTON LIMESTONE,41.296646,-83.276172,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60037,STOLTZ & MOLL 6,STOLTZ & MOLL,6,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,TRENTON LIMESTONE,41.296605,-83.274865,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60038,DIBERT DC 7,DIBERT DC,7,,143,Sandusky,TRENTON LIMESTONE,41.296622,-83.274043,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60039,DIBERT CC 4,DIBERT CC,4,,143,Sandusky,TRENTON LIMESTONE,41.295025,-83.274781,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60040,GRIES RJ & G 1,GRIES RJ & G,1,,143,Sandusky,TRENTON LIMESTONE,41.262628,-83.300575,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60041,GRIES RJ & G 2,GRIES RJ & G,2,,143,Sandusky,TRENTON LIMESTONE,41.262081,-83.301893,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60042,CHANEY ARTHUR D & MAUDE 2,CHANEY ARTHUR D & MAUDE,2,,143,Sandusky,TRENTON LIMESTONE,41.26073,-83.292521,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60043,CHANEY ARTHUR D & MAUDE 1,CHANEY ARTHUR D & MAUDE,1,,143,Sandusky,TRENTON LIMESTONE,41.258212,-83.292578,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60044,LYON CARMEN 1,LYON CARMEN,1,,143,Sandusky,TRENTON LIMESTONE,41.256348,-83.204527,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60045,TIMMONS HOMER 1,TIMMONS HOMER,1,,143,Sandusky,TRENTON LIMESTONE,41.341269,-83.223294,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60046,WASSERMAN 2,WASSERMAN,2,,143,Sandusky,TRENTON LIMESTONE,41.290606,-83.283357,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60047,J E BAKER CO 4,J E BAKER CO,4,,143,Sandusky,TRENTON LIMESTONE,41.323422,-83.276048,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60048,J E BAKER CO 1,J E BAKER CO,1,,143,Sandusky,TRENTON LIMESTONE,41.326025,-83.275838,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60049,BAKER JE CO 2,BAKER JE CO,2,,143,Sandusky,TRENTON LIMESTONE,41.325842,-83.274023,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60050,J E BAKER CO 12,J E BAKER CO,12,,143,Sandusky,TRENTON LIMESTONE,41.316246,-83.276993,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60051,J E BAKER CO 13,J E BAKER CO,13,,143,Sandusky,TRENTON LIMESTONE,41.31556,-83.274077,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60052,J E BAKER CO 14,J E BAKER CO,14,,143,Sandusky,TRENTON LIMESTONE,41.315024,-83.275847,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60053,J E BAKER CO 15,J E BAKER CO,15,,143,Sandusky,TRENTON LIMESTONE,41.313826,-83.27604,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60054,BAKER DIANE (RUTH) 1,BAKER DIANE (RUTH),1,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.340982,-83.240084,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60055,BAKER DIANE (RUTH) 2,BAKER DIANE (RUTH),2,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.340933,-83.242662,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60056,BAKER DIANE (RUTH) 3,BAKER DIANE (RUTH),3,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.339273,-83.240753,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60057,BAKER DIANE (RUTH) 6,BAKER DIANE (RUTH),6,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.339702,-83.244993,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60058,BAKER DIANE (RUTH) 5,BAKER DIANE (RUTH),5,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.338042,-83.244472,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60059,BAKER DIANE (RUTH) 4,BAKER DIANE (RUTH),4,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.338023,-83.242232,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60060,HAUBERT JIM 4,HAUBERT JIM,4,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.336632,-83.246892,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60061,HAUBERT JIM 1,HAUBERT JIM,1,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.336643,-83.244722,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60062,HAUBERT JIM 5,HAUBERT JIM,5,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.336663,-83.242523,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60063,HAUBERT JIM 2,HAUBERT JIM,2,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.334293,-83.242674,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60064,HAUBERT JIM 3,HAUBERT JIM,3,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.333722,-83.244871,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60065,GROSS AUGUST 2,GROSS AUGUST,2,,143,Sandusky,TRENTON LIMESTONE,41.397684,-83.395624,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60066,GROSS AUGUST 1,GROSS AUGUST,1,,143,Sandusky,TRENTON LIMESTONE,41.396918,-83.394578,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60067,VAN HORN 3,VAN HORN,3,,143,Sandusky,TRENTON LIMESTONE,41.364883,-83.3958,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60068,VAN HORN WH 1,VAN HORN WH,1,,143,Sandusky,TRENTON LIMESTONE,41.363687,-83.395776,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60069,THE DALITE COMPANY 1,THE DALITE COMPANY,1,,143,Sandusky,TRENTON LIMESTONE,41.367846,-83.318552,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60070,THE DALITE COMPANY 2,THE DALITE COMPANY,2,,143,Sandusky,TRENTON LIMESTONE,41.3641,-83.316844,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60071,THE DALITE COMPANY 3,THE DALITE COMPANY,3,,143,Sandusky,TRENTON LIMESTONE,41.364193,-83.31498,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60072,THE DALITE COMPANY 4,THE DALITE COMPANY,4,,143,Sandusky,TRENTON LIMESTONE,41.364114,-83.313799,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60073,THE DALITE COMPANY 5,THE DALITE COMPANY,5,,143,Sandusky,TRENTON LIMESTONE,41.364177,-83.312626,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60074,SMITH ETTA 1,SMITH ETTA,1,,143,Sandusky,TRENTON LIMESTONE,41.354266,-83.416502,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60075,SMITH MRS ETTA 2,SMITH MRS ETTA,2,,143,Sandusky,TRENTON LIMESTONE,41.352669,-83.416509,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60076,SMITH ETTA 11,SMITH ETTA,11,,143,Sandusky,TRENTON LIMESTONE,41.355461,-83.408064,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60077,SMITH ETTA 10,SMITH ETTA,10,,143,Sandusky,TRENTON LIMESTONE,41.354207,-83.408065,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60078,PHILLIPS N & M 5,PHILLIPS N & M,5,,143,Sandusky,TRENTON LIMESTONE,41.267328,-83.408182,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60079,RUPKE AC 2,RUPKE AC,2,,143,Sandusky,TRENTON LIMESTONE,41.35416,-83.403915,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60080,BOSS AP 2,BOSS AP,2,,143,Sandusky,TRENTON LIMESTONE,41.352805,-83.404497,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60081,RUPKE AC 1,RUPKE AC,1,,143,Sandusky,TRENTON LIMESTONE,41.352747,-83.403837,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60082,BOSS AP 1,BOSS AP,1,,143,Sandusky,TRENTON LIMESTONE,41.352818,-83.402461,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60083,SMITH ETTA 7,SMITH ETTA,7,,143,Sandusky,TRENTON LIMESTONE,41.352546,-83.408828,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60084,SMITH ETTA 5,SMITH ETTA,5,,143,Sandusky,TRENTON LIMESTONE,41.352018,-83.411313,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60085,SMITH ETTA 6,SMITH ETTA,6,,143,Sandusky,TRENTON LIMESTONE,41.351445,-83.409585,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60086,SMITH ETTA 8,SMITH ETTA,8,,143,Sandusky,TRENTON LIMESTONE,41.351541,-83.408162,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60087,SMITH PAUL 2,SMITH PAUL,2,,143,Sandusky,TRENTON LIMESTONE,41.345644,-83.410751,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60088,SMITH PAUL 1,SMITH PAUL,1,,143,Sandusky,TRENTON LIMESTONE,41.343885,-83.414481,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60089,OBERST HARRY 1,OBERST HARRY,1,,143,Sandusky,TRENTON LIMESTONE,41.355532,-83.380464,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60090,OBERST HARRY ESTATE 2,OBERST HARRY ESTATE,2,,143,Sandusky,TRENTON LIMESTONE,41.355547,-83.37912,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60091,BOSS AP 3,BOSS AP,3,,143,Sandusky,TRENTON LIMESTONE,41.352508,-83.402096,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60092,POE NELSON 1,POE NELSON,1,,143,Sandusky,TRENTON LIMESTONE,41.277721,-83.418094,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60093,POE NELSON 2,POE NELSON,2,,143,Sandusky,TRENTON LIMESTONE,41.276518,-83.418212,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60094,LYONS CARMON 3,LYONS CARMON,3,,143,Sandusky,TRENTON LIMESTONE,41.274287,-83.34049,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60095,LYON CARMON 4,LYON CARMON,4,,143,Sandusky,TRENTON LIMESTONE,41.274277,-83.337045,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60096,GRIES B J 2,GRIES B J,2,,143,Sandusky,,41.271408,-83.340166,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60097,LYONS CARMEN 6,LYONS CARMEN,6,,143,Sandusky,TRENTON LIMESTONE,41.270122,-83.33649,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60098,GRIES BJ 1,GRIES BJ,1,,143,Sandusky,,41.272945,-83.343111,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60099,STOLTZ & MOLL # 5 1,STOLTZ & MOLL # 5,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,TRENTON LIMESTONE,41.26129,-83.383309,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60100,HIGLEY J P 2,HIGLEY J P,2,,143,Sandusky,TRENTON LIMESTONE,41.257978,-83.383566,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60101,PHILLIPS DAVID 6,PHILLIPS DAVID,6,,143,Sandusky,TRENTON LIMESTONE,41.262144,-83.414672,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60102,SMITH ETTA 3,SMITH ETTA,3,,143,Sandusky,TRENTON LIMESTONE,41.353013,-83.413282,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60103,SMITH ETTA 4,SMITH ETTA,4,,143,Sandusky,TRENTON LIMESTONE,41.355186,-83.413309,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60104,PHILLIPS 1,PHILLIPS,1,,143,Sandusky,TRENTON LIMESTONE,41.268178,-83.409696,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60105,PHILLIPS DAVID 2,PHILLIPS DAVID,2,,143,Sandusky,TRENTON LIMESTONE,41.265462,-83.409793,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60106,PHILLIPS DAVID 3,PHILLIPS DAVID,3,,143,Sandusky,TRENTON LIMESTONE,41.262118,-83.409983,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60107,PHILLIPS DAVID 4,PHILLIPS DAVID,4,,143,Sandusky,TRENTON LIMESTONE,41.262114,-83.411471,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60108,PHILLIPS DAVID 5,PHILLIPS DAVID,5,,143,Sandusky,TRENTON LIMESTONE,41.262078,-83.412944,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60109,PHILLIPS N & M 6,PHILLIPS N & M,6,,143,Sandusky,TRENTON LIMESTONE,41.265815,-83.408183,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60110,JURRUS RUTH 9,JURRUS RUTH,9,,143,Sandusky,TRENTON LIMESTONE,41.264827,-83.408267,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60111,JURRUS RUTH 10,JURRUS RUTH,10,,143,Sandusky,TRENTON LIMESTONE,41.26369,-83.408328,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60112,JURRUS RUTH 11,JURRUS RUTH,11,,143,Sandusky,TRENTON LIMESTONE,41.263628,-83.406374,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60113,JURRUS RUTH 14,JURRUS RUTH,14,,143,Sandusky,TRENTON LIMESTONE,41.262428,-83.405011,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60114,JURRUS RUTH 13,JURRUS RUTH,13,,143,Sandusky,TRENTON LIMESTONE,41.262091,-83.404996,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60115,JURRUS RUTH 12,JURRUS RUTH,12,,143,Sandusky,TRENTON LIMESTONE,41.263493,-83.404047,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60116,PHILLIPS N & M 7,PHILLIPS N & M,7,,143,Sandusky,TRENTON LIMESTONE,41.265507,-83.403722,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60117,JURRUS RUTH 8,JURRUS RUTH,8,,143,Sandusky,TRENTON LIMESTONE,41.264762,-83.402795,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60118,JURRUS RUTH 16,JURRUS RUTH,16,,143,Sandusky,TRENTON LIMESTONE,41.263518,-83.401177,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60120,PHILLIPS N & M 4,PHILLIPS N & M,4,,143,Sandusky,,41.268454,-83.401762,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60121,BOFF E 1,BOFF E,1,,143,Sandusky,,41.268321,-83.400574,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60122,BOFF E 2,BOFF E,2,,143,Sandusky,TRENTON LIMESTONE,41.266968,-83.40049,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60123,BOFF E 3,BOFF E,3,,143,Sandusky,TRENTON LIMESTONE,41.266059,-83.400514,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60124,JURRUS RUTH 17,JURRUS RUTH,17,,143,Sandusky,TRENTON LIMESTONE,41.264853,-83.400308,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60125,JURRUS RUTH 18,JURRUS RUTH,18,,143,Sandusky,TRENTON LIMESTONE,41.263558,-83.400221,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60126,JURRUS RUTH 15,JURRUS RUTH,15,,143,Sandusky,TRENTON LIMESTONE,41.262102,-83.400369,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60127,WAYNE DUCK FARM 1,WAYNE DUCK FARM,1,,143,Sandusky,TRENTON LIMESTONE,41.300828,-83.407098,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60128,WAYNE DUCK FARM 2,WAYNE DUCK FARM,2,,143,Sandusky,TRENTON LIMESTONE,41.299581,-83.40545,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60129,WAYNE DUCK FARM 3,WAYNE DUCK FARM,3,,143,Sandusky,TRENTON LIMESTONE,41.300248,-83.402991,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60130,ELMER A& A H 4,ELMER A& A H,4,,143,Sandusky,TRENTON LIMESTONE,41.419486,-83.2764,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60131,ELMER A & AH 5,ELMER A & AH,5,,143,Sandusky,TRENTON LIMESTONE,41.416593,-83.276895,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60132,OBERMEYER ROSCOE 4,OBERMEYER ROSCOE,4,,143,Sandusky,TRENTON LIMESTONE,41.399152,-83.26432,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60133,OVERMEYER ROSCOE 3,OVERMEYER ROSCOE,3,,143,Sandusky,TRENTON LIMESTONE,41.397738,-83.266899,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60134,OVERMYER ROSCOE 2,OVERMYER ROSCOE,2,,143,Sandusky,,41.393254,-83.262652,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60135,OVERMYER ROSCOE 1,OVERMYER ROSCOE,1,,143,Sandusky,,41.393158,-83.269175,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60137,BEUNA & KELLER 1,BEUNA & KELLER,1,,143,Sandusky,TRENTON LIMESTONE,41.342878,-83.301182,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60138,BUENA & KELLER 4,BUENA & KELLER,4,,143,Sandusky,TRENTON LIMESTONE,41.342924,-83.299249,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60139,KELLER BUENA 7,KELLER BUENA,7,,143,Sandusky,TRENTON LIMESTONE,41.343255,-83.296659,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60140,KELLER BUENA 6,KELLER BUENA,6,,143,Sandusky,TRENTON LIMESTONE,41.34379,-83.297937,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60141,BUENA & KELLER 5,BUENA & KELLER,5,,143,Sandusky,TRENTON LIMESTONE,41.344385,-83.299139,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60142,BUENA & KELLER 2,BUENA & KELLER,2,,143,Sandusky,TRENTON LIMESTONE,41.344371,-83.301175,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60143,BUENA & KELLER 3,BUENA & KELLER,3,,143,Sandusky,TRENTON LIMESTONE,41.347127,-83.299933,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60144,BEUNA & KELLER 9,BEUNA & KELLER,9,,143,Sandusky,TRENTON LIMESTONE,41.34719,-83.295217,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60145,BEUNA & KELLER 8,BEUNA & KELLER,8,,143,Sandusky,TRENTON LIMESTONE,41.345669,-83.29568,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60146,HAMILTON OLIVER 2,HAMILTON OLIVER,2,,143,Sandusky,TRENTON LIMESTONE,41.36421,-83.235395,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60147,HAMILTON OLIVER 1,HAMILTON OLIVER,1,,143,Sandusky,TRENTON LIMESTONE,41.361116,-83.236439,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60148,HAMILTON OLIVER 3,HAMILTON OLIVER,3,,143,Sandusky,TRENTON LIMESTONE,41.36029,-83.229009,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60149,NICHOLS GEORGE 1,NICHOLS GEORGE,1,,143,Sandusky,TRENTON LIMESTONE,41.353844,-83.217346,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60150,NICHOLS GEORGE 2,NICHOLS GEORGE,2,,143,Sandusky,TRENTON LIMESTONE,41.351635,-83.217289,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60151,LOGANBACH EARL & O E 1,LOGANBACH EARL & O E,1,,143,Sandusky,TRENTON LIMESTONE,41.350753,-83.223133,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60152,LONGANBACH EARL & O E 2,LONGANBACH EARL & O E,2,,143,Sandusky,TRENTON LIMESTONE,41.349351,-83.223147,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60153,LONGANBACH E & O E 3,LONGANBACH E & O E,3,,143,Sandusky,TRENTON LIMESTONE,41.349445,-83.221622,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60154,LONGANBACH E & O E 4,LONGANBACH E & O E,4,,143,Sandusky,TRENTON LIMESTONE,41.349504,-83.219626,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60155,BURNS DR 4,BURNS DR,4,,143,Sandusky,,41.456739,-83.357189,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60156,BURNS D R 3,BURNS D R,3,,143,Sandusky,TRENTON LIMESTONE,41.454587,-83.353786,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60157,BURNS D R 2,BURNS D R,2,,143,Sandusky,TRENTON LIMESTONE,41.453478,-83.353816,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60158,BRUNS W H 1,BRUNS W H,1,,143,Sandusky,,41.412961,-83.370796,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60159,BINDER LEOPOLD 1,BINDER LEOPOLD,1,,143,Sandusky,TRENTON LIMESTONE,41.267865,-83.289085,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60160,BINDER LEOPOLD & K 2,BINDER LEOPOLD & K,2,,143,Sandusky,TRENTON LIMESTONE,41.262363,-83.286877,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60161,VAN HORN WH 2,VAN HORN WH,2,,143,Sandusky,TRENTON LIMESTONE,41.363538,-83.394765,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60162,SMITH ETTA 9,SMITH ETTA,9,,143,Sandusky,TRENTON LIMESTONE,41.353168,-83.408156,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60163,ELMER A & AH 2,ELMER A & AH,2,,143,Sandusky,TRENTON LIMESTONE,41.426279,-83.27519,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60164,ELMER A & AH 3,ELMER A & AH,3,,143,Sandusky,TRENTON LIMESTONE,41.425115,-83.276832,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60165,STULTZ & MOLL 1,STULTZ & MOLL,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.390049,-83.258328,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60166,STULTZ & MOLL 2,STULTZ & MOLL,2,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.390483,-83.254871,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60167,STULTZ & MOLL 3,STULTZ & MOLL,3,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.392422,-83.25216,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60168,STULTZ & MOLL 4,STULTZ & MOLL,4,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.391421,-83.258344,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60169,STULTZ & MOLL 5,STULTZ & MOLL,5,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.392942,-83.256539,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60170,STULTZ & MOLL 6,STULTZ & MOLL,6,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,TRENTON LIMESTONE,41.393505,-83.254359,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60171,STULTZ & MOLL 7,STULTZ & MOLL,7,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.393618,-83.258187,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60172,STULTZ & MOLL 8,STULTZ & MOLL,8,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.394731,-83.255831,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60173,STULTZ & MOLL 9,STULTZ & MOLL,9,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.395569,-83.253654,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60174,STATE OF OHIO 1,STATE OF OHIO,1,,143,Sandusky,,41.264143,-83.079069,,,service,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60175,STATE OF OHIO 3-2,STATE OF OHIO,3-2,,143,Sandusky,,41.264154,-83.079059,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60176,UNKNOWN 1,UNKNOWN,1,,143,Sandusky,,41.260613,-83.361726,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60177,LAKOTA LOCAL SCHOOLS 1,LAKOTA LOCAL SCHOOLS,1,LANDOWNER GRANT PROGRAM 2005,143,Sandusky,Trenton,41.273792,-83.325804,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60178,KREILICK 1,KREILICK,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.336851,-83.236662,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60179,KREILICK 2,KREILICK,2,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.338531,-83.238742,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60180,KREILICK 3,KREILICK,3,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.337022,-83.238703,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60181,KREILICK 4,KREILICK,4,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.340942,-83.238652,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60182,KREILICK 5,KREILICK,5,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.340983,-83.236034,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60183,MILLERSVILLE 1,MILLERSVILLE,1,CARMEUSE LIME INC,143,Sandusky,Trenton,41.325824,-83.264472,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60184,YOUNKER 2,YOUNKER,2,HICKMAN BRUCE & CHRISTINA,143,Sandusky,TRENTON LIMESTONE,41.394861,-83.309285,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60185,UNKNOWN 1,UNKNOWN,1,,143,Sandusky,,41.299113,-83.372887,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60186,CARMEUSE LIME INC 1,CARMEUSE LIME INC,1,LANDOWNER GRANT PROGRAM 2006,143,Sandusky,Trenton,41.323573,-83.266561,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60187,CARMEUSE LIME INC 2,CARMEUSE LIME INC,2,LANDOWNER GRANT PROGRAM 2006,143,Sandusky,Trenton,41.326883,-83.265712,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60188,CARMEUSE LIME INC 3,CARMEUSE LIME INC,3,LANDOWNER GRANT PROGRAM 2006,143,Sandusky,Trenton,41.327614,-83.264373,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60189,CARMEUSE LIME INC 4,CARMEUSE LIME INC,4,LANDOWNER GRANT PROGRAM 2006,143,Sandusky,Trenton,41.328053,-83.266865,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60190,CARMEUSE LIME INC 5,CARMEUSE LIME INC,5,LANDOWNER GRANT PROGRAM 2006,143,Sandusky,Trenton,41.326972,-83.267653,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60191,MAUCH 1,MAUCH,1,MAUCH FARMS,143,Sandusky,,41.420491,-83.261864,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60192,MAUCH 2,MAUCH,2,MAUCH FARMS,143,Sandusky,,41.420842,-83.263614,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60193,MAUCH 3,MAUCH,3,MAUCH FARMS,143,Sandusky,,41.417642,-83.260303,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60194,MAUCH 4,MAUCH,4,MAUCH FARMS,143,Sandusky,,41.41691,-83.262136,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60195,MAUCH 5,MAUCH,5,MAUCH FARMS,143,Sandusky,,41.414912,-83.260523,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60196,MAUCH 6,MAUCH,6,MAUCH FARMS,143,Sandusky,,41.41451,-83.265254,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60197,MAUCH 7,MAUCH,7,MAUCH FARMS,143,Sandusky,,41.41391,-83.263814,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60198,BROGAN EMERGENCY 1,BROGAN EMERGENCY,1,CLEARWATER WELL DRILLING,143,Sandusky,Trenton,41.412093,-83.278333,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60199,HEINMAN MARK 1,HEINMAN MARK,1,,143,Sandusky,Trenton,41.437651,-83.230784,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60200,NEEB 1,NEEB,1,FRANTZ ENTERPRISES LTD.,143,Sandusky,,41.367462,-83.267952,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60201,NEEB 2,NEEB,2,FRANTZ ENTERPRISES LTD.,143,Sandusky,,41.369792,-83.267983,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60202,NEEB 3,NEEB,3,FRANTZ ENTERPRISES LTD.,143,Sandusky,,41.368281,-83.266213,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60203,NEEB 4,NEEB,4,FRANTZ ENTERPRISES LTD.,143,Sandusky,,41.368252,-83.264325,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60204,NEEB 5,NEEB,5,FRANTZ ENTERPRISES LTD.,143,Sandusky,,41.367411,-83.262075,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60205,NEEB 6,NEEB,6,FRANTZ ENTERPRISES LTD.,143,Sandusky,,41.36682,-83.265474,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60206,NEEB 7,NEEB,7,FRANTZ ENTERPRISES LTD.,143,Sandusky,,41.365482,-83.264384,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60207,NEEB 8,NEEB,8,FRANTZ ENTERPRISES LTD.,143,Sandusky,,41.364571,-83.265645,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60208,NEEB 9,NEEB,9,FRANTZ ENTERPRISES LTD.,143,Sandusky,,41.367282,-83.266125,,,water_supply,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60209,UNKNOWN 1,UNKNOWN,1,,143,Sandusky,,41.367423,-83.260614,,,oil_gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60210,ZIMMERMAN 5,ZIMMERMAN,5,,143,Sandusky,,41.261572,-83.369995,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60211,FOOS 1,FOOS,1,ROCKWELL OIL COMPANY,143,Sandusky,,41.328981,-83.244053,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60212,FOOS 2,FOOS,2,ROCKWELL OIL COMPANY,143,Sandusky,,41.329032,-83.241701,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60213,SAUTTER TIM (BRINKERHOFF) 1,SAUTTER TIM (BRINKERHOFF),1,ORPHAN WELL PROGRAM,143,Sandusky,,41.294691,-83.379328,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60214,SAUTTER TIM (BRINKERHOFF) 2,SAUTTER TIM (BRINKERHOFF),2,ORPHAN WELL PROGRAM,143,Sandusky,,41.293332,-83.379419,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60215,SAUTTER TIM (BRINKERHOFF) 3,SAUTTER TIM (BRINKERHOFF),3,ORPHAN WELL PROGRAM,143,Sandusky,,41.292165,-83.379476,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60216,SAUTER TIM (BRINKERHOFF) 4,SAUTER TIM (BRINKERHOFF),4,ORPHAN WELL PROGRAM,143,Sandusky,,41.292873,-83.38742,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60217,SAUTTER (BRINKERHOFF) 5,SAUTTER (BRINKERHOFF),5,ORPHAN WELL PROGRAM,143,Sandusky,,41.295396,-83.387672,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60218,SAUTTER TIM (BRINKERHOFF) 6,SAUTTER TIM (BRINKERHOFF),6,ORPHAN WELL PROGRAM,143,Sandusky,,41.296797,-83.387545,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60219,SAUTTER TIM (BRINKERHOFF) 7,SAUTTER TIM (BRINKERHOFF),7,ORPHAN WELL PROGRAM,143,Sandusky,,41.297111,-83.385985,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60220,SAUTTER (BRINKERHOFF) 8,SAUTTER (BRINKERHOFF),8,ORPHAN WELL PROGRAM,143,Sandusky,,41.297215,-83.383184,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60221,ABKE DUANE 1,ABKE DUANE,1,,143,Sandusky,,41.295034,-83.413758,,,oil,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60222,MATHIA (JACOB CLAYS) 1,MATHIA (JACOB CLAYS),1,,143,Sandusky,,41.289186,-83.355783,,,oil,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60223,MATHIA (JACOB CLAYS) 2,MATHIA (JACOB CLAYS),2,,143,Sandusky,,41.290422,-83.355366,,,oil,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60224,HOFMANN 1,HOFMANN,1,SECOND OIL LTD,143,Sandusky,,41.306371,-83.27284,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60225,HOFMANN 2,HOFMANN,2,SECOND OIL LTD,143,Sandusky,,41.306665,-83.271129,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60226,WASSERMAN 1,WASSERMAN,1,SECOND OIL LTD,143,Sandusky,,41.28231,-83.285591,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60227,WASSERMAN 2,WASSERMAN,2,SECOND OIL LTD,143,Sandusky,,41.283391,-83.285582,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60228,WASSERMAN 3,WASSERMAN,3,SECOND OIL LTD,143,Sandusky,,41.284679,-83.285499,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60229,WASSERMAN 4,WASSERMAN,4,SECOND OIL LTD,143,Sandusky,,41.28592,-83.28539,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60230,WASSERMAN 5,WASSERMAN,5,SECOND OIL LTD,143,Sandusky,,41.28332,-83.283871,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60231,BENCH 1,BENCH,1,ORPHAN WELL PROGRAM,143,Sandusky,Trenton,41.462521,-83.390008,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60232,MARTIN MARIETTA 1,MARTIN MARIETTA,1,,143,Sandusky,,41.472581,-83.350857,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60233,ROOT 1,ROOT,1,EMERGENCY PLUGGING,143,Sandusky,Trenton,41.376022,-83.177652,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60234,ROOT 2,ROOT,2,EMERGENCY PLUGGING,143,Sandusky,Trenton,41.374721,-83.177591,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60235,ROOT 3,ROOT,3,EMERGENCY PLUGGING,143,Sandusky,Trenton,41.374061,-83.175981,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60236,ROOT 4,ROOT,4,EMERGENCY PLUGGING,143,Sandusky,Trenton,41.386163,-83.190243,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60237,BILLOW 1,BILLOW,1,SECOND OIL LTD,143,Sandusky,,41.328344,-83.219493,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60238,BILLOW 2,BILLOW,2,SECOND OIL LTD,143,Sandusky,,41.331541,-83.219462,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60239,BILLOW 3,BILLOW,3,SECOND OIL LTD,143,Sandusky,,41.330013,-83.219333,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60240,BILLOW 4,BILLOW,4,SECOND OIL LTD,143,Sandusky,,41.330742,-83.217742,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60241,WILLIAMS 1 (OW-9),WILLIAMS,1 (OW-9),,143,Sandusky,Trenton,41.356393,-83.398358,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60242,WILLIAMS 2 (OW-10),WILLIAMS,2 (OW-10),,143,Sandusky,Trenton,41.357662,-83.398317,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60243,WILLIAMS 3,WILLIAMS,3,LANDOWNER GRANT PROGRAM 2011,143,Sandusky,,41.360071,-83.400495,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60244,WILLIAMS 4,WILLIAMS,4,LANDOWNER GRANT PROGRAM 2011,143,Sandusky,,41.359121,-83.401597,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60245,WILLIAMS 5,WILLIAMS,5,WILLIAMS ALLAN,143,Sandusky,Unknown,41.357762,-83.401968,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60246,WILLIAMS 6,WILLIAMS,6,WILLIAMS ALLAN,143,Sandusky,Unjknown,41.357751,-83.401626,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60247,WILLIAMS 7,WILLIAMS,7,WILLIAMS ALLAN,143,Sandusky,Trenton,41.35633,-83.401548,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60248,WILLIAMS 8,WILLIAMS,8,LANDOWNER GRANT PROGRAM 2011,143,Sandusky,,41.356381,-83.403435,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60249,WILLIAMS 9,WILLIAMS,9,LANDOWNER GRANT PROGRAM 2011,143,Sandusky,,41.358731,-83.404036,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60250,WILLIAMS 10,WILLIAMS,10,WILLIAMS ALLAN R & GERALDINE L,143,Sandusky,,41.359898,-83.406151,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60251,WILLIAMS 11(OW-2),WILLIAMS,11(OW-2),,143,Sandusky,Trenton,41.361372,-83.405067,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60252,WILLIAMS 12,WILLIAMS,12,WILLIAMS ALLAN R & GERALDINE L,143,Sandusky,,41.362645,-83.406531,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60253,WILLIAMS 13,WILLIAMS,13,WILLIAMS ALLAN,143,Sandusky,Trenton,41.365131,-83.401366,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60254,WILLIAMS 14,WILLIAMS,14,WILLIAMS ALLAN,143,Sandusky,,41.365972,-83.399778,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60255,WILLIAMS 15 (OW-1),WILLIAMS,15 (OW-1),,143,Sandusky,Trenton,41.360191,-83.403386,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60256,ENDICOTT 1,ENDICOTT,1,ENDICOTT JAMES,143,Sandusky,,41.346133,-83.225923,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60257,UNKNOWN 1,UNKNOWN,1,,143,Sandusky,,41.355297,-83.392853,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60258,CALAMITY 1,CALAMITY,1,,143,Sandusky,,41.37402,-83.407107,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60259,James Cox 1,James Cox,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.256534,-83.417337,,,oil,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60260,James Cox 2,James Cox,2,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.256943,-83.415255,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60261,COX JAMES & MARY 3,COX JAMES & MARY,3,,143,Sandusky,,41.254222,-83.417137,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60262,James Cox 4,James Cox,4,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.258903,-83.415275,,,oil,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60263,DUGSTER FARMS LLC. 1,DUGSTER FARMS LLC.,1,,143,Sandusky,,41.276624,-83.409336,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60264,BOWE WILLIAM & JILL 1,BOWE WILLIAM & JILL,1,,143,Sandusky,,41.302123,-83.398726,,,gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60265,BOWE WILLIAM & JILL 2,BOWE WILLIAM & JILL,2,,143,Sandusky,,41.302142,-83.400575,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60266,BOWE WILLIAM & JILL 3,BOWE WILLIAM & JILL,3,,143,Sandusky,,41.307764,-83.398778,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60267,BOWE WILLIAM & JILL 4,BOWE WILLIAM & JILL,4,,143,Sandusky,,41.307682,-83.400786,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60268,BOWE WILLIAM & JILL 5,BOWE WILLIAM & JILL,5,,143,Sandusky,,41.307642,-83.403166,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60269,UNKNOWN 1,UNKNOWN,1,,143,Sandusky,,41.372673,-83.20755,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60270,UNKNOWN 2,UNKNOWN,2,,143,Sandusky,,41.367853,-83.198951,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60271,Hanny 1,Hanny,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.364272,-83.199791,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60272,Hanny 2,Hanny,2,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.364181,-83.206063,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60273,Hanny 3,Hanny,3,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.366732,-83.201843,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60274,Barman 1,Barman,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.361521,-83.201703,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60275,Fought 1,Fought,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.361082,-83.19846,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60276,Fought 2,Fought,2,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.359852,-83.198523,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60277,Havens 12,Havens,12,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.357713,-83.200052,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60278,Fought 4,Fought,4,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.358202,-83.198633,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60279,FOUGHT HAVEN WATER WELL #1,FOUGHT HAVEN WATER WELL,#1,,143,Sandusky,,41.358171,-83.197871,,,water_supply,inactive,ws,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60280,Fought 4,Fought,4,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.356983,-83.1987,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60281,Fought 5,Fought,5,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.356925,-83.196991,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60282,Fought 11,Fought,11,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.357072,-83.195343,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60283,Fought 10,Fought,10,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.358581,-83.195391,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60284,Fought 9,Fought,9,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.360113,-83.195262,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60285,Fought 8,Fought,8,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.361681,-83.195202,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60286,Fought 7,Fought,7,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.363243,-83.195135,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60287,Fought 6,Fought,6,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.362402,-83.19663,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60288,REINHART,REINHART,,,143,Sandusky,,41.330813,-83.295933,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60289,REARICK 1,REARICK,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.378212,-83.255215,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60290,REARICK 2,REARICK,2,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.380471,-83.255175,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60291,REARICK 3,REARICK,3,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.381612,-83.254922,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60292,Rearick 4,Rearick,4,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.383041,-83.255062,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60293,REARICK 5,REARICK,5,,143,Sandusky,,41.384242,-83.254865,,,oil,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60294,REARICK 6,REARICK,6,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.381522,-83.253514,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60295,SMITH LEASE 7,SMITH LEASE,7,,143,Sandusky,,41.378272,-83.276102,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60296,SMITH LEASE 8,SMITH LEASE,8,,143,Sandusky,,41.378283,-83.277702,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60297,SMITH LEASE 9,SMITH LEASE,9,,143,Sandusky,,41.379532,-83.279273,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60298,SMITH LEASE 10,SMITH LEASE,10,,143,Sandusky,,41.374563,-83.263415,,,oil,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60299,YEAGLE 1,YEAGLE,1,YEAGLEY GLENN,143,Sandusky,,41.344253,-83.212281,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60300,YEAGLE 2,YEAGLE,2,ROCKWELL OIL COMPANY,143,Sandusky,,41.346452,-83.207741,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60301,HAAR 1,HAAR,1,,143,Sandusky,,41.435651,-83.258743,,,oil,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60302,HAAR 2,HAAR,2,,143,Sandusky,,41.435652,-83.266916,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60303,HAAR 3,HAAR,3,,143,Sandusky,,41.43685,-83.266726,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60304,HAAR 4,HAAR,4,,143,Sandusky,,41.430952,-83.265005,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60305,HAAR 5,HAAR,5,,143,Sandusky,,41.432851,-83.263072,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60306,HAAR 6,HAAR,6,,143,Sandusky,,41.43405,-83.263086,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60307,HAAR 7,HAAR,7,,143,Sandusky,,41.438052,-83.261823,,,oil_gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60308,HAAR 8,HAAR,8,,143,Sandusky,,41.438151,-83.261773,,,oil_gas,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60309,HAAR 9,HAAR,9,,143,Sandusky,,41.437451,-83.261772,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60310,HAAR 10,HAAR,10,,143,Sandusky,,41.43575,-83.262096,,,oil,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60311,HAAR 11,HAAR,11,,143,Sandusky,,41.434144,-83.262077,,,water_supply,unknown,ws,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60312,HAAR 12,HAAR,12,,143,Sandusky,,41.435752,-83.260163,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60313,HAAR 13,HAAR,13,,143,Sandusky,,41.439452,-83.262175,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60314,CORREA J & D SURVIVORS 1,CORREA J & D SURVIVORS,1,,143,Sandusky,,41.445253,-83.267404,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60315,CORREA J & D SURVIVORS 2,CORREA J & D SURVIVORS,2,,143,Sandusky,,41.445052,-83.266176,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60316,HAAR 14,HAAR,14,,143,Sandusky,,41.453853,-83.338965,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60317,HAVENS 13,HAVENS,13,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.353483,-83.199741,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60318,J H Nieset 6,J H Nieset,6,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.378251,-83.266362,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60319,J H Nieset 7,J H Nieset,7,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.379753,-83.266314,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60320,J H Nieset 8,J H Nieset,8,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.381411,-83.266224,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60321,J H Nieset 9,J H Nieset,9,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.382902,-83.266183,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60322,J H Nieset 3,J H Nieset,3,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.381763,-83.269475,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60323,J H Nieset 2,J H Nieset,2,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.383083,-83.269505,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60324,J H Nieset 1,J H Nieset,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.384422,-83.269524,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60325,J H Nieset 5,J H Nieset,5,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.378293,-83.269664,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60326,J H Nieset 4,J H Nieset,4,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.379682,-83.268314,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60327,"WELLING, KEITH 1","WELLING, KEITH",1,,143,Sandusky,,41.382993,-83.264533,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60328,"WELLING, KEITH 2","WELLING, KEITH",2,,143,Sandusky,,41.381293,-83.264674,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60329,"WELLING, KEITH 3","WELLING, KEITH",3,,143,Sandusky,,41.384374,-83.262672,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60330,"WELLING, KEITH 4","WELLING, KEITH",4,,143,Sandusky,,41.384384,-83.261222,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60331,"WELLING, KEITH 5","WELLING, KEITH",5,,143,Sandusky,,41.384422,-83.264594,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60332,"WELLING, KEITH 6","WELLING, KEITH",6,,143,Sandusky,,41.379731,-83.261372,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60333,"WELLING, KEITH 7","WELLING, KEITH",7,,143,Sandusky,,41.382943,-83.261253,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60334,CARDINAL FARMS LLC 1,CARDINAL FARMS LLC,1,,143,Sandusky,,41.387081,-83.242812,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60335,TIMMONS 6,TIMMONS,6,,143,Sandusky,,41.335573,-83.221721,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60336,TIMMONS 7,TIMMONS,7,,143,Sandusky,,41.335584,-83.219583,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60337,TIMMONS 8,TIMMONS,8,,143,Sandusky,,41.335576,-83.217711,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60338,TIMMONS 9,TIMMONS,9,,143,Sandusky,,41.335593,-83.215883,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60339,TIMMONS 10,TIMMONS,10,,143,Sandusky,,41.336953,-83.214241,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60340,TIMMONS 11,TIMMONS,11,,143,Sandusky,,41.338422,-83.214221,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60341,TIMMONS 12,TIMMONS,12,,143,Sandusky,,41.338783,-83.215681,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60342,TIMMONS 13,TIMMONS,13,,143,Sandusky,,41.339984,-83.215563,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60343,WASSERMAN B & S 6,WASSERMAN B & S,6,,143,Sandusky,,41.326803,-83.253262,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60344,WASSERMAN B & S 7,WASSERMAN B & S,7,,143,Sandusky,,41.326621,-83.251643,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60345,WASSERMAN B & S 8,WASSERMAN B & S,8,,143,Sandusky,,41.326604,-83.25015,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60346,WASSERMAN B & S 9,WASSERMAN B & S,9,,143,Sandusky,,41.328872,-83.249965,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60347,WASSERMAN B & S 10,WASSERMAN B & S,10,,143,Sandusky,,41.329303,-83.251583,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60348,WASSERMAN R & B 1,WASSERMAN R & B,1,,143,Sandusky,,41.287702,-83.280142,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60349,WASSERMAN R & B 2,WASSERMAN R & B,2,,143,Sandusky,,41.288293,-83.282023,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60350,WASSERMAN R & B 3,WASSERMAN R & B,3,,143,Sandusky,,41.285573,-83.280383,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60351,WASSERMAN R & B 4,WASSERMAN R & B,4,,143,Sandusky,,41.285654,-83.282232,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60352,WASSERMAN R & B 5,WASSERMAN R & B,5,,143,Sandusky,,41.286994,-83.282113,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60353,LEHMANN B & J 1,LEHMANN B & J,1,,143,Sandusky,,41.259133,-83.412186,,,oil,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60354,WAGGONER RICHARD 1,WAGGONER RICHARD,1,,143,Sandusky,,41.382923,-83.270895,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60355,WAGGONER RICHARD 2,WAGGONER RICHARD,2,BLACK SWAMP OILFIELD SERVICE LLC,143,Sandusky,,41.381393,-83.271132,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60356,WAGGONER RICHARD 3,WAGGONER RICHARD,3,BLACK SWAMP OILFIELD SERVICE LLC,143,Sandusky,,41.383101,-83.274224,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60357,WAGGONER RICHARD 4,WAGGONER RICHARD,4,BLACK SWAMP OILFIELD SERVICE LLC,143,Sandusky,,41.381883,-83.274144,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60358,HENLINE 1,HENLINE,1,,143,Sandusky,,41.384452,-83.274215,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60359,"WASSERMAN, THELMA 1","WASSERMAN, THELMA",1,,143,Sandusky,,41.326721,-83.254914,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60360,"WASSERMAN, BARRY & SUSAN 1","WASSERMAN, BARRY & SUSAN",1,,143,Sandusky,,41.327702,-83.252125,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60361,BEEKER AARON 1,BEEKER AARON,1,SIDELL ALBERT J,143,Sandusky,Trenton,41.41359,-83.279721,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60362,PFEIFFER 1,PFEIFFER,1,EMERGENCY PLUGGING,143,Sandusky,Unknown,41.447281,-83.332588,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60363,BLACK SWAMP HOLDING LLC 1,BLACK SWAMP HOLDING LLC,1,,143,Sandusky,,41.442942,-83.330243,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60364,BLACK SWAMP HOLDING LLC 2,BLACK SWAMP HOLDING LLC,2,,143,Sandusky,,41.441638,-83.329837,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60365,WASHUSKY FARMS 1,WASHUSKY FARMS,1,,143,Sandusky,,41.340891,-83.228498,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60366,WASHUSKY FARMS 2,WASHUSKY FARMS,2,,143,Sandusky,,41.339481,-83.228741,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60367,WASHUSKY FARMS 3,WASHUSKY FARMS,3,,143,Sandusky,,41.337909,-83.228738,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60368,WASHUSKY FARMS 4,WASHUSKY FARMS,4,,143,Sandusky,,41.339261,-83.22671,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60369,"HAMMER, DAN 1","HAMMER, DAN",1,,143,Sandusky,,41.290131,-83.301802,,,oil,unknown,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60370,"ROEPKE, DAN 1","ROEPKE, DAN",1,,143,Sandusky,,41.40316,-83.30553,,,oil,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60371,RIDERNOUR 1,RIDERNOUR,1,,143,Sandusky,,41.34238,-83.20785,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60372,SAUTTER TIM (BRINKERHOFF) 9,SAUTTER TIM (BRINKERHOFF),9,,143,Sandusky,,41.296151,-83.38342,,,oil,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60373,SAUTTER TIM (BRINKERHOFF) 10,SAUTTER TIM (BRINKERHOFF),10,,143,Sandusky,,41.293001,-83.381111,,,oil,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60374,"ROBERTS, ROY 1","ROBERTS, ROY",1,,143,Sandusky,,41.350379,-83.27087,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60375,"ROBERTS, ROY 2","ROBERTS, ROY",2,,143,Sandusky,,41.34925,-83.271909,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60376,"ROBERTS, ROY 3","ROBERTS, ROY",3,,143,Sandusky,,41.35031,-83.274628,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60377,"ROBERTS, ROY 4","ROBERTS, ROY",4,,143,Sandusky,,41.35183,-83.271882,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60378,"ROBERTS, ROY 5","ROBERTS, ROY",5,,143,Sandusky,,41.35092,-83.27618,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60379,"ROBERTS, ROY 6","ROBERTS, ROY",6,,143,Sandusky,,41.351831,-83.275899,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60380,"ROBERTS, ROY 7","ROBERTS, ROY",7,ROCKWELL OIL COMPANY,143,Sandusky,,41.34919,-83.270179,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60381,ENDICOTT 2,ENDICOTT,2,ORPHAN WELL PROGRAM,143,Sandusky,,41.34612,-83.22628,,,water_supply,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60382,"AUXTER, JOHN 1","AUXTER, JOHN",1,,143,Sandusky,,41.436359,-83.230689,,,oil_gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60383,SANDUSKY CO SPORTSMAN CLUB 1,SANDUSKY CO SPORTSMAN CLUB,1,,143,Sandusky,,41.38905,-83.27069,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60384,SANDUSKY CO SPORTSMAN CLUB 2,SANDUSKY CO SPORTSMAN CLUB,2,,143,Sandusky,,41.387309,-83.267619,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60385,SANDUSKY CO SPORTSMAN CLUB 3,SANDUSKY CO SPORTSMAN CLUB,3,,143,Sandusky,,41.3871,-83.26594,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60386,Leow # 1,Leow,# 1,,143,Sandusky,,41.380871,-83.223007,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60387,Wojdyla 1,Wojdyla,1,,143,Sandusky,,41.363669,-83.262978,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60388,WOJDYLA 2,WOJDYLA,2,,143,Sandusky,,41.36499,-83.26295,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60389,MARK BUCK 1,MARK BUCK,1,,143,Sandusky,,41.415471,-83.313578,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60390,ALLEN WIDMAN 1,ALLEN WIDMAN,1,,143,Sandusky,,41.418088,-83.145925,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60391,FILLING H. 1,FILLING H.,1,,143,Sandusky,,41.387051,-83.360178,,,oil,unknown,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60392,FILLING H. 2,FILLING H.,2,,143,Sandusky,,41.38597,-83.361629,,,other,unknown,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60393,FILLING H. 2A,FILLING H.,2A,,143,Sandusky,,41.385969,-83.360201,,,oil,unknown,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60394,BOWLING FEED LOT #1,BOWLING FEED LOT,#1,,143,Sandusky,,41.289294,-83.379661,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60395,BOWLING FEED LOT #2,BOWLING FEED LOT,#2,,143,Sandusky,,41.287905,-83.379727,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60396,BOWLING FEED LOT #3,BOWLING FEED LOT,#3,,143,Sandusky,,41.287847,-83.381674,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60397,BOWLING FEED LOT #4,BOWLING FEED LOT,#4,,143,Sandusky,,41.287789,-83.383628,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60398,BOWLING FEED LOT #5,BOWLING FEED LOT,#5,,143,Sandusky,,41.290686,-83.37961,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60399,WILLIAM FOSTER #1,WILLIAM FOSTER,#1,,143,Sandusky,,41.287714,-83.38799,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60400,WILLIAM FOSTER #2,WILLIAM FOSTER,#2,,143,Sandusky,,41.28777,-83.38593,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60401,MICHAEL ELLIOTT #1,MICHAEL ELLIOTT,#1,,143,Sandusky,,41.286696,-83.384633,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60402,WILLIAM BOWE #1,WILLIAM BOWE,#1,,143,Sandusky,,41.303007,-83.402147,,,oil_gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60403,MARCIE GSCHWIND #1,MARCIE GSCHWIND,#1,,143,Sandusky,,41.302085,-83.406642,,,oil_gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60404,MARCIE GSCHWIND #2,MARCIE GSCHWIND,#2,,143,Sandusky,,41.303346,-83.406651,,,oil_gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60405,MARCIE GSCHWIND #3,MARCIE GSCHWIND,#3,,143,Sandusky,,41.304283,-83.408232,,,oil_gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60406,MARCIE GSCHWIND #4,MARCIE GSCHWIND,#4,,143,Sandusky,,41.305938,-83.408871,,,oil_gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60407,MARCIE GSCHWIND #5,MARCIE GSCHWIND,#5,,143,Sandusky,,41.30437,-83.40605,,,oil_gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60408,MARCIE GSCHWIND #6,MARCIE GSCHWIND,#6,,143,Sandusky,,41.304586,-83.403644,,,oil_gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60409,MARCIE GSCHWIND #7,MARCIE GSCHWIND,#7,,143,Sandusky,,41.311483,-83.405355,,,oil_gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60410,MARCIE GSCHWIND #8,MARCIE GSCHWIND,#8,,143,Sandusky,,41.310173,-83.408895,,,oil_gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60411,MARCIE GSCHWIND #9,MARCIE GSCHWIND,#9,,143,Sandusky,,41.308826,-83.407222,,,oil_gas,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60412,SHERMAN #1,SHERMAN,#1,,143,Sandusky,,41.420139,-83.300116,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60413,YENOUR #1,YENOUR,#1,SECOND OIL LTD,143,Sandusky,,41.406202,-83.278323,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60414,YENOUR #2,YENOUR,#2,SECOND OIL LTD,143,Sandusky,,41.406245,-83.276775,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60415,MESSNER LEASE #1,MESSNER LEASE,#1,,143,Sandusky,,41.37822,-83.260019,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60416,MESSNER LEASE #2,MESSNER LEASE,#2,,143,Sandusky,,41.3807,-83.256617,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60417,MESSNER LEASE #3,MESSNER LEASE,#3,,143,Sandusky,,41.37826,-83.25836,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60418,MESSNER LEASE #4,MESSNER LEASE,#4,,143,Sandusky,,41.38311,-83.2565,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60419,MESSNER LEASE #5,MESSNER LEASE,#5,,143,Sandusky,,41.38435,-83.2565,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60420,Don Smith 1,Don Smith,1,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.38551,-83.2559,,,unknown,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60421,Don Smith 2,Don Smith,2,NIESET LAWRENCE & CHRISTOPHER,143,Sandusky,,41.3855,-83.2574,,,unknown,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60422,MESSNER LEASE #6,MESSNER LEASE,#6,,143,Sandusky,,41.38398,-83.2582,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60423,MESSNER LEASE #7,MESSNER LEASE,#7,,143,Sandusky,,41.38439,-83.2599,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60424,MESSNER LEASE #8,MESSNER LEASE,#8,,143,Sandusky,,41.3828,-83.2598,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60425,MESSNER LEASE #9,MESSNER LEASE,#9,,143,Sandusky,,41.38286,-83.258,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60426,KOHLER #1,KOHLER,#1,,143,Sandusky,,41.3808,-83.2744,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60427,SMITH LEASE #1,SMITH LEASE,#1,,143,Sandusky,,41.38079,-83.2777,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60428,R&R Identification 1,R&R Identification,1,,143,Sandusky,,41.339909,-83.224882,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60429,Janet Timmons 1,Janet Timmons,1,,143,Sandusky,,41.341172,-83.223988,,,oil,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60430,Sandusky Co Sportsman Club 4,Sandusky Co Sportsman Club,4,,143,Sandusky,,41.385463,-83.266092,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60431,Weizel 1,Weizel,1,,143,Sandusky,,41.262774,-83.313861,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60432,Weizel 2,Weizel,2,,143,Sandusky,,41.262931,-83.316241,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60433,Adams 1,Adams,1,,143,Sandusky,,41.269619,-83.311147,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60434,Wilt 1,Wilt,1,,143,Sandusky,,41.311421,-83.28761,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60435,Wilt 2,Wilt,2,,143,Sandusky,,41.305206,-83.287685,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60436,Wilt 3,Wilt,3,,143,Sandusky,,41.311426,-83.290449,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60437,Miarer 1,Miarer,1,,143,Sandusky,,41.343422,-83.206436,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60438,Shively 1,Shively,1,,143,Sandusky,,41.367802,-83.198266,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60439,Shively 2,Shively,2,,143,Sandusky,,41.366677,-83.196667,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60440,Shively 3,Shively,3,,143,Sandusky,,41.365377,-83.195537,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60441,Shively 4,Shively,4,,143,Sandusky,,41.364107,-83.198408,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60442,Mourey 9998,Mourey,9998,,143,Sandusky,,41.333716,-83.229769,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60443,Mourey 2,Mourey,2,,143,Sandusky,,41.333741,-83.225859,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60444,Carmeuse Lime 1,Carmeuse Lime,1,,143,Sandusky,,41.426075,-83.353952,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60445,W Hollister 1,W Hollister,1,,143,Sandusky,,41.327844,-83.271822,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60446,Bowen 1,Bowen,1,,143,Sandusky,,41.322414,-83.361828,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60447,Shammo 1,Shammo,1,,143,Sandusky,,41.344677,-83.375422,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60448,Bondra 1,Bondra,1,,143,Sandusky,,41.328146,-83.234831,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60449,Bondra 2,Bondra,2,,143,Sandusky,,41.331299,-83.232352,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60450,Bishop 1,Bishop,1,,143,Sandusky,,41.32436,-83.236007,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60451,S Ruth 1,S Ruth,1,,143,Sandusky,,41.34791,-83.30456,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60452,S Ruth 2,S Ruth,2,,143,Sandusky,,41.3465,-83.30525,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60453,S Ruth 3,S Ruth,3,,143,Sandusky,,41.34182,-83.30643,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60454,Peter Miller 1,Peter Miller,1,,143,Sandusky,,41.26874,-83.31462,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60455,Peter Miller 2,Peter Miller,2,,143,Sandusky,,41.26876,-83.31627,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60456,Peter Miller 3,Peter Miller,3,,143,Sandusky,,41.26753,-83.31462,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60457,Peter Miller 4,Peter Miller,4,,143,Sandusky,,41.26468,-83.31375,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60458,Peter Miller 5,Peter Miller,5,,143,Sandusky,,41.26506,-83.31606,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60459,Peter Miller 6,Peter Miller,6,,143,Sandusky,,41.26995,-83.31846,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60460,Peter Miller 7,Peter Miller,7,,143,Sandusky,,41.26987,-83.31535,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60461,Peter Miller 8,Peter Miller,8,,143,Sandusky,,41.26982,-83.31286,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60462,Peter Miller 9,Peter Miller,9,,143,Sandusky,,41.26697,-83.31149,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60463,Peter Miller 10,Peter Miller,10,,143,Sandusky,,41.26856,-83.31133,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60464,Kohler 2,Kohler,2,,143,Sandusky,,41.37999,-83.27105,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60465,Wasserman 1,Wasserman,1,,143,Sandusky,,41.351311,-83.280481,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60466,Reiter 1A,Reiter,1A,,143,Sandusky,,41.352501,-83.280492,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60467,Wasserman 2,Wasserman,2,,143,Sandusky,,41.349973,-83.280558,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60468,Wasserman 3,Wasserman,3,,143,Sandusky,,41.348557,-83.280654,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60469,Wasserman 4,Wasserman,4,,143,Sandusky,,41.351803,-83.278676,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60470,Wasserman 4A,Wasserman,4A,,143,Sandusky,,41.352215,-83.278809,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60471,Wasserman 5,Wasserman,5,,143,Sandusky,,41.351262,-83.276959,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60472,Wasserman 6,Wasserman,6,,143,Sandusky,,41.349863,-83.276841,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60473,Wasserman 7,Wasserman,7,,143,Sandusky,,41.347999,-83.278874,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60474,Wilhelm 8,Wilhelm,8,,143,Sandusky,,41.344568,-83.280861,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60475,Wilhelm 9,Wilhelm,9,,143,Sandusky,,41.343197,-83.280978,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60476,Wilhelm 10,Wilhelm,10,,143,Sandusky,,41.343479,-83.279133,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60477,Wilhelm 11,Wilhelm,11,,143,Sandusky,,41.346628,-83.277205,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60478,Wilhelm 12,Wilhelm,12,,143,Sandusky,,41.345106,-83.277364,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60479,Wilhelm 13,Wilhelm,13,,143,Sandusky,,41.343457,-83.277351,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60480,Wilhelm 14,Wilhelm,14,,143,Sandusky,,41.342108,-83.277423,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60481,Haar 15,Haar,15,,143,Sandusky,,41.328479,-83.272893,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60482,Haar 16,Haar,16,,143,Sandusky,,41.327023,-83.272881,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60483,HMBL Farming 17,HMBL Farming,17,,143,Sandusky,,41.301667,-83.272882,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60484,HMBL Farming 18,HMBL Farming,18,,143,Sandusky,,41.299962,-83.272583,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60485,HMBL Farming 19,HMBL Farming,19,,143,Sandusky,,41.300705,-83.270603,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60486,HMBL Farming 20,HMBL Farming,20,,143,Sandusky,,41.299651,-83.270166,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60487,HMBL Farming 21,HMBL Farming,21,,143,Sandusky,,41.298807,-83.272664,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60488,HMBL Farming 22,HMBL Farming,22,,143,Sandusky,,41.297817,-83.272629,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60489,LOUIS MILLER #1,LOUIS MILLER,#1,,143,Sandusky,,41.26598,-83.35358,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60490,LOUIS MILLER #2,LOUIS MILLER,#2,,143,Sandusky,,41.26281,-83.35538,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60491,LOUIS MILLER #3,LOUIS MILLER,#3,,143,Sandusky,,41.26444,-83.35533,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60492,LOUIS MILLER #4,LOUIS MILLER,#4,,143,Sandusky,,41.26603,-83.35531,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60493,LOUIS MILLER #5,LOUIS MILLER,#5,,143,Sandusky,,41.26886,-83.35338,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60494,LOUIS MILLER #6,LOUIS MILLER,#6,,143,Sandusky,,41.26893,-83.35496,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60495,Louis Miller #7,Louis Miller,#7,,143,Sandusky,,41.26885,-83.35189,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60496,LOUIS MILLER #8,LOUIS MILLER,#8,,143,Sandusky,,41.2673,-83.35172,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60497,K4C #1,K4C,#1,,143,Sandusky,,41.27023,-83.3534,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60498,Magrum 1,Magrum,1,,143,Sandusky,,41.36515,-83.38957,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60499,Magrum 2,Magrum,2,,143,Sandusky,,41.36628,-83.38953,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60500,Magrum 3,Magrum,3,,143,Sandusky,,41.36722,-83.38979,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60501,Zweifel 1,Zweifel,1,,143,Sandusky,,41.311066,-83.310137,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60502,Baker 1,Baker,1,,143,Sandusky,,41.27447,-83.26125,,,unknown,inactive,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60503,Socrates 1,Socrates,1,,143,Sandusky,,41.26978,-83.37105,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60504,Plato 1,Plato,1,,143,Sandusky,,41.2797,-83.3679,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60505,Aristotle 1,Aristotle,1,,143,Sandusky,,41.29919,-83.35229,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60506,Pythagoras 1,Pythagoras,1,,143,Sandusky,,41.30034,-83.35203,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60507,Thales 1,Thales,1,,143,Sandusky,,41.28106,-83.34625,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60508,Eratosthenes 1,Eratosthenes,1,,143,Sandusky,,41.2763,-83.33391,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-60509,Hofelich 1,Hofelich,1,,143,Sandusky,,41.357058,-82.993764,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90008,OVERMIRE W.,OVERMIRE W.,,,143,Sandusky,,41.340635,-83.180929,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90009,HAUBERT J. F.,HAUBERT J. F.,,,143,Sandusky,,41.325987,-83.168973,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90010,KAISER H. S-24,KAISER H.,S-24,,143,Sandusky,,41.320828,-83.07938,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90011,HARRIS PETER,HARRIS PETER,,,143,Sandusky,,41.305091,-83.085181,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90023,HOMLER J.,HOMLER J.,,,143,Sandusky,,41.329909,-83.220271,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90024,MOUREY 2,MOUREY,2,,143,Sandusky,,41.333741,-83.225859,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90025,KLOTZ S. M.,KLOTZ S. M.,,,143,Sandusky,,41.334072,-83.246805,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90026,WASSERMAN F. P-13,WASSERMAN F.,P-13,,143,Sandusky,,41.330278,-83.253232,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90027,KLOTZ L.,KLOTZ L.,,,143,Sandusky,,41.331418,-83.273877,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90028,KLOTZ L.,KLOTZ L.,,,143,Sandusky,,41.329616,-83.271187,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90029,DAUT MIKE,DAUT MIKE,,,143,Sandusky,,41.328136,-83.284413,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90032,ICKES J. 2,ICKES J.,2,,143,Sandusky,,41.338024,-83.292645,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90072,WAGNER J. B. 16,WAGNER J. B.,16,,143,Sandusky,,41.338084,-83.288279,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90076,NIESET A. & L. P.,NIESET A. & L. P.,,,143,Sandusky,,41.323532,-83.297323,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90080,,,,,143,Sandusky,,41.313687,-83.281208,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90081,WADDY A.,WADDY A.,,,143,Sandusky,,41.32093,-83.271872,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90087,KEEN ANNA,KEEN ANNA,,,143,Sandusky,,41.32522,-83.201206,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90088,SMITH W. W.,SMITH W. W.,,,143,Sandusky,,41.310816,-83.24297,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90093,,,,,143,Sandusky,,41.298662,-83.266984,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90094,MAVENS J.,MAVENS J.,,,143,Sandusky,,41.299139,-83.264908,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90095,MILLER C.,MILLER C.,,,143,Sandusky,,41.311494,-83.275849,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90096,SWIGERT 1,SWIGERT,1,,143,Sandusky,,41.309959,-83.264939,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90101,DUDLEY,DUDLEY,,,143,Sandusky,,41.304258,-83.294662,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90112,RINEBOLT M. J. 11,RINEBOLT M. J.,11,,143,Sandusky,,41.290209,-83.286442,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90119,VANDERSOL G.,VANDERSOL G.,,,143,Sandusky,,41.286308,-83.28772,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90146,FILLING H. 2,FILLING H.,2,,143,Sandusky,,41.404426,-83.373942,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90174,GERWIN J. F. 2,GERWIN J. F.,2,,143,Sandusky,,41.400226,-83.308677,,,unknown,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90191,TAYLOR J. B. 1,TAYLOR J. B.,1,,143,Sandusky,,41.398478,-83.325725,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90201,ACKERMAN J. P-11,ACKERMAN J.,P-11,,143,Sandusky,,41.398428,-83.357514,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90214,KOWRING A.,KOWRING A.,,,143,Sandusky,,41.397452,-83.410952,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90219,MEVERS FR.,MEVERS FR.,,,143,Sandusky,,41.388377,-83.401926,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90220,MONTLER BROTHERS,MONTLER BROTHERS,,,143,Sandusky,,41.397724,-83.400101,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90247,REESE M. 9,REESE M.,9,,143,Sandusky,,41.380735,-83.415662,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90283,STANSMORE A. 1,STANSMORE A.,1,,143,Sandusky,,41.384463,-83.315272,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90294,,,,,143,Sandusky,,41.358186,-83.341746,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90321,HOUTZ Y. 9,HOUTZ Y.,9,,143,Sandusky,,41.343625,-83.361478,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90327,GARN J.J.,GARN J.J.,,,143,Sandusky,,41.341311,-83.311021,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90335,GARN J.J. 9,GARN J.J.,9,,143,Sandusky,,41.344833,-83.309801,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90381,WAGONER S. B. 3,WAGONER S. B.,3,,143,Sandusky,,41.404139,-83.179875,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90395,HENSEL E. M. 10,HENSEL E. M.,10,,143,Sandusky,,41.411217,-83.172842,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90412,IMMELL S. 1,IMMELL S.,1,,143,Sandusky,,41.4083,-83.157464,,,unknown,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90424,HENSEL D. 26,HENSEL D.,26,,143,Sandusky,,41.396318,-83.159181,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90427,HENSEL D. 3,HENSEL D.,3,,143,Sandusky,,41.39639,-83.178037,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90434,HENSEL MRS. D. 2,HENSEL MRS. D.,2,,143,Sandusky,,41.3969,-83.172932,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90446,WAGONER S. B. 11,WAGONER S. B.,11,,143,Sandusky,,41.394439,-83.176126,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90449,ROOT W.,ROOT W.,,,143,Sandusky,,41.371805,-83.180086,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90450,MEYER JOHN,MEYER JOHN,,,143,Sandusky,,41.376279,-83.157821,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90454,SMITH T. 1,SMITH T.,1,,143,Sandusky,,41.370543,-83.180973,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90460,WOLFE J. 11,WOLFE J.,11,,143,Sandusky,,41.357821,-83.173632,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90461,WOLFE J. 20,WOLFE J.,20,,143,Sandusky,,41.358578,-83.183552,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90468,ICKES J. J. 16,ICKES J. J.,16,,143,Sandusky,,41.337393,-83.303668,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90474,SEIPLE E. 4,SEIPLE E.,4,,143,Sandusky,,41.337702,-83.307404,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90480,OVERMYER B. E. 1,OVERMYER B. E.,1,,143,Sandusky,,41.336922,-83.327315,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90481,WANTHURN J. 1,WANTHURN J.,1,,143,Sandusky,,41.33076,-83.331093,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90482,WOODRUFF A. 2,WOODRUFF A.,2,,143,Sandusky,,41.328171,-83.326993,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90492,MCDANIELS G.W. 7,MCDANIELS G.W.,7,,143,Sandusky,,41.332595,-83.355361,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90530,PHISTER M. E. 14,PHISTER M. E.,14,,143,Sandusky,,41.337624,-83.366785,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90532,TYSON L 10,TYSON L,10,,143,Sandusky,,41.331395,-83.366576,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90537,FAUSEY B. H. 2,FAUSEY B. H.,2,,143,Sandusky,,41.313913,-83.367703,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90550,GARN H. 6,GARN H.,6,,143,Sandusky,,41.31712,-83.370075,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90565,GARNS H. 21,GARNS H.,21,,143,Sandusky,,41.319967,-83.369687,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90604,FISHER J. C. 6,FISHER J. C.,6,,143,Sandusky,,41.320864,-83.354622,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90609,JUNE,JUNE,,,143,Sandusky,,41.323285,-83.314749,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90614,WILHELM L. 4,WILHELM L.,4,,143,Sandusky,,41.323029,-83.30536,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90616,HUGHES M. 2,HUGHES M.,2,,143,Sandusky,,41.30203,-83.34071,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90635,HENMAN G. 12,HENMAN G.,12,,143,Sandusky,,41.30531,-83.360506,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90637,KEENAN G. W. 2,KEENAN G. W.,2,,143,Sandusky,,41.305573,-83.364281,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90639,KEENAN G. 4,KEENAN G.,4,,143,Sandusky,,41.302638,-83.367991,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90649,TAYLOR A. B. 2,TAYLOR A. B.,2,,143,Sandusky,,41.301988,-83.359822,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90688,BOWMAN E. 9,BOWMAN E.,9,,143,Sandusky,,41.291448,-83.373393,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90783,SCHUTZ E 2,SCHUTZ E,2,,143,Sandusky,,41.367057,-83.128204,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90797,HANNAH CARL 2,HANNAH CARL,2,,143,Sandusky,,41.26099,-83.412714,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90822,WAGGONER W. A. 1,WAGGONER W. A.,1,,143,Sandusky,,41.425324,-83.19107,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90823,WAGGONER W. A. 10,WAGGONER W. A.,10,,143,Sandusky,,41.428044,-83.18498,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90826,PAUL W.,PAUL W.,,,143,Sandusky,,41.42514,-83.283808,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90877,WENG J. 12,WENG J.,12,,143,Sandusky,,41.412925,-83.307564,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90885,WETJEN H. 9,WETJEN H.,9,,143,Sandusky,,41.412008,-83.283615,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90899,BOYN GEO. 2,BOYN GEO.,2,,143,Sandusky,,41.399672,-83.184239,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90906,HESEMAN C. F. 11,HESEMAN C. F.,11,,143,Sandusky,,41.392557,-83.288452,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90917,BAVER A.,BAVER A.,,,143,Sandusky,,41.384534,-83.2977,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90928,DIELS ANNA 4,DIELS ANNA,4,,143,Sandusky,,41.402792,-83.222336,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90933,DRIFTMEYER HENRY 4,DRIFTMEYER HENRY,4,,143,Sandusky,,41.372385,-83.280864,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90942,GRANT G. 10,GRANT G.,10,,143,Sandusky,,41.371204,-83.293457,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90953,ESKER M. 1,ESKER M.,1,,143,Sandusky,,41.375371,-83.27895,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90954,ESKER M 2,ESKER M,2,,143,Sandusky,,41.372613,-83.277165,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90957,ESKER M. 5,ESKER M.,5,,143,Sandusky,,41.372085,-83.274422,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90962,ENGLER W. 4,ENGLER W.,4,,143,Sandusky,,41.379114,-83.1898,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90966,WOLFE HATTIE 1,WOLFE HATTIE,1,,143,Sandusky,,41.38466,-83.187238,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90980,WOLF H. 18,WOLF H.,18,,143,Sandusky,,41.380603,-83.18877,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90988,BEAVER JO.,BEAVER JO.,,,143,Sandusky,,41.370031,-83.27461,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90989,BEAVER JP.,BEAVER JP.,,,143,Sandusky,,41.368401,-83.277909,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90990,NEBB HENRY,NEBB HENRY,,,143,Sandusky,,41.368976,-83.263215,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-90996,BORK A. 6,BORK A.,6,,143,Sandusky,,41.359292,-83.294643,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91023,KILGNS F. 5,KILGNS F.,5,,143,Sandusky,,41.369661,-83.2852,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91039,BORK L. A. 1,BORK L. A.,1,,143,Sandusky,,41.35108,-83.293833,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91040,BORK L. A. 1,BORK L. A.,1,,143,Sandusky,,41.351073,-83.294543,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91045,MEYERS L. F. 8,MEYERS L. F.,8,,143,Sandusky,,41.345436,-83.29166,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91048,MOSES J. 3,MOSES J.,3,,143,Sandusky,,41.35218,-83.289497,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91069,SWICKARD D. 2,SWICKARD D.,2,,143,Sandusky,,41.346824,-83.288879,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91072,SWICKARD D. 5,SWICKARD D.,5,,143,Sandusky,,41.348382,-83.287474,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91092,,,,,143,Sandusky,,41.353199,-83.230463,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91093,HERR S. 2,HERR S.,2,,143,Sandusky,,41.350355,-83.264248,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91094,,,,,143,Sandusky,,41.343497,-83.238233,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91096,,,,,143,Sandusky,,41.34766,-83.216521,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91124,YEASTING FRED 5,YEASTING FRED,5,,143,Sandusky,,41.414561,-83.305554,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91126,YEATING F. 9,YEATING F.,9,,143,Sandusky,,41.425432,-83.304119,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91136,YEATING F. 38,YEATING F.,38,,143,Sandusky,,41.417671,-83.304268,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91137,YEATLING F. 40,YEATLING F.,40,,143,Sandusky,,41.415455,-83.304486,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91238,,,,,143,Sandusky,,41.416763,-83.410754,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91250,CLINK C. 35,CLINK C.,35,,143,Sandusky,,41.414862,-83.397222,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91263,CLINK C. 29,CLINK C.,29,,143,Sandusky,,41.410296,-83.407678,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91273,REEF J. 5,REEF J.,5,,143,Sandusky,,41.407545,-83.40488,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91274,REEF J. 7,REEF J.,7,,143,Sandusky,,41.407554,-83.403717,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91277,,,,,143,Sandusky,,41.412294,-83.384897,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91317,BRADLEY G. E. 18,BRADLEY G. E.,18,,143,Sandusky,,41.410054,-83.304007,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91323,FISHER GEO. 7,FISHER GEO.,7,,143,Sandusky,,41.410743,-83.311865,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91337,KRANZ J. 3,KRANZ J.,3,,143,Sandusky,,41.412962,-83.302982,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91341,SPADA J. 16,SPADA J.,16,,143,Sandusky,,41.479069,-83.372346,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91377,BALDWIN N. T. 8,BALDWIN N. T.,8,,143,Sandusky,,41.476663,-83.391966,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91378,BRUNNS H. 4,BRUNNS H.,4,,143,Sandusky,,41.482631,-83.382197,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91379,BROURS H. 12,BROURS H.,12,,143,Sandusky,,41.484481,-83.386791,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91380,BRUNS H. 12,BRUNS H.,12,,143,Sandusky,,41.484838,-83.384289,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91381,BRUNS H. 13,BRUNS H.,13,,143,Sandusky,,41.48508,-83.383485,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91387,,,,,143,Sandusky,,41.460577,-83.39976,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-143-91397,EMCH N. 6,EMCH N.,6,,143,Sandusky,,41.470213,-83.403384,,,unknown,unknown,oth,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
