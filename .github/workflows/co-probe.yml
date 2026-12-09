@@ -1,0 +1,42 @@
+name: TEMP Colorado probe (delete before merge)
+on: { push: { branches: [add-colorado] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download page links
+        run: |
+          curl -sSL -A "Mozilla/5.0" https://ecmc.colorado.gov/data-maps-reports/downloadable-data-documents | grep -oiE 'href="[^"]+\.(zip)"' | sort -u | head -40
+      - name: Inspect ECMC_Wells service
+        run: |
+          python - <<'PY'
+          import json, urllib.request, urllib.parse, datetime
+          B = "https://gisdnr.state.co.us/arcgis/rest/services/ECMC_Public/ECMC_Wells/FeatureServer"
+          def g(u, **p):
+              q = u + "?" + urllib.parse.urlencode(dict(p, f="json"))
+              try: return json.load(urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": "Mozilla/5.0 PadRunner"}), timeout=120))
+              except Exception as e: return {"ERR": str(e)}
+          s = g(B); print("layers", [(l["id"], l["name"]) for l in s.get("layers", [])], "maxRec", s.get("maxRecordCount"), s.get("ERR"))
+          for l in s.get("layers", [])[:3]:
+              L = f"{B}/{l['id']}"; m = g(L)
+              print("\n== layer", l["id"], l["name"], "maxRec", m.get("maxRecordCount"), "editingInfo", m.get("editingInfo"))
+              print("fields", [(f["name"], f["type"].replace("esriFieldType", "")) for f in m.get("fields") or []])
+              print("count", g(L + "/query", where="1=1", returnCountOnly="true"))
+              for f in (g(L + "/query", where="1=1", outFields="*", resultRecordCount=2, outSR=4269).get("features") or []): print("sample", f)
+              for f in m.get("fields") or []:
+                  n = f["name"]
+                  if f["type"] == "esriFieldTypeDate":
+                      st = g(L + "/query", where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": n, "outStatisticFieldName": "mx"}]))
+                      try: a = {k.lower(): v for k, v in st["features"][0]["attributes"].items()}; print("date", n, a["mx"] and datetime.datetime.utcfromtimestamp(a["mx"] / 1000))
+                      except Exception: print("date", n, str(st)[:200])
+                  elif f["type"] == "esriFieldTypeString" and any(k in n.lower() for k in ("stat", "type", "class", "facil", "direc", "county")):
+                      st = g(L + "/query", where="1=1", groupByFieldsForStatistics=n, outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": n, "outStatisticFieldName": "n"}]))
+                      if "features" in st:
+                          rows = [tuple({k.upper(): v for k, v in x["attributes"].items()}.get(k) for k in (n.upper(), "N")) for x in st["features"]]
+                          print("codes", n, len(rows), sorted(rows, key=lambda t: -(t[1] or 0))[:45])
+                      else: print("codes", n, str(st)[:200])
+          PY
