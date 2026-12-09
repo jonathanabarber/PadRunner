@@ -6,26 +6,45 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: python ingest/mt_download.py mt_raw/wells.json
-      - run: python ingest/std_mt.py mt_raw/wells.json
-      - name: Stats
+      - name: Find file links
         run: |
+          for p in https://bogwebfiles.dnrc.mt.gov/GISData/ https://bogwebfiles.dnrc.mt.gov/Reporting/; do
+            echo "== $p"; curl -sSL -A "Mozilla/5.0" "$p" | grep -oiE 'href="[^"]+\.(zip|pdf)"' | sort -u
+          done
+      - name: Download candidates
+        run: |
+          mkdir -p p && cd p
+          for p in https://bogwebfiles.dnrc.mt.gov/GISData/ https://bogwebfiles.dnrc.mt.gov/Reporting/; do
+            curl -sSL -A "Mozilla/5.0" "$p" | grep -oiE 'href="[^"]+(Wells|CompleteWellList|MonthlyUpdate)[^"]*\.zip"' | sed 's/href="//I;s/"$//' | sort -u | while read u; do
+              case "$u" in http*) url="$u";; /*) url="https://bogwebfiles.dnrc.mt.gov$u";; *) url="$p$u";; esac
+              url=$(echo "$url" | sed 's/\\/\//g; s/ /%20/g'); f=$(basename "$url")
+              echo "== $url"; curl -sSLR -D - -A "Mozilla/5.0" -o "$f" "$url" | grep -iE "^HTTP|last-modified|content-length"
+              ls -la "$f"; unzip -l "$f" | tail -n +1 | head -20
+            done
+          done
+      - name: Inspect
+        run: |
+          cd p; pip install -q pyshp
           python - <<'PY'
-          import json, glob, csv, collections
-          f = json.load(open("mt_raw/wells.json"))
-          print("raw", len(f)); print("sample", f[0]); print("sample2", f[-1])
-          rows = [r for p in glob.glob("data/standard/MT_wells/*.csv") for r in csv.DictReader(open(p))]
-          C = collections.Counter
-          print("rows", len(rows), "counties", len({r["county_code"] for r in rows}))
-          print("status", C(r["status"] for r in rows).most_common()); print("type", C(r["type"] for r in rows).most_common())
-          print("kind", C(r["kind"] for r in rows).most_common()); print("recent", C(r["recent"] for r in rows), "horiz", C(r["horizontal"] for r in rows))
-          print("unmapped counties", C(r["county_code"] for r in rows if r["county"] == r["county_code"]))
-          print("raw status", C(x["a"].get("status") for x in f).most_common())
-          print("newest completions", sorted((r["completion_date"] for r in rows if r["completion_date"]), reverse=True)[:5])
-          print("permits", [(r["api"], r["name"], r["operator"]) for r in rows if r["status"] == "permit"][:8])
-          print("sample rows", [{k: r[k] for k in ("api","name","lease","well_no","operator","county","field","status","type","kind","completion_date","td","horizontal")} for r in rows[:3]])
+          import zipfile, glob, io, csv, re, collections, shapefile
+          for z in glob.glob("*.zip"):
+              Z = zipfile.ZipFile(z); print("=====", z)
+              for i in Z.infolist():
+                  print("  ", i.filename, i.file_size, i.date_time)
+              for i in Z.infolist():
+                  n = i.filename.lower()
+                  if n.endswith((".csv", ".txt")):
+                      t = Z.read(i).decode("latin-1"); lines = t.splitlines(); print("  --", i.filename, len(lines), "lines"); print("\n".join("     " + l[:400] for l in lines[:4]))
+                      ds = re.findall(r"\b(\d{1,2})/(\d{1,2})/(20\d\d)\b", t); ys = collections.Counter(d[2] for d in ds); print("     years", sorted(ys.items())[-4:])
+                      iso = re.findall(r"\b(20\d\d)-(\d\d)-\d\d", t); print("     iso", sorted(collections.Counter(a for a, b in iso).items())[-4:])
+                  if n.endswith(".dbf"):
+                      Z.extract(i, "x")
+                      r = shapefile.Reader(dbf=open("x/" + i.filename, "rb"))
+                      flds = [f[0] for f in r.fields[1:]]; print("  -- dbf", i.filename, len(r), flds)
+                      recs = r.records(); print("     first", list(recs[0])); print("     last", list(recs[-1]))
+                      for k, f in enumerate(flds):
+                          vals = [x[k] for x in recs]
+                          dates = [v for v in vals if hasattr(v, "year")]
+                          if dates: print("     date field", f, "max", max(dates), "n2026", sum(1 for d in dates if d.year == 2026))
+                          elif isinstance(vals[0], str) and len(set(vals)) < 60: print("     codes", f, collections.Counter(vals).most_common(40))
           PY
-      - run: python ingest/build_app.py 2>&1 | tail -3
