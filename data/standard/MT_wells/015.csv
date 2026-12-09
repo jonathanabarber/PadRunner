@@ -1,0 +1,787 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+MT,25-015-05000,Melton 2,Melton,2,Arrow Creek Drilling,015,Chouteau,Wildcat Chouteau,47.46337,-110.0613,,,other,dry,plug,,,,1920-10-01,,1665,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05001,Cahalan 1,Cahalan,1,Conoco Inc.,015,Chouteau,Wildcat Chouteau,47.46787,-110.15991,,,other,dry,plug,,,,1924-08-01,,2276,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05003,Mid-States 1,Mid-States,1,Mid-States Oil Co.,015,Chouteau,Wildcat Chouteau,47.54509,-109.97232,,,other,dry,plug,,,,,,1150,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05004,Park 2,Park,2,Geraldine Oil & Gas,015,Chouteau,Wildcat Chouteau,47.60594,-110.26687,,,other,dry,plug,,,,,,2200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05005,Taylor-Owens 1,Taylor-Owens,1,Hager-Stevenson Oil Co.,015,Chouteau,Wildcat Chouteau,47.65379,-110.03658,,,other,dry,plug,,,,1924-12-01,,2659,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05006,Harr J. Witt A1,Harr J. Witt,A1,McAlester Fuel Co,015,Chouteau,Wildcat Chouteau,47.65697,-110.12678,,,other,dry,plug,,,,1955-12-19,,2715,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05007,Harris 1,Harris,1,Knees Production,015,Chouteau,Wildcat Chouteau,47.73174,-111.39606,,,other,dry,plug,,,,1952-08-22,,1895,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05008,Walker #1,Walker,#1,California Syndicate,015,Chouteau,Wildcat Chouteau,47.7341,-111.01426,,,other,dry,plug,,,,1929-06-26,,1500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05010,Orville Gray 12B-19,Orville Gray,12B-19,Gering & Jantz,015,Chouteau,Wildcat Chouteau,47.73579,-111.02556,,,other,dry,plug,,,,1964-04-07,,1510,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05011,Rominger 6-18,Rominger,6-18,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.74762,-111.01884,,,other,dry,plug,,,,1963-11-11,,1493,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05012,R. Rominger 11B-24,R. Rominger,11B-24,"Chamberlain, Virgil R.",015,Chouteau,Wildcat Chouteau,47.73588,-111.04139,,,other,dry,plug,,,,1964-03-25,,1477,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05013,Good 1,Good,1,United Petroleum & Mining,015,Chouteau,Wildcat Chouteau,47.75433,-111.26513,,,other,dry,plug,,,,1952-05-17,,3795,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05014,NICHOLS 1,NICHOLS,1,Transcontinental Oil Corporation,015,Chouteau,Wildcat Chouteau,47.76988,-110.60253,,,other,dry,plug,,,,1922-12-01,,2970,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05015,Chris Nelson 1,Chris Nelson,1,Gulf Oil Corporation,015,Chouteau,Wildcat Chouteau,47.8528,-110.89921,,,other,dry,plug,,,,1957-09-27,,3750,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05016,George Gray 1,George Gray,1,Cardinal Petroleum,015,Chouteau,Wildcat Chouteau,47.85266,-111.07101,,,other,dry,plug,,,,1964-12-05,,1774,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05017,Wanda Waskie 1,Wanda Waskie,1,Bay Houston Towing Co.,015,Chouteau,Wildcat Chouteau,47.86047,-109.73197,,,other,dry,plug,,,,1959-09-04,,4549,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05018,Macdonald 13 C-2,Macdonald,13 C-2,"Minzel, Irvin Etal",015,Chouteau,Wildcat Chouteau,47.87025,-111.32418,,,other,dry,plug,,,,1964-11-25,,1911,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05019,Rossmiller 1,Rossmiller,1,Rossmiller Bros,015,Chouteau,Wildcat Chouteau,47.87678,-111.33585,,,other,dry,plug,,,,1956-03-20,,2005,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05020,L.W. MacDonald 1,L.W. MacDonald,1,Gatzmeier Etal,015,Chouteau,Wildcat Chouteau,47.8996,-110.39517,,,other,dry,plug,,,,1951-07-30,,2925,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05021,Maurer 1,Maurer,1,"Rossmiller, Duard & Elmer Rossmiller",015,Chouteau,Wildcat Chouteau,47.90302,-111.2994,,,other,dry,plug,,,,1957-07-15,,1957,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05022,Garretson 1,Garretson,1,McPherson,015,Chouteau,Wildcat Chouteau,47.91519,-110.88156,,,other,dry,plug,,,,1924-07-01,,2160,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05023,State 1,State,1,Hager-Stevenson Oil Co.,015,Chouteau,Wildcat Chouteau,47.9179,-110.57697,,,other,dry,plug,,,,1922-12-01,,2130,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05024,Lester Robinson 1,Lester Robinson,1,"Rossmiller, Duard",015,Chouteau,Wildcat Chouteau,47.92834,-111.3425,,,other,dry,plug,,,,1959-10-27,,2040,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05025,HUEBSCHWARTEN 2,HUEBSCHWARTEN 2,,Ohio Oil Company,015,Chouteau,Sherard,47.92843,-109.55271,,,gas,plugged,plug,,,,1923-12-16,,2963,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05026,Huebschwerlen 1-17,Huebschwerlen,1-17,NorthWestern Corporation,015,Chouteau,Sherard,47.92843,-109.55509,,,gas,active,well,,,,1923-09-05,,2765,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05027,Fultz-Wilson 1,Fultz-Wilson,1,Swift Royalty,015,Chouteau,Wildcat Chouteau,47.93509,-110.23226,,,other,dry,plug,,,,1964-08-12,,2885,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05028,FULTZ 1,FULTZ,1,Marena Oil Co.,015,Chouteau,Wildcat Chouteau,47.93237,-110.21961,,,water_supply,active,ws,,,,1948-09-27,,2910,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05029,Towner 1,Towner,1,$20 Bill Syndicate,015,Chouteau,Wildcat Chouteau,47.93583,-110.57303,,,other,dry,plug,,,,1923-04-22,,2378,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05030,FEDERAL 1-C,FEDERAL 1-C,,"Ocean Energy, Inc.",015,Chouteau,Sherard,47.93723,-109.56441,,,gas,plugged,plug,,,,1959-11-12,,1957,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05031,ONSTEAD 1,ONSTEAD,1,Hunley Etal,015,Chouteau,Wildcat Chouteau,47.94586,-111.11008,,,water_supply,active,ws,,,,1950-01-05,,3947,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05032,SHAW 1,SHAW,1,"Rossmiller, Duard & Elmer Rossmiller",015,Chouteau,Wildcat Chouteau,47.9576,-111.07812,,,water_supply,plugged,plug,,,,1963-03-03,,2300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05033,LEHFELT 2,LEHFELT 2,,Texas Pacific Coal & Oil Co.,015,Chouteau,Sherard,47.96606,-109.55951,,,other,dry,plug,,,,1931-05-06,,1358,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05034,ROSSMILLER 1,ROSSMILLER 1,,Hunley Etal,015,Chouteau,Buffalo Flat,47.98091,-111.32358,,,other,dry,plug,,,,1952-03-20,,3900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05035,Lippard 1,Lippard,1,"DeKalb Agric. Assoc., Inc.",015,Chouteau,Wildcat Chouteau,47.98938,-110.42564,,,other,dry,plug,,,,1955-12-14,,3114,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05036,JOHNSON 1,JOHNSON 1,,Security Petroleum Corp.,015,Chouteau,Buffalo Flat,48.00113,-111.30163,,,other,dry,plug,,,,1940-08-14,,2260,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05037,Well #1,Well,#1,United Oil and Refining Co.,015,Chouteau,Wildcat Chouteau,48.0138,-110.28762,,,other,dry,plug,,,,1931-12-01,,800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05038,Bartlett 1,Bartlett,1,"Hodge, T.F. & Assoc",015,Chouteau,Wildcat Chouteau,48.05992,-110.82851,,,other,dry,plug,,,,1953-11-10,,2750,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05039,MAXWELL 2,MAXWELL 2,,Utah Southern Oil,015,Chouteau,Little Creek,48.07419,-110.05256,,,other,dry,plug,,,,1949-03-28,,670,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05040,Maxwell 1,Maxwell,1,Utah Southern Oil,015,Chouteau,Little Creek,48.0752,-110.03415,,,other,dry,plug,,,,1949-03-11,,600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05041,MAXWELL 3,MAXWELL 3,,Utah Southern Oil,015,Chouteau,Little Creek,48.07571,-110.05841,,,other,dry,plug,,,,1953-09-09,,3670,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05042,Shepherd 1,Shepherd,1,Texaco Exploration and Production Inc.,015,Chouteau,Wildcat Chouteau,48.07693,-111.33981,,,other,dry,plug,,,,1944-10-04,,2068,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05043,MIKE LABUDA 1,MIKE LABUDA 1,,Utah Southern Oil,015,Chouteau,Little Creek,48.0776,-110.0836,,,other,dry,plug,,,,1948-11-18,,622,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05044,Grant Carpenter #1,Grant Carpenter,#1,"Spencer, Milton",015,Chouteau,Wildcat Chouteau,48.08162,-110.81773,,,other,dry,plug,,,,1953-10-21,,2773,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05045,Lennington #1,Lennington,#1,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.08702,-110.7825,,,other,dry,plug,,,,1953-11-14,,2788,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05046,Kaun 8-11-P,Kaun,8-11-P,General Petroleum,015,Chouteau,Wildcat Chouteau,48.10414,-111.32093,,,other,dry,plug,,,,1951-01-01,,4235,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05047,Olaf Olson 1,Olaf Olson,1,Hodge-Smith-Hodge,015,Chouteau,Wildcat Chouteau,48.10515,-110.80426,,,other,dry,plug,,,,1954-01-10,,2729,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05048,KUEST 1,KUEST 1,,Utah Southern Oil,015,Chouteau,Little Creek,48.1293,-110.0138,,,other,dry,plug,,,,1951-10-20,,858,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05050,Flack 1,Flack,1,Williston Oil & Gas,015,Chouteau,Wildcat Chouteau,48.19764,-110.24692,,,other,dry,plug,,,,1931-10-02,,2867,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05051,Hazel Lorenzen 1,Hazel Lorenzen,1,"Bluebaugh, G. S., Etal",015,Chouteau,Wildcat Chouteau,48.20509,-110.54941,,,other,dry,plug,,,,1954-08-30,,3188,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05052,Kenny 1,Kenny,1,Bohy Oil,015,Chouteau,Wildcat Chouteau,48.23974,-110.53072,,,other,dry,plug,,,,1928-07-01,,600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05103,Harold Walker 1,Harold Walker,1,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.77181,-111.06294,,,other,dry,plug,,,,1965-10-16,,1738,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05104,Gray 1,Gray,1,"Rossmiller, Duard & Elmer Rossmiller",015,Chouteau,Wildcat Chouteau,47.74778,-110.98581,,,other,dry,plug,,,,1966-08-04,,400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05105,Gray 1-A,Gray,1-A,"Rossmiller, Duard & Elmer Rossmiller",015,Chouteau,Wildcat Chouteau,47.74778,-110.98564,,,other,dry,plug,,,,1966-08-15,,1371,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05106,Crawford 1,Crawford,1,"Rossmiller, Duard",015,Chouteau,Wildcat Chouteau,47.76185,-111.05125,,,other,dry,plug,,,,1966-07-02,,1517,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05107,State 1,State,1,"Rossmiller, Duard & Elmer Rossmiller",015,Chouteau,Wildcat Chouteau,47.75499,-110.98041,,,other,dry,plug,,,,1966-12-20,,1425,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05108,JUEDEMAN GRA<>1,JUEDEMAN GRA<>1,,"Juedeman, R.F. Etal",015,Chouteau,Wildcat Chouteau,47.72997,-110.03664,,,water_supply,active,ws,,,,1966-11-01,,2890,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-05163,Urton 1,Urton,1,Northfield Reliance Oil Co.,015,Chouteau,Wildcat Chouteau,47.99554,-111.2392,,,other,dry,plug,,,,1923-05-01,,2750,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-08002,A-29-13-16-CD,A-29-13-16-CD,,USGS,015,Chouteau,Wildcat Chouteau,48.26442,-110.04939,,,test,plugged,plug,,,,,,215,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-08003,A-29-13-21-AA 2,A-29-13-21-AA 2,,USGS,015,Chouteau,Wildcat Chouteau,48.26079,-110.04395,,,test,plugged,plug,,,,,,210,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-08004,A-29-13-22 AB,A-29-13-22 AB,,USGS,015,Chouteau,Wildcat Chouteau,48.26079,-110.03311,,,test,plugged,plug,,,,,,400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-08005,A-29-13-22 BB,A-29-13-22 BB,,USGS,015,Chouteau,Wildcat Chouteau,48.26079,-110.03853,,,test,plugged,plug,,,,,,255,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-08006,A-29-13-23 BB,A-29-13-23 BB,,USGS,015,Chouteau,Wildcat Chouteau,48.26081,-110.01678,,,test,plugged,plug,,,,,,280,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-08007,Geraldine Water Well,Geraldine Water Well,,No Bonded Operator,015,Chouteau,Wildcat Chouteau,47.59958,-110.26051,,,water_supply,active,ws,,,,,,1953,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-08008,Unknown Unknown,Unknown,Unknown,Unknown,015,Chouteau,HARDPAN AREA,48.06423,-111.38578,,,gas,plugged,plug,,,,,,656,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21001,Wolovnik 1,Wolovnik,1,Baker O Seldon,015,Chouteau,Wildcat Chouteau,47.82103,-111.02744,,,other,dry,plug,,,,1967-06-21,,1735,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21002,Charlson 1,Charlson,1,Baker O Seldon,015,Chouteau,Wildcat Chouteau,47.82098,-111.05722,,,other,dry,plug,,,,1967-07-12,,1723,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21003,Knudson 1,Knudson,1,Cardinal Petroleum,015,Chouteau,Wildcat Chouteau,47.73207,-110.71724,,,other,dry,plug,,,,1967-07-01,,3672,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21004,IX Ranch 1-18,IX Ranch,1-18,Mesa Operating Limited Partnership,015,Chouteau,Wildcat Chouteau,48.00729,-109.84377,,,other,dry,plug,,,,1967-08-09,,1900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21005,I X RANCH 1-22,I X RANCH,1-22,Comanche Drilling Company,015,Chouteau,Little Creek,48.07637,-109.90324,,,other,dry,plug,,,,1967-08-15,,1900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21006,FEDERAL 34-2,FEDERAL 34-2,,"High Crest Oils, Inc.",015,Chouteau,"Sherard, Area",47.96737,-109.6441,,,test,plugged,plug,,,,1967-09-30,,2301,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21010,Federal M-1496 30-1,Federal M-1496,30-1,"High Crest Oils, Inc.",015,Chouteau,Wildcat Chouteau,47.98245,-109.59539,,,test,plugged,plug,,,,1967-08-26,,2095,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21011,IX RANCH 1-8,IX RANCH 1-8,,Comanche Drilling Company,015,Chouteau,Little Creek,48.10938,-109.95198,,,test,plugged,plug,,,,1967-08-19,,1498,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21012,COWAN 21-1,COWAN 21-1,,Norfolk Energy Inc.,015,Chouteau,Camp Creek,48.2607,-109.91915,,,test,plugged,plug,,,,1967-09-05,,1620,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21019,Roger Williams 1-14,Roger Williams,1-14,Union Texas Petroleum Corporation,015,Chouteau,Wildcat Chouteau,48.00729,-109.7627,,,other,dry,plug,,,,1967-09-05,,1606,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21020,Godfrey 1,Godfrey,1,Union Texas Petroleum Corporation,015,Chouteau,Wildcat Chouteau,47.94852,-109.69938,,,gas,plugged,plug,,,,1967-10-13,,860,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21022,MCLEISH 1,MCLEISH 1,,Montana Power Company,015,Chouteau,"Sherard, Area",47.98911,-109.6387,,,other,dry,plug,,,,1967-09-21,,4264,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21023,Beeler 1,Beeler,1,Union Texas Petroleum Corporation,015,Chouteau,Wildcat Chouteau,47.86413,-109.76414,,,other,dry,plug,,,,1967-09-09,,1200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21024,Rapp-Brown 1,Rapp-Brown,1,Union Texas Petroleum Corporation,015,Chouteau,Wildcat Chouteau,47.83233,-109.62591,,,other,dry,plug,,,,1967-10-03,,3182,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21025,LAWISEN 15-1,LAWISEN 15-1,,"High Crest Oils, Inc.",015,Chouteau,Camp Creek,48.26793,-109.89745,,,test,plugged,plug,,,,1967-09-14,,1605,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21026,L.M. Faber 1,L.M. Faber,1,General Crude Etal,015,Chouteau,Wildcat Chouteau,48.09068,-109.72098,,,other,dry,plug,,,,1967-10-15,,4667,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21027,Energy Government 1-28,Energy Government,1-28,Montana Power Company,015,Chouteau,Bullwacker,48.0617,-109.54771,,,gas,plugged,plug,,,,1967-12-04,,2500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21029,Lang IX Ranch 1-13,Lang IX Ranch,1-13,Mesa Operating Limited Partnership,015,Chouteau,Wildcat Chouteau,48.01125,-109.86568,,,other,dry,plug,,,,1967-12-21,,1500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21030,IX Ranch 1-17,IX Ranch,1-17,Mesa Operating Limited Partnership,015,Chouteau,Wildcat Chouteau,48.00746,-109.82758,,,other,dry,plug,,,,1968-02-09,,1506,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21031,IX Ranch 1-7,IX Ranch,1-7,Mesa Operating Limited Partnership,015,Chouteau,Wildcat Chouteau,48.01817,-109.83836,,,other,dry,plug,,,,1968-02-16,,1457,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21032,Balazic 9-10,Balazic,9-10,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.19636,-110.03277,,,other,dry,plug,,,,1968-01-19,,3260,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21033,STATE 19-8,STATE 19-8,,"High Crest Oils, Inc.",015,Chouteau,Camp Creek,48.26077,-109.97332,,,other,dry,plug,,,,1968-02-15,,1620,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21034,WORKS 15-24,WORKS 15-24,,Montana Power Company,015,Chouteau,Camp Creek,48.24917,-109.85281,,,other,dry,plug,,,,1968-03-05,,4122,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21035,STATE 2-9,STATE 2-9,,"High Crest Oils, Inc.",015,Chouteau,Camp Creek,48.29323,-109.88656,,,other,dry,plug,,,,1968-02-23,,80,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21036,STATE 2-9X,STATE 2-9X,,"High Crest Oils, Inc.",015,Chouteau,Camp Creek,48.29277,-109.87027,,,other,dry,plug,,,,1968-02-21,,1600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21037,HETTRICK 8-8,HETTRICK 8-8,,Montana Power Company,015,Chouteau,Camp Creek,48.2862,-109.9341,,,other,dry,plug,,,,1968-03-17,,3675,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21038,STATE 5-10,STATE 5-10,,"High Crest Oils, Inc.",015,Chouteau,Camp Creek,48.29293,-109.95174,,,other,dry,plug,,,,1968-03-13,,1450,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21039,Rossmiller 1,Rossmiller,1,"Rossmiller, Duard & Elmer Rossmiller",015,Chouteau,Wildcat Chouteau,47.99296,-111.25728,,,other,dry,plug,,,,1968-05-29,,2358,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21040,Rutledge 1-33,Rutledge,1-33,Comanche Drilling Company,015,Chouteau,Wildcat Chouteau,47.88042,-109.93035,,,other,dry,plug,,,,1968-05-10,,1800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21041,Paul Onstad 4D-34,Paul Onstad,4D-34,Comanche Drilling Company,015,Chouteau,Wildcat Chouteau,47.97077,-111.21264,,,other,dry,plug,,,,1970-07-13,,4320,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21042,F. McNaughton 1,F. McNaughton,1,Comanche Drilling Company,015,Chouteau,Wildcat Chouteau,47.54924,-109.96257,,,other,dry,plug,,,,1968-10-14,,2709,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21043,Strand 13-10,Strand,13-10,Rapp Oil Corporation,015,Chouteau,Wildcat Chouteau,47.49727,-110.2015,,,water_supply,active,ws,,,,1969-07-04,,1999,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21044,"D. Strand ""E"" 15X-22","D. Strand ""E""",15X-22,Rapp Oil Corporation,015,Chouteau,Wildcat Chouteau,47.46844,-110.19019,,,other,dry,plug,,,,1969-07-19,,2401,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21045,Gov't. 2692-A 1-5,Gov't. 2692-A,1-5,Texas Pacific Coal & Oil Co.,015,Chouteau,Wildcat Chouteau,47.78886,-109.70644,,,other,dry,plug,,,,1969-08-08,,1003,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21046,M. Watson 16-15,M. Watson,16-15,Rapp Oil Corporation,015,Chouteau,Wildcat Chouteau,47.65675,-110.55921,,,other,dry,plug,,,,1969-07-28,,1903,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21047,EMBLTON 13-17,EMBLTON,13-17,Rapp Oil Corporation,015,Chouteau,Wildcat Chouteau,47.74486,-110.49033,,,water_supply,active,ws,,,,1969-08-04,,2280,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21048,USA 1-18,USA,1-18,Texas Pacific Coal & Oil Co.,015,Chouteau,Wildcat Chouteau,47.85016,-109.59376,,,other,dry,plug,,,,1969-08-04,,1675,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21049,O'Hara 5-23,O'Hara,5-23,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.73645,-110.5532,,,other,dry,plug,,,,1969-08-13,,2410,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21050,Warrham 14-20,Warrham,14-20,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.64226,-110.7402,,,other,dry,plug,,,,1969-08-19,,1800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21051,L Strand 15-31,L Strand,15-31,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.43902,-110.38292,,,other,dry,plug,,,,1969-09-03,,2451,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21052,L. Strand 15,L. Strand,15,Rapp Oil Corporation,015,Chouteau,Wildcat Chouteau,47.43994,-110.31781,,,other,dry,plug,,,,1969-09-14,,2335,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21053,Ranch 18-26-15,Ranch,18-26-15,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,48.0077,-109.84377,,,other,dry,plug,,,,1969-11-12,,1310,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21054,Schmidt-Smith 4-10,Schmidt-Smith,4-10,Rapp Oil Corporation,015,Chouteau,Wildcat Chouteau,47.42974,-110.31766,,,other,dry,plug,,,,1969-10-03,,2332,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21055,Strand 11-23,Strand,11-23,Rapp Oil Corporation,015,Chouteau,Wildcat Chouteau,47.47206,-110.29033,,,other,dry,plug,,,,1969-10-14,,2300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21056,I X Ranch 15-32,I X Ranch,15-32,"Watkins, Robert M.",015,Chouteau,Wildcat Chouteau,48.04705,-109.82213,,,other,dry,plug,,,,1969-11-24,,1521,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21057,IX Ranch 6-9,IX Ranch,6-9,"Spectrum Energy, Inc.",015,Chouteau,Wildcat Chouteau,48.02569,-109.80597,,,other,dry,plug,,,,1969-12-01,,2097,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21058,State 4-29,State,4-29,"Spectrum Energy, Inc.",015,Chouteau,Wildcat Chouteau,47.98556,-109.833,,,other,dry,plug,,,,1969-12-09,,1337,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21059,Sorenson 4-1,Sorenson,4-1,"High Crest Oils, Inc.",015,Chouteau,Wildcat Chouteau,48.12738,-110.19465,,,other,dry,plug,,,,1970-01-07,,2965,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21060,IX Ranch 10-8,IX Ranch,10-8,Petroleum Engineering & Management Corp.,015,Chouteau,Little Creek,48.10973,-109.95145,,,gas,plugged,plug,,,,1970-02-09,,1150,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21062,State 2-26,State,2-26,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.55226,-110.79899,,,other,dry,plug,,,,1970-04-12,,1300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21063,First Trust Co Of MT 1,First Trust Co Of MT,1,"Rossmiller, Duard",015,Chouteau,Wildcat Chouteau,47.71425,-111.10024,,,other,dry,plug,,,,1970-09-20,,1378,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21064,Bar Z Ranch 4-18,Bar Z Ranch,4-18,Montana Power Company,015,Chouteau,Wildcat Chouteau,47.50124,-110.76589,,,other,dry,plug,,,,1970-11-17,,1341,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21065,Vielleux 1,Vielleux,1,Bridger Canyon Oil Co.,015,Chouteau,Wildcat Chouteau,47.92145,-110.79137,,,other,dry,plug,,,,1971-06-22,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21067,Olson 1,Olson,1,Batts Oil And Gas Corp.,015,Chouteau,Wildcat Chouteau,47.62113,-109.86039,,,other,dry,plug,,,,1971-07-07,,2315,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21068,State 1,State,1,Bridger Canyon Oil Co.,015,Chouteau,Wildcat Chouteau,47.87514,-110.77967,,,other,dry,plug,,,,1971-06-26,,1945,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21069,Graham 1,Graham,1,Bridger Canyon Oil Co.,015,Chouteau,Wildcat Chouteau,47.93946,-110.59458,,,other,dry,plug,,,,1971-06-29,,2041,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21070,MOES 1-8,MOES 1-8,,"Inter-Tech Resources, Inc.",015,Chouteau,Bullwacker,47.77436,-109.8232,,,other,dry,plug,,,,,,,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21073,W.R. WEAVER1-31,W.R. WEAVER1-31,,"Inter-Tech Resources, Inc.",015,Chouteau,"Sherard, Area",47.96378,-109.72157,,,other,dry,plug,,,,1971-07-22,,1464,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21074,Govt. Taylor 1-6,Govt. Taylor,1-6,"Inter-Tech Resources, Inc.",015,Chouteau,Wildcat Chouteau,47.79415,-109.85208,,,other,dry,plug,,,,1971-07-29,,1600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21076,Bronec 1,Bronec,1,OXY USA Inc.,015,Chouteau,Wildcat Chouteau,47.58778,-109.89723,,,other,dry,plug,,,,1971-08-09,,2390,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21077,Edward W. Moes 2-8,Edward W. Moes,2-8,"Inter-Tech Resources, Inc.",015,Chouteau,Wildcat Chouteau,47.77698,-109.82318,,,other,dry,plug,,,,1971-08-08,,1504,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21078,Yirsa 1-24,Yirsa,1-24,"Inter-Tech Resources, Inc.",015,Chouteau,Wildcat Chouteau,47.90603,-109.86565,,,other,dry,plug,,,,1971-08-18,,2122,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21079,Frank Gasvoda 1-10,Frank Gasvoda,1-10,"Inter-Tech Resources, Inc.",015,Chouteau,Wildcat Chouteau,47.9347,-109.77834,,,other,dry,plug,,,,1971-08-31,,2152,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21080,Osterman Bros. 1-4,Osterman Bros.,1-4,"Inter-Tech Resources, Inc.",015,Chouteau,Wildcat Chouteau,47.953,-109.93589,,,other,dry,plug,,,,1971-09-12,,1106,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21081,FEDERAL 11-28,FEDERAL 11-28,,"Wise, William, F.",015,Chouteau,"Sherard, Area",47.97827,-109.67793,,,other,dry,plug,,,,1971-09-19,,4254,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21082,U.S. 10-29,U.S.,10-29,NorthWestern Corporation,015,Chouteau,Sherard,47.97812,-109.56339,,,gas,active,well,,,,1971-09-30,,1670,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21083,Federal M 1516 11-10,Federal M 1516,11-10,"Wise, William, F.",015,Chouteau,Wildcat Chouteau,47.93453,-109.65382,,,other,dry,plug,,,,1971-10-11,,1685,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21086,Weaver 2-28,Weaver,2-28,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06623,-109.66713,,,gas,shut_in,well,,,,1972-01-16,,2043,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21087,WEAVER 1-25,WEAVER,1-25,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.06533,-109.61058,,,other,dry,plug,,,,1972-01-09,,2220,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21088,J.M. Humphrey 11-3,J.M. Humphrey,11-3,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.76911,-111.06157,,,other,dry,plug,,,,1971-10-10,,1628,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21089,U.S. M1506 16-29,U.S. M1506,16-29,"Wise, William, F.",015,Chouteau,Wildcat Chouteau,47.88822,-109.55842,,,other,dry,plug,,,,1971-10-28,,1589,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21090,FEDERAL 7-9,FEDERAL 7-9,,"Wise, William, F.",015,Chouteau,"Sherard, Area",48.0259,-109.54158,,,other,dry,plug,,,,1971-11-08,,2221,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21094,FEDERAL 23-9,FEDERAL,23-9,"Wise, William, F.",015,Chouteau,Sherard,47.93504,-109.54497,,,other,dry,plug,,,,1972-06-02,,2302,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21095,Vischer 12-5,Vischer,12-5,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.76562,-111.04581,,,test,plugged,plug,,,,1972-03-19,,1655,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21096,Han 22-23,Han,22-23,"Wise, William, F.",015,Chouteau,Wildcat Chouteau,47.9054,-109.62756,,,other,dry,plug,,,,1972-03-26,,1744,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21097,U.S. 1509 25-18,U.S. 1509,25-18,"Wise, William, F.",015,Chouteau,Wildcat Chouteau,47.9223,-109.5911,,,other,dry,plug,,,,1972-04-07,,1800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21098,MCLEISH 11-6,MCLEISH 11-6,,Montana Power Company,015,Chouteau,Sherard,47.94928,-109.59106,,,gas,plugged,plug,,,,1972-04-13,,1446,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21099,MCLEISH 4-26,MCLEISH 4-26,,Montana Power Company,015,Chouteau,"Sherard, Area",47.98404,-109.63736,,,other,dry,plug,,,,1972-04-09,,2005,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21109,Strand 26-14,Strand,26-14,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.45534,-110.30047,,,other,dry,plug,,,,1972-04-09,,2575,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21110,Leroy Strand 20-4,Leroy Strand,20-4,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.47972,-110.37123,,,other,dry,plug,,,,1972-04-15,,2612,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21112,Peggy Lee Blyth 31-11,Peggy Lee Blyth,31-11,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.7042,-110.37799,,,other,dry,plug,,,,1972-04-22,,2396,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21119,Kotthoff 34-5,Kotthoff,34-5,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.53368,-110.57589,,,test,plugged,plug,,,,1972-04-28,,2270,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21120,Kane Norwood 1-19,Kane Norwood,1-19,Comanche Drilling Company,015,Chouteau,Wildcat Chouteau,48.0773,-109.71172,,,other,dry,plug,,,,1972-05-08,,2207,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21121,Elk Run Ranch 14-16,Elk Run Ranch,14-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.49001,-110.6637,,,other,dry,plug,,,,1972-05-15,,3000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21122,Kotthoff 34-5 X,Kotthoff,34-5 X,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.53368,-110.57584,,,other,dry,plug,,,,1972-05-07,,2270,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21123,LE FURGEY 1,LE FURGEY,1,Comanche Drilling Company,015,Chouteau,Wildcat Chouteau,48.06107,-110.57199,,,other,dry,plug,,,,1972-05-20,,2633,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21125,State 17 24-16,State 17,24-16,NorthWestern Corporation,015,Chouteau,Sherard,47.92355,-109.54626,,,gas,active,well,,,,1972-06-08,,2206,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21126,U.S. 39-21,U.S.,39-21,"Wise, William, F.",015,Chouteau,Wildcat Chouteau,47.91155,-109.53694,,,other,dry,plug,,,,1972-10-16,,1760,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21127,Lippert 9-18,Lippert,9-18,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.00862,-110.87241,,,other,dry,plug,,,,1972-07-04,,2500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21128,Higgens 1,Higgens,1,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,48.0705,-111.01291,,,other,dry,plug,,,,1972-07-08,,5613,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21129,STATE 1-30,STATE,1-30,Montana Power Company,015,Chouteau,Little Creek,48.07198,-109.96962,,,gas,plugged,plug,,,,1972-10-02,,1608,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21130,STATE 1-32,STATE,1-32,Universal Resources Corporation,015,Chouteau,Little Creek,48.05621,-109.94966,,,other,dry,plug,,,,1972-08-01,,1457,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21131,Fee 11-34,Fee,11-34,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,48.05029,-110.56118,,,other,dry,plug,,,,1972-08-17,,2950,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21132,HENDERSON 75-7,HENDERSON 75-7,,"Wise, William, F.",015,Chouteau,"Sherard, Area",48.02525,-109.59155,,,other,dry,plug,,,,1972-11-19,,2805,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21133,COWAN 2-24,COWAN 2-24,,Cowan & Son,015,Chouteau,Laredo,48.25987,-109.9801,,,gas,active,well,,,,1972-10-04,,1817,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21134,Cowan 1-25,Cowan,1-25,Love Oil Co Inc.,015,Chouteau,Wildcat Chouteau,48.24537,-109.98015,,,other,dry,plug,,,,1972-09-04,,1470,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21135,Hagen 1-28,Hagen,1-28,Mountain States Resources Inc,015,Chouteau,Laredo,48.24269,-110.05479,,,gas,plugged,plug,,,,1972-10-04,,1011,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21136,OLSON 1-32,OLSON,1-32,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.05072,-109.56967,,,other,dry,plug,,,,1972-10-28,,3195,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21137,KANE 1-21,KANE,1-21,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.07931,-109.67201,,,other,dry,plug,,,,1972-11-08,,1404,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21139,Faber 1-29,Faber,1-29,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06786,-109.6969,,,gas,shut_in,well,,,,1972-10-17,,2951,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21140,FABER 4-31,FABER,4-31,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.05009,-109.71868,,,other,dry,plug,,,,1972-10-25,,2445,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21141,IX Ranch B 1-22-B,IX Ranch B,1-22-B,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07725,-109.77874,,,gas,active,well,,,,1972-12-03,,2225,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21142,IX Ranch (1-1104-1) 1-28-A,IX Ranch (1-1104-1),1-28-A,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06261,-109.79718,,,gas,active,well,,,,1972-11-28,,2354,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21143,Tribal 1-2,Tribal,1-2,Love Oil Co Inc.,015,Chouteau,Wildcat Chouteau,48.29705,-110.01127,,,other,dry,plug,,,,1972-11-19,,1500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21144,State 1-14,State,1-14,Industrial Fuels,015,Chouteau,Wildcat Chouteau,48.01361,-109.89603,,,other,dry,plug,,,,1972-11-05,,1483,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21145,State 1-12,State,1-12,Industrial Fuels,015,Chouteau,Wildcat Chouteau,48.01903,-109.86535,,,other,dry,plug,,,,1972-11-08,,1426,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21146,Federal 1-11,Federal,1-11,Love Oil Co Inc.,015,Chouteau,Wildcat Chouteau,48.28251,-110.1416,,,other,dry,plug,,,,1972-11-22,,1070,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21147,USA Chippewa Cree 1-1,USA Chippewa Cree,1-1,Love Oil Co Inc.,015,Chouteau,Wildcat Chouteau,48.30328,-109.97997,,,other,dry,plug,,,,1972-11-04,,1239,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21148,Tribal Brown 1-12,Tribal Brown,1-12,"Lorne Resources, Inc.",015,Chouteau,Laredo,48.27974,-109.98003,,,gas,plugged,plug,,,,1972-11-06,,1305,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21149,Jappe 1-11,Jappe,1-11,Love Oil Co Inc.,015,Chouteau,Wildcat Chouteau,47.78347,-109.76414,,,other,dry,plug,,,,1972-11-13,,1684,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21150,Jirsa 1-9,Jirsa,1-9,Love Oil Co Inc.,015,Chouteau,Wildcat Chouteau,47.86753,-109.80175,,,other,dry,plug,,,,1972-11-09,,1396,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21151,Fry 1-24,Fry,1-24,Love Oil Co Inc.,015,Chouteau,Wildcat Chouteau,47.81763,-109.86231,,,other,dry,plug,,,,1972-11-19,,1400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21152,State 1-36,State,1-36,Love Oil Co Inc.,015,Chouteau,Wildcat Chouteau,47.79675,-109.87435,,,other,dry,plug,,,,1972-11-12,,1400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21153,Gasdova 1-11,Gasdova,1-11,Love Oil Co Inc.,015,Chouteau,Wildcat Chouteau,47.94116,-109.89289,,,other,dry,plug,,,,1972-11-09,,1400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21154,Kane (1-1117-1) 1-21X,Kane (1-1117-1),1-21X,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07931,-109.67189,,,gas,active,well,,,,1972-11-15,,2256,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21155,Tadevick 24-7,Tadevick,24-7,"Tanner, G.H.",015,Chouteau,Wildcat Chouteau,47.65009,-110.3935,,,other,dry,plug,,,,1973-01-28,,2381,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21156,BIRKELAND 1-16,BIRKELAND,1-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.68575,-110.77206,,,water_supply,active,ws,,,,1973-04-02,,1803,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21157,KATZENBE<>29-16,KATZENBE<>29-16,,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.62801,-110.85777,,,water_supply,active,ws,,,,1973-04-14,,1470,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21158,Lee A. Booth 11-13,Lee A. Booth,11-13,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.67207,-110.68087,,,other,dry,plug,,,,1973-06-20,,1915,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21159,Aznoe 3-16,Aznoe,3-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.77275,-110.68628,,,other,dry,plug,,,,1973-03-29,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21160,State High Crest 32-13,State High Crest,32-13,"Tanner, G.H.",015,Chouteau,Wildcat Chouteau,47.61333,-110.49069,,,other,dry,plug,,,,1973-02-04,,2366,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21161,State High Crest 10-13,State High Crest,10-13,"Tanner, G.H.",015,Chouteau,Wildcat Chouteau,47.58511,-110.31957,,,other,dry,plug,,,,1973-02-15,,2550,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21162,K. EDWARDS 1,K. EDWARDS 1,,Skelly Oil,015,Chouteau,Wildcat Chouteau,48.27378,-110.37224,,,water_supply,active,ws,,,,1973-02-15,,848,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21163,State 1-36,State,1-36,Skelly Oil,015,Chouteau,Wildcat Chouteau,48.23029,-110.38309,,,other,dry,plug,,,,1973-02-17,,859,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21164,Ventures 1,Ventures,1,Skelly Oil,015,Chouteau,Wildcat Chouteau,48.25183,-110.31804,,,other,dry,plug,,,,1973-02-22,,790,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21165,Ernest Peterson 1,Ernest Peterson,1,Skelly Oil,015,Chouteau,Wildcat Chouteau,48.28807,-110.32899,,,other,dry,plug,,,,1973-02-20,,890,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21166,Buchanan 32-15,Buchanan,32-15,"Tanner, G.H.",015,Chouteau,Wildcat Chouteau,47.52669,-110.35125,,,other,dry,plug,,,,1973-02-19,,1900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21167,State Highcrest 36-1,State Highcrest,36-1,"Tanner, G.H.",015,Chouteau,Wildcat Chouteau,47.5377,-110.26115,,,other,dry,plug,,,,1973-02-24,,1868,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21168,STRAND 7-4,STRAND 7-4,,"Webb Resources, Inc.",015,Chouteau,Wildcat Chouteau,47.5107,-110.1389,,,water_supply,active,ws,,,,1973-03-09,,2672,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21169,Harold Braun 1,Harold Braun,1,Skelly Oil,015,Chouteau,Wildcat Chouteau,48.21584,-110.25142,,,other,dry,plug,,,,1973-03-07,,902,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21170,Raymond Livers 1,Raymond Livers,1,Skelly Oil,015,Chouteau,Wildcat Chouteau,48.20918,-110.18656,,,other,dry,plug,,,,1973-03-09,,961,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21171,Sherer 1,Sherer,1,Skelly Oil,015,Chouteau,Wildcat Chouteau,48.29497,-110.25284,,,other,dry,plug,,,,1973-02-27,,862,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21173,Christofferson 1,Christofferson,1,Skelly Oil,015,Chouteau,Wildcat Chouteau,48.22277,-110.30709,,,other,dry,plug,,,,1973-03-02,,825,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21174,Dean Strand 33-4,Dean Strand,33-4,"Webb Resources, Inc.",015,Chouteau,Wildcat Chouteau,47.45076,-110.22208,,,other,dry,plug,,,,1973-03-03,,2802,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21175,Leroy Strand 27-16,Leroy Strand,27-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.46193,-110.43025,,,other,dry,plug,,,,1973-03-05,,2849,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21176,J M MURP<>34-12,J M MURP<>34-12,,"Tanner, G.H.",015,Chouteau,Wildcat Chouteau,47.53055,-110.44826,,,water_supply,active,ws,,,,1973-03-13,,2425,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21177,STATE-HIG<>15-6,STATE-HIG<>15-6,,"Tanner, G.H.",015,Chouteau,Wildcat Chouteau,47.57795,-110.44365,,,water_supply,active,ws,,,,1973-03-08,,1966,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21178,Little 17-16,Little,17-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.5713,-110.09125,,,other,dry,plug,,,,1973-08-17,,2444,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21179,Cowan 21-2X,Cowan,21-2X,NorthWestern Corporation,015,Chouteau,Camp Creek,48.25979,-109.9178,,,gas,plugged,plug,,,,1973-03-23,,1394,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21180,Leroy Strand 21-13,Leroy Strand,21-13,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.46887,-110.34982,,,other,dry,plug,,,,1973-03-20,,2750,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21181,Robertson Ranch Co. 27-16,Robertson Ranch Co.,27-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.5399,-110.55866,,,other,dry,plug,,,,1973-06-27,,2280,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21182,Katzenberger Farms 13-1,Katzenberger Farms,13-1,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.66786,-110.9005,,,other,dry,plug,,,,1973-04-07,,1560,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21183,Hankins 9-13,Hankins,9-13,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.75812,-110.59593,,,other,dry,plug,,,,1973-03-24,,2275,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21184,Bough 9-16,Bough,9-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.67151,-110.96317,,,water_supply,active,ws,,,,1973-04-11,,1300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21186,Austin A. Malek 13-1,Austin A. Malek,13-1,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.58103,-110.77217,,,other,dry,plug,,,,1973-07-06,,1580,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21187,Henry H. Ryffel 3-1,Henry H. Ryffel,3-1,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.60966,-110.68668,,,other,dry,plug,,,,1973-05-03,,1943,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21188,Faber 3-25,Faber,3-25,Montana Power Company,015,Chouteau,Bullwacker,48.06909,-109.74487,,,gas,plugged,plug,,,,1973-05-28,,2368,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21189,E. Weaver 3-27,E. Weaver,3-27,Montana Power Company,015,Chouteau,Bullwacker,48.07086,-109.65621,,,gas,plugged,plug,,,,1973-06-06,,2667,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21190,Faber 2-30,Faber,2-30,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07097,-109.7173,,,gas,active,well,,,,1973-05-23,,2125,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21191,1X RANCH-F 1-33,1X RANCH-F 1-33,,Montana Power Company,015,Chouteau,Coal Mine Coulee,48.14206,-109.93015,,,other,dry,plug,,,,1973-07-30,,1535,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21192,STATE 14-23,STATE,14-23,"Bond, Roland, Etal.",015,Chouteau,Little Creek,48.08372,-109.88737,,,other,dry,plug,,,,1973-07-13,,2275,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21193,IX Ranch B 2-15,IX Ranch B,2-15,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.09819,-109.77899,,,gas,plugged,plug,,,,1973-08-30,,2079,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21194,IX Ranch B 3-21,IX Ranch B,3-21,"Bond, Roland, Etal.",015,Chouteau,Wildcat Chouteau,48.07743,-109.80686,,,other,dry,plug,,,,1973-06-30,,3100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21195,Boyce (1-1123-1) 1-22,Boyce (1-1123-1),1-22,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08359,-109.65491,,,gas,active,well,,,,1973-09-27,,2700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21196,Weaver (1-1122-1) 2-26,Weaver (1-1122-1),2-26,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06984,-109.63363,,,gas,active,well,,,,1973-05-18,,2575,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21197,State-Webb 21-16,State-Webb,21-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.72998,-110.45288,,,other,dry,plug,,,,1973-05-07,,2425,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21198,Anderson 27-16,Anderson,27-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.71585,-110.30215,,,other,dry,plug,,,,1973-05-11,,2560,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21199,State-Webb 15-16,State-Webb,15-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.65693,-110.30263,,,other,dry,plug,,,,1973-05-14,,2440,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21200,Hokanson 1-31,Hokanson,1-31,Montana Power Company,015,Chouteau,Bullwacker,48.05563,-109.59168,,,gas,plugged,plug,,,,1973-08-19,,2480,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21201,State Webb 3-16,State Webb,3-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.77343,-110.81438,,,other,dry,plug,,,,1973-05-19,,1705,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21202,BRONEC 17-16,BRONEC,17-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.65874,-109.96454,,,water_supply,active,ws,,,,1973-08-10,,2830,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21203,Applegate 29-13,Applegate,29-13,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.62919,-110.10475,,,other,dry,plug,,,,1973-08-03,,2580,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21204,Wigger 7-4,Wigger,7-4,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.76872,-111.15224,,,other,dry,plug,,,,1973-06-07,,1700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21205,Mosier 11-16,Mosier,11-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.75833,-110.92139,,,other,dry,plug,,,,1973-05-24,,1615,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21206,FATZ 17-4,FATZ,17-4,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.75485,-111.0021,,,water_supply,active,ws,,,,1973-06-24,,1580,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21207,State Webb 35-13,State Webb,35-13,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.70022,-110.55338,,,other,dry,plug,,,,1973-07-17,,2360,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21208,State (1-1136-1) 17-30,State (1-1136-1),17-30,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06927,-109.59186,,,gas,active,well,,,,1973-08-26,,2188,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21210,IX RANCH D 1-11,IX RANCH D 1-11,,"Bond, Roland, Etal.",015,Chouteau,Little Creek,48.10918,-109.88696,,,other,dry,plug,,,,1973-07-21,,2198,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21211,STATE 20-36,STATE,20-36,"Bond, Roland, Etal.",015,Chouteau,Little Creek,48.05714,-109.86172,,,other,dry,plug,,,,1973-07-08,,1621,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21212,Halter 32-22,Halter,32-22,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.74906,-109.66342,,,other,dry,plug,,,,1973-08-15,,1500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21213,Montana State 16-23-17,Montana State,16-23-17,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.76832,-109.55405,,,other,dry,plug,,,,1973-12-31,,1500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21214,Rutledge 31-4,Rutledge,31-4,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.8677,-109.92604,,,other,dry,plug,,,,1973-07-10,,1498,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21215,Rutledge 14-34,Rutledge,14-34,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.87494,-109.91688,,,other,dry,plug,,,,1973-12-31,,1490,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21216,DRGA 23-22,DRGA,23-22,Mountain States Resources Inc,015,Chouteau,Wildcat Chouteau,47.83605,-109.78426,,,water_supply,active,ws,,,,1973-07-14,,1481,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21217,Heyer 44-20,Heyer,44-20,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.90307,-109.94795,,,other,dry,plug,,,,1973-08-21,,1481,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21218,State 6-26-15,State,6-26-15,Gas Producing Enterprises,015,Chouteau,Wildcat Chouteau,48.0416,-109.85185,,,other,dry,plug,,,,1973-08-06,,1637,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21219,Montana State 7-26-15,Montana State,7-26-15,Gas Producing Enterprises,015,Chouteau,Wildcat Chouteau,48.02695,-109.84067,,,other,dry,plug,,,,1973-08-01,,1678,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21220,State 19-26-15,State,19-26-15,Gas Producing Enterprises,015,Chouteau,Wildcat Chouteau,47.99825,-109.84108,,,other,dry,plug,,,,1973-07-27,,2645,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21221,State 34-27-12,State,34-27-12,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,48.04938,-110.17574,,,other,dry,plug,,,,1973-07-15,,1202,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21222,SHEEHY 11-11,SHEEHY 11-11,,C I G Expl,015,Chouteau,Coal Mine Coulee,48.20195,-109.8947,,,other,dry,plug,,,,1973-07-02,,2761,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21223,SHEEHY 41-25,SHEEHY 41-25,,C I G Expl,015,Chouteau,Coal Mine Coulee,48.15928,-109.86132,,,other,dry,plug,,,,1973-07-13,,2585,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21224,Sheehy 21-33,Sheehy,21-33,C I G Expl,015,Chouteau,Wildcat Chouteau,48.14453,-109.80817,,,other,dry,plug,,,,1973-07-19,,224,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21225,Swan 23-4,Swan,23-4,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.56678,-110.68173,,,other,dry,plug,,,,1973-07-09,,1750,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21226,Humphrey 35-1,Humphrey,35-1,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.53787,-110.02572,,,other,dry,plug,,,,1973-08-14,,2650,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21227,DAMMEL 27-13,DAMMEL,27-13,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.71658,-110.19021,,,water_supply,active,ws,,,,1973-07-21,,2556,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21228,Matt Buck 17-16,Matt Buck,17-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.74451,-110.09048,,,other,dry,plug,,,,1973-07-26,,2683,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21229,Andrew Trunk 33-16,Andrew Trunk,33-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.70068,-109.93989,,,other,dry,plug,,,,1973-07-29,,2983,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21230,IX Ranch B (1-1107-1) 4-26,IX Ranch B (1-1107-1),4-26,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07137,-109.75439,,,gas,plugged,plug,,,,1973-08-23,,2439,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21231,STATE 21-27,STATE,21-27,Montana Power Company,015,Chouteau,Bullwacker,48.06429,-109.78555,,,other,dry,plug,,,,1973-08-16,,2753,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21232,State (1-1103-1) 22-31,State (1-1103-1),22-31,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05202,-109.8419,,,gas,active,well,,,,1973-07-03,,1447,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21233,STATE 23-33,STATE,23-33,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.05538,-109.8018,,,other,dry,plug,,,,1973-08-08,,2833,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21234,Boyce (1-1125-1) 2-24,Boyce (1-1125-1),2-24,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07878,-109.60446,,,gas,active,well,,,,1973-06-14,,2164,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21235,State 24-36,State,24-36,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05631,-109.61433,,,gas,active,well,,,,1973-09-01,,2249,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21236,Brewer 12-32,Brewer,12-32,NorthWestern Corporation,015,Chouteau,"Sherard, Area",47.81036,-109.57753,,,gas,shut_in,well,,,,1973-09-22,,1750,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21237,State of Montana 16-27-12,State of Montana,16-27-12,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,48.09297,-110.18664,,,other,dry,plug,,,,1973-07-19,,1201,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21238,Eva Botsford 23-10,Eva Botsford,23-10,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.73238,-111.31262,,,other,dry,plug,,,,1973-06-10,,1754,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21239,IX RANCH E 1-9,IX RANCH E 1-9,,"Bond, Roland, Etal.",015,Chouteau,Little Creek,48.11509,-109.93864,,,other,dry,plug,,,,1973-07-27,,1930,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21240,McCafferty 9-16,McCafferty,9-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.58355,-110.58006,,,other,dry,plug,,,,1973-07-13,,2094,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21241,Davison 15-13,Davison,15-13,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.49142,-110.70254,,,other,dry,plug,,,,1973-07-29,,1595,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21242,URQUHART 29-13,URQUHART,29-13,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.62829,-111.00243,,,water_supply,active,ws,,,,1973-06-24,,1010,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21244,IX RANCH E 2-3,IX RANCH E 2-3,,Montana Power Company,015,Chouteau,Little Creek,48.1295,-109.90606,,,other,dry,plug,,,,1973-12-24,,1720,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21245,IX Ranch-D 2-9,IX Ranch-D,2-9,"Bond, Roland, Etal.",015,Chouteau,Wildcat Chouteau,48.10784,-109.79812,,,other,dry,plug,,,,1973-09-08,,1557,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21246,IX Ranch C 1-11,IX Ranch C,1-11,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.10666,-109.75445,,,gas,plugged,plug,,,,1973-09-15,,1725,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21247,Lucas 33-15,Lucas,33-15,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.44672,-110.58339,,,other,dry,plug,,,,1973-07-21,,4899,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21249,State 30-29,State,30-29,"Bond, Roland, Etal.",015,Chouteau,Wildcat Chouteau,48.06261,-109.81846,,,other,dry,plug,,,,1973-09-28,,2494,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21250,Goldhaun 29-16,Goldhaun,29-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.62842,-110.21783,,,other,dry,plug,,,,1973-08-22,,2267,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21251,State Kingsbury Lake 16-16,State Kingsbury Lake,16-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.56993,-110.32646,,,other,dry,plug,,,,1973-08-14,,2280,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21252,Tordik 41-3,Tordik,41-3,C I G Expl,015,Chouteau,Wildcat Chouteau,47.79369,-109.6599,,,gas,plugged,plug,,,,1974-06-29,,1500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21253,Tordik 31-25,Tordik,31-25,C I G Expl,015,Chouteau,Wildcat Chouteau,47.82608,-109.73535,,,other,dry,plug,,,,1973-08-28,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21254,Adamec 13-34,Adamec,13-34,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.80438,-109.78827,,,other,dry,plug,,,,1974-07-28,,1809,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21256,Tordik 11-19,Tordik,11-19,C I G Expl,015,Chouteau,Wildcat Chouteau,47.83868,-109.72521,,,other,dry,plug,,,,1973-09-07,,1305,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21257,Drga 13-14,Drga,13-14,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.84784,-109.76731,,,other,dry,plug,,,,1973-08-25,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21258,Rutledge 21-25,Rutledge,21-25,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.89672,-109.87381,,,other,dry,plug,,,,1974-06-12,,1462,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21259,Montana State 12-26-14,Montana State,12-26-14,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,48.02717,-109.86264,,,other,dry,plug,,,,1973-09-10,,1650,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21260,Montana State 16-28-12,Montana State,16-28-12,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,48.18742,-110.18661,,,other,dry,plug,,,,1974-06-12,,1462,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21261,State Bullock 6-11,State Bullock,6-11,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.60245,-110.5067,,,other,dry,plug,,,,1973-08-28,,2375,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21262,Drga 41-21,Drga,41-21,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.84149,-109.79771,,,other,dry,plug,,,,1973-09-04,,1399,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21263,STATE 32-36,STATE,32-36,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.05518,-109.73324,,,other,dry,plug,,,,1973-10-11,,2222,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21264,Hokanson (1-1132-1) 2-35,Hokanson (1-1132-1),2-35,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05414,-109.62784,,,gas,active,well,,,,1973-09-13,,2790,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21265,State 16-24-16 1,State 16-24-16,1,Probe Oil Company,015,Chouteau,Wildcat Chouteau,47.85313,-109.68112,,,other,dry,plug,,,,1973-09-06,,1275,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21266,Bush 1,Bush,1,Probe Oil Company,015,Chouteau,Wildcat Chouteau,47.94096,-109.74236,,,other,dry,plug,,,,1973-09-09,,1600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21267,1X Ranch-A 2-32,1X Ranch-A,2-32,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.05357,-109.83161,,,other,dry,plug,,,,1973-09-21,,1562,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21268,STATE 1,STATE,1,Probe Oil Company,015,Chouteau,Little Creek,48.05703,-109.90589,,,other,dry,plug,,,,1973-09-13,,1340,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21269,Anderson 1,Anderson,1,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",47.95564,-109.71066,,,gas,plugged,plug,,,,1973-10-10,,1630,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21270,Jenkins 2-25-15 #1,Jenkins,2-25-15 #1,Probe Oil Company,015,Chouteau,Wildcat Chouteau,47.95447,-109.75444,,,other,dry,plug,,,,1973-09-20,,1545,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21271,Darlington 8-25-16 1,Darlington 8-25-16,1,NorthWestern Corporation,015,Chouteau,"Sherard, Area",47.94082,-109.68931,,,gas,plugged,plug,,,,1973-10-10,,1545,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21272,Weaver 4-33,Weaver,4-33,Montana Power Company,015,Chouteau,Bullwacker,48.05719,-109.68051,,,gas,plugged,plug,,,,1973-09-18,,2251,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21273,Dumas (1-1114-1) 1-32,Dumas (1-1114-1),1-32,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05523,-109.70248,,,gas,active,well,,,,1973-11-01,,4168,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21274,Kane (1-1116-1) 2-20,Kane (1-1116-1),2-20,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07924,-109.69291,,,gas,shut_in,well,,,,1973-11-19,,2707,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21275,Drga 23-24-15,Drga,23-24-15,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.83244,-109.76735,,,other,dry,plug,,,,1974-06-12,,1054,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21276,MT State 13-26-14,MT State,13-26-14,El Paso Production Oil & Gas Company,015,Chouteau,Wildcat Chouteau,48.01362,-109.87482,,,other,dry,plug,,,,1973-12-12,,1454,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21277,State 14-26-14,State,14-26-14,C I G Expl,015,Chouteau,Wildcat Chouteau,48.01273,-109.88292,,,other,dry,plug,,,,1974-01-03,,1700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21278,WEAVER 7-23,WEAVER,7-23,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.07919,-109.63427,,,other,dry,plug,,,,1973-12-19,,2729,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21279,Hokanson 3-25,Hokanson,3-25,NorthWestern Corporation,015,Chouteau,Bullwacker,48.0689,-109.60197,,,gas,active,well,,,,1973-11-26,,2098,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21280,Olson (1-1138-1) 2-33,Olson (1-1138-1),2-33,NorthWestern Corporation,015,Chouteau,Bullwacker,48.0507,-109.55112,,,gas,shut_in,well,,,,1973-10-08,,2341,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21281,Anderson 14-25-15 1,Anderson 14-25-15,1,Probe Oil Company,015,Chouteau,Wildcat Chouteau,47.92532,-109.75415,,,other,dry,plug,,,,1973-09-18,,1409,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21282,WEAVER 5-34,WEAVER 5-34,,Montana Power Company,015,Chouteau,Bullwacker,48.05469,-109.65627,,,other,dry,plug,,,,1973-12-02,,2825,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21283,Henderson (1-1126-1) 3-19,Henderson (1-1126-1),3-19,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07978,-109.58116,,,gas,active,well,,,,1973-11-16,,2353,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21284,Henderson (1-1127-1) 4-20,Henderson (1-1127-1),4-20,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07709,-109.57305,,,gas,active,well,,,,1973-11-04,,2320,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21286,HENDERSON 5-32,HENDERSON,5-32,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.05712,-109.57303,,,other,dry,plug,,,,1973-10-26,,2992,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21287,State 1-16,State,1-16,Universal Resources Corporation,015,Chouteau,Wildcat Chouteau,48.00482,-109.93799,,,other,dry,plug,,,,1973-11-01,,1546,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21289,STATE 1-36,STATE 1-36,,Universal Resources Corporation,015,Chouteau,Little Creek,48.05652,-109.99231,,,other,dry,plug,,,,1973-11-04,,1450,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21290,State 1-35,State,1-35,Universal Resources Corporation,015,Chouteau,Wildcat Chouteau,47.96971,-109.88694,,,other,dry,plug,,,,1973-10-28,,1700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21291,STATE 1-29,STATE,1-29,Universal Resources Corporation,015,Chouteau,Little Creek,48.07173,-109.956,,,other,dry,plug,,,,1973-11-08,,1700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21292,Strand 25-4,Strand,25-4,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.47299,-110.4019,,,other,dry,plug,,,,1973-11-23,,2945,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21294,State Bird 7-1,State Bird,7-1,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.68207,-110.62309,,,other,dry,plug,,,,1973-12-09,,1800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21295,State of MT 13-228-72 5-12,State of MT 13-228-72,5-12,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.60245,-110.49172,,,other,dry,plug,,,,1973-10-29,,2250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21296,Harris Land & Cattle 27-5,Harris Land & Cattle,27-5,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.54862,-110.70377,,,other,dry,plug,,,,1973-12-15,,1853,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21297,Leroy Strand 23-16,Leroy Strand,23-16,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.46952,-110.29035,,,other,dry,plug,,,,1973-12-05,,2522,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21298,Leroy Strand 35-5,Leroy Strand,35-5,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.44851,-110.30447,,,other,dry,plug,,,,1973-11-30,,2600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21299,Kalanick 21-7,Kalanick,21-7,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.65022,-110.97001,,,other,dry,plug,,,,1973-12-17,,965,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21301,Montana State 15-26-14,Montana State,15-26-14,C I G Expl,015,Chouteau,Wildcat Chouteau,48.01371,-109.91799,,,other,dry,plug,,,,1973-12-17,,1350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21302,State 26-26-14,State,26-26-14,C I G Expl,015,Chouteau,Wildcat Chouteau,47.98246,-109.88317,,,other,dry,plug,,,,1973-12-29,,1395,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21303,Wharran 29-13,Wharran,29-13,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.62764,-110.74578,,,other,dry,plug,,,,1973-12-12,,1681,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21304,Swan 31-5,Swan,31-5,Sohio Petroleum Company,015,Chouteau,Wildcat Chouteau,47.53546,-110.63823,,,other,dry,plug,,,,1974-01-01,,1980,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21305,Montana State 25-26-14,Montana State,25-26-14,C I G Expl,015,Chouteau,Wildcat Chouteau,47.98467,-109.86142,,,other,dry,plug,,,,1973-12-31,,1031,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21309,State 4-36,State,4-36,Montana Power Company,015,Chouteau,Little Creek,48.05606,-109.99178,,,gas,plugged,plug,,,,1974-09-01,,1112,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21310,STATE 33-34,STATE,33-34,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.05448,-109.78425,,,other,dry,plug,,,,1974-07-29,,2702,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21311,BOYCE 3-23,BOYCE,3-23,Montana Power Company,015,Chouteau,Bullwacker,48.07765,-109.62412,,,gas,plugged,plug,,,,1974-09-30,,2572,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21312,Dumas (1-1115-1) 2-31,Dumas (1-1115-1),2-31,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05447,-109.71361,,,gas,shut_in,well,,,,1974-08-11,,2908,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21313,Henderson (1-1128-1) 6-21,Henderson (1-1128-1),6-21,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08449,-109.54931,,,gas,active,well,,,,1974-08-11,,2550,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21314,STATE 9-16,STATE 9-16,,"Bond, Roland, Etal.",015,Chouteau,Camp Creek,48.26719,-109.91922,,,other,dry,plug,,,,1974-07-15,,1581,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21315,State 2-5,State,2-5,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,48.04483,-111.11703,,,other,dry,plug,,,,1974-07-09,,2351,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21316,Sinclair State 14-8,Sinclair State,14-8,True Oil LLC,015,Chouteau,Wildcat Chouteau,48.01926,-109.96063,,,other,dry,plug,,,,1974-07-30,,1333,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21317,Darlington 41-20,Darlington,41-20,True Oil LLC,015,Chouteau,Wildcat Chouteau,47.99889,-109.94906,,,other,dry,plug,,,,1974-07-29,,1398,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21318,Skaalure 41-27,Skaalure,41-27,True Oil LLC,015,Chouteau,Little Creek,47.98378,-109.90506,,,gas,plugged,plug,,,,1974-07-23,,1225,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21319,Weaver 1-13,Weaver,1-13,Pacific Enterprises Oil Co.,015,Chouteau,Wildcat Chouteau,48.09167,-109.61558,,,other,dry,plug,,,,1974-10-02,,2800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21321,Kane 1-17,Kane,1-17,Pacific Enterprises Oil Co.,015,Chouteau,Wildcat Chouteau,48.09181,-109.68888,,,other,dry,plug,,,,1974-09-15,,2811,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21322,DUMAS 3-5,DUMAS 3-5,,"Bond, Roland, Etal.",015,Chouteau,"Sherard, Area",48.04194,-109.70253,,,other,dry,plug,,,,1974-08-28,,3010,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21323,Norden (1-1137-1) 3-29,Norden (1-1137-1),3-29,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07166,-109.5728,,,gas,active,well,,,,1974-08-26,,2318,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21324,State 3-16,State,3-16,"Brown, J. Burns Operating Company",015,Chouteau,Chip Creek,48.01096,-109.54705,,,gas,active,well,,,,1974-09-23,,,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21325,STATE 1-36,STATE 1-36,,Northern Natural Gas Producing Co.,015,Chouteau,"Sherard, West",47.96454,-109.60749,,,gas,plugged,plug,,,,1975-01-28,,2055,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21327,Weaver 10-27,Weaver,10-27,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.07128,-109.64588,,,other,dry,plug,,,,1974-11-18,,3065,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21328,WEAVER 8-25,WEAVER,8-25,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.0688,-109.61216,,,other,dry,plug,,,,1974-10-13,,2432,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21330,State 16-36,State,16-36,NorthWestern Corporation,015,Chouteau,Bullwacker,48.04911,-109.60327,,,gas,active,well,,,,1974-11-21,,2070,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21331,HOKANSON 4-35,HOKANSON 4-35,,Montana Power Company,015,Chouteau,Bullwacker,48.04799,-109.62568,,,other,dry,plug,,,,1974-11-02,,2685,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21332,WEAVER 9-26,WEAVER,9-26,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.06357,-109.62552,,,other,dry,plug,,,,1974-10-23,,2492,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21333,WEAVER 12-24,WEAVER,12-24,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.08347,-109.61404,,,other,dry,plug,,,,1974-11-16,,2476,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21338,Boyce 4-20,Boyce,4-20,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08229,-109.56356,,,gas,shut_in,well,,,,1974-11-06,,2324,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21340,HOKANSON 5-34,HOKANSON 5-34,,Montana Power Company,015,Chouteau,Bullwacker,48.04801,-109.6455,,,other,dry,plug,,,,1974-12-08,,2707,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21341,HOKANSON 89-2,HOKANSON 89-2,,"Wise, William, F.",015,Chouteau,"Sherard, Area",48.03447,-109.62503,,,other,dry,plug,,,,1974-11-16,,2609,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21342,Sas 88-1,Sas,88-1,"Wise, William, F.",015,Chouteau,Wildcat Chouteau,47.95548,-109.60207,,,other,dry,plug,,,,1974-11-07,,2285,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21343,State 18-16,State,18-16,NorthWestern Corporation,015,Chouteau,Bullwacker,48.09264,-109.55117,,,gas,active,well,,,,1974-11-15,,2509,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21346,FEDERAL 80-14,FEDERAL 80-14,,"Wise, William, F.",015,Chouteau,"Sherard, Area",48.01012,-109.63032,,,other,dry,plug,,,,1974-11-21,,1992,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21347,1-1113-1,1-1113-1,,Montana Power Company,015,Chouteau,Bullwacker,48.06271,-109.70244,,,gas,plugged,plug,,,,1974-12-03,,3039,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21348,USA 25-24-16,USA,25-24-16,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,47.81616,-109.61882,,,other,dry,plug,,,,1974-11-23,,1959,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21349,Federal 34-24-16,Federal,34-24-16,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",47.8019,-109.66244,,,gas,plugged,plug,,,,1974-12-09,,1448,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21350,USA M-16529 35-24-16,USA M-16529,35-24-16,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,47.80814,-109.6406,,,other,dry,plug,,,,1974-11-26,,1316,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21351,USA 30-24-17 1,USA 30-24-17,1,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,47.82149,-109.59899,,,other,dry,plug,,,,1974-12-01,,1088,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21352,Federal 31-24-17,Federal,31-24-17,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",47.81307,-109.59009,,,gas,plugged,plug,,,,1974-11-28,,1580,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21353,STATE 4-27-131,STATE 4-27-131,,Fuel Resources Development Co,015,Chouteau,Little Creek,48.1221,-110.05707,,,other,dry,plug,,,,1974-12-05,,1639,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21354,State 16-27-13,State,16-27-13,Fuel Resources Development Co,015,Chouteau,Little Creek,48.10002,-110.0641,,,other,dry,plug,,,,1974-12-07,,763,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21355,USA 11-24-16,USA,11-24-16,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,47.85854,-109.63805,,,other,dry,plug,,,,1974-11-27,,1257,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21356,WEAVER 14-22,WEAVER,14-22,"Bond, Roland, Etal.",015,Chouteau,Bullwacker,48.07832,-109.64785,,,other,dry,plug,,,,1975-01-06,,3095,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21357,Faber (1-1109-1) 6-25,Faber (1-1109-1),6-25,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07096,-109.73263,,,gas,active,well,,,,1974-12-17,,2044,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21359,OPHUS-GREISI. 2,OPHUS-GREISI. 2,,Fuel Resources Development Co,015,Chouteau,Little Creek,48.09297,-110.04624,,,other,dry,plug,,,,1974-12-09,,693,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21360,Chauvet State 1,Chauvet State,1,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,48.20186,-110.05722,,,other,dry,plug,,,,1975-01-22,,850,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21361,Bitz #1,Bitz,#1,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,48.23724,-110.06833,,,other,dry,plug,,,,1975-01-28,,877,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21362,C. Anderson #1,C. Anderson,#1,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,48.23726,-110.10081,,,other,dry,plug,,,,1974-12-16,,861,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21363,C. Anderson #2,C. Anderson,#2,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,48.22356,-110.10076,,,other,dry,plug,,,,1974-12-14,,1595,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21364,Fee-Chauvet-Bitz 1,Fee-Chauvet-Bitz,1,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,48.22312,-110.06886,,,other,dry,plug,,,,1975-01-25,,907,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21365,Faber 5-30,Faber,5-30,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06459,-109.72322,,,gas,active,well,,,,1974-12-10,,2200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21366,State 16-28-13,State,16-28-13,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,48.18555,-110.0599,,,other,dry,plug,,,,1975-01-23,,833,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21367,OPHUS-GRIESI. 1,OPHUS-GRIESI. 1,,Fuel Resources Development Co,015,Chouteau,Little Creek,48.09289,-110.02448,,,other,dry,plug,,,,1974-12-10,,835,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21368,OPHUS-GRIESI<>3,OPHUS-GRIESI<>3,,Fuel Resources Development Co,015,Chouteau,Little Creek,48.09261,-109.98142,,,water_supply,active,ws,,,,1975-05-15,,1070,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21369,Fee Chauvet 1,Fee Chauvet,1,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,48.15014,-110.03897,,,other,dry,plug,,,,1974-12-18,,910,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21370,Brown 29-24-17,Brown,29-24-17,NorthWestern Corporation,015,Chouteau,"Sherard, Area",47.8185,-109.57753,,,gas,shut_in,well,,,,1975-11-05,,1454,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21371,Brown 30-24-17,Brown,30-24-17,NorthWestern Corporation,015,Chouteau,"Sherard, Area",47.8185,-109.58944,,,gas,active,well,,,,1975-11-07,,1435,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21372,F. BITZ #1,F. BITZ #1,,Gas Producing Enterprises,015,Chouteau,Laredo,48.30234,-110.18522,,,other,dry,plug,,,,1975-09-06,,1011,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21373,Grass #1,Grass,#1,Gas Producing Enterprises,015,Chouteau,Wildcat Chouteau,48.30247,-110.08981,,,other,dry,plug,,,,1975-09-02,,965,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21374,Cowan #1,Cowan,#1,Gas Producing Enterprises,015,Chouteau,Wildcat Chouteau,48.27434,-109.98888,,,other,dry,plug,,,,1975-10-05,,1279,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21375,Cowan #2,Cowan,#2,Gas Producing Enterprises,015,Chouteau,Wildcat Chouteau,48.25081,-109.98824,,,other,dry,plug,,,,1975-10-08,,1115,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21376,Cowan #1,Cowan,#1,Gas Producing Enterprises,015,Chouteau,Wildcat Chouteau,48.23646,-110.05884,,,other,dry,plug,,,,1975-10-11,,885,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21377,Cowan #2,Cowan,#2,Gas Producing Enterprises,015,Chouteau,Wildcat Chouteau,48.266,-109.98008,,,other,dry,plug,,,,1975-10-07,,1170,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21378,State (1-1163-2) 12-19,State (1-1163-2),12-19,NorthWestern Corporation,015,Chouteau,Little Creek,48.08022,-109.98207,,,gas,active,well,,,,1976-08-05,,1162,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21379,State 1-5,State,1-5,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.04237,-109.94827,,,other,dry,plug,,,,1976-07-22,,1408,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21381,State 516-30 6-3,State 516-30,6-3,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.04033,-109.91471,,,other,dry,plug,,,,1976-08-01,,1674,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21382,State 4-31,State,4-31,Montana Power Company,015,Chouteau,Little Creek,48.05741,-109.9828,,,other,dry,plug,,,,1976-07-26,,1348,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21383,A. Weaver 16-27,A. Weaver,16-27,Montana Power Company,015,Chouteau,Bullwacker,48.06339,-109.64437,,,gas,plugged,plug,,,,1976-06-08,,2939,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21384,Weaver 1-33,Weaver,1-33,Montana Power Company,015,Chouteau,Bullwacker,48.05717,-109.66642,,,gas,plugged,plug,,,,1976-06-28,,2720,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21385,Weaver (1-1168-1) 13-25,Weaver (1-1168-1),13-25,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06211,-109.61665,,,gas,active,well,,,,1976-06-18,,2270,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21386,GERALD KA<>8-20,GERALD KA<>8-20,,Montana Power Company,015,Chouteau,Bullwacker,48.08504,-109.68875,,,other,dry,plug,,,,1976-09-14,,3470,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21387,Weaver 7-22,Weaver,7-22,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.08302,-109.64936,,,other,dry,plug,,,,1983-08-02,,2888,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21388,Weaver (1-1165-1) 11-26,Weaver (1-1165-1),11-26,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06527,-109.63348,,,gas,active,well,,,,1976-07-11,,2586,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21389,OLSON 2-32,OLSON,2-32,Montana Power Company,015,Chouteau,Bullwacker,48.05707,-109.56173,,,other,dry,plug,,,,1976-07-19,,2974,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21390,STATE 5-25,STATE,5-25,Montana Power Company,015,Chouteau,Little Creek,48.06837,-109.87449,,,other,dry,plug,,,,1976-08-11,,1740,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21391,Henderson (1-1170-1) 7-21,Henderson (1-1170-1),7-21,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08311,-109.54141,,,gas,active,well,,,,1976-08-11,,2374,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21392,Trunk 7-8,Trunk,7-8,NorthWestern Corporation,015,Chouteau,Coal Mine Coulee,48.2003,-109.95088,,,gas,shut_in,well,,,,1976-08-18,,2068,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21393,Henderson 8-30,Henderson,8-30,NorthWestern Corporation,015,Chouteau,Bullwacker,48.0707,-109.58064,,,gas,shut_in,well,,,,1976-08-20,,2431,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21394,Faber Norwood 14-19,Faber Norwood,14-19,"Lauck, George A.",015,Chouteau,Wildcat Chouteau,48.07641,-109.72032,,,other,dry,plug,,,,1976-09-06,,2210,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21395,A. Hokanson 14-31,A. Hokanson,14-31,Montana Power Company,015,Chouteau,Bullwacker,48.04866,-109.59222,,,other,dry,plug,,,,1976-08-26,,2284,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21396,Henderson 16-28,Henderson,16-28,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06265,-109.53793,,,gas,active,well,,,,1976-08-27,,2435,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21397,FABER-NO<>15-24,FABER-NO<>15-24,,"Lauck, George A.",015,Chouteau,Bullwacker,48.07638,-109.7338,,,other,dry,plug,,,,1976-09-01,,2646,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21398,State 1-36,State,1-36,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.14385,-109.99146,,,other,dry,plug,,,,1976-09-06,,2071,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21399,HENDERSON 8-33,HENDERSON,8-33,Montana Power Company,015,Chouteau,Bullwacker,48.05526,-109.53843,,,gas,plugged,plug,,,,1976-09-01,,2487,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21400,STATE 2-35,STATE,2-35,Montana Power Company,015,Chouteau,Bullwacker,48.05786,-109.75703,,,other,dry,plug,,,,1976-10-01,,3099,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21401,STATE 15-33,STATE,15-33,Montana Power Company,015,Chouteau,Little Creek,48.04819,-109.9312,,,other,dry,plug,,,,1976-09-21,,1510,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21402,STATE 4-29,STATE,4-29,Montana Power Company,015,Chouteau,Little Creek,48.07159,-109.96152,,,other,dry,plug,,,,1976-09-11,,1840,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21403,Hokanson 2-1,Hokanson,2-1,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",48.04222,-109.63576,,,gas,plugged,plug,,,,1976-12-10,,2425,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21405,Han 17-1,Han,17-1,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",47.92382,-109.70174,,,gas,plugged,plug,,,,1976-11-06,,1789,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21406,State (526-43) 15-30,State (526-43),15-30,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.06258,-109.84627,,,gas,plugged,plug,,,,1976-09-17,,1627,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21407,Bateman 2-38,Bateman,2-38,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,47.77367,-110.67951,,,other,dry,plug,,,,1976-09-22,,1247,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21408,STA<>1-34-27-15,STA<>1-34-27-15,,Montana Power Company,015,Chouteau,Bullwacker,48.05773,-109.77603,,,other,dry,plug,,,,1976-09-29,,2798,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21409,First Trust 33-1,First Trust,33-1,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",47.9612,-109.66723,,,gas,plugged,plug,,,,1976-11-21,,1709,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21410,Henderson (1-1217-1) 8-21,Henderson (1-1217-1),8-21,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08399,-109.6666,,,gas,active,well,,,,1976-10-14,,2504,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21411,Quinn 1-25,Quinn,1-25,Montana Power Company,015,Chouteau,Little Creek,48.07197,-109.9908,,,gas,plugged,plug,,,,1976-10-20,,1670,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21412,Federal 11-17,Federal,11-17,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.93243,-109.6362,,,other,dry,plug,,,,1976-11-15,,1625,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21414,Federal 29-19,Federal,29-19,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.89729,-109.68879,,,other,dry,plug,,,,1976-11-08,,1523,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21415,Federal 9-20,Federal,9-20,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.93983,-109.67265,,,other,dry,plug,,,,1976-11-12,,1561,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21416,OPHUS 1-24,OPHUS 1-24,,Montana Power Company,015,Chouteau,Little Creek,48.08582,-109.99108,,,gas,plugged,plug,,,,1976-10-23,,1184,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21417,First Trust 14-26-16-14,First Trust,14-26-16-14,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.00453,-109.63316,,,gas,active,well,,,,1976-11-30,,1980,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21418,IX Ranch 10-13,IX Ranch,10-13,NorthWestern Corporation,015,Chouteau,Little Creek,48.09383,-109.99619,,,gas,shut_in,well,,,,1976-11-15,,1012,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21419,CAMPBELL 8-32,CAMPBELL 8-32,,Norfolk Energy Inc.,015,Chouteau,Sherard,47.96726,-109.55907,,,gas,plugged,plug,,,,1977-03-08,,1626,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21420,Slemaker 16-5,Slemaker,16-5,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.03448,-109.55997,,,gas,active,well,,,,1977-03-02,,2047,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21421,Sides 12-25-16-4,Sides,12-25-16-4,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.93842,-109.61495,,,other,dry,plug,,,,1976-12-04,,1714,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21422,US 9-8,US,9-8,NorthWestern Corporation,015,Chouteau,Sherard,47.93426,-109.55902,,,gas,active,well,,,,1976-12-17,,1986,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21423,Nepil 1,Nepil,1,Oneok Exploration Company,015,Chouteau,Wildcat Chouteau,48.02209,-110.00436,,,other,dry,plug,,,,1976-12-21,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21424,Pegar 1,Pegar,1,Oneok Exploration Company,015,Chouteau,Wildcat Chouteau,47.99334,-110.04473,,,other,dry,plug,,,,1977-01-07,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21425,Nepil 2,Nepil,2,Oneok Exploration Company,015,Chouteau,Wildcat Chouteau,47.99089,-110.01509,,,other,dry,plug,,,,1976-12-27,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21426,Allerdice & Ophus 1,Allerdice & Ophus,1,Oneok Exploration Company,015,Chouteau,Wildcat Chouteau,47.97039,-110.0341,,,other,dry,plug,,,,1976-12-31,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21427,23-26-16-2,23-26-16-2,,"Brown, J. Burns Operating Company",015,Chouteau,"Sherard, Area",47.9991,-109.63013,,,other,dry,plug,,,,1976-12-31,,1986,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21428,ELENBURG 2-36,ELENBURG 2-36,,"Elenburg Exploration, Inc.",015,Chouteau,"Sherard, West",47.96731,-109.60615,,,other,dry,plug,,,,1977-01-24,,2336,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21429,Anderson 18-25-16-10,Anderson,18-25-16-10,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.9191,-109.71413,,,other,dry,plug,,,,1977-02-18,,1926,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21430,J.R. Katzenberger Farms 1,J.R. Katzenberger Farms,1,Southern Union Production Co.,015,Chouteau,Wildcat Chouteau,47.708,-110.92736,,,other,dry,plug,,,,1977-02-25,,1272,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21431,STATE 22-26-16-1,STATE 22-26-16-1,,"Brown, J. Burns Operating Company",015,Chouteau,"Sherard, Area",47.99886,-109.6457,,,other,dry,plug,,,,1977-02-23,,2197,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21432,Jones 15-26-16-10,Jones,15-26-16-10,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.00708,-109.64718,,,gas,active,well,,,,1977-02-26,,2016,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21433,SAS 1-25-16-2,SAS,1-25-16-2,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.9555,-109.60746,,,other,dry,plug,,,,1977-03-10,,2258,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21434,First Trust 10-26-16,First Trust,10-26-16,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.01947,-109.64569,,,gas,active,well,,,,1977-03-04,,1985,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21435,First Trust 11-26-16-14,First Trust,11-26-16-14,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",48.01981,-109.63549,,,gas,plugged,plug,,,,1977-03-08,,2268,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21436,First 4-25-16-1,First,4-25-16-1,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",47.95508,-109.66782,,,gas,plugged,plug,,,,1977-03-17,,1991,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21437,HENDERSON 16-6,HENDERSON 16-6,,"Wise, William, F.",015,Chouteau,"Sherard, Area",48.03358,-109.58099,,,other,dry,plug,,,,1977-05-08,,2772,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21441,Darlington 8-25-16-13,Darlington,8-25-16-13,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",47.93183,-109.70252,,,gas,plugged,plug,,,,1977-03-19,,1865,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21442,32-26-16-16,32-26-16-16,,"Brown, J. Burns Operating Company",015,Chouteau,"Sherard, Area",47.96104,-109.68888,,,other,dry,plug,,,,1977-03-25,,1601,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21443,STATE35-26-16-7,STATE35-26-16-7,,"Brown, J. Burns Operating Company",015,Chouteau,"Sherard, Area",47.96793,-109.62536,,,other,dry,plug,,,,1977-03-27,,2326,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21444,State 16-1,State,16-1,"Brown, J. Burns Operating Company",015,Chouteau,Chip Creek,48.00634,-109.5402,,,gas,active,well,,,,1977-04-02,,1886,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21445,Federal 27-25-16-2,Federal,27-25-16-2,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.89718,-109.65155,,,other,dry,plug,,,,1977-04-02,,1531,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21446,Federal 21-18,Federal,21-18,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.91059,-109.6713,,,other,dry,plug,,,,1977-04-13,,1587,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21447,State 16-26-16-9,State,16-26-16-9,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.00767,-109.66762,,,gas,active,well,,,,1977-04-08,,2007,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21448,State (1-1236-1) 1-33,State (1-1236-1),1-33,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05703,-109.79572,,,gas,active,well,,,,1977-06-23,,2413,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21450,State 16-25-16-4,State,16-25-16-4,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.92575,-109.68032,,,other,dry,plug,,,,1977-04-17,,1485,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21451,STATE 3-36,STATE 3-36,,"Elenburg Exploration, Inc.",015,Chouteau,"Sherard, West",47.96413,-109.60737,,,gas,plugged,plug,,,,1977-05-05,,1900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21452,Olson (1-1215-1) 9-32,Olson (1-1215-1),9-32,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05004,-109.55871,,,gas,active,well,,,,1977-06-14,,2351,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21453,HENDERSON 11-24,HENDERSON 11-24,,Montana Power Company,015,Chouteau,Bullwacker,48.07931,-109.61357,,,other,dry,plug,,,,1977-06-09,,2414,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21455,NORDEN 12-29,NORDEN,12-29,"Ocean Energy, Inc.",015,Chouteau,Bullwacker,48.06361,-109.57435,,,other,dry,plug,,,,1977-06-02,,2500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21456,Huebschwerlen 4-16,Huebschwerlen,4-16,NorthWestern Corporation,015,Chouteau,Sherard,47.92626,-109.5503,,,gas,shut_in,well,,,,1977-06-27,,1986,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21457,Hokanson 1-26-16-5,Hokanson,1-26-16-5,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.04114,-109.6151,,,gas,shut_in,well,,,,1977-05-28,,2054,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21458,Hokanson 3-26-16-7,Hokanson,3-26-16-7,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",48.04117,-109.64682,,,gas,plugged,plug,,,,1977-06-05,,2195,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21461,STATE 13-31,STATE,13-31,Montana Power Company,015,Chouteau,Little Creek,48.0483,-109.9829,,,other,dry,plug,,,,1977-06-30,,1254,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21462,US 4-14,US,4-14,Norfolk Energy Inc.,015,Chouteau,Sherard,47.94626,-109.54483,,,other,dry,plug,,,,1977-12-27,,2300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21463,Humes 12-23,Humes,12-23,Ranger Oil Company,015,Chouteau,Wildcat Chouteau,47.8319,-109.65102,,,other,dry,plug,,,,1977-12-02,,1245,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21464,STE 2C-36,STE 2C-36,,"Chamberlain, Virgil R.",015,Chouteau,Wildcat Chouteau,48.05824,-111.16111,,,other,dry,plug,,,,1978-01-18,,2351,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21465,Arnold Kotthoff 33-34,Arnold Kotthoff,33-34,Osborne Oil,015,Chouteau,Wildcat Chouteau,47.53118,-110.58257,,,other,dry,plug,,,,1978-05-03,,2248,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21466,Lehman 18-41,Lehman,18-41,Osborne Oil,015,Chouteau,Wildcat Chouteau,47.49143,-110.63951,,,other,dry,plug,,,,1978-05-12,,1762,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21467,Igna Aabak 16-1,Igna Aabak,16-1,Thunderbird O & G,015,Chouteau,Wildcat Chouteau,48.11915,-111.28169,,,other,dry,plug,,,,1978-01-25,,2145,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21468,Rocky Boy 12-29-14,Rocky Boy,12-29-14,"Brown, J. Burns Operating Company",015,Chouteau,Camp Creek,48.28779,-109.85316,,,gas,plugged,plug,,,,1978-03-26,,1619,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21469,Rocky Boy 11-29-14,Rocky Boy,11-29-14,NorthWestern Corporation,015,Chouteau,Camp Creek,48.28715,-109.87435,,,gas,plugged,plug,,,,1978-04-10,,1348,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21470,Rocky Boy 1-29-14,Rocky Boy,1-29-14,"Klabzuba Oil & Gas, Inc.",015,Chouteau,Camp Creek,48.29409,-109.84993,,,gas,plugged,plug,,,,1978-04-14,,1829,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21471,WELTY 6-29,WELTY 6-29,,Montana Power Company,015,Chouteau,Coal Mine Coulee,48.15803,-109.95813,,,other,dry,plug,,,,1978-06-13,,1522,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21472,KELLER 4-26,KELLER 4-26,,Montana Power Company,015,Chouteau,Coal Mine Coulee,48.15923,-109.89661,,,other,dry,plug,,,,1978-06-19,,1580,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21473,Pursley 7-17,Pursley,7-17,NorthWestern Corporation,015,Chouteau,Coal Mine Coulee,48.18528,-109.95129,,,gas,shut_in,well,,,,1978-09-22,,2017,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21474,Onstad Land Company 16B-9,Onstad Land Company,16B-9,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.9326,-111.22057,,,other,dry,plug,,,,1978-07-13,,1890,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21475,Schoesser 7-24,Schoesser,7-24,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.90969,-111.28788,,,other,dry,plug,,,,1978-06-25,,1900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21476,Onstad Grian Company 11-17,Onstad Grian Company,11-17,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.92036,-111.25082,,,other,dry,plug,,,,1978-06-30,,1884,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21478,ONSTAD 27-9,ONSTAD 27-9,,Onstad Grain Company,015,Chouteau,Buffalo Flat,47.97818,-111.32681,,,gas,active,well,,,,1978-09-16,,1365,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21479,Forney 5C-26,Forney,5C-26,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.72053,-111.19611,,,other,dry,plug,,,,1978-07-19,,1485,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21480,Welty 6-21,Welty,6-21,"Welty, Gene & Wilma",015,Chouteau,Coal Mine Coulee,48.17216,-109.93825,,,gas,plugged,plug,,,,1978-10-28,,1839,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21481,E-33-24-17,E-33-24-17,,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,47.81064,-109.55607,,,other,dry,plug,,,,1978-11-16,,1346,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21483,Brewer L-4-23-17-N,Brewer,L-4-23-17-N,Fuel Resources Development Co,015,Chouteau,Wildcat Chouteau,47.79194,-109.55614,,,other,dry,plug,,,,1978-11-12,,1439,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21485,CANKEE 12-27-13,CANKEE 12-27-13,,"Elenburg Exploration, Inc.",015,Chouteau,Little Creek,48.10881,-110.00079,,,gas,plugged,plug,,,,1978-10-20,,830,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21486,Cankee 3-26-15,Cankee,3-26-15,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.03356,-109.78622,,,other,dry,plug,,,,1978-10-17,,2459,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21487,Cankee 28-28-13,Cankee,28-28-13,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.15651,-110.05581,,,other,dry,plug,,,,1978-10-22,,552,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21488,State 6-18,State,6-18,Thunderbird O & G,015,Chouteau,Wildcat Chouteau,48.09878,-111.27466,,,other,dry,plug,,,,1978-09-24,,2160,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21489,Trunk 16-8,Trunk,16-8,NorthWestern Corporation,015,Chouteau,Coal Mine Coulee,48.19421,-109.94849,,,gas,shut_in,well,,,,1978-10-05,,1541,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21490,State 3-16,State,3-16,NorthWestern Corporation,015,Chouteau,Coal Mine Coulee,48.18788,-109.93784,,,gas,plugged,plug,,,,1979-06-25,,2193,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21491,Trunk 14-9,Trunk,14-9,NorthWestern Corporation,015,Chouteau,Coal Mine Coulee,48.19416,-109.93786,,,gas,active,well,,,,1978-11-01,,1693,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21492,State 16-28-13,State,16-28-13,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.18109,-110.05874,,,other,dry,plug,,,,1978-10-24,,440,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21493,Lippert 1-17,Lippert,1-17,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.01286,-110.8661,,,other,dry,plug,,,,1978-12-23,,5475,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21494,Crawford 5B-18,Crawford,5B-18,Cascade Gas Co.,015,Chouteau,Wildcat Chouteau,47.75216,-111.0254,,,other,dry,plug,,,,1979-05-21,,1450,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21495,Kalgaard 1,Kalgaard,1,Beard Oil Co.,015,Chouteau,Wildcat Chouteau,48.23904,-110.28819,,,other,dry,plug,,,,1979-07-10,,3300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21496,State 1-19,State,1-19,Beard Oil Co.,015,Chouteau,Wildcat Chouteau,48.17105,-110.24341,,,other,dry,plug,,,,1979-08-05,,3300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21497,Bierwagen 1,Bierwagen,1,Beard Oil Co.,015,Chouteau,Wildcat Chouteau,48.1558,-110.39425,,,other,dry,plug,,,,1979-07-23,,4600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21498,State 1-35,State,1-35,Beard Oil Co.,015,Chouteau,Wildcat Chouteau,47.9604,-110.26991,,,other,dry,plug,,,,1979-08-10,,2633,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21499,Richard 1,Richard,1,Beard Oil Co.,015,Chouteau,Wildcat Chouteau,48.12286,-110.50213,,,other,dry,plug,,,,1979-07-31,,2980,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21500,FEDERAL 17-15,FEDERAL 17-15,,"Brown, J. Burns Operating Company",015,Chouteau,"Sherard, Area",48.00458,-109.68988,,,other,dry,plug,,,,1979-07-24,,2012,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21501,Federal 3-25-16-3,Federal,3-25-16-3,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.95468,-109.65646,,,other,dry,plug,,,,1979-07-27,,1502,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21502,Darlington 19-25-16,Darlington,19-25-16,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",47.90833,-109.71251,,,gas,plugged,plug,,,,1979-08-04,,2277,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21503,Darlington 20-25-16,Darlington,20-25-16,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.91182,-109.70238,,,other,dry,plug,,,,1979-07-31,,1813,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21504,Bandel Farms 1,Bandel Farms,1,Beard Oil Co.,015,Chouteau,Wildcat Chouteau,47.79448,-111.27562,,,other,dry,plug,,,,1979-08-29,,3850,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21505,State 2-16,State,2-16,"Brown, J. Burns Operating Company",015,Chouteau,Chip Creek,48.00596,-109.54791,,,gas,active,well,,,,1979-08-29,,1728,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21506,STATE 4-36,STATE 4-36,,Probe Oil Company,015,Chouteau,"Sherard, West",47.96123,-109.61524,,,other,dry,plug,,,,1979-08-20,,2404,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21507,Bierwagon 25-4,Bierwagon,25-4,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.15769,-110.39176,,,other,dry,plug,,,,1979-09-17,,1804,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21508,Jappe 15-5,Jappe,15-5,"Waggoner, A.P.",015,Chouteau,Wildcat Chouteau,47.76716,-109.78964,,,other,dry,plug,,,,1980-02-13,,2979,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21509,State 15B-36,State,15B-36,"Chamberlain, Virgil R.",015,Chouteau,Wildcat Chouteau,48.04903,-111.16132,,,other,dry,plug,,,,1979-10-19,,2340,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21510,McBride 33-6,McBride,33-6,NorthWestern Corporation,015,Chouteau,Sherard,47.96753,-109.54831,,,gas,active,well,,,,1979-11-13,,1800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21511,PHILLIPS 8-3,PHILLIPS 8-3,,Norfolk Energy Inc.,015,Chouteau,"Sherard, Area",48.02803,-109.56791,,,gas,plugged,plug,,,,1980-02-07,,2200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21512,McLeish 20-1,McLeish,20-1,Norfolk Energy Inc.,015,Chouteau,Wildcat Chouteau,47.99903,-109.55953,,,other,dry,plug,,,,1980-01-24,,1900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21513,McLeish 17-9,McLeish,17-9,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.0084,-109.55922,,,gas,shut_in,well,,,,1980-01-27,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21514,COWANS 1-28,COWANS 1-28,,"Concept Resources, Inc.",015,Chouteau,Camp Creek,48.2453,-109.91513,,,gas,plugged,plug,,,,1980-06-13,,1615,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21515,Crawford 3-13,Crawford,3-13,"Chamberlain, Virgil R.",015,Chouteau,Wildcat Chouteau,47.75471,-111.04046,,,other,dry,plug,,,,1980-02-14,,1515,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21516,Sada Woods 1-21,Sada Woods,1-21,Mountain Pacific General Inc.,015,Chouteau,Hardpan,48.08637,-111.34784,,,gas,plugged,plug,,,,1980-06-06,,3975,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21517,Bishop 1-31,Bishop,1-31,Monterrey Petroleum Corporation,015,Chouteau,Wildcat Chouteau,48.0579,-111.3907,,,other,dry,plug,,,,1980-06-04,,2140,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21518,LEHFELDT 11-18,LEHFELDT 11-18,,Montana Power Company,015,Chouteau,Coal Mine Coulee,48.18151,-109.978,,,other,dry,plug,,,,1980-07-20,,3740,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21519,Kelly 3-10,Kelly,3-10,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,47.86199,-110.82217,,,other,dry,plug,,,,1980-06-22,,1960,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21520,Neyland 4D-18,Neyland,4D-18,"Chamberlain, Virgil R.",015,Chouteau,Wildcat Chouteau,47.92665,-111.27516,,,other,dry,plug,,,,1980-07-27,,1246,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21521,Phillips 4-4,Phillips,4-4,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.04259,-109.55083,,,gas,active,well,,,,1980-10-21,,1950,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21522,Van Tighem 28-26-17-15,Van Tighem,28-26-17-15,"NFR Bear Paw Basin, LLC",015,Chouteau,Sherard,47.97547,-109.54397,,,gas,plugged,plug,,,,1980-12-07,,1776,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21523,Onstad Land 7-22,Onstad Land,7-22,"Chamberlain, Virgil R.",015,Chouteau,Wildcat Chouteau,47.91004,-111.2032,,,other,dry,plug,,,,1980-07-25,,942,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21524,Rossmiller 1-34,Rossmiller,1-34,Nor-Am Exploration Corporation,015,Chouteau,Wildcat Chouteau,47.9621,-111.33809,,,other,dry,plug,,,,1980-08-04,,1420,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21527,GEMAR 1-5,GEMAR 1-5,,Shadco,015,Chouteau,Buffalo Flat,47.95016,-111.37964,,,oil,plugged,plug,,,,1980-12-23,,4835,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21530,JAPPE 15-16,JAPPE,15-16,"Waggoner, A.P.",015,Chouteau,Wildcat Chouteau,47.76626,-109.78564,,,water_supply,active,ws,,,,1980-09-03,,2534,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21531,Kelly 4-15,Kelly,4-15,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,47.86002,-110.84138,,,other,dry,plug,,,,1980-08-10,,1923,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21532,Federal 20-4,Federal,20-4,Norfolk Energy Inc.,015,Chouteau,Wildcat Chouteau,47.99879,-109.57269,,,other,dry,plug,,,,1981-02-04,,1800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21533,Arnold 1-28,Arnold,1-28,Monterrey Petroleum Corporation,015,Chouteau,Wildcat Chouteau,48.07328,-111.36413,,,other,dry,plug,,,,1980-11-22,,1505,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21535,Hollandsworth 1-15,Hollandsworth,1-15,Mountain Pacific General Inc.,015,Chouteau,Hardpan,48.09457,-111.33096,,,gas,plugged,plug,,,,1980-11-08,,823,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21536,Hollandsworth 1-22,Hollandsworth,1-22,Monterrey Petroleum Corporation,015,Chouteau,Wildcat Chouteau,48.08329,-111.33577,,,other,dry,plug,,,,1980-11-05,,2130,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21537,Woods 1-20,Woods,1-20,Mountain Pacific General Inc.,015,Chouteau,Hardpan,48.0869,-111.38451,,,gas,plugged,plug,,,,1981-01-31,,1500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21538,FEDERAL 7-9,FEDERAL 7-9,,Norfolk Energy Inc.,015,Chouteau,"Sherard, Area",48.02269,-109.58141,,,other,dry,plug,,,,1981-01-23,,2450,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21539,Romain 6-36,Romain,6-36,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.14229,-110.77593,,,other,dry,plug,,,,1980-10-15,,2245,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21540,Lazy K6 Ranch 6-36,Lazy K6 Ranch,6-36,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.05538,-110.7754,,,other,dry,plug,,,,1980-10-19,,2080,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21541,O'Hara 6-23,O'Hara,6-23,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,47.99749,-110.79683,,,other,dry,plug,,,,1980-12-15,,1893,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21542,Heydon Ranch 6-16,Heydon Ranch,6-16,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.01249,-110.8416,,,other,dry,plug,,,,1980-12-11,,1828,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21543,Witt Ranch 6-16,Witt Ranch,6-16,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.01114,-110.97007,,,other,dry,plug,,,,1980-12-04,,2716,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21544,Jackson 6-16,Jackson,6-16,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.09954,-111.09851,,,other,dry,plug,,,,1980-11-07,,2425,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21545,Hurley 6-26,Hurley,6-26,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.06985,-111.18772,,,other,dry,plug,,,,1980-11-22,,2758,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21546,State 10-36,State,10-36,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.051,-111.02832,,,other,dry,plug,,,,1980-11-28,,3406,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21547,THORNBERRY #1,THORNBERRY #1,,Killion Farms,015,Chouteau,Buffalo Flat,47.98452,-111.36947,,,gas,active,well,,,,1980-10-21,,1305,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21548,Brooke 11-32,Brooke,11-32,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.05155,-110.99198,,,other,dry,plug,,,,1981-03-14,,2665,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21549,IX Ranch 1-20,IX Ranch,1-20,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.17385,-110.09108,,,other,dry,plug,,,,1981-02-23,,3201,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21550,SIBRA 1-7,SIBRA 1-7,,"Elenburg Exploration, Inc.",015,Chouteau,Little Creek,48.10919,-110.10362,,,other,dry,plug,,,,1981-01-07,,992,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21551,IX RANCH 1-1,IX RANCH 1-1,,"Elenburg Exploration, Inc.",015,Chouteau,Little Creek,48.12303,-109.99387,,,other,dry,plug,,,,1981-02-15,,3516,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21552,IX Ranch 1-32,IX Ranch,1-32,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.14205,-110.08151,,,other,dry,plug,,,,1981-03-01,,3061,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21553,OPHUS 1-14,OPHUS 1-14,,"Elenburg Exploration, Inc.",015,Chouteau,Little Creek,48.10119,-110.01244,,,other,dry,plug,,,,1981-01-09,,1000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21555,Lazy K6 8-19,Lazy K6,8-19,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,47.9984,-110.74626,,,other,dry,plug,,,,1981-04-23,,1890,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21556,Hamma 11-15,Hamma,11-15,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.03614,-111.25238,,,other,dry,plug,,,,1981-03-13,,2300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21557,Lippert 11-12,Lippert,11-12,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.02195,-111.03602,,,other,dry,plug,,,,1981-04-12,,2670,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21558,Lippert 7-22,Lippert,7-22,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,47.99691,-111.07141,,,other,dry,plug,,,,1981-04-19,,2488,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21559,Williams 14-26-15-2,Williams,14-26-15-2,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,48.01364,-109.7555,,,other,dry,plug,,,,1981-07-07,,1450,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21560,Urton 6-14,Urton,6-14,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.01188,-111.18786,,,other,dry,plug,,,,1981-06-03,,2330,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21561,Romain 4-19,Romain,4-19,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.17396,-110.75835,,,other,dry,plug,,,,1981-06-25,,2355,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21562,Roamain 4-23,Roamain,4-23,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.17291,-110.67196,,,other,dry,plug,,,,1981-06-20,,2220,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21563,THORNBERRY 1-28,THORNBERRY 1-28,,Natural Gas Processing Co.,015,Chouteau,Buffalo Flat,47.98452,-111.36138,,,gas,plugged,plug,,,,1981-06-24,,1250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21564,KILLION #1-19,KILLION #1-19,,Natural Gas Processing Co.,015,Chouteau,Buffalo Flat,47.98992,-111.39102,,,gas,plugged,plug,,,,1981-06-24,,1170,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21565,Walker Co. Inc. 1,Walker Co. Inc.,1,Kaneb Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.77371,-111.05224,,,gas,plugged,plug,,,,1981-07-25,,650,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21566,Crawford 4,Crawford,4,Kaneb Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.75345,-111.0349,,,gas,plugged,plug,,,,1981-07-14,,480,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21567,C-5 Ranch 5,C-5 Ranch,5,Kaneb Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.74796,-111.0225,,,other,dry,plug,,,,1981-06-27,,459,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21568,Walker Co. Inc. 3,Walker Co. Inc.,3,Kaneb Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.75931,-111.02277,,,gas,plugged,plug,,,,1981-07-03,,551,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21569,Crawford 2,Crawford,2,Kaneb Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.76162,-111.0405,,,gas,plugged,plug,,,,1981-07-26,,650,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21570,Walker Co. Inc. 6,Walker Co. Inc.,6,Kaneb Oil & Gas Company,015,Chouteau,Wildcat Chouteau,47.77235,-111.06298,,,oil,plugged,plug,,,,1981-07-23,,1680,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21571,Lazy K6 6-34,Lazy K6,6-34,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,47.96843,-110.69146,,,other,dry,plug,,,,1981-07-02,,1730,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21572,Halley 10-9,Halley,10-9,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.02184,-111.09222,,,other,dry,plug,,,,1981-07-12,,1720,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21573,Lazy K-6 4-7,Lazy K-6,4-7,"Elenburg Exploration, Inc.",015,Chouteau,Wildcat Chouteau,48.02903,-110.75728,,,other,dry,plug,,,,1981-06-29,,2007,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21574,Beebe 26-25-15-2,Beebe,26-25-15-2,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.89742,-109.75513,,,other,dry,plug,,,,1981-07-12,,2026,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21575,Taylor 9-25-15-6,Taylor,9-25-15-6,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.94026,-109.8083,,,other,dry,plug,,,,1981-07-16,,1200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21576,Booth 1,Booth,1,"Ranck Oil Company, Inc.",015,Chouteau,Wildcat Chouteau,47.65942,-110.69871,,,other,dry,plug,,,,1981-08-26,,1210,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21578,SHEEHY 1-25,SHEEHY 1-25,,Western Natural Gas Company,015,Chouteau,Coal Mine Coulee,48.15928,-109.87489,,,other,dry,plug,,,,1981-10-17,,3072,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21579,U.S. 21-13,U.S.,21-13,Norfolk Energy Inc.,015,Chouteau,Wildcat Chouteau,47.90345,-109.5503,,,other,dry,plug,,,,1981-11-05,,1555,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21580,State IX Ranch 1,State IX Ranch,1,NorthWestern Corporation,015,Chouteau,Little Creek,48.09232,-109.92775,,,gas,active,well,,,,1982-08-25,,3987,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21581,HUFFMAN 1-18,HUFFMAN 1-18,,"McLean, John J. And Sons, Inc.",015,Chouteau,Hardpan,48.0044,-111.40452,,,gas,active,well,,,,1981-12-01,,975,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21582,Kurth 1,Kurth,1,"Campanella, George L",015,Chouteau,Wildcat Chouteau,47.67443,-110.59101,,,other,dry,plug,,,,1982-02-24,,1770,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21583,MCLEAN 13-7,MCLEAN 13-7,,"McLean, John J. And Sons, Inc.",015,Chouteau,Hardpan,48.01891,-111.40456,,,gas,active,well,,,,1982-03-23,,1010,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21584,Onstad Farms 1,Onstad Farms,1,"Lytm Company, Inc.",015,Chouteau,Wildcat Chouteau,47.88313,-111.33986,,,other,dry,plug,,,,1982-07-02,,1932,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21585,Gemar 1-4,Gemar,1-4,Natural Gas Processing Co.,015,Chouteau,Wildcat Chouteau,47.95554,-111.36125,,,other,dry,plug,,,,1982-06-22,,950,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21586,GEMAR 1-30,GEMAR 1-30,,Natural Gas Processing Co.,015,Chouteau,Buffalo Flat,47.97727,-111.39099,,,gas,plugged,plug,,,,1982-06-18,,1050,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21587,KILLION #1-20,KILLION #1-20,,Natural Gas Processing Co.,015,Chouteau,Buffalo Flat,47.98993,-111.38262,,,gas,plugged,plug,,,,1982-06-28,,951,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21588,US 4-1,US,4-1,Norfolk Energy Inc.,015,Chouteau,Sherard,47.95536,-109.53742,,,other,dry,plug,,,,1982-06-23,,1614,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21589,IX Ranch 5-27,IX Ranch,5-27,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06912,-109.78958,,,gas,active,well,,,,1982-10-08,,2020,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21590,US 5-14,US,5-14,Norfolk Energy Inc.,015,Chouteau,Sherard,47.94675,-109.57021,,,other,dry,plug,,,,1982-09-22,,2520,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21591,KILLION #1-21,KILLION #1-21,,Natural Gas Processing Co.,015,Chouteau,Buffalo Flat,47.99044,-111.3606,,,gas,plugged,plug,,,,1982-11-30,,1031,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21592,MCLEAN 1-17,MCLEAN 1-17,,Natural Gas Processing Co.,015,Chouteau,Buffalo Flat,48.00443,-111.38296,,,gas,plugged,plug,,,,1983-02-15,,1028,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21593,Forder 11-8,Forder,11-8,"Page Petroleum, Inc.",015,Chouteau,Wildcat Chouteau,47.58802,-110.99643,,,other,dry,plug,,,,1983-03-12,,925,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21595,MCLEISH 5-5,MCLEISH 5-5,,Norfolk Energy Inc.,015,Chouteau,Sherard,47.95148,-109.57153,,,other,dry,plug,,,,1983-05-31,,2170,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21596,Kane 3-28,Kane,3-28,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07251,-109.67751,,,gas,active,well,,,,1983-08-28,,2423,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21599,Henderson 14-24,Henderson,14-24,Montana Power Company,015,Chouteau,Bullwacker,48.077,-109.61414,,,other,dry,plug,,,,1983-07-26,,2335,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21600,Weaver 1-1261-1 1-32,Weaver 1-1261-1,1-32,Montana Power Company,015,Chouteau,Bullwacker,48.05752,-109.68764,,,gas,plugged,plug,,,,1986-06-15,,2440,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21601,IX Ranch A 11-33,IX Ranch,A 11-33,Montana Power Company,015,Chouteau,Bullwacker,48.05056,-109.80728,,,other,dry,plug,,,,1983-07-23,,2643,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21602,FABER 5-31,FABER,5-31,Montana Power Company,015,Chouteau,Bullwacker,48.0538,-109.72452,,,other,dry,plug,,,,1983-08-12,,2237,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21603,IX Ranch B 9-26,IX Ranch B,9-26,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06481,-109.7518,,,gas,plugged,plug,,,,1983-08-06,,2210,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21604,STATE 15-27,STATE,15-27,Montana Power Company,015,Chouteau,Bullwacker,48.06172,-109.77803,,,other,dry,plug,,,,1983-07-29,,2395,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21605,Henderson 2-31,Henderson,2-31,Montana Power Company,015,Chouteau,Bullwacker,48.05668,-109.58484,,,other,dry,plug,,,,1983-08-13,,2701,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21607,Henderson 16-20,Henderson,16-20,Montana Power Company,015,Chouteau,Bullwacker,48.07745,-109.56054,,,other,dry,plug,,,,1983-08-08,,2581,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21608,DUMAS 12-32,DUMAS,12-32,Montana Power Company,015,Chouteau,Bullwacker,48.05075,-109.70386,,,other,dry,plug,,,,1983-08-24,,2928,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21610,U.S. 33-6,U.S.,33-6,Norfolk Energy Inc.,015,Chouteau,Wildcat Chouteau,47.87889,-109.54827,,,other,dry,plug,,,,1983-08-31,,1340,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21611,HOKANSON 3,HOKANSON,3,Montana Power Company,015,Chouteau,Bullwacker,48.05769,-109.56938,,,other,dry,plug,,,,1983-08-21,,3158,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21612,BEAUDETTE 4,BEAUDETTE 4,,Montana Power Company,015,Chouteau,Coal Mine Coulee,48.17372,-109.96167,,,other,dry,plug,,,,1983-09-29,,2334,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21613,State 6,State,6,NorthWestern Corporation,015,Chouteau,Coal Mine Coulee,48.18586,-109.93609,,,gas,plugged,plug,,,,1983-10-09,,3900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21614,FEDERAL 10-29,FEDERAL,10-29,Montana Power Company,015,Chouteau,Bullwacker,48.06349,-109.56199,,,other,dry,plug,,,,1983-09-14,,3499,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21615,FEDERAL 6-28,FEDERAL,6-28,Montana Power Company,015,Chouteau,Bullwacker,48.07067,-109.54725,,,other,dry,plug,,,,1983-09-06,,3312,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21617,State IX Ranch 2-15,State IX Ranch,2-15,NorthWestern Corporation,015,Chouteau,Little Creek,48.09224,-109.91807,,,gas,active,well,,,,1983-11-21,,2211,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21618,Teton 3-10,Teton,3-10,"Western Reserves, Inc.",015,Chouteau,Wildcat Chouteau,47.85723,-110.82389,,,oil,plugged,plug,,,,1983-12-09,,1930,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21619,Federal 30-10,Federal,30-10,"Ocean Energy, Inc.",015,Chouteau,Wildcat Chouteau,47.89216,-109.58574,,,other,dry,plug,,,,1983-12-02,,1410,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21620,Federal 20-25-17,Federal,20-25-17,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.90391,-109.55961,,,other,dry,plug,,,,1984-08-21,,1634,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21621,Trunk 2-12,Trunk,2-12,"Equitable Resources Energy Co, Western Region",015,Chouteau,Wildcat Chouteau,47.9314,-110.13508,,,other,dry,plug,,,,1984-12-30,,4500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21622,Trunk 1-29,Trunk,1-29,"Equitable Resources Energy Co, Western Region",015,Chouteau,Wildcat Chouteau,47.72329,-109.96401,,,other,dry,plug,,,,1984-12-10,,4500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21623,Chip 16-6,Chip,16-6,"Xeno, Inc",015,Chouteau,Wildcat Chouteau,48.03332,-110.745,,,other,dry,plug,,,,1985-04-18,,1900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21624,Robertson-Steppe 10D-3,Robertson-Steppe,10D-3,"Chamberlain, Virgil R.",015,Chouteau,Wildcat Chouteau,47.77441,-111.07526,,,other,dry,plug,,,,1985-08-18,,1612,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21625,20-26-17,20-26-17,,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.99262,-109.56263,,,other,dry,plug,,,,1985-10-30,,1870,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21626,FED. 29-26-17,FED. 29-26-17,,"Brown, J. Burns Operating Company",015,Chouteau,"Sherard, Area",47.9845,-109.56289,,,other,dry,plug,,,,1985-10-28,,1690,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21627,Killion 1-19,Killion,1-19,A & G Oil & Gas,015,Chouteau,Wildcat Chouteau,48.08329,-111.3953,,,other,dry,plug,,,,1985-12-07,,1113,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21628,Woods 2-21,Woods,2-21,A & G Oil & Gas,015,Chouteau,Hardpan,48.08238,-111.34793,,,other,dry,plug,,,,1985-12-09,,855,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21629,Mauer 1,Mauer,1,S & J Operating Co,015,Chouteau,Wildcat Chouteau,47.94923,-111.3735,,,other,dry,plug,,,,1986-08-24,,4922,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21630,Federal 14-2,Federal,14-2,"Louisiana Land & Exploration Company, The",015,Chouteau,Wildcat Chouteau,48.29343,-110.14565,,,other,dry,plug,,,,1985-12-21,,5168,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21631,Olson 30-26-17,Olson,30-26-17,NorthWestern Corporation,015,Chouteau,"Sherard, Area",47.98165,-109.58107,,,gas,shut_in,well,,,,1986-01-04,,1578,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21632,Norden 4-26-17,Norden,4-26-17,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,48.04233,-109.54073,,,other,dry,plug,,,,1986-04-12,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21633,Weaver 4-25,Weaver,4-25,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07155,-109.61553,,,gas,shut_in,well,,,,1986-06-10,,4670,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21634,State (1-1256-1) 4-22,State (1-1256-1),4-22,"Devon Energy Production Co., LP",015,Chouteau,Little Creek,48.0856,-109.91786,,,gas,plugged,plug,,,,1986-08-27,,2330,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21635,1-21 STATE,1-21 STATE,,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.08647,-109.92631,,,other,dry,plug,,,,1986-06-16,,2575,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21636,State 1,State,1,"Thompson, Inc., Richard W.",015,Chouteau,Wildcat Chouteau,48.01194,-110.84594,,,other,dry,plug,,,,1986-07-16,,4046,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21639,G. Gemar 8-1,G. Gemar,8-1,S & J Operating Co,015,Chouteau,Wildcat Chouteau,47.94124,-111.38419,,,other,dry,plug,,,,1986-10-24,,1872,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21640,Pugh Rossmiller 17-1,Pugh Rossmiller,17-1,Exxon Corporation,015,Chouteau,Wildcat Chouteau,47.92814,-111.37398,,,other,dry,plug,,,,1986-08-10,,1770,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21641,Pugh-Rossmiller 17-1R,Pugh-Rossmiller,17-1R,S & J Operating Co,015,Chouteau,Wildcat Chouteau,47.92795,-111.3748,,,oil,plugged,plug,,,,1986-08-17,,1839,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21642,Robertson 7-3,Robertson,7-3,"Chamberlain, Virgil R.",015,Chouteau,Wildcat Chouteau,47.77992,-111.07772,,,other,dry,plug,,,,1986-11-07,,1600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21643,Hollandsworth 2-22,Hollandsworth,2-22,A & G Oil & Gas,015,Chouteau,Wildcat Chouteau,48.0868,-111.34101,,,other,dry,plug,,,,1986-11-22,,851,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21644,Federal 41-1,Federal,41-1,"Louisiana Land & Exploration Company, The",015,Chouteau,Wildcat Chouteau,48.28968,-110.28279,,,other,dry,plug,,,,1986-12-17,,4960,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21645,Mauer 1-18,Mauer,1-18,A & G Oil & Gas,015,Chouteau,Wildcat Chouteau,48.09143,-111.39127,,,other,dry,plug,,,,1986-12-20,,1114,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21646,State 5-20,State,5-20,NorthWestern Corporation,015,Chouteau,Little Creek,48.08436,-109.96014,,,gas,active,well,,,,1987-01-14,,1200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21647,State 11-32,State,11-32,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.05033,-109.9596,,,other,dry,plug,,,,1987-05-13,,1325,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21648,Rossmiller 1-8,Rossmiller,1-8,S & J Operating Co,015,Chouteau,Wildcat Chouteau,47.93465,-111.38418,,,other,dry,plug,,,,1987-05-13,,1793,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21649,Shubat 19-26-17,Shubat,19-26-17,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.98998,-109.58081,,,other,dry,plug,,,,1987-07-07,,1605,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21650,Maurer 1-7,Maurer,1-7,S & J Operating Co,015,Chouteau,Wildcat Chouteau,47.93105,-111.40568,,,other,dry,plug,,,,1987-08-07,,1806,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21651,State 12-17,State,12-17,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.09535,-109.96019,,,other,dry,plug,,,,1987-09-02,,1207,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21652,Hartman 6-33,Hartman,6-33,Montana Power Company,015,Chouteau,Wildcat Chouteau,47.96838,-110.96966,,,other,dry,plug,,,,1988-05-05,,1752,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21653,Welty 11-20,Welty,11-20,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.16575,-109.95538,,,other,dry,plug,,,,1988-08-22,,1659,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21654,State 15-21,State,15-21,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.16534,-109.93257,,,gas,plugged,plug,,,,1988-08-24,,1687,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21655,Onstad 32-22,Onstad,32-22,Burlington Resources Oil & Gas Company LP,015,Chouteau,Wildcat Chouteau,47.9096,-111.2032,,,other,dry,plug,,,,1989-04-25,,3820,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21656,"STATE ""B"" #1","STATE ""B"" #1",,Exxon Corporation,015,Chouteau,Hardpan,48.0978,-111.35201,,,gas,plugged,plug,,,,1989-11-03,,955,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21657,I. AABAK #1,I. AABAK #1,,Exxon Corporation,015,Chouteau,Hardpan,48.12317,-111.28704,,,gas,plugged,plug,,,,1989-11-06,,760,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21658,Genereux 8-6,Genereux,8-6,NorthWestern Corporation,015,Chouteau,Wildcat Chouteau,48.21316,-109.97071,,,gas,active,well,,,,1990-01-28,,1321,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21659,Gollehon Unit 1,Gollehon Unit,1,Exxon Corporation,015,Chouteau,Wildcat Chouteau,48.11412,-111.29527,,,other,dry,plug,,,,1990-04-24,,813,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21660,Hollandsworth 1,Hollandsworth,1,Exxon Corporation,015,Chouteau,Wildcat Chouteau,48.12136,-111.30927,,,other,dry,plug,,,,1990-04-22,,959,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21661,Welty 7-7,Welty,7-7,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.20089,-109.97483,,,other,dry,plug,,,,1990-09-26,,1300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21662,Trunk 5-8,Trunk,5-8,Montana Power Company,015,Chouteau,Wildcat Chouteau,48.20006,-109.96174,,,other,dry,plug,,,,1991-04-10,,2263,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21663,Nelson 10-5,Nelson,10-5,Zama Corporation,015,Chouteau,Wildcat Chouteau,47.85275,-110.83061,,,other,dry,plug,,,,1991-06-11,,2032,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21664,WILSON 7-25-12,WILSON 7-25-12,,"Brown, J. Burns Operating Company",015,Chouteau,Wildcat Chouteau,47.93526,-110.23575,,,water_supply,active,ws,,,,1992-10-26,,2788,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21665,Steven 13B-15,Steven,13B-15,"Chamberlain, Virgil R.",015,Chouteau,Wildcat Chouteau,48.00456,-110.30892,,,other,dry,plug,,,,1991-11-02,,3515,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21666,Hollandsworth 2,Hollandsworth,2,Mountain Pacific General Inc.,015,Chouteau,Hardpan,48.09781,-111.33579,,,gas,plugged,plug,,,,1993-03-06,,800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21667,Orval Aabak 1-8,Orval Aabak,1-8,Mountain Pacific General Inc.,015,Chouteau,Wildcat Chouteau,48.12682,-111.2793,,,other,dry,plug,,,,1994-09-13,,813,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21668,WOODS 21-7,WOODS 21-7,,Mountain Pacific General Inc.,015,Chouteau,Hardpan,48.08486,-111.35334,,,gas,plugged,plug,,,,1994-09-11,,1054,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21669,Federal 15-26-16B,Federal,15-26-16B,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",48.0136,-109.65799,,,gas,plugged,plug,,,,1995-02-22,,2220,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21670,Walker 7-1,Walker,7-1,"Santa Fe Energy Resources, Inc.",015,Chouteau,Wildcat Chouteau,47.76588,-111.01983,,,oil,plugged,plug,,,,1995-11-17,,1700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21671,Woods 20-7,Woods,20-7,Mountain Pacific General Inc.,015,Chouteau,Hardpan,48.08316,-111.37253,,,gas,plugged,plug,,,,1995-10-24,,1022,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21672,Bishop 30-10,Bishop,30-10,Mountain Pacific General Inc.,015,Chouteau,Wildcat Chouteau,48.06436,-111.39715,,,other,dry,plug,,,,1995-10-25,,1082,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21673,DANBROOK 1-32,DANBROOK 1-32,,Western Interior Energy Inc.,015,Chouteau,Wildcat Chouteau,47.79364,-110.21573,,,other,dry,plug,,,,1996-09-02,,4140,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21674,DANBROOK 1-28,DANBROOK 1-28,,Western Interior Energy Inc.,015,Chouteau,Wildcat Chouteau,47.8048,-110.20612,,,other,dry,plug,,,,1997-05-15,,1683,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21676,Weaver Cattle Fed. 9-26-16,Weaver Cattle Fed.,9-26-16,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.0191,-109.66884,,,gas,active,well,,,,2002-10-07,,2100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21677,Federal 15-26-16C,Federal,15-26-16C,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.01363,-109.65782,,,gas,active,well,,,,2001-11-09,,1585,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21678,Apple-Tadej 1-3,Apple-Tadej,1-3,Western Interior Energy Inc.,015,Chouteau,Wildcat Chouteau,47.8681,-110.19025,,,gas,plugged,plug,,,,1999-05-25,,4148,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21679,Faber 30-10,Faber,30-10,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06583,-109.7146,,,gas,active,well,,,,1999-08-22,,1970,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21680,Faber 31-2,Faber,31-2,"Ocean Energy Resources, Inc.",015,Chouteau,Bullwacker,48.05704,-109.71542,,,other,dry,plug,,,,1999-09-08,,3050,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21681,U.S. 20-5,U.S.,20-5,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08429,-109.57304,,,gas,active,well,,,,1999-09-14,,2600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21682,U.S. 33-4,U.S.,33-4,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05717,-109.55007,,,gas,active,well,,,,1999-10-14,,2350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21683,U.S. 19-1,U.S.,19-1,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08634,-109.58064,,,gas,active,well,,,,1999-10-02,,2700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21684,Henderson 20-2,Henderson,20-2,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08595,-109.56383,,,gas,shut_in,well,,,,1999-09-24,,3000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21685,Olson 32-8,Olson,32-8,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05406,-109.5581,,,gas,active,well,,,,1999-10-19,,2420,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21686,Henderson 19-12,Henderson,19-12,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07974,-109.59385,,,gas,shut_in,well,,,,1999-10-08,,2350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21687,Weaver 22-12,Weaver,22-12,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07987,-109.65898,,,gas,active,well,,,,1999-08-17,,2500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21688,Kane 28-2,Kane,28-2,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07157,-109.67122,,,gas,active,well,,,,1999-08-20,,2350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21689,Weaver 28-11,Weaver,28-11,Devon Louisiana Corporation,015,Chouteau,Bullwacker,48.06496,-109.67559,,,other,dry,plug,,,,1999-08-09,,2400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21690,Weaver 28-16,Weaver,28-16,Devon Louisiana Corporation,015,Chouteau,Bullwacker,48.06319,-109.66832,,,other,dry,plug,,,,1999-08-05,,2200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21691,Faber 29-5,Faber,29-5,"Ocean Energy Resources, Inc.",015,Chouteau,Bullwacker,48.06977,-109.70154,,,other,dry,plug,,,,1999-09-01,,3300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21692,S. Higgins 9-18,S. Higgins,9-18,Keesun Corporation,015,Chouteau,Wildcat Chouteau,48.00858,-111.00138,,,other,dry,plug,,,,1999-10-28,,2614,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21693,Willow Tree 1-15,Willow Tree,1-15,Western Interior Energy Inc.,015,Chouteau,Wildcat Chouteau,47.84282,-110.31628,,,gas,plugged,plug,,,,2000-05-30,,1772,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21695,Tadej 1-5,Tadej,1-5,Western Interior Energy Inc.,015,Chouteau,Wildcat Chouteau,47.86875,-110.23079,,,gas,plugged,plug,,,,2000-07-09,,1863,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21696,Sire 1-14,Sire,1-14,Western Interior Energy Inc.,015,Chouteau,Wildcat Chouteau,47.83513,-110.16621,,,gas,plugged,plug,,,,2000-05-30,,1173,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21697,Tadej 1-28,Tadej,1-28,Western Interior Energy Inc.,015,Chouteau,Wildcat Chouteau,47.89779,-110.19855,,,other,dry,plug,,,,2002-11-01,,1266,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21699,Arnst State 1-36,Arnst State,1-36,Western Interior Energy Inc.,015,Chouteau,Wildcat Chouteau,47.88325,-110.13386,,,other,dry,plug,,,,2002-11-07,,1330,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21700,Hokanson 31-5,Hokanson,31-5,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05423,-109.59388,,,gas,active,well,,,,2000-06-03,,2450,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21702,Hokanson 30-12,Hokanson,30-12,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06459,-109.59492,,,gas,shut_in,well,,,,2000-06-16,,2400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21703,State 36-27-15,State,36-27-15,"Klabzuba Oil & Gas, Inc.",015,Chouteau,Bullwacker,48.05712,-109.73898,,,other,dry,plug,,,,2000-08-21,,2401,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21704,State 36-2,State,36-2,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05687,-109.60635,,,gas,active,well,,,,2000-06-11,,2175,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21705,Weaver 27-4,Weaver,27-4,"Devon Energy Production Co., LP",015,Chouteau,Bullwacker,48.07225,-109.65978,,,other,dry,plug,,,,2000-05-29,,2580,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21706,Weaver 27-7,Weaver,27-7,"Ocean Energy Resources, Inc.",015,Chouteau,Bullwacker,48.07003,-109.65013,,,other,dry,plug,,,,2000-06-06,,1647,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21708,Henderson 19-14,Henderson,19-14,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07794,-109.58883,,,gas,active,well,,,,2000-06-04,,2580,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21709,Faber 25-14,Faber,25-14,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06287,-109.7399,,,gas,active,well,,,,2000-06-18,,2449,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21710,Faber 25-16,Faber,25-16,NorthWestern Corporation,015,Chouteau,Bullwacker,48.0628,-109.72977,,,gas,active,well,,,,2000-06-22,,1900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21711,Federal 10-26-16B,Federal,10-26-16B,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.01942,-109.65773,,,gas,shut_in,well,,,,2002-09-11,,2100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21712,State 27-11,State,27-11,"Ocean Energy Resources, Inc.",015,Chouteau,Bullwacker,48.06533,-109.7842,,,other,dry,plug,,,,2000-06-22,,2200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21713,Henderson 21-2,Henderson,21-2,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08684,-109.67024,,,gas,shut_in,well,,,,2001-03-20,,2500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21714,Henderson 21-16,Henderson,21-16,"Ocean Energy, Inc.",015,Chouteau,Bullwacker,48.07625,-109.66711,,,other,dry,plug,,,,2001-05-09,,162,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21715,Henderson 22-4,Henderson,22-4,"Ocean Energy, Inc.",015,Chouteau,Bullwacker,48.08662,-109.65841,,,other,dry,plug,,,,2001-05-30,,168,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21716,Henderson 21-2,Henderson,21-2,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08656,-109.53935,,,gas,active,well,,,,2003-07-18,,2551,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21717,Boyce 10-33,Boyce,10-33,"Black Hawk Resources, LLC",015,Chouteau,Wildcat Chouteau,48.11017,-109.64792,,,other,dry,plug,,,,2000-12-22,,2071,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21718,Skaalure 44-12,Skaalure,44-12,True Oil LLC,015,Chouteau,Wildcat Chouteau,48.01932,-109.99104,,,other,dry,plug,,,,2001-01-22,,1560,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21719,Midway Ranch 33-19,Midway Ranch,33-19,True Oil LLC,015,Chouteau,Wildcat Chouteau,47.99334,-109.97304,,,gas,plugged,plug,,,,2001-02-25,,1435,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21720,Skaalure 32-28,Skaalure,32-28,True Oil LLC,015,Chouteau,Wildcat Chouteau,47.98178,-109.92968,,,gas,plugged,plug,,,,2003-05-23,,1435,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21721,Darlington 32-31,Darlington,32-31,True Oil LLC,015,Chouteau,Wildcat Chouteau,47.96809,-109.97433,,,gas,plugged,plug,,,,2003-05-23,,1467,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21722,Boyce 12-33,Boyce,12-33,"Black Hawk Resources, LLC",015,Chouteau,Wildcat Chouteau,48.10806,-109.60737,,,gas,plugged,plug,,,,2001-04-20,,2300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21725,Boyce 8-12,Boyce,8-12,"Black Hawk Resources, LLC",015,Chouteau,Wildcat Chouteau,48.11364,-109.57436,,,other,dry,plug,,,,2001-03-12,,2775,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21726,Faber 25-10,Faber,25-10,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06683,-109.73472,,,gas,active,well,,,,2001-05-11,,2125,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21728,Faber 30-1,Faber,30-1,Devon Louisiana Corporation,015,Chouteau,Bullwacker,48.07258,-109.7118,,,other,dry,plug,,,,2001-05-14,,2150,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21730,Williams 11-22,Williams,11-22,"Black Hawk Resources, LLC",015,Chouteau,Wildcat Chouteau,48.02719,-109.76455,,,gas,plugged,plug,,,,2001-05-12,,1400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21731,Boyce 12-24,Boyce,12-24,"Black Hawk Resources, LLC",015,Chouteau,Bullwacker,48.10389,-109.61071,,,gas,plugged,plug,,,,2001-04-02,,2404,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21732,IX Ranch 26-7,IX Ranch,26-7,"Ocean Energy Resources, Inc.",015,Chouteau,Bullwacker,48.07083,-109.75817,,,other,dry,plug,,,,2001-05-19,,2350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21735,Henderson 20-15,Henderson,20-15,Devon Louisiana Corporation,015,Chouteau,Bullwacker,48.07719,-109.56574,,,other,dry,plug,,,,2001-05-27,,2400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21736,Henderson 21-16X,Henderson,21-16X,NorthWestern Corporation,015,Chouteau,Bullwacker,48.0762,-109.66712,,,gas,active,well,,,,2001-05-09,,2315,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21737,Henderson 22-4X,Henderson,22-4X,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08659,-109.65833,,,gas,active,well,,,,2001-06-23,,2751,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21738,Henderson 28-8,Henderson,28-8,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06856,-109.5378,,,gas,active,well,,,,2002-07-11,,2700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21739,State 16-26-16B,State,16-26-16B,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.01361,-109.66715,,,gas,shut_in,well,,,,2001-11-09,,1692,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21740,Kane 21-13,Kane,21-13,Devon Louisiana Corporation,015,Chouteau,Bullwacker,48.07755,-109.68065,,,other,dry,plug,,,,2002-04-25,,2410,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21741,Henderson 30-15,Henderson,30-15,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06255,-109.58433,,,gas,active,well,,,,2002-05-24,,2300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21743,Federal 10-26-16D,Federal,10-26-16D,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.02503,-109.65867,,,gas,active,well,,,,2002-09-17,,1986,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21744,IX Ranch Fed. 15-26-16D,IX Ranch Fed.,15-26-16D,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.01336,-109.64947,,,gas,active,well,,,,2002-09-24,,2018,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21745,Federal 15-26-16E,Federal,15-26-16E,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.00669,-109.65937,,,gas,active,well,,,,2002-09-21,,2018,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21746,Weaver 28-7,Weaver,28-7,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06757,-109.67055,,,gas,active,well,,,,2003-09-15,,2315,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21747,Faber 30-4,Faber,30-4,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07255,-109.72523,,,gas,active,well,,,,2002-05-11,,2125,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21748,State 16-26-16C,State,16-26-16C,NorthWestern Corporation,015,Chouteau,"Sherard, Area",48.01267,-109.67655,,,gas,active,well,,,,2002-09-17,,2019,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21749,U.S. 30-3,U.S.,30-3,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07265,-109.59242,,,gas,active,well,,,,2002-06-18,,2350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21750,Henderson 21-9,Henderson,21-9,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07913,-109.66392,,,gas,active,well,,,,2002-05-25,,2400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21751,U.S. 19-15,U.S.,19-15,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07681,-109.58547,,,gas,active,well,,,,2002-06-18,,2500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21752,State 36-12,State,36-12,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05157,-109.61524,,,gas,active,well,,,,2002-08-05,,2200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21753,State 36-14,State,36-14,NorthWestern Corporation,015,Chouteau,Bullwacker,48.04833,-109.61066,,,gas,active,well,,,,2003-06-11,,2150,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21754,IX Ranch 22-15,IX Ranch,22-15,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07619,-109.78075,,,gas,active,well,,,,2003-05-26,,2125,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21755,IX 27-4,IX,27-4,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07344,-109.78859,,,gas,active,well,,,,2003-06-02,,2005,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21758,Gasvoda 27-41,Gasvoda,27-41,"Black Hawk Resources, LLC",015,Chouteau,Wildcat Chouteau,47.88917,-109.78864,,,other,dry,plug,,,,2002-09-13,,1265,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21760,IX Ranch 33-14,IX Ranch,33-14,"Black Hawk Resources, LLC",015,Chouteau,Wildcat Chouteau,47.97204,-109.79305,,,other,dry,plug,,,,2002-09-17,,1350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21761,IX Ranch 2-23,IX Ranch,2-23,"Brown, J. Burns Operating Company",015,Chouteau,Bullwacker,48.03948,-109.75977,,,gas,active,well,,,,2002-09-25,,1626,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21762,Weaver Cattle 9-11,Weaver Cattle,9-11,NorthWestern Corporation,015,Chouteau,Wildcat Chouteau,48.02043,-109.67631,,,gas,shut_in,well,,,,2003-05-03,,2015,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21764,Weaver Cattle 9-7,Weaver Cattle,9-7,NorthWestern Corporation,015,Chouteau,Wildcat Chouteau,48.0257,-109.66911,,,gas,shut_in,well,,,,2003-04-29,,2100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21765,Faber 31-3,Faber,31-3,Devon Louisiana Corporation,015,Chouteau,Bullwacker,48.05918,-109.72019,,,other,dry,plug,,,,2003-05-27,,2140,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21766,H. Maurer 17-14,H. Maurer,17-14,Mountain Pacific General Inc.,015,Chouteau,Hardpan,48.09141,-111.37902,,,gas,plugged,plug,,,,2003-05-23,,1003,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21767,Woods 29-2,Woods,29-2,Mountain Pacific General Inc.,015,Chouteau,Hardpan,48.07148,-111.37223,,,gas,plugged,plug,,,,2003-05-21,,1079,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21769,McLean 3-5,McLean,3-5,Mountain Pacific General Inc.,015,Chouteau,Hardpan,48.04106,-111.33845,,,gas,plugged,plug,,,,2003-08-19,,1177,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21772,Faber 25-15,Faber,25-15,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06356,-109.73521,,,gas,active,well,,,,2003-09-01,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21773,Fed. Weaver Cattle 21-26-16,Fed. Weaver Cattle,21-26-16,"Klabzuba Oil & Gas, Inc.",015,Chouteau,Wildcat Chouteau,47.99908,-109.66714,,,other,dry,plug,,,,2003-11-08,,1906,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21774,Henderson 24-9,Henderson,24-9,Devon Louisiana Corporation,015,Chouteau,Bullwacker,48.07915,-109.60045,,,other,dry,plug,,,,2003-09-29,,2360,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21775,Weaver 21-7,Weaver,21-7,Devon Louisiana Corporation,015,Chouteau,Bullwacker,48.08379,-109.67276,,,other,dry,plug,,,,2003-09-16,,2400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21776,Federal 15-26-16F,Federal,15-26-16F,"Klabzuba Oil & Gas, Inc.",015,Chouteau,"Sherard, Area",48.00716,-109.65291,,,gas,plugged,plug,,,,2003-11-13,,1850,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21777,U.S. 33-2,U.S.,33-2,NorthWestern Corporation,015,Chouteau,Bullwacker,48.05818,-109.53984,,,gas,active,well,,,,2003-11-21,,2335,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21778,Hokanson 1-26-16B,Hokanson,1-26-16B,NorthWestern Corporation,015,Chouteau,Bullwacker,48.04359,-109.61222,,,gas,active,well,,,,2003-12-03,,2124,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21779,Kane 21-14,Kane,21-14,NorthWestern Corporation,015,Chouteau,Bullwacker,48.07599,-109.6785,,,gas,active,well,,,,2003-12-09,,2258,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21780,Fed.-St.-IX Ranch 22-26-16B,Fed.-St.-IX Ranch,22-26-16B,"Klabzuba Oil & Gas, Inc.",015,Chouteau,Wildcat Chouteau,48.00019,-109.65891,,,other,dry,plug,,,,2003-11-05,,1907,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21781,State 16-14,State,16-14,NorthWestern Corporation,015,Chouteau,Little Creek,48.09228,-109.93565,,,gas,plugged,plug,,,,2004-08-31,,2035,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21782,State 19-2,State,19-2,NorthWestern Corporation,015,Chouteau,Little Creek,48.08659,-109.97174,,,gas,plugged,plug,,,,2004-06-24,,1212,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21784,Henderson 24-9X,Henderson,24-9X,Devon Louisiana Corporation,015,Chouteau,Bullwacker,48.07911,-109.60041,,,other,dry,plug,,,,2003-10-08,,2332,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21785,Dos Equis 24-9XX,Dos Equis,24-9XX,Devon Louisiana Corporation,015,Chouteau,Bullwacker,48.07915,-109.60057,,,other,dry,plug,,,,2003-12-13,,2350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21788,IX Ranch 2-26-15B,IX Ranch,2-26-15B,"Brown, J. Burns Operating Company",015,Chouteau,Bullwacker,48.04338,-109.75341,,,gas,active,well,,,,2004-07-28,,1800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21795,Woods 4-8,Woods,4-8,Mountain Pacific General Inc.,015,Chouteau,Wildcat Chouteau,48.04056,-111.34791,,,other,dry,plug,,,,2004-10-08,,1180,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21796,McLean 3-5B,McLean,3-5B,Mountain Pacific General Inc.,015,Chouteau,Hardpan,48.03983,-111.33877,,,gas,plugged,plug,,,,2004-10-12,,952,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21800,Gasvoda 1-34-25-15,Gasvoda,1-34-25-15,Encore Operating LP,015,Chouteau,Wildcat Chouteau,47.87557,-109.78658,,,other,dry,plug,,,,2005-10-11,,1200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21801,IX Ranch 1-5-26-15,IX Ranch,1-5-26-15,Encore Operating LP,015,Chouteau,Wildcat Chouteau,48.03509,-109.82552,,,other,dry,plug,,,,2005-09-11,,1265,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21802,IX Ranch 1-18-26-15,IX Ranch,1-18-26-15,Encore Operating LP,015,Chouteau,Wildcat Chouteau,48.0117,-109.83971,,,other,dry,plug,,,,2005-09-27,,1382,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21803,Cook 1-34-26-15,Cook,1-34-26-15,"Iofina Natural Gas, Inc.",015,Chouteau,Wildcat Chouteau,47.9611,-109.78753,,,gas,plugged,plug,,,,2005-12-21,,1348,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21807,State 1-36-25-15,State,1-36-25-15,"Iofina Natural Gas, Inc.",015,Chouteau,Wildcat Chouteau,47.88161,-109.74337,,,gas,plugged,plug,,,,2005-12-21,,1101,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21808,Seidler 173-10,Seidler,173-10,Cline Production Company,015,Chouteau,Hardpan,48.12353,-111.28713,,,gas,plugged,plug,,,,2007-02-20,,762,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21811,Triangle N Farms 23-17,Triangle N Farms,23-17,"FX Drilling Company, Inc.",015,Chouteau,Wildcat Chouteau,47.83464,-110.86289,,,other,dry,plug,,,,2006-08-30,,2010,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21813,Weaver-DIR 28-6,Weaver-DIR,28-6,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06783,-109.67705,,,gas,active,well,,,,2007-06-29,,2500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21814,Weaver 28-7A,Weaver,28-7A,NorthWestern Corporation,015,Chouteau,Bullwacker,48.06906,-109.66979,,,gas,active,well,,,,2007-05-07,,2286,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21815,Olson 33-13,Olson,33-13,NorthWestern Corporation,015,Chouteau,Bullwacker,48.0455,-109.55524,,,gas,active,well,,,,2007-06-13,,2222,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21816,State 20-3,State,20-3,NorthWestern Corporation,015,Chouteau,Little Creek,48.08577,-109.95995,,,gas,shut_in,well,,,,2007-07-31,,1313,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21817,State 16-5,State,16-5,NorthWestern Corporation,015,Chouteau,Bullwacker,48.09842,-109.55157,,,gas,shut_in,well,,,,2007-06-26,,2500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21818,State 16-11,State,16-11,"Devon Energy Production Co., LP",015,Chouteau,Bullwacker,48.09605,-109.54497,,,gas,plugged,plug,,,,2007-06-26,,2500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21819,State-DIR 16-14,State-DIR,16-14,NorthWestern Corporation,015,Chouteau,Bullwacker,48.08971,-109.5477,,,gas,active,well,,,,2007-07-09,,2518,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21820,ZY 13-10-24-16,ZY,13-10-24-16,"Klabzuba Oil & Gas, Inc.",015,Chouteau,Wildcat Chouteau,47.84536,-109.62313,,,other,dry,plug,,,,2007-06-30,,2192,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21821,Williams-Federal 22-10-25-16,Williams-Federal,22-10-25-16,"Klabzuba Oil & Gas, Inc.",015,Chouteau,Wildcat Chouteau,47.90403,-109.65095,,,other,dry,plug,,,,2007-07-04,,2480,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21822,Fairbanks-State 30-9-24-12,Fairbanks-State,30-9-24-12,NorthWestern Corporation,015,Chouteau,Wildcat Chouteau,47.80581,-110.24009,,,gas,plugged,plug,,,,2007-10-11,,1992,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21823,Beumee 4-8,Beumee,4-8,"Devon Energy Production Co., LP",015,Chouteau,Wildcat Chouteau,48.03915,-109.53656,,,other,dry,plug,,,,2010-07-13,,2610,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21827,Fiedler 1A-10,Fiedler,1A-10,"Longshot Oil, LLC",015,Chouteau,Wildcat Chouteau,47.84903,-110.81444,,,injection,plugged,plug,,,,2011-06-25,,1985,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21828,Doughty 1C-10,Doughty,1C-10,"Longshot Oil, LLC",015,Chouteau,Wildcat Chouteau,47.84994,-110.81579,,,other,dry,plug,,,,2011-07-07,,2006,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21832,Williams Brothers 4-24,Williams Brothers,4-24,"MCR, LLC",015,Chouteau,Wildcat Chouteau,48.00131,-109.74629,,,gas,plugged,plug,,,,2011-10-08,,1655,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21833,Weaver 15-24,Weaver,15-24,"MCR, LLC",015,Chouteau,Wildcat Chouteau,47.9908,-109.73326,,,gas,plugged,plug,,,,2011-10-14,,900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-21834,Jenkins 8-25,Jenkins,8-25,"MCR, LLC",015,Chouteau,Wildcat Chouteau,47.9826,-109.72865,,,other,dry,plug,,,,2011-10-17,,1035,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60001,STRAT VA-289,STRAT VA-289,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.03274,-110.80689,,,test,plugged,plug,,,,1954-01-07,,2730,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60002,STRAT VA-284,STRAT VA-284,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.02624,-110.70108,,,test,plugged,plug,,,,1953-09-09,,2589,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60003,STRAT VA-288,STRAT VA-288,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,47.98605,-110.63209,,,test,plugged,plug,,,,1953-12-19,,2530,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60004,STRAT VA-264,STRAT VA-264,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.06949,-110.91449,,,test,plugged,plug,,,,1952-12-31,,2702,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60005,STRAT VA-281,STRAT VA-281,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.12926,-110.8913,,,test,plugged,plug,,,,1953-06-22,,2784,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60006,Strat VA-286,Strat,VA-286,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.10476,-110.80529,,,test,plugged,plug,,,,1953-11-07,,2849,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60007,STRAT VA-262,STRAT VA-262,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.07614,-110.78266,,,test,plugged,plug,,,,1952-10-18,,2945,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60008,Strat-VA 283,Strat-VA,283,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.07344,-110.76512,,,test,plugged,plug,,,,1953-07-30,,2828,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60009,Strat Test VA-285,Strat Test,VA-285,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.09062,-110.76107,,,test,plugged,plug,,,,1953-10-07,,2879,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60010,STRAT T<>VA-287,STRAT T<>VA-287,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.06149,-110.71871,,,test,plugged,plug,,,,1953-11-29,,2819,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60011,Strat Test AA-140,Strat Test,AA-140,Continental Oil Company,015,Chouteau,Wildcat Chouteau,48.05775,-110.56786,,,test,plugged,plug,,,,1953-09-06,,2811,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60012,STRAT AA-136,STRAT,AA-136,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.13068,-110.34613,,,test,plugged,plug,,,,1953-06-26,,3292,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60013,STRAT T<>AA-134,STRAT T<>AA-134,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.12749,-110.19481,,,test,plugged,plug,,,,1953-05-16,,3160,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60014,STRAT T<>AA-137,STRAT T<>AA-137,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.11759,-110.15323,,,test,plugged,plug,,,,1953-07-14,,3015,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60015,STRAT T<>AA-135,STRAT T<>AA-135,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.08609,-110.18286,,,test,plugged,plug,,,,1953-06-03,,3052,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60016,STRAT VA-280,STRAT VA-280,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.18576,-110.78669,,,test,plugged,plug,,,,1953-05-17,,2797,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60017,STRAT VA-282,STRAT VA-282,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.134,-110.69668,,,test,plugged,plug,,,,1953-07-23,,2941,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60018,STR. TESTVA-263,STR. TESTVA-263,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.1741,-110.56831,,,test,plugged,plug,,,,1952-11-29,,,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60019,STRAT AA-133,STRAT AA-133,,Conoco Inc.,015,Chouteau,Wildcat Chouteau,48.2462,-110.27262,,,test,plugged,plug,,,,1953-04-26,,3332,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60025,Bennett 1,Bennett,1,Montana Giant Oil Co.,015,Chouteau,Wildcat Chouteau,47.74956,-111.27217,,,other,dry,plug,,,,1923-10-01,,1850,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60026,KUEST 1,KUEST 1,,Homestake Oil & Gas Co.,015,Chouteau,Wildcat Chouteau,48.04379,-110.01127,,,other,dry,plug,,,,1951-10-20,,920,0,Montana Board of Oil & Gas Conservation,0
+MT,25-015-60027,Park 1,Park,1,Geraldine Oil & Gas,015,Chouteau,Wildcat Chouteau,47.60682,-110.26624,,,other,dry,plug,,,,1943-06-01,,972,0,Montana Board of Oil & Gas Conservation,0

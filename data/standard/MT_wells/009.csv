@@ -1,0 +1,625 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+MT,25-009-05000,EBM2 139,EBM2,139,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00089,-108.8825,,,injection,active,swd,,,,1948-11-11,,5582,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05002,Prigge 1,Prigge,1,Conoco Inc.,009,Carbon,Frannie,45.00122,-108.6592,,,injection,plugged,plug,,,,1940-08-31,,3697,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05003,Merrill 1,Merrill,1,Conoco Inc.,009,Carbon,Frannie,45.00122,-108.65665,,,oil,plugged,plug,,,,1941-09-05,,3556,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05004,EBET2 159,EBET2,159,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.0013,-108.8931,,,oil,active,well,,,,1959-03-17,,5865,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05005,EBFR2 002,EBFR2,002,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00453,-108.87764,,,oil,shut_in,well,,,,1921-03-15,,1615,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05006,MACK 12,MACK,12,Southern Montana,009,Carbon,Elk Basin,45.00051,-108.85262,,,other,dry,plug,,,,1918-01-01,,1675,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05007,EBM 31,EBM,31,Howell Petroleum Corp.,009,Carbon,Elk Basin,45.00226,-108.8606,,,oil,plugged,plug,,,,1945-01-20,,6800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05008,Merrill 2,Merrill,2,Conoco Inc.,009,Carbon,Frannie,45.00303,-108.65409,,,other,dry,plug,,,,1963-12-04,,3663,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05010,EBM2 026,EBM2,026,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00262,-108.88642,,,oil,shut_in,well,,,,1944-12-15,,5970,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05011,Prigge 2,Prigge,2,Conoco Inc.,009,Carbon,Frannie,45.00302,-108.66175,,,other,dry,plug,,,,1952-05-17,,3781,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05012,EBM2-025 (ZR>2),EBM2-025 (ZR>2),,Amoco Production Company,009,Carbon,Elk Basin,45.00293,-108.89017,,,injection,plugged,plug,,,,1944-10-12,,6615,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05013,EBM2 029,EBM2,029,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00264,-108.87117,,,oil,active,well,,,,1944-06-05,,5388,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05015,EBM2 028,EBM2,028,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00264,-108.87485,,,oil,active,well,,,,1943-11-12,,5443,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05016,EBM2 027,EBM2,027,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00263,-108.87996,,,oil,shut_in,well,,,,1943-12-15,,5755,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05017,Sundance 195,Sundance,195,"WBI Energy Transmission, Inc.",009,Carbon,Elk Basin,45.00267,-108.87197,,,oil,plugged,plug,,,,1963-12-06,,6240,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05018,L B ZAERR A 4,L B ZAERR A,4,Stanolind Oil & Gas Co.,009,Carbon,Elk Basin,45.0047,-108.89786,,,oil,plugged,plug,,,,1948-10-24,,6204,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05019,EBM2 145,EBM2,145,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00474,-108.88708,,,injection,active,swd,,,,1949-03-04,,5907,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05020,EBET 24,EBET,24,"Contango Resources, Inc.",009,Carbon,Elk Basin,45.00481,-108.8621,,,oil,plugged,plug,,,,1999-11-15,,6246,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05021,EBM2 020,EBM2,020,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00626,-108.87621,,,oil,active,well,,,,1943-09-24,,5599,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05022,EBM2 022,EBM2,022,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00531,-108.8674,,,injection,active,swd,,,,1945-08-08,,6100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05023,EBM2 018,EBM2,018,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00624,-108.88651,,,oil,active,well,,,,1943-07-22,,5760,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05024,EBM2 017,EBM2,017,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00624,-108.89017,,,oil,shut_in,well,,,,1944-04-19,,6155,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05025,EBM2 019,EBM2,019,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00625,-108.87997,,,oil,active,well,,,,1944-01-15,,5692,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05026,EBET2 16,EBET2,16,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00671,-108.89525,,,oil,active,well,,,,1945-03-01,,5833,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05027,N P A-1,N P,A-1,Phillips Petroleum Company,009,Carbon,Wildcat Carbon,45.00725,-109.13852,,,other,dry,plug,,,,1956-08-02,,13830,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05028,Elk 1-H-11,Elk,1-H-11,Henderson Prod. Co.,009,Carbon,Elk Basin,45.00789,-108.87587,,,gas,plugged,plug,,,,1939-12-16,,2877,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05030,EBM2 149,EBM2,149,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00842,-108.87231,,,injection,active,swd,,,,1949-04-08,,5902,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05031,WOODS 2 1,WOODS 2,1,Sha-Wa Petroleum,009,Carbon,Elk Basin,45.00792,-108.87312,,,oil,plugged,plug,,,,,,1672,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05032,EBM2 131,EBM2,131,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00838,-108.88252,,,injection,active,swd,,,,1948-05-23,,5797,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05033,UNIT 138-M,UNIT 138-M,,Amoco Production Company,009,Carbon,Elk Basin,45.01196,-108.89273,,,injection,plugged,plug,,,,1948-09-24,,5838,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05035,EBET 2-015,EBET 2-015,,Amoco Production Company,009,Carbon,Elk Basin,45.00932,-108.87104,,,injection,plugged,plug,,,,1943-08-30,,5752,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05036,EBET2 203,EBET2,203,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00944,-108.90129,,,oil,active,well,,,,1964-09-08,,5925,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05038,EBM2 011,EBM2,011,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01018,-108.88508,,,oil,active,well,,,,1944-06-03,,5480,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05039,EBM 10,EBM,10,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01016,-108.89018,,,oil,active,well,,,,1966-11-30,,5829,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05040,NWLIS 001,NWLIS,001,Howell Petroleum Corp.,009,Carbon,Elk Basin,45.01015,-108.89526,,,oil,plugged,plug,,,,1945-06-14,,5527,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05041,Barry 1,Barry,1,Dunoco Inc,009,Carbon,Wildcat Carbon,45.01105,-108.69096,,,other,dry,plug,,,,1965-08-03,,4838,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05042,EBET 14,EBET,14,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.011,-108.87327,,,oil,plugged,plug,,,,2000-03-23,,5885,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05043,EBET 2 173,EBET 2,173,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01193,-108.90292,,,oil,shut_in,well,,,,1954-09-14,,5930,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05045,Government 1,Government,1,Mission Oil,009,Carbon,Wildcat Carbon,45.01367,-108.43292,,,other,dry,plug,,,,1957-05-28,,521,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05046,EBM2 030,EBM2,030,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00265,-108.86606,,,oil,active,well,,,,1944-07-29,,6232,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05047,EMB2 006,EMB2,006,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01351,-108.89019,,,oil,active,well,,,,1944-10-15,,5630,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05048,EBM2 021,EBM2,021,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00627,-108.87108,,,oil,active,well,,,,1944-08-26,,5706,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05049,EBM 5 (LISSA 1),EBM 5 (LISSA 1),,Amoco Production Company,009,Carbon,Elk Basin,45.01377,-108.89527,,,injection,plugged,plug,,,,1963-12-18,,5876,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05050,EBET2 008,EBET2,008,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01382,-108.88052,,,oil,active,well,,,,1945-05-29,,5618,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05051,#7 Hendersen 2,#7 Hendersen,2,Amoco Production Company,009,Carbon,Elk Basin,45.0138,-108.88508,,,injection,plugged,plug,,,,1968-02-03,,5704,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05053,EBET2 004,EBET2,004,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01375,-108.90037,,,oil,active,well,,,,1945-04-22,,5603,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05054,EBM2 146,EBM2,146,Amoco Production Company,009,Carbon,Elk Basin,45.0156,-108.88761,,,injection,plugged,plug,,,,1972-12-04,,5904,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05055,EBET2 208,EBET2,208,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01547,-108.90537,,,oil,active,well,,,,1965-04-08,,5983,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05057,EBET2 205,EBET2,205,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01581,-108.88168,,,oil,active,well,,,,1965-02-24,,5749,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05059,EBET2 001,EBET2,001,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01737,-108.90039,,,injection,active,swd,,,,1945-05-24,,5551,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05060,ELK BASIN MAD 2 2,ELK BASIN MAD 2,2,Amoco Production Company,009,Carbon,Elk Basin,45.01739,-108.89528,,,injection,plugged,plug,,,,1944-11-23,,5425,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05061,HNTNGTN A-1 (5),HNTNGTN A-1 (5),,Amoco Production Company,009,Carbon,"Elk Basin, Northwest",45.01871,-108.91702,,,injection,plugged,plug,,,,1965-07-21,,6420,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05062,NWMD2 (Madison) 14,NWMD2 (Madison),14,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.01918,-108.92213,,,oil,active,well,,,,1965-03-12,,6646,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05063,Well 1,Well,1,Mountain States Oil Co.,009,Carbon,Wildcat Carbon,45.01996,-108.67328,,,other,dry,plug,,,,1917-01-01,,3000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05064,Melcher 1,Melcher,1,Mule Creek Oil,009,Carbon,Wildcat Carbon,45.02173,-108.70649,,,other,dry,plug,,,,1952-08-04,,5528,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05065,Govt. C-1,Govt.,C-1,R3 Operating Corporation,009,Carbon,Clark's Fork,45.0207,-109.02359,,,gas,shut_in,well,,,,1963-03-23,,10586,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05066,EBET 2-129,EBET,2-129,Amoco Production Company,009,Carbon,Elk Basin,45.02005,-108.90177,,,oil,plugged,plug,,,,1947-02-13,,5761,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05067,KAISER 6,KAISER,6,Prudential,009,Carbon,Wildcat Carbon,45.02097,-108.9464,,,other,dry,plug,,,,1917-01-01,,2300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05068,B.L. ZAERR B-1,B.L. ZAERR B-1,,Stanolind Oil & Gas Co.,009,Carbon,"Elk Basin, Northwest",45.02099,-108.92596,,,oil,plugged,plug,,,,1948-04-13,,6957,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05069,NWZARB 002,NWZARB,002,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.02112,-108.92577,,,injection,plugged,plug,,,,1948-06-11,,3444,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05071,NWWIL 007,NWWIL,007,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.02099,-108.9183,,,gas,shut_in,well,,,,1950-08-20,,3378,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05072,WILKINS 6,WILKINS 6,,Amoco Production Company,009,Carbon,"Elk Basin, Northwest",45.02099,-108.92341,,,injection,plugged,plug,,,,1948-11-18,,3369,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05073,NWWIL 005,NWWIL,005,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.02099,-108.92086,,,oil,plugged,plug,,,,1948-09-12,,3344,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05074,NWET2 003,NWET2,003,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.02099,-108.92778,,,oil,plugged,plug,,,,1965-01-02,,6764,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05075,UNIT 3,UNIT,3,"McDermott, J. Ray",009,Carbon,Wildcat Carbon,45.02313,-109.02705,,,other,dry,plug,,,,1955-03-09,,6875,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05076,Govt B 040342 1,Govt B 040342,1,"McDermott, J. Ray",009,Carbon,"Clark's Fork, South",45.02312,-109.02357,,,oil,plugged,plug,,,,1954-10-07,,8029,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05077,NWWIL 004,NWWIL,004,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.0228,-108.92341,,,oil,plugged,plug,,,,1948-07-13,,3408,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05078,NWHEL 002,NWHEL,002,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.0228,-108.92597,,,gas,shut_in,well,,,,1949-03-05,,3365,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05079,CALIFORNIA O<>1,CALIFORNIA O<>1,,Liberty Oil & Gas,009,Carbon,Elk Basin,45.02375,-108.88303,,,other,dry,plug,,,,1918-01-01,,1200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05080,#1,#1,,Interstate Oil,009,Carbon,"Elk Basin, Northwest",45.01736,-108.91331,,,other,dry,plug,,,,1918-07-02,,1600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05081,CLARK 1,CLARK,1,Local Oil,009,Carbon,Wildcat Carbon,45.02425,-108.72507,,,other,dry,plug,,,,1929-04-01,,2526,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05082,NWMD2 006,NWMD2,006,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.02429,-108.93258,,,oil,shut_in,well,,,,1964-07-31,,6774,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05084,NWHEL 003,NWHEL,003,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.02461,-108.92597,,,oil,active,well,,,,1950-09-24,,3349,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05085,NWMD2 001,NWMD2,001,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.02461,-108.92341,,,oil,shut_in,well,,,,1947-07-22,,6795,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05086,UNIT 3,UNIT,3,"SOGC, Inc.",009,Carbon,"Elk Basin, Northwest",45.02461,-108.91831,,,other,dry,plug,,,,1950-03-23,,6802,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05087,NW Helen 001,NW Helen,001,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.02642,-108.92597,,,gas,plugged,plug,,,,1947-11-20,,4620,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05088,NWWIL 003,NWWIL,003,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.0228,-108.92086,,,oil,plugged,plug,,,,1948-04-16,,3415,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05089,NWHEL 004,NWHEL,004,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.02642,-108.92852,,,injection,plugged,plug,,,,1950-11-09,,4436,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05090,NWWIL 002,NWWIL,002,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.02642,-108.92342,,,injection,plugged,plug,,,,1948-06-02,,4676,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05091,UNIT 2,UNIT,2,"McDermott, J. Ray",009,Carbon,"Clark's Fork, South",45.02776,-109.01861,,,other,dry,plug,,,,1954-12-21,,8050,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05092,BARKER GOVT 1,BARKER GOVT 1,,Petroleum Engineering & Management Corp.,009,Carbon,"Elk Basin, Northwest",45.02788,-108.9377,,,oil,plugged,plug,,,,1964-04-13,,6362,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05093,Govt. McClellan 1,Govt. McClellan,1,Bluebonnet Energy Corporation,009,Carbon,"Clark's Fork, South",45.02773,-108.98793,,,gas,plugged,plug,,,,1978-09-15,,7586,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05094,GOVT 1,GOVT,1,General Petroleum,009,Carbon,"Clark's Fork, South",45.02772,-108.98282,,,oil,plugged,plug,,,,1944-11-14,,6531,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05095,H G WILKINS 2,H G WILKINS,2,"SOGC, Inc.",009,Carbon,"Elk Basin, Northwest",45.02823,-108.92342,,,other,dry,plug,,,,1948-03-13,,6575,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05096,NWMD2 005,NWMD2,005,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.02822,-108.93259,,,oil,shut_in,well,,,,1964-05-08,,6085,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05098,PROEBSTEL 1,PROEBSTEL 1,,Atlantic Richfield Company,009,Carbon,Wildcat Carbon,45.02976,-108.73227,,,other,dry,plug,,,,1954-06-16,,5395,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05099,E E BHYRE 1-M,E E BHYRE,1-M,Mule Creek Oil,009,Carbon,"Elk Basin, Northwest",45.03004,-108.92598,,,other,dry,plug,,,,1949-02-25,,5540,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05100,GOVT 88-19,GOVT,88-19,Seaboard Oil,009,Carbon,Wildcat Carbon,45.03008,-108.94649,,,other,dry,plug,,,,1948-01-12,,5686,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05101,GOVT-MORTON <>1,GOVT-MORTON <>1,,Texaco Exploration and Production Inc.,009,Carbon,"Elk Basin, Northwest",45.03138,-108.93364,,,other,dry,plug,,,,1965-01-12,,6332,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05102,GOVT-SNYDER 1,GOVT-SNYDER,1,Humble Oil & Refining Co.,009,Carbon,Wildcat Carbon,45.03093,-108.96241,,,other,dry,plug,,,,1965-05-11,,6820,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05103,GOVERN<>F-13-21,GOVERN<>F-13-21,,Mobil Oil Corp.,009,Carbon,Wildcat Carbon,45.03675,-108.79869,,,other,dry,plug,,,,1958-01-31,,6260,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05104,Lewis 1,Lewis,1,Garner & Ketell,009,Carbon,Wildcat Carbon,45.03632,-108.66557,,,other,dry,plug,,,,1958-01-27,,2783,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05105,EARL M SMITH 1,EARL M SMITH,1,OXY USA Inc.,009,Carbon,Wildcat Carbon,45.03909,-108.7509,,,other,dry,plug,,,,1952-12-09,,5680,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05106,GOVERNMENT 1,GOVERNMENT,1,Warren Petroleum,009,Carbon,"Clark's Fork, South",45.03858,-108.98281,,,other,dry,plug,,,,1956-11-04,,7925,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05107,WHEAT> FED 1-15,WHEAT> FED 1-15,,Trigg Exploration Company,009,Carbon,"Clark's Fork, North",45.04585,-109.02317,,,oil,plugged,plug,,,,1974-11-26,,8771,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05108,STATE OF MT 1,STATE OF MT 1,,British American,009,Carbon,"Clark's Fork, North",45.04948,-109.02871,,,oil,plugged,plug,,,,1956-02-19,,10877,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05109,GOVT WHEATLEY 2,GOVT WHEATLEY 2,,British American,009,Carbon,"Clark's Fork, North",45.04987,-109.02307,,,oil,plugged,plug,,,,1958-04-08,,8790,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05110,WILSON GOVT 1,WILSON GOVT 1,,Mule Creek Oil,009,Carbon,"Clark's Fork, North",45.05309,-109.02362,,,oil,plugged,plug,,,,1956-08-16,,8912,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05111,STATE 2,STATE 2,,British American,009,Carbon,"Clark's Fork, North",45.0531,-109.03384,,,oil,plugged,plug,,,,1956-07-24,,9084,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05112,Government 1,Government,1,Jorgensen & Sperry,009,Carbon,Wildcat Carbon,45.05359,-108.46793,,,other,dry,plug,,,,1956-12-22,,1140,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05114,STATE 3,STATE 3,,British American,009,Carbon,"Clark's Fork, North",45.05687,-109.03894,,,oil,plugged,plug,,,,1956-10-09,,8908,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05115,BELFRY UNIT 2,BELFRY UNIT,2,Carter Oil Co.,009,Carbon,Belfry,45.05676,-109.0637,,,other,dry,plug,,,,1959-09-08,,10100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05116,SNYDER-GRIFF<>1,SNYDER-GRIFF<>1,,Inland States Oil,009,Carbon,Howard Coulee,45.06074,-108.71776,,,other,dry,plug,,,,1953-06-11,,5185,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05117,LOYNING 1,LOYNING,1,British American,009,Carbon,"Clark's Fork, North",45.06035,-109.03901,,,other,dry,plug,,,,1957-12-17,,8944,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05118,GOVT WHEATLEY 1,GOVT WHEATLEY 1,,Carter Oil Co.,009,Carbon,Belfry,45.07125,-109.0803,,,gas,plugged,plug,,,,1958-03-26,,12185,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05119,DAVIS 1,DAVIS,1,True & Brown,009,Carbon,Wildcat Carbon,45.09498,-108.83456,,,other,dry,plug,,,,1958-12-30,,4926,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05120,LOYNING 1,LOYNING,1,Houston Oil & Minerals Corporation,009,Carbon,Wildcat Carbon,45.09801,-108.69123,,,other,dry,plug,,,,1955-09-07,,3029,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05121,GOVERNME<>53-28,GOVERNME<>53-28,,Seaboard Oil,009,Carbon,Wildcat Carbon,45.11386,-108.78809,,,other,dry,plug,,,,1953-06-30,,4708,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05123,Brockway 1,Brockway,1,East Elk Basin Oil Co.,009,Carbon,Wildcat Carbon,45.12768,-108.71138,,,water_supply,active,ws,,,,1948-08-16,,2080,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05125,DDH #3,DDH,#3,Northwestern Improvement Co.,009,Carbon,Wildcat Carbon,45.16796,-109.21839,,,test,unknown,oth,,,,1900-12-01,,1140,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05126,U.S. 042213 1,U.S. 042213,1,Electron Oil & Gas,009,Carbon,Red Dome,45.17783,-108.82889,,,other,dry,plug,,,,1950-06-17,,1680,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05127,Government 2,Government,2,Electron Oil & Gas,009,Carbon,Red Dome,45.18145,-108.82889,,,other,dry,plug,,,,1958-08-14,,3314,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05128,2,2,,Black Butte Oil,009,Carbon,Red Dome,45.18508,-108.75726,,,other,dry,plug,,,,1919-12-01,,600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05129,Well 1,Well,1,Black Butte Oil,009,Carbon,Red Dome,45.1887,-108.75724,,,other,dry,plug,,,,1919-12-01,,940,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05130,Penton #1,Penton,#1,Penn Oil & Devel,009,Carbon,Red Dome,45.1883,-108.7471,,,other,dry,plug,,,,1924-08-01,,1709,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05131,C. A. Lewis 1,C. A. Lewis,1,"Dawson, Paul",009,Carbon,Red Dome,45.20322,-108.82377,,,other,dry,plug,,,,1959-10-06,,1598,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05132,2,2,,Atlantic Richfield Company,009,Carbon,Red Dome,45.21047,-108.79817,,,unknown,unknown,oth,,,,1926-04-10,,600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05133,Well 2,Well,2,Greater Montana Oil Co.,009,Carbon,Red Dome,45.21413,-108.81868,,,other,dry,plug,,,,1920-11-01,,350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05134,OLCOTT-FO<>23-4,OLCOTT-FO<>23-4,,"Barker, Lawrence",009,Carbon,Wildcat Carbon,45.2102,-109.23424,,,other,dry,plug,,,,1963-01-17,,7207,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05135,Atlantic 3,Atlantic,3,Atlantic Richfield Company,009,Carbon,Red Dome,45.21503,-108.80456,,,other,dry,plug,,,,1929-08-27,,1846,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05136,SHUPAK 1,SHUPAK,1,Shupak,009,Carbon,Jack Creek,45.21729,-108.85368,,,other,dry,plug,,,,1949-07-14,,917,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05137,GOVT 1,GOVT,1,Argo Oil,009,Carbon,Golden Dome,45.22065,-108.99681,,,other,dry,plug,,,,1953-12-04,,6033,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05138,Stevens 1,Stevens,1,Atlantic Richfield Company,009,Carbon,Red Dome,45.2177,-108.77255,,,other,dry,plug,,,,1958-07-19,,1200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05140,Bond 1,Bond,1,Atlantic Richfield Company,009,Carbon,Red Dome,45.21154,-108.79968,,,other,dry,plug,,,,1925-10-01,,1387,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05141,Frank O'Conner 1,Frank O'Conner,1,Carmount Oil & Ga,009,Carbon,"Dry Creek, Middle",45.21864,-109.10689,,,other,dry,plug,,,,1952-10-21,,6839,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05143,FRANK PARKER 1,FRANK PARKER,1,"Murphy, Nevel E.",009,Carbon,Jack Creek,45.22201,-108.85137,,,other,dry,plug,,,,1959-07-15,,670,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05144,Federal 1,Federal,1,Pubco Pet Etal,009,Carbon,"Dry Creek, Middle",45.22213,-109.10128,,,other,dry,plug,,,,1961-11-30,,5590,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05145,Belco Gov't. 1,Belco Gov't.,1,"Petroleum, Inc.",009,Carbon,Jack Creek,45.2233,-108.87082,,,other,dry,plug,,,,1965-11-24,,2179,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05146,Murphy 1,Murphy,1,Jack Creek Oil,009,Carbon,Jack Creek,45.22348,-108.8879,,,other,dry,plug,,,,1932-02-01,,1324,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05147,Carbon County 1,Carbon County,1,Shupak,009,Carbon,Jack Creek,45.22293,-108.88693,,,other,dry,plug,,,,1949-11-26,,1960,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05148,KUCHINSKI #1,KUCHINSKI #1,,Ohio Oil Company,009,Carbon,Golden Dome,45.22701,-109.00835,,,other,dry,plug,,,,1932-05-28,,6361,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05149,PARKER 3,PARKER,3,Shupak,009,Carbon,Jack Creek,45.21904,-108.85206,,,other,dry,plug,,,,1950-04-13,,500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05150,RICHARDSON 1,RICHARDSON,1,"Ziegler, Kirk",009,Carbon,Golden Dome,45.22829,-109.01456,,,other,dry,plug,,,,1953-11-27,,6208,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05151,PARKER 5,PARKER,5,Shupak,009,Carbon,Jack Creek,45.2185,-108.85397,,,other,dry,plug,,,,1950-07-09,,623,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05152,Jack Creek 2,Jack Creek,2,Jack Creek Oil,009,Carbon,Jack Creek,45.22255,-108.88822,,,other,dry,plug,,,,1933-07-14,,1322,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05153,Gov't. 10,Gov't.,10,"Sheehan, William F. Jr.",009,Carbon,Red Dome,45.22557,-108.76729,,,other,dry,plug,,,,1959-08-19,,550,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05155,STOW 1,STOW,1,"Kirk, Carrol J. Etal",009,Carbon,Golden Dome,45.22427,-108.99428,,,oil,plugged,plug,,,,1953-08-03,,6060,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05157,Hughes 1,Hughes,1,Spindletop Oil,009,Carbon,Red Dome,45.23047,-108.81618,,,water_supply,active,ws,,,,1919-01-01,,500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05158,Parker 1,Parker,1,Shupak,009,Carbon,Jack Creek,45.21819,-108.85204,,,oil,plugged,plug,,,,1949-06-08,,586,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05159,PARKER 2,PARKER,2,"Murphy, Nevel E.",009,Carbon,Jack Creek,45.21874,-108.85166,,,other,dry,plug,,,,1959-07-24,,513,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05160,GOVERNMENT 1,GOVERNMENT,1,Mule Creek Oil,009,Carbon,Dry Creek,45.23044,-109.07465,,,other,dry,plug,,,,1954-02-22,,6195,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05162,SHUPAK #1,SHUPAK #1,,"Ziegler, Kirk",009,Carbon,Golden Dome,45.23061,-109.02499,,,other,dry,plug,,,,1953-07-23,,5039,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05163,Kuschinski 1,Kuschinski,1,Montana Power Company,009,Carbon,Golden Dome,45.2279,-108.99428,,,gas,plugged,plug,,,,1954-10-03,,5780,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05164,GOVT. #1,GOVT. #1,,Empire Gas & Fuel,009,Carbon,Golden Dome,45.227,-109.00066,,,gas,plugged,plug,,,,1919-06-01,,4640,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05166,1,1,,Beartooth Oil & Gas Company,009,Carbon,Dry Creek,45.23029,-109.19228,,,unknown,unknown,oth,,,,1931-04-01,,850,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05167,NPRR (1-0259-1) 1,NPRR (1-0259-1),1,Montana Power Gas Company,009,Carbon,Dry Creek,45.23326,-109.10507,,,gas,plugged,plug,,,,1931-03-31,,5772,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05168,Schleiderer 1,Schleiderer,1,Montana Power Company,009,Carbon,Dry Creek,45.24141,-109.12865,,,other,dry,plug,,,,1917-05-19,,1640,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05171,KELLEY 1,KELLEY,1,Kirby Petroleum,009,Carbon,Golden Dome,45.23422,-108.98275,,,gas,plugged,plug,,,,1954-05-13,,6380,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05172,Montana Industrial #3,Montana Industrial,#3,Ohio Oil Company,009,Carbon,Dry Creek,45.23624,-109.1009,,,gas,plugged,plug,,,,1931-08-01,,5586,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05173,MONTANA-IND<>28,MONTANA-IND<>28,,Ohio Oil Company,009,Carbon,"Dry Creek, Middle",45.23644,-109.09153,,,other,dry,plug,,,,1959-01-05,,5645,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05174,CALDWELL 8-A,CALDWELL,8-A,Ohio Oil Company,009,Carbon,"Dry Creek, Middle",45.23672,-109.08556,,,oil,plugged,plug,,,,1932-08-12,,6918,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05175,MT Industrial (1-0258-1) 26,MT Industrial (1-0258-1),26,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24135,-109.10855,,,gas,active,well,,,,1955-08-02,,5526,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05176,Armstrong-Gov't. 2,Armstrong-Gov't.,2,Carbon Oil & Gas Company,009,Carbon,Dry Creek,45.24041,-109.0836,,,oil,plugged,plug,,,,1931-12-08,,5710,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05177,Armstrong-Gov't 1,Armstrong-Gov't,1,Carbon Oil & Gas Company,009,Carbon,Dry Creek,45.24063,-109.08329,,,other,dry,plug,,,,1930-04-30,,503,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05178,N P 2,N P,2,Ohio Oil Company,009,Carbon,Dry Creek,45.23438,-109.10041,,,oil,plugged,plug,,,,1930-09-15,,5510,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05179,MT Industrial (1-0257-1) 6,MT Industrial (1-0257-1),6,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24072,-109.10197,,,gas,active,well,,,,1932-05-07,,5488,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05180,MT Industrial (1-0379-1) 15,MT Industrial (1-0379-1),15,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.2408,-109.09688,,,gas,active,well,,,,1935-07-27,,4358,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05181,Maddox 14,Maddox,14,Ohio Oil Company,009,Carbon,Dry Creek,45.24051,-109.13328,,,oil,plugged,plug,,,,1934-10-09,,6112,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05182,LP Chapman (1-0255-1) 24,LP Chapman (1-0255-1),24,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.244,-109.10599,,,gas,shut_in,well,,,,1954-04-13,,6575,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05183,Robinson 7,Robinson,7,Ohio Oil Company,009,Carbon,Dry Creek,45.24419,-109.1174,,,oil,unknown,oth,,,,1932-08-12,,5753,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05184,GOVERNMENT 1,GOVERNMENT,1,Reaser E J,009,Carbon,Jack Creek,45.23782,-108.8912,,,other,dry,plug,,,,1957-11-25,,3346,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05185,Souders (1-0262-1) 4,Souders (1-0262-1),4,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24434,-109.10208,,,gas,active,well,,,,1955-06-08,,5525,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05186,Kent 16,Kent,16,NorthWestern Corporation,009,Carbon,Dry Creek,45.24409,-109.13848,,,storage,active,oth,,,,1937-10-19,,5976,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05187,Gov't. 1,Gov't.,1,Mule Creek Oil,009,Carbon,Dry Creek,45.24606,-109.08376,,,other,dry,plug,,,,1951-08-08,,6887,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05188,Robinson 23,Robinson,23,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24676,-109.11881,,,gas,shut_in,well,,,,2006-07-14,,5786,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05189,Federal 12-4,Federal,12-4,Montana Power Company,009,Carbon,Dry Creek,45.24708,-109.15344,,,other,dry,plug,,,,1987-02-22,,5450,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05190,NPRR 22,NPRR,22,NorthWestern Corporation,009,Carbon,Dry Creek,45.24795,-109.12259,,,storage,active,oth,,,,1953-08-12,,5865,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05191,NP 18,NP,18,NorthWestern Corporation,009,Carbon,Dry Creek,45.24787,-109.12757,,,storage,active,oth,,,,1944-05-11,,8882,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05192,Souders (1-0262-2) 9,Souders (1-0262-2),9,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24445,-109.09697,,,gas,active,well,,,,1933-07-02,,5560,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05194,N P 21,N P,21,NorthWestern Corporation,009,Carbon,Dry Creek,45.24786,-109.13299,,,storage,active,oth,,,,1953-03-07,,5980,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05196,Taft 1,Taft,1,"Taft, George",009,Carbon,Wildcat Carbon,45.24859,-109.49603,,,other,dry,plug,,,,1909-01-01,,250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05197,Robinson 1,Robinson,1,Carmount Oil & Ga,009,Carbon,Dry Creek,45.25145,-109.09638,,,other,dry,plug,,,,1952-06-29,,6082,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05198,J D Parker 19,J D Parker,19,NorthWestern Corporation,009,Carbon,Dry Creek,45.25151,-109.14655,,,storage,active,oth,,,,1947-12-27,,6263,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05199,Robinson 1,Robinson,1,"Reasor, G. L.",009,Carbon,Dry Creek,45.25105,-109.10209,,,other,dry,plug,,,,1958-04-30,,6153,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05200,N P 27,N P,27,Montana Power Company,009,Carbon,Dry Creek,45.25066,-109.12186,,,other,dry,plug,,,,1958-12-01,,5530,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05201,H T Bowman 2,H T Bowman,2,NorthWestern Corporation,009,Carbon,Dry Creek,45.25135,-109.13092,,,storage,active,oth,,,,1949-04-25,,4993,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05203,Gov't. 1,Gov't.,1,"Kirk, V.M.",009,Carbon,Dry Creek,45.25157,-109.11238,,,other,dry,plug,,,,1939-09-29,,5828,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05204,Bowman 1,Bowman,1,NorthWestern Corporation,009,Carbon,Dry Creek,45.25226,-109.13783,,,storage,active,oth,,,,1932-10-05,,5928,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05205,Bowman 25,Bowman,25,NorthWestern Corporation,009,Carbon,Dry Creek,45.25046,-109.12679,,,storage,active,oth,,,,1954-05-27,,5678,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05208,CRUSE 1,CRUSE,1,Spokane Et Al,009,Carbon,Butcher Creek,45.25465,-109.52801,,,other,dry,plug,,,,1931-04-01,,210,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05211,CRUSE 1,CRUSE,1,Progressive Oil & Gas Trust,009,Carbon,Butcher Creek,45.25677,-109.53101,,,other,dry,plug,,,,1947-08-14,,210,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05212,BIG BLUE 2,BIG BLUE,2,Mack Oil,009,Carbon,Butcher Creek,45.25917,-109.53152,,,oil,plugged,plug,,,,1964-02-01,,242,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05213,CROFT 1,CROFT,1,Montana Reserve Oil Co.,009,Carbon,Wildcat Carbon,45.25801,-109.12226,,,other,dry,plug,,,,1933-05-07,,510,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05214,CRUSE WELL #3,CRUSE WELL #3,,"Cruse, Tom",009,Carbon,Butcher Creek,45.25948,-109.52974,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05216,CRUSE WELL #2,CRUSE WELL #2,,"Cruse, Tom",009,Carbon,Butcher Creek,45.25948,-109.52974,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05217,CRUSE WELL #4,CRUSE WELL #4,,"Cruse, Tom",009,Carbon,Butcher Creek,45.25948,-109.52974,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05218,CRUSE WELL #9,CRUSE WELL #9,,"Cruse, Tom",009,Carbon,Butcher Creek,45.25948,-109.52974,,,other,dry,plug,,,,1890-09-30,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05219,CRUSE WELL #1,CRUSE WELL #1,,"Cruse, Tom",009,Carbon,Butcher Creek,45.25948,-109.52974,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05222,CRUSE WELL #6,CRUSE WELL #6,,"Cruse, Tom",009,Carbon,Butcher Creek,45.25948,-109.52974,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05223,BIG BLUE 1,BIG BLUE,1,Mack Oil,009,Carbon,Butcher Creek,45.25965,-109.52994,,,other,dry,plug,,,,1963-07-01,,1203,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05224,BIG BLUE 1-X,BIG BLUE,1-X,Mack Oil,009,Carbon,Butcher Creek,45.25982,-109.53166,,,other,dry,plug,,,,1963-07-20,,700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05225,CRUSE WELL #7,CRUSE WELL #7,,"Cruse, Tom",009,Carbon,Butcher Creek,45.25948,-109.52974,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05226,CRUSE WELL #8,CRUSE WELL #8,,"Cruse, Tom",009,Carbon,Butcher Creek,45.25948,-109.52974,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05227,Sadring #1,Sadring,#1,Sadring J E,009,Carbon,Red Dome,45.26032,-108.75739,,,other,dry,plug,,,,1955-06-08,,1385,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05228,CRUSE WELL #5,CRUSE WELL #5,,"Cruse, Tom",009,Carbon,Butcher Creek,45.25948,-109.52974,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05230,CRUSE MINING<>2,CRUSE MINING<>2,,"Wise, W.G.",009,Carbon,Butcher Creek,45.26008,-109.52333,,,other,dry,plug,,,,1964-10-27,,71,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05231,BLACK WARRIOR 1,BLACK WARRIOR 1,,Mack Oil,009,Carbon,Butcher Creek,45.261,-109.53269,,,other,dry,plug,,,,1964-01-08,,242,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05232,N P R R 1,N P R R,1,Argo Oil,009,Carbon,Wildcat Carbon,45.26222,-109.10592,,,other,dry,plug,,,,1956-12-24,,9300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05233,GOVT 1,GOVT,1,OXY USA Inc.,009,Carbon,"Dry Creek, West",45.26244,-109.15235,,,oil,plugged,plug,,,,1952-11-06,,8262,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05235,VICKERS 1,VICKERS,1,Tyler Oil,009,Carbon,Fox Dome,45.26827,-109.20988,,,oil,plugged,plug,,,,1965-02-08,,7633,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05236,LUOMA A 1,LUOMA A,1,Phillips Petroleum Company,009,Carbon,Wildcat Carbon,45.2839,-109.26673,,,other,dry,plug,,,,1955-07-28,,11800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05237,IDA JAAKSI 1,IDA JAAKSI,1,"Pace, John W.",009,Carbon,Wildcat Carbon,45.28752,-109.2714,,,other,dry,plug,,,,1965-08-22,,5277,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05239,Alex Beaton #1,Alex Beaton,#1,"Muth, Geo. & Fort P.",009,Carbon,Wildcat Carbon,45.29087,-108.86515,,,other,dry,plug,,,,1943-04-03,,1645,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05240,W.A.NIEMI 15-14,W.A.NIEMI 15-14,,Mobil Exploration&Producing North America Inc,009,Carbon,Mackay Dome,45.30382,-109.48489,,,other,dry,plug,,,,1955-01-24,,8271,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05241,J MCCUNE-FOX<>1,J MCCUNE-FOX<>1,,Cabeen Exploration,009,Carbon,Wildcat Carbon,45.30561,-109.22059,,,other,dry,plug,,,,1964-06-26,,8797,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05242,W.R. Mackay 1,W.R. Mackay,1,Energy Corporation of America,009,Carbon,Mackay Dome,45.30673,-109.58543,,,swd,plugged,plug,,,,1955-09-02,,5355,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05243,Mackay 1,Mackay,1,Union Oil Company Of California,009,Carbon,Mackay Dome,45.30765,-109.57879,,,other,dry,plug,,,,1949-05-25,,3736,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05244,M.S. McKay 2,M.S. McKay,2,Ohio Oil Company,009,Carbon,Mackay Dome,45.31052,-109.58294,,,gas,plugged,plug,,,,1926-10-16,,3664,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05245,FEDERAL-MUTH 1,FEDERAL-MUTH,1,Phillips Petroleum Company,009,Carbon,Wildcat Carbon,45.3102,-108.86168,,,other,dry,plug,,,,1960-01-15,,2823,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05246,Foothills Company 1-A,Foothills Company,1-A,Development Services Corporation,009,Carbon,Mackay Dome,45.31035,-109.58561,,,oil,plugged,plug,,,,1960-10-31,,3896,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05247,Newman 1,Newman,1,Macklenberg & Minomeyer,009,Carbon,Wildcat Carbon,45.31164,-108.83477,,,other,dry,plug,,,,1923-12-01,,1600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05248,Heare 2,Heare,2,Tarrant R. C.,009,Carbon,Wildcat Carbon,45.30854,-109.35705,,,other,dry,plug,,,,1938-01-01,,1300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05249,Heare 1,Heare,1,Tarrant R. C.,009,Carbon,Wildcat Carbon,45.31037,-109.35704,,,other,dry,plug,,,,1937-09-01,,1000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05250,Bowlen 7-14,Bowlen,7-14,Montana Power Company,009,Carbon,Wildcat Carbon,45.30776,-109.34943,,,other,dry,plug,,,,1975-10-29,,8794,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05251,RUKAVINA 1,RUKAVINA,1,Blue Dome Oil,009,Carbon,Wildcat Carbon,45.32237,-108.76818,,,other,dry,plug,,,,1948-10-12,,870,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05252,KOSKI 8-7,KOSKI,8-7,"Barker, Lawrence",009,Carbon,Wildcat Carbon,45.32377,-109.28686,,,other,dry,plug,,,,1962-11-09,,5751,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05253,Shuster #1,Shuster,#1,Hanlon Etal,009,Carbon,Wildcat Carbon,45.32749,-108.86167,,,other,dry,plug,,,,1952-12-01,,1570,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05254,TYLER-HEN<>2-16,TYLER-HEN<>2-16,,"Barker, Lawrence",009,Carbon,Wildcat Carbon,45.32828,-109.4681,,,other,dry,plug,,,,1963-09-17,,4525,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05256,GOVT 1,GOVT,1,Minnesota Flatwillow Petroleum Corp.,009,Carbon,Wildcat Carbon,45.33473,-108.85146,,,other,dry,plug,,,,1934-08-01,,1465,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05258,LANGSTAFF 1,LANGSTAFF,1,"Farmers Union Central Exchange, Inc.",009,Carbon,Wildcat Carbon,45.33509,-108.97696,,,water_supply,active,ws,,,,1965-04-02,,3842,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05259,RUKAVINA 1,RUKAVINA,1,Deep Rock,009,Carbon,Wildcat Carbon,45.34319,-108.76944,,,other,dry,plug,,,,1951-12-02,,1457,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05260,Rukavina 1,Rukavina,1,Ajax Oil Co,009,Carbon,Wildcat Carbon,45.33782,-108.78486,,,water_supply,active,ws,,,,1950-02-17,,789,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05262,Bailey #2,Bailey,#2,Round Butte Oil & Gas,009,Carbon,Wildcat Carbon,45.33928,-108.88723,,,other,dry,plug,,,,1936-11-21,,790,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05264,DAVEY 1,DAVEY,1,Hoover & Todorovi,009,Carbon,Wildcat Carbon,45.3396,-108.98866,,,other,dry,plug,,,,1956-07-13,,4700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05265,GAUGER 1,GAUGER,1,"Farmers Union Central Exchange, Inc.",009,Carbon,Wildcat Carbon,45.3396,-108.95256,,,other,dry,plug,,,,1963-08-02,,3540,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05266,HODGES 3,HODGES,3,Miracle Oil Co.,009,Carbon,Wildcat Carbon,45.34192,-108.88672,,,other,dry,plug,,,,1942-02-01,,2680,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05267,Brown MacKay 1,Brown MacKay,1,Tarrant R. C.,009,Carbon,Roscoe Dome,45.34675,-109.51455,,,other,dry,plug,,,,1939-01-25,,3130,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05268,BROWN 1,BROWN,1,Tarrant R. C.,009,Carbon,Roscoe Dome,45.34117,-109.49843,,,other,dry,plug,,,,1938-07-12,,2205,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05269,R.O. MORSE #1,R.O. MORSE #1,,"Morse, R.O.",009,Carbon,Roscoe Dome,45.34478,-109.5119,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05270,GOVT 1,GOVT,1,McAlester Fuel Co,009,Carbon,Wildcat Carbon,45.34655,-108.97732,,,other,dry,plug,,,,1953-09-28,,4898,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05272,TOLMAN 6-2,TOLMAN,6-2,"Barker, Lawrence",009,Carbon,Wildcat Carbon,45.34696,-109.07739,,,other,dry,plug,,,,1962-11-19,,3700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05274,Brown Foothills 1,Brown Foothills,1,"Foothills Company, Inc.",009,Carbon,Roscoe Dome,45.34686,-109.52552,,,gas,active,well,,,,1966-07-13,,5923,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05275,MACKAY 2,MACKAY,2,Tarrant R. C.,009,Carbon,Roscoe Dome,45.3468,-109.51982,,,other,dry,plug,,,,1944-10-02,,4165,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05276,Brown 1,Brown,1,Kasoming Oil Co.,009,Carbon,Roscoe Dome,45.34743,-109.52033,,,other,dry,plug,,,,1919-01-01,,2500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05277,SNYDER 1,SNYDER,1,Breuer & Curran,009,Carbon,Roscoe Dome,45.33919,-109.49828,,,other,dry,plug,,,,1959-06-29,,5010,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05278,Well 1,Well,1,Carbon Oil Co.,009,Carbon,Wildcat Carbon,45.36551,-108.96306,,,water_supply,active,ws,,,,1916-11-01,,1904,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05279,WARD 1,WARD,1,Cardinal Petroleum,009,Carbon,Wildcat Carbon,45.37254,-108.97196,,,other,dry,plug,,,,1962-12-14,,4085,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05280,STATE 16-16,STATE,16-16,"Barker, Lawrence",009,Carbon,Wildcat Carbon,45.39366,-109.25618,,,other,dry,plug,,,,1962-10-21,,4945,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05281,ARTHUM 35-16,ARTHUM,35-16,"Barker, Lawrence",009,Carbon,Wildcat Carbon,45.43735,-109.33871,,,other,dry,plug,,,,1962-10-05,,6325,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05282,CALDWELL 1,CALDWELL,1,"Maschera, John",009,Carbon,Wildcat Carbon,45.4496,-108.92285,,,water_supply,active,ws,,,,1952-05-10,,1200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05283,PIERCE 1,PIERCE,1,"California Company, The",009,Carbon,Wildcat Carbon,45.49204,-108.70656,,,water_supply,active,ws,,,,1949-06-22,,1379,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05285,KNOX GIBSON 1,KNOX GIBSON,1,"Kaneb Operating Company, Ltd.",009,Carbon,Wildcat Carbon,45.50957,-108.85296,,,other,dry,plug,,,,1961-12-20,,1397,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05286,ESPELAND 1,ESPELAND,1,Tarrant R. C.,009,Carbon,Wildcat Carbon,45.51939,-108.76569,,,water_supply,active,ws,,,,1937-02-10,,400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05287,SCHOESSLER 1,SCHOESSLER,1,Garner & Ketell,009,Carbon,Wildcat Carbon,45.51849,-108.89143,,,other,dry,plug,,,,1957-11-14,,1770,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05288,GOVT 1,GOVT,1,"Manning, J.E.",009,Carbon,Wildcat Carbon,45.52173,-108.75401,,,other,dry,plug,,,,1959-06-15,,1952,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05289,OLSEN 2,OLSEN,2,Breuer & Curran,009,Carbon,Wildcat Carbon,45.522,-108.8606,,,other,dry,plug,,,,1960-12-25,,1302,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05290,ARNOLD OLSON 1,ARNOLD OLSON,1,Breuer & Curran,009,Carbon,Wildcat Carbon,45.5223,-108.84799,,,other,dry,plug,,,,1960-11-22,,1210,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05291,Robinson 1,Robinson,1,Tarrant R. C.,009,Carbon,Wildcat Carbon,45.52485,-108.7579,,,other,dry,plug,,,,1937-02-24,,460,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05292,COOPER-A 1,COOPER-A,1,McAlester Fuel Co,009,Carbon,Wildcat Carbon,45.52504,-108.87946,,,other,dry,plug,,,,1958-11-19,,1794,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05294,ROBINSON 1,ROBINSON,1,Murray Etal,009,Carbon,Wildcat Carbon,45.53121,-108.74906,,,unknown,unknown,oth,,,,1927-12-01,,1380,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05295,# 1,# 1,,Yellowstone Oil and Gas Company,009,Carbon,Wildcat Carbon,45.53406,-108.78621,,,other,dry,plug,,,,1951-06-01,,1780,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05296,2,2,,Billings & Cotten,009,Carbon,Wildcat Carbon,45.53949,-108.78627,,,other,dry,plug,,,,1918-12-01,,1907,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05297,1,1,,Billings & Cotten,009,Carbon,Wildcat Carbon,45.54401,-108.79019,,,other,dry,plug,,,,1907-12-01,,250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05298,Well 1,Well,1,Carbon-Montana Oil Co.,009,Carbon,Wildcat Carbon,45.54697,-108.88461,,,other,dry,plug,,,,1918-12-31,,1640,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05299,BAIN-FED LAND 1,BAIN-FED LAND 1,,Deerfield Etal,009,Carbon,Wildcat Carbon,45.54696,-108.92005,,,other,dry,plug,,,,1960-02-06,,2593,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05301,C C MACKAY 1,C C MACKAY,1,Rose Altamont Oil,009,Carbon,Wildcat Carbon,45.56867,-108.92074,,,water_supply,active,ws,,,,1926-10-04,,2035,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05303,Well 1,Well,1,Midland Oil,009,Carbon,Wildcat Carbon,45.29756,-108.86201,,,other,dry,plug,,,,1932-05-12,,400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05304,UNIT 13X-27,UNIT,13X-27,Shell Oil Company,009,Carbon,Wildcat Carbon,45.01158,-109.25355,,,other,dry,plug,,,,1959-09-22,,10518,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05355,EBET2 212,EBET2,212,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01934,-108.88458,,,oil,active,well,,,,1965-12-16,,6370,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05356,EBET2 213,EBET2,213,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00628,-108.90109,,,oil,active,well,,,,1966-01-16,,6080,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05357,STATE 1,STATE,1,Development Services Corporation,009,Carbon,Fox Dome,45.26939,-109.1995,,,other,dry,plug,,,,1966-02-20,,6606,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05358,Schleiderer 1,Schleiderer,1,Montana Power Company,009,Carbon,Dry Creek,45.2414,-109.12934,,,other,dry,plug,,,,1966-02-26,,5915,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05359,GOVT 1,GOVT,1,"Barker, Lawrence",009,Carbon,Dry Creek,45.23425,-109.06468,,,other,dry,plug,,,,1966-04-15,,321,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05360,GOVT-EBTU 215,GOVT-EBTU,215,Pan American Petroleum,009,Carbon,Elk Basin,45.0222,-108.88972,,,other,dry,plug,,,,1966-05-09,,6255,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05361,EBET2 214,EBET2,214,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00244,-108.89821,,,oil,active,well,,,,1966-02-18,,6145,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05363,GOVT-CLARKS <>1,GOVT-CLARKS <>1,,Union Pacific R.R.,009,Carbon,"Clark's Fork, South",45.02319,-108.97642,,,other,dry,plug,,,,1966-10-01,,2550,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05365,George 1,George,1,Energy Corporation of America,009,Carbon,Roscoe Dome,45.3503,-109.5338,,,oil,plugged,plug,,,,1966-12-12,,2890,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05366,GOVT 20-14,GOVT,20-14,Sunset International,009,Carbon,"Elk Basin, Northwest",45.03132,-108.93771,,,oil,plugged,plug,,,,1967-04-10,,6340,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05367,Gov't. 1,Gov't.,1,"Murphy, Nevel E.",009,Carbon,Jack Creek,45.22028,-108.87611,,,other,dry,plug,,,,1967-04-27,,380,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05368,EBET2 215A,EBET2,215A,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.02171,-108.88972,,,oil,active,well,,,,1967-04-17,,5943,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05369,Gov't. 2,Gov't.,2,Husky Oil Company,009,Carbon,Red Dome,45.23311,-108.76999,,,test,plugged,plug,,,,1965-11-19,,535,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05370,Gov't. 1,Gov't.,1,Husky Oil Company,009,Carbon,Red Dome,45.22767,-108.76487,,,test,plugged,plug,,,,1965-11-15,,543,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05371,Stevens 3,Stevens,3,Husky Oil Company,009,Carbon,Red Dome,45.21395,-108.7734,,,other,dry,plug,,,,1965-11-22,,613,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05372,EBM2 013,EBM2,013,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01021,-108.87635,,,oil,shut_in,well,,,,1944-08-13,,5985,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05373,J REX CAMPBE<>1,J REX CAMPBE<>1,,Big Snowy Drilling Co.,009,Carbon,Wildcat Carbon,45.52408,-108.85491,,,other,dry,plug,,,,1962-11-01,,1180,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05374,GOODMAN 1,GOODMAN,1,"Brown, A.N., & Pickrell, D.J.",009,Carbon,Wildcat Carbon,45.37687,-108.91437,,,other,dry,plug,,,,1960-12-11,,2136,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05375,FEDERAL-BARK<>1,FEDERAL-BARK<>1,,Empire State Oil Co.,009,Carbon,Wildcat Carbon,45.26186,-109.11753,,,other,dry,plug,,,,1962-01-13,,4925,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05376,MCDOWELL 1,MCDOWELL,1,Phillips Petroleum Company,009,Carbon,Wildcat Carbon,45.31025,-108.84504,,,other,dry,plug,,,,1960-01-22,,951,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05377,NP 1,NP,1,Empire State Oil Co.,009,Carbon,Dry Creek,45.22944,-109.11206,,,other,dry,plug,,,,1962-01-20,,5158,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05378,J. & A. Hahn 1,J. & A. Hahn,1,"Dyer, J.G.",009,Carbon,Jack Creek,45.23059,-108.89624,,,other,dry,plug,,,,1962-01-11,,1994,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05379,SHOEMAKER 34-15,SHOEMAKER 34-15,,Mobil Exploration&Producing North America Inc,009,Carbon,Jack Creek,45.21969,-108.8912,,,other,dry,plug,,,,1961-09-29,,2766,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05380,GOVT 1,GOVT,1,Cardinal Petroleum,009,Carbon,Wildcat Carbon,45.11995,-108.84,,,other,dry,plug,,,,1961-11-26,,2960,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05381,NWEB Madison 4,NWEB Madison,4,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.02529,-108.92725,,,oil,plugged,plug,,,,1962-08-25,,9463,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05382,EBET2 188,EBET2,188,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00792,-108.86392,,,oil,active,well,,,,1961-08-14,,6256,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05383,EBET2 191,EBET2,191,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01444,-108.87661,,,oil,active,well,,,,2001-01-12,,6200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05384,EBET 187,EBET,187,"Contango Resources, Inc.",009,Carbon,Elk Basin,45.00345,-108.85738,,,oil,plugged,plug,,,,1999-11-15,,6474,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05385,CROFT-LEWIS 1,CROFT-LEWIS,1,Conoco Inc.,009,Carbon,Wildcat Carbon,45.07629,-108.61953,,,other,dry,plug,,,,1962-04-03,,1647,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05386,M.N. Gray 1,M.N. Gray,1,Skinner Corp.,009,Carbon,Wildcat Carbon,45.01806,-108.71664,,,other,dry,plug,,,,1961-12-15,,5417,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05387,A.F. Lee 1,A.F. Lee,1,Skinner Corp.,009,Carbon,Wildcat Carbon,45.01083,-108.71163,,,other,dry,plug,,,,1961-05-24,,5570,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05388,Alice E. Plunket 1,Alice E. Plunket,1,Brehm C E,009,Carbon,Frannie,45.01453,-108.67583,,,other,dry,plug,,,,1961-09-06,,4105,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05389,Federal 3,Federal,3,Shrake-McKown,009,Carbon,Wildcat Carbon,45.02918,-108.51762,,,water_supply,active,ws,,,,1962-05-18,,1430,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05390,Govt. 1,Govt.,1,Shrake-McKown,009,Carbon,Wildcat Carbon,45.00757,-108.52186,,,water_supply,active,ws,,,,1961-12-19,,155,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05391,Govt. 2,Govt.,2,Shrake-McKown,009,Carbon,Wildcat Carbon,45.00392,-108.51838,,,other,dry,plug,,,,1962-05-21,,510,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05392,EBET2 023,EBET2,023,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00084,-108.86358,,,gas,temp_abandoned,well,,,,1944-07-24,,4778,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05393,EBFR2 001,EBFR2,001,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00538,-108.87579,,,oil,shut_in,well,,,,1916-10-26,,1571,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05394,EBFR2-3 (OLD 4),EBFR2-3 (OLD 4),,Amoco Production Company,009,Carbon,Elk Basin,45.00414,-108.87567,,,oil,plugged,plug,,,,1916-09-16,,1547,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05395,EBFR2-004 (8),EBFR2-004 (8),,Amoco Production Company,009,Carbon,Elk Basin,45.00401,-108.87714,,,oil,plugged,plug,,,,1920-10-15,,1514,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05396,EBFR2 006,EBFR2,006,"Encore Energy Partners Operating, LLC",009,Carbon,Elk Basin,45.00277,-108.87725,,,oil,plugged,plug,,,,1920-10-23,,1510,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05397,EBFR2 7,EBFR2,7,Amoco Production Company,009,Carbon,Elk Basin,45.00275,-108.87562,,,oil,plugged,plug,,,,1916-08-18,,1490,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05398,EBFR2 010,EBFR2,010,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.0017,-108.8774,,,oil,shut_in,well,,,,1918-10-18,,1531,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05399,EBFR2 11,EBFR2,11,Amoco Production Company,009,Carbon,Elk Basin,45.0014,-108.87554,,,oil,plugged,plug,,,,1916-07-15,,1501,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05400,EBFR2 12,EBFR2,12,Amoco Production Company,009,Carbon,Elk Basin,45.00157,-108.87411,,,oil,plugged,plug,,,,1916-05-24,,1496,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05401,EBFR2 013,EBFR2,013,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00172,-108.87247,,,oil,shut_in,well,,,,1919-11-11,,1498,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05402,EBFR2-014,EBFR2-014,,Amoco Production Company,009,Carbon,Elk Basin,45.00154,-108.87081,,,oil,plugged,plug,,,,1920-06-21,,1484,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05403,EBFR2 015,EBFR2,015,"Encore Energy Partners Operating, LLC",009,Carbon,Elk Basin,45.00047,-108.8772,,,oil,plugged,plug,,,,1919-09-04,,1545,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05404,UNIT WELL 16,UNIT WELL,16,Amoco Production Company,009,Carbon,Elk Basin,45.00042,-108.87546,,,oil,plugged,plug,,,,1915-12-04,,1494,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05406,EBFR02-019,EBFR02-019,,Amoco Production Company,009,Carbon,Elk Basin,45.00048,-108.87047,,,oil,plugged,plug,,,,1967-11-15,,1490,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05407,UNIT 20,UNIT,20,Amoco Production Company,009,Carbon,Elk Basin,45.00048,-108.86822,,,oil,plugged,plug,,,,1917-11-06,,1535,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05408,EBF 21,EBF 21,,Amoco Production Company,009,Carbon,Elk Basin,45.00048,-108.86714,,,oil,plugged,plug,,,,1922-08-04,,1665,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06408,NWWIL 001,NWWIL,001,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.02461,-108.92086,,,oil,plugged,plug,,,,1948-01-22,,3502,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06409,#2,#2,,Midwest Refining Co.,009,Carbon,Elk Basin,45.00803,-108.87955,,,other,dry,plug,,,,1924-11-20,,1300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06410,#2X,#2X,,Midwest Refining Co.,009,Carbon,Elk Basin,45.00804,-108.87972,,,other,dry,plug,,,,1924-11-20,,375,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06411,Water Well 1,Water Well,1,Amoco Production Company,009,Carbon,Elk Basin,45.00477,-108.89188,,,water_supply,plugged,plug,,,,,,350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06412,Well 2,Well,2,Hoosier Oil Co.,009,Carbon,Wildcat Carbon,45.50672,-108.90569,,,water_supply,active,ws,,,,1921-01-01,,4025,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06413,DENGER 1,DENGER 1,,Sha-Wa Petroleum,009,Carbon,Elk Basin,45.00831,-108.87274,,,other,dry,plug,,,,1938-02-05,,3123,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06414,WELL 2 STRAT.,WELL 2 STRAT.,,Tenneco Oil Company,009,Carbon,Wildcat Carbon,45.21324,-108.83025,,,test,plugged,plug,,,,1966-06-02,,726,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06415,MILLER 1,MILLER 1,,White Oil Co.,009,Carbon,Wildcat Carbon,45.0226,-108.84894,,,other,dry,plug,,,,1929-04-06,,2526,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06416,ELK 12 1,ELK 12 1,,Henderson Prod. Co.,009,Carbon,Elk Basin,45.01106,-108.88486,,,other,dry,plug,,,,1916-03-07,,1870,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06417,WOODS 1,WOODS 1,,"Zimmerman, Sid",009,Carbon,Elk Basin,45.00021,-108.88401,,,other,dry,plug,,,,1915-01-01,,2765,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06418,WOODS 1,WOODS 1,,"Zimmerman, Sid",009,Carbon,Elk Basin,45.0066,-108.88465,,,oil,plugged,plug,,,,1922-08-01,,1883,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06419,KAISER 14 #1,KAISER 14 #1,,Mountain States Oil Co.,009,Carbon,Elk Basin,45.01887,-108.91996,,,other,dry,plug,,,,1933-11-03,,3000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06420,EBFR 2-005,EBFR,2-005,Amoco Production Company,009,Carbon,Elk Basin,45.00408,-108.87416,,,oil,plugged,plug,,,,1916-12-24,,1595,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06421,FEDERAL 1,FEDERAL 1,,Midwest Refining Co.,009,Carbon,Elk Basin,45.00806,-108.87436,,,oil,plugged,plug,,,,1916-02-08,,1840,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06422,Mack #11 1,Mack #11,1,Ohio Oil Company,009,Carbon,Elk Basin,45.0006,-108.86408,,,oil,shut_in,well,,,,1916-06-18,,1810,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06423,Well 1,Well,1,Hoosier Oil Co.,009,Carbon,Wildcat Carbon,45.50672,-108.90569,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06424,Well 2,Well,2,"Taft, George",009,Carbon,Roscoe Dome,45.24859,-109.49603,,,other,dry,plug,,,,1909-01-01,,150,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06425,Well 2,Well,2,Atlantic Oil Company,009,Carbon,Red Dome,45.21595,-108.82125,,,other,dry,plug,,,,1926-03-01,,610,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06426,Well 1,Well,1,Hall Oil Company,009,Carbon,Red Dome,45.21047,-108.80329,,,other,dry,plug,,,,1915-12-20,,391,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06427,Well 1,Well,1,Gray Eagle Oil Company,009,Carbon,Wildcat Carbon,45.43339,-108.69132,,,other,dry,plug,,,,1922-07-01,,50,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-06428,John Sadring 1,John Sadring,1,Miracle Oil Co.,009,Carbon,Wildcat Carbon,45.33927,-108.88594,,,other,dry,plug,,,,,,1350,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21001,GOVT 16-25,GOVT,16-25,Cardinal Petroleum,009,Carbon,Wildcat Carbon,45.10522,-108.72146,,,other,dry,plug,,,,1967-03-09,,3008,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21002,EBET2 240,EBET2,240,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.0189,-108.90674,,,oil,active,well,,,,1967-08-10,,5947,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21003,LISLE K <>11-25,LISLE K <>11-25,,True Oil LLC,009,Carbon,Wildcat Carbon,45.28389,-109.21505,,,other,dry,plug,,,,1967-09-29,,7138,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21004,LUOMA ETAL 1,LUOMA ETAL,1,Camerland Cardina,009,Carbon,Wildcat Carbon,45.25855,-109.4977,,,other,dry,plug,,,,1967-10-23,,7457,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21005,USA 1-26,USA,1-26,Reeves John A & A,009,Carbon,Wildcat Carbon,45.02907,-108.61953,,,other,dry,plug,,,,1967-11-03,,3305,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21006,HOSKIN 1,HOSKIN,1,TWO Inc.,009,Carbon,Jack Creek,45.21699,-108.91168,,,other,dry,plug,,,,1968-01-27,,5012,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21007,EBET 2-216,EBET,2-216,Amoco Production Company,009,Carbon,Elk Basin,45.02358,-108.8943,,,oil,plugged,plug,,,,1968-03-28,,6068,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21008,EBET2 238,EBET2,238,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00017,-108.8974,,,oil,active,well,,,,1968-05-15,,6078,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21009,EBET 267,EBET,267,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01126,-108.86484,,,oil,active,well,,,,2001-01-01,,6615,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21010,EBET2-268 (268),EBET2-268 (268),,Amoco Production Company,009,Carbon,Elk Basin,45.02137,-108.90897,,,oil,plugged,plug,,,,1968-08-28,,6108,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21011,EBET 270,EBET,270,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01228,-108.86813,,,oil,active,well,,,,2001-01-18,,6525,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21012,E B D U 273,E B D U,273,Pan American Petroleum,009,Carbon,Elk Basin,45.00522,-108.86193,,,other,dry,plug,,,,1969-01-12,,6146,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21013,EBET 271,EBET,271,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01571,-108.8723,,,oil,active,well,,,,2000-04-03,,6533,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21014,EBET 272,EBET,272,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01655,-108.87587,,,oil,active,well,,,,2000-04-06,,6680,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21015,LISSA B-1 (260),LISSA B-1 (260),,Amoco Production Company,009,Carbon,Elk Basin,45.00882,-108.91076,,,injection,plugged,plug,,,,1969-03-26,,6618,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21016,FEDERAL 1,FEDERAL,1,Nyvatex Oil Corporation,009,Carbon,"Clark's Fork, South",45.02772,-108.98282,,,other,dry,plug,,,,1969-06-08,,9511,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21017,Shalby Day 1,Shalby Day,1,J.J. Bunkirt Oil & Gas Corp.,009,Carbon,"Clark's Fork, South",45.02441,-108.99189,,,gas,plugged,plug,,,,1969-10-02,,9480,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21018,UPRR-FEDERAL 3,UPRR-FEDERAL,3,Nyvatex Oil Corporation,009,Carbon,"Clark's Fork, South",45.02048,-108.98063,,,other,dry,plug,,,,1969-09-14,,8250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21019,FEDERAL 4,FEDERAL,4,Nyvatex Oil Corporation,009,Carbon,"Clark's Fork, South",45.02049,-108.98791,,,other,dry,plug,,,,1969-11-24,,8285,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21020,EDWARD OLCOTT 1,EDWARD OLCOTT 1,,"Huddle, T.C. Etal",009,Carbon,Wildcat Carbon,45.27278,-109.21039,,,other,dry,plug,,,,1970-01-17,,7506,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21021,EBFU-2 148,EBFU-2,148,Pan American Petroleum,009,Carbon,Elk Basin,45.00212,-108.87073,,,other,dry,plug,,,,1970-01-12,,1684,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21022,Federal M 9-7,Federal M,9-7,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.23787,-109.06982,,,gas,plugged,plug,,,,1970-01-23,,5996,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21023,USA-A30 1,USA-A30,1,Union Oil Company Of California,009,Carbon,Wildcat Carbon,45.01994,-109.1749,,,other,dry,plug,,,,1970-05-21,,10777,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21024,Mary C. Kuchinski 14-7-22,Mary C. Kuchinski,14-7-22,"Canartic Resources, Inc.",009,Carbon,Golden Dome,45.2279,-108.99381,,,gas,plugged,plug,,,,1971-01-26,,2710,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21025,USA/AMOCO 1,USA/AMOCO,1,Amoco Production Company,009,Carbon,Elk Basin,45.00657,-108.84334,,,other,dry,plug,,,,1971-05-21,,11810,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21026,Trask (1-1074-2) 4-13,Trask (1-1074-2),4-13,"Big Sky Energy, LLC",009,Carbon,Golden Dome,45.22946,-108.98127,,,gas,active,well,,,,1981-11-06,,5802,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21027,REED 14-19,REED,14-19,True Oil LLC,009,Carbon,Wildcat Carbon,45.03259,-108.71595,,,other,dry,plug,,,,1971-03-28,,5440,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21028,RICHARDSON 1,RICHARDSON,1,"Canartic Resources, Inc.",009,Carbon,Golden Dome,45.22955,-109.01909,,,gas,plugged,plug,,,,1971-07-07,,2521,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21029,BAKER 2X-17,BAKER,2X-17,"Farmers Union Central Exchange, Inc.",009,Carbon,Wildcat Carbon,45.31752,-109.05252,,,other,dry,plug,,,,1971-09-03,,6850,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21030,Bruins B 1,Bruins B,1,Amoco Production Company,009,Carbon,Frannie,45.00866,-108.66447,,,other,dry,plug,,,,1971-09-05,,3770,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21031,JOHN LAIR M2<>1,JOHN LAIR M2<>1,,Odessa Natural Corporation,009,Carbon,Belfry,45.06762,-109.05937,,,other,dry,plug,,,,1971-12-04,,9707,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21032,Fleegal 1,Fleegal,1,Black Butte Oil,009,Carbon,Wildcat Carbon,45.1887,-108.74318,,,other,dry,plug,,,,1973-07-01,,2782,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21033,ALBERI 1,ALBERI,1,Smith. Earl T. & Associates,009,Carbon,Wildcat Carbon,45.26157,-109.1927,,,other,dry,plug,,,,1972-05-21,,8803,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21034,Federal 11-24,Federal,11-24,"High Crest Oils, Inc.",009,Carbon,Wildcat Carbon,45.03634,-108.6089,,,other,dry,plug,,,,1972-04-01,,2902,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21035,Robinson (1-0305-1) 15-3,Robinson (1-0305-1),15-3,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24518,-109.12114,,,gas,active,well,,,,1972-08-01,,2005,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21036,Englehart 1,Englehart,1,"Beta Exploration, Inc.",009,Carbon,Wildcat Carbon,45.02533,-108.71587,,,other,dry,plug,,,,1972-10-25,,5800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21037,Spencer 1,Spencer,1,Luff Exploration Company,009,Carbon,Wildcat Carbon,45.26866,-109.23065,,,other,dry,plug,,,,1972-10-18,,5098,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21038,Govt. 1-29,Govt.,1-29,"Murphy, H.R. Etal",009,Carbon,Wildcat Carbon,45.01832,-108.57365,,,other,dry,plug,,,,1972-10-17,,2606,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21039,ROBINSON 16-22,ROBINSON,16-22,Montana Power Company,009,Carbon,Wildcat Carbon,45.28868,-109.1164,,,other,dry,plug,,,,1972-12-18,,8185,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21040,FORMANACK 3-29,FORMANACK,3-29,Montana Power Company,009,Carbon,Wildcat Carbon,45.28762,-109.05966,,,other,dry,plug,,,,1972-12-21,,5666,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21042,A F RICHARDS<>2,A F RICHARDS<>2,,"Concept Resources, Inc.",009,Carbon,Golden Dome,45.227,-109.01347,,,other,dry,plug,,,,1973-02-04,,3100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21045,LINE CREEK U<>2,LINE CREEK U<>2,,Pacific Gas Transmission Co.,009,Carbon,Wildcat Carbon,45.00604,-109.28309,,,other,dry,plug,,,,1974-06-06,,8769,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21046,FEDERAL 9-30,FEDERAL,9-30,Cardinal Petroleum,009,Carbon,Wildcat Carbon,45.1083,-108.82561,,,other,dry,plug,,,,1973-05-21,,2802,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21047,KRUEGER 1-6,KRUEGER,1-6,MGPC,009,Carbon,Wildcat Carbon,45.52087,-109.18898,,,other,dry,plug,,,,1973-12-19,,5960,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21048,DESCHEEMAE<>1-5,DESCHEEMAE<>1-5,,MGPC,009,Carbon,Wildcat Carbon,45.51023,-109.04217,,,other,dry,plug,,,,1974-02-08,,4151,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21049,KELLEY 1-11,KELLEY,1-11,MGPC,009,Carbon,Wildcat Carbon,45.41972,-109.09839,,,other,dry,plug,,,,1974-01-17,,5735,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21050,EBM2 289,EBM2,289,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00348,-108.88147,,,injection,active,swd,,,,1974-03-04,,5340,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21052,G & A GOLDEN 1,G & A GOLDEN,1,J & W Operating,009,Carbon,Wildcat Carbon,45.55739,-109.01867,,,other,dry,plug,,,,1974-07-08,,2725,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21053,USA-15 1,USA-15,1,J & W Operating,009,Carbon,Wildcat Carbon,45.49262,-109.10968,,,other,dry,plug,,,,1974-07-27,,5540,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21054,USA-34 1,USA-34,1,J & W Operating,009,Carbon,Wildcat Carbon,45.35772,-108.99585,,,other,dry,plug,,,,1974-06-29,,4731,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21055,Burlington 9-11,Burlington,9-11,Montana Power Company,009,Carbon,Dry Creek,45.2334,-109.09765,,,other,dry,plug,,,,1974-09-15,,2850,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21056,State 1-16,State,1-16,"Carlo J Farina Co., Ltd.",009,Carbon,"Clark's Fork, North",45.05316,-109.02942,,,oil,permit,well,,,,2011-09-30,,8829,0,Montana Board of Oil & Gas Conservation,1
+MT,25-009-21057,Federal 5-2,Federal,5-2,Montana Power Company,009,Carbon,Dry Creek,45.25145,-109.1099,,,other,dry,plug,,,,,,,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21058,Kilroy Federal 1-12,Kilroy Federal,1-12,"Big Sky Energy, LLC",009,Carbon,"Dry Creek, Middle",45.23234,-109.09224,,,gas,active,well,,,,1975-02-01,,5800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21059,Schleiderer (1-0313-1) 6-10,Schleiderer (1-0313-1),6-10,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.23681,-109.12801,,,gas,shut_in,well,,,,1974-10-27,,5862,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21060,STATE 15-16,STATE,15-16,Equity Oil Company,009,Carbon,Jack Creek,45.22061,-108.90912,,,other,dry,plug,,,,1974-11-06,,2290,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21061,Branger 1,Branger,1,"S & L Energy, Inc.C/O John D. Lawrence, Jr.",009,Carbon,Butcher Creek,45.26567,-109.53938,,,other,dry,plug,,,,1974-11-07,,387,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21062,EDWARDS 1-28,EDWARDS,1-28,"May Petroleum, Inc.",009,Carbon,Wildcat Carbon,45.28104,-109.14349,,,other,dry,plug,,,,1975-01-20,,8750,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21063,EBFR2 145,EBFR2,145,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00177,-108.86949,,,oil,shut_in,well,,,,1975-02-09,,1760,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21064,CROSBY 1,CROSBY,1,Atlas Energy Group,009,Carbon,Wildcat Carbon,45.01502,-108.76184,,,other,dry,plug,,,,1975-06-16,,5670,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21065,N.P. 11-13,N.P.,11-13,NorthWestern Corporation,009,Carbon,Dry Creek,45.24596,-109.12987,,,storage,active,oth,,,,1994-11-15,,4832,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21066,Robinson (1-0382-1) 16-3,Robinson (1-0382-1),16-3,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24509,-109.11873,,,gas,active,well,,,,1975-09-13,,3450,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21067,FEDERAL 2-15,FEDERAL 2-15,,Trigg Exploration Company,009,Carbon,"Clark's Fork, North",45.05309,-109.00771,,,other,dry,plug,,,,1975-11-01,,11292,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21068,Bowman 8-4,Bowman,8-4,NorthWestern Corporation,009,Carbon,Dry Creek,45.25235,-109.13913,,,storage,active,oth,,,,1986-04-10,,4860,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21069,CROFT 1-31,CROFT,1-31,Montana Power Company,009,Carbon,Wildcat Carbon,45.26807,-109.18069,,,other,dry,plug,,,,1975-08-01,,4550,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21070,CRO<>15-32-6-21,CRO<>15-32-6-21,,Montana Power Company,009,Carbon,"Dry Creek, West",45.25934,-109.16417,,,other,dry,plug,,,,1975-08-19,,4200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21071,DOSSEY-MOORE 1,DOSSEY-MOORE,1,Brehm C E,009,Carbon,Wildcat Carbon,45.03636,-108.73685,,,other,dry,plug,,,,1975-08-28,,5529,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21072,FEDERAL C<>1-33,FEDERAL C<>1-33,,Helmerich & Payne Inc,009,Carbon,"Dry Creek, West",45.26129,-109.15246,,,other,dry,plug,,,,1975-10-16,,8185,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21073,U S 14-8-21 1,U S 14-8-21,1,C I G Expl,009,Carbon,Wildcat Carbon,45.12799,-109.09688,,,other,dry,plug,,,,1975-12-26,,11625,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21074,Pierce 1,Pierce,1,Dome Petroleum Corp,009,Carbon,Wildcat Carbon,45.48385,-108.70776,,,other,dry,plug,,,,1975-09-17,,1324,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21075,BARBER 1,BARBER,1,Dome Petroleum Corp,009,Carbon,Wildcat Carbon,45.43049,-108.71185,,,other,dry,plug,,,,1975-09-05,,1535,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21076,Hares A 1,Hares A,1,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.23063,-109.08034,,,gas,plugged,plug,,,,1976-04-11,,5050,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21077,AMOCO BN 1,AMOCO BN 1,,Amoco Production Company,009,Carbon,Wildcat Carbon,45.06207,-109.22752,,,other,dry,plug,,,,1976-10-22,,14848,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21078,HOS<>13-21-7-23,HOS<>13-21-7-23,,Montana Power Company,009,Carbon,Jack Creek,45.20701,-108.92059,,,other,dry,plug,,,,1976-07-14,,6000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21079,Chapman 4-11,Chapman,4-11,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24061,-109.11245,,,oil,shut_in,well,,,,1976-10-17,,5300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21080,LOYN<>6-27-7-23,LOYN<>6-27-7-23,,Montana Power Company,009,Carbon,Jack Creek,45.19799,-108.89815,,,other,dry,plug,,,,1976-09-12,,3932,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21081,Federal M 12-8,Federal M,12-8,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.23697,-109.0636,,,gas,plugged,plug,,,,1976-10-28,,4485,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21082,MT Industrial (1-2040-1) 1-10,MT Industrial (1-2040-1),1-10,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24056,-109.11847,,,gas,active,well,,,,1977-05-17,,5639,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21083,EBM2 301,EBM2,301,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00089,-108.88084,,,injection,active,swd,,,,1976-12-01,,5327,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21084,CROFT 7-32,CROFT 7-32,,Montana Power Company,009,Carbon,"Dry Creek, West",45.26719,-109.16372,,,gas,plugged,plug,,,,1976-12-29,,6475,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21085,NELS<>10-4-7-22,NELS<>10-4-7-22,,Montana Power Company,009,Carbon,Wildcat Carbon,45.25326,-109.03529,,,other,dry,plug,,,,1976-12-22,,6958,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21086,Dry Creek B 4-17,Dry Creek B,4-17,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.22961,-109.06394,,,gas,plugged,plug,,,,1977-03-09,,4950,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21087,OSTRUM 1,OSTRUM,1,Coquina Oil Corporation,009,Carbon,Wildcat Carbon,45.42353,-109.34929,,,other,dry,plug,,,,1977-03-02,,7750,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21088,EBM2 309,EBM2,309,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00144,-108.86795,,,injection,active,swd,,,,1978-07-23,,5466,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21089,State 5-16,State,5-16,North American Resources Company,009,Carbon,Golden Dome,45.227,-109.0429,,,oil,plugged,plug,,,,1977-05-05,,6625,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21090,Stanhope Federal 1-15,Stanhope Federal,1-15,J. M. Resources Inc.,009,Carbon,Red Dome,45.22863,-108.76602,,,other,dry,plug,,,,1980-07-17,,596,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21092,Higham 6-7-8-23,Higham,6-7-8-23,Montana Power Company,009,Carbon,Wildcat Carbon,45.15359,-108.95717,,,other,dry,plug,,,,1977-05-14,,7050,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21093,RED LODGE 7-22,RED LODGE,7-22,Montana Power Company,009,Carbon,Golden Dome,45.21353,-109.01106,,,other,dry,plug,,,,1978-04-13,,6354,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21094,CROFT 5-32-6-21,CROFT 5-32-6-21,,Montana Power Company,009,Carbon,"Dry Creek, West",45.26571,-109.17299,,,oil,plugged,plug,,,,1977-10-05,,7240,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21096,MILL<>2-12-7-22,MILL<>2-12-7-22,,Montana Power Company,009,Carbon,Golden Dome,45.24506,-108.97256,,,other,dry,plug,,,,1978-07-18,,5910,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21097,Gaudina 5-14,Gaudina,5-14,"Big Sky Energy, LLC",009,Carbon,Golden Dome,45.2253,-109.00194,,,oil,active,well,,,,1978-06-20,,5860,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21098,DRY CREEK<>8-17,DRY CREEK<>8-17,,Phillips Petroleum Company,009,Carbon,Dry Creek,45.227,-109.05028,,,other,dry,plug,,,,1978-09-27,,6283,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21099,EBM2 307,EBM2,307,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00572,-108.87192,,,injection,active,swd,,,,1978-09-28,,5585,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21100,MT Industrial (1-1032-1) 4-12,MT Industrial (1-1032-1),4-12,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24089,-109.0917,,,gas,active,well,,,,1978-09-08,,5605,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21101,HUBERT C OST<>1,HUBERT C OST<>1,,Tipperary O & G,009,Carbon,Wildcat Carbon,45.40811,-109.37965,,,other,dry,plug,,,,1978-07-28,,6400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21102,Govt. McClellan 1,Govt. McClellan,1,Eastern American Energy Corp,009,Carbon,"Clark's Fork, South",45.02773,-108.98793,,,gas,plugged,plug,,,,1978-09-15,,7586,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21103,EMB2 306,EMB2,306,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00426,-108.88503,,,injection,active,swd,,,,1978-09-25,,6180,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21104,EBM2 308,EBM2,308,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00099,-108.87434,,,injection,active,swd,,,,1978-08-18,,5445,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21105,L. Anderson 1,L. Anderson,1,"Energy Reserves, Group, Inc.",009,Carbon,Wildcat Carbon,45.50697,-109.07905,,,other,dry,plug,,,,1978-08-09,,4660,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21106,FEDERAL 3-12,FEDERAL,3-12,Sohio Petroleum Company,009,Carbon,Wildcat Carbon,45.07801,-108.90175,,,other,dry,plug,,,,1978-10-16,,9250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21107,FEDERAL 13-10,FEDERAL,13-10,Montana Power Company,009,Carbon,Golden Dome,45.23542,-109.02244,,,other,dry,plug,,,,1978-08-21,,6423,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21108,CRUSE 1,CRUSE,1,"Stanhope, Ronald L.",009,Carbon,Butcher Creek,45.25952,-109.53189,,,other,dry,plug,,,,1978-10-25,,248,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21110,MT Industrial (1-0391-1) 8-11,MT Industrial (1-0391-1),8-11,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.23676,-109.09608,,,gas,active,well,,,,1979-07-12,,5733,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21111,EBMD2 304,EBMD2,304,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00825,-108.88867,,,injection,active,swd,,,,1978-11-07,,6280,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21112,EBM2 305,EBM2,305,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00853,-108.8781,,,injection,active,swd,,,,1978-11-18,,5700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21114,ROMANO 13-9,ROMANO,13-9,Montana Power Company,009,Carbon,Golden Dome,45.23532,-109.04285,,,other,dry,plug,,,,1978-11-01,,6600,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21116,FEDERAL M-<>9-7,FEDERAL M-<>9-7,,Sohio Petroleum Company,009,Carbon,Wildcat Carbon,45.15425,-109.0342,,,other,dry,plug,,,,1978-12-01,,9075,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21117,CRUSE 1-A,CRUSE,1-A,"Stanhope, Ronald L.",009,Carbon,Butcher Creek,45.2594,-109.532,,,oil,plugged,plug,,,,1978-11-01,,630,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21118,Schwend 1,Schwend,1,"Murphy, Nevel E.",009,Carbon,Jack Creek,45.22422,-108.88155,,,other,dry,plug,,,,1981-04-01,,1010,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21119,EBM2 343,EBM2,343,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00239,-108.87286,,,oil,active,well,,,,1979-02-20,,6213,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21120,FEE 12-22,FEE,12-22,Houston Oil & Minerals Corporation,009,Carbon,Wildcat Carbon,45.04105,-108.7763,,,other,dry,plug,,,,1979-04-07,,6400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21121,LEHMAN 1,LEHMAN 1,,Unknown,009,Carbon,Wildcat Carbon,45.28475,-108.87978,,,other,dry,plug,,,,1979-05-03,,318,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21122,Branger 1,Branger,1,Energy Corporation of America,009,Carbon,Butcher Creek,45.26594,-109.54349,,,oil,plugged,plug,,,,1979-09-06,,1400,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21123,BOBCAT OIL-C<>3,BOBCAT OIL-C<>3,,"Stanhope, Ronald L.",009,Carbon,Butcher Creek,45.2588,-109.53182,,,injection,plugged,plug,,,,1979-12-31,,697,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21124,FINLEY CLYDE<>1,FINLEY CLYDE<>1,,BHP Petroleum (Americas) Inc.,009,Carbon,Wildcat Carbon,45.4998,-109.0891,,,other,dry,plug,,,,1979-10-30,,5071,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21125,Gray 1,Gray,1,Brehm C E,009,Carbon,Wildcat Carbon,45.02229,-108.70557,,,other,dry,plug,,,,1979-12-21,,5100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21126,V. GRABOWSKI 1,V. GRABOWSKI 1,,"Murphy, Nevel E.",009,Carbon,Wildcat Carbon,45.28953,-108.86422,,,other,dry,plug,,,,1981-06-02,,473,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21128,Kohout 1-30,Kohout,1-30,"Christmann, John J.",009,Carbon,Wildcat Carbon,45.02082,-108.70777,,,other,dry,plug,,,,1980-06-16,,1980,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21129,George 4,George,4,BD Oil & Gas LLC,009,Carbon,Roscoe Dome,45.35,-109.53865,,,oil,shut_in,well,,,,1980-08-05,,3140,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21130,George 2,George,2,Energy Corporation of America,009,Carbon,Roscoe Dome,45.35382,-109.53367,,,oil,plugged,plug,,,,1980-06-21,,3160,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21131,CHAMBERS-<>1-22,CHAMBERS-<>1-22,,"Chambers, Jerry, Exploration Co.",009,Carbon,"Clark's Fork, South",45.04157,-109.01173,,,other,dry,plug,,,,1980-08-04,,6318,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21132,1-1070-1,1-1070-1,,NorthWestern Corporation,009,Carbon,Dry Creek,45.25892,-109.15715,,,storage,active,oth,,,,1981-10-20,,6665,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21133,CLARKS FORK <>1,CLARKS FORK <>1,,Davis Oil Company,009,Carbon,"Clark's Fork, South",45.02023,-109.01387,,,other,dry,plug,,,,1980-09-25,,8200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21134,George 6,George,6,BD Oil & Gas LLC,009,Carbon,Roscoe Dome,45.34727,-109.53397,,,oil,shut_in,well,,,,1980-08-08,,2964,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21135,NICHOLSON 31-27,NICHOLSON 31-27,,MGF Oil Corporation,009,Carbon,Wildcat Carbon,45.27939,-109.49419,,,other,dry,plug,,,,1981-01-27,,10433,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21136,Papez 1,Papez,1,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.23518,-109.08065,,,gas,active,well,,,,1981-02-18,,4729,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21137,GRABOWSKI 2,GRABOWSKI 2,,"Murphy, Nevel E.",009,Carbon,Wildcat Carbon,45.29834,-108.86169,,,other,dry,plug,,,,1981-06-01,,415,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21139,Total Federal 1,Total Federal,1,Unknown,009,Carbon,Red Dome,45.21123,-108.79788,,,other,dry,plug,,,,1981-04-08,,703,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21140,GLORIA FEDERAL 1,GLORIA FEDERAL 1,,Aquarius Oil And Gas Corporation,009,Carbon,Belfry,45.06827,-109.08044,,,oil,plugged,plug,,,,1981-06-24,,10072,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21141,Bear Creek 1-10,Bear Creek,1-10,Amoco Production Company,009,Carbon,Wildcat Carbon,45.14189,-109.12027,,,other,dry,plug,,,,1981-04-09,,13300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21142,Total-Federal 1,Total-Federal,1,J. M. Resources Inc.,009,Carbon,Red Dome,45.22757,-108.7784,,,other,dry,plug,,,,1981-04-20,,640,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21148,MEYER 1,MEYER,1,Comanche Drilling Company,009,Carbon,Wildcat Carbon,45.32839,-108.92701,,,other,dry,plug,,,,1981-01-19,,2919,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21151,Total Federal 8,Total Federal,8,J. M. Resources Inc.,009,Carbon,Red Dome,45.21805,-108.81602,,,other,dry,plug,,,,1981-04-14,,373,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21152,FEDERAL 13-1,FEDERAL,13-1,Irex Operating Co.,009,Carbon,Wildcat Carbon,45.05566,-108.85201,,,other,dry,plug,,,,1981-04-13,,8985,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21153,Foothills 13-12,Foothills,13-12,"Gary-Williams Company, The",009,Carbon,Mackay Dome,45.30943,-109.58564,,,oil,plugged,plug,,,,1981-07-10,,3671,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21154,Foothills 13-13,Foothills,13-13,"Gary-Williams Company, The",009,Carbon,Mackay Dome,45.30575,-109.58534,,,oil,plugged,plug,,,,1981-05-20,,3810,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21155,HUNT CREEK #1,HUNT CREEK #1,,Atlantic Richfield Company,009,Carbon,Wildcat Carbon,45.14669,-108.91293,,,other,dry,plug,,,,1981-07-04,,8100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21156,BOBCAT OIL-<>10,BOBCAT OIL-<>10,,Struthers Oil & Gas Corp.,009,Carbon,Butcher Creek,45.25478,-109.52895,,,other,dry,plug,,,,1981-07-15,,950,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21157,BOBCAT OIL-C<>4,BOBCAT OIL-C<>4,,Struthers Oil & Gas Corp.,009,Carbon,Butcher Creek,45.25819,-109.53292,,,other,dry,plug,,,,1981-09-11,,199,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21158,BOBCAT OIL-C<>9,BOBCAT OIL-C<>9,,Struthers Oil & Gas Corp.,009,Carbon,Butcher Creek,45.26236,-109.53808,,,other,dry,plug,,,,1981-07-17,,1215,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21159,BOBCAT OIL-C<>5,BOBCAT OIL-C<>5,,Struthers Oil & Gas Corp.,009,Carbon,Butcher Creek,45.25881,-109.53379,,,other,dry,plug,,,,1981-09-09,,100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21160,CRUSE 11,CRUSE,11,Struthers Oil & Gas Corp.,009,Carbon,Butcher Creek,45.24951,-109.5221,,,other,dry,plug,,,,1981-07-15,,860,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21161,CRUSE 8,CRUSE,8,Struthers Oil & Gas Corp.,009,Carbon,Butcher Creek,45.25943,-109.53292,,,water_supply,plugged,plug,,,,1981-10-30,,820,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21162,Dry Creek Deep 1,Dry Creek Deep,1,NorthWestern Corporation,009,Carbon,Dry Creek,45.25605,-109.13197,,,storage,active,oth,,,,1981-09-14,,9920,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21163,CRUSE 12,CRUSE,12,Struthers Oil & Gas Corp.,009,Carbon,Butcher Creek,45.24724,-109.51568,,,other,dry,plug,,,,1981-07-14,,675,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21164,Hi Butte 1,Hi Butte,1,NorthWestern Corporation,009,Carbon,"Dry Creek, West",45.26262,-109.15218,,,storage,active,oth,,,,1981-10-13,,8071,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21165,Chapman 13-2,Chapman,13-2,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24516,-109.11066,,,swd,active,swd,,,,1984-06-06,,5084,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21166,GRABOWSKI 3,GRABOWSKI,3,"Murphy, Nevel E.",009,Carbon,Wildcat Carbon,45.2952,-108.86169,,,other,dry,plug,,,,1981-09-03,,250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21167,CRUSE 7,CRUSE,7,Struthers Oil & Gas Corp.,009,Carbon,Butcher Creek,45.25912,-109.53336,,,other,dry,plug,,,,1981-09-21,,100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21168,CRUSE 6,CRUSE,6,Struthers Oil & Gas Corp.,009,Carbon,Butcher Creek,45.2585,-109.53248,,,other,dry,plug,,,,1982-01-02,,1447,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21169,BN 1-1,BN,1-1,Croft Oil & Gas,009,Carbon,"Dry Creek, Middle",45.25193,-109.09115,,,oil,plugged,plug,,,,1982-11-19,,6343,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21171,Federal 1-15,Federal,1-15,J. M. Resources Inc.,009,Carbon,Red Dome,45.22907,-108.76557,,,other,dry,plug,,,,1982-04-17,,596,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21173,B.N. 11-1,B.N.,11-1,"Big Sky Energy, LLC",009,Carbon,"Dry Creek, Middle",45.23087,-109.09771,,,gas,active,well,,,,1982-11-19,,6000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21174,Thomas Federal 2,Thomas Federal,2,"Thomas, Gale",009,Carbon,Wildcat Carbon,45.00929,-108.51879,,,water_supply,active,ws,,,,1981-07-21,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21175,Trask (1-1075-1) 14-12,Trask (1-1075-1),14-12,"Big Sky Energy, LLC",009,Carbon,Golden Dome,45.23512,-108.97762,,,gas,shut_in,well,,,,1982-05-09,,6430,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21176,Hamburg 13-29,Hamburg,13-29,Whiting Oil and Gas Corporation,009,Carbon,Dry Creek,45.27386,-109.17373,,,oil,plugged,plug,,,,1982-07-29,,6565,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21177,Riecken (1-2000-2) 16-11,Riecken (1-2000-2),16-11,"Big Sky Energy, LLC",009,Carbon,Golden Dome,45.23513,-108.98916,,,oil,shut_in,well,,,,1982-09-03,,5515,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21178,SHUPAK-P<>15-15,SHUPAK-P<>15-15,,Montana Power Company,009,Carbon,Golden Dome,45.22065,-109.0122,,,other,dry,plug,,,,1982-08-31,,6195,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21179,MATTHEWS 1-7,MATTHEWS,1-7,Cotton Petroleum Corporation,009,Carbon,Wildcat Carbon,45.31814,-109.19447,,,other,dry,plug,,,,1982-11-05,,7200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21180,STICKA 11-7,STICKA,11-7,Montana Power Company,009,Carbon,Jack Creek,45.23695,-108.95899,,,other,dry,plug,,,,1982-10-16,,5980,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21181,GRABOWSKI 4,GRABOWSKI 4,,"Murphy, Nevel E.",009,Carbon,Wildcat Carbon,45.29834,-108.8619,,,other,dry,plug,,,,1986-04-10,,205,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21182,TANNER FEDER<>1,TANNER FEDER<>1,,St. Mary Parish Land Company,009,Carbon,Wildcat Carbon,45.13426,-108.71171,,,other,dry,plug,,,,1983-01-03,,1975,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21183,CHAPMAN ET AL 1,CHAPMAN ET AL 1,,St. Mary Parish Land Company,009,Carbon,Wildcat Carbon,45.14514,-108.71659,,,other,dry,plug,,,,1983-01-16,,1870,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21184,Newton 1-21,Newton,1-21,"Equitable Resources Energy Co, Western Region",009,Carbon,Wildcat Carbon,45.47651,-108.8865,,,water_supply,active,ws,,,,1983-01-20,,1800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21185,Federal Geoff 1,Federal Geoff,1,J. M. Resources Inc.,009,Carbon,Red Dome,45.22893,-108.76388,,,other,dry,plug,,,,,,478,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21186,BN 8-3,BN,8-3,NorthWestern Corporation,009,Carbon,Dry Creek,45.25198,-109.11638,,,storage,active,oth,,,,1983-09-15,,11235,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21187,HARDING<> 10-13,HARDING<> 10-13,,"Yellowstone Petroleums, Inc.",009,Carbon,Wildcat Carbon,45.48365,-108.7066,,,other,dry,plug,,,,1983-11-11,,1143,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21188,HELEN #5,HELEN #5,,Atlantic Richfield Company,009,Carbon,Wildcat Carbon,45.02379,-108.92662,,,other,dry,plug,,,,1983-12-18,,3390,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21189,Pierce Harding 10-13R,Pierce Harding,10-13R,"Yellowstone Petroleums, Inc.",009,Carbon,Wildcat Carbon,45.48366,-108.70653,,,gas,plugged,plug,,,,1983-11-30,,1174,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21190,RAPP 1-15,RAPP 1-15,,Montana Power Company,009,Carbon,Wildcat Carbon,45.31659,-109.01047,,,other,dry,plug,,,,1983-12-19,,5345,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21191,FEDERAL 1,FEDERAL 1,,Aesop Partnership,009,Carbon,Wildcat Carbon,45.12972,-108.72022,,,other,dry,plug,,,,1984-06-03,,250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21192,ROBINSON 16-21,ROBINSON 16-21,,Montana Power Company,009,Carbon,Wildcat Carbon,45.28828,-109.13619,,,other,dry,plug,,,,1984-07-09,,8330,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21193,CASTAGNE 14-17,CASTAGNE 14-17,,Equity Oil Company,009,Carbon,Wildcat Carbon,45.30162,-109.29192,,,other,dry,plug,,,,1984-11-10,,10300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21194,FEDERAL 1,FEDERAL 1,,St. Mary Parish Land Company,009,Carbon,Wildcat Carbon,45.13333,-108.76385,,,other,dry,plug,,,,1985-01-04,,500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21196,DEVILS TAIL 1-7,DEVILS TAIL 1-7,,Atlantic Richfield Company,009,Carbon,Wildcat Carbon,45.41648,-109.30885,,,other,dry,plug,,,,1985-01-03,,8317,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21197,Jurovich (1-2022-1) 15-12,Jurovich (1-2022-1),15-12,"Big Sky Energy, LLC",009,Carbon,Golden Dome,45.23421,-108.97255,,,gas,active,well,,,,1985-04-29,,5345,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21198,Riecken (1-2020-2) 8-14,Riecken (1-2020-2),8-14,"Big Sky Energy, LLC",009,Carbon,Golden Dome,45.22698,-108.98787,,,gas,shut_in,well,,,,1985-05-28,,5855,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21199,Price (1-2023-1) 2-13,Price (1-2023-1),2-13,"Big Sky Energy, LLC",009,Carbon,Golden Dome,45.23059,-108.97255,,,gas,active,well,,,,1985-06-18,,5360,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21200,KUCHINSKI 10-13,KUCHINSKI 10-13,,Montana Power Company,009,Carbon,Golden Dome,45.22335,-108.97255,,,gas,plugged,plug,,,,1985-07-05,,5641,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21201,USA AMOCO A 1,USA AMOCO A 1,,Amoco Production Company,009,Carbon,Wildcat Carbon,45.11059,-109.30423,,,other,dry,plug,,,,1988-04-03,,15800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21202,Souders A-11,Souders,A-11,"Big Sky Energy, LLC",009,Carbon,Dry Creek (Shallow Gas),45.23919,-109.09885,,,gas,active,well,,,,1985-09-12,,2250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21204,EBM2 346,EBM2,346,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00166,-108.88335,,,oil,active,well,,,,1986-02-27,,5500,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21205,BNI 5-1,BNI,5-1,NorthWestern Corporation,009,Carbon,Dry Creek,45.25532,-109.15761,,,storage,active,oth,,,,1986-06-12,,6705,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21206,FEDERAL 1-10,FEDERAL 1-10,,"Equitable Resources Energy Co, Western Region",009,Carbon,Wildcat Carbon,45.15561,-108.76882,,,other,dry,plug,,,,1986-03-12,,2358,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21207,MERRILL 8-11,MERRILL 8-11,,Montana Power Company,009,Carbon,Golden Dome,45.24147,-108.98788,,,gas,plugged,plug,,,,1986-04-09,,5615,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21208,Souders B-10,Souders,B-10,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24053,-109.12271,,,gas,active,well,,,,1986-06-11,,2680,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21209,SAM MCDOWELL 1,SAM MCDOWELL 1,,"Basso, Westwood, Lindberg, Wolf",009,Carbon,Wildcat Carbon,45.30908,-108.84137,,,water_supply,active,ws,,,,1986-07-21,,551,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21210,PFEIFER-SCH. #1,PFEIFER-SCH. #1,,Falcon Petroleum Corporation,009,Carbon,Wildcat Carbon,45.21857,-108.85164,,,other,dry,plug,,,,,,550,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21211,LANGSTAFF 2-K,LANGSTAFF 2-K,,Tudex Petroleums Inc.,009,Carbon,Wildcat Carbon,45.5137,-108.73345,,,other,dry,plug,,,,1986-09-30,,1435,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21212,FEDERAL 32-1,FEDERAL 32-1,,Conoco Inc.,009,Carbon,Wildcat Carbon,45.09984,-108.81984,,,other,dry,plug,,,,1986-12-23,,5440,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21213,Gaudina (1-2045-1) 13-11,Gaudina (1-2045-1),13-11,"Big Sky Energy, LLC",009,Carbon,Golden Dome,45.23515,-109.00105,,,oil,active,well,,,,1987-03-31,,6180,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21214,NWET2 006,NWET2,006,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.02058,-108.91788,,,oil,plugged,plug,,,,1987-10-30,,6746,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21215,NWMD2 009,NWMD2,009,Howell Petroleum Corp.,009,Carbon,"Elk Basin, Northwest",45.0258,-108.91671,,,injection,plugged,plug,,,,1987-12-07,,7248,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21216,NWET2 007,NWET2,007,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.02879,-108.92305,,,oil,temp_abandoned,well,,,,1987-08-02,,6900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21217,NWMD2 011,NWMD2,011,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.02236,-108.92956,,,oil,active,well,,,,1987-08-29,,6778,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21221,NW Tensleep 8,NW Tensleep,8,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.02874,-108.9305,,,oil,shut_in,well,,,,1988-02-02,,6722,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21222,ETEB2 330,ETEB2,330,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00674,-108.90513,,,oil,active,well,,,,1988-03-18,,6160,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21224,EBET2 334,EBET2,334,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.0101,-108.90423,,,oil,active,well,,,,1990-12-28,,5896,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21225,EBFR2 165,EBFR2,165,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00404,-108.8689,,,oil,shut_in,well,,,,1988-08-03,,1795,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21226,EBFR2 163,EBFR2,163,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00238,-108.88146,,,oil,active,well,,,,1988-07-25,,1715,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21227,EBFR2 164,EBFR2,164,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00595,-108.88124,,,oil,shut_in,well,,,,1988-08-01,,1730,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21228,Wolf Creek 1,Wolf Creek,1,"Basso, Westwood, Lindberg, Wolf",009,Carbon,Wildcat Carbon,45.50204,-108.7268,,,water_supply,active,ws,,,,1988-06-08,,1040,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21229,NWHEL 006,NWHEL,006,Brothers Petroleum LLC,009,Carbon,"Elk Basin, Northwest",45.02392,-108.93107,,,oil,shut_in,well,,,,1989-01-05,,5198,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21230,BRANDY 1,BRANDY 1,,"Basso, Westwood, Lindberg, Wolf",009,Carbon,Wildcat Carbon,45.50355,-108.78377,,,other,dry,plug,,,,,,1100,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21231,Kuchinski (1-2046-1) 7X-14,Kuchinski (1-2046-1),7X-14,"Big Sky Energy, LLC",009,Carbon,Golden Dome,45.22721,-108.99296,,,gas,active,well,,,,1988-10-02,,2753,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21232,FEDERAL 20 1,FEDERAL 20 1,,Conoco Inc.,009,Carbon,Wildcat Carbon,45.03687,-108.93352,,,other,dry,plug,,,,1989-06-23,,5610,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21233,STATE 1-16,STATE 1-16,,"Molen Drilling Co., Inc.",009,Carbon,Wildcat Carbon,45.30934,-109.51004,,,other,dry,plug,,,,1989-08-31,,6130,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21234,EBET2 331,EBET2,331,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00404,-108.9005,,,oil,active,well,,,,1990-04-09,,6070,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21235,Souders 1-10,Souders,1-10,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.23327,-109.11735,,,gas,active,well,,,,1989-10-30,,2510,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21236,BN 12-3,BN,12-3,Montana Power Company,009,Carbon,Dry Creek,45.24841,-109.13326,,,other,dry,plug,,,,1990-04-24,,2706,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21237,RUBY A FED 1-9,RUBY A FED 1-9,,Phillips Petroleum Company,009,Carbon,Wildcat Carbon,45.04967,-109.25015,,,other,dry,plug,,,,1991-08-23,,,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21238,EBET2 336,EBET2,336,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00019,-108.89897,,,oil,shut_in,well,,,,1991-01-07,,6155,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21239,AETNA 7-19-8-21,AETNA 7-19-8-21,,"Florentine Exploration & Production, Inc.",009,Carbon,Wildcat Carbon,45.11979,-109.18297,,,gas,plugged,plug,,,,1991-03-12,,1182,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21240,State 4-16H,State,4-16H,KGH Operating Co.,009,Carbon,Golden Dome,45.22914,-109.0429,,,other,dry,plug,,,,2007-08-17,,6514,1,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21241,ARCO 6-10-8-20,ARCO 6-10-8-20,,"Florentine Exploration & Production, Inc.",009,Carbon,Wildcat Carbon,45.14706,-109.25212,,,other,dry,plug,,,,1991-01-29,,1632,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21242,AETNA 3-24-8-20,AETNA 3-24-8-20,,"Florentine Exploration & Production, Inc.",009,Carbon,Wildcat Carbon,45.12043,-109.20782,,,gas,plugged,plug,,,,1991-03-14,,1570,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21243,AETNA 4-13-8-20,AETNA 4-13-8-20,,"Florentine Exploration & Production, Inc.",009,Carbon,Wildcat Carbon,45.13468,-109.21094,,,gas,plugged,plug,,,,1991-03-03,,1762,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21245,EBET2 340,EBET2,340,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01232,-108.90639,,,oil,active,well,,,,1992-03-17,,6145,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21246,EB #28,EB,#28,"WBI Energy Transmission, Inc.",009,Carbon,Elk Basin,45.00201,-108.87338,,,storage,active,oth,,,,1994-06-06,,2673,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21247,EB #27,EB,#27,"WBI Energy Transmission, Inc.",009,Carbon,Elk Basin,45.00054,-108.86997,,,storage,active,oth,,,,1994-05-16,,2657,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21248,EB #29,EB,#29,"WBI Energy Transmission, Inc.",009,Carbon,Elk Basin,45.00547,-108.87656,,,storage,active,oth,,,,1994-06-06,,2900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21253,DEVRIES 31-11,DEVRIES 31-11,,Great Northern Drilling Company,009,Carbon,Wildcat Carbon,45.4185,-109.09443,,,other,dry,plug,,,,1997-08-15,,2490,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21254,EAST BRIDGER 16-23,EAST BRIDGER 16-23,,Eclipse Energy Inc.,009,Carbon,Wildcat Carbon,45.29104,-108.86476,,,other,dry,plug,,,,1996-08-10,,3086,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21255,Robinson 3-15,Robinson,3-15,KGH Operating Co.,009,Carbon,Dry Creek,45.24384,-109.12286,,,other,dry,plug,,,,1997-10-29,,6833,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21256,Federal 27-1,Federal,27-1,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.02009,-108.90163,,,oil,shut_in,well,,,,1999-12-12,,2979,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21257,Dry Creek 2-13,Dry Creek,2-13,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.24335,-109.11218,,,oil,active,well,,,,2019-09-25,,5725,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21258,Dry Creek 11-5,Dry Creek,11-5,"Big Sky Energy, LLC",009,Carbon,Dry Creek,45.23663,-109.11018,,,gas,active,well,,,,1999-12-11,,5622,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21259,Madison 15,Madison,15,"Contango Resources, Inc.",009,Carbon,Elk Basin,45.02007,-108.93366,,,injection,plugged,plug,,,,1999-12-21,,7238,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21260,Wilkins 10,Wilkins,10,"Contango Resources, Inc.",009,Carbon,"Elk Basin, Northwest",45.02477,-108.91844,,,oil,plugged,plug,,,,2000-09-01,,5220,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21261,Howell USA 34-1,Howell USA,34-1,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00307,-108.89008,,,oil,active,well,,,,2000-10-01,,2380,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21262,Howell USA 36-1,Howell USA,36-1,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00235,-108.86062,,,oil,shut_in,well,,,,2000-10-15,,2165,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21263,NE Jack Creek 18,NE Jack Creek,18,"Barnhart Drilling Co., Inc.",009,Carbon,Wildcat Carbon,45.22424,-108.83583,,,water_supply,active,ws,,,,2001-01-19,,1695,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21264,Carbon County 1,Carbon County,1,Cabot Oil & Gas Corporation,009,Carbon,Wildcat Carbon,45.17613,-109.17255,,,other,dry,plug,,,,2001-02-07,,13155,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21265,USA 34-2,USA,34-2,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00129,-108.89292,,,oil,active,well,,,,2001-07-02,,2711,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21266,USA 34-3,USA,34-3,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00428,-108.89818,,,oil,shut_in,well,,,,2001-09-09,,3020,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21267,USA 34-4,USA,34-4,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00394,-108.89183,,,oil,active,well,,,,2001-07-24,,2525,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21268,USA 34-10,USA,34-10,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01095,-108.90207,,,oil,shut_in,well,,,,2001-09-19,,2780,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21269,USA 35-1,USA,35-1,Howell Petroleum Corp.,009,Carbon,Elk Basin,45.01129,-108.86468,,,oil,plugged,plug,,,,2001-10-08,,3000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21270,USA 35-5,USA,35-5,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00858,-108.87189,,,oil,active,well,,,,2001-09-16,,2012,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21271,USA 36-2,USA,36-2,Howell Petroleum Corp.,009,Carbon,Elk Basin,45.00161,-108.85262,,,other,dry,plug,,,,2002-06-27,,108,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21272,USA 36-3,USA,36-3,Howell Petroleum Corp.,009,Carbon,Elk Basin,45.00532,-108.85529,,,oil,plugged,plug,,,,2001-05-22,,3175,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21273,USA 36-4,USA,36-4,Howell Petroleum Corp.,009,Carbon,Elk Basin,45.00385,-108.86067,,,other,dry,plug,,,,2001-05-31,,3200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21276,Alberi-Croft 32-32,Alberi-Croft,32-32,"Big Sky Energy, LLC",009,Carbon,"Dry Creek, West",45.26456,-109.16107,,,gas,active,well,,,,2002-10-30,,6562,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21278,Frontier 202,Frontier,202,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00117,-108.87446,,,oil,shut_in,well,,,,2003-07-01,,1299,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21279,Willow Creek Ranch 22-12,Willow Creek Ranch,22-12,Ballard Petroleum Holdings LLC,009,Carbon,Wildcat Carbon,45.41554,-109.20309,,,other,dry,plug,,,,2004-08-21,,7950,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21280,Hamburg 14-29,Hamburg,14-29,Macum Energy Inc.,009,Carbon,"Dry Creek, West",45.27229,-109.17297,,,oil,plugged,plug,,,,2005-07-31,,6556,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21281,Cottonwood Coulee 1-14,Cottonwood Coulee,1-14,"EOG Resources, Inc.",009,Carbon,Wildcat Carbon,45.40454,-109.2249,,,other,dry,plug,,,,2005-10-07,,8700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21284,Baldwin Federal 12-15,Baldwin Federal,12-15,Baldwin Lynch Energy Corp.,009,Carbon,"Clark's Fork, South",45.05032,-109.02303,,,oil,active,well,,,,2008-06-08,,8856,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21288,Federal 7-27,Federal,7-27,"Greeheyco, Inc.",009,Carbon,Wildcat Carbon,45.0255,-108.64446,,,other,dry,plug,,,,,,3700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21291,Bauwens 15-13,Bauwens,15-13,"Longshot Oil, LLC",009,Carbon,Wildcat Carbon,45.3934,-108.70444,,,oil,plugged,plug,,,,2012-03-06,,1461,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21292,Barber 15-1,Barber,15-1,"Longshot Oil, LLC",009,Carbon,Wildcat Carbon,45.4224,-108.70797,,,other,dry,plug,,,,2010-11-11,,1490,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21293,Paugh 2-25,Paugh,2-25,"Paugh, Gerald W.",009,Carbon,Wildcat Carbon,45.46403,-108.70446,,,oil,shut_in,well,,,,2010-10-28,,1448,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21294,Elk Basin Unit 384,Elk Basin Unit,384,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00259,-108.87879,,,oil,shut_in,well,,,,2011-08-03,,5250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21297,ECA Foothills 1-H,ECA Foothills,1-H,"Midway Energy, LLC",009,Carbon,Mackay Dome,45.30899,-109.58579,,,oil,shut_in,well,,,,2011-11-24,,4933,1,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21299,ECA Foothills 2-H,ECA Foothills,2-H,"Midway Energy, LLC",009,Carbon,Mackay Dome,45.309,-109.58589,,,oil,active,well,,,,2012-09-07,,5766,1,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21300,ECA Foothills 6D,ECA Foothills,6D,"Midway Energy, LLC",009,Carbon,Wildcat Carbon,45.29905,-109.58616,,,swd,active,swd,,,,2012-07-26,,6380,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21301,Hunt Creek 1-H,Hunt Creek,1-H,"Midway Energy, LLC",009,Carbon,Wildcat Carbon,45.14745,-108.96173,,,other,dry,plug,,,,2014-08-12,,8830,1,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21302,EBET2 #390,EBET2,#390,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.02265,-108.88506,,,oil,active,well,,,,2018-02-01,,6235,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21303,State 16-33,State,16-33,"Carlo J Farina Co., Ltd.",009,Carbon,Wildcat Carbon,45.05055,-109.0333,,,oil,permit,well,,,,,,,0,Montana Board of Oil & Gas Conservation,1
+MT,25-009-21304,Corsair Dry Creek Storage 2-3,Corsair Dry Creek Storage,2-3,NorthWestern Corporation,009,Carbon,Dry Creek,45.25642,-109.12226,,,storage,active,oth,,,,2023-12-21,,6533,0,Montana Board of Oil & Gas Conservation,1
+MT,25-009-21305,Hellcat 2-3,Hellcat,2-3,NorthWestern Corporation,009,Carbon,Dry Creek,45.25642,-109.12194,,,storage,drilling,oth,,,,,,,0,Montana Board of Oil & Gas Conservation,1
+MT,25-009-21306,Spitfire 2-3,Spitfire,2-3,NorthWestern Corporation,009,Carbon,Dry Creek,45.25642,-109.12178,,,storage,drilling,oth,,,,,,,0,Montana Board of Oil & Gas Conservation,1
+MT,25-009-21307,Lightning 2-3,Lightning,2-3,NorthWestern Corporation,009,Carbon,Dry Creek,45.25642,-109.12256,,,storage,drilling,oth,,,,,,,0,Montana Board of Oil & Gas Conservation,1
+MT,25-009-57104,EBFR2 009,EBFR2,009,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00266,-108.8717,,,oil,shut_in,well,,,,1920-11-17,,1347,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60001,CHANCE 1,CHANCE,1,"Ehlen, E.C. Etal",009,Carbon,Wildcat Carbon,45.0101,-109.14332,,,other,dry,plug,,,,1926-12-28,,1060,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60003,PUBLIC LAND 1,PUBLIC LAND,1,Liberty Oil & Gas,009,Carbon,Elk Basin,45.02282,-108.89274,,,unknown,unknown,oth,,,,1919-07-12,,2765,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60004,EBET 3,EBET,3,Howell Petroleum Corp.,009,Carbon,Elk Basin,45.0174,-108.89019,,,oil,plugged,plug,,,,1945-04-05,,5310,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60025,Hall 1,Hall,1,Greater Montana Oil Co.,009,Carbon,Red Dome,45.20685,-108.80331,,,other,dry,plug,,,,1920-07-16,,385,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60026,STEVENS 3,STEVENS,3,Unknown,009,Carbon,Red Dome,45.19504,-108.81224,,,unknown,unknown,oth,,,,1917-09-08,,900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60029,BHYRE 2,BHYRE,2,Unknown,009,Carbon,Wildcat Carbon,45.08819,-108.88783,,,unknown,unknown,oth,,,,1901-01-01,,1920,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60030,DAVIS 1,DAVIS,1,Unknown,009,Carbon,Wildcat Carbon,45.10242,-108.80992,,,other,dry,plug,,,,1916-01-01,,1960,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60031,DDH #1,DDH,#1,Northwestern Improvement Co.,009,Carbon,Wildcat Carbon,45.19111,-109.24608,,,test,unknown,oth,,,,1900-01-01,,665,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60032,DDH #2,DDH,#2,Northwestern Improvement Co.,009,Carbon,Wildcat Carbon,45.18622,-109.24215,,,test,unknown,oth,,,,1900-01-01,,612,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60033,Chapman 2,Chapman,2,Tannenberg Oil Company,009,Carbon,Dry Creek,45.24508,-109.1052,,,other,dry,plug,,,,1916-06-01,,1300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60035,Chapman (1-0332-1) 5,Chapman (1-0332-1),5,"Big Sky Energy, LLC",009,Carbon,"Dry Creek, Middle",45.24423,-109.1122,,,gas,active,well,,,,1931-12-20,,6219,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60037,Montana Industrial 1,Montana Industrial,1,Producers Oil Co,009,Carbon,Dry Creek,45.23921,-109.11556,,,other,dry,plug,,,,1917-11-05,,3266,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60038,Chapman 1,Chapman,1,Elk Basin Oil,009,Carbon,Dry Creek,45.24159,-109.11388,,,other,dry,plug,,,,1916-01-01,,1230,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60041,A F RICHARDS<>1,A F RICHARDS<>1,,Texaco Exploration and Production Inc.,009,Carbon,Golden Dome,45.22993,-109.01987,,,gas,plugged,plug,,,,1962-10-09,,2922,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60042,Parker 2,Parker,2,Shupak,009,Carbon,Jack Creek,45.21905,-108.85294,,,water_supply,active,ws,,,,1949-08-11,,1012,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60045,M.S. McKay 1,M.S. McKay,1,Ohio Oil Company,009,Carbon,Mackay Dome,45.31065,-109.58295,,,other,dry,plug,,,,1926-07-31,,1180,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60047,CRUSE MINING<>1,CRUSE MINING<>1,,"Hubbard, Eldon E.",009,Carbon,Butcher Creek,45.26087,-109.53009,,,other,dry,plug,,,,1960-11-30,,277,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60048,Taft 3,Taft,3,"Taft, George",009,Carbon,Butcher Creek,45.26496,-109.52206,,,other,dry,plug,,,,1909-01-01,,165,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60049,MACK 1,MACK,1,Round Butte Prod,009,Carbon,Wildcat Carbon,45.34651,-108.84336,,,other,dry,plug,,,,1932-12-01,,1212,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60050,BAILEY 1,BAILEY,1,Miracle Oil Co.,009,Carbon,Wildcat Carbon,45.33972,-108.88773,,,other,dry,plug,,,,1938-04-22,,1470,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60051,Hodges 2,Hodges,2,Miracle Oil Co.,009,Carbon,Wildcat Carbon,45.33961,-108.88773,,,other,dry,plug,,,,,,2338,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60053,NEWMAN 1,NEWMAN,1,Yellowstone Nat P,009,Carbon,Wildcat Carbon,45.31162,-108.82463,,,unknown,unknown,oth,,,,1901-01-01,,300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60057,BARBER 1,BARBER,1,Loma Etal,009,Carbon,Wildcat Carbon,45.4229,-108.6932,,,other,dry,plug,,,,1956-10-08,,1922,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60058,HANSON 1,HANSON,1,Hanlon Etal,009,Carbon,Wildcat Carbon,45.43429,-108.69596,,,other,dry,plug,,,,1953-10-22,,200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60059,1,1,,Rose Oil Co.,009,Carbon,Wildcat Carbon,45.5691,-108.91806,,,water_supply,active,ws,,,,1926-10-18,,2300,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60060,McMinn Brothers 1,McMinn Brothers,1,Carbon Oil & Gas Company,009,Carbon,Dry Creek,45.23472,-109.08259,,,oil,plugged,plug,,,,1936-10-09,,5551,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60066,Frontier EBFR 2-8,Frontier EBFR,2-8,Amoco Production Company,009,Carbon,Elk Basin,45.00288,-108.87412,,,oil,plugged,plug,,,,1916-09-02,,1487,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60069,EBM2 012,EBM2,012,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.0102,-108.8806,,,oil,shut_in,well,,,,1944-08-27,,5470,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60074,EBFR 17,EBFR,17,Amoco Production Company,009,Carbon,Elk Basin,45.00066,-108.8743,,,oil,plugged,plug,,,,1915-12-27,,1483,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-60075,EBFR 18,EBFR,18,Amoco Production Company,009,Carbon,Elk Basin,45.00047,-108.87259,,,oil,plugged,plug,,,,1917-09-08,,1447,0,Montana Board of Oil & Gas Conservation,0
