@@ -4,35 +4,27 @@ permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Inspect OCD Wells_Public
+      - run: python ingest/arcgis_dump.py https://gis.emnrd.nm.gov/arcgis/rest/services/OCDView/Wells_Public/FeatureServer/0 nm_raw/wells.json 6000 2>&1 | tail -2
+      - run: python ingest/std_nm.py nm_raw/wells.json
+      - run: python ingest/mt_download.py /tmp/mt.json 2>&1 | tail -1
+      - name: Stats
         run: |
           python - <<'PY'
-          import json, urllib.request, urllib.parse, collections
-          B = "https://gis.emnrd.nm.gov/arcgis/rest/services/OCDView/Wells_Public/FeatureServer"
-          def g(u, **p):
-              q = u + "?" + urllib.parse.urlencode(dict(p, f="json"))
-              return json.load(urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": "Mozilla/5.0 PadRunner"}), timeout=120))
-          s = g(B); print("service", {k: s.get(k) for k in ("maxRecordCount", "serviceItemId", "editingInfo", "spatialReference")})
-          print("layers", [(l["id"], l["name"]) for l in s.get("layers", [])], "tables", s.get("tables"))
-          for l in s.get("layers", []):
-              L = g(f"{B}/{l['id']}")
-              print("\n== layer", l["id"], l["name"], "maxRec", L.get("maxRecordCount"), "editingInfo", L.get("editingInfo"), "sr", L.get("extent", {}).get("spatialReference"))
-              print("fields", [(f["name"], f["type"].replace("esriFieldType", ""), f.get("alias")) for f in L["fields"]])
-              print("count", g(f"{B}/{l['id']}/query", where="1=1", returnCountOnly="true"))
-              d = g(f"{B}/{l['id']}/query", where="1=1", outFields="*", resultRecordCount=3, outSR=4326)
-              for f in d.get("features", []): print("sample", f)
-              for fld in L["fields"]:
-                  n = fld["name"]
-                  if fld["type"] == "esriFieldTypeDate":
-                      st = g(f"{B}/{l['id']}/query", where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": n, "outStatisticFieldName": "mx"}]))
-                      mx = st["features"][0]["attributes"]["mx"]; import datetime
-                      print("date", n, "max", mx and datetime.datetime.utcfromtimestamp(mx / 1000))
-                  elif fld["type"] == "esriFieldTypeString" and any(k in n.lower() for k in ("status", "type", "county", "district", "class", "direction", "categ")):
-                      st = g(f"{B}/{l['id']}/query", where="1=1", groupByFieldsForStatistics=n, outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": "objectid", "outStatisticFieldName": "n"}]))
-                      if "features" in st: print("codes", n, sorted([(x["attributes"][n], x["attributes"]["n"]) for x in st["features"]], key=lambda t: -t[1])[:45])
-                      else: print("codes", n, st)
+          import glob, csv, collections, json
+          rows = [r for p in glob.glob("data/standard/NM_wells/*.csv") for r in csv.DictReader(open(p))]
+          C = collections.Counter
+          print("rows", len(rows), "counties", sorted(C((r["county_code"], r["county"]) for r in rows).items()))
+          print("status", C(r["status"] for r in rows).most_common()); print("type", C(r["type"] for r in rows).most_common()); print("kind", C(r["kind"] for r in rows).most_common())
+          print("recent", C(r["recent"] for r in rows), "horiz", C(r["horizontal"] for r in rows), "td", sum(1 for r in rows if r["td"]), "spud", sum(1 for r in rows if r["spud_date"]))
+          print("newest spuds", sorted((r["spud_date"], r["api"], r["name"], r["operator"], r["status"]) for r in rows if r["spud_date"])[-6:])
+          print("newest plugs", sorted(r["plug_date"] for r in rows if r["plug_date"])[-3:])
+          print("names", [(r["name"], r["lease"], r["well_no"], r["field"]) for r in rows[:4]])
+          print("permits", [(r["api"], r["name"], r["operator"]) for r in rows if r["status"] == "permit"][:5])
+          print("oldest spud", sorted(r["spud_date"] for r in rows if r["spud_date"])[:3])
           PY
+      - run: python ingest/build_app.py 2>&1 | tail -3

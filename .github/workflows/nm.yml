@@ -1,0 +1,27 @@
+name: New Mexico wells (nightly)
+on:
+  schedule: [{ cron: "53 10 * * *" }]     # ~4:53 AM Central
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
+jobs:
+  nm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download NM OCD wells (free map service, ~24 pages)
+        run: python ingest/arcgis_dump.py https://gis.emnrd.nm.gov/arcgis/rest/services/OCDView/Wells_Public/FeatureServer/0 nm_raw/wells.json 6000
+      - name: Standard well table + app files
+        run: |
+          python ingest/std_nm.py nm_raw/wells.json
+          python ingest/build_app.py
+      - name: Save changes
+        run: |
+          git config user.name padrunner-bot; git config user.email actions@users.noreply.github.com
+          git add -A data/standard docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "New Mexico wells $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done
