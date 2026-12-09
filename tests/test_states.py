@@ -82,9 +82,9 @@ with sync_playwright() as p:
     page.wait_for_function("document.querySelector('#wcList input')")
     check("North Dakota" in page.inner_text("#wcMsg"), "pretend Williston: welcome says North Dakota")
     checked = page.evaluate("[...document.querySelectorAll('#wcList input:checked')].map(i=>i.value)")
-    check(checked == ["ND", "MT", "SD"], f"Williston pre-checks ND + MT + SD ({checked})")
+    check(checked == ["ND", "MT", "SD", "SK", "MB"], f"Williston pre-checks ND + MT + SD + SK + MB ({checked})")
     page.click("#formSave")
-    check(page.evaluate("window.__nwf.S.history.length") >= 0 and page.evaluate("window.__nwf.S.states") == ["ND", "MT", "SD"], "replay keeps data, saves new states")
+    check(page.evaluate("window.__nwf.S.history.length") >= 0 and page.evaluate("window.__nwf.S.states") == ["ND", "MT", "SD", "SK", "MB"], "replay keeps data, saves new states")
     check(not errs, f"no JS errors {errs}")
     b.close()
 

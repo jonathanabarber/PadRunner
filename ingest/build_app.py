@@ -19,6 +19,8 @@ def f5(v):
     try: return round(float(v) * 1e5)
     except (TypeError, ValueError): return 0
 
+CA = {"AB", "SK", "BC", "MB"}   # Canadian provinces: well id kept whole (UWI), area code instead of county
+
 def merged(std_dir):
     recs, tally = {}, collections.Counter()
     src = lambda p: os.path.relpath(p, std_dir).split(os.sep)[0].replace(".csv", "")
@@ -27,8 +29,9 @@ def merged(std_dir):
         n = 0
         for r in read(path):
             n += 1
-            cur = recs.get(r["api"])
-            if cur is None: recs[r["api"]] = r; continue
+            key = (r["state"], r["api"])        # Canadian ids can look alike across provinces
+            cur = recs.get(key)
+            if cur is None: recs[key] = r; continue
             for k, v in r.items():
                 if v and not cur.get(k): cur[k] = v
             if r["kind"] == "orphan": cur["kind"] = "orphan"
@@ -60,7 +63,7 @@ def main():
             la, lo = float(r["lat"]), float(r["lon"])
             bla, blo = f5(r["bh_lat"]), f5(r["bh_lon"])
             if (bla, blo) == (f5(la), f5(lo)): bla = blo = 0
-            out.append([r["api"][7:], f5(la), f5(lo), KCH.get(k, "w"), ix(L, r["lease"] or r["name"]), r["well_no"], ix(O, r["operator"]),
+            out.append([r["api"] if st in CA else r["api"][7:], f5(la), f5(lo), KCH.get(k, "w"), ix(L, r["lease"] or r["name"]), r["well_no"], ix(O, r["operator"]),
                         ix(F, r["field"]), int(r["td"]) if (r["td"] or "").isdigit() else 0, ym(r["plug_date"]), ym(r["completion_date"]),
                         1 if r["horizontal"] == "1" else 0, bla, blo, ym(r["spud_date"]),
                         STATUSES.index(r["status"]) if r["status"] in STATUSES else len(STATUSES) - 1,
@@ -72,7 +75,7 @@ def main():
                 if k != "plug": g[4] += 1
         cname = rows[0]["county"]
         with open(os.path.join(a.out, "c", key + ".json"), "w") as f:
-            json.dump({"v": 2, "st": st, "c": cc, "sc": rows[0]["api"][:2], "n": cname, "L": list(L), "O": list(O), "F": list(F),
+            json.dump({"v": 2, "st": st, "c": cc, "sc": "" if st in CA else rows[0]["api"][:2], **({"id": 1} if st in CA else {}), "n": cname, "L": list(L), "O": list(O), "F": list(F),
                        "S": STATUSES, "T": TYPES, "r": out}, f, separators=(",", ":"))
         las = [x[1] / 1e5 for x in out]; los = [x[2] / 1e5 for x in out]
         # county box for "which files to load": ignore stray mis-located wells far from the county,
