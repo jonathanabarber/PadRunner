@@ -1,0 +1,829 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+AK,50-103-10001,FISH CK TEST WELL 1,FISH CK TEST WELL,1,,103,North Slope,,70.31062,-151.873468,,,unknown,inactive,well,1001000,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-10002,COLVILLE 1,COLVILLE,1,,103,North Slope,,70.360323,-150.268382,,,other,plugged,plug,1650310,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-10003,KOOKPUK 1,KOOKPUK,1,,103,North Slope,,70.292807,-150.478505,,,other,plugged,plug,1660610,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20001,KALUBIK CK 1,KALUBIK CK,1,,103,North Slope,,70.404672,-150.073384,,,other,plugged,plug,1691010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20002,COLVILLE DELTA ST 1,COLVILLE DELTA ST,1,,103,North Slope,,70.494458,-150.590245,,,other,plugged,plug,1691090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20003,ITKILLIK RIV UNIT 1,ITKILLIK RIV UNIT,1,,103,North Slope,,70.065602,-150.856201,,,other,plugged,plug,1710260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20004,CAPE HALKETT 1,CAPE HALKETT,1,,103,North Slope,,70.767044,-152.469893,,,unknown,inactive,well,1001010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20006,E TESHEKPUK 1,E TESHEKPUK,1,,103,North Slope,,70.569549,-152.946837,,,other,plugged,plug,1001020,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20007,S HARRISON BAY 1,S HARRISON BAY,1,,103,North Slope,,70.424464,-151.734422,,,test,active,well,1001030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20008,ATIGARU PT 1,ATIGARU PT,1,,103,North Slope,,70.555777,-151.720392,,,other,plugged,plug,1001040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20009,W FISH CK 1,W FISH CK,1,,103,North Slope,,70.326303,-152.063724,,,test,active,well,1001050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20010,W. T. FORAN 1,W. T. FORAN,1,,103,North Slope,,70.831877,-152.306404,,,other,plugged,plug,1001060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20011,N KALIKPIK TEST WELL 1,N KALIKPIK TEST WELL,1,,103,North Slope,,70.508816,-152.37104,,,test,active,well,1001070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20013,W SAK 25590 15,W SAK 25590,15,,103,North Slope,,70.247274,-150.156875,,,other,plugged,plug,1790990,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20017,N INIGOK TEST WELL 1,N INIGOK TEST WELL,1,,103,North Slope,,70.25721,-152.769155,,,test,active,well,1001080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20018,W SAK 25618 20,W SAK 25618,20,,103,North Slope,,70.162584,-150.165586,,,other,plugged,plug,1810090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20019,W SAK 25571 18,W SAK 25571,18,,103,North Slope,,70.312709,-150.139235,,,other,plugged,plug,1810280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20020,NECHELIK 1,NECHELIK,1,,103,North Slope,,70.392975,-150.982288,,,other,plugged,plug,1811490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20021,LIVEHORSE CHEVRON 1,LIVEHORSE CHEVRON,1,,103,North Slope,,70.83185,-152.306595,,,other,plugged,plug,1820050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20023,KUPARUK RIV UNIT 2A-01,KUPARUK RIV UNIT,2A-01,,103,North Slope,,70.30202,-150.014282,,,unknown,plugged,plug,1840490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20024,KUPARUK RIV UNIT 2A-02,KUPARUK RIV UNIT,2A-02,,103,North Slope,,70.301856,-150.014282,,,injection,plugged,plug,1840500,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20025,KUPARUK RIV UNIT 2A-03,KUPARUK RIV UNIT,2A-03,,103,North Slope,,70.301692,-150.014281,,,injection,active,swd,1840510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20026,KUPARUK RIV UNIT 2A-04,KUPARUK RIV UNIT,2A-04,,103,North Slope,,70.301529,-150.014281,,,injection,active,swd,1840530,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20027,KUPARUK RIV UNIT 2H-04,KUPARUK RIV UNIT,2H-04,,103,North Slope,,70.271514,-150.014466,,,injection,active,swd,1840550,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20028,KUPARUK RIV UNIT 2A-06,KUPARUK RIV UNIT,2A-06,,103,North Slope,,70.301692,-150.01655,,,injection,plugged,plug,1840640,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20029,KUPARUK RIV UNIT 2A-07,KUPARUK RIV UNIT,2A-07,,103,North Slope,,70.301856,-150.016551,,,injection,plugged,plug,1840650,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20030,KUPARUK RIV UNIT 2A-05,KUPARUK RIV UNIT,2A-05,,103,North Slope,,70.301528,-150.01655,,,oil,active,well,1840670,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20031,KUPARUK RIV UNIT 2H-03,KUPARUK RIV UNIT,2H-03,,103,North Slope,,70.271514,-150.014952,,,injection,active,swd,1840700,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20032,KUPARUK RIV UNIT 2H-02,KUPARUK RIV UNIT,2H-02,,103,North Slope,,70.271514,-150.015437,,,injection,active,swd,1840730,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20033,KUPARUK RIV UNIT 2H-01,KUPARUK RIV UNIT,2H-01,,103,North Slope,,70.271514,-150.015923,,,injection,active,swd,1840770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20034,KUPARUK RIV UNIT 2H-15,KUPARUK RIV UNIT,2H-15,,103,North Slope,,70.271512,-150.020859,,,injection,active,swd,1840860,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20035,KUPARUK RIV UNIT 2H-16,KUPARUK RIV UNIT,2H-16,,103,North Slope,,70.271512,-150.020374,,,injection,active,swd,1840870,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20036,KUPARUK RIV UNIT 2H-14,KUPARUK RIV UNIT,2H-14,,103,North Slope,,70.271512,-150.021345,,,unknown,plugged,plug,1840950,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20037,KUPARUK RIV UNIT 2H-13,KUPARUK RIV UNIT,2H-13,,103,North Slope,,70.271511,-150.02183,,,injection,active,swd,1840960,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20038,COLVILLE DELTA 1,COLVILLE DELTA,1,,103,North Slope,,70.475963,-150.399707,,,other,plugged,plug,1841490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20039,KUPARUK RIV UNIT 2A-13,KUPARUK RIV UNIT,2A-13,,103,North Slope,,70.304011,-150.014287,,,oil,active,well,1851440,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20040,KUPARUK RIV UNIT 2A-14,KUPARUK RIV UNIT,2A-14,,103,North Slope,,70.303847,-150.014286,,,oil,active,well,1851450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20041,KUPARUK RIV UNIT 2A-15,KUPARUK RIV UNIT,2A-15,,103,North Slope,,70.303683,-150.014286,,,oil,active,well,1851460,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20042,KUPARUK RIV UNIT 2A-16,KUPARUK RIV UNIT,2A-16,,103,North Slope,,70.303519,-150.014286,,,oil,active,well,1851470,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20043,KUPARUK RIV UNIT 2H-05,KUPARUK RIV UNIT,2H-05,,103,North Slope,,70.27075,-150.014466,,,oil,active,well,1851680,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20044,KUPARUK RIV UNIT 2H-06,KUPARUK RIV UNIT,2H-06,,103,North Slope,,70.27075,-150.014951,,,oil,active,well,1851690,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20045,KUPARUK RIV UNIT 2H-07,KUPARUK RIV UNIT,2H-07,,103,North Slope,,70.27075,-150.015436,,,oil,active,well,1851700,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20046,KUPARUK RIV UNIT 2H-08,KUPARUK RIV UNIT,2H-08,,103,North Slope,,70.27075,-150.015921,,,oil,active,well,1851710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20047,COLVILLE DELTA 2,COLVILLE DELTA,2,,103,North Slope,,70.471655,-150.270964,,,other,plugged,plug,1852100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20048,COLVILLE DELTA 3,COLVILLE DELTA,3,,103,North Slope,,70.437013,-150.332564,,,other,plugged,plug,1852110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20049,KUPARUK RIV UNIT 2A-08,KUPARUK RIV UNIT,2A-08,,103,North Slope,,70.30202,-150.016551,,,injection,active,swd,1852480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20050,KUPARUK RIV UNIT 2H-09,KUPARUK RIV UNIT,2H-09,,103,North Slope,,70.270747,-150.020369,,,oil,active,well,1852590,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20051,KUPARUK RIV UNIT 2H-10,KUPARUK RIV UNIT,2H-10,,103,North Slope,,70.270747,-150.020854,,,oil,active,well,1852600,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20052,KUPARUK RIV UNIT 2H-11,KUPARUK RIV UNIT,2H-11,,103,North Slope,,70.270747,-150.021339,,,oil,active,well,1852610,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20053,KUPARUK RIV UNIT 2H-12,KUPARUK RIV UNIT,2H-12,,103,North Slope,,70.270747,-150.021824,,,oil,active,well,1852620,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20054,COLVILLE DELTA 25 1,COLVILLE DELTA 25,1,,103,North Slope,,70.444836,-150.462617,,,other,plugged,plug,1852780,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20056,KUPARUK RIV UNIT 2A-10,KUPARUK RIV UNIT,2A-10,,103,North Slope,,70.303686,-150.016555,,,unknown,plugged,plug,1860020,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20057,KUPARUK RIV UNIT 2A-11,KUPARUK RIV UNIT,2A-11,,103,North Slope,,70.30385,-150.016555,,,oil,active,well,1860030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20058,KUPARUK RIV UNIT 2A-12,KUPARUK RIV UNIT,2A-12,,103,North Slope,,70.304011,-150.016556,,,oil,active,well,1860040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20059,KUPARUK RIV UNIT 2A-09,KUPARUK RIV UNIT,2A-09,,103,North Slope,,70.303519,-150.016555,,,oil,active,well,1860010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20060,KUPARUK RIV UNIT 2T-17,KUPARUK RIV UNIT,2T-17,,103,North Slope,,70.32885,-150.011674,,,oil,active,well,1860430,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20061,KUPARUK RIV UNIT 2T-14,KUPARUK RIV UNIT,2T-14,,103,North Slope,,70.329055,-150.011671,,,oil,active,well,1860440,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20062,KUPARUK RIV UNIT 2T-15,KUPARUK RIV UNIT,2T-15,,103,North Slope,,70.328987,-150.011671,,,injection,active,swd,1860450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20063,KUPARUK RIV UNIT 2T-16,KUPARUK RIV UNIT,2T-16,,103,North Slope,,70.328918,-150.011671,,,injection,plugged,plug,1860460,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20064,KUPARUK RIV UNIT 2T-10,KUPARUK RIV UNIT,2T-10,,103,North Slope,,70.329328,-150.011672,,,injection,active,swd,1860960,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20065,KUPARUK RIV UNIT 2T-11,KUPARUK RIV UNIT,2T-11,,103,North Slope,,70.32926,-150.011672,,,injection,plugged,plug,1860970,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20066,KUPARUK RIV UNIT 2T-12,KUPARUK RIV UNIT,2T-12,,103,North Slope,,70.329191,-150.011672,,,unknown,plugged,plug,1860980,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20067,KUPARUK RIV UNIT 2T-13,KUPARUK RIV UNIT,2T-13,,103,North Slope,,70.329123,-150.011671,,,unknown,plugged,plug,1860890,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20068,KUPARUK RIV UNIT 2T-06,KUPARUK RIV UNIT,2T-06,,103,North Slope,,70.329738,-150.011673,,,oil,active,well,1861070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20069,KUPARUK RIV UNIT 2T-07,KUPARUK RIV UNIT,2T-07,,103,North Slope,,70.329669,-150.011673,,,unknown,plugged,plug,1861080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20070,KUPARUK RIV UNIT 2T-08,KUPARUK RIV UNIT,2T-08,,103,North Slope,,70.329601,-150.011673,,,unknown,plugged,plug,1861090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20071,KUPARUK RIV UNIT 2T-09,KUPARUK RIV UNIT,2T-09,,103,North Slope,,70.329533,-150.011672,,,injection,active,swd,1861100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20072,KUPARUK RIV UNIT 2T-02,KUPARUK RIV UNIT,2T-02,,103,North Slope,,70.330011,-150.011673,,,injection,active,swd,1861410,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20073,KUPARUK RIV UNIT 2T-03,KUPARUK RIV UNIT,2T-03,,103,North Slope,,70.329942,-150.011673,,,unknown,plugged,plug,1861420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20074,KUPARUK RIV UNIT 2T-04,KUPARUK RIV UNIT,2T-04,,103,North Slope,,70.329874,-150.011673,,,injection,plugged,plug,1861430,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20075,KUPARUK RIV UNIT 2T-05,KUPARUK RIV UNIT,2T-05,,103,North Slope,,70.329806,-150.011673,,,injection,plugged,plug,1861440,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20076,KUPARUK RIV UNIT 3H-04,KUPARUK RIV UNIT,3H-04,,103,North Slope,,70.411444,-150.014085,,,oil,active,well,1870760,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20077,KUPARUK RIV UNIT 3H-05,KUPARUK RIV UNIT,3H-05,,103,North Slope,,70.411515,-150.014085,,,unknown,plugged,plug,1870770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20078,KUPARUK RIV UNIT 3H-06,KUPARUK RIV UNIT,3H-06,,103,North Slope,,70.411581,-150.014085,,,injection,active,swd,1870780,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20079,KUPARUK RIV UNIT 3H-07,KUPARUK RIV UNIT,3H-07,,103,North Slope,,70.411649,-150.014085,,,injection,active,swd,1870790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20080,KUPARUK RIV UNIT 3H-08,KUPARUK RIV UNIT,3H-08,,103,North Slope,,70.41172,-150.014086,,,oil,active,well,1870800,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20081,KUPARUK RIV UNIT 3H-17,KUPARUK RIV UNIT,3H-17,,103,North Slope,,70.412509,-150.014079,,,injection,active,swd,1870990,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20082,KUPARUK RIV UNIT 3H-15,KUPARUK RIV UNIT,3H-15,,103,North Slope,,70.412373,-150.014087,,,injection,active,swd,1871030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20083,KUPARUK RIV UNIT 3H-02,KUPARUK RIV UNIT,3H-02,,103,North Slope,,70.411308,-150.014085,,,injection,active,swd,1871070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20084,KUPARUK RIV UNIT 3H-01,KUPARUK RIV UNIT,3H-01,,103,North Slope,,70.411242,-150.014084,,,unknown,plugged,plug,1871100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20085,KUPARUK RIV UNIT 3H-03,KUPARUK RIV UNIT,3H-03,,103,North Slope,,70.411376,-150.014085,,,oil,active,well,1871110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20086,KUPARUK RIV UNIT 3H-09,KUPARUK RIV UNIT,3H-09,,103,North Slope,,70.411786,-150.014086,,,injection,active,swd,1871120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20087,KUPARUK RIV UNIT 3H-10,KUPARUK RIV UNIT,3H-10,,103,North Slope,,70.411854,-150.014086,,,injection,plugged,plug,1871130,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20088,KUPARUK RIV UNIT 3H-12,KUPARUK RIV UNIT,3H-12,,103,North Slope,,70.412168,-150.014087,,,unknown,plugged,plug,1871290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20089,KUPARUK RIV UNIT 3H-13,KUPARUK RIV UNIT,3H-13,,103,North Slope,,70.412236,-150.014087,,,unknown,plugged,plug,1871300,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20090,KUPARUK RIV UNIT 3H-19,KUPARUK RIV UNIT,3H-19,,103,North Slope,,70.412646,-150.01408,,,oil,active,well,1871330,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20091,KUPARUK RIV UNIT 3H-11,KUPARUK RIV UNIT,3H-11,,103,North Slope,,70.4121,-150.014086,,,unknown,plugged,plug,1871240,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20092,KUPARUK RIV UNIT 3H-14,KUPARUK RIV UNIT,3H-14,,103,North Slope,,70.412305,-150.014087,,,unknown,plugged,plug,1871230,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20093,KUPARUK RIV UNIT 3H-20,KUPARUK RIV UNIT,3H-20,,103,North Slope,,70.412714,-150.01408,,,oil,active,well,1871340,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20094,KUPARUK RIV UNIT 3H-21,KUPARUK RIV UNIT,3H-21,,103,North Slope,,70.412782,-150.01408,,,oil,active,well,1880080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20095,KUPARUK RIV UNIT 3H-18,KUPARUK RIV UNIT,3H-18,,103,North Slope,,70.412578,-150.014079,,,injection,active,swd,1880090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20096,KUPARUK RIV UNIT 3H-16,KUPARUK RIV UNIT,3H-16,,103,North Slope,,70.412441,-150.014087,,,injection,plugged,plug,1880100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20097,KUPARUK RIV UNIT 3H-22,KUPARUK RIV UNIT,3H-22,,103,North Slope,,70.412851,-150.01408,,,injection,active,swd,1880110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20098,KUPARUK RIV UNIT 2K-05,KUPARUK RIV UNIT,2K-05,,103,North Slope,,70.242897,-150.016747,,,injection,active,swd,1881180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20099,KUPARUK RIV UNIT 2K-04,KUPARUK RIV UNIT,2K-04,,103,North Slope,,70.242968,-150.016748,,,oil,active,well,1881190,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20100,KUPARUK RIV UNIT 2K-03,KUPARUK RIV UNIT,2K-03,,103,North Slope,,70.243033,-150.016748,,,injection,active,swd,1881200,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20101,KUPARUK RIV UNIT 2K-02,KUPARUK RIV UNIT,2K-02,,103,North Slope,,70.243101,-150.016748,,,unknown,plugged,plug,1881210,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20102,KUPARUK RIV UNIT 2K-01,KUPARUK RIV UNIT,2K-01,,103,North Slope,,70.24317,-150.016748,,,oil,active,well,1881220,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20103,KUPARUK RIV UNIT 21 10-8/1,KUPARUK RIV UNIT 21,10-8/1,,103,North Slope,,70.212552,-150.121395,,,other,plugged,plug,1890390,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20104,RUBY STATE 1,RUBY STATE,1,,103,North Slope,,70.054296,-150.058848,,,other,plugged,plug,1881550,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20106,KUPARUK RIV UNIT 2K-10,KUPARUK RIV UNIT,2K-10,,103,North Slope,,70.242555,-150.016747,,,injection,active,swd,1890590,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20107,KUPARUK RIV UNIT 2K-07,KUPARUK RIV UNIT,2K-07,,103,North Slope,,70.24276,-150.016747,,,oil,active,well,1890710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20108,KUPARUK RIV UNIT 2K-09,KUPARUK RIV UNIT,2K-09,,103,North Slope,,70.242624,-150.016747,,,oil,active,well,1890730,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20109,KUPARUK RIV UNIT 2K-12,KUPARUK RIV UNIT,2K-12,,103,North Slope,,70.242419,-150.016746,,,injection,active,swd,1890740,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20110,KUPARUK RIV UNIT 2K-06,KUPARUK RIV UNIT,2K-06,,103,North Slope,,70.242828,-150.016747,,,injection,active,swd,1890820,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20111,KUPARUK RIV UNIT 2K-08,KUPARUK RIV UNIT,2K-08,,103,North Slope,,70.242692,-150.016747,,,unknown,plugged,plug,1890830,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20112,KUPARUK RIV UNIT 2K-14,KUPARUK RIV UNIT,2K-14,,103,North Slope,,70.242105,-150.016745,,,unknown,plugged,plug,1890880,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20113,KUPARUK RIV UNIT 2K-15,KUPARUK RIV UNIT,2K-15,,103,North Slope,,70.242036,-150.016745,,,oil,active,well,1890890,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20114,KUPARUK RIV UNIT 2K-11,KUPARUK RIV UNIT,2K-11,,103,North Slope,,70.242487,-150.016746,,,unknown,plugged,plug,1890930,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20115,KUPARUK RIV UNIT 2K-16,KUPARUK RIV UNIT,2K-16,,103,North Slope,,70.241968,-150.016745,,,unknown,plugged,plug,1890940,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20116,KUPARUK RIV UNIT 2K-13,KUPARUK RIV UNIT,2K-13,,103,North Slope,,70.242173,-150.016745,,,unknown,plugged,plug,1890950,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20117,KUPARUK RIV UNIT 2K-18,KUPARUK RIV UNIT,2K-18,,103,North Slope,,70.241832,-150.016744,,,injection,plugged,plug,1891080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20118,KUPARUK RIV UNIT 2K-19,KUPARUK RIV UNIT,2K-19,,103,North Slope,,70.241763,-150.016744,,,unknown,plugged,plug,1891090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20119,KUPARUK RIV UNIT 2K-22,KUPARUK RIV UNIT,2K-22,,103,North Slope,,70.241559,-150.016744,,,unknown,plugged,plug,1891150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20120,KUPARUK RIV UNIT 2K-20,KUPARUK RIV UNIT,2K-20,,103,North Slope,,70.241695,-150.016744,,,injection,active,swd,1891180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20121,KUPARUK RIV UNIT 2K-17,KUPARUK RIV UNIT,2K-17,,103,North Slope,,70.2419,-150.016745,,,unknown,plugged,plug,1891190,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20122,KUPARUK RIV UNIT 2K-24,KUPARUK RIV UNIT,2K-24,,103,North Slope,,70.241422,-150.016752,,,injection,active,swd,1891300,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20123,KUPARUK RIV UNIT 2K-21,KUPARUK RIV UNIT,2K-21,,103,North Slope,,70.241627,-150.016744,,,unknown,plugged,plug,1900040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20124,KUPARUK RIV UNIT 2K-25,KUPARUK RIV UNIT,2K-25,,103,North Slope,,70.241354,-150.016751,,,oil,active,well,1900120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20125,KUPARUK RIV UNIT 2K-23,KUPARUK RIV UNIT,2K-23,,103,North Slope,,70.24149,-150.016752,,,injection,active,swd,1900140,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20126,KUPARUK RIV UNIT 2K-26,KUPARUK RIV UNIT,2K-26,,103,North Slope,,70.243238,-150.016748,,,oil,active,well,1900150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20127,KUPARUK RIV UNIT 3G-07,KUPARUK RIV UNIT,3G-07,,103,North Slope,,70.379683,-150.01451,,,unknown,plugged,plug,1900640,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20128,KUPARUK RIV UNIT 3G-08,KUPARUK RIV UNIT,3G-08,,103,North Slope,,70.379705,-150.014713,,,oil,active,well,1900650,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20129,KUPARUK RIV UNIT 3G-09,KUPARUK RIV UNIT,3G-09,,103,North Slope,,70.379683,-150.014917,,,oil,active,well,1900670,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20130,KUPARUK RIV UNIT 3G-06,KUPARUK RIV UNIT,3G-06,,103,North Slope,,70.379683,-150.014307,,,oil,active,well,1900690,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20131,KUPARUK RIV UNIT 3G-12,KUPARUK RIV UNIT,3G-12,,103,North Slope,,70.379683,-150.015526,,,injection,active,swd,1900730,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20132,KUPARUK RIV UNIT 3G-05,KUPARUK RIV UNIT,3G-05,,103,North Slope,,70.379683,-150.014103,,,oil,active,well,1900750,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20133,KUPARUK RIV UNIT 3G-11,KUPARUK RIV UNIT,3G-11,,103,North Slope,,70.379683,-150.015323,,,injection,active,swd,1900760,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20134,KUPARUK RIV UNIT 3G-10,KUPARUK RIV UNIT,3G-10,,103,North Slope,,70.379683,-150.01512,,,injection,active,swd,1900840,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20135,KUPARUK RIV UNIT 3G-16,KUPARUK RIV UNIT,3G-16,,103,North Slope,,70.379683,-150.016868,,,injection,active,swd,1901040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20136,KUPARUK RIV UNIT 3G-19,KUPARUK RIV UNIT,3G-19,,103,North Slope,,70.379683,-150.017478,,,unknown,plugged,plug,1901050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20137,KUPARUK RIV UNIT 3G-13,KUPARUK RIV UNIT,3G-13,,103,North Slope,,70.379683,-150.016258,,,injection,plugged,plug,1901160,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20138,KUPARUK RIV UNIT 3G-14,KUPARUK RIV UNIT,3G-14,,103,North Slope,,70.379683,-150.016462,,,unknown,plugged,plug,1901170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20139,KUPARUK RIV UNIT 3G-15,KUPARUK RIV UNIT,3G-15,,103,North Slope,,70.379683,-150.016665,,,injection,active,swd,1901210,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20140,KUPARUK RIV UNIT 3G-17,KUPARUK RIV UNIT,3G-17,,103,North Slope,,70.379683,-150.017071,,,oil,active,well,1901220,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20141,KUPARUK RIV UNIT 3G-20,KUPARUK RIV UNIT,3G-20,,103,North Slope,,70.379683,-150.017681,,,injection,active,swd,1901230,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20142,KUPARUK RIV UNIT 3G-18,KUPARUK RIV UNIT,3G-18,,103,North Slope,,70.379683,-150.017275,,,oil,active,well,1901250,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20143,KUPARUK RIV UNIT 3G-04,KUPARUK RIV UNIT,3G-04,,103,North Slope,,70.379683,-150.0139,,,unknown,plugged,plug,1901310,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20144,KUPARUK RIV UNIT 3G-23,KUPARUK RIV UNIT,3G-23,,103,North Slope,,70.379683,-150.018291,,,injection,active,swd,1901320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20145,KUPARUK RIV UNIT 3G-24,KUPARUK RIV UNIT,3G-24,,103,North Slope,,70.379683,-150.018495,,,injection,active,swd,1901340,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20146,KUPARUK RIV UNIT 3G-02,KUPARUK RIV UNIT,3G-02,,103,North Slope,,70.379683,-150.013493,,,oil,active,well,1901370,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20147,KUPARUK RIV UNIT 3G-22,KUPARUK RIV UNIT,3G-22,,103,North Slope,,70.379683,-150.018088,,,unknown,plugged,plug,1901420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20148,KUPARUK RIV UNIT 3G-21,KUPARUK RIV UNIT,3G-21,,103,North Slope,,70.379683,-150.017885,,,unknown,plugged,plug,1901480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20149,KUPARUK RIV UNIT 36 10-7/1,KUPARUK RIV UNIT 36,10-7/1,,103,North Slope,,70.180656,-150.263976,,,other,plugged,plug,1910010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20150,KUPARUK RIV UNIT 2M-17,KUPARUK RIV UNIT,2M-17,,103,North Slope,,70.271521,-150.098385,,,injection,active,swd,1910180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20151,KUPARUK RIV UNIT 2M-18,KUPARUK RIV UNIT,2M-18,,103,North Slope,,70.271521,-150.098182,,,injection,plugged,plug,1910190,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20152,KUPARUK RIV UNIT 2M-25,KUPARUK RIV UNIT,2M-25,,103,North Slope,,70.271521,-150.096766,,,oil,active,well,1910210,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20153,KUPARUK RIV UNIT 2M-16,KUPARUK RIV UNIT,2M-16,,103,North Slope,,70.271521,-150.098587,,,injection,active,swd,1910320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20154,KUPARUK RIV UNIT 2M-15,KUPARUK RIV UNIT,2M-15,,103,North Slope,,70.271521,-150.098789,,,oil,active,well,1910330,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20155,KUPARUK RIV UNIT 2M-23,KUPARUK RIV UNIT,2M-23,,103,North Slope,,70.271521,-150.097171,,,injection,plugged,plug,1910340,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20156,KUPARUK RIV UNIT 2M-21,KUPARUK RIV UNIT,2M-21,,103,North Slope,,70.271521,-150.097575,,,oil,active,well,1911290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20157,KUPARUK RIV UNIT 2M-10,KUPARUK RIV UNIT,2M-10,,103,North Slope,,70.271521,-150.100327,,,oil,active,well,1911310,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20158,KUPARUK RIV UNIT 2M-19,KUPARUK RIV UNIT,2M-19,,103,North Slope,,70.271521,-150.09798,,,injection,active,swd,1911320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20159,KUPARUK RIV UNIT 2M-11,KUPARUK RIV UNIT,2M-11,,103,North Slope,,70.271521,-150.100124,,,oil,active,well,1911370,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20160,KUPARUK RIV UNIT 2M-03,KUPARUK RIV UNIT,2M-03,,103,North Slope,,70.271521,-150.101743,,,injection,active,swd,1911410,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20161,KUPARUK RIV UNIT 2M-13,KUPARUK RIV UNIT,2M-13,,103,North Slope,,70.271521,-150.099194,,,oil,active,well,1911420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20162,FIORD 1,FIORD,1,,103,North Slope,,70.416876,-150.81762,,,other,plugged,plug,1911470,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20163,TARN 1,TARN,1,,103,North Slope,,70.183009,-150.401517,,,other,plugged,plug,1911510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20164,CIRQUE 1,CIRQUE,1,,103,North Slope,,70.124176,-150.411649,,,other,plugged,plug,1920090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20165,KALUBIK 1,KALUBIK,1,,103,North Slope,,70.493663,-150.278184,,,other,plugged,plug,1920130,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20166,CIRQUE 1X,CIRQUE,1X,,103,North Slope,,70.126906,-150.411704,,,injection,plugged,plug,1920210,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20167,CIRQUE 2,CIRQUE,2,,103,North Slope,,70.127644,-150.416382,,,other,plugged,plug,1920290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20168,KUPARUK RIV UNIT 2M-05,KUPARUK RIV UNIT,2M-05,,103,North Slope,,70.271521,-150.100934,,,injection,plugged,plug,1920470,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20169,KUPARUK RIV UNIT 2M-20,KUPARUK RIV UNIT,2M-20,,103,North Slope,,70.271521,-150.097778,,,oil,active,well,1920480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20170,KUPARUK RIV UNIT 2M-22,KUPARUK RIV UNIT,2M-22,,103,North Slope,,70.271521,-150.097373,,,oil,active,well,1920490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20171,KUPARUK RIV UNIT 2M-24,KUPARUK RIV UNIT,2M-24,,103,North Slope,,70.271521,-150.096968,,,unknown,plugged,plug,1920500,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20172,KUPARUK RIV UNIT 2M-26,KUPARUK RIV UNIT,2M-26,,103,North Slope,,70.271521,-150.096645,,,injection,active,swd,1920550,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20173,KUPARUK RIV UNIT 2M-14,KUPARUK RIV UNIT,2M-14,,103,North Slope,,70.271521,-150.098991,,,injection,active,swd,1920630,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20174,KUPARUK RIV UNIT 2M-28,KUPARUK RIV UNIT,2M-28,,103,North Slope,,70.271521,-150.101541,,,oil,active,well,1920700,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20175,KUPARUK RIV UNIT 2M-27,KUPARUK RIV UNIT,2M-27,,103,North Slope,,70.271521,-150.101419,,,injection,active,swd,1920710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20176,KUPARUK RIV UNIT 2M-06,KUPARUK RIV UNIT,2M-06,,103,North Slope,,70.271521,-150.100812,,,injection,active,swd,1920770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20177,KUPARUK RIV UNIT 2M-09,KUPARUK RIV UNIT,2M-09,,103,North Slope,,70.271521,-150.100448,,,injection,plugged,plug,1920790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20178,KUPARUK RIV UNIT 2M-07,KUPARUK RIV UNIT,2M-07,,103,North Slope,,70.271521,-150.100691,,,oil,active,well,1920800,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20179,KUPARUK RIV UNIT 2M-02,KUPARUK RIV UNIT,2M-02,,103,North Slope,,70.271521,-150.101176,,,injection,active,swd,1920830,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20180,KUPARUK RIV UNIT 2M-30,KUPARUK RIV UNIT,2M-30,,103,North Slope,,70.271521,-150.101986,,,injection,active,swd,1920840,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20181,KUPARUK RIV UNIT 2M-12,KUPARUK RIV UNIT,2M-12,,103,North Slope,,70.271521,-150.099922,,,oil,active,well,1920900,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20182,KUPARUK RIV UNIT 2M-04,KUPARUK RIV UNIT,2M-04,,103,North Slope,,70.271521,-150.101055,,,injection,active,swd,1920930,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20183,KUPARUK RIV UNIT 2M-29,KUPARUK RIV UNIT,2M-29,,103,North Slope,,70.271521,-150.101864,,,oil,active,well,1920970,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20184,KUPARUK RIV UNIT 2M-08,KUPARUK RIV UNIT,2M-08,,103,North Slope,,70.271521,-150.100569,,,oil,active,well,1921010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20185,KUPARUK RIV UNIT 2M-01,KUPARUK RIV UNIT,2M-01,,103,North Slope,,70.271521,-150.101298,,,unknown,plugged,plug,1921030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20186,KUPARUK RIV UNIT 2M-32,KUPARUK RIV UNIT,2M-32,,103,North Slope,,70.27152,-150.102228,,,oil,active,well,1921040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20187,KUUKPIK 3,KUUKPIK,3,,103,North Slope,,70.46082,-150.570219,,,other,plugged,plug,1921380,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20188,COLVILLE RIVER 1,COLVILLE RIVER,1,,103,North Slope,,70.311071,-150.657384,,,other,plugged,plug,1921530,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20189,TILL 1,TILL,1,,103,North Slope,,70.401568,-150.590722,,,other,plugged,plug,1930040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20190,THETIS ISLAND 1,THETIS ISLAND,1,,103,North Slope,,70.553357,-150.156043,,,other,plugged,plug,1930210,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20191,KUPARUK RIV UNIT 3W-07,KUPARUK RIV UNIT,3W-07,,103,North Slope,,70.431251,-150.141054,,,unknown,plugged,plug,1930450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20192,KUPARUK RIV UNIT 2A-21,KUPARUK RIV UNIT,2A-21,,103,North Slope,,70.303574,-150.016555,,,injection,active,swd,1931330,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20193,KUPARUK RIV UNIT 2A-17,KUPARUK RIV UNIT,2A-17,,103,North Slope,,70.30374,-150.016555,,,oil,active,well,1931400,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20194,KUPARUK RIV UNIT 2A-23,KUPARUK RIV UNIT,2A-23,,103,North Slope,,70.303628,-150.016555,,,injection,active,swd,1931420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20195,KUPARUK RIV UNIT 2A-24,KUPARUK RIV UNIT,2A-24,,103,North Slope,,70.302072,-150.016551,,,oil,active,well,1931440,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20196,KUPARUK RIV UNIT 2A-20,KUPARUK RIV UNIT,2A-20,,103,North Slope,,70.301963,-150.016551,,,injection,active,swd,1931510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20197,KUPARUK RIV UNIT 2A-19,KUPARUK RIV UNIT,2A-19,,103,North Slope,,70.301908,-150.016551,,,unknown,plugged,plug,1931520,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20201,FIORD 2,FIORD,2,,103,North Slope,,70.380787,-150.767268,,,other,plugged,plug,1940090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20203,KUPARUK RIV UNIT 3H-25,KUPARUK RIV UNIT,3H-25,,103,North Slope,,70.412133,-150.014087,,,unknown,plugged,plug,1940160,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20204,KUPARUK RIV UNIT 3H-23,KUPARUK RIV UNIT,3H-23,,103,North Slope,,70.412679,-150.01408,,,unknown,plugged,plug,1940180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20205,KUPARUK RIV UNIT 3H-31,KUPARUK RIV UNIT,3H-31,,103,North Slope,,70.412815,-150.01408,,,unknown,plugged,plug,1940190,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20207,BERGSCHRUND 1,BERGSCHRUND,1,,103,North Slope,,70.351921,-150.919483,,,other,plugged,plug,1940260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20208,KUPARUK RIV UNIT 3H-26,KUPARUK RIV UNIT,3H-26,,103,North Slope,,70.411685,-150.014086,,,oil,active,well,1940290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20210,FIORD 3,FIORD,3,,103,North Slope,,70.368689,-150.745854,,,other,plugged,plug,1941710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20211,ALPINE 1,ALPINE,1,,103,North Slope,,70.332885,-151.013467,,,other,plugged,plug,1941720,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20212,KUPARUK RIV UNIT 2T-21,KUPARUK RIV UNIT,2T-21,,103,North Slope,,70.328686,-150.011674,,,unknown,plugged,plug,1950130,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20213,KUPARUK RIV UNIT 2T-18,KUPARUK RIV UNIT,2T-18,,103,North Slope,,70.328809,-150.011674,,,injection,active,swd,1950170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20214,KUPARUK RIV UNIT 2T-19,KUPARUK RIV UNIT,2T-19,,103,North Slope,,70.328768,-150.011674,,,oil,active,well,1950260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20215,KUPARUK RIV UNIT 2T-20,KUPARUK RIV UNIT,2T-20,,103,North Slope,,70.328727,-150.011674,,,oil,active,well,1950290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20216,KUPARUK RIV UNIT 2T-23,KUPARUK RIV UNIT,2T-23,,103,North Slope,,70.330093,-150.011674,,,oil,active,well,1950320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20217,KUPARUK RIV UNIT 2T-27,KUPARUK RIV UNIT,2T-27,,103,North Slope,,70.330256,-150.011674,,,unknown,plugged,plug,1950360,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20218,KUPARUK RIV UNIT 2T-32,KUPARUK RIV UNIT,2T-32,,103,North Slope,,70.330461,-150.011675,,,injection,plugged,plug,1950490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20219,KUPARUK RIV UNIT 2T-30,KUPARUK RIV UNIT,2T-30,,103,North Slope,,70.330382,-150.011674,,,oil,active,well,1950570,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20220,KUPARUK RIV UNIT 2A-18,KUPARUK RIV UNIT,2A-18,,103,North Slope,,70.302072,-150.014282,,,oil,active,well,1950590,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20221,KUPARUK RIV UNIT 2A-22,KUPARUK RIV UNIT,2A-22,,103,North Slope,,70.302127,-150.014282,,,unknown,plugged,plug,1950680,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20222,KUPARUK RIV UNIT 2T-29,KUPARUK RIV UNIT,2T-29,,103,North Slope,,70.330338,-150.011674,,,injection,plugged,plug,1950750,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20223,KUPARUK RIV UNIT 2T-26,KUPARUK RIV UNIT,2T-26,,103,North Slope,,70.330218,-150.011674,,,injection,active,swd,1950820,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20224,KUPARUK RIV UNIT 2T-22,KUPARUK RIV UNIT,2T-22,,103,North Slope,,70.330052,-150.011674,,,oil,active,well,1950860,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20225,KUPARUK RIV UNIT 2T-28,KUPARUK RIV UNIT,2T-28,,103,North Slope,,70.330297,-150.011674,,,injection,active,swd,1950920,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20226,KUPARUK RIV UNIT 2T-31,KUPARUK RIV UNIT,2T-31,,103,North Slope,,70.330423,-150.011666,,,oil,active,well,1950990,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20227,KUPARUK RIV UNIT 2T-37,KUPARUK RIV UNIT,2T-37,,103,North Slope,,70.328645,-150.011674,,,oil,active,well,1951010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20228,KUPARUK RIV UNIT 2T-36,KUPARUK RIV UNIT,2T-36,,103,North Slope,,70.328954,-150.011671,,,injection,active,swd,1951020,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20229,KUPARUK RIV UNIT 2T-38,KUPARUK RIV UNIT,2T-38,,103,North Slope,,70.32909,-150.011671,,,unknown,plugged,plug,1951120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20230,KUPARUK RIV U TABS 2T-201,KUPARUK RIV U TABS,2T-201,,103,North Slope,,70.329568,-150.011672,,,injection,active,swd,1951220,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20231,NEVE 1,NEVE,1,,103,North Slope,,70.313189,-151.054693,,,other,plugged,plug,1952150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20232,BERGSCHRUND 2,BERGSCHRUND,2,,103,North Slope,,70.326257,-150.895158,,,other,plugged,plug,1952160,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20233,TEMPTATION 1,TEMPTATION,1,,103,North Slope,,70.391741,-151.156325,,,other,plugged,plug,1960060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20234,ALPINE 3,ALPINE,3,,103,North Slope,,70.366302,-151.014617,,,other,plugged,plug,1960070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20235,KUPARUK RIV UNIT 3H-24,KUPARUK RIV UNIT,3H-24,,103,North Slope,,70.41275,-150.014088,,,injection,active,swd,1960150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20236,KUPARUK RIV UNIT 3H-28,KUPARUK RIV UNIT,3H-28,,103,North Slope,,70.412408,-150.014087,,,unknown,plugged,plug,1960180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20238,NANUK 1,NANUK,1,,103,North Slope,,70.292785,-150.981849,,,other,plugged,plug,1960570,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20239,KUPARUK RIV UNIT 2A-25,KUPARUK RIV UNIT,2A-25,,103,North Slope,,70.301771,-150.016551,,,oil,active,well,1960620,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20240,KUPARUK RIV UNIT 2M-33,KUPARUK RIV UNIT,2M-33,,103,North Slope,,70.271521,-150.098482,,,oil,active,well,1960720,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20241,KUPARUK RIV UNIT 2M-31,KUPARUK RIV UNIT,2M-31,,103,North Slope,,70.271521,-150.098886,,,injection,active,swd,1960770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20242,KUPARUK RIV UNIT 2M-34,KUPARUK RIV UNIT,2M-34,,103,North Slope,,70.271521,-150.098279,,,injection,active,swd,1960790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20243,KUPARUK RIV UNIT 2M-35,KUPARUK RIV UNIT,2M-35,,103,North Slope,,70.271521,-150.098077,,,injection,active,swd,1960800,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20244,KUPARUK RIV UNIT 3G-25,KUPARUK RIV UNIT,3G-25,,103,North Slope,,70.379683,-150.016136,,,unknown,inactive,well,1961180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20245,KUPARUK RIV UNIT 3G-03,KUPARUK RIV UNIT,3G-03,,103,North Slope,,70.379683,-150.013697,,,oil,active,well,1961220,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20246,KUPARUK RIV UNIT 3G-25X,KUPARUK RIV UNIT,3G-25X,,103,North Slope,,70.379683,-150.016364,,,oil,active,well,1961360,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20247,TARN 2,TARN,2,,103,North Slope,,70.202509,-150.278008,,,other,plugged,plug,1970110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20248,TARN 3,TARN,3,,103,North Slope,,70.181493,-150.326486,,,other,plugged,plug,1970240,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20249,TARN 4,TARN,4,,103,North Slope,,70.167172,-150.265599,,,other,plugged,plug,1970250,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20250,COLVILLE RIV UNIT CD1-22,COLVILLE RIV UNIT,CD1-22,,103,North Slope,,70.342297,-150.929559,,,unknown,unknown,oth,1972520,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20251,KALUBIK 3,KALUBIK,3,,103,North Slope,,70.530794,-150.369019,,,other,plugged,plug,1980050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20252,KALUBIK 2,KALUBIK,2,,103,North Slope,,70.48458,-150.309216,,,other,plugged,plug,1980200,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20253,NUIQSUT 1,NUIQSUT,1,,103,North Slope,,70.333008,-151.191216,,,other,plugged,plug,1980250,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20254,KUPARUK RIV U TABS 2T-202,KUPARUK RIV U TABS,2T-202,,103,North Slope,,70.330134,-150.011674,,,oil,active,well,1980370,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20256,COLVILLE RIV UNIT CD2-35,COLVILLE RIV UNIT,CD2-35,,103,North Slope,,70.338082,-151.044072,,,unknown,plugged,plug,1980450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20257,KUPARUK RIV U TARN 2N-329,KUPARUK RIV U TARN,2N-329,,103,North Slope,,70.169984,-150.319273,,,oil,active,well,1980670,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20258,KUPARUK RIV U TARN 2N-323,KUPARUK RIV U TARN,2N-323,,103,North Slope,,70.170041,-150.318565,,,unknown,plugged,plug,1980710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20259,KUPARUK RIV U TARN 2N-313,KUPARUK RIV U TARN,2N-313,,103,North Slope,,70.170137,-150.31739,,,oil,active,well,1980910,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20260,KUPARUK RIV U TARN 2N-343,KUPARUK RIV U TARN,2N-343,,103,North Slope,,70.169853,-150.320914,,,injection,active,swd,1980920,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20261,KUPARUK RIV U TARN 2N-339,KUPARUK RIV U TARN,2N-339,,103,North Slope,,70.169888,-150.320447,,,oil,active,well,1981000,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20262,KUPARUK RIV U TARN 2N-337,KUPARUK RIV U TARN,2N-337,,103,North Slope,,70.169907,-150.320206,,,unknown,plugged,plug,1981020,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20263,KUPARUK RIV U TARN 2N-341,KUPARUK RIV U TARN,2N-341,,103,North Slope,,70.169872,-150.32068,,,oil,active,well,1981030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20264,KUPARUK RIV U TARN 2N-345,KUPARUK RIV U TARN,2N-345,,103,North Slope,,70.169836,-150.321147,,,unknown,plugged,plug,1981130,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20265,KUPARUK RIV U TARN 2N-331,KUPARUK RIV U TARN,2N-331,,103,North Slope,,70.169965,-150.319506,,,injection,active,swd,1981170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20266,KUPARUK RIV U TARN 2N-317,KUPARUK RIV U TARN,2N-317,,103,North Slope,,70.170099,-150.317865,,,oil,active,well,1981430,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20267,KUPARUK RIV U TARN 2N-321,KUPARUK RIV U TARN,2N-321,,103,North Slope,,70.170063,-150.318331,,,unknown,plugged,plug,1981480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20269,KUPARUK RIV U TARN 2N-325,KUPARUK RIV U TARN,2N-325,,103,North Slope,,70.170025,-150.318798,,,injection,active,swd,1981630,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20270,KUPARUK RIV U TARN 2N-315,KUPARUK RIV U TARN,2N-315,,103,North Slope,,70.170115,-150.317624,,,oil,active,well,1981900,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20271,KUPARUK RIV U TARN 2N-319,KUPARUK RIV U TARN,2N-319,,103,North Slope,,70.170079,-150.318098,,,unknown,plugged,plug,1981970,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20272,KUPARUK RIV U TARN 2L-329,KUPARUK RIV U TARN,2L-329,,103,North Slope,,70.21287,-150.31982,,,unknown,plugged,plug,1981980,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20273,KUPARUK RIV U TABS 2T-210,KUPARUK RIV U TABS,2T-210,,103,North Slope,,70.330734,-150.011675,,,injection,active,swd,1982030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20274,KUPARUK RIV U TARN 2N-335,KUPARUK RIV U TARN,2N-335,,103,North Slope,,70.169929,-150.319972,,,injection,active,swd,1982040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20275,KUPARUK RIV U TARN 2L-325,KUPARUK RIV U TARN,2L-325,,103,North Slope,,70.212908,-150.319353,,,oil,active,well,1982090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20276,KUPARUK RIV U TARN 2L-315,KUPARUK RIV U TARN,2L-315,,103,North Slope,,70.213001,-150.318176,,,oil,active,well,1982180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20277,KUPARUK RIV U TARN 2L-313,KUPARUK RIV U TARN,2L-313,,103,North Slope,,70.21302,-150.317942,,,oil,active,well,1982190,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20278,KUPARUK RIV U TABS 2T-207,KUPARUK RIV U TABS,2T-207,,103,North Slope,,70.330633,-150.011675,,,oil,active,well,1982310,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20279,KUPARUK RIV U TARN 2L-305,KUPARUK RIV U TARN,2L-305,,103,North Slope,,70.213097,-150.316999,,,injection,active,swd,1982400,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20280,KUPARUK RIV U TABS 2T-215,KUPARUK RIV U TABS,2T-215,,103,North Slope,,70.330904,-150.011676,,,oil,active,well,1982420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20281,KUPARUK RIV U TABS 2T-209,KUPARUK RIV U TABS,2T-209,,103,North Slope,,70.330702,-150.011675,,,injection,active,swd,1982430,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20282,KUPARUK RIV U TARN 2L-323,KUPARUK RIV U TARN,2L-323,,103,North Slope,,70.212925,-150.319119,,,injection,active,swd,1982510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20283,KUPARUK RIV U TABS 2T-220,KUPARUK RIV U TABS,2T-220,,103,North Slope,,70.331076,-150.011676,,,oil,active,well,1982530,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20284,KUPARUK RIV U TARN 2L-307,KUPARUK RIV U TARN,2L-307,,103,North Slope,,70.213078,-150.317232,,,oil,active,well,1982560,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20286,KUPARUK RIV U TARN 2L-321,KUPARUK RIV U TARN,2L-321,,103,North Slope,,70.212944,-150.318877,,,oil,active,well,1982620,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20287,KUPARUK RIV U TARN 2N-320,KUPARUK RIV U TARN,2N-320,,103,North Slope,,70.170071,-150.318211,,,unknown,inactive,well,1990010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20288,KUPARUK RIV U TARN 2N-308,KUPARUK RIV U TARN,2N-308,,103,North Slope,,70.170183,-150.316803,,,injection,active,swd,1990100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20289,FIORD 4,FIORD,4,,103,North Slope,,70.459408,-150.835914,,,other,plugged,plug,1990160,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20290,KUPARUK RIV U TARN 2N-307,KUPARUK RIV U TARN,2N-307,,103,North Slope,,70.170191,-150.31669,,,injection,active,swd,1990170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20292,FIORD 5,FIORD,5,,103,North Slope,,70.44227,-150.8893,,,other,plugged,plug,1990200,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20293,KUPARUK RIV U TARN 2N-309,KUPARUK RIV U TARN,2N-309,,103,North Slope,,70.170172,-150.316924,,,injection,active,swd,1990210,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20294,COLVILLE RIV UNIT CD1-19,COLVILLE RIV UNIT,CD1-19,,103,North Slope,,70.342354,-150.929397,,,unknown,plugged,plug,1990230,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20295,COLVILLE RIV UNIT CD1-24,COLVILLE RIV UNIT,CD1-24,,103,North Slope,,70.342256,-150.92968,,,oil,active,well,1990260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20297,COLVILLE RIV UNIT CD1-35,COLVILLE RIV UNIT,CD1-35,,103,North Slope,,70.34204,-150.930303,,,oil,active,well,1990380,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20298,COLVILLE RIV UNIT CD1-40,COLVILLE RIV UNIT,CD1-40,,103,North Slope,,70.341942,-150.930586,,,oil,active,well,1990440,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20299,COLVILLE RIV UNIT CD1-01,COLVILLE RIV UNIT,CD1-01,,103,North Slope,,70.342706,-150.928386,,,injection,plugged,plug,1990460,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20300,COLVILLE RIV UNIT CD1-13,COLVILLE RIV UNIT,CD1-13,,103,North Slope,,70.342471,-150.929057,,,injection,active,swd,1990520,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20301,COLVILLE RIV UNIT CD1-23,COLVILLE RIV UNIT,CD1-23,,103,North Slope,,70.342275,-150.929623,,,injection,active,swd,1990630,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20302,COLVILLE RIV UNIT CD1-37,COLVILLE RIV UNIT,CD1-37,,103,North Slope,,70.342002,-150.930416,,,injection,active,swd,1990670,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20303,KUPARUK RIV UNIT 3G-26,KUPARUK RIV UNIT,3G-26,,103,North Slope,,70.379683,-150.01329,,,oil,active,well,1990750,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20304,COLVILLE RIV UNIT CD1-39,COLVILLE RIV UNIT,CD1-39,,103,North Slope,,70.341961,-150.930529,,,injection,active,swd,1990800,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20305,COLVILLE RIV UNIT CD1-26,COLVILLE RIV UNIT,CD1-26,,103,North Slope,,70.342217,-150.929793,,,injection,active,swd,1990880,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20306,COLVILLE RIV UNIT CD1-16,COLVILLE RIV UNIT,CD1-16,,103,North Slope,,70.342411,-150.929227,,,injection,active,swd,1990940,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20307,COLVILLE RIV UNIT CD1-45,COLVILLE RIV UNIT,CD1-45,,103,North Slope,,70.341843,-150.930869,,,injection,active,swd,1991010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20308,COLVILLE RIV UNIT CD1-32,COLVILLE RIV UNIT,CD1-32,,103,North Slope,,70.3421,-150.930133,,,oil,active,well,1991040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20309,COLVILLE RIV UNIT CD1-36,COLVILLE RIV UNIT,CD1-36,,103,North Slope,,70.342021,-150.930359,,,injection,active,swd,1991120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20310,CLOVER A,CLOVER,A,,103,North Slope,,70.240687,-151.27101,,,other,plugged,plug,2000070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20313,SPARK 1,SPARK,1,,103,North Slope,,70.237925,-151.689621,,,other,plugged,plug,2000340,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20315,MOOSES TOOTH C,MOOSES TOOTH,C,,103,North Slope,,70.251506,-151.869486,,,other,plugged,plug,2010490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20316,RENDEZVOUS A,RENDEZVOUS,A,,103,North Slope,,70.205114,-151.782562,,,other,plugged,plug,2000540,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20318,COLVILLE RIV UNIT CD1-42,COLVILLE RIV UNIT,CD1-42,,103,North Slope,,70.341903,-150.930699,,,injection,active,swd,1991190,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20319,COLVILLE RIV UNIT CD1-03,COLVILLE RIV UNIT,CD1-03,,103,North Slope,,70.342668,-150.9285,,,injection,plugged,plug,1991200,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20320,COLVILLE RIV UNIT CD1-05,COLVILLE RIV UNIT,CD1-05,,103,North Slope,,70.342627,-150.928613,,,injection,active,swd,1991280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20321,MELTWATER NORTH 2,MELTWATER NORTH,2,,103,North Slope,,70.049087,-150.42162,,,other,plugged,plug,1991300,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20322,KUPARUK RIV UNIT 3H-32,KUPARUK RIV UNIT,3H-32,,103,North Slope,,70.412613,-150.01408,,,oil,active,well,2000010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20323,COLVILLE RIV UNIT CD1-38,COLVILLE RIV UNIT,CD1-38,,103,North Slope,,70.341983,-150.930472,,,oil,active,well,2000030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20324,COLVILLE RIV UNIT CD1-27,COLVILLE RIV UNIT,CD1-27,,103,North Slope,,70.342198,-150.92985,,,oil,active,well,2000060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20325,COLVILLE RIV UNIT CD1-25,COLVILLE RIV UNIT,CD1-25,,103,North Slope,,70.342237,-150.929737,,,oil,active,well,2000080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20326,MELTWATER NORTH 1,MELTWATER NORTH,1,,103,North Slope,,70.033951,-150.452959,,,other,plugged,plug,2000120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20327,KUPARUK RIV U TABS 2T-204,KUPARUK RIV U TABS,2T-204,,103,North Slope,,70.33053,-150.011675,,,unknown,plugged,plug,2000160,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20328,COLVILLE RIV UNIT CD1-41,COLVILLE RIV UNIT,CD1-41,,103,North Slope,,70.341922,-150.930642,,,oil,active,well,2000170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20329,KUPARUK RIV UNIT 2H-17,KUPARUK RIV UNIT,2H-17,,103,North Slope,,70.271512,-150.021102,,,injection,active,swd,2000190,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20332,NANUK 2,NANUK,2,,103,North Slope,,70.284341,-150.995875,,,other,plugged,plug,2000300,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20333,COLVILLE RIV UNIT CD1-34,COLVILLE RIV UNIT,CD1-34,,103,North Slope,,70.342059,-150.930246,,,oil,active,well,2000430,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20334,KUPARUK RIV U TABS 2T-217,KUPARUK RIV U TABS,2T-217,,103,North Slope,,70.330975,-150.011676,,,unknown,plugged,plug,2000450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20335,COLVILLE RIV UNIT CD1-44,COLVILLE RIV UNIT,CD1-44,,103,North Slope,,70.341862,-150.930812,,,oil,active,well,2000550,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20336,KUPARUK RIV U TARN 2L-317,KUPARUK RIV U TARN,2L-317,,103,North Slope,,70.212979,-150.318409,,,unknown,plugged,plug,2000600,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20337,KUPARUK RIV U TARN 2N-347,KUPARUK RIV U TARN,2N-347,,103,North Slope,,70.169815,-150.321388,,,oil,active,well,2000630,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20339,COLVILLE RIV UNIT CD1-09,COLVILLE RIV UNIT,CD1-09,,103,North Slope,,70.342551,-150.928831,,,oil,active,well,2000710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20340,KUPARUK RIV U TARN 2N-332,KUPARUK RIV U TARN,2N-332,,103,North Slope,,70.169957,-150.319627,,,oil,active,well,2000790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20341,COLVILLE RIV UNIT CD1-06,COLVILLE RIV UNIT,CD1-06,,103,North Slope,,70.342608,-150.928661,,,injection,active,swd,2000830,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20342,KUPARUK RIV U TARN 2N-316,KUPARUK RIV U TARN,2N-316,,103,North Slope,,70.170107,-150.317744,,,oil,active,well,2000900,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20343,KUPARUK RIV U TARN 2N-318,KUPARUK RIV U TARN,2N-318,,103,North Slope,,70.170088,-150.317978,,,unknown,plugged,plug,2001000,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20344,COLVILLE RIV UNIT CD1-43,COLVILLE RIV UNIT,CD1-43,,103,North Slope,,70.341884,-150.930755,,,oil,active,well,2001060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20345,KUPARUK RIV U TARN 2N-349,KUPARUK RIV U TARN,2N-349,,103,North Slope,,70.169795,-150.321622,,,unknown,plugged,plug,2001110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20346,COLVILLE RIV UNIT CD1-04,COLVILLE RIV UNIT,CD1-04,,103,North Slope,,70.342649,-150.928556,,,oil,active,well,2001170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20347,COLVILLE RIV UNIT CD1-31,COLVILLE RIV UNIT,CD1-31,,103,North Slope,,70.342119,-150.930084,,,injection,active,swd,2001180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20348,COLVILLE RIV UNIT CD1-30,COLVILLE RIV UNIT,CD1-30,,103,North Slope,,70.342138,-150.93002,,,oil,active,well,2001320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20349,KUPARUK RIV U TARN 2N-305,KUPARUK RIV U TARN,2N-305,,103,North Slope,,70.170211,-150.316449,,,unknown,plugged,plug,2001350,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20350,COLVILLE RIV UNIT CD1-17,COLVILLE RIV UNIT,CD1-17,,103,North Slope,,70.342392,-150.929284,,,oil,active,well,2001450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20351,KUPARUK RIV U TARN 2N-326,KUPARUK RIV U TARN,2N-326,,103,North Slope,,70.170011,-150.318919,,,injection,active,swd,2001550,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20352,KUPARUK RIV U TARN 2N-303,KUPARUK RIV U TARN,2N-303,,103,North Slope,,70.17023,-150.316219,,,unknown,plugged,plug,2001690,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20353,COLVILLE RIV UNIT CD1-10,COLVILLE RIV UNIT,CD1-10,,103,North Slope,,70.342531,-150.928888,,,oil,active,well,2001710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20354,COLVILLE RIV UNIT CD1-02,COLVILLE RIV UNIT,CD1-02,,103,North Slope,,70.342687,-150.928443,,,injection,active,swd,2001720,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20355,KUPARUK RIV U TARN 2N-314,KUPARUK RIV U TARN,2N-314,,103,North Slope,,70.170126,-150.317511,,,injection,active,swd,2001930,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20356,COLVILLE RIV UNIT CD1-28,COLVILLE RIV UNIT,CD1-28,,103,North Slope,,70.342179,-150.929898,,,oil,active,well,2001990,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20357,COLVILLE RIV UNIT CD1-33,COLVILLE RIV UNIT,CD1-33,,103,North Slope,,70.342078,-150.930189,,,unknown,plugged,plug,2002120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20358,COLVILLE RIV NAN-N CD1-229,COLVILLE RIV NAN-N,CD1-229,,103,North Slope,,70.34216,-150.929963,,,oil,active,well,2002150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20359,LOOKOUT 1,LOOKOUT,1,,103,North Slope,,70.270279,-151.538581,,,other,plugged,plug,2010030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20360,ATLAS 1,ATLAS,1,,103,North Slope,,70.152101,-150.555934,,,other,plugged,plug,2010040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20361,PALM 1,PALM,1,,103,North Slope,,70.394005,-150.198778,,,other,plugged,plug,2010050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20362,COLVILLE RIV UNIT CD1-21,COLVILLE RIV UNIT,CD1-21,,103,North Slope,,70.342316,-150.92951,,,injection,active,swd,2010060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20363,RENDEZVOUS 2,RENDEZVOUS,2,,103,North Slope,,70.165528,-151.730193,,,other,plugged,plug,2010070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20364,TRAILBLAZER A-01,TRAILBLAZER,A-01,,103,North Slope,,70.394103,-152.556343,,,other,plugged,plug,2010130,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20365,NANUQ 3,NANUQ,3,,103,North Slope,,70.291804,-150.993534,,,other,plugged,plug,2010260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20369,TRAILBLAZER H-01,TRAILBLAZER,H-01,,103,North Slope,,70.422984,-152.738223,,,other,plugged,plug,2010350,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20370,NIGLIQ 1,NIGLIQ,1,,103,North Slope,,70.416006,-151.065389,,,other,plugged,plug,2010360,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20371,COLVILLE RIV UNIT CD1-14,COLVILLE RIV UNIT,CD1-14,,103,North Slope,,70.342452,-150.929114,,,injection,active,swd,2010380,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20374,COLVILLE RIV UNIT CD2-42,COLVILLE RIV UNIT,CD2-42,,103,North Slope,,70.337891,-151.044015,,,oil,active,well,2010670,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20375,KUPARUK RIV U MELT 2P-417,KUPARUK RIV U MELT,2P-417,,103,North Slope,,70.052421,-150.450028,,,unknown,plugged,plug,2010690,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20376,KUPARUK RIV U MELT 2P-438,KUPARUK RIV U MELT,2P-438,,103,North Slope,,70.052156,-150.453298,,,injection,plugged,plug,2010820,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20377,COLVILLE RIV UNIT CD2-24,COLVILLE RIV UNIT,CD2-24,,103,North Slope,,70.338377,-151.044195,,,oil,active,well,2010950,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20378,KUPARUK RIV U MELT 2P-429,KUPARUK RIV U MELT,2P-429,,103,North Slope,,70.052268,-150.451899,,,injection,plugged,plug,2011020,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20380,KUPARUK RIV U TARN 2N-302,KUPARUK RIV U TARN,2N-302,,103,North Slope,,70.170241,-150.31609,,,injection,active,swd,2011150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20381,COLVILLE RIV UNIT CD2-33,COLVILLE RIV UNIT,CD2-33,,103,North Slope,,70.338137,-151.044089,,,other,plugged,plug,2011200,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20382,KUPARUK RIV U TARN 2N-304,KUPARUK RIV U TARN,2N-304,,103,North Slope,,70.170219,-150.316336,,,oil,active,well,2011300,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20383,KUPARUK RIV U MELT 2P-415,KUPARUK RIV U MELT,2P-415,,103,North Slope,,70.052445,-150.449716,,,unknown,plugged,plug,2011310,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20384,KUPARUK RIV U TARN 2N-348,KUPARUK RIV U TARN,2N-348,,103,North Slope,,70.169804,-150.321501,,,injection,active,swd,2011420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20385,KUPARUK RIV UNIT 2K-28,KUPARUK RIV UNIT,2K-28,,103,North Slope,,70.242353,-150.016754,,,injection,plugged,plug,2011540,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20386,COLVILLE RIV UNIT CD2-15,COLVILLE RIV UNIT,CD2-15,,103,North Slope,,70.338623,-151.044277,,,injection,active,swd,2011590,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20387,COLVILLE RIV UNIT CD2-39,COLVILLE RIV UNIT,CD2-39,,103,North Slope,,70.337973,-151.04404,,,unknown,plugged,plug,2011600,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20388,KUPARUK RIV UNIT 2K-27,KUPARUK RIV UNIT,2K-27,,103,North Slope,,70.241285,-150.016743,,,unknown,plugged,plug,2011690,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20389,KUPARUK RIV U TARN 2N-350,KUPARUK RIV U TARN,2N-350,,103,North Slope,,70.169787,-150.321734,,,unknown,plugged,plug,2011750,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20390,COLVILLE RIV UNIT CD2-14,COLVILLE RIV UNIT,CD2-14,,103,North Slope,,70.33865,-151.044285,,,oil,active,well,2011770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20391,KUPARUK RIV U MELT 2P-420,KUPARUK RIV U MELT,2P-420,,103,North Slope,,70.052382,-150.4505,,,injection,plugged,plug,2011820,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20392,KUPARUK RIV UNIT 2T-39,KUPARUK RIV UNIT,2T-39,,103,North Slope,,70.329637,-150.011673,,,oil,active,well,2011830,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20393,COLVILLE RIV UNIT CD2-34,COLVILLE RIV UNIT,CD2-34,,103,North Slope,,70.338107,-151.044089,,,oil,active,well,2011910,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20394,COLVILLE RIV UNIT CD2-47,COLVILLE RIV UNIT,CD2-47,,103,North Slope,,70.337755,-151.043958,,,unknown,plugged,plug,2012050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20395,COLVILLE RIV UNIT CD2-45,COLVILLE RIV UNIT,CD2-45,,103,North Slope,,70.337812,-151.043982,,,oil,active,well,2012120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20396,KUPARUK RIV U MELT 2P-448,KUPARUK RIV U MELT,2P-448,,103,North Slope,,70.052027,-150.454857,,,unknown,plugged,plug,2012290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20397,COLVILLE RIV UNIT CD2-26,COLVILLE RIV UNIT,CD2-26,,103,North Slope,,70.338325,-151.04417,,,injection,active,swd,2012320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20398,KUPARUK RIV UNIT 2L-03,KUPARUK RIV UNIT,2L-03,,103,North Slope,,70.213113,-150.316765,,,unknown,inactive,well,2012390,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20399,CIRQUE 3,CIRQUE,3,,103,North Slope,,70.111491,-150.358209,,,other,plugged,plug,2012440,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20400,KUPARUK RIV U MELT 2P-422,KUPARUK RIV U MELT,2P-422,,103,North Slope,,70.052358,-150.450811,,,unknown,plugged,plug,2012460,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20401,COLVILLE RIV UNIT CD2-49,COLVILLE RIV UNIT,CD2-49,,103,North Slope,,70.337703,-151.043942,,,injection,active,swd,2012490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20402,KUPARUK RIV U MELT 2P-451,KUPARUK RIV U MELT,2P-451,,103,North Slope,,70.051989,-150.455329,,,unknown,plugged,plug,2020080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20403,ALTAMURA 1,ALTAMURA,1,,103,North Slope,,70.098966,-151.732357,,,other,plugged,plug,2020100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20404,CIRQUE 4,CIRQUE,4,,103,North Slope,,70.111466,-150.358521,,,other,plugged,plug,2020120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20405,HUNTER A,HUNTER,A,,103,North Slope,,70.105338,-152.219989,,,other,plugged,plug,2020130,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20406,COLVILLE RIV UNIT CD2-17,COLVILLE RIV UNIT,CD2-17,,103,North Slope,,70.338568,-151.04426,,,injection,unknown,swd,2020150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20407,KUPARUK RIV U MELT 2P-441,KUPARUK RIV U MELT,2P-441,,103,North Slope,,70.052117,-150.45377,,,unknown,plugged,plug,2020170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20408,KUPARUK RIV U MELT 2P-427,KUPARUK RIV U MELT,2P-427,,103,North Slope,,70.052295,-150.451587,,,injection,plugged,plug,2020180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20409,MITRE 1,MITRE,1,,103,North Slope,,70.250782,-151.571818,,,other,plugged,plug,2020260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20410,LOOKOUT 2,LOOKOUT,2,,103,North Slope,,70.281808,-151.507967,,,other,plugged,plug,2020270,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20411,COLVILLE RIV UNIT CD2-32,COLVILLE RIV UNIT,CD2-32,,103,North Slope,,70.338162,-151.044113,,,injection,active,swd,2020290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20414,NANUQ 5,NANUQ,5,,103,North Slope,,70.292006,-150.991177,,,other,plugged,plug,2020420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20415,COLVILLE RIV UNIT CD2-50,COLVILLE RIV UNIT,CD2-50,,103,North Slope,,70.337676,-151.043933,,,oil,active,well,2020490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20417,KUPARUK RIV U MELT 2P-431,KUPARUK RIV U MELT,2P-431,,103,North Slope,,70.052243,-150.452211,,,unknown,plugged,plug,2020530,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20418,COLVILLE RIV UNIT CD2-25,COLVILLE RIV UNIT,CD2-25,,103,North Slope,,70.338353,-151.044179,,,oil,active,well,2020740,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20419,COLVILLE RIV UNIT CD2-46,COLVILLE RIV UNIT,CD2-46,,103,North Slope,,70.337782,-151.043974,,,injection,active,swd,2020820,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20420,KUPARUK RIV U MELT 2P-432,KUPARUK RIV U MELT,2P-432,,103,North Slope,,70.052229,-150.452371,,,injection,plugged,plug,2020910,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20421,COLVILLE RIV UNIT CD2-22,COLVILLE RIV UNIT,CD2-22,,103,North Slope,,70.338432,-151.044211,,,injection,inactive,swd,2020920,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20422,COLVILLE RIV UNIT CD2-48,COLVILLE RIV UNIT,CD2-48,,103,North Slope,,70.33773,-151.04395,,,injection,active,swd,2021080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20423,COLVILLE RIV UNIT CD2-19,COLVILLE RIV UNIT,CD2-19,,103,North Slope,,70.338517,-151.044244,,,oil,active,well,2021120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20424,COLVILLE RIV UNIT CD2-41,COLVILLE RIV UNIT,CD2-41,,103,North Slope,,70.337919,-151.044023,,,oil,active,well,2021260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20425,COLVILLE RIV UNIT CD2-23,COLVILLE RIV UNIT,CD2-23,,103,North Slope,,70.338407,-151.044203,,,oil,active,well,2021340,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20426,COLVILLE RIV UNIT CD2-16,COLVILLE RIV UNIT,CD2-16,,103,North Slope,,70.338596,-151.044268,,,injection,active,swd,2021440,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20427,COLVILLE RIV UNIT CD2-29,COLVILLE RIV UNIT,CD2-29,,103,North Slope,,70.338243,-151.044138,,,injection,active,swd,2021480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20428,COLVILLE RIV UNIT CD2-44,COLVILLE RIV UNIT,CD2-44,,103,North Slope,,70.337837,-151.043991,,,injection,active,swd,2021650,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20429,COLVILLE RIV UNIT CD2-38,COLVILLE RIV UNIT,CD2-38,,103,North Slope,,70.338,-151.044048,,,injection,active,swd,2021710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20430,KUPARUK RIV UNIT 3S-07,KUPARUK RIV UNIT,3S-07,,103,North Slope,,70.394243,-150.195769,,,oil,active,well,2021870,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20431,COLVILLE RIV UNIT CD2-13,COLVILLE RIV UNIT,CD2-13,,103,North Slope,,70.338678,-151.044301,,,oil,active,well,2022030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20432,KUPARUK RIV UNIT 3S-09,KUPARUK RIV UNIT,3S-09,,103,North Slope,,70.394216,-150.196086,,,injection,plugged,plug,2022050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20433,KUPARUK RIV UNIT 3S-18,KUPARUK RIV UNIT,3S-18,,103,North Slope,,70.394104,-150.197509,,,unknown,plugged,plug,2022060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20434,COLVILLE RIV UNIT CD2-37,COLVILLE RIV UNIT,CD2-37,,103,North Slope,,70.338028,-151.044064,,,oil,active,well,2022110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20435,COLVILLE RIV UNIT CD2-28,COLVILLE RIV UNIT,CD2-28,,103,North Slope,,70.338274,-151.044154,,,oil,active,well,2022170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20439,KUPARUK RIV UNIT 3S-14,KUPARUK RIV UNIT,3S-14,,103,North Slope,,70.394155,-150.196875,,,injection,plugged,plug,2022210,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20440,KUPARUK RIV UNIT 3S-10,KUPARUK RIV UNIT,3S-10,,103,North Slope,,70.394205,-150.196241,,,unknown,plugged,plug,2022320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20441,COLVILLE RIV UNIT CD2-51,COLVILLE RIV UNIT,CD2-51,,103,North Slope,,70.337648,-151.043925,,,injection,active,swd,2022490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20442,COLVILLE RIV UNIT CD2-08,COLVILLE RIV UNIT,CD2-08,,103,North Slope,,70.338811,-151.04435,,,injection,active,swd,2022500,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20443,OBERON 1,OBERON,1,,103,North Slope,,70.23119,-150.616844,,,other,plugged,plug,2022510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20444,KUPARUK RIV UNIT 3S-15,KUPARUK RIV UNIT,3S-15,,103,North Slope,,70.394142,-150.197038,,,unknown,plugged,plug,2022540,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20445,KUPARUK RIV UNIT 3S-16,KUPARUK RIV UNIT,3S-16,,103,North Slope,,70.394131,-150.197192,,,injection,active,swd,2030070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20446,KUPARUK RIV UNIT 3S-22,KUPARUK RIV UNIT,3S-22,,103,North Slope,,70.394054,-150.198143,,,injection,plugged,plug,2030110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20447,COLVILLE RIV UNIT CD2-36,COLVILLE RIV UNIT,CD2-36,,103,North Slope,,70.338055,-151.044072,,,injection,active,swd,2030140,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20448,KUPARUK RIV UNIT 3S-17,KUPARUK RIV UNIT,3S-17,,103,North Slope,,70.394117,-150.197355,,,injection,plugged,plug,2030150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20449,KUPARUK RIV U TABS 2T-218,KUPARUK RIV U TABS,2T-218,,103,North Slope,,70.33101,-150.011676,,,oil,active,well,2030170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20450,KUPARUK RIV UNIT 3S-08,KUPARUK RIV UNIT,3S-08,,103,North Slope,,70.394229,-150.195924,,,unknown,plugged,plug,2030220,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20451,HOT ICE 1,HOT ICE,1,,103,North Slope,,70.108402,-150.215082,,,other,plugged,plug,2030260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20452,KUPARUK RIV UNIT 3S-21,KUPARUK RIV UNIT,3S-21,,103,North Slope,,70.394068,-150.197981,,,injection,plugged,plug,2030310,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20453,KUPARUK RIV UNIT 3S-23,KUPARUK RIV UNIT,3S-23,,103,North Slope,,70.394043,-150.198298,,,unknown,plugged,plug,2030450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20454,KUPARUK RIV UNIT 3S-06,KUPARUK RIV UNIT,3S-06,,103,North Slope,,70.394254,-150.195606,,,injection,plugged,plug,2030570,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20455,COLVILLE RIV UNIT CD2-12,COLVILLE RIV UNIT,CD2-12,,103,North Slope,,70.338705,-151.044309,,,injection,active,swd,2030730,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20456,KUPARUK RIV UNIT 3S-24,KUPARUK RIV UNIT,3S-24,,103,North Slope,,70.39403,-150.198461,,,unknown,plugged,plug,2030790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20457,COLVILLE RIV UNIT CD2-58,COLVILLE RIV UNIT,CD2-58,,103,North Slope,,70.337457,-151.043852,,,oil,active,well,2030850,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20458,KUPARUK RIV UNIT 3S-03,KUPARUK RIV UNIT,3S-03,,103,North Slope,,70.394292,-150.195135,,,unknown,plugged,plug,2030910,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20459,COLVILLE RIV UNIT CD2-52,COLVILLE RIV UNIT,CD2-52,,103,North Slope,,70.337621,-151.043917,,,oil,active,well,2030930,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20460,KUPARUK RIV UNIT 3S-19,KUPARUK RIV UNIT,3S-19,,103,North Slope,,70.394093,-150.197672,,,unknown,inactive,well,2030960,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20461,COLVILLE RIV UNIT CD2-20,COLVILLE RIV UNIT,CD2-20,,103,North Slope,,70.338487,-151.044227,,,oil,active,well,2031050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20463,COLVILLE RIV UNIT CD2-55,COLVILLE RIV UNIT,CD2-55,,103,North Slope,,70.337539,-151.043884,,,injection,active,swd,2031180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20464,COLVILLE RIV UNIT CD2-40,COLVILLE RIV UNIT,CD2-40,,103,North Slope,,70.337946,-151.044031,,,injection,active,swd,2031260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20465,COLVILLE RIV UNIT CD2-30,COLVILLE RIV UNIT,CD2-30,,103,North Slope,,70.338216,-151.044129,,,injection,active,swd,2031350,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20466,COLVILLE RIV UNIT CD2-18,COLVILLE RIV UNIT,CD2-18,,103,North Slope,,70.338541,-151.044252,,,injection,active,swd,2031510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20467,KUPARUK RIV U MELT 2P-434,KUPARUK RIV U MELT,2P-434,,103,North Slope,,70.052205,-150.452683,,,injection,plugged,plug,2031530,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20468,KUPARUK RIV U MELT 2P-447,KUPARUK RIV U MELT,2P-447,,103,North Slope,,70.052041,-150.454698,,,injection,inactive,swd,2031540,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20469,KUPARUK RIV U TARN 2L-311,KUPARUK RIV U TARN,2L-311,,103,North Slope,,70.213037,-150.317708,,,oil,active,well,2031550,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20470,COLVILLE RIV UNIT CD2-06,COLVILLE RIV UNIT,CD2-06,,103,North Slope,,70.338866,-151.044366,,,injection,active,swd,2031590,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20471,COLVILLE RIV UNIT CD2-27,COLVILLE RIV UNIT,CD2-27,,103,North Slope,,70.338298,-151.044162,,,injection,active,swd,2031770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20472,COLVILLE RIV UNIT CD2-07,COLVILLE RIV UNIT,CD2-07,,103,North Slope,,70.338841,-151.044358,,,injection,active,swd,2031870,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20473,COLVILLE RIV UNIT CD2-10,COLVILLE RIV UNIT,CD2-10,,103,North Slope,,70.33876,-151.044325,,,oil,active,well,2031950,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20474,COLVILLE RIV UNIT CD2-43,COLVILLE RIV UNIT,CD2-43,,103,North Slope,,70.337864,-151.044007,,,oil,active,well,2031970,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20475,KUPARUK RIV U MELT 2P-424,KUPARUK RIV U MELT,2P-424,,103,North Slope,,70.052333,-150.451123,,,unknown,plugged,plug,2032030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20477,CARBON 1,CARBON,1,,103,North Slope,,70.24713,-151.89564,,,other,plugged,plug,2032180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20478,COLVILLE RIV UNIT CD1-07,COLVILLE RIV UNIT,CD1-07,,103,North Slope,,70.342589,-150.928726,,,injection,active,swd,2032250,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20479,SCOUT 1,SCOUT,1,,103,North Slope,,70.287141,-151.962315,,,other,plugged,plug,2040060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20480,SPARK 4,SPARK,4,,103,North Slope,,70.287449,-151.797863,,,other,plugged,plug,2040080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20481,PLACER 1,PLACER,1,,103,North Slope,,70.346083,-150.398518,,,other,plugged,plug,2040140,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20483,KUPARUK RIV U MELT 2P-419,KUPARUK RIV U MELT,2P-419,,103,North Slope,,70.052393,-150.45034,,,injection,plugged,plug,2040170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20484,KUPARUK RIV U MELT 2P-406,KUPARUK RIV U MELT,2P-406,,103,North Slope,,70.05256,-150.448317,,,unknown,inactive,well,2040220,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20485,COLVILLE RIV UNIT CD1-46,COLVILLE RIV UNIT,CD1-46,,103,North Slope,,70.341824,-150.930925,,,injection,active,swd,2040240,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20486,KUPARUK RIV U MELT 2P-449,KUPARUK RIV U MELT,2P-449,,103,North Slope,,70.052016,-150.455009,,,unknown,plugged,plug,2040260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20487,KUPARUK RIV U MELT 2P-443,KUPARUK RIV U MELT,2P-443,,103,North Slope,,70.052093,-150.454082,,,unknown,plugged,plug,2040320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20488,PLACER 2,PLACER,2,,103,North Slope,,70.346066,-150.398834,,,other,plugged,plug,2040330,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20489,COLVILLE RIV UNIT CD1-08,COLVILLE RIV UNIT,CD1-08,,103,North Slope,,70.34257,-150.928782,,,oil,active,well,2040590,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20490,KUPARUK RIV U TARN 2N-306,KUPARUK RIV U TARN,2N-306,,103,North Slope,,70.170202,-150.31657,,,injection,active,swd,2040620,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20491,KUPARUK RIV U TARN 2N-311,KUPARUK RIV U TARN,2N-311,,103,North Slope,,70.170153,-150.317157,,,unknown,plugged,plug,2040630,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20492,COLVILLE RIV UNIT CD2-57,COLVILLE RIV UNIT,CD2-57,,103,North Slope,,70.337487,-151.04386,,,injection,active,swd,2040720,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20493,COLVILLE RIV UNIT CD2-31,COLVILLE RIV UNIT,CD2-31,,103,North Slope,,70.338189,-151.044121,,,oil,active,well,2040820,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20494,COLVILLE RIV UNIT CD2-53,COLVILLE RIV UNIT,CD2-53,,103,North Slope,,70.337594,-151.043901,,,oil,active,well,2040890,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20495,COLVILLE RIV UNIT CD2-05,COLVILLE RIV UNIT,CD2-05,,103,North Slope,,70.338893,-151.044383,,,oil,active,well,2040970,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20496,COLVILLE RIV UNIT CD2-09,COLVILLE RIV UNIT,CD2-09,,103,North Slope,,70.338787,-151.044334,,,oil,active,well,2041290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20498,COLVILLE RIV UNIT CD2-56,COLVILLE RIV UNIT,CD2-56,,103,North Slope,,70.337514,-151.043876,,,injection,active,swd,2041500,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20499,COLVILLE RIV UNIT CD2-54,COLVILLE RIV UNIT,CD2-54,,103,North Slope,,70.337564,-151.043893,,,injection,active,swd,2041780,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20500,COLVILLE RIV UNIT CD1-11,COLVILLE RIV UNIT,CD1-11,,103,North Slope,,70.342512,-150.928952,,,injection,active,swd,2041800,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20501,COLVILLE RIV UNIT CD1-12,COLVILLE RIV UNIT,CD1-12,,103,North Slope,,70.342493,-150.929001,,,oil,active,well,2042050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20502,COLVILLE RIV UNIT CD1-18,COLVILLE RIV UNIT,CD1-18,,103,North Slope,,70.342376,-150.92934,,,oil,active,well,2042060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20503,COLVILLE RIV UNIT CD1-20,COLVILLE RIV UNIT,CD1-20,,103,North Slope,,70.342335,-150.929454,,,injection,active,swd,2042400,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20504,COLVILLE RIV UNIT CD2-21,COLVILLE RIV UNIT,CD2-21,,103,North Slope,,70.338462,-151.044219,,,oil,active,well,2042450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20505,COLVILLE RIV UNIT CD2-59,COLVILLE RIV UNIT,CD2-59,,103,North Slope,,70.337433,-151.043844,,,injection,inactive,swd,2042480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20506,IAPETUS 2,IAPETUS,2,,103,North Slope,,70.408744,-151.187659,,,other,plugged,plug,2042540,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20507,COLVILLE RIV UNIT CD3-108,COLVILLE RIV UNIT,CD3-108,,103,North Slope,,70.419129,-150.913721,,,injection,active,swd,2050330,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20508,ATARUQ 2,ATARUQ,2,,103,North Slope,,70.327607,-150.159511,,,other,plugged,plug,2050390,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20509,COLVILLE RIV UNIT CD3-110,COLVILLE RIV UNIT,CD3-110,,103,North Slope,,70.419093,-150.914038,,,injection,active,swd,2050410,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20510,COLVILLE RIV UNIT CD3-109,COLVILLE RIV UNIT,CD3-109,,103,North Slope,,70.419107,-150.913884,,,oil,active,well,2050590,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20511,COLVILLE RIV UNIT CD2-60,COLVILLE RIV UNIT,CD2-60,,103,North Slope,,70.337405,-151.043835,,,injection,plugged,plug,2050680,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20512,COLVILLE RIV UNIT CD2-03,COLVILLE RIV UNIT,CD2-03,,103,North Slope,,70.338948,-151.044399,,,oil,active,well,2050920,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20513,COLVILLE RIV UNIT CD2-02,COLVILLE RIV UNIT,CD2-02,,103,North Slope,,70.338975,-151.044407,,,injection,active,swd,2051090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20514,COLVILLE RIV UNIT CD2-01,COLVILLE RIV UNIT,CD2-01,,103,North Slope,,70.339003,-151.044415,,,oil,active,well,2051180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20515,COLVILLE RIV UNIT CD2-11,COLVILLE RIV UNIT,CD2-11,,103,North Slope,,70.338732,-151.044317,,,injection,active,swd,2051320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20516,COLVILLE RIV UNIT CD4-319,COLVILLE RIV UNIT,CD4-319,,103,North Slope,,70.291918,-150.992278,,,injection,active,swd,2051480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20517,COLVILLE RIV NAN-N CD4-208,COLVILLE RIV NAN-N,CD4-208,,103,North Slope,,70.292068,-150.990554,,,injection,plugged,plug,2051620,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20518,KUPARUK RIV U TABS 2T-208,KUPARUK RIV U TABS,2T-208,,103,North Slope,,70.330666,-150.011675,,,oil,active,well,2051870,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20519,COLVILLE RIV UNIT CD4-318,COLVILLE RIV UNIT,CD4-318,,103,North Slope,,70.291924,-150.992125,,,unknown,plugged,plug,2051960,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20520,KUPARUK RIV U TABS 2T-203,KUPARUK RIV U TABS,2T-203,,103,North Slope,,70.330497,-150.011675,,,oil,active,well,2051970,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20521,KUPARUK RIV U TARN 2L-309,KUPARUK RIV U TARN,2L-309,,103,North Slope,,70.213056,-150.317466,,,oil,active,well,2052100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20522,COLVILLE RIV UNIT CD3-302,COLVILLE RIV UNIT,CD3-302,,103,North Slope,,70.419205,-150.912776,,,injection,plugged,plug,2060100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20523,CRONUS 1,CRONUS,1,,103,North Slope,,70.065953,-150.699315,,,other,plugged,plug,2060140,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20525,KUPARUK RIV U TARN 2N-333,KUPARUK RIV U TARN,2N-333,,103,North Slope,,70.169946,-150.319739,,,oil,active,well,2060250,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20526,COLVILLE RIV UNIT CD3-111,COLVILLE RIV UNIT,CD3-111,,103,North Slope,,70.41908,-150.914193,,,unknown,plugged,plug,2060300,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20527,COLVILLE RIV UNIT CD3-112,COLVILLE RIV UNIT,CD3-112,,103,North Slope,,70.419077,-150.914356,,,injection,active,swd,2060320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20528,KUPARUK RIV UNIT 2T-40,KUPARUK RIV UNIT,2T-40,,103,North Slope,,70.329705,-150.011673,,,oil,active,well,2060400,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20529,COLVILLE RIV UNIT CD3-307,COLVILLE RIV UNIT,CD3-307,,103,North Slope,,70.419142,-150.913566,,,unknown,plugged,plug,2060460,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20530,COLVILLE RIV QANN CD2-404,COLVILLE RIV QANN,CD2-404,,103,North Slope,,70.338926,-151.044391,,,injection,active,swd,2060540,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20531,COLVILLE RIV UNIT CD4-320,COLVILLE RIV UNIT,CD4-320,,103,North Slope,,70.291904,-150.992432,,,oil,active,well,2060550,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20532,COLVILLE RIV NAN-N CD4-209,COLVILLE RIV NAN-N,CD4-209,,103,North Slope,,70.292054,-150.990716,,,injection,active,swd,2060650,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20533,COLVILLE RIV NAN-N CD4-210,COLVILLE RIV NAN-N,CD4-210,,103,North Slope,,70.292041,-150.990869,,,unknown,plugged,plug,2060770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20534,COLVILLE RIV UNIT CD4-17,COLVILLE RIV UNIT,CD4-17,,103,North Slope,,70.291948,-150.991963,,,injection,active,swd,2061180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20535,COLVILLE RIV UNIT CD4-16,COLVILLE RIV UNIT,CD4-16,,103,North Slope,,70.291962,-150.991801,,,oil,active,well,2061310,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20536,COLVILLE RIV UNIT CD4-321,COLVILLE RIV UNIT,CD4-321,,103,North Slope,,70.291893,-150.992594,,,injection,active,swd,2061420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20537,COLVILLE RIV NAN-N CD4-214,COLVILLE RIV NAN-N,CD4-214,,103,North Slope,,70.291989,-150.991485,,,injection,active,swd,2061450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20538,COLVILLE RIV NAN-N CD4-211,COLVILLE RIV NAN-N,CD4-211,,103,North Slope,,70.29203,-150.991023,,,oil,active,well,2061530,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20539,COLVILLE RIV NAN-N CD4-215,COLVILLE RIV NAN-N,CD4-215,,103,North Slope,,70.291975,-150.991647,,,oil,active,well,2061570,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20540,COLVILLE RIV NAN-N CD4-213,COLVILLE RIV NAN-N,CD4-213,,103,North Slope,,70.292002,-150.991339,,,injection,plugged,plug,2061730,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20541,COLVILLE RIV UNIT CD3-113,COLVILLE RIV UNIT,CD3-113,,103,North Slope,,70.419063,-150.914519,,,oil,active,well,2070040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20542,KUPARUK RIV U TARN 2L-327,KUPARUK RIV U TARN,2L-327,,103,North Slope,,70.212886,-150.319586,,,oil,active,well,2070080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20543,COLVILLE RIV UNIT CD3-301,COLVILLE RIV UNIT,CD3-301,,103,North Slope,,70.419222,-150.912613,,,unknown,plugged,plug,2070230,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20544,COLVILLE RIV UNIT CD3-114,COLVILLE RIV UNIT,CD3-114,,103,North Slope,,70.41905,-150.914674,,,injection,active,swd,2070330,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20545,COLVILLE RIV UNIT CD4-302,COLVILLE RIV UNIT,CD4-302,,103,North Slope,,70.292153,-150.989606,,,injection,active,swd,2070560,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20546,COLVILLE RIV UNIT CD2-72,COLVILLE RIV UNIT,CD2-72,,103,North Slope,,70.337279,-151.047836,,,oil,active,well,2070570,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20547,KUPARUK RIV U TARN 2N-342,KUPARUK RIV U TARN,2N-342,,103,North Slope,,70.169861,-150.320801,,,oil,active,well,2070680,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20548,KUPARUK RIV U TARN 2N-327,KUPARUK RIV U TARN,2N-327,,103,North Slope,,70.170003,-150.319031,,,oil,active,well,2070690,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20549,KUPARUK RIV U TARN 2N-310,KUPARUK RIV U TARN,2N-310,,103,North Slope,,70.170161,-150.317036,,,oil,active,well,2070900,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20550,COLVILLE RIV UNIT CD4-306,COLVILLE RIV UNIT,CD4-306,,103,North Slope,,70.292098,-150.990238,,,injection,active,swd,2070940,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20551,COLVILLE RIV UNIT CD4-322,COLVILLE RIV UNIT,CD4-322,,103,North Slope,,70.29188,-150.992748,,,injection,active,swd,2071010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20552,KUPARUK RIV U TARN 2L-319,KUPARUK RIV U TARN,2L-319,,103,North Slope,,70.21296,-150.318643,,,injection,active,swd,2071120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20553,COLVILLE RIV UNIT CD4-07,COLVILLE RIV UNIT,CD4-07,,103,North Slope,,70.292084,-150.990392,,,oil,active,well,2071180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20554,KUPARUK RIV U TARN 2L-330,KUPARUK RIV U TARN,2L-330,,103,North Slope,,70.212859,-150.319941,,,oil,active,well,2071280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20555,COLVILLE RIV UNIT CD4-304,COLVILLE RIV UNIT,CD4-304,,103,North Slope,,70.292125,-150.989922,,,oil,active,well,2071320,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20557,COLVILLE RIV UNIT CD4-301,COLVILLE RIV UNIT,CD4-301,,103,North Slope,,70.292166,-150.989452,,,unknown,plugged,plug,2071500,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20558,COLVILLE RIV UNIT CD4-05,COLVILLE RIV UNIT,CD4-05,,103,North Slope,,70.292109,-150.990084,,,oil,active,well,2071550,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20559,COLVILLE RIV UNIT CD3-316,COLVILLE RIV UNIT,CD3-316,,103,North Slope,,70.419014,-150.914983,,,injection,plugged,plug,2071770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20564,CHAR 1,CHAR,1,,103,North Slope,,70.39047,-151.182705,,,other,plugged,plug,2080010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20567,TOFKAT 1,TOFKAT,1,,103,North Slope,,70.229722,-150.7922,,,other,plugged,plug,2071730,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20568,COLVILLE RIV UNIT CD3-303,COLVILLE RIV UNIT,CD3-303,,103,North Slope,,70.419186,-150.912931,,,injection,active,swd,2080130,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20569,SPARK DD-9,SPARK,DD-9,,103,North Slope,,70.203708,-151.649549,,,other,plugged,plug,2080140,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20570,COLVILLE RIV UNIT CD3-118,COLVILLE RIV UNIT,CD3-118,,103,North Slope,,70.419,-150.915301,,,injection,active,swd,2080250,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20573,COLVILLE RIV UNIT CD2-75,COLVILLE RIV UNIT,CD2-75,,103,North Slope,,70.33726,-151.048315,,,oil,active,well,2080640,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20574,COLVILLE RIV QANN CD2-464,COLVILLE RIV QANN,CD2-464,,103,North Slope,,70.337334,-151.046546,,,oil,active,well,2080820,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20575,KUPARUK RIV UNIT 2A-26,KUPARUK RIV UNIT,2A-26,,103,North Slope,,70.302181,-150.014283,,,oil,active,well,2080940,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20576,COLVILLE RIV QANN CD2-466,COLVILLE RIV QANN,CD2-466,,103,North Slope,,70.33732,-151.04687,,,injection,active,swd,2080950,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20577,COLVILLE RIV QANN CD2-463,COLVILLE RIV QANN,CD2-463,,103,North Slope,,70.337342,-151.046383,,,oil,active,well,2081070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20578,KUPARUK RIV UNIT 3H-33,KUPARUK RIV UNIT,3H-33,,103,North Slope,,70.412545,-150.014088,,,unknown,plugged,plug,2081130,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20579,COLVILLE RIV QANN CD2-467,COLVILLE RIV QANN,CD2-467,,103,North Slope,,70.337315,-151.047024,,,injection,active,swd,2081140,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20580,COLVILLE RIV QANN CD2-469,COLVILLE RIV QANN,CD2-469,,103,North Slope,,70.337299,-151.047349,,,oil,active,well,2081220,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20581,COLVILLE RIV QANN CD2-470,COLVILLE RIV QANN,CD2-470,,103,North Slope,,70.337296,-151.047511,,,oil,active,well,2081290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20583,COLVILLE RIV QANN CD2-465,COLVILLE RIV QANN,CD2-465,,103,North Slope,,70.337329,-151.046708,,,oil,active,well,2081450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20587,COLVILLE RIV QANN CD2-468,COLVILLE RIV QANN,CD2-468,,103,North Slope,,70.337297,-151.047187,,,oil,active,well,2081800,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20588,KUPARUK RIV U TARN 2L-301,KUPARUK RIV U TARN,2L-301,,103,North Slope,,70.213132,-150.316531,,,injection,active,swd,2081920,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20589,COLVILLE RIV UNIT CD3-305,COLVILLE RIV UNIT,CD3-305,,103,North Slope,,70.419159,-150.913249,,,injection,active,swd,2081930,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20590,COLVILLE RIV UNIT CD2-73,COLVILLE RIV UNIT,CD2-73,,103,North Slope,,70.337274,-151.04799,,,injection,active,swd,2081960,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20591,COLVILLE RIV UNIT CD2-74,COLVILLE RIV UNIT,CD2-74,,103,North Slope,,70.337269,-151.048152,,,oil,active,well,2081970,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20592,COLVILLE RIV UNIT CD1-48,COLVILLE RIV UNIT,CD1-48,,103,North Slope,,70.341789,-150.93104,,,unknown,plugged,plug,2090010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20593,COLVILLE RIV UNIT CD3-115,COLVILLE RIV UNIT,CD3-115,,103,North Slope,,70.419039,-150.914828,,,oil,active,well,2090060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20594,GRANDVIEW 1,GRANDVIEW,1,,103,North Slope,,70.167237,-151.927694,,,other,plugged,plug,2090070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20595,PIONEER 1,PIONEER,1,,103,North Slope,,70.1417,-151.489547,,,other,plugged,plug,2090080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20596,COLVILLE RIV UNIT CD3-117,COLVILLE RIV UNIT,CD3-117,,103,North Slope,,70.419003,-150.915146,,,oil,active,well,2090260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20597,KUPARUK RIV U TARN 2L-326,KUPARUK RIV U TARN,2L-326,,103,North Slope,,70.212895,-150.319473,,,oil,active,well,2090270,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20598,COLVILLE RIV UNIT CD3-304,COLVILLE RIV UNIT,CD3-304,,103,North Slope,,70.419173,-150.913094,,,oil,active,well,2090280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20600,COLVILLE RIV UNIT CD4-26,COLVILLE RIV UNIT,CD4-26,,103,North Slope,,70.291818,-150.993372,,,injection,active,swd,2090490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20601,COLVILLE RIV UNIT CD2-78,COLVILLE RIV UNIT,CD2-78,,103,North Slope,,70.337241,-151.048793,,,injection,active,swd,2090660,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20602,COLVILLE RIV UNIT CD4-24,COLVILLE RIV UNIT,CD4-24,,103,North Slope,,70.291855,-150.993056,,,injection,active,swd,2090970,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20603,COLVILLE RIV UNIT CD2-76,COLVILLE RIV UNIT,CD2-76,,103,North Slope,,70.337255,-151.048477,,,oil,active,well,2090980,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20604,KUPARUK RIV UNIT 2A-27,KUPARUK RIV UNIT,2A-27,,103,North Slope,,70.301362,-150.014281,,,injection,plugged,plug,2091070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20608,COLVILLE RIV UNIT CD4-25,COLVILLE RIV UNIT,CD4-25,,103,North Slope,,70.291831,-150.993218,,,oil,active,well,2091500,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20609,COLVILLE RIV UNIT CD3-122,COLVILLE RIV UNIT,CD3-122,,103,North Slope,,70.418946,-150.915936,,,oil,active,well,2091530,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20611,COLVILLE RIV UNIT CD3-106,COLVILLE RIV UNIT,CD3-106,,103,North Slope,,70.419156,-150.913403,,,oil,active,well,2100010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20612,COLVILLE RIV UNIT CD3-124,COLVILLE RIV UNIT,CD3-124,,103,North Slope,,70.418921,-150.916254,,,injection,active,swd,2100080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20613,KUPARUK RIV U TARN 2L-304,KUPARUK RIV U TARN,2L-304,,103,North Slope,,70.213102,-150.316886,,,oil,active,well,2100110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20615,COLVILLE RIV UNIT CD3-121,COLVILLE RIV UNIT,CD3-121,,103,North Slope,,70.418959,-150.915781,,,injection,active,swd,2100220,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20616,KUPARUK RIV U TARN 2L-310,KUPARUK RIV U TARN,2L-310,,103,North Slope,,70.213047,-150.317587,,,injection,active,swd,2100280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20617,COLVILLE RIV unit CD3-123,COLVILLE RIV unit,CD3-123,,103,North Slope,,70.418932,-150.916099,,,injection,active,swd,2100310,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20619,COLVILLE RIV UNIT CD1-15,COLVILLE RIV UNIT,CD1-15,,103,North Slope,,70.342433,-150.929171,,,gas,active,well,2100470,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20621,COLVILLE RIV UNIT CD4-23,COLVILLE RIV UNIT,CD4-23,,103,North Slope,,70.291866,-150.992902,,,oil,active,well,2100670,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20623,COLVILLE RIV NAN-N CD4-298,COLVILLE RIV NAN-N,CD4-298,,103,North Slope,,70.292191,-150.989137,,,oil,active,well,2101300,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20626,KUPARUK RIV U TARN 2L-312,KUPARUK RIV U TARN,2L-312,,103,North Slope,,70.213028,-150.317821,,,oil,active,well,2101640,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20627,KUPARUK RIV U TARN 2L-320,KUPARUK RIV U TARN,2L-320,,103,North Slope,,70.212952,-150.318764,,,oil,active,well,2101660,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20628,KUPARUK RIV U TARN 2L-322,KUPARUK RIV U TARN,2L-322,,103,North Slope,,70.212933,-150.318998,,,unknown,plugged,plug,2101740,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20629,COLVILLE RIV UNIT CD2-77,COLVILLE RIV UNIT,CD2-77,,103,North Slope,,70.337249,-151.048639,,,oil,active,well,2101790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20630,KUPARUK RIV U TARN 2L-306,KUPARUK RIV U TARN,2L-306,,103,North Slope,,70.213083,-150.31712,,,oil,active,well,2101820,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20632,COLVILLE RIV UNIT CD3-125,COLVILLE RIV UNIT,CD3-125,,103,North Slope,,70.418877,-150.916726,,,oil,active,well,2101890,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20633,NORTH TARN 1,NORTH TARN,1,,103,North Slope,,70.248876,-150.284265,,,other,plugged,plug,2110010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20634,COLVILLE RIV UNIT CD3-127,COLVILLE RIV UNIT,CD3-127,,103,North Slope,,70.41888,-150.916726,,,oil,active,well,2110050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20635,COLVILLE RIV UNIT CD3-199,COLVILLE RIV UNIT,CD3-199,,103,North Slope,,70.419233,-150.912459,,,oil,active,well,2110100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20637,COLVILLE RIV UNIT CD3-198,COLVILLE RIV UNIT,CD3-198,,103,North Slope,,70.419246,-150.912296,,,injection,active,swd,2110240,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20638,COLVILLE RIV UNIT CD3-128,COLVILLE RIV UNIT,CD3-128,,103,North Slope,,70.418867,-150.916889,,,injection,active,swd,2110370,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20641,COLVILLE RIV UNIT CD4-03,COLVILLE RIV UNIT,CD4-03,,103,North Slope,,70.292139,-150.989768,,,injection,active,swd,2111130,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20643,KUPARUK RIV UNIT 3H-34,KUPARUK RIV UNIT,3H-34,,103,North Slope,,70.412919,-150.014088,,,oil,active,well,2111280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20644,COLVILLE RIV UNIT CD4-27,COLVILLE RIV UNIT,CD4-27,,103,North Slope,,70.291809,-150.993574,,,injection,active,swd,2111460,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20645,NUNA 1,NUNA,1,,103,North Slope,,70.419359,-150.271319,,,unknown,inactive,well,2111550,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20646,KACHEMACH 1,KACHEMACH,1,,103,North Slope,,70.00536,-150.229712,,,other,plugged,plug,2111610,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20647,SHARK TOOTH 1,SHARK TOOTH,1,,103,North Slope,,70.208614,-150.151883,,,other,plugged,plug,2111650,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20649,QUGRUK 2,QUGRUK,2,,103,North Slope,,70.455402,-150.747599,,,other,plugged,plug,2111670,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20652,MUSTANG 1,MUSTANG,1,,103,North Slope,,70.24898,-150.283344,,,other,plugged,plug,2111740,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20653,COLVILLE RIV UNIT CD3-119,COLVILLE RIV UNIT,CD3-119,,103,North Slope,,70.418984,-150.915464,,,oil,active,well,2120070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20658,QUGRUK 1,QUGRUK,1,,103,North Slope,,70.451737,-150.602879,,,other,plugged,plug,2120330,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20659,COLVILLE RIV UNIT CD1-47,COLVILLE RIV UNIT,CD1-47,,103,North Slope,,70.341808,-150.930983,,,unknown,plugged,plug,2120830,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20660,OOOGURUK NDST-02,OOOGURUK,NDST-02,,103,North Slope,,70.419629,-150.270097,,,unknown,inactive,well,2121630,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20661,COLVILLE RIV UNIT CD1-49,COLVILLE RIV UNIT,CD1-49,,103,North Slope,,70.341767,-150.931088,,,injection,active,swd,2121770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20663,CASSIN 1,CASSIN,1,,103,North Slope,,70.360721,-152.163773,,,other,plugged,plug,2121820,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20664,QUGRUK 3,QUGRUK,3,,103,North Slope,,70.333623,-150.709926,,,other,plugged,plug,2121870,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20665,QUGRUK 6,QUGRUK,6,,103,North Slope,,70.455834,-150.734675,,,other,plugged,plug,2121920,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20666,CASSIN 6,CASSIN,6,,103,North Slope,,70.371611,-152.116944,,,other,plugged,plug,2121960,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20667,COLVILLE RIV UNIT CD3-320,COLVILLE RIV UNIT,CD3-320,,103,North Slope,,70.41897,-150.915627,,,unknown,inactive,well,2130060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20669,COLVILLE RIV NAN-N CD4-292,COLVILLE RIV NAN-N,CD4-292,,103,North Slope,,70.292273,-150.988206,,,oil,active,well,2130350,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20672,COLVILLE RIV UNIT CD4-291,COLVILLE RIV UNIT,CD4-291,,103,North Slope,,70.292287,-150.988052,,,injection,active,swd,2131100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20673,COLVILLE RIV UNIT CD4-96,COLVILLE RIV UNIT,CD4-96,,103,North Slope,,70.292218,-150.988821,,,unknown,plugged,plug,2131290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20674,COLVILLE RIV UNIT CD4-290,COLVILLE RIV UNIT,CD4-290,,103,North Slope,,70.2923,-150.987899,,,oil,active,well,2131300,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20675,KUPARUK RIV UNIT 2T-41,KUPARUK RIV UNIT,2T-41,,103,North Slope,,70.329188,-150.011681,,,oil,active,well,2131460,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20677,COLVILLE RIV UNIT CD3-130,COLVILLE RIV UNIT,CD3-130,,103,North Slope,,70.418839,-150.917198,,,oil,active,well,2131600,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20678,KUPARUK RIV U TARN 2N-322,KUPARUK RIV U TARN,2N-322,,103,North Slope,,70.170049,-150.318444,,,oil,active,well,2131790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20680,RENDEZVOUS 3,RENDEZVOUS,3,,103,North Slope,,70.169334,-151.760748,,,unknown,inactive,well,2131810,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20681,KUPARUK RIV U TARN 2L-318,KUPARUK RIV U TARN,2L-318,,103,North Slope,,70.212971,-150.31853,,,injection,active,swd,2131830,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20682,QUGRUK 5,QUGRUK,5,,103,North Slope,,70.375946,-150.506673,,,other,plugged,plug,2131920,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20683,QUGRUK 7,QUGRUK,7,,103,North Slope,,70.396539,-150.663896,,,other,plugged,plug,2132040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20684,FLAT TOP 1,FLAT TOP,1,,103,North Slope,,70.227421,-151.409247,,,other,plugged,plug,2140080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20686,KUPARUK RIV UNIT 2L-314,KUPARUK RIV UNIT,2L-314,,103,North Slope,,70.213009,-150.318055,,,oil,active,well,2140230,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20687,KUPARUK RIV UNIT 2K-29,KUPARUK RIV UNIT,2K-29,,103,North Slope,,70.243097,-150.016748,,,oil,active,well,2140250,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20688,KUPARUK RIV UNIT 2K-34,KUPARUK RIV UNIT,2K-34,,103,North Slope,,70.243179,-150.016748,,,oil,active,well,2140260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20690,COLVILLE RIV UNIT CD4-93,COLVILLE RIV UNIT,CD4-93,,103,North Slope,,70.292265,-150.988368,,,unknown,plugged,plug,2140810,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20691,KUPARUK RIV UNIT 2M-36,KUPARUK RIV UNIT,2M-36,,103,North Slope,,70.271528,-150.101646,,,oil,active,well,2141020,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20693,KUPARUK RIV UNIT 2N-336,KUPARUK RIV UNIT,2N-336,,103,North Slope,,70.169918,-150.320093,,,oil,active,well,2141440,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20694,KUPARUK RIV UNIT 2L-308,KUPARUK RIV UNIT,2L-308,,103,North Slope,,70.213067,-150.317353,,,oil,active,well,2141510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20695,KUPARUK RIV UNIT 3S-620,KUPARUK RIV UNIT,3S-620,,103,North Slope,,70.394082,-150.197826,,,oil,active,well,2141670,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20696,SOUTHERN MILUVEACH UNIT M-02,SOUTHERN MILUVEACH UNIT,M-02,,103,North Slope,,70.249032,-150.282891,,,injection,active,swd,2141760,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20697,COLVILLE RIV UNIT CD4-289,COLVILLE RIV UNIT,CD4-289,,103,North Slope,,70.292314,-150.987745,,,injection,active,swd,2141880,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20698,KUPARUK RIV UNIT 2L-328,KUPARUK RIV UNIT,2L-328,,103,North Slope,,70.212878,-150.319707,,,oil,active,well,2141890,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20699,Moraine 1,Moraine,1,,103,North Slope,,70.402842,-150.262832,,,unknown,plugged,plug,2141980,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20700,QUGRUK 301,QUGRUK,301,,103,North Slope,,70.333845,-150.709303,,,other,plugged,plug,2141990,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20701,QUGRUK 8,QUGRUK,8,,103,North Slope,,70.312806,-150.724182,,,other,plugged,plug,2142000,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20702,QUGRUK 9,QUGRUK,9,,103,North Slope,,70.416538,-150.710568,,,other,plugged,plug,2142010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20704,KUPARUK RIV UNIT 2L-316,KUPARUK RIV UNIT,2L-316,,103,North Slope,,70.21299,-150.318297,,,oil,active,well,2150060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20705,SOUTHERN MILUVEACH UNIT M-03,SOUTHERN MILUVEACH UNIT,M-03,,103,North Slope,,70.249095,-150.282309,,,unknown,plugged,plug,2150070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20706,KUPARUK RIV UNIT 2N-312,KUPARUK RIV UNIT,2N-312,,103,North Slope,,70.170126,-150.317278,,,injection,active,swd,2150280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20707,COLVILLE RIV UNIT CD5-314,COLVILLE RIV UNIT,CD5-314,,103,North Slope,,70.313449,-151.224621,,,unknown,plugged,plug,2150390,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20710,KUPARUK RIV UNIT 2S-02,KUPARUK RIV UNIT,2S-02,,103,North Slope,,70.219691,-150.154129,,,injection,active,swd,2150700,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20711,COLVILLE RIV UNIT CD5-04,COLVILLE RIV UNIT,CD5-04,,103,North Slope,,70.313607,-151.223067,,,oil,active,well,2150720,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20712,COLVILLE RIV UNIT CD5-05,COLVILLE RIV UNIT,CD5-05,,103,North Slope,,70.313591,-151.223229,,,oil,active,well,2150730,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20713,KUPARUK RIV UNIT 2S-07,KUPARUK RIV UNIT,2S-07,,103,North Slope,,70.219604,-150.155307,,,injection,active,swd,2150790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20714,COLVILLE RIV UNIT CD5-313,COLVILLE RIV UNIT,CD5-313,,103,North Slope,,70.313465,-151.224467,,,oil,active,well,2150840,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20716,COLVILLE RIV UNIT CD5-315,COLVILLE RIV UNIT,CD5-315,,103,North Slope,,70.313433,-151.224775,,,injection,active,swd,2151370,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20717,KUPARUK RIV UNIT 2S-10,KUPARUK RIV UNIT,2S-10,,103,North Slope,,70.219555,-150.156025,,,injection,active,swd,2151100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20718,COLVILLE RIV UNIT CD5-03,COLVILLE RIV UNIT,CD5-03,,103,North Slope,,70.313621,-151.222914,,,oil,active,well,2151460,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20720,KUPARUK RIV UNIT 2S-13,KUPARUK RIV UNIT,2S-13,,103,North Slope,,70.219467,-150.157202,,,unknown,plugged,plug,2151510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20721,KUPARUK RIV UNIT 2S-04,KUPARUK RIV UNIT,2S-04,,103,North Slope,,70.219659,-150.154597,,,injection,active,swd,2151590,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20722,KUPARUK RIV UNIT 2S-08,KUPARUK RIV UNIT,2S-08,,103,North Slope,,70.219588,-150.155549,,,injection,active,swd,2151740,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20723,COLVILLE RIV UNIT CD5-09,COLVILLE RIV UNIT,CD5-09,,103,North Slope,,70.313528,-151.223844,,,oil,active,well,2151770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20724,COLVILLE RIV UNIT CD5-10,COLVILLE RIV UNIT,CD5-10,,103,North Slope,,70.313512,-151.224,,,oil,active,well,2151790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20726,COLVILLE RIV UNIT CD5-11,COLVILLE RIV UNIT,CD5-11,,103,North Slope,,70.313498,-151.221448,,,oil,active,well,2151980,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20727,KUPARUK RIV UNIT 2S-01,KUPARUK RIV UNIT,2S-01,,103,North Slope,,70.219708,-150.153887,,,oil,active,well,2152030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20728,PLACER 3,PLACER,3,,103,North Slope,,70.344678,-150.449577,,,other,plugged,plug,2152040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20729,KUPARUK RIV UNIT 2S-03,KUPARUK RIV UNIT,2S-03,,103,North Slope,,70.219675,-150.154363,,,oil,active,well,2152050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20730,TINMIAQ 2,TINMIAQ,2,,103,North Slope,,70.181431,-152.112974,,,unknown,inactive,well,2152090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20731,TINMIAQ 6,TINMIAQ,6,,103,North Slope,,70.238148,-152.121042,,,unknown,inactive,well,2152100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20732,KUPARUK RIV UNIT 2S-11,KUPARUK RIV UNIT,2S-11,,103,North Slope,,70.219536,-150.156258,,,oil,active,well,2152190,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20733,KUPARUK RIV UNIT 2S-14,KUPARUK RIV UNIT,2S-14,,103,North Slope,,70.219484,-150.156968,,,oil,active,well,2152200,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20734,COLVILLE RIV UNIT CD5-07,COLVILLE RIV UNIT,CD5-07,,103,North Slope,,70.313558,-151.223536,,,injection,active,swd,2160040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20735,KUPARUK RIV UNIT 3S-613,KUPARUK RIV UNIT,3S-613,,103,North Slope,,70.394169,-150.19672,,,injection,active,swd,2160200,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20736,COLVILLE RIV UNIT CD5-01,COLVILLE RIV UNIT,CD5-01,,103,North Slope,,70.313654,-151.222605,,,injection,active,swd,2160220,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20737,COLVILLE RIV UNIT CD5-02,COLVILLE RIV UNIT,CD5-02,,103,North Slope,,70.31364,-151.222759,,,injection,plugged,plug,2160290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20738,COLVILLE RIV UNIT CD5-21,COLVILLE RIV UNIT,CD5-21,,103,North Slope,,70.31334,-151.225706,,,water_supply,active,ws,2160310,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20739,KUPARUK RIV UNIT 2S-05,KUPARUK RIV UNIT,2S-05,,103,North Slope,,70.219639,-150.154831,,,oil,active,well,2160390,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20741,COLVILLE RIV UNIT CD5-08,COLVILLE RIV UNIT,CD5-08,,103,North Slope,,70.313545,-151.22369,,,injection,active,swd,2160510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20742,COLVILLE RIV UNIT CD5-12,COLVILLE RIV UNIT,CD5-12,,103,North Slope,,70.313482,-151.224313,,,injection,active,swd,2160520,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20743,KUPARUK RIV UNIT 2S-12,KUPARUK RIV UNIT,2S-12,,103,North Slope,,70.219519,-150.156492,,,oil,active,well,2160740,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20744,COLVILLE RIV UNIT CD5-06,COLVILLE RIV UNIT,CD5-06,,103,North Slope,,70.313575,-151.223382,,,injection,active,swd,2160770,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20745,KUPARUK RIV UNIT 2M-37,KUPARUK RIV UNIT,2M-37,,103,North Slope,,70.271528,-150.10239,,,injection,active,swd,2160820,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20746,KUPARUK RIV UNIT 2M-38,KUPARUK RIV UNIT,2M-38,,103,North Slope,,70.271531,-150.097238,,,oil,active,well,2160830,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20747,KUPARUK RIV UNIT 2S-06,KUPARUK RIV UNIT,2S-06,,103,North Slope,,70.219613,-150.155073,,,oil,active,well,2160850,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20748,COLVILLE RIV UNIT CD5-99,COLVILLE RIV UNIT,CD5-99,,103,North Slope,,70.31367,-151.222452,,,unknown,plugged,plug,2160930,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20749,KUPARUK RIV UNIT 2S-09,KUPARUK RIV UNIT,2S-09,,103,North Slope,,70.219571,-150.155783,,,unknown,plugged,plug,2160980,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20750,COLVILLE RIV UNIT CD5-18,COLVILLE RIV UNIT,CD5-18,,103,North Slope,,70.313386,-151.225244,,,oil,active,well,2161110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20751,HORSESHOE 1,HORSESHOE,1,,103,North Slope,,70.046458,-151.120651,,,other,plugged,plug,2161330,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20752,COLVILLE RIV UNIT CD5-20,COLVILLE RIV UNIT,CD5-20,,103,North Slope,,70.313353,-151.225552,,,oil,active,well,2161610,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20754,COLVILLE RIV UNIT CD5-17,COLVILLE RIV UNIT,CD5-17,,103,North Slope,,70.313403,-151.225091,,,injection,active,swd,2170170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20755,COLVILLE RIV UNIT CD5-314X,COLVILLE RIV UNIT,CD5-314X,,103,North Slope,,70.313446,-151.224662,,,oil,active,well,2170210,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20756,COLVILLE RIV UNIT CD5-316,COLVILLE RIV UNIT,CD5-316,,103,North Slope,,70.313416,-151.224937,,,injection,active,swd,2170400,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20757,KUPARUK RIV UNIT 2K-32,KUPARUK RIV UNIT,2K-32,,103,North Slope,,70.241845,-150.016744,,,injection,active,swd,2170420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20758,KUPARUK RIV UNIT 2K-30,KUPARUK RIV UNIT,2K-30,,103,North Slope,,70.241982,-150.016745,,,oil,active,well,2170720,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20759,COLVILLE RIV UNIT CD5-22,COLVILLE RIV UNIT,CD5-22,,103,North Slope,,70.313323,-151.22586,,,oil,active,well,2170890,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20760,COLVILLE RIV UNIT CD5-19,COLVILLE RIV UNIT,CD5-19,,103,North Slope,,70.31337,-151.225398,,,injection,active,swd,2171210,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20761,COLVILLE RIV UNIT CD5-23,COLVILLE RIV UNIT,CD5-23,,103,North Slope,,70.313307,-151.226021,,,injection,active,swd,2171550,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20763,PUTU 2,PUTU,2,,103,North Slope,,70.233239,-150.874477,,,other,plugged,plug,2171580,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20764,WEST WILLOW 1,WEST WILLOW,1,,103,North Slope,,70.275143,-152.43896,,,other,plugged,plug,2171590,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20765,COLVILLE RIV UNIT CD5-25,COLVILLE RIV UNIT,CD5-25,,103,North Slope,,70.313274,-151.226329,,,injection,active,swd,2171610,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20766,TINMIAQ 7,TINMIAQ,7,,103,North Slope,,70.214906,-152.251127,,,test,active,well,2171690,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20767,TINMIAQ 8,TINMIAQ,8,,103,North Slope,,70.140623,-152.215841,,,unknown,inactive,well,2171700,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20768,TINMIAQ 9,TINMIAQ,9,,103,North Slope,,70.303029,-152.221432,,,unknown,inactive,well,2171710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20769,STONY HILL 1,STONY HILL,1,,103,North Slope,,70.118704,-151.127573,,,other,plugged,plug,2171720,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20770,GMTU MT6-03,GMTU,MT6-03,,103,North Slope,,70.256071,-151.481424,,,oil,active,well,2180160,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20771,GMTU MT6-05,GMTU,MT6-05,,103,North Slope,,70.256033,-151.481723,,,oil,active,well,2180450,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20772,GMTU MT6-08,GMTU,MT6-08,,103,North Slope,,70.255973,-151.482175,,,injection,active,swd,2180480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20773,GMTU MT6-06,GMTU,MT6-06,,103,North Slope,,70.25602,-151.481117,,,oil,active,well,2180930,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20774,KUPARUK RIV UNIT 3S-611,KUPARUK RIV UNIT,3S-611,,103,North Slope,,70.394194,-150.196403,,,oil,active,well,2181030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20775,GMTU MT6-04,GMTU,MT6-04,,103,North Slope,,70.256055,-151.481569,,,injection,active,swd,2181080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20776,KUPARUK RIV UNIT 2S-315,KUPARUK RIV UNIT,2S-315,,103,North Slope,,70.219503,-150.156734,,,oil,active,well,2181100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20777,KUPARUK RIV UNIT 3S-612,KUPARUK RIV UNIT,3S-612,,103,North Slope,,70.39418,-150.196558,,,injection,active,swd,2181110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20778,COLVILLE RIV UNIT CD4-595,COLVILLE RIV UNIT,CD4-595,,103,North Slope,,70.292232,-150.988683,,,oil,active,well,2181230,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20779,GMTU MT6-09,GMTU,MT6-09,,103,North Slope,,70.255954,-151.48232,,,injection,active,swd,2181340,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20780,TINMIAQ 10,TINMIAQ,10,,103,North Slope,,70.230479,-152.151123,,,unknown,inactive,well,2181410,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20781,TINMIAQ 11,TINMIAQ,11,,103,North Slope,,70.09628,-152.208555,,,unknown,inactive,well,2181420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20783,TINMIAQ 13,TINMIAQ,13,,103,North Slope,,70.35761,-152.330212,,,unknown,inactive,well,2181440,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20785,TINMIAQ 15,TINMIAQ,15,,103,North Slope,,70.235144,-152.13233,,,test,active,well,2181460,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20786,TINMIAQ 16,TINMIAQ,16,,103,North Slope,,70.143255,-152.203958,,,unknown,inactive,well,2181470,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20787,WEST WILLOW 2,WEST WILLOW,2,,103,North Slope,,70.278343,-152.545401,,,unknown,inactive,well,2181480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20790,KUPARUK RIV UNIT 2M-41,KUPARUK RIV UNIT,2M-41,,103,North Slope,,70.271531,-150.097909,,,oil,active,well,2181510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20792,GMTU MT6-02,GMTU,MT6-02,,103,North Slope,,70.256093,-151.481271,,,injection,active,swd,2181600,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20793,PIKKA C,PIKKA,C,,103,North Slope,,70.394334,-150.621246,,,other,plugged,plug,2181620,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20794,PIKKA B,PIKKA,B,,103,North Slope,,70.267662,-150.795114,,,other,plugged,plug,2181660,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20795,KUPARUK RIV UNIT 2M-39,KUPARUK RIV UNIT,2M-39,,103,North Slope,,70.271525,-150.100426,,,injection,active,swd,2181710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20796,WINX 1,WINX,1,,103,North Slope,,70.034679,-150.897515,,,other,plugged,plug,2181740,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20798,COLVILLE RIV UNIT CD2-162,COLVILLE RIV UNIT,CD2-162,,103,North Slope,,70.337345,-151.046262,,,unknown,inactive,well,2190040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20799,COLVILLE RIV UNIT CD5-24,COLVILLE RIV UNIT,CD5-24,,103,North Slope,,70.313291,-151.226175,,,oil,active,well,2190060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20800,COLVILLE RIV UNIT CD5-92,COLVILLE RIV UNIT,CD5-92,,103,North Slope,,70.313782,-151.221359,,,oil,active,well,2190340,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20801,KUPARUK RIV UNIT 3G-27,KUPARUK RIV UNIT,3G-27,,103,North Slope,,70.379683,-150.018641,,,injection,active,swd,2190390,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20802,KUPARUK RIV UNIT 3G-28,KUPARUK RIV UNIT,3G-28,,103,North Slope,,70.379683,-150.017519,,,oil,active,well,2190580,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20803,COLVILLE RIV UNIT CD5-98,COLVILLE RIV UNIT,CD5-98,,103,North Slope,,70.313687,-151.222298,,,oil,active,well,2190590,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20804,KUPARUK RIV UNIT 2M-40,KUPARUK RIV UNIT,2M-40,,103,North Slope,,70.271518,-150.100974,,,oil,active,well,2190630,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20805,KUPARUK RIV UNIT 3H-35,KUPARUK RIV UNIT,3H-35,,103,North Slope,,70.411201,-150.014084,,,injection,active,swd,2190640,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20806,COLVILLE RIV UNIT CD5-26,COLVILLE RIV UNIT,CD5-26,,103,North Slope,,70.313258,-151.226483,,,oil,active,well,2191070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20807,COLVILLE RIV UNIT CD4-594,COLVILLE RIV UNIT,CD4-594,,103,North Slope,,70.292246,-150.988522,,,injection,active,swd,2191150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20808,MITQUQ 1,MITQUQ,1,,103,North Slope,,70.330355,-150.331571,,,other,plugged,plug,2191500,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20809,STIRRUP 1,STIRRUP,1,,103,North Slope,,70.067079,-151.441696,,,other,plugged,plug,2191530,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20810,COLVILLE RIV UNIT CD4-499,COLVILLE RIV UNIT,CD4-499,,103,North Slope,,70.29217,-150.989299,,,oil,active,well,2191610,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20811,COLVILLE RIV UNIT CD5-96,COLVILLE RIV UNIT,CD5-96,,103,North Slope,,70.313717,-151.22199,,,oil,active,well,2191620,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20812,TINMIAQ 18,TINMIAQ,18,,103,North Slope,,70.058696,-152.117713,,,unknown,inactive,well,2191710,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20814,TINMIAQ 20,TINMIAQ,20,,103,North Slope,,70.161088,-151.997902,,,test,active,well,2191730,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20821,COLVILLE RIV UNIT CD5-90,COLVILLE RIV UNIT,CD5-90,,103,North Slope,,70.313812,-151.221051,,,injection,active,swd,2191890,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20822,KUPARUK RIV UNIT 3H-37,KUPARUK RIV UNIT,3H-37,,103,North Slope,,70.411753,-150.014086,,,oil,active,well,2191940,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20823,COLVILLE RIV UNIT RHEA 1,COLVILLE RIV UNIT RHEA,1,,103,North Slope,,70.388391,-151.00954,,,unknown,plugged,plug,2200020,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20826,COLVILLE RIV UNIT CD2-310,COLVILLE RIV UNIT,CD2-310,,103,North Slope,,70.337968,-151.049501,,,injection,active,swd,2200280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20827,COLVILLE RIV UNIT CD5-93,COLVILLE RIV UNIT,CD5-93,,103,North Slope,,70.313736,-151.221755,,,injection,active,swd,2200730,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20828,COLVILLE RIV UNIT CD5-31,COLVILLE RIV UNIT,CD5-31,,103,North Slope,,70.313181,-151.22726,,,injection,active,swd,2210020,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20829,GMTU MT7-04,GMTU,MT7-04,,103,North Slope,,70.172883,-151.693844,,,injection,active,swd,2210170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20830,GMTU MT7-03,GMTU,MT7-03,,103,North Slope,,70.17291,-151.6937,,,injection,plugged,plug,2210240,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20831,GMTU MT7-06,GMTU,MT7-06,,103,North Slope,,70.172833,-151.694126,,,unknown,plugged,plug,2210480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20832,GMTU MT7-01,GMTU,MT7-01,,103,North Slope,,70.172962,-151.693418,,,oil,active,well,2210520,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20833,GMTU MT7-05,GMTU,MT7-05,,103,North Slope,,70.172858,-151.693981,,,oil,active,well,2210870,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20834,GMTU MT7-96,GMTU,MT7-96,,103,North Slope,,70.173066,-151.692856,,,oil,active,well,2211000,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20835,COLVILLE RIV UNIT WD-03,COLVILLE RIV UNIT,WD-03,,103,North Slope,,70.341748,-150.931153,,,injection,plugged,plug,2211030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20836,COLVILLE RIV UNIT CD2-361,COLVILLE RIV UNIT,CD2-361,,103,North Slope,,70.337353,-151.046099,,,oil,active,well,2211160,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20837,GMTU MT7-09,GMTU,MT7-09,,103,North Slope,,70.172754,-151.694552,,,oil,active,well,2220110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20838,KUPARUK RIV UNIT 3H-36,KUPARUK RIV UNIT,3H-36,,103,North Slope,,70.411502,-150.014085,,,oil,active,well,2220140,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20839,COLVILLE RIV UNIT CD4-597,COLVILLE RIV UNIT,CD4-597,,103,North Slope,,70.292205,-150.988983,,,oil,active,well,2220190,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20840,GMTU MT7-02,GMTU,MT7-02,,103,North Slope,,70.172937,-151.693563,,,oil,active,well,2220260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20841,GMTU MT7-07,GMTU,MT7-07,,103,North Slope,,70.172803,-151.69427,,,injection,active,swd,2220520,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20842,KUPARUK RIV UNIT 3S-625,KUPARUK RIV UNIT,3S-625,,103,North Slope,,70.394019,-150.198615,,,injection,active,swd,2220790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20843,GMTU MT7-98,GMTU,MT7-98,,103,North Slope,,70.173014,-151.693137,,,injection,active,swd,2220810,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20844,KUPARUK RIV UNIT 3S-615,KUPARUK RIV UNIT,3S-615,,103,North Slope,,70.394147,-150.196989,,,oil,active,well,2221010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20845,GMTU MT7-99,GMTU,MT7-99,,103,North Slope,,70.172989,-151.693274,,,injection,active,swd,2221020,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20846,GMTU MT7-08,GMTU,MT7-08,,103,North Slope,,70.172782,-151.694407,,,injection,active,swd,2221160,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20847,KUPARUK RIV UNIT 3S-701,KUPARUK RIV UNIT,3S-701,,103,North Slope,,70.394309,-150.194818,,,other,plugged,plug,2221330,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20848,KUPARUK RIV UNIT 3S-704,KUPARUK RIV UNIT,3S-704,,103,North Slope,,70.394274,-150.195297,,,oil,active,well,2221420,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20849,GMTU MT7-97,GMTU,MT7-97,,103,North Slope,,70.173041,-151.692992,,,oil,active,well,2221500,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20850,GMTU MT7-11,GMTU,MT7-11,,103,North Slope,,70.1727,-151.694833,,,injection,active,swd,2230020,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20853,COLVILLE RIV UNIT CD4-588,COLVILLE RIV UNIT,CD4-588,,103,North Slope,,70.292318,-150.987574,,,injection,active,swd,2230290,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20854,GMTU MT7-95,GMTU,MT7-95,,103,North Slope,,70.173093,-151.692711,,,oil,active,well,2230350,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20856,GMTU MT7-14,GMTU,MT7-14,,103,North Slope,,70.172612,-151.695291,,,injection,plugged,plug,2230430,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20857,COLVILLE RIV UNIT CD4-586,COLVILLE RIV UNIT,CD4-586,,103,North Slope,,70.292345,-150.987275,,,oil,active,well,2230460,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20858,GMTU MT7-94,GMTU,MT7-94,,103,North Slope,,70.17312,-151.692589,,,injection,active,swd,2230490,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20859,PIKKA NDBi-043,PIKKA,NDBi-043,,103,North Slope,,70.335196,-150.636735,,,injection,plugged,plug,2230510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20860,PIKKA NDB-032,PIKKA,NDB-032,,103,North Slope,,70.335354,-150.63503,,,oil,active,well,2230600,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20861,COLVILLE RIV UNIT CD4-539,COLVILLE RIV UNIT,CD4-539,,103,North Slope,,70.291657,-150.991914,,,injection,active,swd,2230630,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20862,PIKKA NDB-024,PIKKA,NDB-024,,103,North Slope,,70.335472,-150.633773,,,oil,active,well,2230760,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20863,COLVILLE RIV UNIT CD4-536,COLVILLE RIV UNIT,CD4-536,,103,North Slope,,70.291618,-150.992384,,,oil,active,well,2230790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20864,KUPARUK RIV UNIT 3S-617,KUPARUK RIV UNIT,3S-617,,103,North Slope,,70.394113,-150.197314,,,injection,active,swd,2230850,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20865,PIKKA NDBi-044,PIKKA,NDBi-044,,103,North Slope,,70.335182,-150.636904,,,injection,active,swd,2230870,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20866,GMTU MT7-93,GMTU,MT7-93,,103,North Slope,,70.173148,-151.692422,,,oil,active,well,2230990,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20867,COLVILLE RIV UNIT CD4-587,COLVILLE RIV UNIT,CD4-587,,103,North Slope,,70.292331,-150.987429,,,oil,active,well,2230980,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20868,KUPARUK RIV UNIT 3S-624,KUPARUK RIV UNIT,3S-624,,103,North Slope,,70.394028,-150.198428,,,oil,active,well,2231040,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20869,PIKKA NDBi-014,PIKKA,NDBi-014,,103,North Slope,,70.335622,-150.632216,,,injection,active,swd,2231050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20870,KUPARUK RIV UNIT 3S-606,KUPARUK RIV UNIT,3S-606,,103,North Slope,,70.394249,-150.195566,,,injection,active,swd,2231110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20871,COLVILLE RIV UNIT CD5-32X,COLVILLE RIV UNIT,CD5-32X,,103,North Slope,,70.313158,-151.227414,,,oil,active,well,2231090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20872,GMTU MT7-92,GMTU,MT7-92,,103,North Slope,,70.173172,-151.692285,,,oil,active,well,2231140,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20873,PIKKA NDBi-030,PIKKA,NDBi-030,,103,North Slope,,70.335387,-150.634714,,,injection,active,swd,2231200,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20874,COLVILLE RIV UNIT CD5-330,COLVILLE RIV UNIT,CD5-330,,103,North Slope,,70.313195,-151.227104,,,unknown,unknown,oth,2231240,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20875,KUPARUK RIV UNIT 3S-610,KUPARUK RIV UNIT,3S-610,,103,North Slope,,70.3942,-150.196182,,,oil,active,well,2231260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20876,COLVILLE RIV UNIT TITAN 1,COLVILLE RIV UNIT TITAN,1,,103,North Slope,,70.387917,-151.180462,,,unknown,plugged,plug,2231280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20877,PIKKA NDB-025,PIKKA,NDB-025,,103,North Slope,,70.335461,-150.633935,,,oil,active,well,2240060,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20878,KUPARUK RIV UNIT 3S-626,KUPARUK RIV UNIT,3S-626,,103,North Slope,,70.394001,-150.198737,,,injection,active,swd,2240070,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20880,PIKKA NDB-051,PIKKA,NDB-051,,103,North Slope,,70.335078,-150.637998,,,oil,active,well,2240130,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20881,GMTU MT7-91,GMTU,MT7-91,,103,North Slope,,70.173199,-151.692148,,,injection,active,swd,2240200,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20882,KUPARUK RIV UNIT 3T-621,KUPARUK RIV UNIT,3T-621,,103,North Slope,,70.420222,-150.26789,,,injection,active,swd,2240220,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20883,PIKKA NDBi-046,PIKKA,NDBi-046,,103,North Slope,,70.335149,-150.63722,,,injection,active,swd,2240280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20884,KUPARUK RIV UNIT 3S-718,KUPARUK RIV UNIT,3S-718,,103,North Slope,,70.394102,-150.19746,,,oil,active,well,2240340,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20885,GMTU MT7-15,GMTU,MT7-15,,103,North Slope,,70.172599,-151.695396,,,injection,active,swd,2240370,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20886,KUPARUK RIV UNIT 3S-722,KUPARUK RIV UNIT,3S-722,,103,North Slope,,70.39405,-150.198095,,,injection,active,swd,2240660,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20887,KUPARUK RIV UNIT 3T-603,KUPARUK RIV UNIT,3T-603,,103,North Slope,,70.420913,-150.264746,,,oil,active,well,2240740,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20888,PIKKA NDBi-018,PIKKA,NDBi-018,,103,North Slope,,70.335562,-150.63284,,,injection,active,swd,2240850,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20889,GMTU MT7-89,GMTU,MT7-89,,103,North Slope,,70.173251,-151.691859,,,oil,active,well,2240890,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20890,KUPARUK RIV UNIT 3T-608,KUPARUK RIV UNIT,3T-608,,103,North Slope,,70.420763,-150.265422,,,injection,active,swd,2240940,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20891,GMTU MT7-83PH1,GMTU,MT7-83PH1,,103,North Slope,,70.173407,-151.691015,,,unknown,plugged,plug,2241010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20892,PIKKA NDBi-016,PIKKA,NDBi-016,,103,North Slope,,70.335586,-150.632516,,,injection,active,swd,2241050,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20893,GMTU MT7-88,GMTU,MT7-88,,103,North Slope,,70.173276,-151.691722,,,oil,active,well,2241110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20894,PIKKA NDBi-049,PIKKA,NDBi-049,,103,North Slope,,70.335108,-150.637682,,,injection,active,swd,2241190,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20895,PIKKA NDB-037,PIKKA,NDB-037,,103,North Slope,,70.335297,-150.635809,,,oil,active,well,2241240,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20896,KUPARUK RIV UNIT 3T-612,KUPARUK RIV UNIT,3T-612,,103,North Slope,,70.420642,-150.265968,,,injection,active,swd,2241280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20897,COLVILLE RIV UNIT CD5-697,COLVILLE RIV UNIT,CD5-697,,103,North Slope,,70.313703,-151.222136,,,injection,active,swd,2241360,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20898,BEAR TOOTH UNIT WWD-01,BEAR TOOTH UNIT,WWD-01,,103,North Slope,,70.142581,-151.990372,,,injection,plugged,plug,2241370,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20899,KUPARUK RIV UNIT 3T-616,KUPARUK RIV UNIT,3T-616,,103,North Slope,,70.420522,-150.266529,,,oil,active,well,2241380,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20900,COLVILLE RIV UNIT CD5-629,COLVILLE RIV UNIT,CD5-629,,103,North Slope,,70.313204,-151.226952,,,oil,active,well,2241390,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20902,PIKKA NDB-048,PIKKA,NDB-048,,103,North Slope,,70.335122,-150.63752,,,oil,active,well,2241430,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20903,KUPARUK RIV UNIT 3S-714,KUPARUK RIV UNIT,3S-714,,103,North Slope,,70.394161,-150.196834,,,injection,active,swd,2241510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20904,PIKKA NDBi-050,PIKKA,NDBi-050,,103,North Slope,,70.335089,-150.637852,,,injection,active,swd,2241540,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20905,KUPARUK RIV UNIT 3T-731,KUPARUK RIV UNIT,3T-731,,103,North Slope,,70.419919,-150.269226,,,unknown,plugged,plug,2241560,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20906,KUPARUK RIV UNIT 3S-602,KUPARUK RIV UNIT,3S-602,,103,North Slope,,70.394306,-150.194972,,,oil,active,well,2250030,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20907,KUPARUK RIV UNIT 3T-730,KUPARUK RIV UNIT,3T-730,,103,North Slope,,70.419949,-150.269095,,,injection,active,swd,2250100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20908,PIKKA NDBi-036,PIKKA,NDBi-036,,103,North Slope,,70.335297,-150.63564,,,injection,active,swd,2250120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20909,COLVILLE RIV UNIT CD4-540,COLVILLE RIV UNIT,CD4-540,,103,North Slope,,70.291673,-150.99176,,,unknown,unknown,oth,2250150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20910,KUPARUK RIV UNIT 3S-723,KUPARUK RIV UNIT,3S-723,,103,North Slope,,70.394046,-150.198265,,,oil,active,well,2250160,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20911,KUPARUK RIV UNIT 3S-721,KUPARUK RIV UNIT,3S-721,,103,North Slope,,70.394071,-150.197948,,,injection,active,swd,2250250,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20912,PIKKA NDB-031,PIKKA,NDB-031,,103,North Slope,,70.335371,-150.634868,,,oil,active,well,2250280,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20913,KUPARUK RIV UNIT 3S-703,KUPARUK RIV UNIT,3S-703,,103,North Slope,,70.394295,-150.195094,,,oil,active,well,2250350,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20914,KUPARUK RIV UNIT 3T-613,KUPARUK RIV UNIT,3T-613,,103,North Slope,,70.420612,-150.266098,,,oil,active,well,2250360,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20915,KUPARUK RIV UNIT 3S-705,KUPARUK RIV UNIT,3S-705,,103,North Slope,,70.394267,-150.195468,,,injection,active,swd,2250470,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20916,PIKKA NDB-011,PIKKA,NDB-011,,103,North Slope,,70.335666,-150.631732,,,oil,active,well,2250480,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20917,KUPARUK RIV UNIT 3T-605,KUPARUK RIV UNIT,3T-605,,103,North Slope,,70.420853,-150.265023,,,injection,active,swd,2250510,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20918,KUPARUK RIV UNIT 3T-617,KUPARUK RIV UNIT,3T-617,,103,North Slope,,70.420492,-150.266644,,,oil,active,well,2250530,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20919,KUPARUK RIV UNIT 3S-719,KUPARUK RIV UNIT,3S-719,,103,North Slope,,70.394098,-150.19759,,,oil,active,well,2250580,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20920,PIKKA NDB-010,PIKKA,NDB-010,,103,North Slope,,70.335679,-150.631583,,,oil,active,well,2250610,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20921,KUPARUK RIV UNIT 3T-619,KUPARUK RIV UNIT,3T-619,,103,North Slope,,70.420282,-150.267597,,,injection,active,swd,2250630,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20922,PIKKA NDB-027,PIKKA,NDB-027,,103,North Slope,,70.335431,-150.634238,,,oil,active,well,2250660,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20923,KUPARUK RIV UNIT 3T-622,KUPARUK RIV UNIT,3T-622,,103,North Slope,,70.420189,-150.268004,,,oil,active,well,2250790,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20924,PIKKA NDB-040,PIKKA,NDB-040,,103,North Slope,,70.335239,-150.636265,,,oil,active,well,2250840,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20925,KUPARUK RIV UNIT 3T-614,KUPARUK RIV UNIT,3T-614,,103,North Slope,,70.420582,-150.266236,,,injection,active,swd,2250900,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20926,PIKKA NDBi-006,PIKKA,NDBi-006,,103,North Slope,,70.335742,-150.630959,,,injection,active,swd,2251010,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20927,PIKKA NDBi-034,PIKKA,NDBi-034,,103,North Slope,,70.335327,-150.635338,,,injection,active,swd,2251080,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20928,KUPARUK RIV UNIT 3T-611,KUPARUK RIV UNIT,3T-611,,103,North Slope,,70.420672,-150.265829,,,injection,active,swd,2251090,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20929,KUPARUK RIV UNIT 3T-609,KUPARUK RIV UNIT,3T-609,,103,North Slope,,70.420733,-150.26556,,,oil,active,well,2251110,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20930,PIKKA NDB-022,PIKKA,NDB-022,,103,North Slope,,70.335502,-150.633451,,,oil,active,well,2251140,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20931,TINNIK 3,TINNIK,3,,103,North Slope,,70.20111,-152.549411,,,other,plugged,plug,2251150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20932,SUQQAQ 4,SUQQAQ,4,,103,North Slope,,70.192329,-151.345557,,,oil,active,well,2251160,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20933,KAVLAQ 2,KAVLAQ,2,,103,North Slope,,70.12172,-152.503284,,,other,plugged,plug,2251170,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20934,TINMIAQ 19,TINMIAQ,19,,103,North Slope,,70.247386,-152.353503,,,test,active,well,2251180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20936,QUOKKA 1 ST1,QUOKKA 1,ST1,,103,North Slope,,70.250962,-150.42303,,,other,plugged,plug,2251250,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20937,PIKKA NDB-039,PIKKA,NDB-039,,103,North Slope,,70.335253,-150.636111,,,oil,active,well,2251440,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20938,COLVILLE RIV UNIT CD4-542,COLVILLE RIV UNIT,CD4-542,,103,North Slope,,70.291698,-150.99143,,,injection,unknown,swd,2260100,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20939,KUPARUK RIV UNIT 3S-709,KUPARUK RIV UNIT,3S-709,,103,North Slope,,70.394218,-150.196046,,,injection,unknown,swd,2260120,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20940,PIKKA NDB-005,PIKKA,NDB-005,,103,North Slope,,70.335753,-150.630805,,,oil,active,well,2260150,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20941,PIKKA NDBi-026,PIKKA,NDBi-026,,103,North Slope,,70.335447,-150.634081,,,injection,unknown,swd,2260180,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20942,KUPARUK RIV UNIT 3S-708,KUPARUK RIV UNIT,3S-708,,103,North Slope,,70.394219,-150.195964,,,unknown,unknown,oth,2260260,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20943,PIKKA NDB-045,PIKKA,NDB-045,,103,North Slope,,70.335166,-150.637043,,,unknown,unknown,oth,2260340,,,,,,,Alaska Oil and Gas Conservation Commission,0
+AK,50-103-20944,KUPARUK RIV UNIT 3S-734,KUPARUK RIV UNIT,3S-734,,103,North Slope,,70.393869,-150.200518,,,unknown,unknown,oth,2260540,,,,,,,Alaska Oil and Gas Conservation Commission,0
