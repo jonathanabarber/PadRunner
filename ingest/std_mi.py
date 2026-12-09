@@ -60,7 +60,14 @@ def convert(feats):
             skipped["sidetrack / older record"] += 1
             if (best[api]["permit_date"] or "") >= (permit or ""): continue
         best[api] = row
-    return list(best.values()), skipped
+    rows = list(best.values())
+    from collections import Counter
+    names = {}
+    for r in rows:
+        if r["county"]: names.setdefault(r["county_code"], Counter())[r["county"]] += 1
+    for r in rows:
+        if not r["county"] and r["county_code"] in names: r["county"] = names[r["county_code"]].most_common(1)[0][0]
+    return rows, skipped
 
 def main(path="mi_raw/wells.json", out="data/standard/MI_wells"):
     rows, skipped = convert(json.load(open(path)))
