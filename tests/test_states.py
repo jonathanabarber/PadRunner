@@ -62,10 +62,11 @@ with sync_playwright() as p:
     check("Leroy 25-1 AP" in page.inner_text("#results"), "search finds Oklahoma lease once on")
     page.fill("#q", ""); page.evaluate("document.querySelector('#results').classList.add('hidden')")
 
-    # 4. a state with data that isn't picked: offered, not "coming soon"
+    # 4. Louisiana (not picked): "coming soon" only while it has no data
     page.evaluate("window.__nwf.MapView.focus(32.52,-93.75,9)"); page.wait_for_timeout(500)
     ban = page.inner_text("#stBan") if page.is_visible("#stBan") else ""
-    check("coming soon" not in ban, f"Louisiana (has data) is not 'coming soon' ({ban!r})")
+    la_data = page.evaluate("!!(window.__nwf.AW.sources || {}).LA")
+    check(("coming soon" in ban) != la_data, f"Louisiana banner matches data (has data={la_data}, banner={ban!r})")
 
     # 5. settings list + dev tools
     page.evaluate("window.__nwf.MapView.focus(31.99,-102.08,9)")

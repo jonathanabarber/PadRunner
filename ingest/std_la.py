@@ -7,20 +7,24 @@ ORPHANED_FLAG, PERMIT_DATE / SPUD_DATE / ORIGINAL_COMPLETION_DATE / WELL_STATUS_
 MEASURED_DEPTH / TRUE_VERTICAL_DEPTH, SURFACE_LAT_DEC_DEG / SURFACE_LONG_DEC_DEG (NAD83), GIS_UPD_DATE (daily rebuild time).
 Several records can share a 10-digit API (sidetracks, re-permits, dual completions): the one with the latest status date wins."""
 import json, os, re, sys, datetime as dt
+from collections import Counter
 sys.path.insert(0, os.path.dirname(__file__))
 from std import write_split, kind_of, recent
 
 # LEGEND_DESC status part -> standard status. Checked in order, first prefix that matches wins.
-STATUS = [("ACTIVE - PRODUCING", "active"), ("ACTIVE- INJECTION", "active"), ("ACTIVE-INJECTION", "active"),
+STATUS = [("ACTIVE - PRODUCING", "active"), ("ACTIVE PRODUCING", "active"), ("ACTIVE- INJECTION", "active"), ("ACTIVE-INJECTION", "active"),
           ("SHUT-IN PRODUCTIVE -FUTURE UTILITY", "shut_in"), ("SHUT-IN DRY HOLE -FUTURE UTILITY", "shut_in"),
           ("SHUT-IN PRODUCTIVE -NO FUTURE UTILITY", "inactive"), ("SHUT-IN", "shut_in"),
-          ("PLUGGED AND ABANDONED", "plugged"), ("DRY AND PLUGGED", "dry"), ("PLUGGED BACK", "inactive"),
+          ("PLUGGED AND ABANDONED", "plugged"), ("P&A PER INSPECTION", "plugged"), ("DRY AND PLUGGED", "dry"),
+          ("PLUGGED BACK", "inactive"), ("INACTIVE WELL, NO RESP", "inactive"),
           ("TEMPORARILY ABANDONED", "temp_abandoned"), ("PA-35 TEMPORARY INACTIVE", "inactive"),
           ("ACT 404 ORPHAN", "inactive"), ("PERMITTED", "permit"), ("APPROVAL TO CONSTRUCT", "permit"),
           ("RVRTD", "active"), ("WATER", "active"), ("UNABLE TO LOCATE", "unknown")]
 DROP = ("PERMIT EXPIRED", "VIRTUAL/BAD DATA")
 INJ = [("SALT WATER", "swd"), ("SWD", "swd"), ("STORAGE", "storage"), ("STO ", "storage"), ("ER --", "injection"),
-       ("ENHANCED", "injection")]
+       ("ENHANCED", "injection"), ("CYCLIC", "oil")]
+ORPHAN = ("ACT 404 ORPHAN", "INACTIVE WELL, NO RESP")
+# non-oilfield injection (aquifer remediation, solution mining, industrial waste, monitors) -> "service" = Other on the map
 
 def day(ms):
     if not isinstance(ms, (int, float)): return ""
@@ -38,23 +42,25 @@ def classify(desc):
     """'ACTIVE - PRODUCING  OIL' -> (status, type, orphan)"""
     d = desc.upper()
     st = next((s for p, s in STATUS if d.startswith(p)), "unknown")
-    if "INJECTION" in d.split("  ")[0] or d.startswith("ACTIVE- INJECTION"):
-        t = next((v for k, v in INJ if k in d), "other")
+    if "INJECTION" in d.split("  ")[0] or d.startswith("ACTIVE- INJECTION") or "INJCT" in d:
+        t = next((v for k, v in INJ if k in d), "service")
     elif d.startswith(("RVRTD", "WATER")) or "FRESH WATER" in d: t = "water_supply"
     elif d.endswith(" OIL"): t = "oil"
     elif d.endswith((" GAS", "CONDENSATE)", " DRY GAS")) or "GAS &" in d: t = "gas"
     elif "DRY HOLE" in d: t = "other"
     else: t = "unknown"
-    return st, t, d.startswith("ACT 404 ORPHAN")
+    if d.startswith("ACT 404 ORPHAN WELL-INJECTION AND MINING"): t = "service"
+    return st, t, d.startswith(ORPHAN)
 
 def convert(feats):
-    best, skipped = {}, {"expired permit / bad record": 0, "bad api": 0, "no GPS": 0}
+    best, skipped = {}, {"expired permit / bad record": 0, "no API number": 0, "other-state API": 0, "no GPS": 0}
     for f in feats:
         a = f["a"]
         desc = clean(a.get("LEGEND_DESC")).upper()
         if desc.startswith(DROP): skipped["expired permit / bad record"] += 1; continue
         api = re.sub(r"\D", "", clean(a.get("API_NUM")))
-        if len(api) < 10 or not api.startswith("17"): skipped["bad api"] += 1; continue
+        if len(api) < 10 or not api.strip("0"): skipped["no API number"] += 1; continue     # pre-API wells: 00000000000000
+        if not api.startswith("17"): skipped["other-state API"] += 1; continue
         la, lo = a.get("SURFACE_LAT_DEC_DEG"), a.get("SURFACE_LONG_DEC_DEG")
         if not isinstance(la, (int, float)) or not la: la, lo = f.get("y"), f.get("x")
         try: la, lo = float(la), float(lo)
@@ -82,7 +88,11 @@ def convert(feats):
             source="Louisiana DENR Office of Conservation (SONRIS)",
             recent=1 if st in ("permit", "drilling") else recent(spud, permit)))
     skipped["duplicate api (older record)"] = sum(1 for _ in feats) - sum(skipped.values()) - len(best)
-    return [r for _, r in best.values()], skipped
+    rows = [r for _, r in best.values()]
+    names = {}                                   # a few records' parish name disagrees with the API's parish code: use the usual one
+    for r in rows: names.setdefault(r["county_code"], Counter())[r["county"]] += 1
+    for r in rows: r["county"] = names[r["county_code"]].most_common(1)[0][0]
+    return rows, skipped
 
 def updated(feats):
     ms = max((f["a"].get("GIS_UPD_DATE") or 0 for f in feats), default=0)
