@@ -8,31 +8,39 @@ jobs:
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: |
+      - name: Data page links
+        run: |
+          curl -sSL -m 60 -A "PadRunner (github.com/jonathanabarber/PadRunner)" -o p.html -w "HTTP %{http_code}\n" https://www.commerce.alaska.gov/web/aogcc/Data
+          grep -oiE 'href="[^"]*"' p.html | grep -iE "download|csv|xls|zip|accdb|mdb|miner|well" | sort -u | head -40
+      - name: AOGCC map service
+        run: |
           python - <<'PY'
           import json, urllib.request, urllib.parse, datetime
           def g(u, **p):
               q = u + "?" + urllib.parse.urlencode(dict(p, f="json"))
               try: return json.load(urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": "PadRunner (github.com/jonathanabarber/PadRunner)"}), timeout=120))
               except Exception as e: return {"ERR": str(e)}
-          B = "https://dog.dnr.alaska.gov/GIS/rest/services/AOGCCWellSurfaceLocation/FeatureServer"
-          s = g(B); print("layers", [(l["id"], l["name"]) for l in s.get("layers", [])], s.get("ERR") or s.get("error"))
-          for l in s.get("layers", [])[:1]:
-              L = f"{B}/{l['id']}"; m = g(L)
-              print("name", m.get("name"), "maxRec", m.get("maxRecordCount"), "edit", m.get("editingInfo"), "desc", (m.get("description") or "")[:300])
-              print("fields", [(f["name"], f["type"].replace("esriFieldType", "")) for f in m.get("fields") or []])
-              print("count", g(L + "/query", where="1=1", returnCountOnly="true"))
-              for f in (g(L + "/query", where="1=1", outFields="*", resultRecordCount=2, outSR=4269).get("features") or []): print("sample", f)
-              for f in m.get("fields") or []:
-                  n = f["name"]
-                  if f["type"] == "esriFieldTypeDate":
-                      st = g(L + "/query", where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": n, "outStatisticFieldName": "mx"}]))
-                      try: v = list(st["features"][0]["attributes"].values())[0]; print("max", n, v and datetime.datetime.utcfromtimestamp(v / 1000))
-                      except Exception: print("max", n, str(st)[:150])
-                  elif f["type"] == "esriFieldTypeString" and any(k in n.lower() for k in ("stat", "type", "class", "area", "field", "bor", "dir")):
-                      st = g(L + "/query", where="1=1", groupByFieldsForStatistics=n, outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": n, "outStatisticFieldName": "n"}]))
-                      if "features" in st:
-                          rows = [tuple({k.upper(): v for k, v in x["attributes"].items()}.get(k) for k in (n.upper(), "N")) for x in st["features"]]
-                          print("codes", n, len(rows), sorted(rows, key=lambda t: -(t[1] or 0))[:40])
-                      else: print("codes", n, str(st)[:150])
+          for B in ("https://maps.commerce.alaska.gov/server/rest/services/AOGCC", ):
+              d = g(B); print("folder", [s["name"] + ":" + s["type"] for s in d.get("services", [])], d.get("ERR") or d.get("error"))
+              for s in d.get("services", []):
+                  u = f"https://maps.commerce.alaska.gov/server/rest/services/{s['name']}/{s['type']}"
+                  m = g(u); print("svc", u, [(l["id"], l["name"]) for l in m.get("layers", [])][:12])
+                  for l in m.get("layers", [])[:6]:
+                      L = f"{u}/{l['id']}"; c = g(L + "/query", where="1=1", returnCountOnly="true").get("count")
+                      if not c or c < 3000: continue
+                      lm = g(L); print("  layer", L, l["name"], "count", c, "maxRec", lm.get("maxRecordCount"))
+                      print("  fields", [(f["name"], f["type"].replace("esriFieldType", "")) for f in lm.get("fields") or []])
+                      for f in (g(L + "/query", where="1=1", outFields="*", resultRecordCount=1, outSR=4269).get("features") or []): print("  sample", f)
+                      for f in lm.get("fields") or []:
+                          n = f["name"]
+                          if f["type"] == "esriFieldTypeDate":
+                              st = g(L + "/query", where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": n, "outStatisticFieldName": "mx"}]))
+                              try: v = list(st["features"][0]["attributes"].values())[0]; print("  max", n, v and datetime.datetime.utcfromtimestamp(v / 1000))
+                              except Exception: pass
+                          elif f["type"] == "esriFieldTypeString" and any(k in n.lower() for k in ("stat", "class", "type")):
+                              st = g(L + "/query", where="1=1", groupByFieldsForStatistics=n, outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": n, "outStatisticFieldName": "n"}]))
+                              if "features" in st:
+                                  rows = [tuple({k.upper(): v for k, v in x["attributes"].items()}.get(k) for k in (n.upper(), "N")) for x in st["features"]]
+                                  print("  codes", n, sorted(rows, key=lambda t: -(t[1] or 0))[:30])
+                      break
           PY
