@@ -39,6 +39,8 @@ with sync_playwright() as p:
     wl = page.inner_text("#wcList")
     check(("coming soon" in wl) == bool(nodata), f"'coming soon' only for states without data ({nodata})")
     page.screenshot(path="/tmp/welcome.png")
+    box = page.locator("#formSave").bounding_box(); vh = page.viewport_size["height"]
+    check(box and box["y"] + box["height"] <= vh, f"welcome 'Looks good' button is on screen ({box and round(box['y'] + box['height'])} <= {vh})")
     page.click("#formSave")
     check(page.evaluate("window.__nwf.S.states") == ["TX", "NM"], "Looks good saves TX + NM")
 
