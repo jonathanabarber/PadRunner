@@ -35,7 +35,9 @@ with sync_playwright() as p:
     checked = page.evaluate("[...document.querySelectorAll('#wcList input:checked')].map(i=>i.value)")
     check(checked == ["TX", "NM"], f"Midland pre-checks TX + NM ({checked})")
     check(page.locator("#formCancel").is_hidden(), "welcome has no Cancel")
-    check("coming soon" in page.inner_text("#wcList"), "states without data say coming soon")
+    nodata = page.evaluate("Object.keys(window.__nwf.STATES || {}).filter(s => !(window.__nwf.AW.sources || {})[s])") or []
+    wl = page.inner_text("#wcList")
+    check(("coming soon" in wl) == bool(nodata), f"'coming soon' only for states without data ({nodata})")
     page.screenshot(path="/tmp/welcome.png")
     page.click("#formSave")
     check(page.evaluate("window.__nwf.S.states") == ["TX", "NM"], "Looks good saves TX + NM")
@@ -60,9 +62,11 @@ with sync_playwright() as p:
     check("Leroy 25-1 AP" in page.inner_text("#results"), "search finds Oklahoma lease once on")
     page.fill("#q", ""); page.evaluate("document.querySelector('#results').classList.add('hidden')")
 
-    # 4. Louisiana: coming soon, shown once
+    # 4. Louisiana (not picked): "coming soon" only while it has no data
     page.evaluate("window.__nwf.MapView.focus(32.52,-93.75,9)"); page.wait_for_timeout(500)
-    check("coming soon" in page.inner_text("#stBan"), "Louisiana shows coming soon")
+    ban = page.inner_text("#stBan") if page.is_visible("#stBan") else ""
+    la_data = page.evaluate("!!(window.__nwf.AW.sources || {}).LA")
+    check(("coming soon" in ban) != la_data, f"Louisiana banner matches data (has data={la_data}, banner={ban!r})")
 
     # 5. settings list + dev tools
     page.evaluate("window.__nwf.MapView.focus(31.99,-102.08,9)")
