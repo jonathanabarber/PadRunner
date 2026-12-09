@@ -11,12 +11,14 @@ def check(c, m): (ok if c else bad).append(m); print(("PASS " if c else "FAIL ")
 BASE = [  # api, symbol, status, reas, county, op, name, no, slant, lat, lon, bhlat, bhlon, form, program
     ("34013210000000", "Gas", "Producing", "PR", "BELMONT", "MADE UP UTICA LLC", "SAMPLE PAD     5H", "5H", "H", 40.05, -81.00, 40.08, -81.02, "UTICA-POINT PLEASANT", None),
     ("34001200010000", "Dry hole with gas show", "Field Inspected, Well Not Found", "", "ADAMS", "UNREGISTERED OWNER", "ELLISON FRANK     1", "1", "V", 38.70, -83.60, None, None, None, "Referred"),
-    ("34001200020000", "Dry hole", "Plugged and Abandoned", "DA", "ADAMS", "UNREGISTERED OWNER", "JOHNSON TREBER     1", "1", "V", 38.71, -83.53, 0, 0, "TRENTON LIMESTONE", "Referred"),
+    ("34001300020000", "Dry hole", "Plugged and Abandoned", "DA", "ADAMS", "UNREGISTERED OWNER", "JOHNSON TREBER     1", "1", "V", 38.71, -83.53, 0, 0, "TRENTON LIMESTONE", "Referred"),
     ("34031200030000", "Oil and gas", "Orphan Well - Ready", "ORPH", "COSHOCTON", "UNKNOWN OWNER", "OLD FARM     2", "2", "V", 40.30, -81.90, None, None, "CLINTON", "Traditional Program Scheduled"),
     ("34167200040000", "Injection", "Active Injection", "", "WASHINGTON", "BRINE CO", "DISPOSAL     1", "1", "V", 39.45, -81.40, None, None, None, None),
     ("34067200050000", "Gas", "Well Permitted", "", "HARRISON", "MADE UP UTICA LLC", "NEW PAD     1H", "1H", "H", 40.25, -81.05, 40.27, -81.07, None, None),
     ("34099200060000", "Gas", "Expired Permit", "", "MAHONING", "MADE UP UTICA LLC", "NEVER     1", "1", "V", 41.00, -80.70, None, None, None, None),
     ("34089200070000", "Gas", "Producing", "DM", "LICKING", "HOMEOWNER", "HOUSE GAS     1", "1", "V", 40.05, -82.40, None, None, "CLINTON", None),
+    ("34075300080000", "Gas with oil show", "Producing", "PR", "HOLMES", "HELMS OIL", "GRIFFITHS 5", "5", "V", 40.55, -81.90, None, None, None, None),
+    ("34119300090000", "Plugged oil and gas", "Plugged and Abandoned", "PARL", "MUSKINGUM", "OLD CO", "SMITH #4", "4", "V", 39.95, -82.00, None, None, None, None),
 ]
 def feats(n=1500):
     out = []
@@ -37,7 +39,7 @@ with tempfile.TemporaryDirectory() as td:
           ("SAMPLE PAD 5H", "SAMPLE PAD", "5H", "active", "gas", "1", "40.08", "-81.02", "Belmont", "UTICA-POINT PLEASANT"), f"producing Utica horizontal with bottom hole {u}")
     n = got.get("34-001-20001", {})
     check((n.get("status"), n.get("kind"), n.get("operator")) == ("unknown", "orphan", ""), f"not-found well in orphan program -> orphan, placeholder operator blank {n.get('status'), n.get('kind')}")
-    d = got.get("34-001-20002", {})
+    d = got.get("34-001-30002", {})
     check((d.get("status"), d.get("kind"), d.get("bh_lat")) == ("dry", "plug", ""), "plugged dry hole, 0/0 bottom hole ignored")
     o = got.get("34-031-20003", {})
     check((o.get("kind"), o.get("type")) == ("orphan", "oil_gas"), "orphan well - ready -> orphan")
@@ -48,7 +50,11 @@ with tempfile.TemporaryDirectory() as td:
     check("34-099-20006" not in got, "expired permit dropped")
     h = got.get("34-089-20007", {})
     check((h.get("type"), h.get("status")) == ("gas", "active"), "domestic well -> active gas")
-    check(len(got) == 7 * 1500, f"row count {len(got)}")
+    g = got.get("34-075-30008", {})
+    check((g.get("type"), g.get("name"), g.get("lease")) == ("gas", "GRIFFITHS 5", "GRIFFITHS"), f"gas with oil show -> gas; number not repeated {g.get('type'), g.get('name')}")
+    m = got.get("34-119-30009", {})
+    check((m.get("type"), m.get("status"), m.get("name")) == ("oil_gas", "plugged", "SMITH 4"), f"plugged oil and gas; '#4' handled {m.get('type'), m.get('name')}")
+    check(len(got) == 9 * 1500, f"row count {len(got)}")
 
 print(f"\n{len(ok)} passed, {len(bad)} failed")
 sys.exit(1 if bad else 0)

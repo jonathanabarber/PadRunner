@@ -24,15 +24,19 @@ def clean(v):
     return "" if s.upper() in ("NULL", "NONE") else s
 
 def well_type(symbol, status):
-    s = symbol.lower()
-    if status == "storage well" or "storage" in s: return "storage"
-    if status == "active injection" or "injection" in s or "brine" in s or "disposal" in s: return "swd"
-    if "strat" in s: return "test"
-    if "dry" in s: return "other"
-    if "oil and gas" in s or "oil & gas" in s: return "oil_gas"
-    if "oil" in s: return "oil"
-    if "gas" in s: return "gas"
-    if "water" in s: return "water_supply"
+    """Map symbol by its main word: 'Plugged gas with oil show' -> gas, 'Dry hole with gas show' -> other."""
+    s = symbol.lower().strip()
+    if s.startswith("plugged "): s = s[8:]
+    base = s.split(" with ")[0].strip()
+    if status == "storage well" or "storage" in base: return "storage"
+    if status == "active injection" or "injection" in base or "disposal" in base: return "swd"
+    if "brine" in base or "solution mining" in base: return "service"
+    if "strat" in base: return "test"
+    if base.startswith(("dry", "lost hole")) or base.endswith("show"): return "other"
+    if base in ("oil and gas", "oil & gas"): return "oil_gas"
+    if base == "oil": return "oil"
+    if base == "gas": return "gas"
+    if "water" in base: return "water_supply"
     return "unknown"
 
 def coord(la, lo, box):
@@ -63,6 +67,7 @@ def convert(feats):
         parts = re.split(r"\s{2,}", str(a.get("WELL_NM") or "").strip())
         wn = clean(a.get("WELL_NO")) or (parts[-1] if len(parts) > 1 else "")
         lease = clean(" ".join(parts[:-1])) if len(parts) > 1 else clean(parts[0])
+        if wn and re.search(r"[\s#]" + re.escape(wn) + r"$", lease): lease = re.sub(r"\s*#?\s*" + re.escape(wn) + r"$", "", lease)
         name = f"{lease} {wn}".strip() if lease != wn else lease
         op = clean(a.get("CO_NAME"))
         kind = kind_of(t, st, orphan, name)
