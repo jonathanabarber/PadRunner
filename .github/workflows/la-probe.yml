@@ -8,31 +8,26 @@ jobs:
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Inspect SONRIS
+      - name: Codes
         run: |
           python - <<'PY'
           import json, urllib.request, urllib.parse, datetime
-          def g(u, **p):
-              q = u + "?" + urllib.parse.urlencode(dict(p, f="json"))
-              try: return json.load(urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": "Mozilla/5.0 PadRunner"}), timeout=120))
+          L = "https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OC/MapServer/0"
+          def g(**p):
+              q = L + "/query?" + urllib.parse.urlencode(dict(p, f="json"))
+              try: return json.load(urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": "Mozilla/5.0 PadRunner"}), timeout=180))
               except Exception as e: return {"ERR": str(e)}
-          for L in ["https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OC/MapServer/0", "https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OMR/MapServer/13"]:
-              m = g(L); print("\n=====", L)
-              if "ERR" in m or "error" in m: print(m); continue
-              print("name", m.get("name"), "maxRec", m.get("maxRecordCount"), "adv", m.get("advancedQueryCapabilities"), "sr", m.get("extent", {}).get("spatialReference"), "defn", m.get("definitionExpression"))
-              print("fields", [(f["name"], f["type"].replace("esriFieldType", ""), f.get("alias")) for f in m.get("fields") or []])
-              print("count", g(L + "/query", where="1=1", returnCountOnly="true"))
-              d = g(L + "/query", where="1=1", outFields="*", resultRecordCount=3, outSR=4269)
-              for f in (d.get("features") or [])[:3]: print("sample", f)
-              if "ERR" in d or "error" in d: print("query", d)
-              for f in m.get("fields") or []:
-                  n = f["name"]
-                  if f["type"] == "esriFieldTypeDate":
-                      st = g(L + "/query", where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": n, "outStatisticFieldName": "mx"}]))
-                      try: mx = st["features"][0]["attributes"]["mx"]; print("date", n, "max", mx and datetime.datetime.utcfromtimestamp(mx / 1000))
-                      except Exception: print("date", n, st)
-                  elif any(k in n.lower() for k in ("status", "type", "class", "product", "parish")) and f["type"] in ("esriFieldTypeString", "esriFieldTypeSmallInteger", "esriFieldTypeInteger"):
-                      st = g(L + "/query", where="1=1", groupByFieldsForStatistics=n, outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": n, "outStatisticFieldName": "n"}]))
-                      if "features" in st: print("codes", n, len(st["features"]), sorted([(x["attributes"][n], x["attributes"]["n"]) for x in st["features"]], key=lambda t: -t[1])[:60])
-                      else: print("codes", n, str(st)[:300])
+          def grp(*flds):
+              st = g(where="1=1", groupByFieldsForStatistics=",".join(flds), outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": "OBJECTID", "outStatisticFieldName": "n"}]))
+              if "features" not in st: return st
+              return sorted([tuple(x["attributes"][k] for k in flds) + (x["attributes"]["n"],) for x in st["features"]], key=lambda t: -t[-1])
+          for f in [("LEGEND", "LEGEND_DESC"), ("WELL_STATUS_CODE",), ("PRODUCT_TYPE_CODE",), ("ORPHANED_FLAG",), ("ORPHAN_STATUS_CODE",), ("DIRWELL",), ("WELL_CLASS_TYPE_CODE",), ("OPERATION_TYPE_CODE",), ("CLASSIFICATION",), ("LW_REC_STATUS",)]:
+              r = grp(*f); print("codes", f, len(r) if isinstance(r, list) else "", str(r)[:4000])
+          for d in ("PERMIT_DATE", "SPUD_DATE", "ORIGINAL_COMPLETION_DATE", "WELL_STATUS_DATE", "GIS_UPD_DATE", "EFFECTIVE_DATE"):
+              st = g(where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": d, "outStatisticFieldName": "mx"}, {"statisticType": "count", "onStatisticField": d, "outStatisticFieldName": "n"}]))
+              try: a = st["features"][0]["attributes"]; print("date", d, datetime.datetime.utcfromtimestamp(a["mx"] / 1000), "n", a["n"])
+              except Exception: print("date", d, str(st)[:200])
+          print("dup api", g(where="1=1", groupByFieldsForStatistics="API_NUM", outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": "OBJECTID", "outStatisticFieldName": "n"}]), having="COUNT(OBJECTID) > 1", resultRecordCount=5).get("features", "?")[:5] if True else "")
+          print("null api", g(where="API_NUM IS NULL", returnCountOnly="true"), "null lat", g(where="SURFACE_LAT_DEC_DEG IS NULL OR SURFACE_LAT_DEC_DEG = 0", returnCountOnly="true"))
+          print("recent permits", [ (x["attributes"]["API_NUM"], x["attributes"]["WELL_NAME"], x["attributes"]["WELL_NUM"], x["attributes"]["LEGEND_DESC"], x["attributes"]["DIRWELL"]) for x in g(where="PERMIT_DATE > DATE '2026-10-01'", outFields="API_NUM,WELL_NAME,WELL_NUM,LEGEND_DESC,DIRWELL", resultRecordCount=8).get("features", [])])
           PY
