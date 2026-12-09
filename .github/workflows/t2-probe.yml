@@ -4,20 +4,32 @@ permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: |
-          python tools/probe_layer.py \
-            MI=https://gisagoegle.state.mi.us/arcgis/rest/services/EGLE/GrmdOpenData/MapServer/10 \
-            VA0=https://energy.virginia.gov/gis/rest/services/DGO/DGO_wellsAGOL/MapServer/0 \
-            VA4=https://energy.virginia.gov/gis/rest/services/DGO/DGO_wellsAGOL/MapServer/4 \
-            VA5=https://energy.virginia.gov/gis/rest/services/DGO/DGO_wellsAGOL/MapServer/5
-      - name: Arkansas AOGC database
+      - name: Download + convert
         run: |
-          sudo apt-get install -y -qq mdbtools >/dev/null 2>&1 || true
-          curl -sSLR -m 300 -A "PadRunner (github.com/jonathanabarber/PadRunner)" -D h.txt -o aogc.zip https://aogc.state.ar.us/WellData/Files/AOGC.zip; grep -iE "^HTTP|last-modified|content-length" h.txt
-          unzip -l aogc.zip | head; mkdir -p ar && unzip -o -q aogc.zip -d ar; f=$(ls ar/*.mdb ar/*.accdb 2>/dev/null | head -1); echo "db=$f"
-          [ -n "$f" ] && mdb-tables -1 "$f" && for t in $(mdb-tables -1 "$f" | grep -iE "well|loc|coord" | head -5); do echo "== $t"; mdb-export "$f" "$t" | head -3 | cut -c1-900; echo "rows $(mdb-export "$f" "$t" | wc -l)"; done
+          set -x
+          python ingest/arcgis_dump.py https://maps.isgs.illinois.edu/arcgis/rest/services/ILOIL/Wells/MapServer/8 il_raw/wells.json 2000 2>&1 | tail -1
+          python ingest/std_il.py il_raw/wells.json
+          mkdir -p ny_raw && curl -sSfLR -A "PadRunner (github.com/jonathanabarber/PadRunner)" -o ny_raw/wells.csv "https://data.ny.gov/api/views/szye-wmt3/rows.csv?accessType=DOWNLOAD"
+          python ingest/std_ny.py ny_raw/wells.csv
+          python ingest/arcgis_dump.py https://gisagoegle.state.mi.us/arcgis/rest/services/EGLE/GrmdOpenData/MapServer/10 mi_raw/wells.json 2000 2>&1 | tail -1
+          python ingest/std_mi.py mi_raw/wells.json
+          python ingest/arcgis_dump.py https://kgs.uky.edu/arcgis/rest/services/KYOilGas/KYOilGasWells_SZ_OneLayer/MapServer/0 ky_raw/wells.json 10000 2>&1 | tail -1
+          python ingest/std_ky.py ky_raw/wells.json
+      - name: Stats
+        run: |
+          python - <<'PY'
+          import glob, csv, collections, json
+          C = collections.Counter
+          for st in ("IL", "NY", "MI", "KY"):
+              rows = [r for p in glob.glob(f"data/standard/{st}_wells/*.csv") for r in csv.DictReader(open(p))]
+              print(f"\n== {st} rows", len(rows), "counties", len({r['county_code'] for r in rows}), "unnamed", C(r["county_code"] for r in rows if not r["county"] or r["county"] == r["county_code"]).most_common(5), "meta", open(f"data/standard/{st}_wells.meta.json").read())
+              print(st, "status", C(r["status"] for r in rows).most_common()); print(st, "type", C(r["type"] for r in rows).most_common()); print(st, "kind", C(r["kind"] for r in rows).most_common())
+              print(st, "recent", C(r["recent"] for r in rows), "horiz", C(r["horizontal"] for r in rows), "td", sum(1 for r in rows if r["td"]), "op", sum(1 for r in rows if r["operator"]))
+              print(st, "newest", sorted((r["permit_date"] or r["spud_date"] or r["completion_date"], r["api"], r["name"], r["operator"], r["status"]) for r in rows if (r["permit_date"] or r["spud_date"] or r["completion_date"]))[-3:])
+              print(st, "names", [(r["name"], r["county"], r["field"]) for r in rows[2000:2003]])
+          PY
