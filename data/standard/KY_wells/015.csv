@@ -1,0 +1,5 @@
+state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
+KY,16-015-00002,UNKNOWN,UNKNOWN,,UNKNOWN,015,Boone,,38.981061,-84.661776,,,other,dry,plug,N11439,,,,1995-10-25,,0,Kentucky Geological Survey,0
+KY,16-015-00003,BENDER 1,BENDER,1,CINCINNATI GAS & ELECTRIC CO,015,Boone,,38.85226,-84.757673,,,test,active,well,N13687,,,1960-12-12,,1656,0,Kentucky Geological Survey,0
+KY,16-015-00004,DRAVO LIME CO BB776,DRAVO LIME CO,BB776,CINCINNATI GAS & ELECTRIC CO,015,Boone,,38.90617,-84.860818,,,test,plugged,plug,33085,,,1978-04-03,1978-04-03,765,0,Kentucky Geological Survey,0
+KY,16-015-00005,DUKE ENERGY 1,DUKE ENERGY,1,BATTELLE MEMORIAL INSTITUTE,015,Boone,,38.908557,-84.854134,,,unknown,plugged,plug,105821,2009-06-15,2009-06-23,2009-07-30,2010-04-01,3700,0,Kentucky Geological Survey,0
