@@ -1,0 +1,51 @@
+name: TEMP Ohio probe (delete before merge)
+on: { push: { branches: [add-ohio] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          python - <<'PY'
+          import json, urllib.request, urllib.parse, datetime
+          def g(u, **p):
+              q = u + "?" + urllib.parse.urlencode(dict(p, f="json"))
+              try: return json.load(urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": "PadRunner (github.com/jonathanabarber/PadRunner)"}), timeout=120))
+              except Exception as e: return {"ERR": str(e)}
+          for host in ("https://gis.ohiodnr.gov/arcgis/rest/services/DOG_Services", "https://gis2.ohiodnr.gov/arcgis/rest/services/DOG_Services"):
+              d = g(host); print("folder", host, [s["name"] + ":" + s["type"] for s in d.get("services", [])], d.get("ERR") or d.get("error"))
+          cands = []
+          for host in ("https://gis.ohiodnr.gov/arcgis/rest/services", "https://gis2.ohiodnr.gov/arcgis/rest/services"):
+              for s in g(host + "/DOG_Services").get("services", []):
+                  if "well" in s["name"].lower() and s["type"] in ("MapServer", "FeatureServer"):
+                      u = f"{host}/{s['name']}/{s['type']}"; m = g(u)
+                      print("svc", u, [(l["id"], l["name"]) for l in m.get("layers", [])])
+                      for l in m.get("layers", []):
+                          cands.append((f"{u}/{l['id']}", l["name"]))
+          seen = 0
+          for L, nm in cands:
+              if seen >= 3: break
+              c = g(L + "/query", where="1=1", returnCountOnly="true").get("count")
+              print("layer", L, nm, "count", c)
+              if not c or c < 150000: continue
+              seen += 1
+              m = g(L)
+              print("  fields", [(f["name"], f["type"].replace("esriFieldType", "")) for f in m.get("fields") or []], "maxRec", m.get("maxRecordCount"))
+              for f in (g(L + "/query", where="1=1", outFields="*", resultRecordCount=2, outSR=4269).get("features") or []): print("  sample", f)
+              for f in m.get("fields") or []:
+                  n = f["name"]
+                  if f["type"] == "esriFieldTypeDate":
+                      st = g(L + "/query", where="1=1", outStatistics=json.dumps([{"statisticType": "max", "onStatisticField": n, "outStatisticFieldName": "mx"}]))
+                      try:
+                          v = list(st["features"][0]["attributes"].values())[0]; print("  max", n, v and datetime.datetime.utcfromtimestamp(v / 1000))
+                      except Exception: print("  max", n, str(st)[:150])
+                  elif f["type"] == "esriFieldTypeString" and any(k in n.lower() for k in ("stat", "type", "class", "slant", "direc", "county")):
+                      st = g(L + "/query", where="1=1", groupByFieldsForStatistics=n, outStatistics=json.dumps([{"statisticType": "count", "onStatisticField": n, "outStatisticFieldName": "n"}]))
+                      if "features" in st:
+                          rows = [tuple({k.upper(): v for k, v in x["attributes"].items()}.get(k) for k in (n.upper(), "N")) for x in st["features"]]
+                          print("  codes", n, len(rows), sorted(rows, key=lambda t: -(t[1] or 0))[:40])
+                      else: print("  codes", n, str(st)[:150])
+          PY
