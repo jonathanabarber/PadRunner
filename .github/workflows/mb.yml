@@ -1,0 +1,31 @@
+name: Manitoba wells (nightly)
+on:
+  schedule: [{ cron: "3 18 * * *" }]
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
+jobs:
+  mb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pyogrio pyproj
+      - name: Download (free, public)
+        run: |
+          mkdir -p mb_raw
+          curl -fsSL -m 300 -A "PadRunner (github.com/jonathanabarber/PadRunner)" -D mb_raw/headers.txt -o mb_raw/wells.zip https://www.gov.mb.ca/iem/petroleum/gis/wells.zip
+          grep -i '^last-modified:' mb_raw/headers.txt | tail -1 | cut -d' ' -f2- | tr -d '\r' > mb_raw/last_modified.txt || true
+      - name: Standard well table + app files
+        run: |
+          python ingest/std_mb.py mb_raw/wells.zip data/standard/MB_wells "$(cat mb_raw/last_modified.txt)"
+          python ingest/build_app.py
+      - name: Save changes
+        run: |
+          git config user.name padrunner-bot; git config user.email actions@users.noreply.github.com
+          git add -A data/standard docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Manitoba wells $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done

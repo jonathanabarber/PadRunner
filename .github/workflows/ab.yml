@@ -1,0 +1,44 @@
+name: Alberta wells (nightly)
+on:
+  schedule: [{ cron: "23 18 * * *" }]
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
+jobs:
+  ab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pyogrio
+      - name: Check for a new monthly file
+        id: chk
+        run: |
+          UA="PadRunner (github.com/jonathanabarber/PadRunner)"
+          LM=$(curl -fsSIL -m 60 -A "$UA" https://www.aer.ca/prd/documents/sts/st37/ST_37_GeoDB.zip | grep -i '^last-modified:' | tail -1 | cut -d' ' -f2- | tr -d '\r')
+          echo "lm=$LM" >> $GITHUB_OUTPUT
+          NEW=$(python -c "import sys,json; sys.path.insert(0,'ingest'); from ca_common import http_date; t=http_date(sys.argv[1]); m={}
+          try: m=json.load(open('data/standard/AB_wells.meta.json'))
+          except Exception: pass
+          print('yes' if not t or m.get('updated')!=t or '${{ github.event_name }}'=='workflow_dispatch' else 'no')" "$LM")
+          echo "Last-Modified: $LM -> new: $NEW"; echo "new=$NEW" >> $GITHUB_OUTPUT
+      - name: Download (free, public)
+        if: steps.chk.outputs.new == 'yes'
+        run: |
+          mkdir -p ab_raw
+          curl -fsSL -m 1500 -A "PadRunner (github.com/jonathanabarber/PadRunner)" -o ab_raw/st37.zip https://www.aer.ca/prd/documents/sts/st37/ST_37_GeoDB.zip
+          unzip -q -o ab_raw/st37.zip -d ab_raw && rm ab_raw/st37.zip && ls ab_raw
+      - name: Standard well table + app files
+        run: |
+          [ "${{ steps.chk.outputs.new }}" = yes ] || { echo 'No new ST37 file'; exit 0; }
+          python ingest/std_ab.py "$(find ab_raw -maxdepth 2 -name '*.gdb' | head -1)" "${{ steps.chk.outputs.lm }}"
+          python ingest/build_app.py
+      - name: Save changes
+        run: |
+          git config user.name padrunner-bot; git config user.email actions@users.noreply.github.com
+          git add -A data/standard docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Alberta wells $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done
