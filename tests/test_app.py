@@ -304,7 +304,7 @@ def run():
             page.screenshot(path=f"{SHOTS}/arrive_{mode}.png")
             if mode == "fakemap":
                 info = page.inner_text("#arrOut .lvinfo")
-                check("1 h 30 min" in info and "75.2 mi" in info and "est" not in info and routes_calls, f"[fakemap] drive time comes from Google Routes ({' '.join(info.split())})")
+                check("1 h 30 min" in info and "75 mi" in info and "away" in info.lower() and "est" not in info and routes_calls, f"[fakemap] drive time comes from Google Routes ({' '.join(info.split())})")
             g = page.evaluate("window.__nwf.geocode('31.99, -102.08')")
             check(g and abs(g["lat"] - 31.99) < 1e-6, f"[{mode}] spot from pasted coordinates")
             page.evaluate("window.__nwf.mapTapEmpty()"); page.wait_for_timeout(300)

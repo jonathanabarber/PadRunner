@@ -339,3 +339,7 @@ body.ent-on .mapctl{z-index:21}
 .mapctl{gap:8px}
 .mapctl .iconbtn.round{width:42px;height:42px}
 .mapctl .iconbtn.round .ico{width:20px;height:20px}
+/* Drive time stacked: 3 h 34 min / away / 241 mi */
+.lvinfo{display:flex;flex-direction:column;line-height:1.2}
+.lvinfo b{font-size:17px}
+.lvinfo small{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:1px 0}

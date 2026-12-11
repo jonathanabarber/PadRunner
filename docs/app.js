@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 50;
+const APP_VER = 51;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -581,7 +581,7 @@ function paintLeave(w, arrive, r, loading) {
   const out = $('#arrOut'); if (!out) return;
   const leave = arrive - r.min * 60000, late = leave < Date.now(), soon = leave - Date.now() < 24 * HOUR;
   out.innerHTML = `<div class="lv${late ? ' late' : ''}"><small>${late ? 'Should have left' : 'Leave by'}</small><b>${hm(leave)}</b><small>${dayWord(leave)}</small></div>
-    <div class="lvinfo"><span class="nw"><b>${loading ? '~' : ''}${durTxt(r.min)}</b> drive</span><br><span class="muted">${r.mi} mi${r.src === 'google' || loading ? '' : ' · est.'}</span></div>
+    <div class="lvinfo"><b class="nw">${loading ? '~' : ''}${durTxt(r.min)}</b><small>away</small><span class="muted nw">${Math.round(r.mi) >= 10 ? Math.round(r.mi) : r.mi} mi${r.src === 'google' || loading ? '' : ' · est.'}</span></div>
     <div class="lvbtns">${!late && isAndroid && soon ? `<a class="btn sm" id="arrAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}" title="Set alarm" aria-label="Set alarm">${ICO.alarm}</a>` : ''}
       ${late ? '' : `<a class="btn sm" id="arrCal" href="${calURL(leave, arrive, w)}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${ICO.cal}</a>`}</div>`;
 }
