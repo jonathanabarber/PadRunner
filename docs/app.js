@@ -22,7 +22,8 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 44;
+const APP_VER = 45;
+const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
 const STATES = {TX: 'Texas', NM: 'New Mexico', OK: 'Oklahoma', LA: 'Louisiana', ND: 'North Dakota', MT: 'Montana', CA: 'California', PA: 'Pennsylvania', WV: 'West Virginia', OH: 'Ohio', KS: 'Kansas', UT: 'Utah', AK: 'Alaska', IL: 'Illinois', NY: 'New York', MI: 'Michigan', KY: 'Kentucky', FL: 'Florida', SD: 'South Dakota', AB: 'Alberta', SK: 'Saskatchewan', BC: 'British Columbia', MB: 'Manitoba'};
 const CA = new Set(['AB', 'SK', 'BC', 'MB']);                                      // Canadian provinces: UWI instead of API, areas instead of counties
 const ID_LABEL = {AB: 'UWI', SK: 'UWI', BC: 'WA #', MB: 'Licence #'};                 // each province's own well id
@@ -144,7 +145,9 @@ async function loadData(manual) {
     toast('Could not load well data' + (navigator.onLine ? '' : ' (offline)'));
   }
 }
-const wellById = id => byId.get(id) || wells.find(w => w.sid === id) || S.saved[id]?.snap || S.history.find(h => h.sid === id)?.snap
+const wellById = id => byId.get(id) || wells.find(w => w.sid === id)
+  || (/^A\d{10}$/.test(id) && AW.loaded.get(cKey(id.slice(1)))?.find(w => w.sid === id))   // county just loaded, map list not merged yet
+  || S.saved[id]?.snap || S.history.find(h => h.sid === id)?.snap
   || (window.Team && Team.state.jobs.find(j => j.well && j.well.sid === id)?.well);
 
 function passesFilters(w) {
@@ -955,7 +958,12 @@ function selectWell(id, fly) {
   const nav = $('#bNav'); if (nav) nav.addEventListener('click', e => onNavigate(id, nav.href, e));
   if (hasGPS(w)) bindArrive(w);
   $('#bSave').onclick = () => { if (S.saved[id]) delete S.saved[id]; else S.saved[id] = {at: Date.now(), snap: snapOf(w)}; save(); renderSaved(); selectWell(id); toast(S.saved[id] ? 'Saved' : 'Removed from saved'); };
-  $('#bShare').onclick = () => share(`${title(w)} (${w.operator})`, `${idLbl(w.state)} ${w.api || '—'}${hasGPS(w) ? `\n${fmtLL(w.lat, w.lon)}\nhttps://www.google.com/maps/search/?api=1&query=${w.lat},${w.lon}` : ''}`);
+  $('#bShare').onclick = () => {
+    const send = withNote => share(`${title(w)} (${w.operator})`, `${title(w)}\n${w.operator}\n${idLbl(w.state)} ${w.api || '—'}${withNote ? `\nNote: ${note}` : ''}${hasGPS(w) ? `\n${fmtLL(w.lat, w.lon)}\nDirections: https://www.google.com/maps/search/?api=1&query=${w.lat},${w.lon}` : ''}\n\nOpen in PadRunner: ${SHARE_BASE}#w=${encodeURIComponent(id)}`);
+    if (!note) return send(false);
+    openForm({title: 'Share your note too?', html: `<p class="muted" style="margin:0">Your note on this well:</p><p style="white-space:pre-wrap;margin:8px 0 0">${esc(note)}</p>`,
+      save: 'With note', onSave: () => { send(true); }, del: 'Share without', onDelete: () => send(false)});
+  };
   $('#bNote').onclick = () => openDialog({title: 'Note for ' + title(w), name: null, note: note || '', del: !!note,
     onSave: (_, n) => { if (n.trim()) S.notes[id] = n.trim(); else delete S.notes[id]; save(); selectWell(id); },
     onDelete: () => { delete S.notes[id]; save(); selectWell(id); }});
@@ -1002,7 +1010,7 @@ function selectPin(pid, fly) {
   $('#pEdit').onclick = () => openDialog({title: 'Edit pin', name: p.name, note: p.note, del: true,
     onSave: (n, t) => { p.name = n; p.note = t; save(); renderPins(); MapView.setPins(S.pins); selectPin(pid); },
     onDelete: () => { S.pins = S.pins.filter(x => x !== p); save(); renderPins(); MapView.setPins(S.pins); closeSheets(); }});
-  $('#pShare').onclick = () => share(p.name || 'Pin', `${p.note ? p.note + '\n' : ''}${fmtLL(p.lat, p.lon)}\nhttps://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`);
+  $('#pShare').onclick = () => share(p.name || 'Pin', `${p.note ? p.note + '\n' : ''}${fmtLL(p.lat, p.lon)}\nDirections: https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}\n\nSent from PadRunner: ${SHARE_BASE}`);
   bindCopy(); openSheet('#sheet', true);
 }
 function newPin(lat, lon) {
@@ -1013,7 +1021,7 @@ function newPin(lat, lon) {
 }
 async function share(t, text) {
   if (navigator.share) { try { await navigator.share({title: t, text}); return; } catch (e) { if (e.name === 'AbortError') return; } }
-  copy(t + '\n' + text, 'Copied');
+  copy(text.startsWith(t.split(' (')[0]) ? text : t + '\n' + text, 'Copied');
 }
 function bindCopy() { $$('#sheetBody [data-copy]').forEach(b => b.onclick = () => b.dataset.copy && copy(b.dataset.copy)); }
 
@@ -1059,6 +1067,7 @@ function openForm({title: t, html, onOpen, onSave, onDelete, del, save: saveLabe
   $('#formSave').textContent = saveLabel || 'Save';
   $('#formDelete').textContent = del || 'Delete';
   $('#formDelete').classList.toggle('hidden', !(del && onDelete));
+  $('#formDelete').classList.toggle('danger', !/^Share/.test(del || ''));   // "Share without note" is a normal choice, not a delete
   $('#form').classList.remove('hidden');
   const close = () => $('#form').classList.add('hidden');
   if (onOpen) onOpen(body);
