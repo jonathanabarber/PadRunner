@@ -323,7 +323,7 @@ OK,35-067-00341,DOBBINS #1,DOBBINS,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,34.2607
 OK,35-067-00342,EMBRY #1,EMBRY,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,34.150084,-97.95919,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-00343,S.G. TROUT #1,S.G. TROUT,1,BRIDWELL OIL COMPANY,067,Jefferson,,33.996641,-97.824256,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-00344,SPRING #1B,SPRING,1B,BRIDWELL OIL COMPANY,067,Jefferson,,34.004768,-97.775274,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-067-00345,SEAY #1,SEAY,1,BRIDWELL OIL COMPANY,067,Jefferson,,33.984803,-97.753503,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-067-00345,SEAY #1,SEAY,1,BRIDWELL OIL COMPANY,067,Jefferson,,33.984803,-97.753503,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-00346,EMORY SEAY #1,EMORY SEAY,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.996573,-97.737175,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-00347,JENNINGS #1,JENNINGS,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,34.013801,-97.74262,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-00348,RAYN #1,RAYN,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,34.026544,-97.792691,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1155,7 +1155,7 @@ OK,35-067-01345,SPRING #5-B,SPRING,5-B,DAVIS W B & COMPANY,067,Jefferson,,34.015
 OK,35-067-01346,SPRING #11-B,SPRING,11-B,DAVIS W B & COMPANY,067,Jefferson,,34.017462,-97.781808,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01347,SPRING #2-B,SPRING,2-B,DAVIS W B & COMPANY,067,Jefferson,,34.016102,-97.786708,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01348,SPRING #26B,SPRING,26B,DAVIS W B & COMPANY,067,Jefferson,,34.014742,-97.785075,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-067-01349,"EARL SPRING ""D"" #1","EARL SPRING ""D""",1,BRIDWELL OIL COMPANY,067,Jefferson,,34.009302,-97.774185,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-067-01349,"EARL SPRING ""D"" #1","EARL SPRING ""D""",1,BRIDWELL OIL COMPANY,067,Jefferson,,34.009302,-97.774185,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01350,SPRING #19-B,SPRING,19-B,DAVIS W B & COMPANY,067,Jefferson,,34.008848,-97.786705,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01351,SPRING #22-B,SPRING,22-B,DAVIS W B & COMPANY,067,Jefferson,,34.010662,-97.78235,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01352,SPRING #15-B,SPRING,15-B,DAVIS W B & COMPANY,067,Jefferson,,34.009754,-97.785616,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1337,7 +1337,7 @@ OK,35-067-01529,SEAY #54,SEAY,54,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.969917,-
 OK,35-067-01530,SEAY #55,SEAY,55,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.969972,-97.7,,,oil,temp_abandoned,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01531,W D SEAY #56,W D SEAY,56,REAGAN PRODUCTION INC,067,Jefferson,,33.969778,-97.71595,,,other,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01532,SEAY #1,SEAY,1,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.983404,-97.721391,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-067-01533,O W SEAY #5,O W SEAY,5,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.983407,-97.720001,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-067-01533,O W SEAY #5,O W SEAY,5,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.983344,-97.720171,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01534,O W SEAY #6,O W SEAY,6,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.981137,-97.71867,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01535,CARTER SEAY #1,CARTER SEAY,1,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.983368,-97.722518,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01536,"O.W. SEAY ESTATE ""F"" #1","O.W. SEAY ESTATE ""F""",1,BRIDWELL OIL COMPANY,067,Jefferson,,33.980229,-97.730642,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1350,12 +1350,12 @@ OK,35-067-01542,JOHN L. MOORE #1,JOHN L. MOORE,1,OTC/OCC NOT ASSIGNED,067,Jeffer
 OK,35-067-01543,"W.D. SEAY ""A"" #3","W.D. SEAY ""A""",3,BRIDWELL OIL COMPANY,067,Jefferson,,33.965699,-97.704518,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01544,"W.D. SEAY ""A"" #10","W.D. SEAY ""A""",10,BRIDWELL OIL COMPANY,067,Jefferson,,33.965699,-97.704518,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01545,"W.D. SEAY ""A"" #11","W.D. SEAY ""A""",11,BRIDWELL OIL COMPANY,067,Jefferson,,33.968872,-97.706151,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-067-01546,"W D SEAY ""A"" #12","W D SEAY ""A""",12,BRIDWELL OIL COMPANY,067,Jefferson,,33.968778,-97.7,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-067-01546,"W D SEAY ""A"" #12","W D SEAY ""A""",12,BRIDWELL OIL COMPANY,067,Jefferson,,33.968778,-97.7,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01547,"W.D. SEAY ""A"" #13","W.D. SEAY ""A""",13,BRIDWELL OIL COMPANY,067,Jefferson,,33.965699,-97.704518,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01548,W.D. SEAY #A14,W.D. SEAY,A14,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.967965,-97.70833,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01549,"W.D. SEAY ""A"" #15","W.D. SEAY ""A""",15,BRIDWELL OIL COMPANY,067,Jefferson,,33.965699,-97.704518,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01550,"W.D. SEAY ""A"" #16","W.D. SEAY ""A""",16,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.968419,-97.70778,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-067-01551,W D SEAY #17,W D SEAY,17,BRIDWELL OIL COMPANY,067,Jefferson,,33.968444,-97.7,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-067-01551,W D SEAY #17,W D SEAY,17,BRIDWELL OIL COMPANY,067,Jefferson,,33.968444,-97.7,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01552,W.D. SEAY #1,W.D. SEAY,1,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.965245,-97.70615,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01553,"W.D. SEAY ""A"" #8","W.D. SEAY ""A""",8,BRIDWELL OIL COMPANY,067,Jefferson,,33.965698,-97.713223,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01554,"W.D. SEAY ""A"" #7","W.D. SEAY ""A""",7,BRIDWELL OIL COMPANY,067,Jefferson,,33.965698,-97.713223,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1561,7 +1561,7 @@ OK,35-067-01755,CHAS PFILE #26,CHAS PFILE,26,OTC/OCC NOT ASSIGNED,067,Jefferson,
 OK,35-067-01756,PFILE-/B/ #4,PFILE-/B/,4,METZNER NORMA J ESTATE,067,Jefferson,,33.938086,-97.749683,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01757,"CHARLES PFILE ""B"" #5B","CHARLES PFILE ""B""",5B,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.938992,-97.750771,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01758,CHARLES PFILE-/B/ #6,CHARLES PFILE-/B/,6,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.937632,-97.751315,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-067-01759,TROUT #1,TROUT,1,BRIDWELL OIL COMPANY,067,Jefferson,,33.980309,-97.817723,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-067-01759,TROUT #1,TROUT,1,BRIDWELL OIL COMPANY,067,Jefferson,,33.980309,-97.817723,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01760,JOHN R. TROUT #1D,JOHN R. TROUT,1D,BRIDWELL OIL COMPANY,067,Jefferson,,33.975776,-97.812281,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01761,J.R. TROUT #1,J.R. TROUT,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.961267,-97.818808,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01762,JOE ENGLAND #1,JOE ENGLAND,1,BRIDWELL OIL COMPANY,067,Jefferson,,33.961257,-97.794863,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1753,7 +1753,7 @@ OK,35-067-01961,WILMER D. SEAY #5,WILMER D. SEAY,5,REAGAN PRODUCTION INC,067,Jef
 OK,35-067-01962,WILMER D. SEAY #6,WILMER D. SEAY,6,REAGAN PRODUCTION INC,067,Jefferson,,33.975673,-97.701254,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01964,SEAY W D #68,SEAY W D,68,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.971972,-97.7,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01965,O.W. SEAY #1,O.W. SEAY,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.98295,-97.727377,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-067-01966,O W SEAY #7,O W SEAY,7,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.98244,-97.718308,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-067-01966,O W SEAY #7,O W SEAY,7,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.98264,-97.71852,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01967,SEAY W #1,SEAY W,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.979344,-97.742616,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01968,MARSHALL M E #1,MARSHALL M E,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.959395,-97.736086,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-01969,SEAY WILMER D #1,SEAY WILMER D,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,33.955747,-97.720846,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2039,7 +2039,7 @@ OK,35-067-20075,SUE SEAY #1,SUE SEAY,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,34.01
 OK,35-067-20081,SPRING-B #30,SPRING-B,30,DAVIS W B & COMPANY,067,Jefferson,,34.014041,-97.785054,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-20082,O W SEAY #12,O W SEAY,12,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.986269,-97.722169,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-20083,L.R. MATHEWS #15,L.R. MATHEWS,15,OTC/OCC NOT ASSIGNED,067,Jefferson,,34.134175,-98.006583,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-067-20084,O W SEAY #13,O W SEAY,13,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.983742,-97.718325,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-067-20084,O W SEAY #13,O W SEAY,13,SKEET OIL PRODUCTION LLC,067,Jefferson,,33.983496,-97.718537,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-20090,ESTELLE SEAY #1,ESTELLE SEAY,1,OTC/OCC NOT ASSIGNED,067,Jefferson,,34.032069,-97.751398,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-20092,DOROTHY BREWER #1,DOROTHY BREWER,1,TENNECO OIL COMPANY,067,Jefferson,,34.036449,-98.041963,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-067-20096,SEAY #1,SEAY,1,PERKINS ENERGY COMPANY,067,Jefferson,,34.03375,-97.7448,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0

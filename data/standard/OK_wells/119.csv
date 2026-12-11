@@ -332,7 +332,7 @@ OK,35-119-00334,BRYAN ETAL #1,BRYAN ETAL,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.00
 OK,35-119-00335,DEERING #1,DEERING,1,TRANS ATLANTIC RESOURCE CORP,119,Payne,,36.110217,-96.74648,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00336,EAGLES #1,EAGLES,1,COLPITT C R TRUSTEE,119,Payne,,36.104807,-96.750942,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00337,FILMORE #1,FILMORE,1,G & C PETROLEUM INC,119,Payne,,36.031627,-96.820739,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-119-00338,Shultz #1-34,Shultz,1-34,LANCE RUFFEL OIL & GAS LLC,119,Payne,,35.994257,-97.07876,,,oil_gas,drilling,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
+OK,35-119-00338,Shultz #1-34,Shultz,1-34,LANCE RUFFEL OIL & GAS LLC,119,Payne,,35.994257,-97.07876,,,oil_gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00339,O F JESKE #1,O F JESKE,1,OTC/OCC NOT ASSIGNED,119,Payne,,35.956139,-96.764194,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00340,RAPER #1,RAPER,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.108472,-96.799972,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00341,DOLL #1,DOLL,1,RCK OIL AND GAS LLC,119,Payne,,36.102469,-96.759327,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -372,6 +372,7 @@ OK,35-119-00374,ANNIE ELLIS #1-A,ANNIE ELLIS,1-A,OTC/OCC NOT ASSIGNED,119,Payne,
 OK,35-119-00375,CALDWELL #1,CALDWELL,1,CULP & COPPLE OIL COMPANY,119,Payne,,36.056722,-97.049,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00376,CHARLES COE #1,CHARLES COE,1,OTC/OCC NOT ASSIGNED,119,Payne,,35.957833,-97.056694,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00377,SCHOOL LAND #1,SCHOOL LAND,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.034889,-97.097944,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-119-00378,Wall #1-17,Wall,1-17,ROBERSON OIL COMPANY INC,119,Payne,,35.950298,-97.121904,,,oil_gas,permit,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
 OK,35-119-00379,N.MARCH UNIT (LONG#1) #7-1,N.MARCH UNIT (LONG#1),7-1,SPESS OIL COMPANY INC,119,Payne,,36.075012,-96.801328,,,swd,inactive,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00380,MURPHY #2,MURPHY,2,RCK OIL AND GAS LLC,119,Payne,,36.107889,-96.765672,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-00381,WALTON #1,WALTON,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.181082,-96.92736,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2861,7 +2862,7 @@ OK,35-119-03403,WILSON MOORE #16,WILSON MOORE,16,OTC/OCC NOT ASSIGNED,119,Payne,
 OK,35-119-03404,WILSON-MOORE #18,WILSON-MOORE,18,OTC/OCC NOT ASSIGNED,119,Payne,,36.135535,-96.69511,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03405,PAGE CHAS #1,PAGE CHAS,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.137348,-96.70182,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03406,HARRY JONES #01,HARRY JONES,01,BRADY BROTHERS,119,Payne,,36.143693,-96.698466,,,water_supply,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-119-03407,HARRY JONES #06,HARRY JONES,06,MID-CON ENERGY OPERATING LLC,119,Payne,,36.143693,-96.698466,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-119-03407,HARRY JONES #06,HARRY JONES,06,MID-CON ENERGY OPERATING LLC,119,Payne,,36.142445,-96.699395,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03408,JONES #7,JONES,7,OTC/OCC NOT ASSIGNED,119,Payne,,36.142786,-96.70182,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03409,JONES H #1,JONES H,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.145052,-96.70238,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-03410,H. JONES #2,H. JONES,2,MANUEL CORPORATION,119,Payne,,36.15185,-96.71076,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -4264,7 +4265,7 @@ OK,35-119-20135,S.E.V.V.S.U.(PAUL WILLIAMS #1) #5-1,S.E.V.V.S.U.(PAUL WILLIAMS #
 OK,35-119-20136,JOHNSON #2,JOHNSON,2,OTC/OCC NOT ASSIGNED,119,Payne,,35.990387,-96.64821,,,other,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-20137,BURLEY #1,BURLEY,1,OTC/OCC NOT ASSIGNED,119,Payne,,35.991294,-96.65155,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-20138,SEVVSU #3-3,SEVVSU,3-3,GYPSYGLENN OIL COMPANY LLC,119,Payne,,36.037118,-97.259294,,,other,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-119-20139,S.E.V.V.S.U.(PAUL WILLIAMS #2) #5-2,S.E.V.V.S.U.(PAUL WILLIAMS #2),5-2,GYPSYGLENN OIL COMPANY LLC,119,Payne,,36.034,-97.264778,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-119-20139,S.E.V.V.S.U.(PAUL WILLIAMS #2) #5-2,S.E.V.V.S.U.(PAUL WILLIAMS #2),5-2,GYPSYGLENN OIL COMPANY LLC,119,Payne,,36.033463,-97.264778,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-20140,S.E.V.V.S.U.(VICTOR SMITH #4) #3-4,S.E.V.V.S.U.(VICTOR SMITH #4),3-4,GYPSYGLENN OIL COMPANY LLC,119,Payne,,36.040784,-97.258883,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-20141,TULLY #1,TULLY,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.048735,-96.96755,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-20142,YALE SKINNER SAND UT #P-8,YALE SKINNER SAND UT,P-8,OTC/OCC NOT ASSIGNED,119,Payne,,36.126639,-96.672778,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -4413,7 +4414,7 @@ OK,35-119-20306,S YALE SKINNER UNIT (P-3) #W-3,S YALE SKINNER UNIT (P-3),W-3,OTC
 OK,35-119-20307,BURNELL #1,BURNELL,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.115583,-96.688444,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-20308,SEVVSU #7-3,SEVVSU,7-3,GYPSYGLENN OIL COMPANY LLC,119,Payne,,36.035363,-97.257298,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-20309,YALE SKNR SD UNIT #P-10,YALE SKNR SD UNIT,P-10,OTC/OCC NOT ASSIGNED,119,Payne,,36.122808,-96.691772,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-119-20310,S.E.V.V.S.U. (HOPKINS #1) #4-1,S.E.V.V.S.U. (HOPKINS #1),4-1,GYPSYGLENN OIL COMPANY LLC,119,Payne,,36.03525,-97.266139,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-119-20310,S.E.V.V.S.U. (HOPKINS #1) #4-1,S.E.V.V.S.U. (HOPKINS #1),4-1,GYPSYGLENN OIL COMPANY LLC,119,Payne,,36.034892,-97.266139,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-20311,HERRON #1,HERRON,1,APPLETON OIL COMPANY,119,Payne,,36.039417,-97.099333,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-20312,MURPHY R L #1,MURPHY R L,1,ALEXANDER ENTERPRISES,119,Payne,,36.211833,-96.893972,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-20313,INGRAM #1,INGRAM,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.102483,-97.1423,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -5199,7 +5200,7 @@ OK,35-119-21184,DRISKELL #1,DRISKELL,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.132667
 OK,35-119-21185,JOHNSON #18-2,JOHNSON,18-2,TWENTY/TWENTY OIL & GAS INC,119,Payne,,36.11825,-96.803278,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-21186,VAUGHN #1,VAUGHN,1,VULCAN ENERGY CORPORATION,119,Payne,,36.121028,-96.891722,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-21187,YOST #1-29,YOST,1-29,MCCOY PETROLEUM CORPORATION,119,Payne,,36.012685,-97.329662,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-119-21188,SCHNEIDER #1-20,SCHNEIDER,1-20,NIVENS PRODUCTIONS LLC,119,Payne,,36.016276,-97.329379,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-119-21188,SCHNEIDER #1-20,SCHNEIDER,1-20,NIVENS PRODUCTIONS LLC,119,Payne,,36.016298,-97.329379,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-21189,GRAY /B/ #1,GRAY /B/,1,OTC/OCC NOT ASSIGNED,119,Payne,,35.992061,-97.26902,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-21190,WATKINS #1,WATKINS,1,OTC/OCC NOT ASSIGNED,119,Payne,,36.145992,-97.32709,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-119-21191,OSWALT #1,OSWALT,1,EZ OIL CORP,119,Payne,,36.090416,-96.86036,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0

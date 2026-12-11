@@ -513,7 +513,7 @@ OK,35-143-00527,WAGGONER I #1,WAGGONER I,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.88
 OK,35-143-00528,GEIER F W #2,GEIER F W,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.886139,-95.887472,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00529,GEIER F W #1,GEIER F W,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.885833,-95.889778,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00530,HENDERSON CARWEN #1,HENDERSON CARWEN,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.898917,-95.878111,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-143-00531,LEE #1,LEE,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.864377,-95.978501,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-00531,LEE #1,LEE,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.865296,-95.978655,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00532,LEE #2,LEE,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.86619,-95.978501,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00533,LEE #3,LEE,3,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.864377,-95.978501,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00534,MCCOY #2,MCCOY,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.86619,-95.978501,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -953,7 +953,7 @@ OK,35-143-00974,F.H. COX(HILLTOP #25) #4-B,F.H. COX(HILLTOP #25),4-B,ON-LINE OIL
 OK,35-143-00975,E. CHARLEY #6-8,E. CHARLEY,6-8,GRAND RESOURCES INC,143,Tulsa,,36.308139,-95.933891,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00976,GRAYSON #1,GRAYSON,1,HOLLOWAY DAVID A,143,Tulsa,,36.157785,-96.05271,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00977,J. BRUNER #3,J. BRUNER,3,HOLLOWAY DAVID A,143,Tulsa,,36.15279,-96.066319,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-143-00978,CHARLIE BERRYHILL #1,CHARLIE BERRYHILL,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.147,-96.068139,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-00978,CHARLIE BERRYHILL #1,CHARLIE BERRYHILL,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.147,-96.068139,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00979,HAWKINS FANNIE #3,HAWKINS FANNIE,3,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.980056,-95.992472,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00980,TIGER TANK FARM #4,TIGER TANK FARM,4,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.985195,-95.977115,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-00981,FLIPPING #9,FLIPPING,9,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.978194,-96.000194,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2439,7 +2439,7 @@ OK,35-143-02511,HOFFMAN #4,HOFFMAN,4,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.995177,-
 OK,35-143-02512,HOFFMAN #5,HOFFMAN,5,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.995177,-95.975081,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-02513,HOFFMAN #9,HOFFMAN,9,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.992911,-95.973408,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-02514,HOFFMAN #10,HOFFMAN,10,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.993817,-95.973408,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-143-02515,L V BRUNER #1A,L V BRUNER,1A,T BAR M ENERGY RESOURCES LLC,143,Tulsa,,35.997593,-95.969281,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-02515,L V BRUNER #1A,L V BRUNER,1A,T BAR M ENERGY RESOURCES LLC,143,Tulsa,,35.997593,-95.969281,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-02516,BRUNER L V #2-A,BRUNER L V,2-A,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.996537,-95.967832,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-02517,BRUNER L V #3-A,BRUNER L V,3-A,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.996537,-95.967832,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-02518,BRUNER L V #4-A,BRUNER L V,4-A,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.996537,-95.970062,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -6631,7 +6631,7 @@ OK,35-143-06815,E GLENN UNIT #4-13,E GLENN UNIT,4-13,REDDY OIL & GAS CORPORATION
 OK,35-143-06816,BERRYHILL N #17,BERRYHILL N,17,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.950281,-96.025875,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-06817,BERRYHILL N #18,BERRYHILL N,18,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.948443,-96.024767,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-06818,E GLENN UNIT #3-15,E GLENN UNIT,3-15,REDDY OIL & GAS CORPORATION,143,Tulsa,,35.949923,-96.020083,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-143-06819,E GLENN UNIT #2-8,E GLENN UNIT,2-8,REDDY OIL & GAS CORPORATION,143,Tulsa,,35.94933,-96.025385,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-06819,E GLENN UNIT #2-8,E GLENN UNIT,2-8,REDDY OIL & GAS CORPORATION,143,Tulsa,,35.954068,-96.018829,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-06820,N BROOK (E GLENN UT TR 3-8) #8,N BROOK (E GLENN UT TR 3-8),8,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.948444,-96.015849,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-06821,BROOK N #10,BROOK N,10,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.948444,-96.015849,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-06822,N BROOK (E GLENN UNIT TR 2-11) #11,N BROOK (E GLENN UNIT TR 2-11),11,OTC/OCC NOT ASSIGNED,143,Tulsa,,35.948444,-96.015849,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -12741,6 +12741,7 @@ OK,35-143-76839,UNKNOWN #2,UNKNOWN,2,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.251379,-
 OK,35-143-76840,UNKNOWN #3,UNKNOWN,3,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.249971,-95.935541,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-76841,UNKNOWN #4,UNKNOWN,4,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.250652,-95.937233,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-76842,UNKNOWN #1,UNKNOWN,1,OTC/OCC NOT ASSIGNED,143,Tulsa,,36.147751,-96.223935,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-143-76843,UNKNOWN #2,UNKNOWN,2,STATE FUND PLUGGING,143,Tulsa,,35.900534,-95.936241,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-85830,CAMPBELL RANCH #3A,CAMPBELL RANCH,3A,PARISH PETROLEUM COMPANY,143,,,36.124315,-95.995759,,,injection,inactive,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-96277,EAST GLENN SAND UNIT #4-28,EAST GLENN SAND UNIT,4-28,REDDY OIL & GAS CORPORATION,143,Tulsa,,35.949731,-96.022834,,,swd,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-143-96968,ELIJAH CORBRAY #W-1,ELIJAH CORBRAY,W-1,REDDY OIL & GAS CORPORATION,143,Tulsa,,35.955695,-96.024767,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
