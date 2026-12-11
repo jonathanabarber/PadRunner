@@ -23,6 +23,8 @@ function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {}
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
 const APP_VER = 48;
+const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
+const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
 const STATES = {TX: 'Texas', NM: 'New Mexico', OK: 'Oklahoma', LA: 'Louisiana', ND: 'North Dakota', MT: 'Montana', CA: 'California', PA: 'Pennsylvania', WV: 'West Virginia', OH: 'Ohio', KS: 'Kansas', UT: 'Utah', AK: 'Alaska', IL: 'Illinois', NY: 'New York', MI: 'Michigan', KY: 'Kentucky', FL: 'Florida', SD: 'South Dakota', AB: 'Alberta', SK: 'Saskatchewan', BC: 'British Columbia', MB: 'Manitoba'};
 const CA = new Set(['AB', 'SK', 'BC', 'MB']);                                      // Canadian provinces: UWI instead of API, areas instead of counties
@@ -124,7 +126,7 @@ function placeName(lat, lon) {
 // ------------------------------------------------------------ data
 async function loadData(manual) {
   try {
-    const r = await fetch('data/wells.json', {cache: 'no-cache'});
+    const r = await fetch(DATA + 'data/wells.json', {cache: 'no-cache'});
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
     generated = d.generated;
@@ -189,9 +191,9 @@ const STATUS_TXT = {permit: 'Permitted (not drilled yet)', drilling: 'Drilling /
 const TYPE_TXT = {oil: 'Oil', gas: 'Gas', oil_gas: 'Oil & gas', injection: 'Injection', swd: 'Salt water disposal', water_supply: 'Water supply', cathodic: 'Cathodic',
   storage: 'Storage', service: 'Service', test: 'Test well', other: 'Other', unknown: ''};
 async function awInit() {
-  try { const r = await fetch('data/c/index.json', {cache: 'no-cache'}); if (r.ok) AW.idx = await r.json(); } catch {}
-  try { const r = await fetch('data/ov.json', {cache: 'no-cache'}); if (r.ok) { AW.ov = await r.json(); ovPts = null; MapView.refresh(); } } catch {}
-  try { const r = await fetch('data/sources.json', {cache: 'no-cache'}); if (r.ok) AW.sources = await r.json(); } catch {}
+  try { const r = await fetch(DATA + 'data/c/index.json', {cache: 'no-cache'}); if (r.ok) AW.idx = await r.json(); } catch {}
+  try { const r = await fetch(DATA + 'data/ov.json', {cache: 'no-cache'}); if (r.ok) { AW.ov = await r.json(); ovPts = null; MapView.refresh(); } } catch {}
+  try { const r = await fetch(DATA + 'data/sources.json', {cache: 'no-cache'}); if (r.ok) AW.sources = await r.json(); } catch {}
   renderMeta();
   awUpdate();
 }
@@ -212,7 +214,7 @@ function awLoad(key) {
   if (/^\d{3}$/.test(key)) key = 'TX' + key;
   if (AW.loaded.has(key)) return Promise.resolve(AW.loaded.get(key));
   if (AW.pending.has(key)) return AW.pending.get(key);
-  const pr = fetch(`data/c/${key}.json`).then(r => r.ok ? r.json() : null).then(d => {
+  const pr = fetch(`${DATA}data/c/${key}.json`).then(r => r.ok ? r.json() : null).then(d => {
     AW.pending.delete(key); if (!d) return [];
     const ws = awDecode(d); AW.loaded.set(key, ws); awMerge(); return ws;
   }).catch(() => { AW.pending.delete(key); return []; });
@@ -262,7 +264,7 @@ function awUpdate() {
 // Search every Texas lease by name (index split by the first two letters of each word)
 async function awSearchIdx(prefix) {
   if (AW.sIdx.has(prefix)) return AW.sIdx.get(prefix);
-  const pr = fetch(`data/s/${encodeURIComponent(prefix)}.json`).then(r => r.ok ? r.json() : []).catch(() => []);
+  const pr = fetch(`${DATA}data/s/${encodeURIComponent(prefix)}.json`).then(r => r.ok ? r.json() : []).catch(() => []);
   AW.sIdx.set(prefix, pr); return pr;
 }
 const wnHint = q => { const m = q.match(/#\s*([A-Za-z0-9-]+)\s*$/); return m ? m[1] : ''; };
@@ -1715,7 +1717,7 @@ if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
 if (!S.onboarded && !navigator.webdriver) setTimeout(welcome, 600);   // first open: pick states from GPS
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+if (!NATIVE && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 window.PR = {$, $$, esc, S, save, openForm, toast, selectWell, wellById, title, hasGPS, showView, MapView, share};   // helpers for team-ui.js
 window.__nwf = {S, AW, entranceMode, entranceDone, entranceOf, STATES, welcome, applyStates, stateAt, milesToState, stateBanner, viewStates, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();

@@ -1,0 +1,8 @@
+{
+  "appId": "com.padrunner.app",
+  "appName": "PadRunner",
+  "webDir": "www",
+  "backgroundColor": "#0d1b2a",
+  "android": { "allowMixedContent": false, "adjustMarginsForEdgeToEdge": "auto" },
+  "ios": { "contentInset": "never" }
+}
