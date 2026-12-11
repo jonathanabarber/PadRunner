@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 46;
+const APP_VER = 47;
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
 const STATES = {TX: 'Texas', NM: 'New Mexico', OK: 'Oklahoma', LA: 'Louisiana', ND: 'North Dakota', MT: 'Montana', CA: 'California', PA: 'Pennsylvania', WV: 'West Virginia', OH: 'Ohio', KS: 'Kansas', UT: 'Utah', AK: 'Alaska', IL: 'Illinois', NY: 'New York', MI: 'Michigan', KY: 'Kentucky', FL: 'Florida', SD: 'South Dakota', AB: 'Alberta', SK: 'Saskatchewan', BC: 'British Columbia', MB: 'Manitoba'};
 const CA = new Set(['AB', 'SK', 'BC', 'MB']);                                      // Canadian provinces: UWI instead of API, areas instead of counties
@@ -219,7 +219,10 @@ function awLoad(key) {
   AW.pending.set(key, pr); return pr;
 }
 let awTimer = 0, awMoveT = 0;
-function onMapMoved() { renderMeta(); clearTimeout(awMoveT); awMoveT = setTimeout(awUpdate, 250); }
+let entLastC = '';
+function onMapMoved() {
+  if (entW && entPts.length) { const c = mapCenter().join(); if (c !== entLastC) { entLastC = c; requestAnimationFrame(() => MapView.refresh()); } }   // keep the rubber band on the pin
+  renderMeta(); clearTimeout(awMoveT); awMoveT = setTimeout(awUpdate, 250); }
 // zoomed-out overview: one faint dot per ~2.5 mi cell that has active wells (precomputed world coords)
 let ovPts = null, ovSt = null;
 function ovWorld() {
@@ -937,7 +940,7 @@ function selectWell(id, fly) {
       ${hasGPS(w) ? `<a class="btn primary nav" id="bNav" href="${navURL(navTarget(w).lat, navTarget(w).lon)}" target="_blank" rel="noopener">➤ Navigate</a>` : '<button class="btn nav" disabled>No GPS yet</button>'}
       <button class="btn icoon${saved ? ' saved' : ''}" id="bSave" aria-label="${saved ? 'Saved' : 'Save'}">${ICO.star}</button>
     </div>
-    ${hasGPS(w) ? (ent ? `<div class="entline">${ICO.flag}<span>Navigate goes to the <b>lease road entrance</b></span><button class="lnk" id="bEnt">Move</button><button class="lnk" id="bEntX">Remove</button></div>`
+    ${hasGPS(w) ? (ent ? `<div class="entline">${ICO.flag}<span>Navigate goes to the <b>lease road entrance</b>${ent.path ? ` · road ${roadMi(ent, w)} mi, ${ent.path.length - 1} turn${ent.path.length === 2 ? '' : 's'}` : ''}</span><button class="lnk" id="bEnt">Redo</button><button class="lnk" id="bEntX">Remove</button></div>`
       : `<div class="entline off"><button class="lnk" id="bEnt">${ICO.flag}Set lease road entrance</button></div>`) : ''}
     ${hasGPS(w) ? `<div class="arrive" id="arrBox">
       <div class="arrin"><label><small>Arrive by</small><input id="arrTime" type="time" value="${S.arriveBy || '06:00'}"></label>
@@ -1469,32 +1472,65 @@ const hasKey = !!CFG.googleMapsApiKey && !CFG.googleMapsApiKey.startsWith('PASTE
 const MapView = hasKey ? GoogleMapView : CanvasMapView;
 
 // ------------------------------------------------------------ lease-road entrance: pan the map under a fixed pin
-let entW = null;
+let entW = null, entPts = [];
+const ENT_MSG = ['Move the map so the pin sits where the <b>lease road leaves the highway</b>, then tap <b>Drop pin</b>',
+  'Follow the road: move the pin to each <b>turn</b> and tap <b>Drop pin</b>. Tap <b>Done</b> at the pad.'];
+function entPaintUI() {
+  $('#entMsg').innerHTML = ENT_MSG[entPts.length ? 1 : 0];
+  $('#entUndo').classList.toggle('hidden', !entPts.length);
+  $('#entCancel').classList.toggle('hidden', !!entPts.length);
+  $('#entDone').textContent = entPts.length ? 'Done' : 'Save entrance';
+  MapView.refresh();
+}
+function mapCenter() { const v = MapView.bounds(); return [+((v.n + v.s) / 2).toFixed(6), +((v.e + v.w) / 2).toFixed(6)]; }
 function entranceMode(w) {
-  entW = w; const e = entranceOf(w);
-  closeSheets(); $('#entMode').classList.remove('hidden'); document.body.classList.add('entmode');
+  entW = w; entPts = []; const e = entranceOf(w);
+  closeSheets(); $('#entMode').classList.remove('hidden'); document.body.classList.add('ent-on');
   MapView.focus(e ? e.lat : w.lat, e ? e.lon : w.lon, 16, false);
+  entPaintUI();
+}
+function entDrop() {
+  const c = mapCenter(), last = entPts[entPts.length - 1];
+  if (last && miles(last[0], last[1], c[0], c[1]) < 0.005) return toast('Move the map to the next turn first');
+  if (!entPts.length && miles(entW.lat, entW.lon, c[0], c[1]) > 15) return toast('That spot is ' + Math.round(miles(entW.lat, entW.lon, c[0], c[1])) + ' mi from the well. Move closer.');
+  entPts.push(c); entPaintUI();
 }
 function entranceDone(ok) {
-  const w = entW; entW = null; $('#entMode').classList.add('hidden'); document.body.classList.remove('entmode');
+  const w = entW;
+  if (ok && !entPts.length) { entDrop(); if (!entPts.length) return; }   // single tap: center is the entrance
+  entW = null; $('#entMode').classList.add('hidden'); document.body.classList.remove('ent-on');
   if (!w) return;
   if (ok) {
-    const v = MapView.bounds(), lat = +((v.n + v.s) / 2).toFixed(6), lon = +((v.e + v.w) / 2).toFixed(6);
-    const far = miles(w.lat, w.lon, lat, lon);
-    if (far > 15) { toast('That spot is ' + Math.round(far) + ' mi from the well. Move the pin closer.'); entW = w; $('#entMode').classList.remove('hidden'); document.body.classList.add('entmode'); return; }
     for (const k in S.entrances) if (S.entrances[k] === entranceOf(w)) delete S.entrances[k];
-    S.entrances[w.sid] = {lat, lon, wlat: w.lat, wlon: w.lon, at: Date.now()}; save();
-    toast('Entrance saved · Navigate now goes to the lease road');
+    const [lat, lon] = entPts[0];
+    S.entrances[w.sid] = {lat, lon, wlat: w.lat, wlon: w.lon, at: Date.now(), ...(entPts.length > 1 ? {path: entPts.slice()} : {})}; save();
+    toast(entPts.length > 1 ? `Lease road saved (${roadMi(S.entrances[w.sid], w)} mi) · Navigate goes to the entrance` : 'Entrance saved · Navigate now goes to the lease road');
   }
-  selectWell(w.sid, true);
+  entPts = []; selectWell(w.sid, true);
 }
-function drawEntrance(cx, scr) {   // dotted line from entrance to the selected well + a flag
-  const w = selectedId && wellById(selectedId), e = w && hasGPS(w) && entranceOf(w); if (!e) return;
-  const a = scr(e.lat, e.lon), b = scr(w.lat, w.lon);
-  cx.setLineDash([3, 6]); cx.lineCap = 'round'; cx.lineWidth = 3; cx.strokeStyle = 'rgba(255,255,255,.9)';
-  cx.beginPath(); cx.moveTo(...a); cx.lineTo(...b); cx.stroke(); cx.setLineDash([]); cx.lineCap = 'butt';
-  cx.beginPath(); cx.arc(a[0], a[1], 7, 0, 7); cx.fillStyle = COLORS.sel; cx.fill(); cx.lineWidth = 2.5; cx.strokeStyle = '#fff'; cx.stroke();
-  cx.beginPath(); cx.moveTo(a[0] - 2, a[1] + 3); cx.lineTo(a[0] - 2, a[1] - 4); cx.lineTo(a[0] + 3, a[1] - 2); cx.lineTo(a[0] - 2, a[1]); cx.lineWidth = 1.6; cx.strokeStyle = '#0d1b2a'; cx.stroke();
+function roadMi(e, w) {   // entrance -> turns -> pad
+  const pts = (e.path || [[e.lat, e.lon]]).concat([[w.lat, w.lon]]); let m = 0;
+  for (let i = 1; i < pts.length; i++) m += miles(pts[i - 1][0], pts[i - 1][1], pts[i][0], pts[i][1]);
+  return m.toFixed(1);
+}
+function drawEntrance(cx, scr) {
+  let pts, w, dotted = true;
+  if (entW) {                                  // drawing: dropped pins + rubber band to the center pin
+    if (!entPts.length) return; w = entW; pts = entPts.concat([mapCenter()]);
+  } else {
+    w = selectedId && wellById(selectedId); const e = w && hasGPS(w) && entranceOf(w); if (!e) return;
+    pts = (e.path || [[e.lat, e.lon]]).concat([[w.lat, w.lon]]); dotted = !e.path;
+  }
+  const xy = pts.map(p => scr(p[0], p[1]));
+  cx.lineCap = cx.lineJoin = 'round';
+  cx.setLineDash(dotted ? [3, 6] : []); cx.lineWidth = dotted ? 3 : 7; cx.strokeStyle = dotted ? 'rgba(255,255,255,.9)' : 'rgba(13,27,42,.75)';
+  cx.beginPath(); xy.forEach((p, i) => i ? cx.lineTo(...p) : cx.moveTo(...p)); cx.stroke();
+  if (!dotted) { cx.lineWidth = 4; cx.strokeStyle = COLORS.sel; cx.stroke(); }
+  cx.setLineDash([]); cx.lineCap = 'butt'; cx.lineJoin = 'miter';
+  xy.slice(1, entW ? xy.length - 1 : -1).forEach(p => { cx.beginPath(); cx.arc(p[0], p[1], 4.5, 0, 7); cx.fillStyle = '#fff'; cx.fill(); cx.lineWidth = 2; cx.strokeStyle = '#0d1b2a'; cx.stroke(); });
+  const a = xy[0];
+  cx.beginPath(); cx.arc(a[0], a[1], 8, 0, 7); cx.fillStyle = COLORS.sel; cx.fill(); cx.lineWidth = 2.5; cx.strokeStyle = '#fff'; cx.stroke();
+  cx.beginPath(); cx.moveTo(a[0] - 2, a[1] + 4); cx.lineTo(a[0] - 2, a[1] - 4); cx.lineTo(a[0] + 3.5, a[1] - 2); cx.lineTo(a[0] - 2, a[1]); cx.lineWidth = 1.6; cx.strokeStyle = '#0d1b2a'; cx.stroke();
 }
 
 // ------------------------------------------------------------ deep links
@@ -1608,7 +1644,8 @@ function wire() {
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
   renderPlaces(); $('#addPlace').onclick = () => addPlaceFlow();
   renderMyStates(); wireDev();
-  $('#entSave').onclick = () => entranceDone(true); $('#entCancel').onclick = () => entranceDone(false);
+  $('#entDone').onclick = () => entranceDone(true); $('#entCancel').onclick = () => entranceDone(false); $('#entDrop').onclick = entDrop;
+  $('#entUndo').onclick = () => { entPts.pop(); entPaintUI(); };
   $('#stBan').onclick = e => {
     const on = e.target.closest('[data-on]'), x = e.target.closest('[data-x]');
     if (on) { const st = on.dataset.on; S.states = [...new Set([...(S.states || []), st])]; save(); applyStates(); toast(STATES[st] + ' wells on'); }

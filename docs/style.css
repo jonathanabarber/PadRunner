@@ -314,5 +314,6 @@ textarea.text{width:100%;font:inherit;background:var(--bg);color:var(--text);bor
 .entmode .entpin svg{width:44px;height:44px;fill:var(--accent);stroke:#fff;stroke-width:1.3;filter:drop-shadow(0 3px 4px rgba(0,0,0,.5))}
 .entmode .entpin circle{fill:#fff;stroke:none}
 .entmode .entbar{position:absolute;left:12px;right:12px;bottom:16px;display:flex;gap:10px;pointer-events:auto}
-.entmode .entbar .btn{flex:1;padding:14px;font-size:16px}
-body.entmode #legend,body.entmode header.top,body.entmode #updated,body.entmode #stBan,body.entmode .mapctl,body.entmode #results{visibility:hidden}
+.entmode .entbar .btn{flex:1;padding:14px 6px;font-size:16px}
+.entmode .entbar #entUndo{flex:.7}
+body.ent-on #legend,body.ent-on header.top,body.ent-on #updated,body.ent-on #stBan,body.ent-on .mapctl,body.ent-on #results{visibility:hidden}
