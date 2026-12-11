@@ -315,5 +315,23 @@ textarea.text{width:100%;font:inherit;background:var(--bg);color:var(--text);bor
 .entmode .entpin circle{fill:#fff;stroke:none}
 .entmode .entbar{position:absolute;left:12px;right:12px;bottom:16px;display:flex;gap:10px;pointer-events:auto}
 .entmode .entbar .btn{flex:1;padding:14px 6px;font-size:16px}
-.entmode .entbar #entUndo{flex:.7}
-body.ent-on #legend,body.ent-on header.top,body.ent-on #updated,body.ent-on #stBan,body.ent-on .mapctl,body.ent-on #results{visibility:hidden}
+.entmode .entbar .btn{font-size:15px}
+.entmode .entbar .btn:disabled{opacity:.45}
+body.ent-on #legend,body.ent-on header.top,body.ent-on #updated,body.ent-on #stBan,body.ent-on .mapctl>:not(#roadBtn),body.ent-on #results{visibility:hidden}
+
+/* Lease road button: locked pin, unlocked (shackle up, highlighted) while drawing */
+#roadBtn .shk{transition:transform .2s;transform-origin:19.5px 15px}
+#roadBtn.on{background:var(--accent)}
+#roadBtn.on .ico{stroke:#0d1b2a}
+#roadBtn.on .shk{transform:translate(2.2px,-1.6px) rotate(28deg)}
+body.ent-on .mapctl{z-index:21}
+/* Well info: collapsed by default */
+.winfo{margin-top:12px;border-top:1px solid rgba(255,255,255,.08)}
+.winfo>summary{list-style:none;cursor:pointer;padding:12px 2px 4px;font-weight:600;color:#c9d6e3;display:flex;align-items:center;gap:8px}
+.winfo>summary::-webkit-details-marker{display:none}
+.winfo>summary::after{content:'';width:8px;height:8px;border-right:2px solid #8fa7bd;border-bottom:2px solid #8fa7bd;transform:rotate(45deg);margin:-4px 0 0 auto;transition:transform .2s}
+.winfo[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+.entinfo{display:flex;align-items:center;gap:8px;margin:6px 2px 4px;font-size:14px;color:#c9d6e3}
+.entinfo .ico{width:18px;height:18px;stroke:var(--accent);fill:none;stroke-width:2;flex:none}
+.entinfo span{flex:1}
+.entinfo .lnk{background:none;border:0;color:var(--accent);font-size:14px;font-weight:600;padding:4px 6px}

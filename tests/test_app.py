@@ -251,7 +251,7 @@ def run():
                 check(len(st["saved"]) == 1 and len(st["drives"]) == 3 and len(st["history"]) >= 2, "[nokey] saved, drives, history survive reload")
                 # pins under Saved
                 page.click(".tabs button[data-view=map]")
-                page.click("#pinHereBtn"); page.wait_for_selector("#dialog:not(.hidden)")
+                page.evaluate("window.__nwf.newPin(31.99,-102.08)"); page.wait_for_selector("#dialog:not(.hidden)")
                 page.fill("#dlgName", "Turn off FM 1213"); page.click("#dlgSave"); page.wait_for_timeout(300)
                 page.click(".tabs button[data-view=saved]"); page.click("#savedSeg button[data-v=pins]")
                 check(page.locator("#pinList .item").count() == 1, "[nokey] pin listed under Saved > My pins")
@@ -351,7 +351,7 @@ def run():
                 page.fill("#q", ""); page.evaluate("document.querySelector('#results').classList.add('hidden')")
                 old = page.evaluate("(()=>{const w=window.__nwf.wells.find(w=>w.src==='all'&&w.ak==='well'&&w.field); return w&&w.sid})()")
                 page.evaluate(f"window.__nwf.selectWell('{old}', true)"); page.wait_for_timeout(300)
-                txt = page.inner_text("#sheetBody")
+                page.evaluate("window.__nwf.S.infoOpen = true"); page.evaluate(f"window.__nwf.selectWell('{old}')"); page.wait_for_timeout(200); txt = page.inner_text("#sheetBody")
                 check("field" in txt.lower() and "status" in txt.lower() and "active" in txt.lower(), f"[{mode}] older well card shows field + status")
                 page.screenshot(path=f"{SHOTS}/oldwell_{mode}.png")
                 # North Dakota wells from the same standard table
