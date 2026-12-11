@@ -22,16 +22,16 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 54;
+const APP_VER = 55;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
-const STATES = {TX: 'Texas', NM: 'New Mexico', OK: 'Oklahoma', LA: 'Louisiana', ND: 'North Dakota', MT: 'Montana', CA: 'California', PA: 'Pennsylvania', WV: 'West Virginia', OH: 'Ohio', KS: 'Kansas', UT: 'Utah', AK: 'Alaska', IL: 'Illinois', NY: 'New York', MI: 'Michigan', KY: 'Kentucky', FL: 'Florida', SD: 'South Dakota', AB: 'Alberta', SK: 'Saskatchewan', BC: 'British Columbia', MB: 'Manitoba'};
+const STATES = {TX: 'Texas', NM: 'New Mexico', OK: 'Oklahoma', LA: 'Louisiana', ND: 'North Dakota', MT: 'Montana', CA: 'California', PA: 'Pennsylvania', WV: 'West Virginia', OH: 'Ohio', KS: 'Kansas', UT: 'Utah', AK: 'Alaska', IL: 'Illinois', NY: 'New York', MI: 'Michigan', KY: 'Kentucky', FL: 'Florida', SD: 'South Dakota', CO: 'Colorado', WY: 'Wyoming', AB: 'Alberta', SK: 'Saskatchewan', BC: 'British Columbia', MB: 'Manitoba'};
 const CA = new Set(['AB', 'SK', 'BC', 'MB']);                                      // Canadian provinces: UWI instead of API, areas instead of counties
 const ID_LABEL = {AB: 'UWI', SK: 'UWI', BC: 'WA #', MB: 'Licence #'};                 // each province's own well id
 const idLbl = st => ID_LABEL[st] || 'API';
 const coName = (c, st) => `${c || ''}${CA.has(st) ? '' : ' Co.'}${st && st !== 'TX' ? ', ' + st : ''}`;
-const NEAR = {TX: ['NM', 'OK', 'LA'], NM: ['TX', 'OK'], OK: ['TX', 'NM', 'KS'], LA: ['TX'], ND: ['MT', 'SD', 'SK', 'MB'], MT: ['ND', 'SD', 'SK', 'AB'], CA: [], PA: ['WV', 'OH', 'NY'], WV: ['PA', 'OH', 'KY'], OH: ['PA', 'WV', 'KY', 'MI'], KS: ['OK'], UT: [], AK: [], IL: ['KY'], NY: ['PA'], MI: ['OH'], KY: ['IL', 'OH', 'WV'], FL: [], SD: ['ND', 'MT'], AB: ['SK', 'BC'], SK: ['AB', 'MB', 'ND', 'MT'], BC: ['AB'], MB: ['SK', 'ND']};
+const NEAR = {TX: ['NM', 'OK', 'LA'], NM: ['TX', 'OK', 'CO'], OK: ['TX', 'NM', 'KS'], LA: ['TX'], ND: ['MT', 'SD', 'SK', 'MB'], MT: ['ND', 'SD', 'WY', 'SK', 'AB'], CA: [], PA: ['WV', 'OH', 'NY'], WV: ['PA', 'OH', 'KY'], OH: ['PA', 'WV', 'KY', 'MI'], KS: ['OK', 'CO'], UT: ['CO', 'WY'], AK: [], IL: ['KY'], NY: ['PA'], MI: ['OH'], KY: ['IL', 'OH', 'WV'], FL: [], CO: ['WY', 'NM', 'KS', 'UT', 'OK'], WY: ['CO', 'MT', 'SD', 'UT'], SD: ['ND', 'MT', 'WY'], AB: ['SK', 'BC'], SK: ['AB', 'MB', 'ND', 'MT'], BC: ['AB'], MB: ['SK', 'ND']};
 const ST_LIST = Object.keys(STATES);
 // Rough outlines [lat, lon] - good to a few miles, plenty for "which state" and "within 200 mi of the line"
 const POLY = {
@@ -46,6 +46,8 @@ const POLY = {
   WV: [[40.64,-80.52],[39.72,-80.52],[39.72,-79.48],[39.21,-79.48],[39.47,-78.96],[39.69,-78.77],[39.52,-78.35],[39.72,-77.83],[39.32,-77.72],[39.13,-78.03],[39,-78.4],[38.63,-78.96],[38.32,-79.3],[38,-79.95],[37.4,-80.3],[37.37,-81],[37.2,-81.68],[37.54,-82.35],[38,-82.6],[38.42,-82.6],[38.6,-82.2],[39,-81.8],[39.38,-81.36],[39.6,-80.95],[40,-80.73],[40.64,-80.6]],
   OH: [[41.98,-80.52],[40.64,-80.52],[40.6,-80.62],[40,-80.73],[39.6,-80.95],[39.38,-81.36],[39,-81.8],[38.6,-82.2],[38.42,-82.6],[38.6,-83.1],[38.7,-83.7],[39.1,-84.82],[41.7,-84.81],[41.73,-83.45],[41.6,-83],[41.48,-82.5],[41.5,-81.7],[41.98,-80.52]],
   KS: [[40,-102.05],[40,-95.31],[39.85,-94.93],[39.55,-95.1],[39.2,-94.6],[37,-94.62],[37,-102.04]],
+  CO: [[41,-109.05],[41,-102.05],[37,-102.05],[37,-109.05]],
+  WY: [[45,-111.05],[45,-104.05],[41,-104.05],[41,-111.05]],
   UT: [[42,-114.05],[42,-111.05],[41,-111.05],[41,-109.05],[37,-109.05],[37,-114.05]],
   AK: [[71.5,-157],[70.2,-141],[60.2,-141],[59.6,-139.6],[54.6,-130.6],[54.4,-133.4],[57,-136.5],[59,-141.5],[59.8,-147],[59.2,-151.5],[57,-154.5],[55,-159.5],[54.5,-165],[57.5,-158],[58.6,-162],[60,-165.5],[62,-166],[64.4,-168.2],[66,-168.2],[68.9,-166.3],[70.3,-162]],
   IL: [[42.5,-90.64],[42.5,-87.8],[41.76,-87.52],[39.35,-87.53],[38.78,-87.5],[38.4,-87.95],[37.98,-88.03],[37.75,-88.07],[37.47,-88.07],[37,-89.13],[37.3,-89.5],[38.25,-90.37],[38.88,-90.11],[39.25,-90.73],[40,-91.5],[40.63,-91.12],[41.5,-90.6],[41.8,-90.18]],
@@ -70,7 +72,7 @@ function milesToState(la, lo, st) {          // 0 if inside, else miles to the n
   }
   return best;
 }
-const hasData = st => AW.sources ? !!AW.sources[st] : ['TX', 'OK', 'ND', 'CA', 'MT', 'NM', 'LA', 'PA', 'WV', 'OH', 'KS', 'UT', 'AK', 'IL', 'NY', 'MI', 'KY', 'FL', 'SD', 'AB', 'SK', 'BC', 'MB'].includes(st);
+const hasData = st => AW.sources ? !!AW.sources[st] : ['TX', 'OK', 'ND', 'CA', 'MT', 'NM', 'LA', 'PA', 'WV', 'OH', 'KS', 'UT', 'AK', 'IL', 'NY', 'MI', 'KY', 'FL', 'SD', 'CO', 'WY', 'AB', 'SK', 'BC', 'MB'].includes(st);
 const stateOn = st => !S.states || !STATES[st] || S.states.includes(st);
 
 let wells = [], permitWells = [], byId = new Map(), generated = null;
@@ -182,7 +184,7 @@ const CNAME = {'001':'Anderson','003':'Andrews','005':'Angelina','007':'Aransas'
 const AW = {idx: null, ov: null, loaded: new Map(), pending: new Map(), permitApis: new Set(), sIdx: new Map(), used: []};
 const AW_ZOOM = 10;                 // load county files at this zoom and closer; overview dots when further out
 const FILE_LABEL = {ND: 'NDIC file #', LA: 'Serial #', AK: 'AOGCC permit #', AB: 'Licence #', SK: 'Licence #', BC: 'Location', MB: 'Location'};     // state's own well number, shown instead of Well #
-const ST_OF = {'42': 'TX', '33': 'ND', '35': 'OK', '04': 'CA', '25': 'MT', '30': 'NM', '17': 'LA', '37': 'PA', '47': 'WV', '34': 'OH', '15': 'KS', '43': 'UT', '50': 'AK', '12': 'IL', '31': 'NY', '21': 'MI', '16': 'KY', '09': 'FL', '40': 'SD'}, SC_OF = {TX: '42', ND: '33', OK: '35', CA: '04', MT: '25', NM: '30', LA: '17', PA: '37', WV: '47', OH: '34', KS: '15', UT: '43', AK: '50', IL: '12', NY: '31', MI: '21', KY: '16', FL: '09', SD: '40'};
+const ST_OF = {'42': 'TX', '33': 'ND', '35': 'OK', '04': 'CA', '25': 'MT', '30': 'NM', '17': 'LA', '37': 'PA', '47': 'WV', '34': 'OH', '15': 'KS', '43': 'UT', '50': 'AK', '12': 'IL', '31': 'NY', '21': 'MI', '16': 'KY', '09': 'FL', '40': 'SD', '05': 'CO', '49': 'WY'}, SC_OF = {TX: '42', ND: '33', OK: '35', CA: '04', MT: '25', NM: '30', LA: '17', PA: '37', WV: '47', OH: '34', KS: '15', UT: '43', AK: '50', IL: '12', NY: '31', MI: '21', KY: '16', FL: '09', SD: '40', CO: '05', WY: '49'};
 const apiKey = a => { const d = (a || '').replace(/\D/g, ''); return d.length >= 10 ? d.slice(0, 10) : d.length === 8 ? '42' + d : d; };   // SS CCC UUUUU
 const api8 = a => apiKey(a).slice(2);
 const cKey = k10 => (ST_OF[k10.slice(0, 2)] || 'TX') + k10.slice(2, 5);     // '4232948193' -> 'TX329'
@@ -272,7 +274,8 @@ async function awSearch(q) {
   q = q.replace(/#\s*[A-Za-z0-9-]+\s*$/, ' ');                     // "#2H" is a well number, not part of the lease name
   const toks = q.toUpperCase().match(/[A-Z0-9]+/g) || []; const main = toks.filter(t => t.length >= 2 && /^[A-Z]/.test(t)).sort((a, b) => b.length - a.length)[0];
   if (!main) return [];
-  const list = (await awSearchIdx(main.slice(0, 2))).filter(e => stateOn(e[1].slice(0, 2)));
+  const [raw, ops] = await Promise.all([awSearchIdx(main.slice(0, 2)), awSearchIdx('_ops')]);   // entries carry an operator id; names live in _ops
+  const list = raw.filter(e => stateOn(e[1].slice(0, 2))).map(e => typeof e[5] === 'number' ? Object.assign(e.slice(), {5: ops[e[5]] || ''}) : e);
   const words = n => n.toUpperCase().match(/[A-Z0-9]+/g) || [];
   const hits = n => { const ws = words(n); return toks.filter(t => ws.some(x => x.startsWith(t))).length; };
   const exact = list.filter(e => hits(e[0]) === toks.length);
@@ -294,7 +297,7 @@ async function openLease(name, key, wn) {
   const b = AW.idx && AW.idx[key];
   showWellList(`${name}`, `${all.length} wells · ${coName(b ? b[6] : cc, key.slice(0, 2))} · tap the one you want`, all, true);
 }
-const API_RE = /^(?:(42|33|35|04|25|30|17|37|47|34|15|43|50|12|31|21|16|09|40)-?)?(\d{3})-?(\d{5})(?:-?\d{2,4})?$/;     // 42-329-12345, 33-053-10741, 35-037-12345, 04-029-12345, 25-083-21234, 30-025-41234, 17-031-27657, 37-083-02072, 47-103-02760, 34-013-21234, 15-007-20013, 43-047-51234, 50-029-21234, 329-12345
+const API_RE = /^(?:(42|33|35|04|25|30|17|37|47|34|15|43|50|12|31|21|16|09|40|05|49)-?)?(\d{3})-?(\d{5})(?:-?\d{2,4})?$/;     // 42-329-12345, 33-053-10741, 35-037-12345, 04-029-12345, 25-083-21234, 30-025-41234, 17-031-27657, 37-083-02072, 47-103-02760, 34-013-21234, 15-007-20013, 43-047-51234, 50-029-21234, 329-12345
 function apiQuery(q) { const m = q.replace(/\s/g, '').match(API_RE); return m ? {k10: (m[1] || '42') + m[2] + m[3], key: (ST_OF[m[1]] || 'TX') + m[2]} : null; }
 async function findApi(q) {
   const a = apiQuery(q); if (!a) return false;
@@ -1614,7 +1617,7 @@ function renderMyStates() {
     S.states = pick; if (S.stDismiss) delete S.stDismiss[e.target.value]; save(); applyStates();
   };
 }
-const DEV_SPOTS = {'': 'Real GPS', 'Midland, TX': [31.99, -102.08], 'Wichita Falls, TX': [33.91, -98.49], 'Williston, ND': [48.15, -103.62], 'Oklahoma City, OK': [35.47, -97.52], 'Hobbs, NM': [32.70, -103.14], 'Shreveport, LA': [32.52, -93.75], 'Sidney, MT': [47.72, -104.16], 'Bakersfield, CA': [35.37, -119.02], 'Williamsport, PA': [41.24, -77.0], 'Morgantown, WV': [39.63, -79.96], 'Cambridge, OH': [40.03, -81.59], 'Wichita, KS': [37.69, -97.34], 'Vernal, UT': [40.46, -109.53], 'Deadhorse, AK': [70.2, -148.46], 'Mt. Vernon, IL': [38.32, -88.9], 'Olean, NY': [42.08, -78.43], 'Traverse City, MI': [44.76, -85.62], 'Glasgow, KY': [37.0, -85.91], 'Jay, FL': [30.95, -87.15], 'Buffalo, SD': [45.58, -103.55], 'Grande Prairie, AB': [55.17, -118.8], 'Estevan, SK': [49.14, -102.99], 'Fort St. John, BC': [56.25, -120.85], 'Virden, MB': [49.85, -100.93]};
+const DEV_SPOTS = {'': 'Real GPS', 'Midland, TX': [31.99, -102.08], 'Wichita Falls, TX': [33.91, -98.49], 'Williston, ND': [48.15, -103.62], 'Oklahoma City, OK': [35.47, -97.52], 'Hobbs, NM': [32.70, -103.14], 'Shreveport, LA': [32.52, -93.75], 'Sidney, MT': [47.72, -104.16], 'Bakersfield, CA': [35.37, -119.02], 'Williamsport, PA': [41.24, -77.0], 'Morgantown, WV': [39.63, -79.96], 'Cambridge, OH': [40.03, -81.59], 'Wichita, KS': [37.69, -97.34], 'Vernal, UT': [40.46, -109.53], 'Deadhorse, AK': [70.2, -148.46], 'Mt. Vernon, IL': [38.32, -88.9], 'Olean, NY': [42.08, -78.43], 'Traverse City, MI': [44.76, -85.62], 'Glasgow, KY': [37.0, -85.91], 'Jay, FL': [30.95, -87.15], 'Buffalo, SD': [45.58, -103.55], 'Greeley, CO': [40.42, -104.71], 'Gillette, WY': [44.29, -105.5], 'Grande Prairie, AB': [55.17, -118.8], 'Estevan, SK': [49.14, -102.99], 'Fort St. John, BC': [56.25, -120.85], 'Virden, MB': [49.85, -100.93]};
 function wireDev() {
   const ver = $('#verTap'); if (!ver) return; ver.textContent = 'PadRunner v' + APP_VER;
   let taps = 0, tT = 0;
