@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 47;
+const APP_VER = 48;
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
 const STATES = {TX: 'Texas', NM: 'New Mexico', OK: 'Oklahoma', LA: 'Louisiana', ND: 'North Dakota', MT: 'Montana', CA: 'California', PA: 'Pennsylvania', WV: 'West Virginia', OH: 'Ohio', KS: 'Kansas', UT: 'Utah', AK: 'Alaska', IL: 'Illinois', NY: 'New York', MI: 'Michigan', KY: 'Kentucky', FL: 'Florida', SD: 'South Dakota', AB: 'Alberta', SK: 'Saskatchewan', BC: 'British Columbia', MB: 'Manitoba'};
 const CA = new Set(['AB', 'SK', 'BC', 'MB']);                                      // Canadian provinces: UWI instead of API, areas instead of counties
@@ -90,7 +90,7 @@ const distTo = w => myPos && hasGPS(w) ? miles(myPos.lat, myPos.lon, w.lat, w.lo
 const fmtMi = m => m == null ? '' : m < 10 ? m.toFixed(1) + ' mi' : Math.round(m) + ' mi';
 const fmtLL = (a, b) => `${a.toFixed(6)}, ${b.toFixed(6)}`;
 const money = v => '$' + v.toLocaleString(undefined, {minimumFractionDigits: 0, maximumFractionDigits: 0});
-function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), 2400); }
+function toast(t, ms) { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('show'), ms || 2400); }
 async function copy(t, label) { try { await navigator.clipboard.writeText(t); toast((label || 'Copied') + ' ✓'); } catch { toast('Copy not allowed here'); } }
 const title = w => w.lease ? `${w.lease}${w.well_no ? ' #' + w.well_no : ''}` : w.api ? `${idLbl(w.state)} ${w.api}${w.well_no ? ' · #' + w.well_no : ''}` : 'Unnamed lease';
 function kindOf(w) {
@@ -661,6 +661,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && we
 // Navigate tapped: log per the saved choice, or ask once.
 function onNavigate(id, url, e) {
   logVisit(id, 'nav');
+  if (entranceOf(wellById(id))) { S.lastNav = {id, at: Date.now(), shown: 0}; save(); }   // lease-road hand-off when they come back
   if (window.onNavigateWell) onNavigateWell(id);   // Teams: job -> en route
   if (S.driveAuto === 'always' || S.driveAuto === 'round') { logTrip(id, S.driveAuto === 'round'); return; }
   if (S.driveAuto === 'off' || Date.now() < (S.driveAskAfter || 0)) return;
@@ -1196,6 +1197,7 @@ function onPosition(p) {
   const c = p.coords;
   myPos = {lat: c.latitude, lon: c.longitude, acc: c.accuracy, t: Date.now()};
   MapView.setMe(myPos);
+  leaseRoadHandoff();
   if (centerNext) { centerNext = false; MapView.focus(myPos.lat, myPos.lon, 13); }
   if (S.autoArrive && (c.accuracy || 0) < 80 && (c.speed == null || c.speed < 4)) {
     let best = null, bd = 0.12;                           // ~200 m from the wellhead, stopped or crawling
@@ -1531,6 +1533,22 @@ function drawEntrance(cx, scr) {
   const a = xy[0];
   cx.beginPath(); cx.arc(a[0], a[1], 8, 0, 7); cx.fillStyle = COLORS.sel; cx.fill(); cx.lineWidth = 2.5; cx.strokeStyle = '#fff'; cx.stroke();
   cx.beginPath(); cx.moveTo(a[0] - 2, a[1] + 4); cx.lineTo(a[0] - 2, a[1] - 4); cx.lineTo(a[0] + 3.5, a[1] - 2); cx.lineTo(a[0] - 2, a[1]); cx.lineWidth = 1.6; cx.strokeStyle = '#0d1b2a'; cx.stroke();
+}
+
+// Back from Google/Apple Maps near the entrance: show the lease road with the blue dot
+function leaseRoadHandoff() {
+  const n = S.lastNav; if (!n || n.shown || !myPos || Date.now() - n.at > 8 * HOUR || entW) return;
+  const w = wellById(n.id), e = w && entranceOf(w); if (!e) return;
+  const pts = (e.path || [[e.lat, e.lon]]).concat([[w.lat, w.lon]]);
+  const near = pts.some(p => miles(myPos.lat, myPos.lon, p[0], p[1]) < 0.3);
+  if (!near) return;
+  n.shown = 1; save();
+  selectWell(w.sid, false); sheetPeek($('#sheet'), true);
+  let la0 = myPos.lat, la1 = myPos.lat, lo0 = myPos.lon, lo1 = myPos.lon;
+  pts.forEach(p => { la0 = Math.min(la0, p[0]); la1 = Math.max(la1, p[0]); lo0 = Math.min(lo0, p[1]); lo1 = Math.max(lo1, p[1]); });
+  const span = Math.max(la1 - la0, (lo1 - lo0) * Math.cos(la0 * Math.PI / 180), 0.002);
+  MapView.focus((la0 + la1) / 2, (lo0 + lo1) / 2, Math.max(13, Math.min(18, Math.floor(Math.log2(300 / span)))), false);
+  toast(e.path ? 'Follow the orange road to the pad' : "You're at the lease road entrance · the pad is up the dotted line", 6000);
 }
 
 // ------------------------------------------------------------ deep links
