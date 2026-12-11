@@ -335,3 +335,7 @@ body.ent-on .mapctl{z-index:21}
 .entinfo .ico{width:18px;height:18px;stroke:var(--accent);fill:none;stroke-width:2;flex:none}
 .entinfo span{flex:1}
 .entinfo .lnk{background:none;border:0;color:var(--accent);font-size:14px;font-weight:600;padding:4px 6px}
+/* Right-side map buttons a little smaller so an open well card doesn't clip them */
+.mapctl{gap:8px}
+.mapctl .iconbtn.round{width:42px;height:42px}
+.mapctl .iconbtn.round .ico{width:20px;height:20px}
