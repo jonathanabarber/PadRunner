@@ -11,6 +11,22 @@ from std import read, STATUSES, TYPES
 KCH = {"well": "w", "swd": "s", "ws": "v", "oth": "o", "plug": "p", "orphan": "x"}
 SRC_RANK = {"TX_wells": 0, "TX_permits": 1}            # first = base record, later ones fill blanks
 WORD = re.compile(r"[A-Z][A-Z0-9]+")     # words that start with a letter (names, not section numbers)
+NOISE = {"ET", "AL", "HZ", "NO", "OF", "THE", "AND", "DD", "DIR"}      # too common to be worth an index entry
+DLS_TOK = re.compile(r"^[A-Z]?\d{1,3}[A-Z]?-\d{1,2}-\d{1,3}-\d{1,2}(?:W\d)?$")
+
+def ca_lease(name):
+    """Canadian well names end in the land location ('PINE CLIFF CADILLAC 8-27-10-12'): the part before it is the lease,
+    the location is the well number. -> (lease, well_no); unchanged when there is no location."""
+    t = (name or "").split()
+    i = max((j for j, w in enumerate(t) if DLS_TOK.match(w.upper())), default=-1)
+    if i < 1:                                   # '595433 AVON HILL 1 30 30 22': location written with spaces
+        n = 0
+        while n < len(t) and t[len(t) - 1 - n].isdigit(): n += 1
+        if n >= 3 and len(t) - n >= 1: return " ".join(t[:len(t) - n]), " ".join(t[len(t) - n:])
+        return name, ""
+    k = i
+    while k > 1 and (t[k - 1].isdigit() or t[k - 1].upper() in ("HZ", "DD", "DIR", "VERT", "NO.", "NO")): k -= 1
+    return " ".join(t[:k]).strip(" ,"), " ".join(t[k:])
 
 def ym(d):
     d = (d or "").replace("-", "")
@@ -51,12 +67,17 @@ def main():
         by_cty[(r["state"], r["county_code"])].append(r)
     for d in ("c", "s"): shutil.rmtree(os.path.join(a.out, d), ignore_errors=True); os.makedirs(os.path.join(a.out, d))
     index, ov, search = {}, collections.Counter(), collections.defaultdict(list)
+    OPS = {}                                     # operator name -> id; search entries carry the id, names go in s/_ops.json
     kinds = collections.Counter()
     for (st, cc), rows in sorted(by_cty.items()):
         key = st + cc
         L, O, F = {}, {}, {}
         ix = lambda d, v: d.setdefault(v or "", len(d))
         out, leases = [], {}
+        if st in CA:
+            for r in rows:
+                if not r["well_no"]:
+                    r["lease"], r["well_no"] = ca_lease(r["lease"] or r["name"])
         rows.sort(key=lambda r: (r["lease"], r["well_no"], r["api"]))
         for r in rows:
             k = r["kind"] or "well"; kinds[(st, k)] += 1
@@ -86,8 +107,9 @@ def main():
         index[key] = [round(min(las), 4), round(min(los), 4), round(max(las), 4), round(max(los), 4), len(out),
                       sum(1 for x in out if x[3] != "p"), cname, st]
         for nm, (n, la, lo, op, live) in leases.items():
-            for p in {t[:2] for t in WORD.findall(nm.upper())}:
-                search[p].append([nm, key, n, round(la, 4), round(lo, 4), op, live])
+            ws = WORD.findall(nm.upper())
+            for p in {t[:2] for t in ws if t not in NOISE} or {t[:2] for t in ws}:
+                search[p].append([nm, key, n, round(la, 4), round(lo, 4), OPS.setdefault(op or "", len(OPS)), live])
     with open(os.path.join(a.out, "c", "index.json"), "w") as f: json.dump(index, f, separators=(",", ":"))
     sources = {}
     for m in sorted(glob.glob(os.path.join(a.std, "*.meta.json"))):
@@ -99,6 +121,7 @@ def main():
     for p, lst in search.items():
         lst.sort(key=lambda e: (-e[6], e[0]))
         with open(os.path.join(a.out, "s", p + ".json"), "w") as f: json.dump(lst, f, separators=(",", ":"))
+    with open(os.path.join(a.out, "s", "_ops.json"), "w") as f: json.dump(list(OPS), f, separators=(",", ":"))
     print(f"{len(index)} counties, {sum(v[4] for v in index.values())} wells, {len(search)} search files", file=sys.stderr)
     print("kinds:", dict(sorted(kinds.items())), file=sys.stderr)
 

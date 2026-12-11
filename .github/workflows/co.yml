@@ -1,0 +1,31 @@
+name: Colorado wells (nightly)
+on:
+  schedule: [{ cron: "43 18 * * *" }]
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: padrunner-data, cancel-in-progress: false }
+jobs:
+  co:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pyogrio
+      - name: Download (free, public)
+        run: |
+          mkdir -p co_raw
+          curl -fsSL -m 300 -A "PadRunner (github.com/jonathanabarber/PadRunner)" -D co_raw/headers.txt -o co_raw/WELLS_SHP.ZIP https://ecmc.state.co.us/documents/data/downloads/gis/WELLS_SHP.ZIP
+          grep -i '^last-modified:' co_raw/headers.txt | tail -1 | cut -d' ' -f2- | tr -d '\r' > co_raw/last_modified.txt || true
+      - name: Standard well table + app files
+        run: |
+          python ingest/std_co.py co_raw/WELLS_SHP.ZIP "$(cat co_raw/last_modified.txt)"
+          python ingest/build_app.py
+      - name: Save changes
+        run: |
+          git config user.name padrunner-bot; git config user.email actions@users.noreply.github.com
+          git add -A data/standard docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Colorado wells $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push && break; sleep 15; done
