@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 53;
+const APP_VER = 54;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -1001,6 +1001,7 @@ function padMates(w) {
     .sort((a, b) => title(a).localeCompare(title(b), undefined, {numeric: true}));
 }
 function pickWell(id) {
+  if (entW) return;   // drawing a lease road: map taps don't switch wells
   const w = wellById(id); if (!w) return;
   // Only list the pad when the dots overlap on screen at this zoom. Zoomed in far enough to tell them apart = open the one tapped.
   const ppm = MapView.pxPerMile ? MapView.pxPerMile() : 0;
@@ -1056,7 +1057,7 @@ function openSheet(sel, keepPeek) {
 const cardTucked = () => { const el = $('#sheet'); return el.classList.contains('open') && el.classList.contains('peek'); };
 // Card can be tucked down to a small tab (tap the handle or swipe down on it), and pulled back up the same way.
 // Tapping empty map keeps the selected well: the card just tucks down. Only picking another well (or swiping the tab away) clears it.
-function mapTapEmpty() { const sh = $('#sheet'); if (selectedId && sh.classList.contains('open')) sheetPeek(sh, true); else closeSheets(); }
+function mapTapEmpty() { if (entW) return; const sh = $('#sheet'); if (selectedId && sh.classList.contains('open')) sheetPeek(sh, true); else closeSheets(); }
 function sheetPeek(el, on) { el.classList.toggle('peek', on); if (on) el.scrollTop = 0; }
 [$('#sheet')].forEach(el => {
   const g = el.querySelector('.grab'); if (!g) return;
@@ -1488,7 +1489,8 @@ function entPaintUI() {
 function mapCenter() { const v = MapView.bounds(); return [+((v.n + v.s) / 2).toFixed(6), +((v.e + v.w) / 2).toFixed(6)]; }
 function entranceMode(w) {
   entW = w; entPts = []; const e = entranceOf(w);
-  closeSheets(); $('#entMode').classList.remove('hidden'); document.body.classList.add('ent-on');
+  $$('.sheet').forEach(sh => { sh.classList.remove('open'); sh.setAttribute('aria-hidden', 'true'); });   // hide the card but keep the well highlighted
+  $('#entMode').classList.remove('hidden'); document.body.classList.add('ent-on');
   MapView.focus(e ? e.lat : w.lat, e ? e.lon : w.lon, 16, false);
   entPaintUI();
 }
