@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
-<link rel="stylesheet" href="style.css?v=45">
+<link rel="stylesheet" href="style.css?v=46">
 <script src="config.js"></script>
 </head>
 <body>
@@ -50,6 +50,11 @@
       </div>
             <div id="updated" class="updated"></div>
             <div id="stBan" class="stban hidden"></div>
+      <div id="entMode" class="entmode hidden">
+        <div class="enttop">Move the map so the pin sits where the <b>lease road leaves the highway</b></div>
+        <div class="entpin"><svg viewBox="0 0 24 24"><path d="M12 22s-7-7.2-7-12.5a7 7 0 1114 0C19 14.8 12 22 12 22z"/><circle cx="12" cy="9.5" r="2.6"/></svg></div>
+        <div class="entbar"><button id="entCancel" class="btn">Cancel</button><button id="entSave" class="btn primary">Save entrance</button></div>
+      </div>
       <div id="demoTag" class="demotag hidden">Demo · made-up wells · plain map (satellite needs Google key)</div>
     </section>
 
@@ -191,7 +196,7 @@
   <div id="viewer" class="viewer hidden"><img id="viewerImg" alt="Fuel receipt"><button class="iconbtn round" id="viewerClose" aria-label="Close">✕</button></div>
   <div id="toast" class="toast"></div>
 </div>
-<script src="app.js?v=45"></script>
-  <script src="team-ui.js?v=45"></script>
+<script src="app.js?v=46"></script>
+  <script src="team-ui.js?v=46"></script>
 </body>
 </html>

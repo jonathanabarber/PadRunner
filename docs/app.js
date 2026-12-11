@@ -12,7 +12,7 @@ const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', or
 // ------------------------------------------------------------ saved state (this phone only)
 const KEY = 'nwf.v1';
 const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', history: [], drives: [], profile: {}, showLateral: false,
-  rateOverride: null, reportRange: 'month', autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveFrom: 'here', arriveBy: '06:00',
+  rateOverride: null, reportRange: 'month', autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveFrom: 'here', arriveBy: '06:00', entrances: {},
   filters: {days: 0, hide: {oth: true, plug: true}, horiz: false, op: '', county: ''}}, load());
 if (!S.filters.hide) { S.filters.hide = {}; delete S.filters.type; delete S.filters.spud; }   // older saves
 if (!S.othDefault) { S.filters.hide.oth = true; S.othDefault = 1; }
@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 45;
+const APP_VER = 46;
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
 const STATES = {TX: 'Texas', NM: 'New Mexico', OK: 'Oklahoma', LA: 'Louisiana', ND: 'North Dakota', MT: 'Montana', CA: 'California', PA: 'Pennsylvania', WV: 'West Virginia', OH: 'Ohio', KS: 'Kansas', UT: 'Utah', AK: 'Alaska', IL: 'Illinois', NY: 'New York', MI: 'Michigan', KY: 'Kentucky', FL: 'Florida', SD: 'South Dakota', AB: 'Alberta', SK: 'Saskatchewan', BC: 'British Columbia', MB: 'Manitoba'};
 const CA = new Set(['AB', 'SK', 'BC', 'MB']);                                      // Canadian provinces: UWI instead of API, areas instead of counties
@@ -145,6 +145,16 @@ async function loadData(manual) {
     toast('Could not load well data' + (navigator.onLine ? '' : ' (offline)'));
   }
 }
+// Lease-road entrance: where the dirt road leaves the highway. Navigate / drive times go there instead of the pad.
+// Saved per well; other wells on the same pad (within ~250 yd) share it.
+function entranceOf(w) {
+  if (!w || !S.entrances) return null;
+  const e = S.entrances[w.sid]; if (e) return e;
+  if (!hasGPS(w)) return null;
+  for (const k in S.entrances) { const x = S.entrances[k]; if (x.wlat != null && miles(w.lat, w.lon, x.wlat, x.wlon) < 0.15) return x; }
+  return null;
+}
+const navTarget = w => { const e = entranceOf(w); return e ? {lat: e.lat, lon: e.lon, sid: w.sid} : w; };
 const wellById = id => byId.get(id) || wells.find(w => w.sid === id)
   || (/^A\d{10}$/.test(id) && AW.loaded.get(cKey(id.slice(1)))?.find(w => w.sid === id))   // county just loaded, map list not merged yet
   || S.saved[id]?.snap || S.history.find(h => h.sid === id)?.snap
@@ -508,6 +518,7 @@ async function routeTime(o, w, depart) {
 // Alarm hand-off works on Android. Chrome's "Desktop site" hides Android from the user agent, so: any touch device that isn't iOS.
 const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
 const ICO = {
+  flag: '<svg viewBox="0 0 24 24" class="ico"><path d="M6 21V4M6 4.5h11l-2.5 3.5L17 11.5H6"/></svg>',
   doc: '<svg viewBox="0 0 24 24" class="ico"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5M9 12h6M9 15.5h6M9 9h2.5"/></svg>',
   sheet: '<svg viewBox="0 0 24 24" class="ico"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17M3.5 14.5h17M9.5 4v16"/></svg>',
   cam2: '<svg viewBox="0 0 24 24" class="ico"><path d="M3.5 8h4l1.7-2.5h5.6L16.5 8h4v11h-17z"/><circle cx="12" cy="13.3" r="3.4"/></svg>',
@@ -551,11 +562,12 @@ async function calcArrive(w) {
   const o = S.leaveFrom === 'here' ? await getOrigin() : S.places.find(p => p.id === S.leaveFrom);
   if (my !== arrSeq) return;
   if (!o) { out.innerHTML = '<span class="muted">Turn on location or pick a saved spot</span>'; return; }
-  const key = `${o.lat.toFixed(3)},${o.lon.toFixed(3)}|${w.sid}|${new Date(arrive).getHours()}`;
+  const dst = navTarget(w);
+  const key = `${o.lat.toFixed(3)},${o.lon.toFixed(3)}|${dst.lat.toFixed(4)},${dst.lon.toFixed(4)}|${new Date(arrive).getHours()}`;
   let r = routeCache.get(key);
   if (!r) {
-    const mi = miles(o.lat, o.lon, w.lat, w.lon) * 1.3; paintLeave(w, arrive, {min: Math.ceil(mi / 50 * 60), mi: +mi.toFixed(1), src: 'est'}, true);
-    r = await routeTime(o, w, arrive - 2 * HOUR); if (my !== arrSeq) return;
+    const mi = miles(o.lat, o.lon, dst.lat, dst.lon) * 1.3; paintLeave(w, arrive, {min: Math.ceil(mi / 50 * 60), mi: +mi.toFixed(1), src: 'est'}, true);
+    r = await routeTime(o, dst, arrive - 2 * HOUR); if (my !== arrSeq) return;
     if (r.src === 'google') routeCache.set(key, r);
   }
   paintLeave(w, arrive, r, false);
@@ -913,7 +925,7 @@ function selectWell(id, fly) {
   selectedId = id; showView('map');
   if (fly && hasGPS(w)) MapView.focus(w.lat, w.lon, 14, !cardTucked());
   MapView.refresh();
-  const saved = !!S.saved[id], note = S.notes[id], d = distTo(w), k = kindOf(w), vis = visitsOf(id);
+  const saved = !!S.saved[id], note = S.notes[id], d = distTo(w), k = kindOf(w), vis = visitsOf(id), ent = entranceOf(w);
   let lateral = '';
   if (w.horiz && w.blat != null) { const ft = miles(w.lat, w.lon, w.blat, w.blon) * 5280; lateral = ` · lateral ~${ft >= 5280 ? (ft / 5280).toFixed(1) + ' mi' : Math.round(ft).toLocaleString() + ' ft'}`; }
   $('#sheetBody').innerHTML = `
@@ -922,9 +934,11 @@ function selectWell(id, fly) {
     ${k === 'orphan' ? '<p class="orphannote">Orphan well: operator has been delinquent with the RRC for 12+ months. May be unmaintained; use caution on location.</p>' : ''}
     ${vis.length ? `<p class="visits">Visited ${vis.length}× · last ${dayLabel(vis[0].at).toLowerCase()}</p>` : ''}
     <div class="big">
-      ${hasGPS(w) ? `<a class="btn primary nav" id="bNav" href="${navURL(w.lat, w.lon)}" target="_blank" rel="noopener">➤ Navigate</a>` : '<button class="btn nav" disabled>No GPS yet</button>'}
+      ${hasGPS(w) ? `<a class="btn primary nav" id="bNav" href="${navURL(navTarget(w).lat, navTarget(w).lon)}" target="_blank" rel="noopener">➤ Navigate</a>` : '<button class="btn nav" disabled>No GPS yet</button>'}
       <button class="btn icoon${saved ? ' saved' : ''}" id="bSave" aria-label="${saved ? 'Saved' : 'Save'}">${ICO.star}</button>
     </div>
+    ${hasGPS(w) ? (ent ? `<div class="entline">${ICO.flag}<span>Navigate goes to the <b>lease road entrance</b></span><button class="lnk" id="bEnt">Move</button><button class="lnk" id="bEntX">Remove</button></div>`
+      : `<div class="entline off"><button class="lnk" id="bEnt">${ICO.flag}Set lease road entrance</button></div>`) : ''}
     ${hasGPS(w) ? `<div class="arrive" id="arrBox">
       <div class="arrin"><label><small>Arrive by</small><input id="arrTime" type="time" value="${S.arriveBy || '06:00'}"></label>
         <label><small>Leaving from</small><select id="arrFrom">${placeOpts(S.leaveFrom)}</select></label></div>
@@ -957,9 +971,11 @@ function selectWell(id, fly) {
     </div>`;
   const nav = $('#bNav'); if (nav) nav.addEventListener('click', e => onNavigate(id, nav.href, e));
   if (hasGPS(w)) bindArrive(w);
+  if ($('#bEnt')) $('#bEnt').onclick = () => entranceMode(w);
+  if ($('#bEntX')) $('#bEntX').onclick = () => { for (const k in S.entrances) if (S.entrances[k] === ent) delete S.entrances[k]; save(); selectWell(id); toast('Entrance removed · Navigate goes to the pad'); };
   $('#bSave').onclick = () => { if (S.saved[id]) delete S.saved[id]; else S.saved[id] = {at: Date.now(), snap: snapOf(w)}; save(); renderSaved(); selectWell(id); toast(S.saved[id] ? 'Saved' : 'Removed from saved'); };
   $('#bShare').onclick = () => {
-    const send = withNote => share(`${title(w)} (${w.operator})`, `${title(w)}\n${w.operator}\n${idLbl(w.state)} ${w.api || '—'}${withNote ? `\nNote: ${note}` : ''}${hasGPS(w) ? `\n${fmtLL(w.lat, w.lon)}\nDirections: https://www.google.com/maps/search/?api=1&query=${w.lat},${w.lon}` : ''}\n\nOpen in PadRunner: ${SHARE_BASE}#w=${encodeURIComponent(id)}`);
+    const send = withNote => share(`${title(w)} (${w.operator})`, `${title(w)}\n${w.operator}\n${idLbl(w.state)} ${w.api || '—'}${withNote ? `\nNote: ${note}` : ''}${hasGPS(w) ? `\n${fmtLL(w.lat, w.lon)}\n${ent ? `Directions to lease road: https://www.google.com/maps/dir/?api=1&destination=${ent.lat},${ent.lon}` : `Directions: https://www.google.com/maps/search/?api=1&query=${w.lat},${w.lon}`}` : ''}\n\nOpen in PadRunner: ${SHARE_BASE}#w=${encodeURIComponent(id)}`);
     if (!note) return send(false);
     openForm({title: 'Share your note too?', html: `<p class="muted" style="margin:0">Your note on this well:</p><p style="white-space:pre-wrap;margin:8px 0 0">${esc(note)}</p>`,
       save: 'With note', onSave: () => { send(true); }, del: 'Share without', onDelete: () => send(false)});
@@ -1277,6 +1293,7 @@ const GoogleMapView = (() => {
       const lab = lateralLabel(lw); cx.font = '600 12px system-ui'; const tw = cx.measureText(lab).width, lx = b[0] + 10, ly = b[1] + 4;
       cx.fillStyle = 'rgba(13,27,42,.9)'; cx.fillRect(lx - 6, ly - 14, tw + 12, 20); cx.fillStyle = '#fff'; cx.fillText(lab, lx, ly);
     }
+    drawEntrance(cx, (la, lo) => { const [x, y] = world(la, lo); return [x * v.sc - v.ox, y * v.sc - v.oy]; });
     if (v.z < AW_ZOOM) drawOverview(cx, v.sc, v.ox, v.oy, cw, ch);
     // plain dots batched by colour (one path per colour = fast); selected/saved drawn individually on top
     let nVis = 0;
@@ -1392,6 +1409,7 @@ const CanvasMapView = (() => {
       cx.font = '600 12px system-ui'; const tw = cx.measureText(lab).width, lx = b[0] + 10, ly = b[1] + 4;
       cx.fillStyle = 'rgba(13,27,42,.9)'; cx.fillRect(lx - 6, ly - 14, tw + 12, 20); cx.fillStyle = '#fff'; cx.fillText(lab, lx, ly);
     }
+    drawEntrance(cx, scr);
     const r0 = z >= 18 ? 6 : z >= 12 ? 7 : z >= 10 ? 5.5 : z >= 7 ? 4.5 : 3.6;
     vis.slice().sort((a, b) => (a.sid === selectedId) - (b.sid === selectedId) || !!S.saved[a.sid] - !!S.saved[b.sid]).forEach(w => {
       const [x, y] = scr(w.lat, w.lon); if (x < -10 || y < -10 || x > W + 10 || y > H + 10) return;
@@ -1449,6 +1467,35 @@ const CanvasMapView = (() => {
 })();
 const hasKey = !!CFG.googleMapsApiKey && !CFG.googleMapsApiKey.startsWith('PASTE');
 const MapView = hasKey ? GoogleMapView : CanvasMapView;
+
+// ------------------------------------------------------------ lease-road entrance: pan the map under a fixed pin
+let entW = null;
+function entranceMode(w) {
+  entW = w; const e = entranceOf(w);
+  closeSheets(); $('#entMode').classList.remove('hidden'); document.body.classList.add('entmode');
+  MapView.focus(e ? e.lat : w.lat, e ? e.lon : w.lon, 16, false);
+}
+function entranceDone(ok) {
+  const w = entW; entW = null; $('#entMode').classList.add('hidden'); document.body.classList.remove('entmode');
+  if (!w) return;
+  if (ok) {
+    const v = MapView.bounds(), lat = +((v.n + v.s) / 2).toFixed(6), lon = +((v.e + v.w) / 2).toFixed(6);
+    const far = miles(w.lat, w.lon, lat, lon);
+    if (far > 15) { toast('That spot is ' + Math.round(far) + ' mi from the well. Move the pin closer.'); entW = w; $('#entMode').classList.remove('hidden'); document.body.classList.add('entmode'); return; }
+    for (const k in S.entrances) if (S.entrances[k] === entranceOf(w)) delete S.entrances[k];
+    S.entrances[w.sid] = {lat, lon, wlat: w.lat, wlon: w.lon, at: Date.now()}; save();
+    toast('Entrance saved · Navigate now goes to the lease road');
+  }
+  selectWell(w.sid, true);
+}
+function drawEntrance(cx, scr) {   // dotted line from entrance to the selected well + a flag
+  const w = selectedId && wellById(selectedId), e = w && hasGPS(w) && entranceOf(w); if (!e) return;
+  const a = scr(e.lat, e.lon), b = scr(w.lat, w.lon);
+  cx.setLineDash([3, 6]); cx.lineCap = 'round'; cx.lineWidth = 3; cx.strokeStyle = 'rgba(255,255,255,.9)';
+  cx.beginPath(); cx.moveTo(...a); cx.lineTo(...b); cx.stroke(); cx.setLineDash([]); cx.lineCap = 'butt';
+  cx.beginPath(); cx.arc(a[0], a[1], 7, 0, 7); cx.fillStyle = COLORS.sel; cx.fill(); cx.lineWidth = 2.5; cx.strokeStyle = '#fff'; cx.stroke();
+  cx.beginPath(); cx.moveTo(a[0] - 2, a[1] + 3); cx.lineTo(a[0] - 2, a[1] - 4); cx.lineTo(a[0] + 3, a[1] - 2); cx.lineTo(a[0] - 2, a[1]); cx.lineWidth = 1.6; cx.strokeStyle = '#0d1b2a'; cx.stroke();
+}
 
 // ------------------------------------------------------------ deep links
 function openFromHash() { const m = location.hash.match(/^#w=(.+)$/); if (!m) return; const id = decodeURIComponent(m[1]);
@@ -1561,6 +1608,7 @@ function wire() {
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
   renderPlaces(); $('#addPlace').onclick = () => addPlaceFlow();
   renderMyStates(); wireDev();
+  $('#entSave').onclick = () => entranceDone(true); $('#entCancel').onclick = () => entranceDone(false);
   $('#stBan').onclick = e => {
     const on = e.target.closest('[data-on]'), x = e.target.closest('[data-x]');
     if (on) { const st = on.dataset.on; S.states = [...new Set([...(S.states || []), st])]; save(); applyStates(); toast(STATES[st] + ' wells on'); }
@@ -1614,5 +1662,5 @@ loadData();
 if (!S.onboarded && !navigator.webdriver) setTimeout(welcome, 600);   // first open: pick states from GPS
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 window.PR = {$, $$, esc, S, save, openForm, toast, selectWell, wellById, title, hasGPS, showView, MapView, share};   // helpers for team-ui.js
-window.__nwf = {S, AW, STATES, welcome, applyStates, stateAt, milesToState, stateBanner, viewStates, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, AW, entranceMode, entranceDone, entranceOf, STATES, welcome, applyStates, stateAt, milesToState, stateBanner, viewStates, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();
