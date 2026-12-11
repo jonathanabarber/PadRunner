@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 rm -rf www && mkdir -p www
-for f in index.html app.js style.css config.js team.js team-ui.js icon.svg manifest.webmanifest; do cp "../docs/$f" www/; done
+for f in index.html app.js style.css config.js team.js team-ui.js icon.svg icon-192.png manifest.webmanifest; do cp "../docs/$f" www/; done
 python3 - <<'PY'
 p = 'www/index.html'; s = open(p).read()
 tag = '<script>window.PR_DATA = "https://jonathanabarber.github.io/PadRunner/";</script>\n'
