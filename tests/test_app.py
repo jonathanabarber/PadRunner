@@ -324,7 +324,7 @@ def run():
             page.screenshot(path=f"{SHOTS}/report_{mode}.png")
             with page.context.expect_page() as pop:
                 page.click("#rpPdf")
-            rp = pop.value; rp.wait_for_function("document.title.startsWith('Drive report')", timeout=8000)
+            rp = pop.value; rp.wait_for_function("document.title.startsWith('Mileage log')", timeout=8000)
             body = rp.inner_text("body")
             check("OCT WELL 2" in body and "NOV WELL" not in body and "Fuel receipts" in body, f"[{mode}] printable report lists only the picked dates + receipts")
             rp.screenshot(path=f"{SHOTS}/report_pdf_{mode}.png", full_page=True); rp.close()

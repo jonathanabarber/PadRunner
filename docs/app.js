@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 58;
+const APP_VER = 59;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -913,39 +913,73 @@ function exportDrives() {
     },
     onSave: () => true});
 }
+// Store app: WebView can't download or open pop-ups, so files go through Android's share sheet / print dialog
+const capP = n => NATIVE && window.Capacitor.Plugins && window.Capacitor.Plugins[n];
+async function nativeShareFile(blob, name) {
+  const FS = capP('Filesystem'), SH = capP('Share'); if (!FS || !SH) return false;
+  const data = (await blobURL64(blob)).split(',')[1] || '';
+  const r = await FS.writeFile({path: name, data, directory: 'CACHE'});
+  try { await SH.share({title: name, files: [r.uri], dialogTitle: 'Send or save ' + name}); }
+  catch (e) { if (!/cancel/i.test(String(e && e.message))) throw e; }
+  return true;
+}
 async function shareOrDownload(blob, name) {
+  if (NATIVE) { try { if (await nativeShareFile(blob, name)) return; } catch (e) { toast('Could not share the file'); return; } }
   try { const file = new File([blob], name, {type: blob.type}); if (navigator.canShare && navigator.canShare({files: [file]})) { await navigator.share({files: [file], title: name}); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
   try { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); toast('Saved to Downloads'); } catch { toast('Download not allowed here'); }
 }
 const blobURL64 = b => new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.onerror = () => r(''); fr.readAsDataURL(b); });
 async function printReport(from, to, list) {
-  const w = window.open('', '_blank'); if (!w) return toast('Allow pop-ups to open the report');
-  w.document.write('<p style="font:16px system-ui;padding:20px">Building report…</p>');
+  const PP = capP('PadPrint');
+  const w = PP ? null : window.open('', '_blank'); if (!PP && !w) return toast('Allow pop-ups to open the report');
+  if (w) w.document.write('<p style="font:16px system-ui;padding:20px">Building report…</p>'); else toast('Building report…');
   const P = S.profile || {}, T = rangeTotals(list), e = esc, rc = [];
   for (const d of list) for (const r of (d.receipts || [])) { const b = await Photos.get(r.id); rc.push({d, r, src: b ? await blobURL64(b) : ''}); }
-  const rows = list.map(d => `<tr><td>${new Date(d.date).toLocaleDateString()}</td><td>${e(d.well || '')}<div class="s">${e(d.operator || '')}${d.api ? ' · API ' + e(d.api) : ''}</div></td>
-    <td>${e(d.from || '')}</td><td class="n">${(d.toMiles || 0).toFixed(1)}</td><td class="n">${(d.backMiles || 0).toFixed(1)}</td><td class="n"><b>${tripMiles(d).toFixed(1)}</b></td>
-    <td>${d.purpose === 'work' ? 'Work' : e(d.purpose || '')}</td><td class="n">${fuelTotal(d) ? '$' + fuelTotal(d).toFixed(2) : ''}</td></tr>`).join('');
+  const rows = list.map((d, i) => `<tr><td>${new Date(d.date).toLocaleDateString()}</td><td>${e(d.well || '')}${d.api ? '<div class="s">API ' + e(d.api) + '</div>' : ''}</td>
+    <td>${e(d.operator || '')}</td><td>${e(d.from || '')}</td><td class="n">${(d.toMiles || 0).toFixed(1)}</td><td class="n">${(d.backMiles || 0).toFixed(1)}</td><td class="n">${tripMiles(d).toFixed(1)}</td>
+    <td>${d.purpose === 'work' ? 'Business' : e(d.purpose || 'Personal')}</td><td class="n">${fuelTotal(d) ? '$' + fuelTotal(d).toFixed(2) : ''}</td></tr>`).join('');
   const rate = list.length ? rateFor(list[list.length - 1].date) : rateFor(Date.now());
-  const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drive report ${from} to ${to}</title>
-<style>body{font:13px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;margin:24px;max-width:900px}
-h1{font-size:22px;margin:0 0 2px}.sub{color:#555;margin-bottom:16px}.kpis{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
-.kpis div{border:1px solid #ccd;border-radius:8px;padding:8px 12px;min-width:120px}.kpis b{display:block;font-size:20px}.kpis small{color:#555}
-table{width:100%;border-collapse:collapse;margin-bottom:18px}th,td{border-bottom:1px solid #dde;padding:6px 6px;text-align:left;vertical-align:top}th{background:#f1f4f8;font-size:12px}
-td.n,th.n{text-align:right;white-space:nowrap}.s{color:#666;font-size:11px}tfoot td{font-weight:700;border-top:2px solid #999}
-.rc{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.rc figure{margin:0;border:1px solid #dde;border-radius:8px;padding:6px;break-inside:avoid}
-.rc img{width:100%;max-height:340px;object-fit:contain;background:#fafafa}.rc figcaption{font-size:12px;margin-top:4px}
-.bar{position:sticky;top:0;background:#fff;padding:8px 0 12px;display:flex;gap:8px}.bar button{font:600 15px system-ui;padding:10px 16px;border-radius:8px;border:0;background:#1b3149;color:#fff}
-@media print{.bar{display:none}body{margin:12mm}}</style></head><body>
+  const org = P.company || P.name || '', who = P.company && P.name ? P.name : '';
+  const info = [['Period', fmtDay(from) + ' – ' + fmtDay(to)], who || (!P.company && P.name) ? ['Driver', e(who || P.name)] : null, P.vehicle ? ['Vehicle', e(P.vehicle)] : null,
+    ['Rate', (rate * 100).toFixed(1) + '¢ per mile' + (S.rateOverride > 0 ? '' : ' (IRS standard)')]].filter(Boolean);
+  const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only">
+<title>Mileage log ${from} to ${to}</title>
+<style>@page{size:letter landscape;margin:0.5in}
+html,body{background:#fff!important;color:#000!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:10pt/1.35 Arial,Helvetica,sans-serif;margin:24px auto;max-width:1000px;padding:0 16px}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:12px}
+.hd .org{font-size:16pt;font-weight:bold}.hd .ttl{font-size:13pt;font-weight:bold;text-align:right}
+.meta{display:flex;justify-content:space-between;gap:20px;margin-bottom:14px}
+.meta table{width:auto;border:0}.meta td{border:0;padding:1px 12px 1px 0}.meta td:first-child{color:#444}
+.sum{border-collapse:collapse;border:1px solid #888}.sum td{border:1px solid #bbb;padding:3px 10px}.sum td:last-child{text-align:right;font-weight:bold}
+table.log{width:100%;border-collapse:collapse;border:1px solid #888}
+.log th,.log td{border:1px solid #bbb;padding:4px 6px;text-align:left;vertical-align:top}
+.log th{background:#e6e6e6;font-weight:bold;font-size:9pt}.log tbody tr:nth-child(even) td{background:#f5f5f5}
+td.n,th.n{text-align:right;white-space:nowrap}.s{color:#555;font-size:8pt}
+.log tfoot td{font-weight:bold;background:#e6e6e6;border-top:2px solid #000}
+thead{display:table-header-group}tr{break-inside:avoid}
+.sig{display:flex;gap:40px;margin-top:36px}.sig div{flex:1;border-top:1px solid #000;padding-top:3px;font-size:9pt;color:#444}
+h2{font-size:12pt;margin:24px 0 8px;border-bottom:1px solid #000;padding-bottom:3px;break-before:page}
+.rc{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.rc figure{margin:0;border:1px solid #bbb;padding:6px;break-inside:avoid}
+.rc img{width:100%;max-height:300px;object-fit:contain}.rc figcaption{font-size:9pt;margin-top:4px}
+.ft{margin-top:18px;font-size:8pt;color:#666}
+.bar{position:sticky;top:0;background:#fff;padding:8px 0 12px;display:flex;gap:8px}.bar button{font:bold 14px Arial;padding:10px 16px;border-radius:6px;border:0;background:#1b3149;color:#fff}
+@media print{.bar{display:none}body{margin:0;padding:0;max-width:none}}</style></head><body>
 <div class="bar"><button onclick="print()">Save as PDF / Print</button><button onclick="close()" style="background:#889">Close</button></div>
-<h1>Mileage &amp; fuel report</h1><div class="sub">${fmtDay(from)} – ${fmtDay(to)}${P.name ? ' · ' + e(P.name) : ''}${P.company ? ' · ' + e(P.company) : ''}${P.vehicle ? ' · ' + e(P.vehicle) : ''}</div>
-<div class="kpis"><div><b>${T.work.toFixed(1)}</b><small>work miles</small></div><div><b>${T.trips}</b><small>trips</small></div>
-<div><b>$${T.value.toFixed(2)}</b><small>mileage at ${(rate * 100).toFixed(1)}¢/mi${S.rateOverride > 0 ? ' (your rate)' : ' (IRS)'}</small></div>
-<div><b>$${T.fuel.toFixed(2)}</b><small>fuel · ${T.nRc} receipt${T.nRc === 1 ? '' : 's'}${T.gal ? ' · ' + T.gal.toFixed(1) + ' gal' : ''}</small></div></div>
-<table><thead><tr><th>Date</th><th>Wellsite</th><th>From</th><th class="n">To (mi)</th><th class="n">Return (mi)</th><th class="n">Total</th><th>Purpose</th><th class="n">Fuel</th></tr></thead>
-<tbody>${rows}</tbody><tfoot><tr><td colspan="5">Total</td><td class="n">${(T.work + T.other).toFixed(1)}</td><td></td><td class="n">${T.fuel ? '$' + T.fuel.toFixed(2) : ''}</td></tr></tfoot></table>
-${rc.length ? `<h2 style="font-size:16px">Fuel receipts</h2><div class="rc">${rc.map(x => `<figure>${x.src ? `<img src="${x.src}">` : ''}<figcaption><b>${x.r.amount ? '$' + x.r.amount.toFixed(2) : '—'}</b>${x.r.gallons ? ' · ' + x.r.gallons + ' gal' : ''} · ${new Date(x.r.at || x.d.date).toLocaleDateString()}<br><span class="s">${e(x.d.well || '')}</span></figcaption></figure>`).join('')}</div>` : ''}
-<p class="s" style="margin-top:20px">Generated by PadRunner on ${new Date().toLocaleString()}.</p></body></html>`;
+<div class="hd"><div class="org">${e(org) || 'Mileage Log'}</div><div class="ttl">Vehicle Mileage &amp; Fuel Log</div></div>
+<div class="meta"><table>${info.map(([k, v]) => `<tr><td>${k}:</td><td>${v}</td></tr>`).join('')}</table>
+<table class="sum"><tr><td>Business miles</td><td>${T.work.toFixed(1)}</td></tr><tr><td>Trips</td><td>${T.trips}</td></tr>
+<tr><td>Mileage amount</td><td>$${T.value.toFixed(2)}</td></tr><tr><td>Fuel (${T.nRc} receipt${T.nRc === 1 ? '' : 's'}${T.gal ? ', ' + T.gal.toFixed(1) + ' gal' : ''})</td><td>$${T.fuel.toFixed(2)}</td></tr></table></div>
+<table class="log"><thead><tr><th>Date</th><th>Wellsite</th><th>Operator</th><th>Start</th><th class="n">Out (mi)</th><th class="n">Return (mi)</th><th class="n">Total (mi)</th><th>Purpose</th><th class="n">Fuel</th></tr></thead>
+<tbody>${rows || '<tr><td colspan="9">No drives in this period.</td></tr>'}</tbody>
+<tfoot><tr><td colspan="6">Totals</td><td class="n">${(T.work + T.other).toFixed(1)}</td><td></td><td class="n">${T.fuel ? '$' + T.fuel.toFixed(2) : ''}</td></tr></tfoot></table>
+<div class="sig"><div>Employee signature / date</div><div>Approved by / date</div></div>
+${rc.length ? `<h2>Fuel receipts</h2><div class="rc">${rc.map(x => `<figure>${x.src ? `<img src="${x.src}">` : ''}<figcaption><b>${x.r.amount ? '$' + x.r.amount.toFixed(2) : '—'}</b>${x.r.gallons ? ' · ' + x.r.gallons + ' gal' : ''} · ${new Date(x.d.date).toLocaleDateString()} · ${e(x.d.well || '')}</figcaption></figure>`).join('')}</div>` : ''}
+<div class="ft">Generated ${new Date().toLocaleString()} with PadRunner</div></body></html>`;
+  if (PP) {   // store app: Android print dialog -> "Save as PDF" (or a printer)
+    return PP.print({html: html.replace('<div class="bar">', '<div class="bar" style="display:none">'), name: `PadRunner drive report ${from} to ${to}`})
+      .catch(() => toast('Could not open the print dialog'));
+  }
   w.document.open(); w.document.write(html); w.document.close();
 }
 
