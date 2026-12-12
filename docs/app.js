@@ -542,6 +542,18 @@ function alarmURL(t, msg) {   // Android: opens the Clock app with the alarm fil
   const d = new Date(t);
   return `intent:#Intent;action=android.intent.action.SET_ALARM;i.android.intent.extra.alarm.HOUR=${d.getHours()};i.android.intent.extra.alarm.MINUTES=${d.getMinutes()};S.android.intent.extra.alarm.MESSAGE=${encodeURIComponent(msg)};B.android.intent.extra.alarm.SKIP_UI=false;end`;
 }
+// Store app: Android blocks intent: links inside the app, so the alarm goes through PadRunner's own native helper
+function nativeAlarm() {
+  const a = $('#arrAlarm'), P = NATIVE && window.Capacitor.Plugins && window.Capacitor.Plugins.PadAlarm;
+  if (!a || !P || a.dataset.nat) return;
+  a.dataset.nat = 1;
+  a.addEventListener('click', e => {
+    const m = a.getAttribute('href').match(/HOUR=(\d+);.*MINUTES=(\d+);S\.android\.intent\.extra\.alarm\.MESSAGE=([^;]*)/);
+    if (!m) return;
+    e.preventDefault();
+    P.set({hour: +m[1], minute: +m[2], message: decodeURIComponent(m[3])}).catch(() => toast('Could not open your clock app'));
+  });
+}
 function calURL(leave, arrive, w) {
   const f = t => new Date(t).toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
   const q = new URLSearchParams({action: 'TEMPLATE', text: `Leave for ${title(w)}`, dates: `${f(leave)}/${f(arrive)}`,
@@ -587,6 +599,7 @@ function paintLeave(w, arrive, r, loading) {
     <div class="lvinfo"><b class="nw">${loading ? '~' : ''}${durTxt(r.min)}</b><small>away</small><span class="muted nw">${Math.round(r.mi) >= 10 ? Math.round(r.mi) : r.mi} mi${r.src === 'google' || loading ? '' : ' · est.'}</span></div>
     <div class="lvbtns">${!late && isAndroid && soon ? `<a class="btn sm" id="arrAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}" title="Set alarm" aria-label="Set alarm">${ICO.alarm}</a>` : ''}
       ${late ? '' : `<a class="btn sm" id="arrCal" href="${calURL(leave, arrive, w)}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${ICO.cal}</a>`}</div>`;
+  nativeAlarm();
 }
 function bindArrive(w) {
   const t = $('#arrTime'), f = $('#arrFrom'); if (!t) return;
