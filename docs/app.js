@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 59;
+const APP_VER = 60;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -398,7 +398,7 @@ function renderMeta() {
   else if (vs.length === 1) src = vs[0] === 'TX' && generated ? {name: 'TX RRC', updated: generated} : AW.sources && AW.sources[vs[0]];
   el.classList.toggle('hidden', !src);
   if (src) el.textContent = `${src.name} · updated ${agoTxt(src.updated)}`;
-  if (generated) $('#dataInfo').textContent = `${permitWells.length.toLocaleString()} recent Texas permits` + (AW.sources ? ' · ' + Object.entries(AW.sources).map(([k, v]) => `${v.name} updated ${new Date(v.updated).toLocaleString()}`).join(' · ') : '') + '.';
+  if (generated) { paintSources(); paintFolds(); }
 }
 function renderAll() { renderHistory(); renderDrives(); renderSaved(); renderPins(); renderSavedTab(); renderMeta(); $('#filterDot').classList.toggle('hidden', !filtersActive()); }
 
@@ -1172,6 +1172,7 @@ function showView(v) {
   if (v === 'map') MapView.resize();
   if (v === 'drives') renderDrives();
   if (v === 'history') renderHistory();
+  if (v === 'settings') { paintSources(); paintFolds(); }
 }
 
 // ------------------------------------------------------------ search
@@ -1672,6 +1673,27 @@ async function welcome() {
   list.innerHTML = stRows(order, near);
   if (p && S.devPos) MapView.focus(p.lat, p.lon, 9);
 }
+// ------------------------------------------------------------ settings: collapsible cards with one-line summaries
+const ago = t => { const d = Math.floor((Date.now() - t) / 864e5); return !isFinite(d) ? '' : d <= 0 ? 'today' : d === 1 ? 'yesterday' : d < 30 ? d + ' days ago' : new Date(t).toLocaleDateString(); };
+function paintSources() {
+  const el = $('#dataInfo'); if (!el) return;
+  const src = Object.values(AW.sources || {}).filter(v => v && v.name).sort((a, b) => a.name.localeCompare(b.name));
+  el.innerHTML = src.map(v => { const t = new Date(v.updated).getTime(), old = Date.now() - t > 14 * 864e5;
+    return `<div class="src"><span>${esc(v.name)}</span><small${old ? ' class="old"' : ''}>${ago(t)}</small></div>`; }).join('') ||
+    '<p class="muted">Loading sources…</p>';
+}
+function paintFolds() {
+  const set = (id, t) => { const x = $('#' + id + 'S'); if (x) x.textContent = t; };
+  const st = S.states || ST_LIST;
+  set('fStates', st.length === ST_LIST.length ? 'All states' : st.length <= 3 ? st.map(k => STATES[k] || k).join(', ') : st.length + ' states');
+  const src = Object.values(AW.sources || {}), newest = Math.max(0, ...src.map(v => new Date(v.updated).getTime() || 0));
+  set('fData', src.length ? `${src.length} sources · newest ${ago(newest)}` : '');
+  set('fBackup', 'Export or import');
+  const pl = S.places || []; set('fPlaces', pl.length ? pl.map(p => p.name).slice(0, 3).join(', ') : 'None yet');
+  const P = S.profile || {}; set('fProfile', [P.name, P.company].filter(Boolean).join(' · ') || 'Not set');
+  set('fDrive', S.rateOverride > 0 ? `Your rate ${S.rateOverride}¢/mi` : 'IRS rate');
+  set('fNav', ({padrunner: 'PadRunner', google: 'Google Maps', waze: 'Waze', apple: 'Apple Maps'})[S.navApp] || '');
+}
 function renderMyStates() {
   const el = $('#myStates'); if (!el) return;
   el.innerHTML = stRows(ST_LIST, S.states || ST_LIST);
@@ -1735,7 +1757,8 @@ function wire() {
   $('#rateOverride').oninput = e => { const v = parseFloat(e.target.value); S.rateOverride = v > 0 ? v : null; save(); renderDrives(); };
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
   renderPlaces(); $('#addPlace').onclick = () => addPlaceFlow();
-  renderMyStates(); wireDev();
+  renderMyStates(); wireDev(); paintFolds();
+  $("#view-settings").addEventListener("change", () => setTimeout(paintFolds)); $("#view-settings").addEventListener("click", () => setTimeout(paintFolds));
   $('#entDone').onclick = () => entranceDone(true); $('#entCancel').onclick = () => entranceDone(false); $('#entDrop').onclick = entDrop;
   $('#entUndo').onclick = () => { entPts.pop(); entPaintUI(); };
   $('#stBan').onclick = e => {

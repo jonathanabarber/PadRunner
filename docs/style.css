@@ -343,3 +343,16 @@ body.ent-on .mapctl{z-index:21}
 .lvinfo{display:flex;flex-direction:column;line-height:1.2}
 .lvinfo b{font-size:17px}
 .lvinfo small{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:1px 0}
+/* settings: collapsible cards */
+.card.fold{padding:0}
+.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:16px 14px}
+.fold>summary::-webkit-details-marker{display:none}
+.fold .ft{color:var(--accent);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;flex:none}
+.fold .fs{color:#8fa7bd;font-size:14px;margin-left:auto;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.fold>summary::after{content:'';flex:none;width:8px;height:8px;border-right:2px solid #8fa7bd;border-bottom:2px solid #8fa7bd;transform:rotate(45deg);margin:-4px 2px 0 4px;transition:transform .2s}
+.fold[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+.fold>.fb{padding:0 14px 14px}
+.fold>.fb>p.muted:first-child{margin-top:0}
+.srclist{margin:0 0 10px;border-top:1px solid var(--line)}
+.src{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.src small{color:#8fa7bd;white-space:nowrap}.src small.old{color:#e0a85a}

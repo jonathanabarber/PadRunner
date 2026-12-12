@@ -242,7 +242,7 @@ def run():
                 page.evaluate("window.__nwf.S.rateOverride = null; window.__nwf.renderDrives()")
                 csv = page.evaluate("window.__nwf.drivesCSV()")
                 check(csv.count("\n") == 3 and "42.5" in csv and "93.73" in csv and "28.412" in csv, "[nokey] CSV has all entries + fuel")
-                page.click(".tabs button[data-view=settings]"); page.fill("#p_company", "Barber Field Services LLC"); page.keyboard.press("Tab")
+                page.click(".tabs button[data-view=settings]"); page.click("#fProfile summary"); page.fill("#p_company", "Barber Field Services LLC"); page.keyboard.press("Tab")
                 page.click(".tabs button[data-view=drives]"); page.wait_for_timeout(200)
                 if page.locator("#driveList .log.open").count() == 0: page.click("#driveList .log .lhead >> nth=0"); page.wait_for_timeout(200)
                 check("Barber Field Services LLC" in page.inner_text("#driveList"), "[nokey] profile company shows in expanded log")

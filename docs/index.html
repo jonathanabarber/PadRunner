@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="style.css?v=59">
+<link rel="stylesheet" href="style.css?v=60">
 <script src="config.js"></script>
 </head>
 <body>
@@ -91,48 +91,62 @@
       <div class="viewhead"><h1>Settings</h1></div>
       <div class="list padded">
         <div class="card hidden" id="teamCard"></div>
-        <div class="card">
-          <h3>My states</h3>
+        <details class="card fold" id="fStates">
+          <summary><span class="ft">My states</span><span class="fs" id="fStatesS"></span></summary>
+          <div class="fb">
           <p class="muted">Wells load only for the states you pick, which keeps the map quick. New wells update automatically.</p>
           <div id="myStates" class="stlist"></div>
-        </div>
-        <div class="card">
-          <h3>Data</h3>
-          <p id="dataInfo" class="muted"></p>
-          <p class="muted">Source: Railroad Commission of Texas daily drilling permit file. Coordinates converted from NAD27 to GPS (WGS84). Locations come from the permit plat; always confirm on the satellite view.</p>
-          <button id="refreshBtn" class="btn">Check for new data</button> <button id="clearHist" class="btn danger">Clear history</button>
-        </div>
-        <div class="card">
-          <h3>Backup</h3>
+          </div>
+        </details>
+        <details class="card fold" id="fData">
+          <summary><span class="ft">Data</span><span class="fs" id="fDataS"></span></summary>
+          <div class="fb">
+          <div id="dataInfo" class="srclist"></div>
+          <p class="muted">Wells come from each state's and province's official regulator and are checked for new permits every night. Locations come from the permit plat; always confirm on the satellite view.</p>
+          <div class="row"><button id="refreshBtn" class="btn">Check for new data</button><button id="clearHist" class="btn danger">Clear history</button></div>
+          </div>
+        </details>
+        <details class="card fold" id="fBackup">
+          <summary><span class="ft">Backup</span><span class="fs" id="fBackupS"></span></summary>
+          <div class="fb">
           <p class="muted">Saved wells, notes and pins live on this phone only. Export to keep a copy or move them to another phone.</p>
           <div class="row"><button id="exportBtn" class="btn">Export</button>
           <label class="btn">Import<input id="importFile" type="file" accept="application/json" hidden></label></div>
-        </div>
-        <div class="card">
-          <h3>Leave-from spots</h3>
+          </div>
+        </details>
+        <details class="card fold" id="fPlaces">
+          <summary><span class="ft">Leave-from spots</span><span class="fs" id="fPlacesS"></span></summary>
+          <div class="fb">
           <p class="muted">Home, man camp, the yard… Pick one under “Leaving from” on any well to see when to head out.</p>
           <div id="placeList"></div>
           <button id="addPlace" class="btn">＋ Add a spot</button>
-        </div>
-        <div class="card">
-          <h3>Profile</h3>
+          </div>
+        </details>
+        <details class="card fold" id="fProfile">
+          <summary><span class="ft">Profile</span><span class="fs" id="fProfileS"></span></summary>
+          <div class="fb">
           <p class="muted">Shown on your drive log and exports.</p>
           <label class="flabel" for="p_name">Name</label><input id="p_name" class="text" autocomplete="name" placeholder="Jonathan Barber">
           <label class="flabel" for="p_company">Company / LLC</label><input id="p_company" class="text" autocomplete="organization" placeholder="Your LLC">
           <label class="flabel" for="p_vehicle">Vehicle</label><input id="p_vehicle" class="text" placeholder="e.g. 2021 F-250">
-        </div>
-        <div class="card">
-          <h3>Drive log</h3>
+          </div>
+        </details>
+        <details class="card fold" id="fDrive">
+          <summary><span class="ft">Drive log</span><span class="fs" id="fDriveS"></span></summary>
+          <div class="fb">
           <p class="muted">IRS standard business rate is applied by drive date (2026: 72.5¢ Jan–Jun, 76¢ from Jul 1). Set your own rate to override, e.g. your company's reimbursement rate.</p>
           <div class="row"><label class="grow">Custom rate (¢/mile)<input id="rateOverride" class="text" type="number" inputmode="decimal" step="0.1" placeholder="IRS rate"></label></div>
           <label class="flabel">When I navigate to a well</label>
           <div class="seg" id="driveAuto"><button data-v="round">Round trip</button><button data-v="always">One way</button><button data-v="ask">Ask me</button><button data-v="off">Don't log</button></div>
           <label class="check"><input type="checkbox" id="autoArrive" checked> Log a visit automatically when I arrive at a well</label>
-        </div>
-        <div class="card">
-          <h3>Navigation app</h3>
+          </div>
+        </details>
+        <details class="card fold" id="fNav">
+          <summary><span class="ft">Navigation app</span><span class="fs" id="fNavS"></span></summary>
+          <div class="fb">
           <div class="seg" id="navApp"><button data-v="google" class="on">Google Maps</button><button data-v="waze">Waze</button><button data-v="apple">Apple Maps</button></div>
-        </div>
+          </div>
+        </details>
         <div class="card hidden" id="devCard">
           <h3>Developer</h3>
           <p class="muted">Test the new-user experience. Replay welcome keeps your saved wells and drive log.</p>
@@ -197,7 +211,7 @@
   <div id="viewer" class="viewer hidden"><img id="viewerImg" alt="Fuel receipt"><button class="iconbtn round" id="viewerClose" aria-label="Close">✕</button></div>
   <div id="toast" class="toast"></div>
 </div>
-<script src="app.js?v=59"></script>
-  <script src="team-ui.js?v=59"></script>
+<script src="app.js?v=60"></script>
+  <script src="team-ui.js?v=60"></script>
 </body>
 </html>

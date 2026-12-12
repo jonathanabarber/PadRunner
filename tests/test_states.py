@@ -72,7 +72,7 @@ with sync_playwright() as p:
 
     # 5. settings list + dev tools
     page.evaluate("window.__nwf.MapView.focus(31.99,-102.08,9)")
-    page.click(".tabs button[data-view=settings]")
+    page.click(".tabs button[data-view=settings]"); page.click("#fStates summary")
     check(page.locator("#myStates input:checked").count() == 3, "My states lists the 3 picked")
     check(page.locator("#devCard").is_hidden(), "developer tools hidden at first")
     for _ in range(5): page.click("#verTap")
