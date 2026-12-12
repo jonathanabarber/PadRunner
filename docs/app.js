@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 57;
+const APP_VER = 58;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -677,18 +677,35 @@ function resumePending() {
 }
 document.addEventListener('visibilitychange', () => { if (!document.hidden && wells.length) resumePending(); });
 // Navigate tapped: log per the saved choice, or ask once.
+// Store app: turn-by-turn runs inside PadRunner (Google Navigation SDK), then the lease road takes over
+const inAppNav = () => NATIVE && S.navApp === 'padrunner' && !!(window.Capacitor.Plugins && window.Capacitor.Plugins.PadNav);
+function startInAppNav(id) {
+  const w = wellById(id); if (!w || !hasGPS(w)) return;
+  const t = navTarget(w), ent = entranceOf(w);
+  window.Capacitor.Plugins.PadNav.start({lat: t.lat, lon: t.lon, title: ent ? title(w) + ' (lease road)' : title(w)})
+    .then(r => {
+      const res = (r && r.result) || '';
+      if (res === 'arrived') {
+        if (ent) { S.lastNav = {id, at: Date.now(), shown: 0}; save(); selectWell(id, false); leaseRoadHandoff(); }
+        else toast("You've arrived", 3000);
+      } else if (/^(error|route)/.test(res)) toast('Navigation could not start (' + res + ')', 5000);
+    })
+    .catch(() => toast('Navigation could not start', 4000));
+}
 function onNavigate(id, url, e) {
   logVisit(id, 'nav');
   if (entranceOf(wellById(id))) { S.lastNav = {id, at: Date.now(), shown: 0}; save(); }   // lease-road hand-off when they come back
   if (window.onNavigateWell) onNavigateWell(id);   // Teams: job -> en route
-  if (S.driveAuto === 'always' || S.driveAuto === 'round') { logTrip(id, S.driveAuto === 'round'); return; }
-  if (S.driveAuto === 'off' || Date.now() < (S.driveAskAfter || 0)) return;
+  const inApp = inAppNav(); if (inApp) e.preventDefault();
+  const go = ev => { if (inApp) { if (ev) ev.preventDefault(); startInAppNav(id); } };
+  if (S.driveAuto === 'always' || S.driveAuto === 'round') { logTrip(id, S.driveAuto === 'round'); go(); return; }
+  if (S.driveAuto === 'off' || Date.now() < (S.driveAskAfter || 0)) { go(); return; }
   e.preventDefault();
   const yes = $('#askYes'), rnd = $('#askRound'), no = $('#askNo'), close = () => $('#ask').classList.add('hidden');
   yes.href = rnd.href = no.href = url;                       // every answer still opens navigation
-  yes.onclick = () => { S.driveAuto = 'always'; save(); if (paintAuto) paintAuto(); logTrip(id, false); close(); };
-  rnd.onclick = () => { S.driveAuto = 'round'; save(); if (paintAuto) paintAuto(); logTrip(id, true); close(); };
-  no.onclick = () => { S.driveAskAfter = Date.now() + 7 * DAY; save(); close(); };
+  yes.onclick = ev => { S.driveAuto = 'always'; save(); if (paintAuto) paintAuto(); logTrip(id, false); close(); go(ev); };
+  rnd.onclick = ev => { S.driveAuto = 'round'; save(); if (paintAuto) paintAuto(); logTrip(id, true); close(); go(ev); };
+  no.onclick = ev => { S.driveAskAfter = Date.now() + 7 * DAY; save(); close(); go(ev); };
   $('#ask').onclick = ev => { if (ev.target.id === 'ask') close(); };
   $('#ask').classList.remove('hidden');
 }
@@ -1666,6 +1683,10 @@ function wire() {
   $('#fHoriz').onchange = e => { S.filters.horiz = e.target.checked; filtersChanged(); };
   $('#fOp').oninput = e => { S.filters.op = e.target.value.trim(); filtersChanged(); };
   $('#fCounty').onchange = e => { S.filters.county = e.target.value; filtersChanged(); };
+  if (NATIVE && window.Capacitor.Plugins && window.Capacitor.Plugins.PadNav) {   // store app: in-app directions, on by default
+    $('#navApp').insertAdjacentHTML('afterbegin', '<button data-v="padrunner">PadRunner</button>');
+    if (!S.navInApp) { S.navInApp = 1; S.navApp = 'padrunner'; save(); }
+  }
   segBind('#navApp', () => S.navApp, v => { S.navApp = v; save(); });
   segBind('#savedSeg', () => savedTab, v => { savedTab = v; renderSavedTab(); });
   $('#histChips').onclick = e => { const b = e.target.closest('button'); if (!b) return; histRange = +b.dataset.r; $$('#histChips button').forEach(x => x.classList.toggle('on', x === b)); renderHistory(); };
@@ -1736,5 +1757,5 @@ loadData();
 if (!S.onboarded && !navigator.webdriver) setTimeout(welcome, 600);   // first open: pick states from GPS
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 window.PR = {$, $$, esc, S, save, openForm, toast, selectWell, wellById, title, hasGPS, showView, MapView, share};   // helpers for team-ui.js
-window.__nwf = {S, AW, newPin, entranceMode, entranceDone, entranceOf, STATES, welcome, applyStates, stateAt, milesToState, stateBanner, viewStates, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
+window.__nwf = {S, AW, startInAppNav, newPin, entranceMode, entranceDone, entranceOf, STATES, welcome, applyStates, stateAt, milesToState, stateBanner, viewStates, awInit, awSearch, rangeFor, drivesIn, rangeTotals, exportDrives, pickWell, sheetPeek, closeSheets, mapTapEmpty, get selectedId() { return selectedId; }, logTrip, resumePending, routeTime, renderPlaces, geocode, pickWell, Photos, renderDrives, MapView, get wells() { return wells; }, selectWell, search, passesFilters, kindOf, onPosition, rateFor, drivesCSV, logVisit};
 })();
