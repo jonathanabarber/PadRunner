@@ -21,7 +21,7 @@ jobs:
       - name: Install browser
         run: |
           pip install playwright openpyxl
-          python -m playwright install --with-deps chromium
+          (sudo rm -f /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/microsoft*.sources || true) && python -m playwright install --with-deps chromium
       - name: Download the month-end permit file (with lat/long)
         id: dl
         run: |

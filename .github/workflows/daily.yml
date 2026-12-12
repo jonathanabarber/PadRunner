@@ -40,7 +40,7 @@ jobs:
         if: steps.plan.outputs.mode == 'download'
         run: |
           pip install playwright
-          python -m playwright install --with-deps chromium
+          (sudo rm -f /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/microsoft*.sources || true) && python -m playwright install --with-deps chromium
 
       - name: Download today's RRC drilling permit file
         id: dl
