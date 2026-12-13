@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 63;
+const APP_VER = 64;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -681,17 +681,21 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && we
 const inAppNav = () => NATIVE && S.navApp === 'padrunner' && !!(window.Capacitor.Plugins && window.Capacitor.Plugins.PadNav);
 function startInAppNav(id) {   // slide the tab to its closed spot first, then the map takes over (tab becomes the turn banner)
   const sh = $('#sheet');
-  if (sh && sh.classList.contains('open') && !sh.classList.contains('peek')) { sheetPeek(sh, true); setTimeout(() => launchInAppNav(id), 470); }
-  else launchInAppNav(id);
+  // map (only the map) frosts over during the second half of the slide, then nav opens behind a matching frost
+  const blur = () => document.body.classList.add('navblur');
+  if (sh && sh.classList.contains('open') && !sh.classList.contains('peek')) { sheetPeek(sh, true); setTimeout(blur, 500); setTimeout(() => launchInAppNav(id), 1500); }
+  else { blur(); setTimeout(() => launchInAppNav(id), 1000); }
 }
+const unblurMap = () => setTimeout(() => document.body.classList.remove('navblur'), 120);   // back from nav: map clears over 1s
 function launchInAppNav(id) {
-  const w = wellById(id); if (!w || !hasGPS(w)) return;
+  const w = wellById(id); if (!w || !hasGPS(w)) return unblurMap();
   const t = navTarget(w), ent = entranceOf(w);
   const road = ent ? (ent.path || [[ent.lat, ent.lon]]).concat([[w.lat, w.lon]]) : null;
   window.Capacitor.Plugins.PadNav.start({lat: t.lat, lon: t.lon, title: ent ? title(w) + ' (lease road)' : title(w),
       well: title(w), operator: w.operator || '', note: S.notes[w.sid] || '', arriveAt: nextArrival(S.arriveBy),
       wlat: w.lat, wlon: w.lon, road: road ? JSON.stringify(road) : ''})
     .then(r => {
+      unblurMap();
       const res = (r && r.result) || '';
       if (res === 'atwell') { selectWell(id, false); toast("You've arrived", 3000); }
       else if (res === 'arrived') {
@@ -699,7 +703,7 @@ function launchInAppNav(id) {
         else toast("You've arrived", 3000);
       } else if (/^(error|route)/.test(res)) toast('Navigation could not start (' + res + ')', 5000);
     })
-    .catch(() => toast('Navigation could not start', 4000));
+    .catch(() => { unblurMap(); toast('Navigation could not start', 4000); });
 }
 function onNavigate(id, url, e) {
   logVisit(id, 'nav');
@@ -1135,7 +1139,7 @@ const cardTucked = () => { const el = $('#sheet'); return el.classList.contains(
 // Tapping empty map keeps the selected well: the card just tucks down. Only picking another well (or swiping the tab away) clears it.
 function mapTapEmpty() { if (entW) return; const sh = $('#sheet'); if (selectedId && sh.classList.contains('open')) sheetPeek(sh, true); else closeSheets(); }
 function sheetPeek(el, on) {   // stay unscrollable until the slide ends: switching mid-slide made Android repaint (map flashed through)
-  el.classList.add('sliding'); clearTimeout(el._sl); el._sl = setTimeout(() => el.classList.remove('sliding'), 480);
+  el.classList.add('sliding'); clearTimeout(el._sl); el._sl = setTimeout(() => el.classList.remove('sliding'), 1020);
   el.classList.toggle('peek', on); if (on) el.scrollTop = 0;
 }
 [$('#sheet')].forEach(el => {

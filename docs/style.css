@@ -357,7 +357,7 @@ body.ent-on .mapctl{z-index:21}
 .src{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
 .src small{color:#8fa7bd;white-space:nowrap}.src small.old{color:#e0a85a}
 /* smoother well tab slide; filter button matches the map buttons */
-.sheet{transition:transform .45s cubic-bezier(.22,.8,.3,1)}
+.sheet{transition:transform 1s cubic-bezier(.2,.85,.25,1)}
 header #filterBtn.iconbtn.round{width:42px;height:42px;align-self:center}
 header #filterBtn .ico{width:20px;height:20px}
 #filterDot{position:absolute;top:6px;right:6px;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px #1b3149}
@@ -365,3 +365,6 @@ header #filterBtn .ico{width:20px;height:20px}
 /* keep the well tab on its own GPU layer so it never flashes see-through while sliding */
 .sheet{will-change:transform;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .sheet.sliding{overflow:hidden}
+/* in-app nav hand-off: blur the map only (tab, buttons and search stay sharp) */
+#map{transition:filter 1s ease}
+body.navblur #map{filter:blur(14px) brightness(.62) saturate(.85)}
