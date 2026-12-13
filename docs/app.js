@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 64;
+const APP_VER = 65;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -693,7 +693,7 @@ function launchInAppNav(id) {
   const road = ent ? (ent.path || [[ent.lat, ent.lon]]).concat([[w.lat, w.lon]]) : null;
   window.Capacitor.Plugins.PadNav.start({lat: t.lat, lon: t.lon, title: ent ? title(w) + ' (lease road)' : title(w),
       well: title(w), operator: w.operator || '', note: S.notes[w.sid] || '', arriveAt: nextArrival(S.arriveBy),
-      wlat: w.lat, wlon: w.lon, road: road ? JSON.stringify(road) : ''})
+      wlat: w.lat, wlon: w.lon, road: road ? JSON.stringify(road) : '', lang: window.prLang || 'en'})
     .then(r => {
       unblurMap();
       const res = (r && r.result) || '';
@@ -955,7 +955,7 @@ async function printReport(from, to, list) {
   const org = P.company || P.name || '', who = P.company && P.name ? P.name : '';
   const info = [['Period', fmtDay(from) + ' – ' + fmtDay(to)], who || (!P.company && P.name) ? ['Driver', e(who || P.name)] : null, P.vehicle ? ['Vehicle', e(P.vehicle)] : null,
     ['Rate', (rate * 100).toFixed(1) + '¢ per mile' + (S.rateOverride > 0 ? '' : ' (IRS standard)')]].filter(Boolean);
-  const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only">
+  let html = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only">
 <title>Mileage log ${from} to ${to}</title>
 <style>@page{size:letter landscape;margin:0.5in}
 html,body{background:#fff!important;color:#000!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -989,6 +989,7 @@ h2{font-size:12pt;margin:24px 0 8px;border-bottom:1px solid #000;padding-bottom:
 <div class="sig"><div>Employee signature / date</div><div>Approved by / date</div></div>
 ${rc.length ? `<h2>Fuel receipts</h2><div class="rc">${rc.map(x => `<figure>${x.src ? `<img src="${x.src}">` : ''}<figcaption><b>${x.r.amount ? '$' + x.r.amount.toFixed(2) : '—'}</b>${x.r.gallons ? ' · ' + x.r.gallons + ' gal' : ''} · ${new Date(x.d.date).toLocaleDateString()} · ${e(x.d.well || '')}</figcaption></figure>`).join('')}</div>` : ''}
 <div class="ft">Generated ${new Date().toLocaleString()} with PadRunner</div></body></html>`;
+  if (window.prTrHTML) html = window.prTrHTML(html);
   if (PP) {   // store app: Android print dialog -> "Save as PDF" (or a printer)
     return PP.print({html: html.replace('<div class="bar">', '<div class="bar" style="display:none">'), name: `PadRunner drive report ${from} to ${to}`})
       .catch(() => toast('Could not open the print dialog'));
@@ -1708,6 +1709,7 @@ function paintFolds() {
   const pl = S.places || []; set('fPlaces', pl.length ? pl.map(p => p.name).slice(0, 3).join(', ') : 'None yet');
   const P = S.profile || {}; set('fProfile', [P.name, P.company].filter(Boolean).join(' · ') || 'Not set');
   set('fDrive', S.rateOverride > 0 ? `Your rate ${S.rateOverride}¢/mi` : 'IRS rate');
+  set('fLang', ({en: 'English', es: 'Español', fr: 'Français'})[window.prLang || 'en'] + ((window.prLangPref || 'auto') === 'auto' ? ' · auto' : ''));
   set('fNav', ({padrunner: 'PadRunner', google: 'Google Maps', waze: 'Waze', apple: 'Apple Maps'})[S.navApp] || '');
 }
 function renderMyStates() {
@@ -1774,6 +1776,7 @@ function wire() {
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
   renderPlaces(); $('#addPlace').onclick = () => addPlaceFlow();
   renderMyStates(); wireDev(); paintFolds();
+  const ls = $('#langSel'); if (ls) { ls.value = window.prLangPref || 'auto'; ls.onchange = () => window.prSetLang && window.prSetLang(ls.value); }
   $("#view-settings").addEventListener("change", () => setTimeout(paintFolds)); $("#view-settings").addEventListener("click", () => setTimeout(paintFolds));
   $('#entDone').onclick = () => entranceDone(true); $('#entCancel').onclick = () => entranceDone(false); $('#entDrop').onclick = entDrop;
   $('#entUndo').onclick = () => { entPts.pop(); entPaintUI(); };

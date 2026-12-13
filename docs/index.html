@@ -9,8 +9,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="style.css?v=64">
+<link rel="stylesheet" href="style.css?v=65">
 <script src="config.js"></script>
+<script src="i18n.js?v=65"></script>
 </head>
 <body>
 <div id="app">
@@ -96,6 +97,17 @@
           <div class="fb">
           <p class="muted">Wells load only for the states you pick, which keeps the map quick. New wells update automatically.</p>
           <div id="myStates" class="stlist"></div>
+          </div>
+        </details>
+        <details class="card fold" id="fLang">
+          <summary><span class="ft">Language</span><span class="fs" id="fLangS"></span></summary>
+          <div class="fb">
+            <select id="langSel" class="field" style="width:100%">
+              <option value="auto">Automatic (phone language)</option>
+              <option value="en" data-noi18n>English</option>
+              <option value="es" data-noi18n>Español</option>
+              <option value="fr" data-noi18n>Français</option>
+            </select>
           </div>
         </details>
         <details class="card fold" id="fData">
@@ -211,7 +223,7 @@
   <div id="viewer" class="viewer hidden"><img id="viewerImg" alt="Fuel receipt"><button class="iconbtn round" id="viewerClose" aria-label="Close">✕</button></div>
   <div id="toast" class="toast"></div>
 </div>
-<script src="app.js?v=64"></script>
-  <script src="team-ui.js?v=64"></script>
+<script src="app.js?v=65"></script>
+  <script src="team-ui.js?v=65"></script>
 </body>
 </html>
