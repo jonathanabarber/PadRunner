@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 68;
+const APP_VER = 69;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -1448,7 +1448,13 @@ const GoogleMapView = (() => {
   function resize() { schedule(); }
   function pxPerMile() { const v = view(); if (!v) return 0; const la = map.getCenter().lat(); return v.sc * 256 / (24901 * Math.cos(la * Math.PI / 180)); }
   function bounds() { const b = map && map.getBounds && map.getBounds(); if (!b) return null; const ne = b.getNorthEast(), sw = b.getSouthWest(); return {n: ne.lat(), e: ne.lng(), s: sw.lat(), w: sw.lng(), z: map.getZoom()}; }
-  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize, pxPerMile, bounds, _hit: hit, _count: () => pts.length, _paint: paint};
+  let dropped = null;   // one temporary pin (easter eggs)
+  function drop(la, lo, title) {
+    if (!map || !g) return;
+    if (dropped) dropped.setMap(null);
+    dropped = new g.Marker({position: {lat: la, lng: lo}, map, title, animation: g.Animation && g.Animation.DROP});
+  }
+  return {load, setWells, setPins, setMe, refresh, focus, fit, nextType, resize, pxPerMile, bounds, drop, _hit: hit, _count: () => pts.length, _paint: paint};
 })();
 
 
@@ -1755,20 +1761,35 @@ function wire() {
       setTimeout(() => window.open(`https://www.google.com/maps/dir/?api=1&destination=${g.lat},${g.lon}&travelmode=driving`, '_blank'), 900);
     }
   };
-  // Easter egg for Mike Cavin, wild child roughneck
-  let eggShown = false;
-  const egg = () => {
+  // Easter eggs (the card stays English on purpose)
+  const showEgg = ({cls, ico, html, btn, go, buzz}) => {
     const d = document.createElement('div');
-    d.className = 'egg'; d.setAttribute('data-noi18n', '');
-    d.innerHTML = '<div class="eggcard"><div class="eggico">🐔💨</div><div class="eggtx">Mach chicken mode activated.<br>Fuck it go 100 MPH</div>' +
-      '<button class="eggbtn" id="eggGo">🚔 Route to Midland County Jail</button><div class="eggtap">tap anywhere else to close</div></div>';
+    d.className = 'egg ' + (cls || ''); d.setAttribute('data-noi18n', '');
+    d.innerHTML = `<div class="eggcard"><div class="eggico">${ico}</div><div class="eggtx">${html}</div>` +
+      `<button class="eggbtn">${btn}</button><div class="eggtap">tap anywhere else to close</div></div>`;
     const close = () => { d.classList.add('out'); setTimeout(() => d.remove(), 300); };
     d.onclick = close;
-    d.querySelector('#eggGo').onclick = ev => { ev.stopPropagation(); close(); eggRoute(); };
+    d.querySelector('.eggbtn').onclick = ev => { ev.stopPropagation(); close(); go(); };
     document.body.appendChild(d);
-    if (navigator.vibrate) navigator.vibrate([60, 40, 60, 40, 160]);
+    if (buzz && navigator.vibrate) navigator.vibrate(buzz);
   };
-  let qT = 0; $('#q').addEventListener('input', e => { if (/^\s*mike\s*cavin\s*$/i.test(e.target.value)) { if (!eggShown) { eggShown = true; egg(); } } else eggShown = false; $('#qclear').classList.toggle('hidden', !e.target.value); clearTimeout(qT); const v = e.target.value; if (wells.length > 60000) qT = setTimeout(() => search(v), 150); else search(v); });
+  // Mike Cavin, wild child roughneck: off to his usual destination
+  const eggMike = () => showEgg({cls: 'mike', ico: '🐔💨', html: 'Mach chicken mode activated.<br>Doing lines and bangin 9s',
+    btn: '🚔 Route to Midland County Jail', go: eggRoute, buzz: [60, 40, 60, 40, 160]});
+  // Gary O'Leary: a leader's quote and a pin on Success, Missouri
+  const eggGary = () => showEgg({cls: 'gary', ico: '🏆',
+    html: '<span class="eggq">“Good leaders build products. Great leaders build cultures. Good leaders deliver results. Great leaders develop people.”</span><span class="eggby">— Adam Grant</span>',
+    btn: '📍 Drop a pin on Success', buzz: [30],
+    go: async () => {
+      if ($('#results')) $('#results').classList.add('hidden'); $('#q').blur();
+      const g = await geocode('Success, Missouri') || {lat: 37.4467, lon: -92.0516};
+      MapView.focus(g.lat, g.lon, 12);
+      if (MapView.drop) setTimeout(() => MapView.drop(g.lat, g.lon, 'Success, MO'), 400);
+      toast('📍 Success, MO. Lead the way, Gary', 4000);
+    }});
+  let eggShown = '';
+  let qT = 0; $('#q').addEventListener('input', e => { const egK = /^\s*mike\s*cavin\s*$/i.test(e.target.value) ? 'mike' : /^\s*gary\s*o\s*['’`]?\s*leary\s*$/i.test(e.target.value) ? 'gary' : '';
+    if (egK && egK !== eggShown) (egK === 'mike' ? eggMike : eggGary)(); eggShown = egK; $('#qclear').classList.toggle('hidden', !e.target.value); clearTimeout(qT); const v = e.target.value; if (wells.length > 60000) qT = setTimeout(() => search(v), 150); else search(v); });
   $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { const f = $('#results .item'); if (f) f.click(); } });
   $('#qclear').onclick = () => { $('#q').value = ''; $('#qclear').classList.add('hidden'); search(''); };
   document.addEventListener('click', e => { if (!e.target.closest('.top') && !e.target.closest('#results')) $('#results').classList.add('hidden'); });
