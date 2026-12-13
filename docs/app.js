@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 69;
+const APP_VER = 70;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -1763,6 +1763,7 @@ function wire() {
   };
   // Easter eggs (the card stays English on purpose)
   const showEgg = ({cls, ico, html, btn, go, buzz}) => {
+    $('#q').blur();   // drop the keyboard so the card isn't hidden behind it
     const d = document.createElement('div');
     d.className = 'egg ' + (cls || ''); d.setAttribute('data-noi18n', '');
     d.innerHTML = `<div class="eggcard"><div class="eggico">${ico}</div><div class="eggtx">${html}</div>` +
