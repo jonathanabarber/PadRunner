@@ -15,6 +15,9 @@ permissions:
 
 concurrency: { group: padrunner-data, cancel-in-progress: false }
 
+env:
+  PR_WM_KEY: ${{ secrets.PR_WM_KEY }}   # ownership watermark key (see ingest/wm_check.py)
+
 jobs:
   update:
     runs-on: ubuntu-latest

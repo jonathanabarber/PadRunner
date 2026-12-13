@@ -4,7 +4,7 @@
   s/<XX>.json        search index: names by the first two letters of each word
   ov.json            zoomed-out overview dots (active wells per ~2.5 mi cell)
 Same output format for every state, so adding a state = writing one converter into the standard table."""
-import os, re, sys, json, glob, shutil, argparse, collections
+import os, re, sys, json, glob, math, hmac, shutil, hashlib, argparse, collections
 sys.path.insert(0, os.path.dirname(__file__))
 from std import read, STATUSES, TYPES
 
@@ -35,6 +35,22 @@ def f5(v):
     try: return round(float(v) * 1e5)
     except (TypeError, ValueError): return 0
 
+# Ownership watermark: each well's stored coordinates are rounded up or down (never more than ~1 m) so their
+# last digit follows a pattern only our secret key reproduces. A copied dataset keeps the pattern; data pulled
+# independently from the regulators matches only ~50%. Check a suspect dataset with ingest/wm_check.py.
+WM_KEY = os.environ.get("PR_WM_KEY", "").encode()
+def wm_norm(api):
+    """US API -> first 10 digits (state+county+well, dashes/suffix ignored); Canadian UWI -> letters+digits."""
+    t = re.sub(r"[^0-9A-Za-z]", "", str(api)).upper()
+    return t[:10] if t.isdigit() and len(t) >= 10 else t
+def wm_bits(api, key=None):
+    h = hmac.new(key or WM_KEY, wm_norm(api).encode(), hashlib.sha256).digest()
+    return h[0] & 1, h[1] & 1
+def wm(v, bit):
+    """v in degrees -> int 1e-5 deg, floor or ceil (whichever has parity `bit`), so error < 1 unit (~1.1 m)."""
+    x = float(v) * 1e5; lo = math.floor(x)
+    return lo if (lo & 1) == bit else lo + 1
+
 CA = {"AB", "SK", "BC", "MB"}   # Canadian provinces: well id kept whole (UWI), area code instead of county
 
 def merged(std_dir):
@@ -60,6 +76,7 @@ def merged(std_dir):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--std", default="data/standard"); ap.add_argument("--out", default="docs/data")
     a = ap.parse_args()
+    if not WM_KEY: print("WARNING: PR_WM_KEY not set - well coordinates will NOT carry the ownership watermark", file=sys.stderr)
     recs = merged(a.std)
     by_cty = collections.defaultdict(list)
     for r in recs.values():
@@ -84,7 +101,9 @@ def main():
             la, lo = float(r["lat"]), float(r["lon"])
             bla, blo = f5(r["bh_lat"]), f5(r["bh_lon"])
             if (bla, blo) == (f5(la), f5(lo)): bla = blo = 0
-            out.append([r["api"] if st in CA else r["api"][7:], f5(la), f5(lo), KCH.get(k, "w"), ix(L, r["lease"] or r["name"]), r["well_no"], ix(O, r["operator"]),
+            if WM_KEY: b1, b2 = wm_bits(r["api"]); ila, ilo = wm(la, b1), wm(lo, b2)
+            else: ila, ilo = f5(la), f5(lo)
+            out.append([r["api"] if st in CA else r["api"][7:], ila, ilo, KCH.get(k, "w"), ix(L, r["lease"] or r["name"]), r["well_no"], ix(O, r["operator"]),
                         ix(F, r["field"]), int(r["td"]) if (r["td"] or "").isdigit() else 0, ym(r["plug_date"]), ym(r["completion_date"]),
                         1 if r["horizontal"] == "1" else 0, bla, blo, ym(r["spud_date"]),
                         STATUSES.index(r["status"]) if r["status"] in STATUSES else len(STATUSES) - 1,

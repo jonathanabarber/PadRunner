@@ -4,6 +4,9 @@ on:
   workflow_dispatch: {}
 permissions: { contents: write }
 concurrency: { group: padrunner-data, cancel-in-progress: false }
+env:
+  PR_WM_KEY: ${{ secrets.PR_WM_KEY }}   # ownership watermark key (see ingest/wm_check.py)
+
 jobs:
   mb:
     runs-on: ubuntu-latest
