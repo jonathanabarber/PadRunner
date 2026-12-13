@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 67;
+const APP_VER = 68;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -1740,13 +1740,31 @@ function wireDev() {
 // ------------------------------------------------------------ wiring
 function wire() {
   $$('.tabs button').forEach(b => b.onclick = () => showView(b.dataset.view));
+  // Mike's usual destination: Midland County Jail, 400 S Main St (looked up live; rough spot if the lookup fails)
+  const eggRoute = async () => {
+    if ($('#results')) $('#results').classList.add('hidden'); $('#q').blur();
+    const g = await geocode('Midland County Jail, 400 S Main St, Midland, TX 79701') || {lat: 31.9963, lon: -102.0768};
+    MapView.focus(g.lat, g.lon, 16);
+    const PN = NATIVE && window.Capacitor.Plugins && window.Capacitor.Plugins.PadNav;
+    if (PN && S.navApp === 'padrunner') {
+      setTimeout(() => document.body.classList.add('navblur'), 300);
+      setTimeout(() => PN.start({lat: g.lat, lon: g.lon, title: 'Midland County Jail', well: 'Midland County Jail',
+        operator: "Mike Cavin's usual destination", note: 'Mach chicken mode activated. 🐔💨', lang: window.prLang || 'en'})
+        .then(unblurMap).catch(unblurMap), 1300);
+    } else {
+      setTimeout(() => window.open(`https://www.google.com/maps/dir/?api=1&destination=${g.lat},${g.lon}&travelmode=driving`, '_blank'), 900);
+    }
+  };
   // Easter egg for Mike Cavin, wild child roughneck
   let eggShown = false;
   const egg = () => {
     const d = document.createElement('div');
     d.className = 'egg'; d.setAttribute('data-noi18n', '');
-    d.innerHTML = '<div class="eggcard"><div class="eggico">🐔💨</div><div class="eggtx">Mach chicken mode activated.<br>Fuck it go 100 MPH</div><div class="eggtap">tap to close</div></div>';
-    d.onclick = () => { d.classList.add('out'); setTimeout(() => d.remove(), 300); };
+    d.innerHTML = '<div class="eggcard"><div class="eggico">🐔💨</div><div class="eggtx">Mach chicken mode activated.<br>Fuck it go 100 MPH</div>' +
+      '<button class="eggbtn" id="eggGo">🚔 Route to Midland County Jail</button><div class="eggtap">tap anywhere else to close</div></div>';
+    const close = () => { d.classList.add('out'); setTimeout(() => d.remove(), 300); };
+    d.onclick = close;
+    d.querySelector('#eggGo').onclick = ev => { ev.stopPropagation(); close(); eggRoute(); };
     document.body.appendChild(d);
     if (navigator.vibrate) navigator.vibrate([60, 40, 60, 40, 160]);
   };
