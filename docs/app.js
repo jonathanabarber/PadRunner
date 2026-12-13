@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 61;
+const APP_VER = 62;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -1129,7 +1129,10 @@ const cardTucked = () => { const el = $('#sheet'); return el.classList.contains(
 // Card can be tucked down to a small tab (tap the handle or swipe down on it), and pulled back up the same way.
 // Tapping empty map keeps the selected well: the card just tucks down. Only picking another well (or swiping the tab away) clears it.
 function mapTapEmpty() { if (entW) return; const sh = $('#sheet'); if (selectedId && sh.classList.contains('open')) sheetPeek(sh, true); else closeSheets(); }
-function sheetPeek(el, on) { el.classList.toggle('peek', on); if (on) el.scrollTop = 0; }
+function sheetPeek(el, on) {   // stay unscrollable until the slide ends: switching mid-slide made Android repaint (map flashed through)
+  el.classList.add('sliding'); clearTimeout(el._sl); el._sl = setTimeout(() => el.classList.remove('sliding'), 480);
+  el.classList.toggle('peek', on); if (on) el.scrollTop = 0;
+}
 [$('#sheet')].forEach(el => {
   const g = el.querySelector('.grab'); if (!g) return;
   g.addEventListener('click', () => sheetPeek(el, !el.classList.contains('peek')));
