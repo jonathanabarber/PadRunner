@@ -1,0 +1,81 @@
+name: TEMP Argentina probe (delete before merge)
+on: { push: { branches: [argentina] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pyogrio geopandas
+      - name: Catalog
+        run: |
+          UA="PadRunner (github.com/jonathanabarber/PadRunner)"
+          for base in https://datos.gob.ar https://datos.energia.gob.ar; do
+            for id in energia-produccion-petroleo-gas-por-pozo-capitulo-iv produccion-de-petroleo-y-gas-por-pozo; do
+              echo "== $base $id"
+              curl -sSL -m 60 -A "$UA" "$base/api/3/action/package_show?id=$id" -o pkg.json || { echo "curl failed $?"; continue; }
+              python - <<'PY' || true
+          import json
+          d = json.load(open("pkg.json"))
+          if not d.get("success"): print(" not found", str(d)[:200]); raise SystemExit
+          r = d["result"]
+          print(" license:", r.get("license_id"), "|", r.get("license_title"), "| modified:", r.get("metadata_modified"))
+          for x in r["resources"]:
+              n = x.get("name", "")
+              if any(k in n.lower() for k in ("pozo", "shape", "listado", "padr", "capítulo iv -", "no convencional")):
+                  print("  -", n, "|", x.get("format"), "|", x.get("last_modified") or x.get("modified"), "|", x.get("url"))
+          PY
+            done
+          done
+      - name: Download and inspect
+        run: |
+          UA="PadRunner (github.com/jonathanabarber/PadRunner)"
+          python - <<'PY'
+          import json, re, subprocess
+          urls = set()
+          try:
+              d = json.load(open("pkg.json"))
+          except Exception: d = {}
+          PY
+          set +e
+          for base in https://datos.gob.ar https://datos.energia.gob.ar; do
+            curl -sSL -m 60 -A "$UA" "$base/api/3/action/package_show?id=energia-produccion-petroleo-gas-por-pozo-capitulo-iv" -o p1.json
+            curl -sSL -m 60 -A "$UA" "$base/api/3/action/package_show?id=produccion-de-petroleo-y-gas-por-pozo" -o p2.json
+            python -c "
+          import json
+          for f in ('p1.json','p2.json'):
+              try: d=json.load(open(f))
+              except Exception: continue
+              if not d.get('success'): continue
+              for x in d['result']['resources']:
+                  n=x.get('name','').lower()
+                  if 'shape' in n or n.startswith('capítulo iv - pozos') or 'listado de pozos' in n or 'padrón' in n or 'padron' in n: print(x['url'])
+          " >> urls.txt
+          done
+          sort -u urls.txt | head -10 | tee urls2.txt
+          i=0; while read u; do i=$((i+1)); echo "== GET $u"; curl -sSL -m 600 -A "$UA" -D h$i.txt -o f$i "$u"; echo "exit $?"; grep -iE "^HTTP|last-modified|content-length|content-type" h$i.txt | tail -4; ls -la f$i; file f$i; done < urls2.txt
+          for f in f*; do
+            case "$(file -b $f)" in
+              Zip*) mkdir -p z_$f; unzip -o -q $f -d z_$f; find z_$f -type f | head; for s in $(find z_$f -name "*.shp"); do python -c "
+          import pyogrio, collections, sys
+          p=sys.argv[1]; i=pyogrio.read_info(p); print('#####', p, i['features'], i['crs']); print(' fields', list(i['fields']))
+          df=pyogrio.read_dataframe(p, read_geometry=False)
+          for _,r in df.head(3).iterrows(): print(' sample', dict(r))
+          for c in df.columns:
+              vc=df[c].astype(str).value_counts()
+              if 1<len(vc)<=50: print(' codes', c, len(vc), list(vc.items())[:25])
+              if 'fec' in c.lower() or 'date' in c.lower(): print(' max', c, df[c].dropna().astype(str).max())
+          " $s; done;;
+              *text*|*CSV*) echo "##### CSV $f"; head -c 1500 $f; echo; wc -l $f; python -c "
+          import csv, sys, collections
+          rows=list(csv.DictReader(open(sys.argv[1], encoding='utf-8', errors='replace')))
+          print(' n', len(rows), 'cols', list(rows[0].keys()))
+          for c in rows[0]:
+              vc=collections.Counter(r[c] for r in rows)
+              if 1<len(vc)<=40: print(' codes', c, len(vc), vc.most_common(20))
+              if 'fec' in c.lower() or 'fecha' in c.lower() or 'date' in c.lower(): print(' max', c, max((r[c] for r in rows if r[c]), default=''))
+          " $f;;
+            esac
+          done
