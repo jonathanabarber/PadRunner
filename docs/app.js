@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 66;
+const APP_VER = 67;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -1740,7 +1740,17 @@ function wireDev() {
 // ------------------------------------------------------------ wiring
 function wire() {
   $$('.tabs button').forEach(b => b.onclick = () => showView(b.dataset.view));
-  let qT = 0; $('#q').addEventListener('input', e => { $('#qclear').classList.toggle('hidden', !e.target.value); clearTimeout(qT); const v = e.target.value; if (wells.length > 60000) qT = setTimeout(() => search(v), 150); else search(v); });
+  // Easter egg for Mike Cavin, wild child roughneck
+  let eggShown = false;
+  const egg = () => {
+    const d = document.createElement('div');
+    d.className = 'egg'; d.setAttribute('data-noi18n', '');
+    d.innerHTML = '<div class="eggcard"><div class="eggico">🐔💨</div><div class="eggtx">Mach chicken mode activated.<br>Fuck it go 100 MPH</div><div class="eggtap">tap to close</div></div>';
+    d.onclick = () => { d.classList.add('out'); setTimeout(() => d.remove(), 300); };
+    document.body.appendChild(d);
+    if (navigator.vibrate) navigator.vibrate([60, 40, 60, 40, 160]);
+  };
+  let qT = 0; $('#q').addEventListener('input', e => { if (/^\s*mike\s*cavin\s*$/i.test(e.target.value)) { if (!eggShown) { eggShown = true; egg(); } } else eggShown = false; $('#qclear').classList.toggle('hidden', !e.target.value); clearTimeout(qT); const v = e.target.value; if (wells.length > 60000) qT = setTimeout(() => search(v), 150); else search(v); });
   $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { const f = $('#results .item'); if (f) f.click(); } });
   $('#qclear').onclick = () => { $('#q').value = ''; $('#qclear').classList.add('hidden'); search(''); };
   document.addEventListener('click', e => { if (!e.target.closest('.top') && !e.target.closest('#results')) $('#results').classList.add('hidden'); });
