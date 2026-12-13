@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 65;
+const APP_VER = 66;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -687,6 +687,8 @@ function startInAppNav(id) {   // slide the tab to its closed spot first, then t
   else { blur(); setTimeout(() => launchInAppNav(id), 1000); }
 }
 const unblurMap = () => setTimeout(() => document.body.classList.remove('navblur'), 120);   // back from nav: map clears over 1s
+// Safety net: if the nav screen was closed by Android (mini card swiped away), we never hear back, so un-blur on return
+document.addEventListener('visibilitychange', () => { if (!document.hidden && document.body.classList.contains('navblur')) setTimeout(unblurMap, 1500); });
 function launchInAppNav(id) {
   const w = wellById(id); if (!w || !hasGPS(w)) return unblurMap();
   const t = navTarget(w), ent = entranceOf(w);
