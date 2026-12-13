@@ -356,3 +356,9 @@ body.ent-on .mapctl{z-index:21}
 .srclist{margin:0 0 10px;border-top:1px solid var(--line)}
 .src{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
 .src small{color:#8fa7bd;white-space:nowrap}.src small.old{color:#e0a85a}
+/* smoother well tab slide; filter button matches the map buttons */
+.sheet{transition:transform .45s cubic-bezier(.22,.8,.3,1)}
+header #filterBtn.iconbtn.round{width:42px;height:42px;align-self:center}
+header #filterBtn .ico{width:20px;height:20px}
+#filterDot{position:absolute;top:6px;right:6px;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px #1b3149}
+#filterDot.hidden{display:none}

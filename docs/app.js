@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 60;
+const APP_VER = 61;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -682,10 +682,14 @@ const inAppNav = () => NATIVE && S.navApp === 'padrunner' && !!(window.Capacitor
 function startInAppNav(id) {
   const w = wellById(id); if (!w || !hasGPS(w)) return;
   const t = navTarget(w), ent = entranceOf(w);
-  window.Capacitor.Plugins.PadNav.start({lat: t.lat, lon: t.lon, title: ent ? title(w) + ' (lease road)' : title(w)})
+  const road = ent ? (ent.path || [[ent.lat, ent.lon]]).concat([[w.lat, w.lon]]) : null;
+  window.Capacitor.Plugins.PadNav.start({lat: t.lat, lon: t.lon, title: ent ? title(w) + ' (lease road)' : title(w),
+      well: title(w), operator: w.operator || '', note: S.notes[w.sid] || '', arriveAt: nextArrival(S.arriveBy),
+      wlat: w.lat, wlon: w.lon, road: road ? JSON.stringify(road) : ''})
     .then(r => {
       const res = (r && r.result) || '';
-      if (res === 'arrived') {
+      if (res === 'atwell') { selectWell(id, false); toast("You've arrived", 3000); }
+      else if (res === 'arrived') {
         if (ent) { S.lastNav = {id, at: Date.now(), shown: 0}; save(); selectWell(id, false); leaseRoadHandoff(); }
         else toast("You've arrived", 3000);
       } else if (/^(error|route)/.test(res)) toast('Navigation could not start (' + res + ')', 5000);
