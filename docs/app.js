@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 62;
+const APP_VER = 63;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -679,7 +679,12 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && we
 // Navigate tapped: log per the saved choice, or ask once.
 // Store app: turn-by-turn runs inside PadRunner (Google Navigation SDK), then the lease road takes over
 const inAppNav = () => NATIVE && S.navApp === 'padrunner' && !!(window.Capacitor.Plugins && window.Capacitor.Plugins.PadNav);
-function startInAppNav(id) {
+function startInAppNav(id) {   // slide the tab to its closed spot first, then the map takes over (tab becomes the turn banner)
+  const sh = $('#sheet');
+  if (sh && sh.classList.contains('open') && !sh.classList.contains('peek')) { sheetPeek(sh, true); setTimeout(() => launchInAppNav(id), 470); }
+  else launchInAppNav(id);
+}
+function launchInAppNav(id) {
   const w = wellById(id); if (!w || !hasGPS(w)) return;
   const t = navTarget(w), ent = entranceOf(w);
   const road = ent ? (ent.path || [[ent.lat, ent.lon]]).concat([[w.lat, w.lon]]) : null;
