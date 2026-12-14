@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 71;
+const APP_VER = 72;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -1778,7 +1778,7 @@ function wire() {
     if (buzz && navigator.vibrate) navigator.vibrate(buzz);
   };
   // Mike Cavin, wild child roughneck: off to his usual destination
-  const eggMike = () => showEgg({cls: 'mike', ico: '🐔💨', html: 'Mach chicken mode activated.<br>Doing lines and bangin 9s',
+  const eggMike = () => showEgg({cls: 'mike', ico: '🐔💨', html: 'Mach chicken mode activated.',
     btn: '🚔 Route to Midland County Jail', go: eggRoute, buzz: [60, 40, 60, 40, 160]});
   // Gary O'Leary: a leader's quote and a pin on Success, Missouri
   const eggGary = () => showEgg({cls: 'gary', ico: '🏆',
