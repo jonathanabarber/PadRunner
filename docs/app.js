@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 74;
+const APP_VER = 75;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -544,6 +544,23 @@ function alarmURL(t, msg) {   // Android: opens the Clock app with the alarm fil
 }
 const hasNativeAlarm = () => NATIVE && !!(window.Capacitor.isPluginAvailable && window.Capacitor.isPluginAvailable('PadAlarm'));   // iPhone store app (AlarmKit)
 // Store app: Android blocks intent: links inside the app, so the alarm goes through PadRunner's own native helper
+// Alarms you've set from PadRunner (time, ms). The alarm button glows neon blue while one is set for this Leave-by time.
+const nextClock = (h, mi) => { const d = new Date(); d.setHours(h, mi, 0, 0); if (d.getTime() <= Date.now()) d.setDate(d.getDate() + 1); return d.getTime(); };
+function markAlarm(at) {
+  S.alarms = (S.alarms || []).filter(t => t > Date.now()).concat(at); save();
+  const a = $('#arrAlarm'); if (a) { a.classList.add('alarmon'); a.title = 'Alarm set for ' + hm(at); }
+}
+async function syncAlarmGlow(leave) {
+  const a = $('#arrAlarm'); if (!a) return;
+  let list = (S.alarms || []).filter(t => t > Date.now());
+  const P = hasNativeAlarm() && window.Capacitor.Plugins.PadAlarm;
+  if (P && P.list) {   // iPhone: ask the phone which PadRunner alarms really exist (catches ones you turned off)
+    try { const r = await P.list(); if (r && Array.isArray(r.at)) { list = r.at; S.alarms = list; save(); } } catch { }
+  }
+  const on = list.some(t => Math.abs(t - leave) < 3 * 60000);
+  a.classList.toggle('alarmon', on);
+  if (on) a.title = 'Alarm set for ' + hm(leave);
+}
 function nativeAlarm() {
   const a = $('#arrAlarm'), P = NATIVE && window.Capacitor.Plugins && window.Capacitor.Plugins.PadAlarm;
   if (!a || !P || a.dataset.nat) return;
@@ -553,7 +570,10 @@ function nativeAlarm() {
     if (!m) return;
     e.preventDefault();
     P.set({hour: +m[1], minute: +m[2], message: decodeURIComponent(m[3])})
-      .then(r => { if (r && r.at) toast('Alarm set for ' + hm(r.at)); })   // iPhone sets it directly; Android opens the Clock app
+      .then(r => {
+        if (r && r.at) { toast('Alarm set for ' + hm(r.at)); markAlarm(r.at); }   // iPhone: real alarm, light the button
+        else { markAlarm(nextClock(+m[1], +m[2])); }                              // Android: Clock app opened with it filled in
+      })   // iPhone sets it directly; Android opens the Clock app
       .catch(e => toast(/denied/.test(String(e && e.message)) ? 'Allow alarms for PadRunner in Settings' : 'Could not set the alarm'));
   });
 }
@@ -603,6 +623,7 @@ function paintLeave(w, arrive, r, loading) {
     <div class="lvbtns">${!late && (isAndroid || hasNativeAlarm()) && soon ? `<a class="btn sm" id="arrAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}" title="Set alarm" aria-label="Set alarm">${ICO.alarm}</a>` : ''}
       ${late ? '' : `<a class="btn sm" id="arrCal" href="${calURL(leave, arrive, w)}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${ICO.cal}</a>`}</div>`;
   nativeAlarm();
+  syncAlarmGlow(leave - leave % 60000);
 }
 function bindArrive(w) {
   const t = $('#arrTime'), f = $('#arrFrom'); if (!t) return;
