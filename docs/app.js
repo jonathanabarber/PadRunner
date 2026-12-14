@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 70;
+const APP_VER = 71;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -1126,6 +1126,9 @@ function newPin(lat, lon) {
   }});
 }
 async function share(t, text) {
+  // Store app: Android's share sheet (Messages, WhatsApp, Viber, email…); the web view has no navigator.share
+  const SH = NATIVE && window.Capacitor.Plugins && window.Capacitor.Plugins.Share;
+  if (SH) { try { await SH.share({title: t, text, dialogTitle: (window.prT ? window.prT('Share') : 'Share') + ' ' + t}); return; } catch (e) { if (/cancel/i.test(String(e && e.message))) return; } }
   if (navigator.share) { try { await navigator.share({title: t, text}); return; } catch (e) { if (e.name === 'AbortError') return; } }
   copy(text.startsWith(t.split(' (')[0]) ? text : t + '\n' + text, 'Copied');
 }
