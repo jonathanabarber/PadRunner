@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 75;
+const APP_VER = 76;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -569,12 +569,21 @@ function nativeAlarm() {
     const m = a.getAttribute('href').match(/HOUR=(\d+);.*MINUTES=(\d+);S\.android\.intent\.extra\.alarm\.MESSAGE=([^;]*)/);
     if (!m) return;
     e.preventDefault();
-    P.set({hour: +m[1], minute: +m[2], message: decodeURIComponent(m[3])})
-      .then(r => {
-        if (r && r.at) { toast('Alarm set for ' + hm(r.at)); markAlarm(r.at); }   // iPhone: real alarm, light the button
-        else { markAlarm(nextClock(+m[1], +m[2])); }                              // Android: Clock app opened with it filled in
-      })   // iPhone sets it directly; Android opens the Clock app
-      .catch(e => toast(/denied/.test(String(e && e.message)) ? 'Allow alarms for PadRunner in Settings' : 'Could not set the alarm'));
+    const h = +m[1], mi = +m[2], msg = decodeURIComponent(m[3]), leaveAt = nextClock(h, mi), buf = S.wakeBuf || 0;
+    const fail = e => toast(/denied/.test(String(e && e.message)) ? 'Allow alarms for PadRunner in Settings' : 'Could not set the alarm');
+    const ring = (at, text) => { const d = new Date(at); return P.set({hour: d.getHours(), minute: d.getMinutes(), message: text, quiet: !!buf}); };
+    (async () => {
+      try {
+        let up = null;
+        if (buf) {   // "Get up" first, then "Get gone" at the Leave-by time
+          const upAt = leaveAt - buf * 60000;
+          if (upAt > Date.now() + 60000) { const r = await ring(upAt, `Get up · leave in ${buf >= 60 ? buf / 60 + ' hr' : buf + ' min'}`); up = (r && r.at) || upAt; markAlarm(up); }
+        }
+        const r = await ring(leaveAt, 'Get gone · ' + msg.replace(/^Leave for /, ''));
+        const at = (r && r.at) || leaveAt; markAlarm(at);
+        toast(up ? `Alarms set: up at ${hm(up)}, gone at ${hm(at)}` : 'Alarm set for ' + hm(at));
+      } catch (e) { fail(e); }
+    })();
   });
 }
 function calURL(leave, arrive, w) {
@@ -1315,6 +1324,7 @@ function onPosition(p) {
   myPos = {lat: c.latitude, lon: c.longitude, acc: c.accuracy, t: Date.now()};
   MapView.setMe(myPos);
   leaseRoadHandoff();
+  paintHome();
   if (centerNext) { centerNext = false; MapView.focus(myPos.lat, myPos.lon, 13); }
   if (S.autoArrive && (c.accuracy || 0) < 80 && (c.speed == null || c.speed < 4)) {
     let best = null, bd = 0.12;                           // ~200 m from the wellhead, stopped or crawling
@@ -1598,8 +1608,8 @@ const MapView = hasKey ? GoogleMapView : CanvasMapView;
 
 // ------------------------------------------------------------ lease-road entrance: pan the map under a fixed pin
 let entW = null, entPts = [];
-const ENT_MSG = ['Move the map so the pin sits where the <b>lease road leaves the highway</b>, then tap <b>Set point</b>',
-  'Follow the road: move the pin to each <b>turn</b> and tap <b>Set point</b>. Tap <b>Finish</b> at the pad.'];
+const ENT_MSG = ['Move the map so the pin sits at <b>either end</b> of the lease road (where it leaves the highway, or at the pad), then tap <b>Set point</b>',
+  'Follow the road: move the pin to each <b>turn</b> and tap <b>Set point</b>. Tap <b>Finish</b> at the other end.'];
 function entPaintUI() {
   $('#entMsg').innerHTML = ENT_MSG[entPts.length ? 1 : 0];
   $('#entUndo').disabled = !entPts.length;
@@ -1613,6 +1623,10 @@ function entranceMode(w) {
   $('#entMode').classList.remove('hidden'); document.body.classList.add('ent-on');
   MapView.focus(e ? e.lat : w.lat, e ? e.lon : w.lon, 16, false);
   entPaintUI();
+  if ((S.entTips || 0) < 3) {   // first few times: either direction works
+    S.entTips = (S.entTips || 0) + 1; save();
+    setTimeout(() => toast('Tip: start at the highway and work toward the pad, or start at the pad and work out. Either way works.', 6500), 400);
+  }
 }
 function entDrop() {
   const c = mapCenter(), last = entPts[entPts.length - 1];
@@ -1627,6 +1641,11 @@ function entranceDone(ok) {
   if (!w) return;
   if (ok) {
     for (const k in S.entrances) if (S.entrances[k] === entranceOf(w)) delete S.entrances[k];
+    // Drawn from the pad outward? Flip it so the line always runs highway -> pad
+    if (entPts.length > 1) {
+      const a = entPts[0], b = entPts[entPts.length - 1];
+      if (miles(a[0], a[1], w.lat, w.lon) < miles(b[0], b[1], w.lat, w.lon)) entPts.reverse();
+    }
     const [lat, lon] = entPts[0];
     S.entrances[w.sid] = {lat, lon, wlat: w.lat, wlon: w.lon, at: Date.now(), ...(entPts.length > 1 ? {path: entPts.slice()} : {})}; save();
     toast(entPts.length > 1 ? `Lease road saved (${roadMi(S.entrances[w.sid], w)} mi) · Navigate goes to the entrance` : 'Entrance saved · Navigate now goes to the lease road');
@@ -1672,6 +1691,84 @@ function leaseRoadHandoff() {
   const span = Math.max(la1 - la0, (lo1 - lo0) * Math.cos(la0 * Math.PI / 180), 0.002);
   MapView.focus((la0 + la1) / 2, (lo0 + lo1) / 2, Math.max(13, Math.min(18, Math.floor(Math.log2(300 / span)))), false);
   toast(e.path ? 'Follow the orange road to the pad' : "You're at the lease road entrance · the pad is up the dotted line", 6000);
+}
+
+// ------------------------------------------------------------ head home: standing at the last well, get back out the lease road
+// Shows only within ~500 ft of the well you last went to (last 18 h). Goes to one of your leave-from spots,
+// out the lease road first, and fills in that drive's Return miles.
+const HOME_FT = 500;
+function homeCandidate() {
+  if (!myPos || entW) return null;
+  const h = (S.history || [])[0]; if (!h || Date.now() - h.at > 18 * HOUR) return null;
+  if ((S.homeDismiss || {})[h.id]) return null;
+  const w = wellById(h.sid) || h.snap; if (!w || !hasGPS(w)) return null;
+  if (miles(myPos.lat, myPos.lon, w.lat, w.lon) * 5280 > HOME_FT) return null;
+  return {h, w};
+}
+function homeSpot() {
+  const pl = S.places || []; if (!pl.length) return null;
+  return pl.find(p => p.id === S.homeSpot) || pl.find(p => p.id === S.leaveFrom) || pl[0];
+}
+function paintHome() {
+  const el = $('#homePill'); if (!el) return;
+  const c = homeCandidate();
+  el.classList.toggle('hidden', !c);
+  if (!c) return;
+  const sp = homeSpot();
+  el.querySelector('.hp-go').innerHTML = `<span class="hp-ico">↩</span><span class="hp-t">${sp ? 'Head home · <b>' + esc(sp.name) + '</b>' : 'Head home · <b>add a spot</b>'}</span>`;
+}
+async function pickHomeSpot() {
+  const pl = S.places || [];
+  return new Promise(res => {
+    openForm({title: 'Head home to…', save: 'Close', html: `<div class="hpick">${pl.map(p => `<button class="btn wide${p.id === (homeSpot() || {}).id ? ' on' : ''}" data-hp="${p.id}">${esc(p.name)}</button>`).join('')}
+      <button class="btn wide" data-hp="__add">＋ Add a spot…</button></div>`,
+      onOpen: body => body.querySelectorAll('[data-hp]').forEach(b => b.onclick = async () => {
+        $('#form').classList.add('hidden');
+        if (b.dataset.hp === '__add') { const p = await addPlaceFlow(); if (p) { S.homeSpot = p.id; save(); } res(p); return; }
+        S.homeSpot = b.dataset.hp; save(); res(homeSpot());
+      }),
+      onSave: () => { res(null); return true; }});
+    $('#formCancel').addEventListener('click', () => res(null), {once: true});
+  });
+}
+async function headHome() {
+  const c = homeCandidate(); if (!c) return paintHome();
+  let sp = homeSpot();
+  if (!sp) { sp = await pickHomeSpot(); if (!sp) return; }
+  const {h, w} = c, e = entranceOf(w);
+  S.homeDismiss = Object.assign(S.homeDismiss || {}, {[h.id]: 1}); save(); paintHome();
+  // Return miles on that well's drive (today), unless typed in by hand
+  const d = (S.drives || []).find(x => x.sid === h.sid && Date.now() - x.date < 18 * HOUR);
+  if (d && !d.backMiles && d.src !== 'edited' && d.src !== 'manual') {
+    routeMiles({lat: w.lat, lon: w.lon}, {lat: sp.lat, lon: sp.lon}).then(r => {
+      const back = (r.mi || 0) + (e && e.path ? +roadMi(e, w) : 0);
+      if (back > 0) { d.backMiles = +back.toFixed(1); save(); renderDrives(); toast(`Return trip logged: ${d.backMiles} mi`); }
+    });
+  }
+  // In-app nav: out the lease road (orange line), then Google home
+  if (NATIVE && S.navApp === 'padrunner' && window.Capacitor.Plugins && window.Capacitor.Plugins.PadNav) {
+    const road = e ? [[w.lat, w.lon]].concat((e.path || [[e.lat, e.lon]]).slice().reverse()) : null;
+    document.body.classList.add('navblur');
+    setTimeout(() => window.Capacitor.Plugins.PadNav.start({lat: sp.lat, lon: sp.lon, title: sp.name, well: sp.name, operator: '',
+        note: '', arriveAt: 0, wlat: sp.lat, wlon: sp.lon, road: road ? JSON.stringify(road) : '', out: true,
+        viaLat: e ? e.lat : 0, viaLon: e ? e.lon : 0, lang: window.prLang || 'en'})
+      .then(() => unblurMap()).catch(() => { unblurMap(); toast('Navigation could not start', 4000); }), 900);
+    return;
+  }
+  // Other apps: Google Maps goes through the lease road entrance first; Waze / Apple Maps straight home
+  let url = navURL(sp.lat, sp.lon);
+  if (e && (S.navApp || 'google') === 'google') url = `https://www.google.com/maps/dir/?api=1&destination=${sp.lat},${sp.lon}&waypoints=${e.lat},${e.lon}&travelmode=driving&dir_action=navigate`;
+  if (e) { MapView.focus(e.lat, e.lon, 15, false); toast('Follow the orange road out to the highway', 5000); }
+  window.open(url, '_blank');
+}
+function bindHome() {
+  const el = $('#homePill'); if (!el) return;
+  el.querySelector('.hp-go').onclick = headHome;
+  el.querySelector('.hp-pick').onclick = async () => { await pickHomeSpot(); paintHome(); };
+  el.querySelector('.hp-x').onclick = () => { const c = homeCandidate(); if (c) { S.homeDismiss = Object.assign(S.homeDismiss || {}, {[c.h.id]: 1}); save(); } paintHome(); };
+  let pt = 0;   // long-press = pick a different spot
+  el.querySelector('.hp-go').addEventListener('pointerdown', () => { pt = setTimeout(async () => { pt = -1; await pickHomeSpot(); paintHome(); }, 600); });
+  el.querySelector('.hp-go').addEventListener('pointerup', ev => { if (pt === -1) ev.preventDefault(); clearTimeout(pt); });
 }
 
 // ------------------------------------------------------------ deep links
@@ -1743,6 +1840,7 @@ function paintFolds() {
   set('fBackup', 'Export or import');
   const pl = S.places || []; set('fPlaces', pl.length ? pl.map(p => p.name).slice(0, 3).join(', ') : 'None yet');
   const P = S.profile || {}; set('fProfile', [P.name, P.company].filter(Boolean).join(' · ') || 'Not set');
+  set('fWake', S.wakeBuf ? `Get up ${S.wakeBuf >= 60 ? (S.wakeBuf / 60) + ' hr' : S.wakeBuf + ' min'} early` : 'Off');
   set('fDrive', S.rateOverride > 0 ? `Your rate ${S.rateOverride}¢/mi` : 'IRS rate');
   set('fLang', ({en: 'English', es: 'Español', fr: 'Français'})[window.prLang || 'en'] + ((window.prLangPref || 'auto') === 'auto' ? ' · auto' : ''));
   set('fNav', ({padrunner: 'PadRunner', google: 'Google Maps', waze: 'Waze', apple: 'Apple Maps'})[S.navApp] || '');
@@ -1847,6 +1945,7 @@ function wire() {
   $('#layerBtn').onclick = () => MapView.nextType();
   $('#viewerClose').onclick = () => $('#viewer').classList.add('hidden');
   $('#viewer').onclick = e => { if (e.target.id === 'viewer') $('#viewer').classList.add('hidden'); };
+  segBind('#wakeBuf', () => String(S.wakeBuf || 0), v => { S.wakeBuf = +v || 0; save(); paintFolds(); });
   paintAuto = segBind('#driveAuto', () => S.driveAuto, v => { S.driveAuto = v; if (v === 'ask') S.driveAskAfter = 0; save(); });
   $('#dAdd').onclick = missedDrive;
   $('#dExport').onclick = exportDrives;
@@ -1854,6 +1953,7 @@ function wire() {
   $('#rateOverride').oninput = e => { const v = parseFloat(e.target.value); S.rateOverride = v > 0 ? v : null; save(); renderDrives(); };
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
   renderPlaces(); $('#addPlace').onclick = () => addPlaceFlow();
+  bindHome(); document.addEventListener('visibilitychange', () => { if (!document.hidden) paintHome(); });
   renderMyStates(); wireDev(); paintFolds();
   const ls = $('#langSel'); if (ls) { ls.value = window.prLangPref || 'auto'; ls.onchange = () => window.prSetLang && window.prSetLang(ls.value); }
   $("#view-settings").addEventListener("change", () => setTimeout(paintFolds)); $("#view-settings").addEventListener("click", () => setTimeout(paintFolds));

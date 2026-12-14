@@ -9,9 +9,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="style.css?v=75">
+<link rel="stylesheet" href="style.css?v=76">
 <script src="config.js"></script>
-<script src="i18n.js?v=75"></script>
+<script src="i18n.js?v=76"></script>
 </head>
 <body>
 <div id="app">
@@ -31,6 +31,7 @@
   <main>
     <section id="view-map" class="view active">
       <div id="map"></div>
+      <div id="homePill" class="homepill hidden"><button class="hp-go"></button><button class="hp-pick" aria-label="Choose where home is">▾</button><button class="hp-x" aria-label="Dismiss">✕</button></div>
       <div id="nomap" class="nomap hidden">
         <h2>Map needs a Google Maps key</h2>
         <p>Add your key in <code>config.js</code> (see README). Lists, search, saved wells and navigation all work without it.</p>
@@ -153,6 +154,14 @@
           <label class="check"><input type="checkbox" id="autoArrive" checked> Log a visit automatically when I arrive at a well</label>
           </div>
         </details>
+        <details class="card fold" id="fWake">
+          <summary><span class="ft">Wake-up alarm</span><span class="fs" id="fWakeS"></span></summary>
+          <div class="fb">
+          <p class="muted">The alarm button on a well sets a <b>Get gone</b> alarm for your Leave-by time. Add a <b>Get up</b> alarm before it for coffee, breakfast or warming up the truck.</p>
+          <label class="flabel">Wake me up before I leave</label>
+          <div class="seg" id="wakeBuf"><button data-v="0">Off</button><button data-v="15">15 min</button><button data-v="30">30</button><button data-v="45">45</button><button data-v="60">1 hr</button><button data-v="90">1.5 hr</button></div>
+          </div>
+        </details>
         <details class="card fold" id="fNav">
           <summary><span class="ft">Navigation app</span><span class="fs" id="fNavS"></span></summary>
           <div class="fb">
@@ -223,7 +232,7 @@
   <div id="viewer" class="viewer hidden"><img id="viewerImg" alt="Fuel receipt"><button class="iconbtn round" id="viewerClose" aria-label="Close">✕</button></div>
   <div id="toast" class="toast"></div>
 </div>
-<script src="app.js?v=75"></script>
-  <script src="team-ui.js?v=75"></script>
+<script src="app.js?v=76"></script>
+  <script src="team-ui.js?v=76"></script>
 </body>
 </html>

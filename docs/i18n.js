@@ -69,7 +69,8 @@
     'Entrance removed · Navigate goes to the pad': ['Entrada eliminada · Navegar lleva a la locación', 'Entrée supprimée · Naviguer mène à la plateforme'],
     'lease road leaves the highway': ['el camino de acceso sale de la carretera', "le chemin d'accès quitte la route"],
     // drives
-    'Drive log': ['Registro de viajes', 'Journal de trajets'], '+ Missed drive': ['+ Viaje olvidado', '+ Trajet oublié'], 'Report / export': ['Reporte / exportar', 'Rapport / exporter'],
+    'Drive log': ['Registro de viajes', 'Journal de trajets'], 'Wake-up alarm': ['Alarma para despertar', 'Réveil'], 'Wake me up before I leave': ['Despiértame antes de salir', 'Réveillez-moi avant de partir'],
+    'Off': ['No', 'Non'], 'Head home to…': ['Ir a casa a…', 'Rentrer à…'], '＋ Add a spot…': ['＋ Agregar un lugar…', '＋ Ajouter un lieu…'], '+ Missed drive': ['+ Viaje olvidado', '+ Trajet oublié'], 'Report / export': ['Reporte / exportar', 'Rapport / exporter'],
     'Trips log automatically when you tap Navigate. Tap an entry to edit miles or see details.': ['Los viajes se registran solos al tocar Navegar. Toque uno para editar las millas o ver detalles.', 'Les trajets s’enregistrent quand vous touchez Naviguer. Touchez-en un pour modifier les milles ou voir les détails.'],
     'Add fuel receipt': ['Agregar recibo de gasolina', 'Ajouter un reçu de carburant'], 'This month': ['Este mes', 'Ce mois-ci'], 'This week': ['Esta semana', 'Cette semaine'],
     'Last week': ['La semana pasada', 'La semaine dernière'], 'Last month': ['El mes pasado', 'Le mois dernier'], 'This year': ['Este año', 'Cette année'], 'Last year': ['El año pasado', "L'an dernier"],
