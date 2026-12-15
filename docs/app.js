@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 78;
+const APP_VER = 79;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -2146,7 +2146,7 @@ function paintProSheet() {
   const y = Pro.pkgs.annual, m = Pro.pkgs.monthly, tr = trialOf(y);
   const yp = y ? y.product.priceString : '$99.99', mp = m ? m.product.priceString : '$9.99';
   let off = '';
-  if (y && m && y.product.price && m.product.price) { const n = Math.round(12 - y.product.price / m.product.price); if (n >= 1) off = ` · ${n} month${n > 1 ? 's' : ''} free`; }
+  if (y && m && y.product.price && m.product.price) { const pc = Math.round((1 - y.product.price / (12 * m.product.price)) * 100); if (pc >= 5) off = ` · save ${pc}%`; }
   $('#pyPrice').textContent = yp; $('#pmPrice').textContent = mp; $('#pySub').textContent = 'per year' + off;
   $('#pyTrial').textContent = tr; $('#pyTrial').classList.toggle('hidden', !tr);
   $$('#proPlans .plan').forEach(b => b.classList.toggle('on', b.dataset.p === Pro.plan));
