@@ -441,3 +441,6 @@ body.offnav-on .homepill{display:none}
 body.adon .adslot{height:var(--adh,50px);border-top:1px solid var(--line)}
 body.adon .sheet{bottom:calc(var(--tabh) + var(--safe-b) + var(--adh,50px))}
 body.adon .toast{margin-bottom:var(--adh,50px)}
+.prolog{margin:14px;align-items:flex-start}.prolog .pl-k{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.prolog .pl-big{font-size:40px;line-height:1.05}.prolog .pl-s{color:var(--muted);font-size:13px;margin-top:-2px}
+a.btn[data-pro]{position:relative}a.btn[data-pro]::after{content:'PRO';position:absolute;top:-7px;right:-6px;font-size:8px;font-weight:900;background:var(--gold);color:#1a1200;border-radius:4px;padding:1px 3px;line-height:1.3}

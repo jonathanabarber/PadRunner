@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 80;
+const APP_VER = 81;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -629,8 +629,8 @@ function paintLeave(w, arrive, r, loading) {
   const leave = arrive - r.min * 60000, late = leave < Date.now(), soon = leave - Date.now() < 24 * HOUR;
   out.innerHTML = `<div class="lv${late ? ' late' : ''}"><small>${late ? 'Should have left' : 'Leave by'}</small><b>${hm(leave)}</b><small>${dayWord(leave)}</small></div>
     <div class="lvinfo"><b class="nw">${loading ? '~' : ''}${durTxt(r.min)}</b><small>away</small><span class="muted nw">${Math.round(r.mi) >= 10 ? Math.round(r.mi) : r.mi} mi${r.src === 'google' || loading ? '' : ' · est.'}</span></div>
-    <div class="lvbtns">${!late && (isAndroid || hasNativeAlarm()) && soon ? `<a class="btn sm" id="arrAlarm" href="${alarmURL(leave, 'Leave for ' + title(w))}" title="Set alarm" aria-label="Set alarm">${ICO.alarm}</a>` : ''}
-      ${late ? '' : `<a class="btn sm" id="arrCal" href="${calURL(leave, arrive, w)}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${ICO.cal}</a>`}</div>`;
+    <div class="lvbtns">${!late && (isAndroid || hasNativeAlarm()) && soon ? `<a class="btn sm" id="arrAlarm"${isPro() ? '' : ' data-pro="1"'} href="${alarmURL(leave, 'Leave for ' + title(w))}" title="Set alarm" aria-label="Set alarm">${ICO.alarm}</a>` : ''}
+      ${late ? '' : `<a class="btn sm" id="arrCal"${isPro() ? '' : ' data-pro="1"'} href="${calURL(leave, arrive, w)}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${ICO.cal}</a>`}</div>`;
   nativeAlarm();
   syncAlarmGlow(leave - leave % 60000);
 }
@@ -757,7 +757,6 @@ function onNavigate(id, url, e) {
   if (window.onNavigateWell) onNavigateWell(id);   // Teams: job -> en route
   const inApp = inAppNav(); if (inApp) e.preventDefault();
   const go = ev => { if (inApp) { if (ev) ev.preventDefault(); startInAppNav(id); } };
-  if (!isPro()) return;   // drive log is Pro: the link just opens the nav app
   if (S.driveAuto === 'always' || S.driveAuto === 'round') { logTrip(id, S.driveAuto === 'round'); go(); return; }
   if (S.driveAuto === 'off' || Date.now() < (S.driveAskAfter || 0)) { go(); return; }
   e.preventDefault();
@@ -825,7 +824,8 @@ function renderDrives() {
     <div><span>This month</span><b>${Math.round(sum(inMonth)).toLocaleString()}</b> <small>mi</small></div>
     <div><span>${y} work</span><b>${Math.round(sum(inYear)).toLocaleString()}</b> <small>mi</small></div>`;
   if (!S.drives.length) { el.innerHTML = '<div class="empty">No drives yet. When you tap Navigate on a well, the trip is logged here. Missed one? Tap <b>+ Missed drive</b>.</div>'; return; }
-  const sorted = S.drives.slice().sort((a, b) => b.date - a.date);
+  const all = S.drives.slice().sort((a, b) => b.date - a.date);
+  const sorted = isPro() ? all : all.slice(0, FREE_DRIVES), hidden = all.slice(sorted.length);
   const thisMonth = sorted.filter(e => mKey(e.date) === cur);
   const months = [...new Set(sorted.filter(e => mKey(e.date) !== cur).map(e => mKey(e.date)))];
   let html = thisMonth.length ? `<div class="daysep">${esc(mLabel(cur))}</div>` + thisMonth.map(logCard).join('') : `<div class="daysep">${esc(mLabel(cur))}</div><div class="empty" style="padding:16px">No drives yet this month.</div>`;
@@ -838,7 +838,15 @@ function renderDrives() {
       <svg viewBox="0 0 24 24" class="ico chev"><path d="M6 9l6 6 6-6"/></svg></button>
       ${open ? `<div class="mbody">${list.map(logCard).join('')}</div>` : ''}</div>`;
   }
+  if (!isPro()) {   // free: the whole log keeps counting up top; Pro opens all of it and the export
+    const w = all.filter(d => d.purpose === 'work'), fuel = all.reduce((t, d) => t + fuelTotal(d), 0), nRc = all.reduce((t, d) => t + (d.receipts || []).length, 0);
+    html += `<div class="procta prolog"><span class="pl-k">Your drive log so far</span>
+      <b class="pl-big">${money(val(w))}</b><span class="pl-s">${Math.round(sum(w)).toLocaleString()} work miles at the IRS rate${fuel ? ` · ${money(fuel)} fuel` : ''}</span>
+      <span>${hidden.length ? `<b>${hidden.length} older drive${hidden.length > 1 ? 's' : ''}</b> hidden. ` : ''}Free shows your last ${FREE_DRIVES} drives. Go Pro to see your full log and export mileage reports with ${nRc ? nRc + ' ' : ''}fuel receipt${nRc === 1 ? '' : 's'}.</span>
+      <button class="btn primary" data-prolog>See full log with Pro</button></div>`;
+  }
   el.innerHTML = html;
+  const pl = el.querySelector('[data-prolog]'); if (pl) pl.onclick = () => openPro('log', renderDrives);
   el.querySelectorAll('[data-tog]').forEach(b => b.onclick = () => { const id = b.dataset.tog; openLogs.has(id) ? openLogs.delete(id) : openLogs.add(id); renderDrives(); });
   el.querySelectorAll('[data-month]').forEach(b => b.onclick = () => { const k = b.dataset.month; openMonths.has(k) ? openMonths.delete(k) : openMonths.add(k); renderDrives(); });
   el.querySelectorAll('[data-rcadd]').forEach(inp => inp.onchange = async () => {
@@ -2072,6 +2080,7 @@ function wireDev() {
 const RC_KEY = {ios: 'appl_SElfEWmqSNqNzPzKjVzzXoniaXp', android: 'goog_PDXmhEYQTThrANPQAygUckaBkxK', test: 'test_ADEVxbCOpZseoTpBwVIDEjIdlCl'};
 const RC_ANDROID_TEST = true;   // Play subscriptions not created yet, so Android buys through RevenueCat's Test Store. MUST be false before a production release.
 const PRO_ENT = 'padrunner_pro';
+const FREE_DRIVES = 10;   // free drive log shows the newest 10; totals count everything
 const AD_LIVE = false;          // false = Google's test banners (safe to tap while testing). Set true for the store launch.
 const AD_UNIT = AD_LIVE ? {ios: 'ca-app-pub-5808474829522172/7640721134', android: 'ca-app-pub-5808474829522172/7174826434'}
                         : {ios: 'ca-app-pub-3940256099942544/2435281174', android: 'ca-app-pub-3940256099942544/9214589741'};
@@ -2084,8 +2093,8 @@ let paintNavApp, paintWake;
 function isPro() { return !proStore() || (Pro.known ? Pro.on : !!S.proSeen); }
 const PRO_WHY = {
   nav: 'Turn-by-turn directions right inside PadRunner, with your lease road at the end and a live drive card on the lock screen.',
-  log: 'Every drive to the pad logged for taxes, with fuel receipts and IRS-rate mileage reports.',
-  alarm: 'Two alarms: Get up first, then Get gone at your Leave-by time.',
+  log: 'See your whole drive log and export IRS-rate mileage reports with your fuel receipts, ready for taxes or reimbursement.',
+  alarm: 'Alarms and calendar reminders for your Leave-by time, plus a Get up alarm before it.',
   menu: 'Everything PadRunner can do, and no ads.'};
 function needPro(why, then, alt) { if (isPro()) then(); else openPro(why, then, alt); }
 function openPro(why, then, alt) {
@@ -2188,9 +2197,8 @@ function paintPro() {
   $('#proSub').textContent = !on ? 'No ads, in-app turn-by-turn, drive log with reports, double wake-up alarm'
     : Pro.exp ? (Pro.period === 'TRIAL' ? 'Free trial · ' : '') + (Pro.renew ? 'Renews ' : 'Ends ') + new Date(Pro.exp).toLocaleDateString() : 'Active';
   $('#proGet').classList.toggle('hidden', on); $('#proManage').classList.toggle('hidden', !on);
-  $('#dPro').classList.toggle('hidden', on || !store);
   const lock = !on && store, pb = $('#navApp button[data-v="padrunner"]');
-  ['#dAdd', '#dExport', '#wakeLbl'].forEach(s => $(s) && $(s).classList.toggle('plk', lock)); if (pb) pb.classList.toggle('plk', lock);
+  ['#dExport', '#wakeLbl'].forEach(s => $(s) && $(s).classList.toggle('plk', lock)); if (pb) pb.classList.toggle('plk', lock);
   if (paintNavApp) paintNavApp(); if (paintWake) paintWake();
 }
 function proWire() {
@@ -2340,9 +2348,14 @@ function wire() {
     S.wakeBuf = +v || 0; save(); paintFolds();
   });
   paintAuto = segBind('#driveAuto', () => S.driveAuto, v => { S.driveAuto = v; if (v === 'ask') S.driveAskAfter = 0; save(); });
-  $('#dAdd').onclick = () => needPro('log', missedDrive);
+  $('#dAdd').onclick = missedDrive;
   $('#dExport').onclick = () => needPro('log', exportDrives);
   proWire();
+  document.addEventListener('click', e => {   // free: alarm / calendar buttons on the well card open Pro first
+    const b = e.target.closest('#arrAlarm, #arrCal'); if (!b || isPro()) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    openPro('alarm', () => { const x = $('#' + b.id); if (!x) return; if (b.id === 'arrCal') window.open(x.href, '_blank'); else x.click(); });
+  }, true);
   $('#rateOverride').value = S.rateOverride || '';
   $('#rateOverride').oninput = e => { const v = parseFloat(e.target.value); S.rateOverride = v > 0 ? v : null; save(); renderDrives(); };
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
