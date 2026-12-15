@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 76;
+const APP_VER = 77;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -732,16 +732,20 @@ function launchInAppNav(id) {
     .then(r => {
       unblurMap();
       const res = (r && r.result) || '';
-      if (res === 'atwell') { selectWell(id, false); toast("You've arrived", 3000); }
+      if (res === 'atwell') { clearTrip(); selectWell(id, false); toast("You've arrived", 3000); }
       else if (res === 'arrived') {
         if (ent) { S.lastNav = {id, at: Date.now(), shown: 0}; save(); selectWell(id, false); leaseRoadHandoff(); }
-        else toast("You've arrived", 3000);
-      } else if (/^(error|route)/.test(res)) toast('Navigation could not start (' + res + ')', 5000);
+        else { clearTrip(); toast("You've arrived", 3000); }
+      } else if (/^(error|route)/.test(res)) {
+        if (activeTrip() && (!navigator.onLine || /^route/.test(res))) startOffNav('No signal for Google navigation · following your saved route');
+        else toast('Navigation could not start (' + res + ')', 5000);
+      }
     })
-    .catch(() => { unblurMap(); toast('Navigation could not start', 4000); });
+    .catch(() => { unblurMap(); if (activeTrip() && !navigator.onLine) startOffNav('No signal · following your saved route'); else toast('Navigation could not start', 4000); });
 }
 function onNavigate(id, url, e) {
   logVisit(id, 'nav');
+  saveTrip(id);   // one saved trip, replaced each time: resume after a crash / dead phone, offline route if no signal
   if (entranceOf(wellById(id))) { S.lastNav = {id, at: Date.now(), shown: 0}; save(); }   // lease-road hand-off when they come back
   if (window.onNavigateWell) onNavigateWell(id);   // Teams: job -> en route
   const inApp = inAppNav(); if (inApp) e.preventDefault();
@@ -1325,6 +1329,8 @@ function onPosition(p) {
   MapView.setMe(myPos);
   leaseRoadHandoff();
   paintHome();
+  if (offNav) offNavFix(c);
+  else tripArrivedCheck();
   if (centerNext) { centerNext = false; MapView.focus(myPos.lat, myPos.lon, 13); }
   if (S.autoArrive && (c.accuracy || 0) < 80 && (c.speed == null || c.speed < 4)) {
     let best = null, bd = 0.12;                           // ~200 m from the wellhead, stopped or crawling
@@ -1356,7 +1362,13 @@ const GoogleMapView = (() => {
     window.__nwfMapsReady = init;
     const s = document.createElement('script');
     s.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(key)}&v=weekly&callback=__nwfMapsReady`;
-    s.async = true; s.onerror = () => { $('#nomap').classList.remove('hidden'); toast('Google Maps failed to load'); };
+    s.async = true; s.onerror = () => {
+      // No signal at launch: switch to PadRunner's built-in map so wells, the saved route and your GPS dot still draw
+      try {
+        MapView = CanvasMapView; MapView.load(); if (wells.length) MapView.setWells(wells); MapView.setPins(S.pins || []);
+        if (myPos) MapView.setMe(myPos); MapView.refresh(); toast('No signal · showing the offline map', 4000);
+      } catch (e) { $('#nomap').classList.remove('hidden'); toast('Google Maps failed to load'); }
+    };
     document.head.appendChild(s);
   }
   function init() {
@@ -1425,6 +1437,7 @@ const GoogleMapView = (() => {
       const lab = lateralLabel(lw); cx.font = '600 12px system-ui'; const tw = cx.measureText(lab).width, lx = b[0] + 10, ly = b[1] + 4;
       cx.fillStyle = 'rgba(13,27,42,.9)'; cx.fillRect(lx - 6, ly - 14, tw + 12, 20); cx.fillStyle = '#fff'; cx.fillText(lab, lx, ly);
     }
+    drawTrip(cx, (la, lo) => { const [x, y] = world(la, lo); return [x * v.sc - v.ox, y * v.sc - v.oy]; });
     drawEntrance(cx, (la, lo) => { const [x, y] = world(la, lo); return [x * v.sc - v.ox, y * v.sc - v.oy]; });
     if (v.z < AW_ZOOM) drawOverview(cx, v.sc, v.ox, v.oy, cw, ch);
     // plain dots batched by colour (one path per colour = fast); selected/saved drawn individually on top
@@ -1547,6 +1560,7 @@ const CanvasMapView = (() => {
       cx.font = '600 12px system-ui'; const tw = cx.measureText(lab).width, lx = b[0] + 10, ly = b[1] + 4;
       cx.fillStyle = 'rgba(13,27,42,.9)'; cx.fillRect(lx - 6, ly - 14, tw + 12, 20); cx.fillStyle = '#fff'; cx.fillText(lab, lx, ly);
     }
+    drawTrip(cx, scr);
     drawEntrance(cx, scr);
     const r0 = z >= 18 ? 6 : z >= 12 ? 7 : z >= 10 ? 5.5 : z >= 7 ? 4.5 : 3.6;
     vis.slice().sort((a, b) => (a.sid === selectedId) - (b.sid === selectedId) || !!S.saved[a.sid] - !!S.saved[b.sid]).forEach(w => {
@@ -1604,7 +1618,7 @@ const CanvasMapView = (() => {
   };
 })();
 const hasKey = !!CFG.googleMapsApiKey && !CFG.googleMapsApiKey.startsWith('PASTE');
-const MapView = hasKey ? GoogleMapView : CanvasMapView;
+let MapView = hasKey ? GoogleMapView : CanvasMapView;
 
 // ------------------------------------------------------------ lease-road entrance: pan the map under a fixed pin
 let entW = null, entPts = [];
@@ -1691,6 +1705,182 @@ function leaseRoadHandoff() {
   const span = Math.max(la1 - la0, (lo1 - lo0) * Math.cos(la0 * Math.PI / 180), 0.002);
   MapView.focus((la0 + la1) / 2, (lo0 + lo1) / 2, Math.max(13, Math.min(18, Math.floor(Math.log2(300 / span)))), false);
   toast(e.path ? 'Follow the orange road to the pad' : "You're at the lease road entrance · the pad is up the dotted line", 6000);
+}
+
+// ------------------------------------------------------------ saved trip: the one drive in progress, kept on the phone
+// Saved when you tap Navigate (replacing the last one): the well, your notes, the lease road and Google's route with its turns.
+// Cleared when you reach the well or after 12 h. If the app closes or the phone dies, "Resume drive" brings it back;
+// with no signal, PadRunner follows the saved route itself (GPS works without signal).
+const TRIP_TTL = 12 * HOUR;
+let offNav = null;
+function activeTrip() { const t = S.trip; return t && Date.now() - t.at < TRIP_TTL ? t : null; }
+function clearTrip() { if (S.trip) { S.trip = null; save(); paintTrip(); MapView.refresh(); } }
+function decodePoly(str) {   // Google encoded polyline -> [[lat, lon]]
+  const out = []; let i = 0, la = 0, lo = 0;
+  while (i < str.length) {
+    for (const k of [0, 1]) {
+      let b, sh = 0, r = 0;
+      do { b = str.charCodeAt(i++) - 63; r |= (b & 31) << sh; sh += 5; } while (b >= 32);
+      const d = r & 1 ? ~(r >> 1) : r >> 1; if (k) lo += d; else la += d;
+    }
+    out.push([la / 1e5, lo / 1e5]);
+  }
+  return out;
+}
+const ARROW = m => /UTURN/.test(m) ? '⤸' : /ROUNDABOUT/.test(m) ? '⟳' : /SLIGHT_LEFT|FORK_LEFT|RAMP_LEFT|MERGE/.test(m) ? '↖'
+  : /SLIGHT_RIGHT|FORK_RIGHT|RAMP_RIGHT/.test(m) ? '↗' : /LEFT/.test(m) ? '↰' : /RIGHT/.test(m) ? '↱' : '↑';
+async function saveTrip(id) {
+  const w = wellById(id); if (!w || !hasGPS(w)) return;
+  const e = entranceOf(w), t = navTarget(w);
+  S.trip = {sid: w.sid, at: Date.now(), name: title(w), op: w.operator || '', note: S.notes[w.sid] || '', wlat: w.lat, wlon: w.lon,
+    tlat: t.lat, tlon: t.lon, road: e ? (e.path || [[e.lat, e.lon]]).concat([[w.lat, w.lon]]) : null, arriveAt: nextArrival(S.arriveBy),
+    route: null, steps: null};
+  save();
+  if (!hasKey) return;
+  try {   // Google's route + turns, kept for the no-signal case
+    const o = await getOrigin(); if (!o || !S.trip || S.trip.sid !== w.sid) return;
+    const r = await fetch('https://routes.googleapis.com/directions/v2:computeRoutes', {method: 'POST',
+      headers: {'Content-Type': 'application/json', 'X-Goog-Api-Key': CFG.googleMapsApiKey,
+        'X-Goog-FieldMask': 'routes.polyline.encodedPolyline,routes.legs.steps.startLocation,routes.legs.steps.navigationInstruction'},
+      body: JSON.stringify({origin: {location: {latLng: {latitude: o.lat, longitude: o.lon}}}, destination: {location: {latLng: {latitude: t.lat, longitude: t.lon}}}, travelMode: 'DRIVE'})});
+    const j = await r.json(), rt = j.routes && j.routes[0]; if (!r.ok || !rt || !S.trip || S.trip.sid !== w.sid) return;
+    let pts = decodePoly(rt.polyline.encodedPolyline);
+    if (pts.length > 800) { const k = pts.length / 800; pts = Array.from({length: 800}, (_, i) => pts[Math.floor(i * k)]).concat([pts[pts.length - 1]]); }
+    const near = (la, lo) => { let bi = 0, bd = 1e9; pts.forEach((p, i) => { const d = (p[0] - la) ** 2 + (p[1] - lo) ** 2; if (d < bd) { bd = d; bi = i; } }); return bi; };
+    const steps = [];
+    (rt.legs || []).forEach(L => (L.steps || []).forEach(st => {
+      const ni = st.navigationInstruction, ll = st.startLocation && st.startLocation.latLng;
+      if (ni && ll && ni.instructions) steps.push({i: near(ll.latitude, ll.longitude), t: ni.instructions.split('\n')[0], m: ni.maneuver || ''});
+    }));
+    S.trip.route = pts; S.trip.steps = steps; save(); MapView.refresh();
+  } catch {}
+}
+function tripArrivedCheck() {
+  const t = activeTrip(); if (!t || !myPos) return paintTrip();
+  if (miles(myPos.lat, myPos.lon, t.wlat, t.wlon) * 1609 < 75) clearTrip(); else paintTrip();
+}
+function paintTrip() {
+  const el = $('#tripPill'); if (!el) return;
+  const t = activeTrip();
+  const show = t && !offNav && !document.body.classList.contains('navblur') && !entW && !homeCandidate() &&
+    !(myPos && miles(myPos.lat, myPos.lon, t.wlat, t.wlon) * 1609 < 150);
+  el.classList.toggle('hidden', !show);
+  if (show) el.querySelector('.hp-t').innerHTML = (navigator.onLine ? 'Resume drive · <b>' : 'No signal · follow route to <b>') + esc(t.name) + '</b>';
+}
+function resumeTrip() {
+  const t = activeTrip(); if (!t) return paintTrip();
+  if (!navigator.onLine) return startOffNav('No signal · following your saved route');
+  if (inAppNav()) {
+    if (wellById(t.sid)) return startInAppNav(t.sid);
+    document.body.classList.add('navblur');
+    window.Capacitor.Plugins.PadNav.start({lat: t.tlat, lon: t.tlon, title: t.name, well: t.name, operator: t.op, note: t.note,
+        arriveAt: t.arriveAt || 0, wlat: t.wlat, wlon: t.wlon, road: t.road ? JSON.stringify(t.road) : '', lang: window.prLang || 'en'})
+      .then(r => { unblurMap(); const res = (r && r.result) || ''; if (/^(atwell|arrived)$/.test(res)) clearTrip(); else if (/^(error|route)/.test(res)) startOffNav('No signal for Google navigation · following your saved route'); })
+      .catch(() => { unblurMap(); startOffNav('Navigation could not start · following your saved route'); });
+    return;
+  }
+  window.open(navURL(t.tlat, t.tlon), '_blank');
+}
+function bindTrip() {
+  const el = $('#tripPill'); if (!el) return;
+  el.querySelector('.hp-go').onclick = resumeTrip;
+  el.querySelector('.hp-x').onclick = () => { if (confirm('Forget this drive? You can still find the well in History.')) clearTrip(); };
+  addEventListener('online', paintTrip); addEventListener('offline', paintTrip);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) paintTrip(); });
+  paintTrip();
+}
+function drawTrip(cx, scr) {
+  const t = activeTrip(); if (!t || !t.route || t.route.length < 2 || entW) return;
+  cx.lineCap = cx.lineJoin = 'round';
+  const xy = t.route.map(p => scr(p[0], p[1]));
+  const path = () => { cx.beginPath(); xy.forEach((p, i) => i ? cx.lineTo(...p) : cx.moveTo(...p)); };
+  cx.lineWidth = 9; cx.strokeStyle = 'rgba(13,27,42,.7)'; path(); cx.stroke();
+  cx.lineWidth = 5.5; cx.strokeStyle = '#4fc3f7'; path(); cx.stroke();
+  if (t.road && t.road.length > 1 && !(selectedId === t.sid && entranceOf(wellById(t.sid)))) {   // lease road (drawn by drawEntrance when that well is selected)
+    const r = t.road.map(p => scr(p[0], p[1]));
+    cx.beginPath(); r.forEach((p, i) => i ? cx.lineTo(...p) : cx.moveTo(...p)); cx.lineWidth = 5; cx.strokeStyle = '#ff9800'; cx.stroke();
+    const end = r[r.length - 1]; cx.beginPath(); cx.arc(end[0], end[1], 8, 0, 7); cx.fillStyle = '#ff9800'; cx.fill(); cx.lineWidth = 2.5; cx.strokeStyle = '#fff'; cx.stroke();
+  }
+  cx.lineCap = 'butt'; cx.lineJoin = 'miter';
+}
+
+// Offline route mode: the banner gives the next turn from the saved list; the map follows you along the blue line
+function startOffNav(msg) {
+  const t = activeTrip(); if (!t) return toast('No saved drive to follow', 4000);
+  unblurMap();
+  offNav = {off: 0, lastStep: -1, spoke: {}, lease: false, best: 1e9};
+  if (wellById(t.sid)) selectWell(t.sid, false);
+  sheetPeek($('#sheet'), true);
+  document.body.classList.add('offnav-on');
+  $('#offNav').classList.remove('hidden'); paintTrip();
+  $('#onvT').textContent = 'Waiting for GPS…'; $('#onvS').textContent = t.name; $('#onvA').textContent = '↑';
+  try { navigator.wakeLock && navigator.wakeLock.request('screen').then(l => offNav && (offNav.lock = l)).catch(() => {}); } catch {}
+  if (myPos) { MapView.focus(myPos.lat, myPos.lon, 16, false); offNavFix({latitude: myPos.lat, longitude: myPos.lon, accuracy: myPos.acc}); }
+  toast(msg + (t.route ? '' : ' · no route was saved, so this points straight at the well'), 6500);
+}
+function stopOffNav() {
+  if (!offNav) return;
+  try { offNav.lock && offNav.lock.release(); } catch {}
+  try { speechSynthesis.cancel(); } catch {}
+  offNav = null; document.body.classList.remove('offnav-on'); $('#offNav').classList.add('hidden'); paintTrip(); MapView.refresh();
+}
+function say(txt) {
+  if (S.offMute) return;
+  try { const u = new SpeechSynthesisUtterance(txt); u.lang = window.prLang === 'es' ? 'es-US' : window.prLang === 'fr' ? 'fr-CA' : 'en-US'; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch {}
+}
+const fmtNav = mi => mi < 0.1 ? Math.max(50, Math.round(mi * 5280 / 50) * 50) + ' ft' : mi < 10 ? mi.toFixed(1) + ' mi' : Math.round(mi) + ' mi';
+const COMPASS = ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest'];
+// nearest point on a polyline: {d: miles off the line, i: segment, rest: miles left along the line}
+function alongLine(pts, la, lo) {
+  const ky = 69.05, kx = 69.17 * Math.cos(la * Math.PI / 180); let best = {d: 1e9, i: 0, f: 0};
+  for (let i = 0; i < pts.length - 1; i++) {
+    const ax = (pts[i][1] - lo) * kx, ay = (pts[i][0] - la) * ky, bx = (pts[i + 1][1] - lo) * kx, by = (pts[i + 1][0] - la) * ky;
+    const dx = bx - ax, dy = by - ay, L = dx * dx + dy * dy, f = L ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / L)) : 0;
+    const d = Math.hypot(ax + f * dx, ay + f * dy); if (d < best.d) best = {d, i, f};
+  }
+  let rest = miles(pts[best.i][0], pts[best.i][1], pts[best.i + 1][0], pts[best.i + 1][1]) * (1 - best.f);
+  for (let k = best.i + 1; k < pts.length - 1; k++) rest += miles(pts[k][0], pts[k][1], pts[k + 1][0], pts[k + 1][1]);
+  best.rest = rest; return best;
+}
+function offNavFix(c) {
+  const t = activeTrip(); if (!t || !offNav) return stopOffNav();
+  const la = c.latitude, lo = c.longitude, N = offNav;
+  MapView.focus(la, lo, 16, false);
+  const toWell = miles(la, lo, t.wlat, t.wlon);
+  if (toWell * 1609 < 75) {   // on the pad
+    $('#onvA').textContent = '✓'; $('#onvT').textContent = "You've arrived"; $('#onvS').textContent = t.name; say("You've arrived");
+    clearTrip(); setTimeout(stopOffNav, 5000); return;
+  }
+  const roadMiles = t.road ? t.road.reduce((m, p, i) => i ? m + miles(t.road[i - 1][0], t.road[i - 1][1], p[0], p[1]) : 0, 0) : 0;
+  let arrow = '↑', head = '', sub = '', left = toWell, step = null;
+  const onRoute = t.route && t.route.length > 1 && !N.lease ? alongLine(t.route, la, lo) : null;
+  if (onRoute && onRoute.rest > 0.05) {
+    left = onRoute.rest + roadMiles;
+    N.off = onRoute.d > 0.1 ? N.off + 1 : 0;
+    const steps = t.steps || []; const si = steps.findIndex(s => s.i > onRoute.i);
+    if (N.off >= 3) {
+      const p = t.route[Math.min(onRoute.i + 1, t.route.length - 1)];
+      head = 'Off route · head ' + COMPASS[Math.round(bearing(la, lo, p[0], p[1]) / 45) % 8] + ' to the blue line'; arrow = '⤴'; sub = fmtNav(onRoute.d) + ' away';
+      if (N.off === 3) say('Off route. Head back to the blue line.');
+    } else if (si >= 0) {
+      step = steps[si];
+      const p = t.route[step.i]; const dStep = Math.max(0, onRoute.rest - alongLine(t.route, p[0], p[1]).rest);
+      arrow = ARROW(step.m); head = step.t; sub = fmtNav(dStep);
+      if (N.lastStep !== si) { N.lastStep = si; say(step.t); }
+      else if (dStep < 0.15 && !N.spoke[si]) { N.spoke[si] = 1; say(step.t); }
+    } else { head = t.road ? 'Continue to the lease road' : 'Continue to the well'; sub = fmtNav(onRoute.rest); }
+  } else if (t.road && t.road.length > 1) {   // lease road: same forgiving follow as the nav screen
+    if (!N.lease) { N.lease = true; say('Follow the lease road to the well'); }
+    const r = alongLine(t.road, la, lo); left = Math.min(r.rest + r.d, toWell * 1.6 + 0.03);
+    N.best = left < N.best || left > N.best + 0.1 ? left : N.best; left = N.best;
+    N.off = r.d > 0.075 ? N.off + 1 : 0;
+    arrow = '↑'; head = 'Lease road · ' + fmtNav(left); sub = N.off >= 3 ? 'Off the orange line · head back toward it' : 'Follow the orange line';
+  } else {   // nothing saved: point at the well
+    arrow = '➤'; head = 'Head ' + COMPASS[Math.round(bearing(la, lo, t.wlat, t.wlon) / 45) % 8]; sub = 'straight-line to ' + t.name;
+  }
+  $('#onvA').textContent = arrow; $('#onvA').classList.toggle('lease', !!N.lease);
+  $('#onvT').textContent = head;
+  $('#onvS').innerHTML = (sub ? '<b>' + esc(sub) + '</b> · ' : '') + fmtNav(left) + ' to ' + esc(t.name);
 }
 
 // ------------------------------------------------------------ head home: standing at the last well, get back out the lease road
@@ -1953,7 +2143,10 @@ function wire() {
   $('#rateOverride').oninput = e => { const v = parseFloat(e.target.value); S.rateOverride = v > 0 ? v : null; save(); renderDrives(); };
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
   renderPlaces(); $('#addPlace').onclick = () => addPlaceFlow();
-  bindHome(); document.addEventListener('visibilitychange', () => { if (!document.hidden) paintHome(); });
+  bindHome(); bindTrip(); $('#onvX').onclick = stopOffNav;
+  $('#onvM').onclick = () => { S.offMute = !S.offMute; save(); $('#onvM').textContent = S.offMute ? '🔇' : '🔊'; if (S.offMute) try { speechSynthesis.cancel(); } catch {} };
+  $('#onvM').textContent = S.offMute ? '🔇' : '🔊';
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) paintHome(); });
   renderMyStates(); wireDev(); paintFolds();
   const ls = $('#langSel'); if (ls) { ls.value = window.prLangPref || 'auto'; ls.onchange = () => window.prSetLang && window.prSetLang(ls.value); }
   $("#view-settings").addEventListener("change", () => setTimeout(paintFolds)); $("#view-settings").addEventListener("click", () => setTimeout(paintFolds));
