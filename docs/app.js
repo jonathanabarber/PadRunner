@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 77;
+const APP_VER = 78;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -569,7 +569,7 @@ function nativeAlarm() {
     const m = a.getAttribute('href').match(/HOUR=(\d+);.*MINUTES=(\d+);S\.android\.intent\.extra\.alarm\.MESSAGE=([^;]*)/);
     if (!m) return;
     e.preventDefault();
-    const h = +m[1], mi = +m[2], msg = decodeURIComponent(m[3]), leaveAt = nextClock(h, mi), buf = S.wakeBuf || 0;
+    const h = +m[1], mi = +m[2], msg = decodeURIComponent(m[3]), leaveAt = nextClock(h, mi), buf = isPro() ? S.wakeBuf || 0 : 0;
     const fail = e => toast(/denied/.test(String(e && e.message)) ? 'Allow alarms for PadRunner in Settings' : 'Could not set the alarm');
     const ring = (at, text) => { const d = new Date(at); return P.set({hour: d.getHours(), minute: d.getMinutes(), message: text, quiet: !!buf}); };
     (async () => {
@@ -711,7 +711,7 @@ function resumePending() {
 document.addEventListener('visibilitychange', () => { if (!document.hidden && wells.length) resumePending(); });
 // Navigate tapped: log per the saved choice, or ask once.
 // Store app: turn-by-turn runs inside PadRunner (Google Navigation SDK), then the lease road takes over
-const inAppNav = () => NATIVE && S.navApp === 'padrunner' && !!(window.Capacitor.Plugins && window.Capacitor.Plugins.PadNav);
+const inAppNav = () => NATIVE && S.navApp === 'padrunner' && !!(window.Capacitor.Plugins && window.Capacitor.Plugins.PadNav) && isPro();
 function startInAppNav(id) {   // slide the tab to its closed spot first, then the map takes over (tab becomes the turn banner)
   const sh = $('#sheet');
   // map (only the map) frosts over during the second half of the slide, then nav opens behind a matching frost
@@ -744,12 +744,20 @@ function launchInAppNav(id) {
     .catch(() => { unblurMap(); if (activeTrip() && !navigator.onLine) startOffNav('No signal · following your saved route'); else toast('Navigation could not start', 4000); });
 }
 function onNavigate(id, url, e) {
+  if (NATIVE && S.navApp === 'padrunner' && capP('PadNav') && !isPro()) {   // free: offer Pro, or go with Google Maps
+    e.preventDefault();
+    return openPro('nav', () => onNavigate(id, url, {preventDefault() {}}), {label: 'Use Google Maps instead', run: () => {
+      S.navApp = 'google'; save(); if (paintNavApp) paintNavApp(); paintFolds();
+      logVisit(id, 'nav'); saveTrip(id); window.open(url, '_blank'); toast('Navigating with Google Maps. Change it anytime in More.', 3500);
+    }});
+  }
   logVisit(id, 'nav');
   saveTrip(id);   // one saved trip, replaced each time: resume after a crash / dead phone, offline route if no signal
   if (entranceOf(wellById(id))) { S.lastNav = {id, at: Date.now(), shown: 0}; save(); }   // lease-road hand-off when they come back
   if (window.onNavigateWell) onNavigateWell(id);   // Teams: job -> en route
   const inApp = inAppNav(); if (inApp) e.preventDefault();
   const go = ev => { if (inApp) { if (ev) ev.preventDefault(); startInAppNav(id); } };
+  if (!isPro()) return;   // drive log is Pro: the link just opens the nav app
   if (S.driveAuto === 'always' || S.driveAuto === 'round') { logTrip(id, S.driveAuto === 'round'); go(); return; }
   if (S.driveAuto === 'off' || Date.now() < (S.driveAskAfter || 0)) { go(); return; }
   e.preventDefault();
@@ -1936,7 +1944,7 @@ async function headHome() {
     });
   }
   // In-app nav: out the lease road (orange line), then Google home
-  if (NATIVE && S.navApp === 'padrunner' && window.Capacitor.Plugins && window.Capacitor.Plugins.PadNav) {
+  if (inAppNav()) {
     const road = e ? [[w.lat, w.lon]].concat((e.path || [[e.lat, e.lon]]).slice().reverse()) : null;
     document.body.classList.add('navblur');
     setTimeout(() => window.Capacitor.Plugins.PadNav.start({lat: sp.lat, lon: sp.lon, title: sp.name, well: sp.name, operator: '',
@@ -2030,7 +2038,7 @@ function paintFolds() {
   set('fBackup', 'Export or import');
   const pl = S.places || []; set('fPlaces', pl.length ? pl.map(p => p.name).slice(0, 3).join(', ') : 'None yet');
   const P = S.profile || {}; set('fProfile', [P.name, P.company].filter(Boolean).join(' · ') || 'Not set');
-  set('fWake', S.wakeBuf ? `Get up ${S.wakeBuf >= 60 ? (S.wakeBuf / 60) + ' hr' : S.wakeBuf + ' min'} early` : 'Off');
+  set('fWake', S.wakeBuf && isPro() ? `Get up ${S.wakeBuf >= 60 ? (S.wakeBuf / 60) + ' hr' : S.wakeBuf + ' min'} early` : 'Off');
   set('fDrive', S.rateOverride > 0 ? `Your rate ${S.rateOverride}¢/mi` : 'IRS rate');
   set('fLang', ({en: 'English', es: 'Español', fr: 'Français'})[window.prLang || 'en'] + ((window.prLangPref || 'auto') === 'auto' ? ' · auto' : ''));
   set('fNav', ({padrunner: 'PadRunner', google: 'Google Maps', waze: 'Waze', apple: 'Apple Maps'})[S.navApp] || '');
@@ -2059,6 +2067,195 @@ function wireDev() {
 }
 
 // ------------------------------------------------------------ wiring
+// ------------------------------------------------------------ PadRunner Pro (RevenueCat) and banner ads (AdMob)
+// Store app only. The website keeps everything free and ad-free, and an older store build without the purchase plugin stays unlocked.
+const RC_KEY = {ios: 'appl_SElfEWmqSNqNzPzKjVzzXoniaXp', android: 'goog_PDXmhEYQTThrANPQAygUckaBkxK', test: 'test_ADEVxbCOpZseoTpBwVIDEjIdlCl'};
+const RC_ANDROID_TEST = true;   // Play subscriptions not created yet, so Android buys through RevenueCat's Test Store. MUST be false before a production release.
+const PRO_ENT = 'padrunner_pro';
+const AD_LIVE = false;          // false = Google's test banners (safe to tap while testing). Set true for the store launch.
+const AD_UNIT = AD_LIVE ? {ios: 'ca-app-pub-5808474829522172/7640721134', android: 'ca-app-pub-5808474829522172/7174826434'}
+                        : {ios: 'ca-app-pub-3940256099942544/2435281174', android: 'ca-app-pub-3940256099942544/9214589741'};
+const PLAT = NATIVE && window.Capacitor.getPlatform ? window.Capacitor.getPlatform() : 'web';
+const STORE = PLAT === 'ios' ? 'App Store' : 'Google Play';
+const Pro = {ready: false, known: false, on: false, exp: 0, renew: true, period: '', mgmt: '', pkgs: {}, elig: {}, plan: 'annual', then: null, alt: null, busy: false};
+const rcP = () => capP('Purchases');
+const proStore = () => NATIVE && !!rcP();
+let paintNavApp, paintWake;
+function isPro() { return !proStore() || (Pro.known ? Pro.on : !!S.proSeen); }
+const PRO_WHY = {
+  nav: 'Turn-by-turn directions right inside PadRunner, with your lease road at the end and a live drive card on the lock screen.',
+  log: 'Every drive to the pad logged for taxes, with fuel receipts and IRS-rate mileage reports.',
+  alarm: 'Two alarms: Get up first, then Get gone at your Leave-by time.',
+  menu: 'Everything PadRunner can do, and no ads.'};
+function needPro(why, then, alt) { if (isPro()) then(); else openPro(why, then, alt); }
+function openPro(why, then, alt) {
+  Pro.then = then || null; Pro.alt = alt || null; Pro.plan = 'annual';
+  $('#proWhy').textContent = PRO_WHY[why] || PRO_WHY.menu;
+  const a = $('#proAlt'); a.classList.toggle('hidden', !alt); if (alt) a.textContent = alt.label;
+  paintProSheet(); $('#pro').classList.remove('hidden');
+  if (!Pro.pkgs.annual && !Pro.pkgs.monthly) proOffers();
+}
+function closePro() { $('#pro').classList.add('hidden'); Pro.then = Pro.alt = null; }
+function proFrom(ci) {
+  if (!ci) return;
+  const was = isPro(), ent = ci.entitlements && ci.entitlements.active && ci.entitlements.active[PRO_ENT];
+  Pro.known = true; Pro.on = !!ent; Pro.mgmt = ci.managementURL || '';
+  Pro.exp = ent && ent.expirationDate ? Date.parse(ent.expirationDate) || 0 : 0;
+  Pro.renew = !ent || ent.willRenew !== false; Pro.period = (ent && ent.periodType) || '';
+  if (S.proSeen !== Pro.on) { S.proSeen = Pro.on; save(); }
+  paintPro();
+  if (was !== isPro()) { if (!isPro()) adInit(); adSync(); }
+}
+async function proInit() {
+  paintPro();
+  const RC = rcP(); if (!NATIVE || !RC) return;
+  try {
+    await RC.configure({apiKey: PLAT === 'ios' ? RC_KEY.ios : RC_ANDROID_TEST ? RC_KEY.test : RC_KEY.android});
+    Pro.ready = true;
+    const r = await RC.getCustomerInfo(); proFrom(r && r.customerInfo);
+  } catch (e) { console.warn('Pro', e); }
+  if (!isPro()) adInit();
+  proOffers();
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && Pro.ready) RC.getCustomerInfo().then(r => proFrom(r && r.customerInfo)).catch(() => {});
+  });
+}
+async function proOffers() {
+  const RC = rcP(); if (!RC || !Pro.ready) return;
+  try {
+    const o = await RC.getOfferings(), cur = o && (o.current || (o.all && o.all.default)); if (!cur) return;
+    (cur.availablePackages || []).forEach(p => { const k = {ANNUAL: 'annual', MONTHLY: 'monthly'}[p.packageType]; if (k) Pro.pkgs[k] = p; });
+    if (cur.annual) Pro.pkgs.annual = cur.annual; if (cur.monthly) Pro.pkgs.monthly = cur.monthly;
+    if (PLAT === 'ios') try {
+      Pro.elig = await RC.checkTrialOrIntroductoryPriceEligibility({productIdentifiers: Object.values(Pro.pkgs).map(p => p.product.identifier)}) || {};
+    } catch {}
+  } catch (e) { console.warn('Offerings', e); }
+  paintProSheet();
+}
+function trialOf(p) {   // "1 month free" when this person can still get the free trial
+  const pr = p && p.product; if (!pr) return '';
+  const el = Pro.elig[pr.identifier]; if (el && el.status === 1) return '';   // used it already
+  let n = 0, u = '';
+  const ip = pr.introPrice; if (ip && !ip.price) { n = ip.periodNumberOfUnits; u = ip.periodUnit; }
+  const fp = pr.defaultOption && pr.defaultOption.freePhase; if (!u && fp && fp.billingPeriod) { n = fp.billingPeriod.value; u = fp.billingPeriod.unit; }
+  if (!n || !u) return '';
+  const w = {DAY: 'day', WEEK: 'week', MONTH: 'month', YEAR: 'year'}[u] || String(u).toLowerCase();
+  return n === 1 ? `1 ${w} free` : `${n} ${w}s free`;
+}
+function paintProSheet() {
+  const y = Pro.pkgs.annual, m = Pro.pkgs.monthly, tr = trialOf(y);
+  const yp = y ? y.product.priceString : '$99.99', mp = m ? m.product.priceString : '$9.99';
+  let off = '';
+  if (y && m && y.product.price && m.product.price) { const n = Math.round(12 - y.product.price / m.product.price); if (n >= 1) off = ` · ${n} month${n > 1 ? 's' : ''} free`; }
+  $('#pyPrice').textContent = yp; $('#pmPrice').textContent = mp; $('#pySub').textContent = 'per year' + off;
+  $('#pyTrial').textContent = tr; $('#pyTrial').classList.toggle('hidden', !tr);
+  $$('#proPlans .plan').forEach(b => b.classList.toggle('on', b.dataset.p === Pro.plan));
+  const yearly = Pro.plan === 'annual', p = Pro.pkgs[Pro.plan], t = yearly ? tr : '', buy = $('#proBuy');
+  buy.disabled = Pro.busy;
+  buy.textContent = Pro.busy ? 'Opening ' + STORE + '…' : !p ? (Pro.ready ? 'Connect to the store' : 'Loading…') : t ? 'Start ' + t : 'Get Pro';
+  $('#proFine').textContent = t
+    ? `${t}, then ${yp} a year. Renews automatically until you cancel in ${STORE} settings. Cancel at least 24 hours before the trial ends and you won't be charged.`
+    : `${yearly ? yp + ' a year' : mp + ' a month'}. Renews automatically until you cancel in ${STORE} settings.`;
+}
+async function proBuy() {
+  const RC = rcP(), p = Pro.pkgs[Pro.plan];
+  if (!RC || !p) { proOffers(); return toast('Connecting to the ' + STORE + '…'); }
+  Pro.busy = true; paintProSheet();
+  try {
+    const r = await RC.purchasePackage({aPackage: p});
+    proFrom(r && r.customerInfo);
+    if (isPro()) { const f = Pro.then; closePro(); toast('Welcome to PadRunner Pro', 3000); if (f) setTimeout(f, 400); }
+  } catch (e) {
+    const msg = String((e && e.message) || '');
+    if (!(e && (e.userCancelled || e.code === '1' || e.code === 1)) && !/cancel/i.test(msg)) toast('Purchase did not go through' + (msg ? ': ' + msg : ''), 5000);
+  }
+  Pro.busy = false; paintProSheet();
+}
+async function proRestore() {
+  const RC = rcP(); if (!RC || !Pro.ready) return toast('Store not reachable. Try again with signal.');
+  toast('Checking your ' + STORE + ' purchases…');
+  try {
+    const r = await RC.restorePurchases(); proFrom(r && r.customerInfo);
+    if (isPro()) { const f = Pro.then; closePro(); toast('PadRunner Pro restored', 3000); if (f) setTimeout(f, 400); }
+    else toast('No PadRunner Pro found on this ' + STORE + ' account', 4000);
+  } catch { toast('Could not reach the ' + STORE + '. Try again in a minute.'); }
+}
+function paintPro() {
+  const card = $('#proCard'); if (!card) return;
+  const on = isPro(), store = proStore();
+  card.classList.toggle('hidden', !store);
+  $('#proState').textContent = on ? 'PadRunner Pro' : 'PadRunner Free';
+  $('#proSub').textContent = !on ? 'No ads, in-app turn-by-turn, drive log with reports, double wake-up alarm'
+    : Pro.exp ? (Pro.period === 'TRIAL' ? 'Free trial · ' : '') + (Pro.renew ? 'Renews ' : 'Ends ') + new Date(Pro.exp).toLocaleDateString() : 'Active';
+  $('#proGet').classList.toggle('hidden', on); $('#proManage').classList.toggle('hidden', !on);
+  $('#dPro').classList.toggle('hidden', on || !store);
+  const lock = !on && store, pb = $('#navApp button[data-v="padrunner"]');
+  ['#dAdd', '#dExport', '#wakeLbl'].forEach(s => $(s) && $(s).classList.toggle('plk', lock)); if (pb) pb.classList.toggle('plk', lock);
+  if (paintNavApp) paintNavApp(); if (paintWake) paintWake();
+}
+function proWire() {
+  $('#proX').onclick = closePro;
+  $('#pro').onclick = e => { if (e.target.id === 'pro') closePro(); };
+  $('#proPlans').onclick = e => { const b = e.target.closest('.plan'); if (b) { Pro.plan = b.dataset.p; paintProSheet(); } };
+  $('#proBuy').onclick = proBuy;
+  $('#proRestore').onclick = $('#proRestore2').onclick = proRestore;
+  $('#proAlt').onclick = () => { const a = Pro.alt; closePro(); if (a) a.run(); };
+  $('#proGet').onclick = () => openPro('menu');
+  $('#dProGet').onclick = () => openPro('log');
+  $('#proManage').onclick = () => window.open(Pro.mgmt || (PLAT === 'ios' ? 'https://apps.apple.com/account/subscriptions'
+    : 'https://play.google.com/store/account/subscriptions?package=com.padrunner.app'), '_blank');
+}
+
+// Banner ad: one strip above the tab bar, never during navigation or over a pop-up, never for Pro.
+const Ad = {inited: false, ready: false, shown: false, on: false, loaded: false, h: 0, busy: false, t: 0};
+const amP = () => capP('AdMob');
+async function adInit() {
+  const AM = amP(); if (!NATIVE || !AM || Ad.inited || isPro()) return;
+  Ad.inited = true;
+  try {
+    await AM.initialize({requestTrackingAuthorization: false});   // never show Apple's tracking prompt
+    try { const ci = await AM.requestConsentInfo(); if (ci && ci.isConsentFormAvailable && ci.status === 'REQUIRED') await AM.showConsentForm(); } catch {}
+    AM.addListener('bannerAdSizeChanged', z => { Ad.h = Math.round((z && z.height) || 0); adPaint(); });
+    AM.addListener('bannerAdLoaded', () => { Ad.loaded = true; adPaint(); });
+    AM.addListener('bannerAdFailedToLoad', () => { Ad.loaded = false; adPaint(); });
+    Ad.ready = true;
+    new MutationObserver(() => { clearTimeout(Ad.t); Ad.t = setTimeout(adSync, 120); })
+      .observe(document.body, {subtree: true, attributes: true, attributeFilter: ['class']});
+    document.addEventListener('visibilitychange', () => setTimeout(adSync, 300));
+    adSync();
+  } catch (e) { console.warn('Ads', e); }
+}
+function adWant() {
+  if (!Ad.ready || isPro() || document.hidden || offNav || document.body.classList.contains('navblur')) return false;
+  return !document.querySelector('.dialog:not(.hidden), #viewer:not(.hidden)');
+}
+function adMargin() {   // banner sits right on top of the tab bar
+  const tabs = $('.tabs'), top = tabs ? tabs.getBoundingClientRect().top : innerHeight - 64;
+  let m = innerHeight - top;
+  if (PLAT === 'ios') { const pr = document.createElement('div'); pr.style.cssText = 'position:fixed;bottom:0;height:env(safe-area-inset-bottom,0px)';
+    document.body.appendChild(pr); m -= pr.offsetHeight; pr.remove(); }   // iOS places it from the safe area
+  return Math.max(0, Math.round(m));
+}
+function adPaint() {
+  const show = Ad.on && Ad.loaded, b = document.body;
+  b.style.setProperty('--adh', (Ad.h || 50) + 'px');
+  if (b.classList.contains('adon') !== show) { b.classList.toggle('adon', show); setTimeout(() => MapView.resize(), 60); }
+}
+async function adSync() {
+  const AM = amP(); if (!AM || !Ad.ready || Ad.busy) return;
+  const want = adWant(); if (want === Ad.on) return;
+  Ad.busy = true;
+  try {
+    if (want) {
+      if (!Ad.shown) { await AM.showBanner({adId: AD_UNIT[PLAT], adSize: 'ADAPTIVE_BANNER', position: 'BOTTOM_CENTER', margin: adMargin(), isTesting: !AD_LIVE}); Ad.shown = true; }
+      else await AM.resumeBanner();
+    } else if (Ad.shown) await AM.hideBanner();
+    Ad.on = want;
+  } catch (e) { console.warn('Banner', e); Ad.on = false; }
+  Ad.busy = false; adPaint();
+  if (adWant() !== Ad.on) setTimeout(adSync, 60);
+}
+
 function wire() {
   $$('.tabs button').forEach(b => b.onclick = () => showView(b.dataset.view));
   // Mike's usual destination: Midland County Jail, 400 S Main St (looked up live; rough spot if the lookup fails)
@@ -2067,7 +2264,7 @@ function wire() {
     const g = await geocode('Midland County Jail, 400 S Main St, Midland, TX 79701') || {lat: 31.9963, lon: -102.0768};
     MapView.focus(g.lat, g.lon, 16);
     const PN = NATIVE && window.Capacitor.Plugins && window.Capacitor.Plugins.PadNav;
-    if (PN && S.navApp === 'padrunner') {
+    if (PN && inAppNav()) {
       setTimeout(() => document.body.classList.add('navblur'), 300);
       setTimeout(() => PN.start({lat: g.lat, lon: g.lon, title: 'Midland County Jail', well: 'Midland County Jail',
         operator: "Mike Cavin's usual destination", note: 'Mach chicken mode activated. 🐔💨', lang: window.prLang || 'en'})
@@ -2128,17 +2325,24 @@ function wire() {
     $('#navApp').insertAdjacentHTML('afterbegin', '<button data-v="padrunner">PadRunner</button>');
     if (!S.navInApp) { S.navInApp = 1; S.navApp = 'padrunner'; save(); }
   }
-  segBind('#navApp', () => S.navApp, v => { S.navApp = v; save(); });
+  paintNavApp = segBind('#navApp', () => S.navApp, v => {
+    if (v === 'padrunner' && !isPro()) return openPro('nav', () => { S.navApp = 'padrunner'; save(); paintNavApp(); paintFolds(); });
+    S.navApp = v; save();
+  });
   segBind('#savedSeg', () => savedTab, v => { savedTab = v; renderSavedTab(); });
   $('#histChips').onclick = e => { const b = e.target.closest('button'); if (!b) return; histRange = +b.dataset.r; $$('#histChips button').forEach(x => x.classList.toggle('on', x === b)); renderHistory(); };
   $('#locBtn').onclick = () => locate(true);
   $('#layerBtn').onclick = () => MapView.nextType();
   $('#viewerClose').onclick = () => $('#viewer').classList.add('hidden');
   $('#viewer').onclick = e => { if (e.target.id === 'viewer') $('#viewer').classList.add('hidden'); };
-  segBind('#wakeBuf', () => String(S.wakeBuf || 0), v => { S.wakeBuf = +v || 0; save(); paintFolds(); });
+  paintWake = segBind('#wakeBuf', () => String(isPro() ? S.wakeBuf || 0 : 0), v => {
+    if (+v && !isPro()) return openPro('alarm', () => { S.wakeBuf = +v; save(); paintWake(); paintFolds(); });
+    S.wakeBuf = +v || 0; save(); paintFolds();
+  });
   paintAuto = segBind('#driveAuto', () => S.driveAuto, v => { S.driveAuto = v; if (v === 'ask') S.driveAskAfter = 0; save(); });
-  $('#dAdd').onclick = missedDrive;
-  $('#dExport').onclick = exportDrives;
+  $('#dAdd').onclick = () => needPro('log', missedDrive);
+  $('#dExport').onclick = () => needPro('log', exportDrives);
+  proWire();
   $('#rateOverride').value = S.rateOverride || '';
   $('#rateOverride').oninput = e => { const v = parseFloat(e.target.value); S.rateOverride = v > 0 ? v : null; save(); renderDrives(); };
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
@@ -2202,6 +2406,7 @@ if (!hasKey) { $('#zinBtn').classList.remove('hidden'); $('#zoutBtn').classList.
 if (CFG.demo) $('#demoTag').classList.remove('hidden');
 MapView.load();
 loadData();
+proInit();
 if (!S.onboarded && !navigator.webdriver) setTimeout(welcome, 600);   // first open: pick states from GPS
 if (!NATIVE && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 window.PR = {$, $$, esc, S, save, openForm, toast, selectWell, wellById, title, hasGPS, showView, MapView, share};   // helpers for team-ui.js
