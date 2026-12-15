@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 79;
+const APP_VER = 80;
 const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://jonathanabarber.github.io/PadRunner/';   // switch to https://padrunner.com/ once the domain points at the app
@@ -2238,7 +2238,7 @@ function adMargin() {   // banner sits right on top of the tab bar
 }
 function adPaint() {
   const show = Ad.on && Ad.loaded, b = document.body;
-  b.style.setProperty('--adh', (Ad.h || 50) + 'px');
+  b.style.setProperty('--adh', (Ad.h || 62) + 'px');   // anchored adaptive banner on a phone is about 60 pt
   if (b.classList.contains('adon') !== show) { b.classList.toggle('adon', show); setTimeout(() => MapView.resize(), 60); }
 }
 async function adSync() {
@@ -2247,7 +2247,7 @@ async function adSync() {
   Ad.busy = true;
   try {
     if (want) {
-      if (!Ad.shown) { await AM.showBanner({adId: AD_UNIT[PLAT], adSize: 'ADAPTIVE_BANNER', position: 'BOTTOM_CENTER', margin: adMargin(), isTesting: !AD_LIVE}); Ad.shown = true; }
+      if (!Ad.shown) { await AM.showBanner({adId: AD_UNIT[PLAT], adSize: 'ADAPTIVE_BANNER', position: 'BOTTOM_CENTER', margin: adMargin(), isTesting: !AD_LIVE}); Ad.shown = true; Ad.loaded = true; }   // make room right away; the load/size events don't always reach us
       else await AM.resumeBanner();
     } else if (Ad.shown) await AM.hideBanner();
     Ad.on = want;
