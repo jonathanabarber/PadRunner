@@ -23,7 +23,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 88;
+const APP_VER = 89;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 // Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
 async function dfetch(url, opt) {
@@ -2235,12 +2235,13 @@ function proWire() {
 }
 
 // Banner ad: one strip above the tab bar, never during navigation or over a pop-up, never for Pro.
-const Ad = {inited: false, ready: false, shown: false, on: false, loaded: false, h: 0, busy: false, t: 0};
+const Ad = {gap: 0, inited: false, ready: false, shown: false, on: false, loaded: false, h: 0, busy: false, t: 0};
 const amP = () => capP('AdMob');
 async function adInit() {
   const AM = amP(); if (!NATIVE || !AM || Ad.inited || isPro()) return;
   Ad.inited = true;
   try {
+    if (PLAT === 'android' && capP('PadNav') && capP('PadNav').webGap) try { Ad.gap = ((await capP('PadNav').webGap()) || {}).gap || 0; } catch {}
     await AM.initialize({requestTrackingAuthorization: false});   // never show Apple's tracking prompt
     try { const ci = await AM.requestConsentInfo(); if (ci && ci.isConsentFormAvailable && ci.status === 'REQUIRED') await AM.showConsentForm(); } catch {}
     AM.addListener('bannerAdSizeChanged', z => { Ad.h = Math.round((z && z.height) || 0); adPaint(); });
@@ -2262,6 +2263,7 @@ function adMargin() {   // banner sits right on top of the tab bar
   let m = innerHeight - top;
   if (PLAT === 'ios') { const pr = document.createElement('div'); pr.style.cssText = 'position:fixed;bottom:0;height:env(safe-area-inset-bottom,0px)';
     document.body.appendChild(pr); m -= pr.offsetHeight; pr.remove(); }   // iOS places it from the safe area
+  if (PLAT === 'android') m += Ad.gap || 0;   // banner's parent reaches under the nav bar (edge-to-edge); the web view doesn't
   return Math.max(0, Math.round(m));
 }
 function adPaint() {
