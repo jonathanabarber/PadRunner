@@ -2220,6 +2220,7 @@ function paintPro() {
   const lock = !on && store, pb = $('#navApp button[data-v="padrunner"]');
   ['#dExport', '#wakeLbl'].forEach(s => $(s) && $(s).classList.toggle('plk', lock)); if (pb) pb.classList.toggle('plk', lock);
   if (paintNavApp) paintNavApp(); if (paintWake) paintWake();
+  if (typeof adPaint === 'function' && Ad.ready) adPaint();
 }
 function proWire() {
   $('#proX').onclick = closePro;
