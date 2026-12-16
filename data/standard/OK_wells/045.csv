@@ -74,7 +74,7 @@ OK,35-045-00072,HAMILTON #1,HAMILTON,1,JONES & PELLOW OIL CO,045,Ellis,,36.23710
 OK,35-045-00073,GEORGE BERRYMAN #1,GEORGE BERRYMAN,1,AMERADA HESS CORPORATION,045,Ellis,,36.052232,-99.69179,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-00074,STATE SCHOOL LAND #1,STATE SCHOOL LAND,1,OTC/OCC NOT ASSIGNED,045,Ellis,,36.472939,-99.612289,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-00075,METZIG #1,METZIG,1,APACHE CORPORATION,045,Ellis,,36.149903,-99.486362,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-045-00076,SHAFER UNIT #1,SHAFER UNIT,1,PRESIDIO PETROLEUM LLC,045,Ellis,,36.338835,-99.70628,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-045-00076,SHAFER UNIT #1-31,SHAFER UNIT,1-31,PRESIDIO PETROLEUM LLC,045,Ellis,,36.338835,-99.70628,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-00077,POINDEXTER #1,POINDEXTER,1,BREITBURN OPERATING LP,045,Ellis,,36.266323,-99.72417,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-00078,Ashland 1-13 AP Fee Com #2H,Ashland 1-13 AP Fee Com,2H,MEWBOURNE OIL COMPANY,045,Ellis,,35.896726,-99.695321,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-00079,Rex 20-32 DM #1H,Rex 20-32 DM,1H,MEWBOURNE OIL COMPANY,045,Ellis,,36.030205,-99.788911,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
@@ -103,6 +103,7 @@ OK,35-045-00101,CULLY UNIT(NEAL V.S.A.) #1-33,CULLY UNIT(NEAL V.S.A.),1-33,PRESI
 OK,35-045-00102,PURDAM UNIT #1,PURDAM UNIT,1,OTC/OCC NOT ASSIGNED,045,Ellis,,36.411265,-99.867429,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-00103,Michael 28-4 BP Fed Com #1H,Michael 28-4 BP Fed Com,1H,MEWBOURNE OIL COMPANY,045,Ellis,,36.013953,-99.869938,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-045-00104,BERRYMAN 1723 #1-26H35H,BERRYMAN 1723,1-26H35H,SANDRIDGE EXPLORATION & PRODUCTION LLC,045,Ellis,,35.927291,-99.625519,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-045-00105,Julie 9-16 CN #2H,Julie 9-16 CN,2H,MEWBOURNE OIL COMPANY,045,Ellis,,35.970652,-99.768514,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-045-00110,SCHULTZ #1,SCHULTZ,1,OTC/OCC NOT ASSIGNED,045,Ellis,,36.156426,-99.824675,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-00111,SCHULTZ #1,SCHULTZ,1,OTC/OCC NOT ASSIGNED,045,Ellis,,36.156426,-99.82244,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-00112,BAYSINGER UNIT #1,BAYSINGER UNIT,1,OTC/OCC NOT ASSIGNED,045,Ellis,,36.168097,-99.91065,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2572,7 +2573,6 @@ OK,35-045-22688,SHERRILL 3 #1H,SHERRILL 3,1H,UNIT PETROLEUM COMPANY,045,Ellis,,3
 OK,35-045-22689,GILSON #1-23H,GILSON,1-23H,UNBRIDLED RESOURCES LLC,045,Ellis,,36.277444,-99.948111,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-22690,NELSON 35 #3H,NELSON 35,3H,UNIT PETROLEUM COMPANY,045,Ellis,,36.246608,-99.95973,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-22691,OMER #5-2,OMER,5-2,TRUEBLOOD RESOURCES INC,045,Ellis,,36.331963,-99.629822,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-045-22692,RUGER #6-4H,RUGER,6-4H,PRESIDIO PETROLEUM LLC,045,Ellis,,36.152583,-99.595278,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-22693,SUTTER RANCH #1-23,SUTTER RANCH,1-23,"GREAT HORNED OWLS, LLC",045,Ellis,,36.364333,-99.733361,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-22694,CHARGERS #1H-33,CHARGERS,1H-33,"BE ANADARKO II, LLC",045,Ellis,,36.174361,-99.652944,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-045-22695,EAGLES #1H-24,EAGLES,1H-24,"BE ANADARKO II, LLC",045,Ellis,,36.202694,-99.92025,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
