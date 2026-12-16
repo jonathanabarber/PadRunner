@@ -22,8 +22,16 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 83;
+const APP_VER = 84;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
+// Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
+async function dfetch(url, opt) {
+  const H = NATIVE && capP('CapacitorHttp');
+  if (!H) return fetch(url, opt);
+  const r = await H.get({url, responseType: 'json', headers: {'Cache-Control': 'no-cache'}, connectTimeout: 20000, readTimeout: 60000});
+  let d = r.data; if (typeof d === 'string') { try { d = JSON.parse(d); } catch {} }
+  return {ok: r.status >= 200 && r.status < 300, status: r.status, json: async () => d};
+}
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://padrunner.com/';
 const STATES = {TX: 'Texas', NM: 'New Mexico', OK: 'Oklahoma', LA: 'Louisiana', ND: 'North Dakota', MT: 'Montana', CA: 'California', PA: 'Pennsylvania', WV: 'West Virginia', OH: 'Ohio', KS: 'Kansas', UT: 'Utah', AK: 'Alaska', IL: 'Illinois', NY: 'New York', MI: 'Michigan', KY: 'Kentucky', FL: 'Florida', SD: 'South Dakota', CO: 'Colorado', WY: 'Wyoming', AB: 'Alberta', SK: 'Saskatchewan', BC: 'British Columbia', MB: 'Manitoba'};
@@ -129,11 +137,11 @@ function placeName(lat, lon) {
 async function loadData(manual) {
   try {
     let r;
-    try { r = await fetch(DATA + 'data/wells.json', {cache: 'no-cache'}); if (!r.ok) throw new Error(r.status); }
+    try { r = await dfetch(DATA + 'data/wells.json', {cache: 'no-cache'}); if (!r.ok) throw new Error(r.status); }
     catch (e1) {   // the site moved before: try the other address before giving up
       if (!DATA) throw e1;
       const alt = DATA.includes('padrunner.com') ? 'https://jonathanabarber.github.io/PadRunner/' : 'https://padrunner.com/';
-      r = await fetch(alt + 'data/wells.json', {cache: 'no-cache'}); if (!r.ok) throw e1;
+      r = await dfetch(alt + 'data/wells.json', {cache: 'no-cache'}); if (!r.ok) throw e1;
       DATA = alt;
     }
     const d = await r.json();
@@ -152,7 +160,7 @@ async function loadData(manual) {
     openFromHash();
   } catch (e) {
     console.error(e);
-    toast('Could not load well data' + (navigator.onLine ? '' : ' (offline)'));
+    toast('Could not load well data' + (navigator.onLine ? ' (' + String((e && e.message) || e).slice(0, 80) + ')' : ' (offline)'), 6000);
   }
 }
 // Lease-road entrance: where the dirt road leaves the highway. Navigate / drive times go there instead of the pad.
@@ -199,9 +207,9 @@ const STATUS_TXT = {permit: 'Permitted (not drilled yet)', drilling: 'Drilling /
 const TYPE_TXT = {oil: 'Oil', gas: 'Gas', oil_gas: 'Oil & gas', injection: 'Injection', swd: 'Salt water disposal', water_supply: 'Water supply', cathodic: 'Cathodic',
   storage: 'Storage', service: 'Service', test: 'Test well', other: 'Other', unknown: ''};
 async function awInit() {
-  try { const r = await fetch(DATA + 'data/c/index.json', {cache: 'no-cache'}); if (r.ok) AW.idx = await r.json(); } catch {}
-  try { const r = await fetch(DATA + 'data/ov.json', {cache: 'no-cache'}); if (r.ok) { AW.ov = await r.json(); ovPts = null; MapView.refresh(); } } catch {}
-  try { const r = await fetch(DATA + 'data/sources.json', {cache: 'no-cache'}); if (r.ok) AW.sources = await r.json(); } catch {}
+  try { const r = await dfetch(DATA + 'data/c/index.json', {cache: 'no-cache'}); if (r.ok) AW.idx = await r.json(); } catch {}
+  try { const r = await dfetch(DATA + 'data/ov.json', {cache: 'no-cache'}); if (r.ok) { AW.ov = await r.json(); ovPts = null; MapView.refresh(); } } catch {}
+  try { const r = await dfetch(DATA + 'data/sources.json', {cache: 'no-cache'}); if (r.ok) AW.sources = await r.json(); } catch {}
   renderMeta();
   awUpdate();
 }
@@ -222,7 +230,7 @@ function awLoad(key) {
   if (/^\d{3}$/.test(key)) key = 'TX' + key;
   if (AW.loaded.has(key)) return Promise.resolve(AW.loaded.get(key));
   if (AW.pending.has(key)) return AW.pending.get(key);
-  const pr = fetch(`${DATA}data/c/${key}.json`).then(r => r.ok ? r.json() : null).then(d => {
+  const pr = dfetch(`${DATA}data/c/${key}.json`).then(r => r.ok ? r.json() : null).then(d => {
     AW.pending.delete(key); if (!d) return [];
     const ws = awDecode(d); AW.loaded.set(key, ws); awMerge(); return ws;
   }).catch(() => { AW.pending.delete(key); return []; });
@@ -272,7 +280,7 @@ function awUpdate() {
 // Search every Texas lease by name (index split by the first two letters of each word)
 async function awSearchIdx(prefix) {
   if (AW.sIdx.has(prefix)) return AW.sIdx.get(prefix);
-  const pr = fetch(`${DATA}data/s/${encodeURIComponent(prefix)}.json`).then(r => r.ok ? r.json() : []).catch(() => []);
+  const pr = dfetch(`${DATA}data/s/${encodeURIComponent(prefix)}.json`).then(r => r.ok ? r.json() : []).catch(() => []);
   AW.sIdx.set(prefix, pr); return pr;
 }
 const wnHint = q => { const m = q.match(/#\s*([A-Za-z0-9-]+)\s*$/); return m ? m[1] : ''; };
