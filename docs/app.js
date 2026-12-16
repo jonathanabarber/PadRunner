@@ -23,7 +23,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 87;
+const APP_VER = 88;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 // Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
 async function dfetch(url, opt) {
@@ -2098,7 +2098,7 @@ function wireDev() {
 // ------------------------------------------------------------ PadRunner Pro (RevenueCat) and banner ads (AdMob)
 // Store app only. The website keeps everything free and ad-free, and an older store build without the purchase plugin stays unlocked.
 const RC_KEY = {ios: 'appl_SElfEWmqSNqNzPzKjVzzXoniaXp', android: 'goog_PDXmhEYQTThrANPQAygUckaBkxK', test: 'test_ADEVxbCOpZseoTpBwVIDEjIdlCl'};
-const RC_ANDROID_TEST = true;   // Play subscriptions not created yet, so Android buys through RevenueCat's Test Store. MUST be false before a production release.
+const RC_ANDROID_TEST = false;   // RevenueCat closes any release build that uses the Test Store key, so Android uses the real Play key
 const PRO_ENT = 'padrunner_pro';
 const FREE_DRIVES = 10;   // free drive log shows the newest 10; totals count everything
 const AD_LIVE = false;          // false = Google's test banners (safe to tap while testing). Set true for the store launch.
