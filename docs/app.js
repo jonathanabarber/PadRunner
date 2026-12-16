@@ -23,7 +23,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 90;
+const APP_VER = 91;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 // Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
 async function dfetch(url, opt) {
@@ -2268,7 +2268,9 @@ function adMargin() {   // banner sits right on top of the tab bar
   return Math.max(0, Math.round(m));
 }
 function adPaint() {
-  const show = Ad.on && Ad.loaded, b = document.body;
+  // The strip stays reserved for free users even while the banner is hidden (nav, pop-ups), so the
+  // tab bar and map never jump when going into or out of nav mode. Only Pro removes it.
+  const show = Ad.ready && Ad.loaded && !isPro(), b = document.body;
   b.style.setProperty('--adh', (Ad.h || 62) + 'px');   // anchored adaptive banner on a phone is about 60 pt
   if (b.classList.contains('adon') !== show) { b.classList.toggle('adon', show); setTimeout(() => MapView.resize(), 60); }
 }
