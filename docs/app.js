@@ -13,17 +13,17 @@ const KIND_LABEL = {well: 'Well', swd: 'SWD / injection', ws: 'Water supply', or
 const KEY = 'nwf.v1';
 const S = Object.assign({saved: {}, notes: {}, pins: [], navApp: 'google', history: [], drives: [], profile: {}, showLateral: false,
   rateOverride: null, reportRange: 'month', autoArrive: true, driveAuto: 'ask', driveAskAfter: 0, places: [], leaveFrom: 'here', arriveBy: '06:00', entrances: {},
-  filters: {days: 0, hide: {oth: true, plug: true, swd: true, orphan: true}, horiz: false, op: '', county: ''}}, load());
+  filters: {days: 0, hide: {oth: true, plug: true, orphan: true}, horiz: false, op: '', county: ''}}, load());
 if (!S.filters.hide) { S.filters.hide = {}; delete S.filters.type; delete S.filters.spud; }   // older saves
 if (!S.othDefault) { S.filters.hide.oth = true; S.othDefault = 1; }
-if (!S.swdDefault) { S.filters.hide.swd = true; S.filters.hide.orphan = true; S.swdDefault = 1; }   // SWD + orphan start hidden: the red/green was overwhelming on first open
+if (!S.orphDefault) { S.filters.hide.orphan = true; delete S.filters.hide.swd; S.orphDefault = 1; }   // first open: Well, SWD and Water on; orphan (red) off
 if (!S.plugDefault) { S.filters.hide.plug = true; S.plugDefault = 1; }   // plugged / dry holes start hidden   // "Other" (cathodic etc.) starts hidden
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } }
 S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 86;
+const APP_VER = 87;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 // Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
 async function dfetch(url, opt) {
