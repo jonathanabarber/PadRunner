@@ -22,8 +22,8 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 82;
-const DATA = window.PR_DATA || '';   // store app: well data comes from the website (keeps the app download small)
+const APP_VER = 83;
+let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const SHARE_BASE = 'https://padrunner.com/';
 const STATES = {TX: 'Texas', NM: 'New Mexico', OK: 'Oklahoma', LA: 'Louisiana', ND: 'North Dakota', MT: 'Montana', CA: 'California', PA: 'Pennsylvania', WV: 'West Virginia', OH: 'Ohio', KS: 'Kansas', UT: 'Utah', AK: 'Alaska', IL: 'Illinois', NY: 'New York', MI: 'Michigan', KY: 'Kentucky', FL: 'Florida', SD: 'South Dakota', CO: 'Colorado', WY: 'Wyoming', AB: 'Alberta', SK: 'Saskatchewan', BC: 'British Columbia', MB: 'Manitoba'};
@@ -128,8 +128,14 @@ function placeName(lat, lon) {
 // ------------------------------------------------------------ data
 async function loadData(manual) {
   try {
-    const r = await fetch(DATA + 'data/wells.json', {cache: 'no-cache'});
-    if (!r.ok) throw new Error(r.status);
+    let r;
+    try { r = await fetch(DATA + 'data/wells.json', {cache: 'no-cache'}); if (!r.ok) throw new Error(r.status); }
+    catch (e1) {   // the site moved before: try the other address before giving up
+      if (!DATA) throw e1;
+      const alt = DATA.includes('padrunner.com') ? 'https://jonathanabarber.github.io/PadRunner/' : 'https://padrunner.com/';
+      r = await fetch(alt + 'data/wells.json', {cache: 'no-cache'}); if (!r.ok) throw e1;
+      DATA = alt;
+    }
     const d = await r.json();
     generated = d.generated;
     permitWells = d.rows.map(row => { const w = {}; d.fields.forEach((f, i) => w[f] = row[i]); w.sid = String(w.status_no || w.id); return w; });
@@ -2070,7 +2076,9 @@ function wireDev() {
   const cur = S.devPos ? Object.keys(DEV_SPOTS).find(k => DEV_SPOTS[k] && DEV_SPOTS[k][0] === S.devPos.lat) : ''; $('#devPos').value = cur || '';
   $('#devPos').onchange = e => { const v = DEV_SPOTS[e.target.value]; S.devPos = v ? {lat: v[0], lon: v[1]} : null; save(); if (v) { MapView.focus(v[0], v[1], 9); showView('map'); } toast(v ? 'Pretending: ' + e.target.value : 'Using real GPS'); };
   $('#devWelcome').onclick = () => { delete S.states; delete S.onboarded; delete S.stDismiss; save(); applyStates(); showView('map'); welcome(); };
-  $('#devOff').onclick = () => { S.dev = 0; S.devPos = null; save(); show(); toast('Developer tools hidden'); };
+  $('#devFree').checked = !!S.testFree;
+  $('#devFree').onchange = e => { S.testFree = e.target.checked ? 1 : 0; save(); paintPro(); renderDrives(); if (!isPro()) adInit(); adSync(); toast(S.testFree ? 'Testing as a free user' : 'Back to your real Pro status'); };
+  $('#devOff').onclick = () => { S.dev = 0; S.testFree = 0; S.devPos = null; save(); show(); toast('Developer tools hidden'); };
   show();
 }
 
@@ -2090,7 +2098,7 @@ const Pro = {ready: false, known: false, on: false, exp: 0, renew: true, period:
 const rcP = () => capP('Purchases');
 const proStore = () => NATIVE && !!rcP();
 let paintNavApp, paintWake;
-function isPro() { return !proStore() || (Pro.known ? Pro.on : !!S.proSeen); }
+function isPro() { if (S.testFree) return false; return !proStore() || (Pro.known ? Pro.on : !!S.proSeen); }
 const PRO_WHY = {
   nav: 'Turn-by-turn directions right inside PadRunner, with your lease road at the end and a live drive card on the lock screen.',
   log: 'See your whole drive log and export IRS-rate mileage reports with your fuel receipts, ready for taxes or reimbursement.',
