@@ -23,7 +23,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 89;
+const APP_VER = 90;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 // Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
 async function dfetch(url, opt) {
@@ -2241,6 +2241,7 @@ async function adInit() {
   const AM = amP(); if (!NATIVE || !AM || Ad.inited || isPro()) return;
   Ad.inited = true;
   try {
+    if (PLAT === 'android') document.body.classList.add('adlow');   // Android ignores the banner offset: ad at the very bottom, tab bar lifted above it
     if (PLAT === 'android' && capP('PadNav') && capP('PadNav').webGap) try { Ad.gap = ((await capP('PadNav').webGap()) || {}).gap || 0; } catch {}
     await AM.initialize({requestTrackingAuthorization: false});   // never show Apple's tracking prompt
     try { const ci = await AM.requestConsentInfo(); if (ci && ci.isConsentFormAvailable && ci.status === 'REQUIRED') await AM.showConsentForm(); } catch {}
@@ -2277,7 +2278,7 @@ async function adSync() {
   Ad.busy = true;
   try {
     if (want) {
-      if (!Ad.shown) { await AM.showBanner({adId: AD_UNIT[PLAT], adSize: 'ADAPTIVE_BANNER', position: 'BOTTOM_CENTER', margin: adMargin(), isTesting: !AD_LIVE}); Ad.shown = true; Ad.loaded = true; }   // make room right away; the load/size events don't always reach us
+      if (!Ad.shown) { await AM.showBanner({adId: AD_UNIT[PLAT], adSize: 'ADAPTIVE_BANNER', position: 'BOTTOM_CENTER', margin: PLAT === 'android' ? 0 : adMargin(), isTesting: !AD_LIVE}); Ad.shown = true; Ad.loaded = true; }   // make room right away; the load/size events don't always reach us
       else await AM.resumeBanner();
     } else if (Ad.shown) await AM.hideBanner();
     Ad.on = want;
