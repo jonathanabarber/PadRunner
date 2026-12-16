@@ -642,7 +642,7 @@ UT,43-019-30130,Federal 4,Federal,4,Adak Energy Corporation,019,Grand,Greater Ci
 UT,43-019-30131,Federal 5,Federal,5,Adak Energy Corporation,019,Grand,Greater Cisco,38.99598,-109.408607,,,other,dry,plug,,,,1973-02-01,1973-02-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30133,4-C Fed 1,4-C Fed,1,"Cook, Roy W",019,Grand,Greater Cisco,38.938702,-109.381322,,,other,dry,plug,,,,1973-05-25,1973-05-25,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30134,4-C St 1,4-C St,1,"Cook, Delila",019,Grand,Greater Cisco,39.094751,-109.231478,,,other,dry,plug,,,,1973-05-13,1973-05-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30135,Anderson Fed 1,Anderson Fed,1,Beartooth Oil & Gas Co,019,Grand,San Arroyo,39.424883,-109.18429,,,gas,active,well,,,,1973-08-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30135,Anderson Fed 1,Anderson Fed,1,Beartooth Oil & Gas Co,019,Grand,San Arroyo,39.424883,-109.18429,,,gas,shut_in,well,,,,1973-08-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30136,Anderson Fed 2-12-16-24,Anderson Fed,2-12-16-24,"ARB Energy Utah, LLC",019,Grand,East Canyon,39.42623,-109.222453,,,gas,active,well,,,,1973-07-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30137,Cardmoore 4,Cardmoore,4,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.082941,-109.366908,,,gas,shut_in,well,,,,1973-05-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30139,Goal Resources St 31-6,Goal Resources St,31-6,Goal Resources Inc,019,Grand,Greater Cisco,38.929529,-109.297041,,,other,dry,plug,,,,1973-04-26,1973-04-26,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -672,7 +672,7 @@ UT,43-019-30174,Federal 27,Federal,27,Vukasovich Drilling,019,Grand,Greater Cisc
 UT,43-019-30175,Goal State 36-7,Goal State,36-7,Goal Resources Inc,019,Grand,Greater Cisco,39.02644,-109.214688,,,other,dry,plug,,,,1973-09-05,1973-09-05,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30176,Federal 267-2,Federal,267-2,"Anschutz Corporation, The",019,Grand,Greater Cisco,39.119285,-109.353184,,,other,dry,plug,,,,1973-10-13,1973-10-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30177,Terteling Govt 1,Terteling Govt,1,Adak Energy Corporation,019,Grand,Greater Cisco,39.047176,-109.576409,,,other,dry,plug,,,,1973-12-22,1973-12-22,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30179,Federal 33-11,Federal,33-11,Beartooth Oil & Gas Co,019,Grand,East Canyon,39.428756,-109.233356,,,gas,shut_in,well,,,,1973-10-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30179,Federal 33-11,Federal,33-11,Beartooth Oil & Gas Co,019,Grand,East Canyon,39.428756,-109.233356,,,gas,active,well,,,,1973-10-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30180,Federal 4-355,Federal,4-355,Pease Oil & Gas Company,019,Grand,Greater Cisco,39.083748,-109.375029,,,other,dry,plug,,,,1974-04-09,1974-04-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30181,Wiegand 2-2,Wiegand,2-2,Orphan-No Responsible Operator,019,Grand,Greater Cisco,39.002514,-109.342707,,,oil,plugged,plug,,,,1973-09-16,2012-05-22,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30182,Mineral Point Fed 1-4,Mineral Point Fed,1-4,"Grynberg, Jack J",019,Grand,,38.572129,-109.936656,,,other,dry,plug,,,,1974-03-28,1974-03-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1299,7 +1299,7 @@ UT,43-019-31038,Bull Canyon Fed 1-4,Bull Canyon Fed,1-4,Florida Exploration Co,0
 UT,43-019-31039,Federal Cisco 5,Federal Cisco,5,"Broadhead, Walter",019,Grand,Greater Cisco,39.039339,-109.286539,,,other,dry,plug,,,,1983-03-15,1983-03-15,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31043,Dome 32-1,Dome,32-1,Elk Production LLC,019,Grand,Greater Cisco,39.017751,-109.292085,,,other,dry,plug,,,,,2006-03-23,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31045,Federal Lansdale 5,Federal Lansdale,5,"Broadhead, Walter",019,Grand,Greater Cisco,39.097566,-109.274434,,,other,dry,plug,,,,1983-04-29,1983-04-29,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31046,Federal 34-31,Federal,34-31,Beartooth Oil & Gas Co,019,Grand,San Arroyo,39.45387,-109.207641,,,gas,shut_in,well,,,,1983-10-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31046,Federal 34-31,Federal,34-31,Beartooth Oil & Gas Co,019,Grand,San Arroyo,39.45387,-109.207641,,,gas,active,well,,,,1983-10-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31048,Cisco SS 9-3,Cisco SS,9-3,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.082725,-109.380474,,,gas,shut_in,well,,,,1983-06-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31049,Federal 10-2,Federal,10-2,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.086374,-109.352805,,,gas,shut_in,well,,,,1983-05-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31050,Island Fuel 23-10,Island Fuel,23-10,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.053715,-109.338472,,,gas,shut_in,well,,,,1983-05-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
