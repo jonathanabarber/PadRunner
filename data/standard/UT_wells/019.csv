@@ -1588,7 +1588,7 @@ UT,43-019-31442,Federal 23-5,Federal,23-5,"Star Oil Operating Company, LLC",019,
 UT,43-019-31443,Federal 24-5,Federal,24-5,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.054238,-109.552079,,,gas,shut_in,well,,,,2005-11-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31444,Federal 25-5,Federal,25-5,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.032019,-109.548547,,,gas,shut_in,well,,,,2005-09-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31446,Cane Creek 1-1,Cane Creek,1-1,"Wesco Operating, Inc",019,Grand,Big Flat,38.569201,-109.777949,,,oil,active,well,,,,2008-05-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31447,Cane Creek 24-1,Cane Creek,24-1,"Wesco Operating, Inc",019,Grand,Big Flat,38.532284,-109.773997,,,oil,active,well,,,,2007-11-08,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31447,Cane Creek 24-1,Cane Creek,24-1,"Wesco Operating, Inc",019,Grand,Big Flat,38.532284,-109.773997,,,oil,shut_in,well,,,,2007-11-08,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31448,Cedar Camp 3-5-16-23,Cedar Camp,3-5-16-23,Bill Barrett Corp,019,Grand,,39.449816,-109.405669,,,other,dry,plug,,,,2005-04-27,2005-04-27,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31449,Cane Creek 8-1,Cane Creek,8-1,"Wesco Operating, Inc",019,Grand,Big Flat,38.555985,-109.740909,,,oil_gas,active,well,,,,2008-03-26,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31450,14-01,14-01,,Hinto Energy Inc,019,Grand,Greater Cisco,38.974797,-109.342684,,,other,dry,plug,,,,2006-01-13,2016-06-15,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1705,7 +1705,7 @@ UT,43-019-50032,Cane Creek Unit 17-2,Cane Creek Unit,17-2,"Wesco Operating, Inc"
 UT,43-019-50033,Cane Creek Unit 36-2H,Cane Creek Unit,36-2H,"Wesco Operating, Inc",019,Grand,Big Flat,38.579984,-109.780178,,,oil,active,well,,,,2014-08-26,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-50034,Cane Creek Unit 24-2H,Cane Creek Unit,24-2H,"Wesco Operating, Inc",019,Grand,Big Flat,38.532293,-109.773985,,,oil,active,well,,,,2014-06-03,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-50035,Cane Creek Unit 36-3H,Cane Creek Unit,36-3H,"Wesco Operating, Inc",019,Grand,Big Flat,38.579985,-109.780246,,,oil,active,well,,,,2014-08-14,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-50036,Cane Creek Unit 2-1-25-18,Cane Creek Unit,2-1-25-18,"Wesco Operating, Inc",019,Grand,Cane Creek,38.6539,-109.901546,,,oil,active,well,,,,2014-09-05,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-50036,Cane Creek Unit 2-1-25-18,Cane Creek Unit,2-1-25-18,"Wesco Operating, Inc",019,Grand,Cane Creek,38.6539,-109.901546,,,oil,shut_in,well,,,,2014-09-05,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-50037,Cane Creek Unit 32-1-25-19,Cane Creek Unit,32-1-25-19,"Wesco Operating, Inc",019,Grand,Cane Creek,38.582329,-109.853511,,,oil,active,well,,,,2014-05-02,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-50038,Cane Creek 36-1-25-18,Cane Creek,36-1-25-18,"Wesco Operating, Inc",019,Grand,,38.582322,-109.878826,,,oil,plugged,plug,,,,2014-07-12,2020-04-15,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-50045,Cane Creek Unit 28-3,Cane Creek Unit,28-3,"Wesco Operating, Inc",019,Grand,Big Flat,38.599223,-109.820583,,,oil,active,well,,,,2014-12-17,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1714,7 +1714,7 @@ UT,43-019-50049,Cane Creek 32-1-25-20,Cane Creek,32-1-25-20,A1 Lithium Inc.,019,
 UT,43-019-50051,Cane Creek Unit 7-2R2-26-20,Cane Creek Unit,7-2R2-26-20,"Wesco Operating, Inc",019,Grand,Big Flat,38.560774,-109.74886,,,oil,active,well,,,,2014-10-21,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-50067,State 1-34,State,1-34,Rockies Standard Oil Company,019,Grand,Greater Cisco,38.942007,-109.353486,,,oil,plugged,plug,,,,2015-03-20,2016-06-08,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-50068,Cane Creek Unit 8-2,Cane Creek Unit,8-2,"Wesco Operating, Inc",019,Grand,Big Flat,38.55603,-109.740908,,,oil,active,well,,,,2017-10-23,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-50071,Cane Creek Unit 12-2-26-19,Cane Creek Unit,12-2-26-19,"Wesco Operating, Inc",019,Grand,Big Flat,38.55455,-109.773825,,,oil,active,well,,,,2018-08-20,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-50071,Cane Creek Unit 12-2-26-19,Cane Creek Unit,12-2-26-19,"Wesco Operating, Inc",019,Grand,Big Flat,38.55455,-109.773825,,,oil,shut_in,well,,,,2018-08-20,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-50081,San Arroyo 60,San Arroyo,60,Utah Gas Op Ltd,019,Grand,San Arroyo,39.39675,-109.139545,,,gas,plugged,plug,,,,,2020-10-03,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-50089,State 16-2LN-CC,State,16-2LN-CC,Rose Petroleum (Utah) LLC,019,Grand,,38.899426,-110.043221,,,oil,active,well,,,,2021-10-21,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-50095,LCW-1,LCW-1,,A1 Lithium Inc.,019,Grand,Big Flat,38.548084,-109.724373,,,service,permit,oth,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
