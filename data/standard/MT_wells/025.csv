@@ -1043,7 +1043,7 @@ MT,25-025-21144,SMITH ET AL #1,SMITH ET AL #1,,Supron Energy Corp,025,Fallon,Wil
 MT,25-025-21145,Dome Straub 1,Dome Straub,1,Dome Petroleum Corp,025,Fallon,Wildcat Fallon,46.56729,-104.6199,,,other,dry,plug,,,,1979-07-05,,8150,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21146,CUPTON W 2,CUPTON W,2,Damson Oil Corporation,025,Fallon,Wildcat Fallon,46.58246,-104.3561,,,other,dry,plug,,,,1979-09-22,,9430,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21147,BN-PICKARD 1-21,BN-PICKARD 1-21,,"Sugar Creek Resources, Inc.",025,Fallon,Lookout Butte,46.25861,-104.19929,,,other,dry,plug,,,,1979-10-02,,1750,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-21148,Picard Bros. 1,Picard Bros.,1,Reserve Operating Corp.,025,Fallon,Cedar Creek,46.13354,-104.133,,,gas,shut_in,well,,,,1979-10-03,,1550,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-21148,Picard Bros. 1,Picard Bros.,1,Reserve Operating Corp.,025,Fallon,Cedar Creek,46.13354,-104.133,,,gas,plugged,plug,,,,1979-10-03,,1550,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21149,RANDALL C<>34-1,RANDALL C<>34-1,,Wainoco Oil & Gas Company,025,Fallon,Wildcat Fallon,46.66862,-104.4101,,,other,dry,plug,,,,1980-01-18,,9550,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21150,BN Pickard 1-5,BN Pickard,1-5,Reserve Operating Corp.,025,Fallon,Cedar Creek,46.3861,-104.2353,,,gas,plugged,plug,,,,1979-10-22,,1850,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21152,BN-Pickard 1-1,BN-Pickard,1-1,Reserve Operating Corp.,025,Fallon,Cedar Creek,46.29907,-104.15149,,,gas,plugged,plug,,,,1980-04-03,,1940,0,Montana Board of Oil & Gas Conservation,0
@@ -1206,7 +1206,7 @@ MT,25-025-21322,Fee 446,Fee,446,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46
 MT,25-025-21323,Fee 447,Fee,447,Fidelity Exploration & Production Co.,025,Fallon,Cedar Creek,46.24849,-104.15111,,,gas,plugged,plug,,,,1984-09-13,,1800,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21324,Unit C44-18,Unit,C44-18,"MMGL MT I, LLC",025,Fallon,Pennel,46.44002,-104.26174,,,oil,shut_in,well,,,,1984-10-30,,9116,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21325,Unit 33-30C,Unit,33-30C,"MMGL MT I, LLC",025,Fallon,Pennel,46.41562,-104.26706,,,oil,shut_in,well,,,,1984-11-28,,9028,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-21326,Unit 33-19CH,Unit,33-19CH,"MMGL MT I, LLC",025,Fallon,Pennel,46.42958,-104.26836,,,oil,active,well,,,,1984-09-27,,12149,1,Montana Board of Oil & Gas Conservation,0
+MT,25-025-21326,Unit 33-19CH,Unit,33-19CH,"MMGL MT I, LLC",025,Fallon,Pennel,46.42958,-104.26836,,,oil,shut_in,well,,,,1984-09-27,,12149,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21327,Pennel 11-20C,Pennel,11-20C,"MMGL MT I, LLC",025,Fallon,Pennel,46.4364,-104.25649,,,oil,temp_abandoned,well,,,,1984-12-01,,9104,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21328,State 31-36R,State,31-36R,"MMGL MT I, LLC",025,Fallon,Pennel,46.41016,-104.28496,,,oil,active,well,,,,1984-09-27,,8885,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21329,Unit 22-4B,Unit,22-4B,"MMGL MT I, LLC",025,Fallon,Pennel,46.39193,-104.21206,,,oil,temp_abandoned,well,,,,1984-10-09,,9150,0,Montana Board of Oil & Gas Conservation,0
@@ -1351,7 +1351,7 @@ MT,25-025-21485,Unit 23X-17A,Unit,23X-17A,"MMGL MT I, LLC",025,Fallon,Cabin Cree
 MT,25-025-21486,Cabin Creek 33X-18,Cabin Creek,33X-18,"MMGL MT I, LLC",025,Fallon,Cabin Creek,46.61884,-104.46574,,,oil,active,well,,,,1990-10-17,,9114,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21487,Unit 24X-14,Unit,24X-14,"MMGL MT I, LLC",025,Fallon,Pennel,46.44112,-104.31544,,,oil,permit,well,,,,1990-12-31,,8913,0,Montana Board of Oil & Gas Conservation,1
 MT,25-025-21488,Unit 42X-15,Unit,42X-15,"MMGL MT I, LLC",025,Fallon,Pennel,46.44791,-104.32574,,,oil,temp_abandoned,well,,,,1990-12-26,,8923,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-21489,Federal 23X-14,Federal,23X-14,"MMGL MT I, LLC",025,Fallon,Pennel,46.44434,-104.31494,,,oil,active,well,,,,1991-02-15,,9005,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-21489,Federal 23X-14,Federal,23X-14,"MMGL MT I, LLC",025,Fallon,Pennel,46.44434,-104.31494,,,oil,shut_in,well,,,,1991-02-15,,9005,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21490,Unit 11XX-14,Unit,11XX-14,"MMGL MT I, LLC",025,Fallon,Pennel,46.45206,-104.32063,,,oil,shut_in,well,,,,1991-03-01,,8895,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21492,Unit 12X-17R,Unit,12X-17R,"MMGL MT I, LLC",025,Fallon,Cabin Creek,46.62049,-104.45781,,,oil,active,well,,,,1991-06-14,,8995,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21493,Unit 33-07,Unit,33-07,"MMGL MT I, LLC",025,Fallon,Cabin Creek,46.63212,-104.46858,,,oil,active,well,,,,1993-06-10,,8950,0,Montana Board of Oil & Gas Conservation,0
@@ -1391,9 +1391,9 @@ MT,25-025-21531,Federal 451,Federal,451,"Ridge Oil & Gas, LLC",025,Fallon,Cedar 
 MT,25-025-21532,ELOB 14-3NHR,ELOB,14-3NHR,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.38563,-104.19478,,,injection,active,swd,,,,1994-09-01,,15869,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21533,ELOB 14-7H,ELOB,14-7H,Burlington Resources Oil & Gas Company LP,025,Fallon,"Lookout Butte, East, Unit",46.28423,-104.1307,,,oil,plugged,plug,,,,1994-10-27,,12923,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21534,Unit 24X-27BH,Unit,24X-27BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.32627,-104.19212,,,oil,active,well,,,,1994-12-21,,12295,1,Montana Board of Oil & Gas Conservation,0
-MT,25-025-21535,Unit 34-27BH,Unit,34-27BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.32711,-104.18367,,,oil,active,well,,,,1995-03-22,,15831,1,Montana Board of Oil & Gas Conservation,0
+MT,25-025-21535,Unit 34-27BH,Unit,34-27BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.32711,-104.18367,,,oil,shut_in,well,,,,1995-03-22,,15831,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21536,UNIT 12X-14H,UNIT,12X-14H,"MMGL MT I, LLC",025,Fallon,Lookout Butte,46.27554,-104.17238,,,injection,active,swd,,,,1995-03-17,,13676,1,Montana Board of Oil & Gas Conservation,0
-MT,25-025-21537,Unit 31X-16BH,Unit,31X-16BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.36528,-104.2075,,,oil,active,well,,,,1995-01-26,,12050,1,Montana Board of Oil & Gas Conservation,0
+MT,25-025-21537,Unit 31X-16BH,Unit,31X-16BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.36528,-104.2075,,,oil,shut_in,well,,,,1995-01-26,,12050,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21538,ELOB 14-19H,ELOB,14-19H,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.34062,-104.13338,,,injection,active,swd,,,,1995-02-15,,12443,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21539,Unit 44-16BH,Unit,44-16BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.35559,-104.20078,,,oil,shut_in,well,,,,1995-03-02,,14132,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21540,Ferguson 32-17H,Ferguson,32-17H,Burlington Resources Oil & Gas Company LP,025,Fallon,"Lookout Butte, East, Unit",46.36319,-104.10092,,,other,dry,plug,,,,1994-11-01,,9571,1,Montana Board of Oil & Gas Conservation,0
@@ -1430,7 +1430,7 @@ MT,25-025-21573,Unit 14-14CCH,Unit,14-14CCH,"MMGL MT I, LLC",025,Fallon,Lookout 
 MT,25-025-21574,Unit 41-21BH,Unit,41-21BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.35197,-104.20076,,,oil,active,well,,,,1995-07-12,,12696,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21575,Cabin Creek M13-17H,Cabin Creek,M13-17H,"MMGL MT I, LLC",025,Fallon,Cabin Creek,46.61678,-104.45657,,,oil,shut_in,well,,,,1995-07-14,,10316,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21576,Federal 464,Federal,464,Fidelity Exploration & Production Co.,025,Fallon,Cedar Creek,46.52853,-104.38198,,,gas,plugged,plug,,,,1995-08-03,,1975,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-21578,Unit 11X-9BH,Unit,11X-9BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.38075,-104.21847,,,oil,active,well,,,,1995-07-26,,12503,1,Montana Board of Oil & Gas Conservation,0
+MT,25-025-21578,Unit 11X-9BH,Unit,11X-9BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.38075,-104.21847,,,oil,shut_in,well,,,,1995-07-26,,12503,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21580,Unit 12-23BH,Unit,12-23BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.34776,-104.17363,,,oil,active,well,,,,1995-08-14,,12411,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21581,Cabin Creek 33X-17H,Cabin Creek,33X-17H,"MMGL MT I, LLC",025,Fallon,Cabin Creek,46.61845,-104.44707,,,oil,active,well,,,,1995-12-07,,12853,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-21582,Unit 31X-28H,Unit,31X-28H,"MMGL MT I, LLC",025,Fallon,Cabin Creek,46.59516,-104.42681,,,oil,shut_in,well,,,,1995-12-29,,11497,1,Montana Board of Oil & Gas Conservation,0
@@ -1828,7 +1828,7 @@ MT,25-025-22030,Pennel 41-35,Pennel,41-35,"MMGL MT I, LLC",025,Fallon,Pennel,46.
 MT,25-025-22031,Unit 42X-18B,Unit,42X-18B,"MMGL MT I, LLC",025,Fallon,Pennel,46.36434,-104.24126,,,oil,active,well,,,,2002-01-08,,8880,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22032,Unit 14-26BH,Unit,14-26BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.32603,-104.17432,,,injection,active,swd,,,,2002-07-08,,13905,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22034,ELOB 44-29NH 761,ELOB,44-29NH 761,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.32591,-104.09605,,,oil,active,well,,,,2002-03-19,,12678,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22035,ELOB 42-32NH 761,ELOB,42-32NH 761,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.31845,-104.09711,,,oil,shut_in,well,,,,2002-02-27,,14840,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22035,ELOB 42-32NH 761,ELOB,42-32NH 761,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.31845,-104.09711,,,oil,active,well,,,,2002-02-27,,14840,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22036,ELOB 42-32SH 761,ELOB,42-32SH 761,Burlington Resources Oil & Gas Company LP,025,Fallon,"Lookout Butte, East, Unit",46.319,-104.09711,,,oil,plugged,plug,,,,2002-02-02,,14715,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22037,Federal 2198,Federal,2198,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.47669,-104.35219,,,gas,active,well,,,,2001-12-17,,1920,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22038,Federal 2199,Federal,2199,Scout Energy Management LLC,025,Fallon,Cedar Creek,46.42574,-104.29958,,,gas,plugged,plug,,,,2001-12-20,,1960,0,Montana Board of Oil & Gas Conservation,0
@@ -1907,7 +1907,7 @@ MT,25-025-22121,Federal 2215,Federal,2215,"Ridge Oil & Gas, LLC",025,Fallon,Ceda
 MT,25-025-22122,Unit 43-27BH,Unit,43-27BH,"MMGL MT I, LLC",025,Fallon,Pennel,46.3302,-104.18237,,,injection,active,swd,,,,2002-08-26,,14085,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22124,Federal 2203,Federal,2203,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.47901,-104.33683,,,gas,active,well,,,,2002-07-31,,1960,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22125,Federal 2218,Federal,2218,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.44224,-104.29775,,,gas,active,well,,,,2002-07-27,,1920,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22126,Federal 2226,Federal,2226,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.51466,-104.3715,,,gas,shut_in,well,,,,2002-07-31,,1995,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22126,Federal 2226,Federal,2226,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.51466,-104.3715,,,gas,active,well,,,,2002-07-31,,1995,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22128,South Pine 24-30EH,South Pine,24-30EH,"MMGL MT I, LLC",025,Fallon,Pine,46.67126,-104.47458,,,oil,permit,well,,,,2004-06-29,,13111,1,Montana Board of Oil & Gas Conservation,1
 MT,25-025-22129,Federal 2282,Federal,2282,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.1979,-104.14582,,,gas,active,well,,,,2002-08-23,,1920,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22130,Federal 2281,Federal,2281,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.43333,-104.30591,,,gas,active,well,,,,2002-09-03,,1850,0,Montana Board of Oil & Gas Conservation,0
@@ -1921,7 +1921,7 @@ MT,25-025-22138,Fee 2296,Fee,2296,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,
 MT,25-025-22139,Fee 2297,Fee,2297,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.17219,-104.1554,,,gas,active,well,,,,2003-06-14,,1775,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22140,Fee 2300,Fee,2300,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.15495,-104.15221,,,gas,active,well,,,,2003-06-14,,1935,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22141,Fee 2303,Fee,2303,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.19468,-104.11488,,,gas,active,well,,,,2003-08-24,,1815,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22142,State 2317,State,2317,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.18042,-104.08315,,,gas,shut_in,well,,,,2003-09-19,,1815,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22142,State 2317,State,2317,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.18042,-104.08315,,,gas,active,well,,,,2003-09-19,,1815,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22143,BR 2306,BR,2306,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.18027,-104.11389,,,gas,active,well,,,,2003-08-23,,1855,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22144,BR 2315,BR,2315,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.1803,-104.09414,,,gas,active,well,,,,2003-08-20,,1775,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22145,BR 2294,BR,2294,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.17898,-104.13432,,,gas,active,well,,,,2003-06-16,,1735,0,Montana Board of Oil & Gas Conservation,0
@@ -2002,7 +2002,7 @@ MT,25-025-22224,BR 2363,BR,2363,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46
 MT,25-025-22225,Federal 2361,Federal,2361,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.21883,-104.16008,,,gas,plugged,plug,,,,2005-08-14,,1830,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22226,Federal 2342,Federal,2342,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.17126,-104.09647,,,gas,active,well,,,,2003-08-22,,1775,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22227,ELOB 22D-29NH 761,ELOB,22D-29NH 761,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.33203,-104.10692,,,oil,shut_in,well,,,,2003-07-18,,15040,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22228,ELOB 22D-29SH 761,ELOB,22D-29SH 761,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.33258,-104.10692,,,oil,active,well,,,,2003-06-25,,14918,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22228,ELOB 22D-29SH 761,ELOB,22D-29SH 761,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.33258,-104.10692,,,oil,shut_in,well,,,,2003-06-25,,14918,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22229,Federal 2346,Federal,2346,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.45787,-104.34295,,,gas,active,well,,,,2003-07-14,,1895,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22230,Federal 2349,Federal,2349,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.46168,-104.34167,,,gas,active,well,,,,2003-08-13,,1775,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22231,Federal 2350,Federal,2350,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.45059,-104.321,,,gas,active,well,,,,2003-07-14,,1895,0,Montana Board of Oil & Gas Conservation,0
@@ -2069,7 +2069,7 @@ MT,25-025-22300,Fee 2398,Fee,2398,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,
 MT,25-025-22301,State 2401,State,2401,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.18713,-104.09271,,,gas,active,well,,,,2004-07-18,,1775,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22302,BR 2399,BR,2399,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.19401,-104.1041,,,gas,active,well,,,,2004-07-20,,1820,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22303,BR 2400,BR,2400,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.1866,-104.10556,,,gas,active,well,,,,2004-07-25,,1700,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22305,ELOB 44C-23NH 760,ELOB,44C-23NH 760,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.34013,-104.15968,,,oil,active,well,,,,2004-02-23,,17699,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22305,ELOB 44C-23NH 760,ELOB,44C-23NH 760,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.34013,-104.15968,,,oil,shut_in,well,,,,2004-02-23,,17699,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22306,Coral Creek 22-14CCH,Coral Creek,22-14CCH,"MMGL MT I, LLC",025,Fallon,Lookout Butte,46.27592,-104.16889,,,oil,active,well,,,,2004-06-24,,12545,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22309,BR 2458,BR,2458,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.15038,-104.08279,,,gas,active,well,,,,2004-07-24,,1750,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22310,BR 2457,BR,2457,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.14361,-104.09304,,,gas,active,well,,,,2004-06-28,,1850,0,Montana Board of Oil & Gas Conservation,0
@@ -2128,7 +2128,7 @@ MT,25-025-22362,Federal 2435,Federal,2435,"Ridge Oil & Gas, LLC",025,Fallon,Ceda
 MT,25-025-22363,Federal 2436,Federal,2436,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.44187,-104.32081,,,gas,active,well,,,,2004-09-07,,1965,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22364,Federal 2437,Federal,2437,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.44578,-104.31245,,,gas,active,well,,,,2004-09-12,,1995,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22365,Federal 2438,Federal,2438,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.44385,-104.32224,,,gas,active,well,,,,2004-09-29,,1995,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22366,Federal 2439,Federal,2439,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.44791,-104.32202,,,gas,shut_in,well,,,,2004-09-29,,1995,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22366,Federal 2439,Federal,2439,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.44791,-104.32202,,,gas,active,well,,,,2004-09-29,,1995,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22367,Federal 2440,Federal,2440,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.44781,-104.33081,,,gas,active,well,,,,2004-09-12,,1999,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22368,Federal 2474,Federal,2474,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.43877,-104.2821,,,gas,active,well,,,,2004-09-22,,1991,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22369,Federal 2443,Federal,2443,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.41513,-104.29901,,,gas,active,well,,,,2004-10-03,,1999,0,Montana Board of Oil & Gas Conservation,0
@@ -2180,10 +2180,10 @@ MT,25-025-22415,BR 23-17,BR,23-17,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,
 MT,25-025-22416,BR 32-17,BR,32-17,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.62132,-104.44666,,,gas,active,well,,,,2004-10-17,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22417,BR 24-21,BR,24-21,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.59971,-104.43101,,,gas,active,well,,,,2004-10-16,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22418,BR 22-33,BR,22-33,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.57858,-104.4311,,,gas,active,well,,,,2004-10-13,,2000,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22419,Little Beaver 43X-34H,Little Beaver,43X-34H,"MMGL MT I, LLC",025,Fallon,"Little Beaver, East",46.14208,-104.05603,,,oil,active,well,,,,2005-01-11,,11321,1,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22419,Little Beaver 43X-34H,Little Beaver,43X-34H,"MMGL MT I, LLC",025,Fallon,"Little Beaver, East",46.14208,-104.05603,,,oil,shut_in,well,,,,2005-01-11,,11321,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22420,Coral Creek 41X-04CCHS,Coral Creek,41X-04CCHS,"MMGL MT I, LLC",025,Fallon,Lookout Butte,46.30897,-104.20132,,,oil,active,well,,,,2005-04-12,,13842,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22421,Coral Creek 41X-04CCHN,Coral Creek,41X-04CCHN,"MMGL MT I, LLC",025,Fallon,Lookout Butte,46.30948,-104.20162,,,oil,active,well,,,,2005-05-21,,13763,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22422,ELOB 24D-23NH 760,ELOB,24D-23NH 760,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.34018,-104.16901,,,oil,shut_in,well,,,,2005-05-24,,18558,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22422,ELOB 24D-23NH 760,ELOB,24D-23NH 760,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.34018,-104.16901,,,oil,active,well,,,,2005-05-24,,18558,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22423,Coral Creek 12X-03CCH,Coral Creek,12X-03CCH,"MMGL MT I, LLC",025,Fallon,Lookout Butte,46.30539,-104.19512,,,oil,active,well,,,,2005-06-19,,13005,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22424,Coral Creek 23X-03CCH,Coral Creek,23X-03CCH,"MMGL MT I, LLC",025,Fallon,Lookout Butte,46.30014,-104.19247,,,oil,active,well,,,,2005-05-16,,12640,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22425,Unit 41-17H,Unit,41-17H,"MMGL MT I, LLC",025,Fallon,"Little Beaver, East",46.19261,-104.09677,,,oil,active,well,,,,2005-02-28,,11975,1,Montana Board of Oil & Gas Conservation,0
@@ -2482,7 +2482,7 @@ MT,25-025-22746,Federal 2740,Federal,2740,Scout Energy Management LLC,025,Fallon
 MT,25-025-22747,Fee-BR 2753,Fee-BR,2753,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.33022,-104.2373,,,gas,active,well,,,,2007-10-09,,2010,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22748,Fee-BR 2787,Fee-BR,2787,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.35725,-104.22342,,,gas,active,well,,,,2007-10-11,,2055,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22749,Fee-BR 2792,Fee-BR,2792,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.35003,-104.21386,,,gas,active,well,,,,2007-10-14,,1855,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22750,Fee-BR 2794,Fee-BR,2794,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.34387,-104.20433,,,gas,shut_in,well,,,,2007-10-16,,1900,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22750,Fee-BR 2794,Fee-BR,2794,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.34387,-104.20433,,,gas,active,well,,,,2007-10-16,,1900,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22751,Fee-BR 2748,Fee-BR,2748,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.38814,-104.26306,,,gas,active,well,,,,2007-10-17,,1900,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22752,Fee-BR 2749,Fee-BR,2749,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.39034,-104.27529,,,gas,active,well,,,,2007-10-24,,1980,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22753,Fee-BR 2751,Fee-BR,2751,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.38479,-104.27831,,,gas,active,well,,,,2007-10-23,,1900,0,Montana Board of Oil & Gas Conservation,0
@@ -2502,7 +2502,7 @@ MT,25-025-22766,Fee 2780,Fee,2780,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,
 MT,25-025-22767,State 2774,State,2774,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.49599,-104.37034,,,gas,active,well,,,,2007-11-17,,1930,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22768,State 2775,State,2775,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.48963,-104.37054,,,gas,active,well,,,,2007-11-18,,1855,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22769,State 2777,State,2777,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.49342,-104.35946,,,gas,active,well,,,,2007-11-12,,1935,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22770,Fee-BR 2784,Fee-BR,2784,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.49257,-104.34129,,,gas,shut_in,well,,,,2007-11-12,,2090,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22770,Fee-BR 2784,Fee-BR,2784,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.49257,-104.34129,,,gas,active,well,,,,2007-11-12,,2090,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22771,Fee 2785,Fee,2785,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.58034,-104.41397,,,gas,shut_in,well,,,,2007-11-18,,2015,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22772,Federal 2778,Federal,2778,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.48133,-104.35987,,,gas,active,well,,,,2007-11-11,,1855,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22773,Federal 2771,Federal,2771,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.47924,-104.36803,,,gas,active,well,,,,2007-11-11,,1855,0,Montana Board of Oil & Gas Conservation,0
@@ -2612,7 +2612,7 @@ MT,25-025-22933,Federal 2938,Federal,2938,"Ridge Oil & Gas, LLC",025,Fallon,Ceda
 MT,25-025-22934,Federal 2939,Federal,2939,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.51268,-104.36778,,,gas,plugged,plug,,,,2008-10-15,,2075,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22935,Federal 2940,Federal,2940,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.52351,-104.37315,,,gas,plugged,plug,,,,2008-10-19,,2070,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22936,Federal 2941,Federal,2941,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.52028,-104.37326,,,gas,active,well,,,,2008-10-17,,2075,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-22937,ELOB 42-32SHR 761,ELOB,42-32SHR 761,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.31841,-104.0963,,,oil,shut_in,well,,,,2009-10-15,,14865,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-22937,ELOB 42-32SHR 761,ELOB,42-32SHR 761,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.31841,-104.0963,,,oil,active,well,,,,2009-10-15,,14865,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22938,Tronstad 2-15,Tronstad,2-15,"Remuda Energy Development, LLC",025,Fallon,Gas Light,46.0241,-104.12755,,,gas,shut_in,well,,,,2008-10-07,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22939,Cox 2-23,Cox,2-23,"Remuda Energy Development, LLC",025,Fallon,Gas Light,45.99974,-104.10185,,,gas,shut_in,well,,,,2008-10-03,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-22941,Cox 2-25,Cox,2-25,"Remuda Energy Development, LLC",025,Fallon,Gas Light,45.99203,-104.09056,,,gas,shut_in,well,,,,2008-10-01,,1968,0,Montana Board of Oil & Gas Conservation,0
@@ -2661,7 +2661,7 @@ MT,25-025-22999,Fee 2985,Fee,2985,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,
 MT,25-025-23000,Fee-CP 4014,Fee-CP,4014,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.31222,-104.21707,,,gas,active,well,,,,2010-10-03,,1965,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-23001,Fee-CP 4015,Fee-CP,4015,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.32295,-104.21578,,,gas,active,well,,,,2010-09-29,,1965,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-23003,Fee-CP 4040,Fee-CP,4040,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.40168,-104.27878,,,gas,shut_in,well,,,,2010-01-20,,1995,0,Montana Board of Oil & Gas Conservation,0
-MT,25-025-23004,Fee-CP 4041,Fee-CP,4041,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.39496,-104.27375,,,gas,shut_in,well,,,,2009-12-23,,1965,0,Montana Board of Oil & Gas Conservation,0
+MT,25-025-23004,Fee-CP 4041,Fee-CP,4041,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.39496,-104.27375,,,gas,active,well,,,,2009-12-23,,1965,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-23005,Fee 4026,Fee,4026,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.39298,-104.25813,,,gas,active,well,,,,2009-12-29,,1950,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-23006,Fee-CP 4044,Fee-CP,4044,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.43584,-104.27765,,,gas,active,well,,,,2010-01-05,,2035,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-23007,Fee 4042,Fee,4042,"Ridge Oil & Gas, LLC",025,Fallon,Cedar Creek,46.42133,-104.26674,,,gas,active,well,,,,2010-01-05,,2035,0,Montana Board of Oil & Gas Conservation,0
@@ -2722,7 +2722,7 @@ MT,25-025-23077,ELOB 13-19NH 761,ELOB,13-19NH 761,"MMGL MT I, LLC",025,Fallon,"L
 MT,25-025-23078,ELOB 13-19SH 761,ELOB,13-19SH 761,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.34379,-104.1335,,,oil,shut_in,well,,,,2014-09-27,,15958,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-23079,Coral Creek 13-35H,Coral Creek,13-35H,"MMGL MT I, LLC",025,Fallon,Lookout Butte,46.31524,-104.17395,,,oil,active,well,,,,2014-10-03,,15495,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-23080,ELOB 761 24-19SH,ELOB 761,24-19SH,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.34062,-104.12919,,,oil,active,well,,,,2014-12-17,,17752,1,Montana Board of Oil & Gas Conservation,0
-MT,25-025-23081,ELOB 761 24-19NH,ELOB 761,24-19NH,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.34062,-104.12905,,,oil,active,well,,,,2014-11-29,,16771,1,Montana Board of Oil & Gas Conservation,0
+MT,25-025-23081,ELOB 761 24-19NH,ELOB 761,24-19NH,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.34062,-104.12905,,,oil,shut_in,well,,,,2014-11-29,,16771,1,Montana Board of Oil & Gas Conservation,0
 MT,25-025-23082,ELOB 24-34NH 860,ELOB,24-34NH 860,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.39639,-104.20687,,,oil,shut_in,well,,,,2014-11-25,,15070,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-23083,ELOB 33-04NH 760,ELOB,33-04NH 760,"MMGL MT I, LLC",025,Fallon,"Lookout Butte, East, Unit",46.38852,-104.2069,,,oil,active,well,,,,2014-12-24,,16890,0,Montana Board of Oil & Gas Conservation,0
 MT,25-025-23085,Unit MC 14-29H,Unit MC,14-29H,"MMGL MT I, LLC",025,Fallon,Pennel,46.32544,-104.23619,,,oil,active,well,,,,2017-12-29,,12336,1,Montana Board of Oil & Gas Conservation,0

@@ -181,11 +181,11 @@ MT,25-051-05189,Mahoney C 4,Mahoney C,4,"MCR, LLC",051,Liberty,Whitlash,48.94758
 MT,25-051-05190,J.H. Brown 3,J.H. Brown,3,"MCR, LLC",051,Liberty,Whitlash,48.94756,-111.24115,,,gas,active,well,,,,1941-09-03,,2560,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05191,Mahoney 6,Mahoney,6,"Woods, Pete Or Maxine",051,Liberty,Whitlash,48.94758,-111.17266,,,oil,active,well,,,,1957-09-25,,1725,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05192,C.-GRAY #1,C.-GRAY #1,,"McGregor, M.D. Etal",051,Liberty,Sandwich,48.9485,-111.01474,,,other,dry,plug,,,,1964-03-07,,3104,0,Montana Board of Oil & Gas Conservation,0
-MT,25-051-05193,Townsend 3,Townsend,3,"MCR, LLC",051,Liberty,Whitlash,48.94848,-111.20146,,,gas,active,well,,,,1940-09-19,,1416,0,Montana Board of Oil & Gas Conservation,0
+MT,25-051-05193,Townsend 3,Townsend,3,"MCR, LLC",051,Liberty,Whitlash,48.94848,-111.20146,,,gas,shut_in,well,,,,1940-09-19,,1416,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05195,Mahoney 3,Mahoney,3,"Woods, Pete Or Maxine",051,Liberty,Whitlash,48.94848,-111.17404,,,oil,active,well,,,,1956-10-02,,1809,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05196,Townsend 1,Townsend,1,Western Natural Gas Company,051,Liberty,Whitlash,48.94968,-111.21428,,,gas,plugged,plug,,,,1928-05-22,,2200,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05197,Bert Orr 1,Bert Orr,1,Western Natural Gas Company,051,Liberty,Whitlash,48.95571,-111.20147,,,gas,plugged,plug,,,,1928-11-27,,2110,0,Montana Board of Oil & Gas Conservation,0
-MT,25-051-05198,Mahoney C 5,Mahoney C,5,"MCR, LLC",051,Liberty,Whitlash,48.94938,-111.17545,,,gas,active,well,,,,1957-07-21,,2197,0,Montana Board of Oil & Gas Conservation,0
+MT,25-051-05198,Mahoney C 5,Mahoney C,5,"MCR, LLC",051,Liberty,Whitlash,48.94938,-111.17545,,,gas,shut_in,well,,,,1957-07-21,,2197,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05199,Mahoney 1,Mahoney,1,"MCR, LLC",051,Liberty,Whitlash,48.95152,-111.19149,,,gas,active,well,,,,1944-12-26,,4068,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05200,Brown 1,Brown,1,Western Natural Gas Company,051,Liberty,Whitlash,48.95208,-111.23977,,,gas,plugged,plug,,,,1930-09-19,,1780,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05202,LAUENER 7-19,LAUENER 7-19,,Cardinal Petroleum,051,Liberty,Mt. Lilly,48.95215,-111.12467,,,other,dry,plug,,,,1964-09-18,,3400,0,Montana Board of Oil & Gas Conservation,0
@@ -235,7 +235,7 @@ MT,25-051-05248,MULLEN #1,MULLEN #1,,"Hohn, John",051,Liberty,Flat Coulee,48.970
 MT,25-051-05249,BINGHAM 14-7,BINGHAM 14-7,,B & B Drilling Co,051,Liberty,Flat Coulee,48.97387,-111.13084,,,other,dry,plug,,,,1965-07-31,,2966,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05250,State 5,State,5,"MCR, LLC",051,Liberty,Whitlash,48.97381,-111.16865,,,oil,active,well,,,,1965-08-16,,3052,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05252,State 1-16,State,1-16,"MCR, LLC",051,Liberty,Mt. Lilly,48.97029,-111.07551,,,gas,shut_in,well,,,,1963-07-02,,2970,0,Montana Board of Oil & Gas Conservation,0
-MT,25-051-05253,Bingham 1-13,Bingham,1-13,"G/S Producing, Inc.",051,Liberty,Whitlash,48.9701,-111.14141,,,oil,active,well,,,,1964-08-14,,3259,0,Montana Board of Oil & Gas Conservation,0
+MT,25-051-05253,Bingham 1-13,Bingham,1-13,"G/S Producing, Inc.",051,Liberty,Whitlash,48.9701,-111.14141,,,oil,shut_in,well,,,,1964-08-14,,3259,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05254,Bingham 4-18,Bingham,4-18,"G/S Producing, Inc.",051,Liberty,Flat Coulee,48.97011,-111.13612,,,oil,active,well,,,,1964-09-11,,3075,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05255,Schafer 6,Schafer,6,B & B Drilling Co,051,Liberty,Whitlash,48.97034,-111.15787,,,other,dry,plug,,,,1965-05-24,,2860,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05256,Bingham 1,Bingham,1,"MCR, LLC",051,Liberty,Mt. Lilly,48.97059,-111.09726,,,gas,shut_in,well,,,,1962-09-15,,3039,0,Montana Board of Oil & Gas Conservation,0
@@ -365,7 +365,7 @@ MT,25-051-05446,L.R. ANDERSON 1,L.R. ANDERSON 1,,McAlester Fuel Co,051,Liberty,W
 MT,25-051-05447,FEDERAL 3-13,FEDERAL 3-13,,Cardinal Petroleum,051,Liberty,Flat Coulee,48.97001,-111.02071,,,other,dry,plug,,,,1966-11-09,,3161,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05448,Osler 11-9,Osler,11-9,"Fulton, William M.",051,Liberty,Keith Area,48.89796,-110.96671,,,other,dry,plug,,,,1966-11-12,,3135,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05449,JENSON 1,JENSON,1,"Rossmiller, Duard",051,Liberty,Wildcat Liberty,48.72774,-111.12362,,,other,dry,plug,,,,1966-06-18,,2981,0,Montana Board of Oil & Gas Conservation,0
-MT,25-051-05450,Gov't 1-A,Gov't,1-A,"Parsell, R. W.",051,Liberty,Whitlash,48.96733,-111.13982,,,oil,active,well,,,,1966-08-31,,3061,0,Montana Board of Oil & Gas Conservation,0
+MT,25-051-05450,Gov't 1-A,Gov't,1-A,"Parsell, R. W.",051,Liberty,Whitlash,48.96733,-111.13982,,,oil,shut_in,well,,,,1966-08-31,,3061,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05451,NPC. 16-15,NPC. 16-15,,Croft Petroleum Co.,051,Liberty,Flat Coulee,48.95941,-111.05328,,,other,dry,plug,,,,1966-10-11,,3106,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05452,Bingham 3-18,Bingham,3-18,"G/S Producing, Inc.",051,Liberty,Flat Coulee,48.97025,-111.13083,,,gas,active,well,,,,1966-09-11,,2970,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-05453,PUGH 1,PUGH 1,,Arex Oil,051,Liberty,Wildcat Liberty,48.80385,-110.93325,,,other,dry,plug,,,,1966-12-28,,1570,0,Montana Board of Oil & Gas Conservation,0
@@ -639,7 +639,7 @@ MT,25-051-21236,HODGES 1,HODGES 1,,"McCarthy, Lawrence J.",051,Liberty,Alma,48.8
 MT,25-051-21237,BOND 1-2,BOND 1-2,,"G/S Producing, Inc.",051,Liberty,Black Jack,48.91144,-111.01951,,,gas,active,well,,,,1974-12-01,,3103,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21238,CORCORAN 1,CORCORAN,1,Universal Resources Corporation,051,Liberty,Sandwich,48.94514,-111.02563,,,gas,plugged,plug,,,,1975-12-01,,2870,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21239,GOV'T. 1-4,GOV'T. 1-4,,"Iverson, C. J.",051,Liberty,Flat Coulee,48.99571,-111.0754,,,other,dry,plug,,,,1974-09-29,,3236,0,Montana Board of Oil & Gas Conservation,0
-MT,25-051-21240,State 12X-12,State,12X-12,"MCR, LLC",051,Liberty,Whitlash,48.98014,-111.15768,,,oil,shut_in,well,,,,1974-10-06,,3252,0,Montana Board of Oil & Gas Conservation,0
+MT,25-051-21240,State 12X-12,State,12X-12,"MCR, LLC",051,Liberty,Whitlash,48.98014,-111.15768,,,oil,active,well,,,,1974-10-06,,3252,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21241,Anderson (1-0440-1) 1-4,Anderson (1-0440-1),1-4,A. B. Energy LLC,051,Liberty,Keith Area,48.91128,-110.95186,,,gas,active,well,,,,1974-10-09,,3418,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21242,I. Wallace 12X-11,I. Wallace,12X-11,"MCR, LLC",051,Liberty,Whitlash,48.98073,-111.17913,,,water_supply,active,ws,,,,2007-05-12,,3450,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21243,I. Wallace 33-2,I. Wallace,33-2,"MCR, LLC",051,Liberty,Whitlash,48.99189,-111.16872,,,oil,active,well,,,,1975-06-12,,3140,0,Montana Board of Oil & Gas Conservation,0
@@ -888,7 +888,7 @@ MT,25-051-21495,BLAIR 10-14,BLAIR 10-14,,Integrity Oil & Gas Company,051,Liberty
 MT,25-051-21496,STRATTON 15-5,STRATTON 15-5,,Montana Power Company,051,Liberty,Wildcat Liberty,48.90251,-111.23864,,,other,dry,plug,,,,1979-07-18,,2465,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21497,CORCORAN-GRAY 1,CORCORAN-GRAY 1,,Great Northern Drilling Company,051,Liberty,Wildcat Liberty,48.94402,-111.03178,,,other,dry,plug,,,,1979-08-02,,2888,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21498,State 44X-2,State,44X-2,"MCR, LLC",051,Liberty,Whitlash,48.98917,-111.16458,,,oil,active,well,,,,1980-01-03,,3177,0,Montana Board of Oil & Gas Conservation,0
-MT,25-051-21499,Blair 3-3,Blair,3-3,Western Natural Gas Company,051,Liberty,"Grandview, East",48.73041,-111.19859,,,oil,shut_in,well,,,,1979-08-23,,2650,0,Montana Board of Oil & Gas Conservation,0
+MT,25-051-21499,Blair 3-3,Blair,3-3,Western Natural Gas Company,051,Liberty,"Grandview, East",48.73041,-111.19859,,,oil,active,well,,,,1979-08-23,,2650,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21500,SPRING 6-34,SPRING 6-34,,"Branch, Jerry L.",051,Liberty,Wildcat Liberty,48.74943,-111.2,,,other,dry,plug,,,,1979-08-29,,3000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21501,BLAIR 3,BLAIR,3,Integrity Oil & Gas Company,051,Liberty,Horse Creek,48.70217,-111.16135,,,other,dry,plug,,,,1979-09-11,,2759,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21502,Lauener 1-21,Lauener,1-21,A. B. Energy LLC,051,Liberty,Mt. Lilly,48.9459,-111.08068,,,gas,active,well,,,,1979-11-17,,2619,0,Montana Board of Oil & Gas Conservation,0
@@ -1069,7 +1069,7 @@ MT,25-051-21687,Branch 11-20,Branch,11-20,Montana Land & Mineral Co.,051,Liberty
 MT,25-051-21688,Lange 3-4,Lange,3-4,A. B. Energy LLC,051,Liberty,Bear's Den,48.88874,-110.99479,,,oil,active,well,,,,1994-08-25,,2500,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21689,Lange 3-5,Lange,3-5,A. B. Energy LLC,051,Liberty,Bear's Den,48.89128,-110.99832,,,oil,active,well,,,,1995-09-13,,4000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21690,BEAUDOIN 2-29,BEAUDOIN 2-29,,Branch Oil & Gas,051,Liberty,"Haystack Butte, West",48.85447,-111.24126,,,other,dry,plug,,,,1994-11-15,,2013,0,Montana Board of Oil & Gas Conservation,0
-MT,25-051-21691,Osler (1-2202-1) 1-23,Osler (1-2202-1),1-23,A. B. Energy LLC,051,Liberty,"Keith, East",48.86753,-110.90753,,,gas,active,well,,,,1995-08-26,,3103,0,Montana Board of Oil & Gas Conservation,0
+MT,25-051-21691,Osler (1-2202-1) 1-23,Osler (1-2202-1),1-23,A. B. Energy LLC,051,Liberty,"Keith, East",48.86753,-110.90753,,,gas,shut_in,well,,,,1995-08-26,,3103,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21692,Osler (1-2203-1) 9-23,Osler (1-2203-1),9-23,A. B. Energy LLC,051,Liberty,"Keith, East",48.86185,-110.90751,,,gas,active,well,,,,1995-08-29,,2006,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21693,Johns (1-2201-1) 6-14,Johns (1-2201-1),6-14,"Three Forks Resources, LLC",051,Liberty,"Keith, East",48.87905,-110.91582,,,gas,plugged,plug,,,,1995-09-01,,2050,0,Montana Board of Oil & Gas Conservation,0
 MT,25-051-21694,THOMPSON 8-18,THOMPSON 8-18,,"Branch, Colby & Jill",051,Liberty,Middle Butte,48.87988,-111.25643,,,other,dry,plug,,,,1996-06-04,,2253,0,Montana Board of Oil & Gas Conservation,0

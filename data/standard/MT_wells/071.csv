@@ -303,7 +303,7 @@ MT,25-071-06369,State 754,State,754,Fidelity Exploration & Production Co.,071,Ph
 MT,25-071-06370,Fee 836,Fee,836,Fidelity Exploration & Production Co.,071,Phillips,Bowdoin,48.57199,-107.52869,,,gas,plugged,plug,,,,1947-05-28,,1045,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-06371,Federal 837,Federal,837,Fidelity Exploration & Production Co.,071,Phillips,Bowdoin,48.55023,-107.45981,,,gas,plugged,plug,,,,1947-05-05,,1015,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-06372,Federal 839,Federal,839,Fidelity Exploration & Production Co.,071,Phillips,Bowdoin,48.54296,-107.49151,,,gas,plugged,plug,,,,1947-05-12,,975,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-06373,Fee 835,Fee,835,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.55713,-107.51303,,,gas,active,well,,,,1947-05-19,,1045,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-06373,Fee 835,Fee,835,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.55713,-107.51303,,,gas,shut_in,well,,,,1947-05-19,,1045,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-06374,Federal 716,Federal,716,Fidelity Exploration & Production Co.,071,Phillips,Bowdoin,48.52404,-107.30776,,,gas,plugged,plug,,,,1936-10-12,,966,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-06375,Fee 524,Fee,524,Fidelity Exploration & Production Co.,071,Phillips,Bowdoin,48.50357,-107.44908,,,gas,plugged,plug,,,,1930-01-13,,1060,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-06376,Federal 847,Federal,847,Fidelity Exploration & Production Co.,071,Phillips,Bowdoin,48.50705,-107.62181,,,gas,plugged,plug,,,,1947-08-11,,1035,0,Montana Board of Oil & Gas Conservation,0
@@ -499,7 +499,7 @@ MT,25-071-21186,STATE 1621-1,STATE 1621-1,,"Falcon Oil & Gas Company, Inc.",071,
 MT,25-071-21187,KELLY-3421 1,KELLY-3421,1,Midlands Gas Corp.,071,Phillips,Ashfield,48.49147,-107.68626,,,gas,plugged,plug,,,,1974-07-01,,1200,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21188,FEDERAL 15-2,FEDERAL,15-2,Sohio Petroleum Company,071,Phillips,Wildcat Phillips,47.75933,-108.74784,,,other,dry,plug,,,,1974-03-21,,1860,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21190,Federal 5,Federal,5,Pan Canadian Petroleum Company,071,Phillips,Wildcat Phillips,48.33106,-107.70116,,,other,dry,plug,,,,1979-06-02,,2582,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-21191,Federal 0111-1,Federal,0111-1,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.47777,-107.64296,,,gas,active,well,,,,1974-07-01,,1250,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-21191,Federal 0111-1,Federal,0111-1,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.47777,-107.64296,,,gas,shut_in,well,,,,1974-07-01,,1250,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21192,FEDERAL 1,FEDERAL 1,,Midlands Gas Corp.,071,Phillips,Ashfield,48.47496,-107.66381,,,gas,plugged,plug,,,,1974-11-13,,1200,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21193,Federal 1421-1,Federal,1421-1,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.53533,-107.66466,,,gas,active,well,,,,1974-06-01,,1250,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21194,Federal 2221-1,Federal,2221-1,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.52039,-107.68608,,,gas,active,well,,,,1974-08-01,,1450,0,Montana Board of Oil & Gas Conservation,0
@@ -941,7 +941,7 @@ MT,25-071-21649,Federal 2712-1,Federal,2712-1,"Ridge Oil & Gas, LLC",071,Phillip
 MT,25-071-21650,FEDERAL 0660 1,FEDERAL 0660,1,Midlands Gas Corp.,071,Phillips,Loring,48.90977,-107.85517,,,other,dry,plug,,,,1979-07-26,,1908,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21651,Federal 1-1962,Federal,1-1962,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, East",48.86839,-107.59212,,,gas,active,well,,,,1978-10-27,,1600,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21652,MPC FED 1-3262,MPC FED 1-3262,,Petroleum Corporation Of America,071,Phillips,"Loring, East",48.83944,-107.57409,,,gas,plugged,plug,,,,1978-10-30,,1818,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-21653,Murdock 1-0762,Murdock,1-0762,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, East",48.89165,-107.59592,,,gas,active,well,,,,1978-09-20,,1700,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-21653,Murdock 1-0762,Murdock,1-0762,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, East",48.89165,-107.59592,,,gas,shut_in,well,,,,1978-09-20,,1700,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21654,Fisher 1-17,Fisher,1-17,Diamond Oil & Gas LLC,071,Phillips,Swanson Creek,48.53633,-107.21052,,,gas,active,well,,,,1978-10-26,,1342,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21655,DRINKWATER #1,DRINKWATER #1,,Odessa Natural Corporation,071,Phillips,Loring,48.85285,-107.41012,,,other,dry,plug,,,,1979-07-10,,2430,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21656,MAVENCAMP 1,MAVENCAMP,1,Odessa Natural Corporation,071,Phillips,Loring,48.89142,-107.46225,,,other,dry,plug,,,,1979-06-21,,2170,0,Montana Board of Oil & Gas Conservation,0
@@ -1184,7 +1184,7 @@ MT,25-071-21914,FEE 3052-2,FEE 3052-2,,"Ridge Oil & Gas, LLC",071,Phillips,White
 MT,25-071-21915,Well 1952-3,Well,1952-3,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, East",48.77501,-107.59465,,,gas,active,well,,,,1984-09-11,,1475,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21916,L. Harrison 2-17 1752-2,L. Harrison 2-17,1752-2,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, East",48.79615,-107.57417,,,gas,shut_in,well,,,,1984-09-12,,1550,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21917,Federal 1312-2,Federal,1312-2,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.44059,-107.51445,,,gas,active,well,,,,1984-09-12,,1200,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-21918,Well 0912-2,Well,0912-2,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.45549,-107.57867,,,gas,active,well,,,,1984-08-07,,1200,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-21918,Well 0912-2,Well,0912-2,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.45549,-107.57867,,,gas,shut_in,well,,,,1984-08-07,,1200,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21919,Federal 0270-2,Federal,0270-2,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.98902,-107.74781,,,gas,active,well,,,,1984-08-16,,1964,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21920,FEDERAL 0961-2,FEDERAL,0961-2,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.89008,-107.67212,,,gas,active,well,,,,1984-08-31,,1755,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-21921,FEE 3034-2,FEE 3034-2,,"Ridge Oil & Gas, LLC",071,Phillips,"Whitewater, East",48.59372,-107.33143,,,gas,active,well,,,,1984-08-15,,1410,0,Montana Board of Oil & Gas Conservation,0
@@ -1346,7 +1346,7 @@ MT,25-071-22082,Federal 1551-1,Federal,1551-1,"Ridge Oil & Gas, LLC",071,Phillip
 MT,25-071-22083,Federal 2612-2,Federal,2612-2,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.42144,-107.52181,,,gas,active,well,,,,1990-08-13,,1200,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22084,Federal 3342-4,Federal,3342-4,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.65912,-107.54846,,,gas,active,well,,,,1990-08-01,,1300,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22085,Fee 3070-3,Fee,3070-3,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.93881,-107.82369,,,gas,active,well,,,,1990-07-17,,1760,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-22086,Fee 2970-3,Fee,2970-3,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.92914,-107.81085,,,gas,active,well,,,,1990-07-12,,1760,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-22086,Fee 2970-3,Fee,2970-3,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.92914,-107.81085,,,gas,shut_in,well,,,,1990-07-12,,1760,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22087,Federal 0852-3,Federal,0852-3,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, East",48.8094,-107.56632,,,gas,shut_in,well,,,,1990-08-17,,1675,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22088,FEE 3052-3,FEE 3052-3,,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.76105,-107.58117,,,gas,active,well,,,,1990-08-08,,1450,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22089,State 3641-3,State,3641-3,"Noble Energy, Inc.",071,Phillips,Whitewater,48.6678,-107.60257,,,gas,plugged,plug,,,,1990-08-12,,1225,0,Montana Board of Oil & Gas Conservation,0
@@ -1427,7 +1427,7 @@ MT,25-071-22174,Federal 0861-7,Federal,0861-7,"Ridge Oil & Gas, LLC",071,Phillip
 MT,25-071-22176,FEDERAL 2579-2,FEDERAL 2579-2,,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, West",48.92957,-107.84612,,,gas,active,well,,,,1991-09-15,,1700,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22177,Well 1412-4,Well,1412-4,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.45045,-107.52132,,,gas,active,well,,,,1992-07-27,,1170,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22178,FEE 2433-3,FEE 2433-3,,"Ridge Oil & Gas, LLC",071,Phillips,"Whitewater, East",48.59953,-107.34538,,,gas,active,well,,,,1992-06-27,,1450,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-22179,State 3651-5,State,3651-5,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.75463,-107.6189,,,gas,active,well,,,,1992-06-28,,1330,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-22179,State 3651-5,State,3651-5,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.75463,-107.6189,,,gas,shut_in,well,,,,1992-06-28,,1330,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22180,State 3651-6,State,3651-6,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.74931,-107.60292,,,gas,active,well,,,,1992-06-28,,1330,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22181,State 3651-7,State,3651-7,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.74858,-107.61061,,,gas,active,well,,,,1992-08-07,,1330,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22182,State 3651-8,State,3651-8,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.74761,-107.61847,,,gas,active,well,,,,1992-06-29,,1300,0,Montana Board of Oil & Gas Conservation,0
@@ -1482,7 +1482,7 @@ MT,25-071-22233,Federal 28-2,Federal,28-2,"Ridge Oil & Gas, LLC",071,Phillips,Sw
 MT,25-071-22234,Hancock-Federal 32-2,Hancock-Federal,32-2,"Ridge Oil & Gas, LLC",071,Phillips,Swanson Creek,48.57748,-107.30194,,,gas,active,well,,,,1993-10-10,,1371,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22235,Federal 32-2A,Federal,32-2A,"Ridge Oil & Gas, LLC",071,Phillips,Swanson Creek,48.57026,-107.31279,,,gas,active,well,,,,1993-10-09,,1317,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22236,Federal 33-2,Federal,33-2,"Ridge Oil & Gas, LLC",071,Phillips,Swanson Creek,48.57019,-107.291,,,gas,shut_in,well,,,,1993-10-11,,1263,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-22237,Mavencamp-Federal 34-1,Mavencamp-Federal,34-1,"Ridge Oil & Gas, LLC",071,Phillips,Swanson Creek,48.57355,-107.25707,,,gas,shut_in,well,,,,1993-10-12,,1183,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-22237,Mavencamp-Federal 34-1,Mavencamp-Federal,34-1,"Ridge Oil & Gas, LLC",071,Phillips,Swanson Creek,48.57355,-107.25707,,,gas,active,well,,,,1993-10-12,,1183,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22238,Federal 35-1,Federal,35-1,"Ridge Oil & Gas, LLC",071,Phillips,Swanson Creek,48.57749,-107.23537,,,gas,active,well,,,,1993-10-31,,1303,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22239,Biloji Farms 1-1,Biloji Farms,1-1,"Ridge Oil & Gas, LLC",071,Phillips,Swanson Creek,48.56284,-107.24335,,,gas,active,well,,,,1993-10-14,,1191,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22240,Bowman 1-2,Bowman,1-2,"Ridge Oil & Gas, LLC",071,Phillips,Swanson Creek,48.55547,-107.24996,,,gas,active,well,,,,1993-10-14,,1199,0,Montana Board of Oil & Gas Conservation,0
@@ -1607,7 +1607,7 @@ MT,25-071-22361,Federal 1231-4,Federal,1231-4,"Ridge Oil & Gas, LLC",071,Phillip
 MT,25-071-22362,Federal 1331-3,Federal,1331-3,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.61375,-107.60722,,,gas,active,well,,,,1997-11-05,,1530,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22363,Federal 1431-4,Federal,1431-4,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.6248,-107.62463,,,gas,active,well,,,,1997-09-12,,1505,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22364,INDIAN 1431-2,INDIAN 1431-2,,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.61448,-107.63072,,,gas,active,well,,,,1997-09-06,,1322,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-22365,Federal 1531-2,Federal,1531-2,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.61627,-107.64818,,,gas,active,well,,,,1997-09-11,,1295,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-22365,Federal 1531-2,Federal,1531-2,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.61627,-107.64818,,,gas,shut_in,well,,,,1997-09-11,,1295,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22366,Federal 0832-4,Federal,0832-4,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.62841,-107.57366,,,gas,active,well,,,,1997-08-23,,1392,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22368,Federal 2842-3,Federal,2842-3,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.67792,-107.54008,,,gas,active,well,,,,1997-10-18,,1575,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22369,Federal 2513-3,Federal,2513-3,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.41174,-107.37164,,,gas,active,well,,,,1997-08-15,,1462,0,Montana Board of Oil & Gas Conservation,0
@@ -1650,7 +1650,7 @@ MT,25-071-22407,Federal 1332-2,Federal,1332-2,"Ridge Oil & Gas, LLC",071,Phillip
 MT,25-071-22408,Federal 1432-3,Federal,1432-3,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.61463,-107.49996,,,gas,active,well,,,,1997-10-13,,1402,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22409,Fee 2232-2,Fee,2232-2,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.60683,-107.51574,,,gas,active,well,,,,1997-11-04,,1226,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22410,Fee 2332-3,Fee,2332-3,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.60226,-107.50911,,,gas,active,well,,,,1997-10-03,,1220,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-22411,Fee 1833-2,Fee,1833-2,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.61436,-107.46491,,,gas,shut_in,well,,,,1997-11-02,,1505,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-22411,Fee 1833-2,Fee,1833-2,"Ridge Oil & Gas, LLC",071,Phillips,Whitewater,48.61436,-107.46491,,,gas,active,well,,,,1997-11-02,,1505,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22412,Federal 0612-2,Federal,0612-2,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.46921,-107.60967,,,gas,active,well,,,,1997-11-11,,1350,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22413,Fee 0812-4,Fee,0812-4,"Noble Energy, Inc.",071,Phillips,Ashfield,48.45632,-107.60149,,,gas,plugged,plug,,,,1997-11-14,,1357,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22414,Federal 1712-2,Federal,1712-2,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.44083,-107.58727,,,gas,active,well,,,,1997-11-16,,1321,0,Montana Board of Oil & Gas Conservation,0
@@ -1929,7 +1929,7 @@ MT,25-071-22703,Fee 1139,Fee,1139,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48
 MT,25-071-22704,Fee 1140,Fee,1140,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.56342,-107.58944,,,gas,active,well,,,,2002-10-12,,1450,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22705,State 1180,State,1180,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.53376,-107.57714,,,gas,active,well,,,,2002-10-13,,1450,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22706,State 1181,State,1181,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.53391,-107.56511,,,gas,active,well,,,,2002-10-14,,1495,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-22707,Federal 1143,Federal,1143,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.55521,-107.56582,,,gas,shut_in,well,,,,2002-10-12,,1450,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-22707,Federal 1143,Federal,1143,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.55521,-107.56582,,,gas,active,well,,,,2002-10-12,,1450,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22708,Federal 1179,Federal,1179,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.54254,-107.57054,,,gas,active,well,,,,2002-10-13,,1450,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22709,Federal 1145,Federal,1145,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.50819,-107.57055,,,gas,active,well,,,,2002-10-14,,1610,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22710,Federal 1183,Federal,1183,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.4984,-107.57033,,,gas,active,well,,,,2002-10-15,,1590,0,Montana Board of Oil & Gas Conservation,0
@@ -1988,7 +1988,7 @@ MT,25-071-22764,Federal 1170-4,Federal,1170-4,"Noble Energy, Inc.",071,Phillips,
 MT,25-071-22765,Federal 1370-2,Federal,1370-2,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.96053,-107.72715,,,gas,active,well,,,,2004-08-06,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22766,Federal 2470-2,Federal,2470-2,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.95351,-107.72459,,,gas,active,well,,,,2004-10-08,,1900,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22767,Federal 2770-2,Federal,2770-2,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.9303,-107.76944,,,gas,active,well,,,,2004-07-26,,2000,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-22768,Federal 2770-3,Federal,2770-3,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.93925,-107.77105,,,gas,active,well,,,,2004-07-26,,1991,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-22768,Federal 2770-3,Federal,2770-3,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.93925,-107.77105,,,gas,shut_in,well,,,,2004-07-26,,1991,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22769,Federal 3470-3,Federal,3470-3,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.92414,-107.76925,,,gas,active,well,,,,2004-07-26,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22770,Federal 3470-4,Federal,3470-4,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.92484,-107.75603,,,gas,active,well,,,,2004-07-26,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22771,Fee 1871-2,Fee,1871-2,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, East",48.968,-107.7018,,,gas,shut_in,well,,,,2004-08-06,,2000,0,Montana Board of Oil & Gas Conservation,0
@@ -1998,8 +1998,8 @@ MT,25-071-22774,Federal 1971-4,Federal,1971-4,"Ridge Oil & Gas, LLC",071,Phillip
 MT,25-071-22775,Fee 2071-3,Fee,2071-3,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, East",48.95333,-107.66961,,,gas,active,well,,,,2004-08-06,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22776,Fee 2071-4,Fee,2071-4,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, East",48.94429,-107.67863,,,gas,active,well,,,,2004-10-12,,1900,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22777,Fee 1370-4,Fee,1370-4,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.96917,-107.71402,,,gas,active,well,,,,2004-08-06,,2000,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-22778,Fee 2470-4,Fee,2470-4,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.94585,-107.7146,,,gas,shut_in,well,,,,2004-06-18,,2000,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-22779,Fee 2770-4,Fee,2770-4,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.93926,-107.76023,,,gas,active,well,,,,2004-07-26,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-22778,Fee 2470-4,Fee,2470-4,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.94585,-107.7146,,,gas,active,well,,,,2004-06-18,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-22779,Fee 2770-4,Fee,2770-4,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.93926,-107.76023,,,gas,shut_in,well,,,,2004-07-26,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22780,Fee 3470-2,Fee,3470-2,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.92015,-107.7716,,,gas,active,well,,,,2004-10-11,,1900,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22781,Town of Saco 9,Town of Saco,9,"Saco, Town Of",071,Phillips,Bowdoin,48.45776,-107.33914,,,gas,active,well,,,,2004-10-13,,1400,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-22782,Town of Saco 10,Town of Saco,10,"Saco, Town Of",071,Phillips,Bowdoin,48.45453,-107.33902,,,gas,active,well,,,,2004-10-15,,1400,0,Montana Board of Oil & Gas Conservation,0
@@ -2236,13 +2236,13 @@ MT,25-071-23022,Federal 3270-5,Federal,3270-5,"Ridge Oil & Gas, LLC",071,Phillip
 MT,25-071-23023,Fee 1346,Fee,1346,"Ridge Oil & Gas, LLC",071,Phillips,Bowdoin,48.46936,-107.34212,,,gas,active,well,,,,2009-02-13,,1580,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-23025,Federal 0771-4,Federal,0771-4,"Ridge Oil & Gas, LLC",071,Phillips,"Loring, East",48.97426,-107.70391,,,gas,active,well,,,,2006-10-23,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-23026,Federal 1812-2,Federal,1812-2,"Ridge Oil & Gas, LLC",071,Phillips,Ashfield,48.44029,-107.60986,,,gas,plugged,plug,,,,2006-08-28,,1387,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-23027,Fee 0360-5,Fee,0360-5,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.90696,-107.79294,,,gas,active,well,,,,2006-10-03,,1985,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-23027,Fee 0360-5,Fee,0360-5,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.90696,-107.79294,,,gas,shut_in,well,,,,2006-10-03,,1985,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-23028,Federal 1360-2,Federal,1360-2,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.88237,-107.74749,,,gas,active,well,,,,2006-11-04,,1685,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-23029,MRFU 1030-1,MRFU,1030-1,"Decker Operating Company, L.L.C.",071,Phillips,Milk River,48.63532,-107.78983,,,gas,plugged,plug,,,,2007-11-15,,2700,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-23030,MRFU 3431-1,MRFU,3431-1,"Decker Operating Company, L.L.C.",071,Phillips,Milk River,48.57221,-107.65957,,,gas,plugged,plug,,,,2007-07-14,,2700,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-23031,Federal 0952-4A,Federal,0952-4A,"Omimex Canada, Ltd.",071,Phillips,"Loring, East",48.8058,-107.54266,,,other,dry,plug,,,,2007-11-08,,2056,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-23032,Loring 1194 2261-3,Loring 1194,2261-3,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.86695,-107.64815,,,gas,active,well,,,,2007-04-03,,1782,0,Montana Board of Oil & Gas Conservation,0
-MT,25-071-23033,Loring 1194 2261-4,Loring 1194,2261-4,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.86394,-107.65544,,,gas,active,well,,,,2007-04-03,,1780,0,Montana Board of Oil & Gas Conservation,0
+MT,25-071-23033,Loring 1194 2261-4,Loring 1194,2261-4,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.86394,-107.65544,,,gas,shut_in,well,,,,2007-04-03,,1780,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-23034,Loring 3077 2361-3,Loring 3077,2361-3,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.86792,-107.62614,,,gas,active,well,,,,2007-04-02,,1756,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-23035,Loring 3077 2361-4,Loring 3077,2361-4,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.86319,-107.63315,,,gas,active,well,,,,2007-04-02,,1799,0,Montana Board of Oil & Gas Conservation,0
 MT,25-071-23036,Federal 2561-2,Federal,2561-2,"Ridge Oil & Gas, LLC",071,Phillips,Loring,48.85466,-107.6044,,,gas,active,well,,,,2007-04-02,,1726,0,Montana Board of Oil & Gas Conservation,0

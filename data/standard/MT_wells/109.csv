@@ -59,7 +59,7 @@ MT,25-109-05063,Unit 12-15A,Unit,12-15A,"MMGL MT I, LLC",109,Wibaux,Pine,46.7086
 MT,25-109-05064,UNIT 32-15A,UNIT 32-15A,,Shell Western E & P Inc.,109,Wibaux,Pine,46.70887,-104.53131,,,injection,plugged,plug,,,,1956-10-04,,9175,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-05065,UNIT 12-13A,UNIT,12-13A,Shell Oil Company,109,Wibaux,Pine,46.70856,-104.49938,,,injection,plugged,plug,,,,1957-03-30,,9285,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-05066,UNIT 41-14A,UNIT,41-14A,Shell Oil Company,109,Wibaux,Pine,46.71221,-104.50522,,,injection,plugged,plug,,,,1956-12-24,,9240,0,Montana Board of Oil & Gas Conservation,0
-MT,25-109-05067,Unit 41-15A,Unit,41-15A,"MMGL MT I, LLC",109,Wibaux,Pine,46.71221,-104.52566,,,oil,active,well,,,,1956-12-07,,9140,0,Montana Board of Oil & Gas Conservation,0
+MT,25-109-05067,Unit 41-15A,Unit,41-15A,"MMGL MT I, LLC",109,Wibaux,Pine,46.71221,-104.52566,,,oil,shut_in,well,,,,1956-12-07,,9140,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-05068,State 41-16A WI,State,41-16A WI,"MMGL MT I, LLC",109,Wibaux,Pine,46.71215,-104.54682,,,injection,active,swd,,,,1954-12-31,,9038,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-05069,Unit 21-14AH,Unit,21-14AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.71221,-104.51543,,,injection,active,swd,,,,1955-12-17,,13348,1,Montana Board of Oil & Gas Conservation,0
 MT,25-109-05070,UNIT 31-15A,UNIT 31-15A,,Shell Western E & P Inc.,109,Wibaux,Pine,46.71213,-104.53096,,,injection,plugged,plug,,,,1957-11-27,,9167,0,Montana Board of Oil & Gas Conservation,0
@@ -251,9 +251,9 @@ MT,25-109-21105,Jurassic 11-04A,Jurassic,11-04A,Jurassic Resources Development N
 MT,25-109-21106,Jurassic 23-04A,Jurassic,23-04A,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.7347,-104.55766,,,gas,shut_in,well,,,,2001-04-24,,1900,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21108,Jurassic 43-04A,Jurassic,43-04A,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.73299,-104.54597,,,gas,active,well,,,,1999-01-18,,1920,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21113,Jurassic 21-19UL,Jurassic,21-19UL,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.78389,-104.59978,,,gas,active,well,,,,1999-06-06,,1805,0,Montana Board of Oil & Gas Conservation,0
-MT,25-109-21115,Jurassic 23-20UL,Jurassic,23-20UL,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.77696,-104.58125,,,gas,shut_in,well,,,,1999-01-14,,2000,0,Montana Board of Oil & Gas Conservation,0
+MT,25-109-21115,Jurassic 23-20UL,Jurassic,23-20UL,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.77696,-104.58125,,,gas,active,well,,,,1999-01-14,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21117,Jurassic 11-23A,Jurassic,11-23A,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.6968,-104.52077,,,gas,active,well,,,,1999-01-24,,1900,0,Montana Board of Oil & Gas Conservation,0
-MT,25-109-21118,Jurassic 31-23A,Jurassic,31-23A,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.69599,-104.51004,,,gas,shut_in,well,,,,1999-01-21,,1920,0,Montana Board of Oil & Gas Conservation,0
+MT,25-109-21118,Jurassic 31-23A,Jurassic,31-23A,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.69599,-104.51004,,,gas,active,well,,,,1999-01-21,,1920,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21119,Jurassic 33-23A,Jurassic,33-23A,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.68944,-104.51149,,,gas,shut_in,well,,,,1999-01-15,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21120,Jurassic 34-19UL,Jurassic,34-19UL,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.77386,-104.59526,,,gas,active,well,,,,1999-01-14,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21121,M.H. 14-10A,M.H.,14-10A,Montana Heartland LLC,109,Wibaux,Pine Gas,46.71609,-104.54157,,,gas,shut_in,well,,,,1999-10-07,,1820,0,Montana Board of Oil & Gas Conservation,0
@@ -271,8 +271,8 @@ MT,25-109-21132,MT Heartland 22-10JR,MT Heartland,22-10JR,Montana Heartland LLC,
 MT,25-109-21133,MT Heartland 41-10JR,MT Heartland,41-10JR,Montana Heartland LLC,109,Wibaux,Pine Gas,46.72689,-104.5254,,,gas,active,well,,,,2000-12-20,,1802,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21134,MT Heartland 31-14JR,MT Heartland,31-14JR,Montana Heartland LLC,109,Wibaux,Pine Gas,46.71213,-104.50937,,,gas,plugged,plug,,,,2000-07-18,,2000,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21135,M.H. 33-14JR,M.H.,33-14JR,Montana Heartland LLC,109,Wibaux,Pine Gas,46.70613,-104.51167,,,gas,plugged,plug,,,,2000-07-18,,1900,0,Montana Board of Oil & Gas Conservation,0
-MT,25-109-21136,Jurassic 11-24A,Jurassic,11-24A,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.69733,-104.49906,,,gas,shut_in,well,,,,2000-11-29,,1850,0,Montana Board of Oil & Gas Conservation,0
-MT,25-109-21137,Jurassic 13-24A,Jurassic,13-24A,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.6902,-104.50073,,,gas,shut_in,well,,,,2000-08-22,,1800,0,Montana Board of Oil & Gas Conservation,0
+MT,25-109-21136,Jurassic 11-24A,Jurassic,11-24A,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.69733,-104.49906,,,gas,active,well,,,,2000-11-29,,1850,0,Montana Board of Oil & Gas Conservation,0
+MT,25-109-21137,Jurassic 13-24A,Jurassic,13-24A,Jurassic Resources Development NA LLC,109,Wibaux,Pine Gas,46.6902,-104.50073,,,gas,active,well,,,,2000-08-22,,1800,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21140,Pine Unit 33-32,Pine Unit,33-32,"MMGL MT I, LLC",109,Wibaux,Pine,46.74878,-104.57253,,,oil,active,well,,,,2001-04-14,,9217,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21141,Unit 23-33H,Unit,23-33H,"MMGL MT I, LLC",109,Wibaux,Pine,46.74835,-104.55696,,,oil,shut_in,well,,,,2001-01-28,,12220,1,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21142,Irma 1,Irma,1,"SOGC, Inc.",109,Wibaux,Wildcat Wibaux,47.14187,-104.10113,,,other,dry,plug,,,,2000-12-25,,7978,0,Montana Board of Oil & Gas Conservation,0
@@ -284,7 +284,7 @@ MT,25-109-21149,South Pine Unit 11-14A,South Pine Unit,11-14A,"MMGL MT I, LLC",1
 MT,25-109-21150,South Pine 22-14AH,South Pine,22-14AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.70894,-104.51525,,,oil,active,well,,,,2003-05-27,,13650,1,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21151,South Pine 24-04AH,South Pine,24-04AH,"Denbury Onshore, LLC",109,Wibaux,Pine,46.72998,-104.55726,,,oil,plugged,plug,,,,2003-04-27,,13140,1,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21152,South Pine 32X-10ARH,South Pine,32X-10ARH,"MMGL MT I, LLC",109,Wibaux,Pine,46.72238,-104.53209,,,oil,shut_in,well,,,,2004-08-14,,12475,1,Montana Board of Oil & Gas Conservation,0
-MT,25-109-21153,South Pine 32-29H,South Pine,32-29H,"MMGL MT I, LLC",109,Wibaux,Pine,46.76661,-104.57298,,,oil,shut_in,well,,,,2004-07-13,,11683,1,Montana Board of Oil & Gas Conservation,0
+MT,25-109-21153,South Pine 32-29H,South Pine,32-29H,"MMGL MT I, LLC",109,Wibaux,Pine,46.76661,-104.57298,,,oil,active,well,,,,2004-07-13,,11683,1,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21154,South Pine 32XX-10A,South Pine,32XX-10A,"MMGL MT I, LLC",109,Wibaux,Pine,46.72287,-104.53208,,,other,permit,well,,,,2005-02-23,,4700,0,Montana Board of Oil & Gas Conservation,1
 MT,25-109-21155,South Pine 44X-29H,South Pine,44X-29H,"MMGL MT I, LLC",109,Wibaux,Pine,46.75744,-104.5683,,,oil,active,well,,,,2005-01-31,,11770,1,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21156,South Pine 14-02AH,South Pine,14-02AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.73035,-104.52041,,,oil,active,well,,,,2005-05-07,,12400,1,Montana Board of Oil & Gas Conservation,0
@@ -294,7 +294,7 @@ MT,25-109-21159,Unit 43-03AH,Unit,43-03AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.73
 MT,25-109-21164,South Pine 14X-24AH,South Pine,14X-24AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.68603,-104.49755,,,oil,active,well,,,,2006-08-18,,13203,1,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21166,Unit 34X-24AH,Unit,34X-24AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.68558,-104.48935,,,oil,active,well,,,,2006-11-10,,10837,1,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21169,South Pine 34X-22AH,South Pine,34X-22AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.6854,-104.53059,,,injection,active,swd,,,,2006-06-26,,13049,1,Montana Board of Oil & Gas Conservation,0
-MT,25-109-21170,South Pine 12X-23AH,South Pine,12X-23AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.6958,-104.52101,,,oil,shut_in,well,,,,2006-10-10,,12065,1,Montana Board of Oil & Gas Conservation,0
+MT,25-109-21170,South Pine 12X-23AH,South Pine,12X-23AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.6958,-104.52101,,,oil,active,well,,,,2006-10-10,,12065,1,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21171,Unit 14X-03A,Unit,14X-03A,"MMGL MT I, LLC",109,Wibaux,Pine,46.73068,-104.5426,,,swd,active,swd,,,,2006-08-22,,8080,0,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21172,South Pine 24-22AH,South Pine,24-22AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.68837,-104.5338,,,oil,active,well,,,,2006-08-17,,12220,1,Montana Board of Oil & Gas Conservation,0
 MT,25-109-21173,South Pine 21X-23AH,South Pine,21X-23AH,"MMGL MT I, LLC",109,Wibaux,Pine,46.69612,-104.51357,,,injection,active,swd,,,,2006-09-28,,12400,1,Montana Board of Oil & Gas Conservation,0

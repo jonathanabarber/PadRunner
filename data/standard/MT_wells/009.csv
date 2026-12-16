@@ -12,7 +12,7 @@ MT,25-009-05011,Prigge 2,Prigge,2,Conoco Inc.,009,Carbon,Frannie,45.00302,-108.6
 MT,25-009-05012,EBM2-025 (ZR>2),EBM2-025 (ZR>2),,Amoco Production Company,009,Carbon,Elk Basin,45.00293,-108.89017,,,injection,plugged,plug,,,,1944-10-12,,6615,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-05013,EBM2 029,EBM2,029,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00264,-108.87117,,,oil,active,well,,,,1944-06-05,,5388,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-05015,EBM2 028,EBM2,028,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00264,-108.87485,,,oil,active,well,,,,1943-11-12,,5443,0,Montana Board of Oil & Gas Conservation,0
-MT,25-009-05016,EBM2 027,EBM2,027,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00263,-108.87996,,,oil,shut_in,well,,,,1943-12-15,,5755,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05016,EBM2 027,EBM2,027,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00263,-108.87996,,,oil,active,well,,,,1943-12-15,,5755,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-05017,Sundance 195,Sundance,195,"WBI Energy Transmission, Inc.",009,Carbon,Elk Basin,45.00267,-108.87197,,,oil,plugged,plug,,,,1963-12-06,,6240,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-05018,L B ZAERR A 4,L B ZAERR A,4,Stanolind Oil & Gas Co.,009,Carbon,Elk Basin,45.0047,-108.89786,,,oil,plugged,plug,,,,1948-10-24,,6204,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-05019,EBM2 145,EBM2,145,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00474,-108.88708,,,injection,active,swd,,,,1949-03-04,,5907,0,Montana Board of Oil & Gas Conservation,0
@@ -42,7 +42,7 @@ MT,25-009-05046,EBM2 030,EBM2,030,Brothers Petroleum LLC,009,Carbon,Elk Basin,45
 MT,25-009-05047,EMB2 006,EMB2,006,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01351,-108.89019,,,oil,active,well,,,,1944-10-15,,5630,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-05048,EBM2 021,EBM2,021,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00627,-108.87108,,,oil,active,well,,,,1944-08-26,,5706,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-05049,EBM 5 (LISSA 1),EBM 5 (LISSA 1),,Amoco Production Company,009,Carbon,Elk Basin,45.01377,-108.89527,,,injection,plugged,plug,,,,1963-12-18,,5876,0,Montana Board of Oil & Gas Conservation,0
-MT,25-009-05050,EBET2 008,EBET2,008,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01382,-108.88052,,,oil,active,well,,,,1945-05-29,,5618,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-05050,EBET2 008,EBET2,008,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01382,-108.88052,,,oil,shut_in,well,,,,1945-05-29,,5618,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-05051,#7 Hendersen 2,#7 Hendersen,2,Amoco Production Company,009,Carbon,Elk Basin,45.0138,-108.88508,,,injection,plugged,plug,,,,1968-02-03,,5704,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-05053,EBET2 004,EBET2,004,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01375,-108.90037,,,oil,active,well,,,,1945-04-22,,5603,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-05054,EBM2 146,EBM2,146,Amoco Production Company,009,Carbon,Elk Basin,45.0156,-108.88761,,,injection,plugged,plug,,,,1972-12-04,,5904,0,Montana Board of Oil & Gas Conservation,0
@@ -562,7 +562,7 @@ MT,25-009-21261,Howell USA 34-1,Howell USA,34-1,Brothers Petroleum LLC,009,Carbo
 MT,25-009-21262,Howell USA 36-1,Howell USA,36-1,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00235,-108.86062,,,oil,shut_in,well,,,,2000-10-15,,2165,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-21263,NE Jack Creek 18,NE Jack Creek,18,"Barnhart Drilling Co., Inc.",009,Carbon,Wildcat Carbon,45.22424,-108.83583,,,water_supply,active,ws,,,,2001-01-19,,1695,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-21264,Carbon County 1,Carbon County,1,Cabot Oil & Gas Corporation,009,Carbon,Wildcat Carbon,45.17613,-109.17255,,,other,dry,plug,,,,2001-02-07,,13155,0,Montana Board of Oil & Gas Conservation,0
-MT,25-009-21265,USA 34-2,USA,34-2,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00129,-108.89292,,,oil,active,well,,,,2001-07-02,,2711,0,Montana Board of Oil & Gas Conservation,0
+MT,25-009-21265,USA 34-2,USA,34-2,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00129,-108.89292,,,oil,shut_in,well,,,,2001-07-02,,2711,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-21266,USA 34-3,USA,34-3,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00428,-108.89818,,,oil,shut_in,well,,,,2001-09-09,,3020,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-21267,USA 34-4,USA,34-4,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.00394,-108.89183,,,oil,active,well,,,,2001-07-24,,2525,0,Montana Board of Oil & Gas Conservation,0
 MT,25-009-21268,USA 34-10,USA,34-10,Brothers Petroleum LLC,009,Carbon,Elk Basin,45.01095,-108.90207,,,oil,shut_in,well,,,,2001-09-19,,2780,0,Montana Board of Oil & Gas Conservation,0
