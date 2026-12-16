@@ -22,7 +22,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 84;
+const APP_VER = 85;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 // Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
 async function dfetch(url, opt) {
@@ -138,11 +138,14 @@ async function loadData(manual) {
   try {
     let r;
     try { r = await dfetch(DATA + 'data/wells.json', {cache: 'no-cache'}); if (!r.ok) throw new Error(r.status); }
-    catch (e1) {   // the site moved before: try the other address before giving up
+    catch (e1) {   // site unreachable (new domain not visible to this phone's DNS yet, etc.): try the same files straight from GitHub
       if (!DATA) throw e1;
-      const alt = DATA.includes('padrunner.com') ? 'https://jonathanabarber.github.io/PadRunner/' : 'https://padrunner.com/';
-      r = await dfetch(alt + 'data/wells.json', {cache: 'no-cache'}); if (!r.ok) throw e1;
-      DATA = alt;
+      let ok = false;
+      for (const alt of ['https://raw.githubusercontent.com/jonathanabarber/PadRunner/main/docs/', 'https://jonathanabarber.github.io/PadRunner/']) {
+        if (alt === DATA) continue;
+        try { r = await dfetch(alt + 'data/wells.json', {cache: 'no-cache'}); if (r.ok) { DATA = alt; ok = true; break; } } catch {}
+      }
+      if (!ok) throw e1;
     }
     const d = await r.json();
     generated = d.generated;
