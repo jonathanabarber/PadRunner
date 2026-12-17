@@ -41,7 +41,7 @@ KS,15-069-20017,"Brady, Leon 1","Brady, Leon",1,Gear Petroleum Corp.,069,Gray,,3
 KS,15-069-20018,"Fry, Mary 1","Fry, Mary",1,Gear Petroleum Co.,069,Gray,,37.553931,-100.496529,,,other,dry,plug,,,1977-10-18,1977-10-29,1977-10-29,5500,0,Kansas Geological Survey / KCC,0
 KS,15-069-20019,Snowbarger 1,Snowbarger,1,Patrick Petroleum Corp.,069,Gray,,37.912413,-100.444313,,,other,dry,plug,,,1977-10-20,1977-11-01,1977-11-01,5090,0,Kansas Geological Survey / KCC,0
 KS,15-069-20020,Koehn 1,Koehn,1,"Petroleum Property Services, Inc.",069,Gray,INGALLS SOUTH,37.772505,-100.489276,,,oil,plugged,plug,,,1977-11-04,1978-01-12,1993-12-22,5300,0,Kansas Geological Survey / KCC,0
-KS,15-069-20021,Mcqueen 1,Mcqueen,1,"American Warrior, Inc.",069,Gray,,37.988938,-100.53033,,,oil,inactive,well,,2012-12-07,2012-12-10,2013-03-02,,4900,0,Kansas Geological Survey / KCC,0
+KS,15-069-20021,Mcqueen 1,Mcqueen,1,"American Warrior, Inc.",069,Gray,,37.988938,-100.53033,,,oil,plugged,plug,,2012-12-07,2012-12-10,2013-03-02,2026-12-08,4900,0,Kansas Geological Survey / KCC,0
 KS,15-069-20022,Renick-Doll 1,Renick-Doll,1,Gear Petroleum Co.,069,Gray,INGALLS SOUTH,37.781573,-100.487051,,,oil,plugged,plug,,,1978-03-15,1978-05-10,1991-12-19,5300,0,Kansas Geological Survey / KCC,0
 KS,15-069-20023,Borland 1,Borland,1,Gear Petroleum Co.,069,Gray,,37.91493,-100.22826,,,other,dry,plug,,,1978-06-06,1978-06-16,1978-06-16,5100,0,Kansas Geological Survey / KCC,0
 KS,15-069-20024,Eitzen 1,Eitzen,1,Gear Petroleum Co.,069,Gray,,37.842595,-100.290537,,,other,dry,plug,,,1978-04-15,1978-04-15,1978-04-30,5200,0,Kansas Geological Survey / KCC,0
@@ -293,7 +293,7 @@ KS,15-069-20275,Renick 1-31,Renick,1-31,Quinque Operating Company,069,Gray,INGAL
 KS,15-069-20276,REXFORD 1-30,REXFORD,1-30,"Great Plains Petroleum, Inc.",069,Gray,,37.677309,-100.651226,,,gas,active,orphan,,2003-11-04,2004-01-17,2004-01-30,,2737,0,Kansas Geological Survey / KCC,0
 KS,15-069-20277,C I 3,C I,3,"Midwest Energy, Inc.",069,Gray,,37.751294,-100.54259,,,cathodic,inactive,oth,,2004-09-22,2004-11-16,2004-11-17,,80,0,Kansas Geological Survey / KCC,0
 KS,15-069-20278,C I 4,C I,4,"Midwest Energy, Inc.",069,Gray,,37.795179,-100.488162,,,cathodic,inactive,oth,,2004-09-22,2004-11-17,2004-11-18,,80,0,Kansas Geological Survey / KCC,0
-KS,15-069-20279,ARLENE 1-33,ARLENE,1-33,"American Warrior, Inc.",069,Gray,,37.571348,-100.60021,,,gas,plugged,plug,,,,,2017-10-20,4485,0,Kansas Geological Survey / KCC,0
+KS,15-069-20279,Arlene 1-33,Arlene,1-33,"American Warrior, Inc.",069,Gray,,37.571316,-100.600221,,,gas,active,well,,2004-11-04,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-069-20281,Schmidt 1-30,Schmidt,1-30,"Great Plains Petroleum, Inc.",069,Gray,,37.67562,-100.642238,,,gas,active,orphan,,2004-11-23,2004-12-09,2004-12-27,,2748,0,Kansas Geological Survey / KCC,0
 KS,15-069-20282,REED 2,REED,2,"American Warrior, Inc.",069,Gray,,37.561208,-100.589807,,,gas,plugged,plug,,2005-05-02,2005-05-02,2005-11-21,2017-10-20,4700,0,Kansas Geological Survey / KCC,0
 KS,15-069-20283,O'Brate 1-5,O'Brate,1-5,"American Warrior, Inc.",069,Gray,MCQUEEN,37.98916,-100.524747,,,oil,active,well,,2005-08-26,2005-09-09,2005-10-20,,4886,0,Kansas Geological Survey / KCC,0
@@ -340,7 +340,7 @@ KS,15-069-20325,Nichols 2-32,Nichols,2-32,Bengalia Land and Cattle Company,069,G
 KS,15-069-20326,Schmidt 1-24,Schmidt,1-24,"Murfin Drilling Co., Inc.",069,Gray,,37.596971,-100.327363,,,other,dry,plug,,2010-06-03,2010-06-05,2010-06-16,2010-06-16,5400,0,Kansas Geological Survey / KCC,0
 KS,15-069-20327,Miller 1-19,Miller,1-19,"Murfin Drilling Co., Inc.",069,Gray,,37.689969,-100.320589,,,other,dry,plug,,2010-07-14,2010-07-21,2010-08-03,2010-08-03,5190,0,Kansas Geological Survey / KCC,0
 KS,15-069-20328,Meis 1-13,Meis,1-13,"Murfin Drilling Co., Inc.",069,Gray,,37.696409,-100.328287,,,other,dry,plug,,2010-07-22,2010-08-07,2010-08-18,2010-08-18,5220,0,Kansas Geological Survey / KCC,0
-KS,15-069-20329,Love 1-1,Love,1-1,"Falcon Exploration, Inc.",069,Gray,Montezuma,37.636087,-100.5507,,,oil_gas,inactive,well,,2010-10-22,2010-11-05,2010-12-29,,5625,0,Kansas Geological Survey / KCC,0
+KS,15-069-20329,Love 1-1,Love,1-1,"Falcon Exploration, Inc.",069,Gray,Montezuma,37.636087,-100.5507,,,oil_gas,plugged,plug,,2010-10-22,2010-11-05,2010-12-29,2026-12-02,5625,0,Kansas Geological Survey / KCC,0
 KS,15-069-20330,Nuss 1-4,Nuss,1-4,"Falcon Exploration, Inc.",069,Gray,Renegade Northwest,37.648448,-100.608788,,,oil,active,well,,2010-11-08,2010-11-13,2011-01-08,,5405,0,Kansas Geological Survey / KCC,0
 KS,15-069-20331,Herron-Abel 1,Herron-Abel,1,"Ritchie Exploration, Inc.",069,Gray,,37.848029,-100.328879,,,other,dry,plug,,2010-11-09,2010-11-23,2010-12-06,2010-12-06,5112,0,Kansas Geological Survey / KCC,0
 KS,15-069-20332,Kandt 2-5,Kandt,2-5,Bengalia Land and Cattle Company,069,Gray,,37.905126,-100.645479,,,other,dry,plug,,2010-11-15,2010-11-23,2010-12-02,2010-12-02,5050,0,Kansas Geological Survey / KCC,0
@@ -513,8 +513,8 @@ KS,15-069-20520,BETTY FRAZIER 1,BETTY FRAZIER,1,"Raymond Oil Company, Inc.",069,
 KS,15-069-20521,MCGRAW 1-8,MCGRAW,1-8,"Murfin Drilling Co., Inc.",069,Gray,,37.894583,-100.64311,,,other,dry,plug,,2024-10-02,2024-10-24,2024-11-04,2024-11-04,5300,0,Kansas Geological Survey / KCC,1
 KS,15-069-20522,BLEUMER UNIT 31-1,BLEUMER UNIT,31-1,"Raymond Oil Company, Inc.",069,Gray,MONGER,37.744998,-100.537223,,,other,dry,plug,,2025-04-02,2025-05-28,2025-06-11,2025-06-11,5300,0,Kansas Geological Survey / KCC,1
 KS,15-069-20523,FRAZIER FAMILY 13-1,FRAZIER FAMILY,13-1,"Raymond Oil Company, Inc.",069,Gray,,37.702652,-100.55872,,,other,dry,plug,,2025-04-09,2025-05-05,2025-05-21,2025-05-21,5363,0,Kansas Geological Survey / KCC,1
-KS,15-069-20524,KITCH UNIT 7-1,KITCH UNIT,7-1,"Raymond Oil Company, Inc.",069,Gray,,37.886206,-100.554924,,,unknown,permit,well,,2026-09-28,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-069-20525,TRACY BLEUMER 1-1,TRACY BLEUMER,1-1,"Raymond Oil Company, Inc.",069,Gray,,37.734338,-100.547715,,,unknown,permit,well,,2026-11-02,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-069-20524,KITCH UNIT 7-1,KITCH UNIT,7-1,"Raymond Oil Company, Inc.",069,Gray,,37.886206,-100.554924,,,oil,drilling,well,,2026-09-28,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-069-20525,TRACY BLEUMER 1-1,TRACY BLEUMER,1-1,"Raymond Oil Company, Inc.",069,Gray,,37.734338,-100.547715,,,oil,drilling,well,,2026-11-02,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-069-20566,MINET-CIMARRON SW 1,MINET-CIMARRON SW,1,Vess Oil Corp.,069,Gray,,37.921637,-100.509868,,,unknown,unknown,oth,,,,,,6440,0,Kansas Geological Survey / KCC,0
 KS,15-069-30000,ANNAH DAVENPORT 1,ANNAH DAVENPORT,1,"Texaco, Inc.",069,Gray,,37.483838,-100.572531,,,other,dry,plug,,,1965-02-17,1965-03-13,1965-03-13,5831,0,Kansas Geological Survey / KCC,0
 KS,15-069-30051,"Koehn, Harry A. 1","Koehn, Harry A.",1,Socony Mobil,069,Gray,,37.600379,-100.449743,,,other,dry,plug,,,1966-04-15,1966-05-03,1966-05-31,5510,0,Kansas Geological Survey / KCC,0

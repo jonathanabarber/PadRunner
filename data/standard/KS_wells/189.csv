@@ -400,7 +400,7 @@ KS,15-189-00440,LOFLIN 1,LOFLIN,1,"Eiger Operating Company, LLC",189,Stevens,HUG
 KS,15-189-00441,GUYER 1,GUYER,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.20267,-101.424868,,,gas,active,well,,,1931-05-23,1931-07-23,,2875,0,Kansas Geological Survey / KCC,0
 KS,15-189-00442,SPIKES 1,SPIKES,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.209835,-101.415886,,,gas,active,well,,,1931-07-06,1931-08-04,,2810,0,Kansas Geological Survey / KCC,0
 KS,15-189-00443,HAM 1,HAM,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.20275,-101.443127,,,gas,active,well,,,1931-07-29,1931-09-04,,2840,0,Kansas Geological Survey / KCC,0
-KS,15-189-00444,shafer 1-B,shafer,1-B,ARGUS PRODUCTION CO,189,Stevens,,37.20259,-101.47912,,,gas,active,well,,,1930-09-18,1930-11-12,,2750,0,Kansas Geological Survey / KCC,0
+KS,15-189-00444,LIGHT 1,LIGHT,1,MOBIL OIL,189,Stevens,HUGOTON GAS AREA,37.20259,-101.47912,,,gas,plugged,plug,,,1963-01-10,1963-01-10,1971-07-02,2708,0,Kansas Geological Survey / KCC,0
 KS,15-189-00445,WEBER 1,WEBER,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.199749,-101.4971,,,gas,active,well,,,1946-05-29,,,2719,0,Kansas Geological Survey / KCC,0
 KS,15-189-00446,Shafer Unit 1-2,Shafer Unit,1-2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.208,-101.486004,,,gas,active,well,,,1966-06-13,1966-08-18,,2648,0,Kansas Geological Survey / KCC,0
 KS,15-189-00447,SCHAFER 1,SCHAFER,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.189338,-101.488028,,,gas,active,well,,,1949-04-05,1949-07-13,,2690,0,Kansas Geological Survey / KCC,0
@@ -512,7 +512,7 @@ KS,15-189-00559,FOSTER 2,FOSTER,2,"Eiger Operating Company, LLC",189,Stevens,HUG
 KS,15-189-00560,SCHNEIDER 1,SCHNEIDER,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.075708,-101.270908,,,gas,active,well,,,1947-04-28,1947-05-31,,2855,0,Kansas Geological Survey / KCC,0
 KS,15-189-00562,KINSER 2,KINSER,2,Scout Energy Management LLC,189,Stevens,HUGOTON GAS AREA,37.075971,-101.256829,,,gas,plugged,plug,,,1947-02-10,1947-03-09,2022-06-13,2869,0,Kansas Geological Survey / KCC,0
 KS,15-189-00563,WILMARTH 1,WILMARTH,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.075768,-101.239338,,,gas,active,well,,,1947-03-21,1947-04-06,,2867,0,Kansas Geological Survey / KCC,0
-KS,15-189-00564,BEVAN 1,BEVAN,1,EXXONMOBIL Oil Corp,189,Stevens,HUGOTON,37.075971,-101.221287,,,gas,plugged,plug,,,2000-04-13,2000-04-19,2010-11-17,2856,0,Kansas Geological Survey / KCC,0
+KS,15-189-00564,BEVEN 1,BEVEN,1,REPUBLIC NATURAL GAS,189,Stevens,HUGOTON GAS AREA,37.075849,-101.220943,,,gas,active,well,,,1947-04-06,1947-04-24,,2856,0,Kansas Geological Survey / KCC,0
 KS,15-189-00565,ERDWEIN 1,ERDWEIN,1,EXXONMOBIL Oil Corp,189,Stevens,HUGOTON GAS AREA,37.075616,-101.20241,,,gas,plugged,plug,,,1947-04-16,1947-04-24,2008-02-01,2805,0,Kansas Geological Survey / KCC,0
 KS,15-189-00566,L. BIVANS 1,L. BIVANS,1,Bitter Spar LLC,189,Stevens,HUGOTON GAS AREA,37.076194,-101.184266,,,gas,active,well,,,1948-01-10,1948-01-28,,2800,0,Kansas Geological Survey / KCC,0
 KS,15-189-00567,HAWORTH 2,HAWORTH,2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.065024,-101.189216,,,gas,active,well,,,2002-11-15,2002-11-26,,2826,0,Kansas Geological Survey / KCC,0
@@ -657,7 +657,7 @@ KS,15-189-00716,Angel 1,Angel,1,"Eiger Operating Company, LLC",189,Stevens,HUGOT
 KS,15-189-00717,Peck 2,Peck,2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.003793,-101.202239,,,gas,active,well,,1999-11-24,1999-12-01,1999-12-15,,2868,0,Kansas Geological Survey / KCC,0
 KS,15-189-00718,Blackmer 1,Blackmer,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.004582,-101.221004,,,gas,active,well,,,1947-06-29,1947-07-22,,2802,0,Kansas Geological Survey / KCC,0
 KS,15-189-00719,Blackmer 2,Blackmer,2,Scout Energy Management LLC,189,Stevens,HUGOTON GAS AREA,37.004217,-101.238763,,,gas,plugged,plug,,,1947-06-18,1947-07-15,2025-06-03,2815,0,Kansas Geological Survey / KCC,0
-KS,15-189-00720,ROSE 1,ROSE,1,REPUBLIC NATURAL GAS CO,189,Stevens,,37.00443,-101.257187,,,swd,plugged,plug,,,,,1979-08-23,,0,Kansas Geological Survey / KCC,0
+KS,15-189-00720,Rose 1,Rose,1,Republic Natural Gas Co.,189,Stevens,HUGOTON GAS AREA,37.00443,-101.257187,,,gas,active,well,,,1948-06-18,1948-07-05,,2844,0,Kansas Geological Survey / KCC,0
 KS,15-189-00721,Dye 1,Dye,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.004346,-101.275347,,,gas,active,well,,,1948-06-11,1948-06-22,,2859,0,Kansas Geological Survey / KCC,0
 KS,15-189-00722,Statton 3,Statton,3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.032524,-101.293619,,,gas,active,well,,,1999-03-01,1999-03-03,,2854,0,Kansas Geological Survey / KCC,0
 KS,15-189-00723,Piper 1,Piper,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.032508,-101.311638,,,gas,active,well,,,1948-04-15,1948-05-03,,2887,0,Kansas Geological Survey / KCC,0
@@ -724,7 +724,7 @@ KS,15-189-10002,LEONARD 'B' 2,LEONARD 'B',2,"Eiger Operating Company, LLC",189,S
 KS,15-189-10003,MCCLURE 'F' 1,MCCLURE 'F',1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.268173,-101.470465,,,gas,active,well,,,1964-10-19,1964-11-24,,3095,0,Kansas Geological Survey / KCC,0
 KS,15-189-10004,PERRILL 'A' 2,PERRILL 'A',2,"Pioneer Natural Resources USA, Inc.",189,Stevens,PANOMA GAS AREA,37.370131,-101.389485,,,gas,plugged,plug,,,1964-10-03,1964-12-01,2000-05-03,3018,0,Kansas Geological Survey / KCC,0
 KS,15-189-10005,ROACH 'A' 1,ROACH 'A',1,"Pioneer Natural Resources USA, Inc.",189,Stevens,PANOMA GAS AREA,37.268178,-101.489078,,,gas,plugged,plug,,,1964-11-21,1964-12-29,2002-11-07,3035,0,Kansas Geological Survey / KCC,0
-KS,15-189-10006,SIMMONS B-1,SIMMONS,B-1,Anadarko Production Company,189,Stevens,,37.319234,-101.515475,,,swd,plugged,plug,,,1967-10-27,1967-10-27,1969-06-30,3029,0,Kansas Geological Survey / KCC,0
+KS,15-189-10006,SIMMONS 'B' 1-25,SIMMONS 'B',1-25,Anadarko Production Company,189,Stevens,PANOMA GAS AREA,37.319234,-101.515475,,,gas,active,well,,,1960-09-05,1960-09-23,,3029,0,Kansas Geological Survey / KCC,0
 KS,15-189-10007,Youngren 1-35,Youngren,1-35,Anadarko Production Company,189,Stevens,PANOMA GAS AREA,37.311995,-101.533627,,,gas,plugged,plug,,,1960-08-26,1960-09-18,1994-02-08,3008,0,Kansas Geological Survey / KCC,0
 KS,15-189-10008,YOUNGREN 'A' 2,YOUNGREN 'A',2,"Riviera Operating, LLC",189,Stevens,PANOMA GAS AREA,37.280839,-101.486278,,,gas,plugged,plug,,,1964-11-04,1964-11-21,2017-05-23,3016,0,Kansas Geological Survey / KCC,0
 KS,15-189-10009,YOUNGREN 'C' 2 TWIN,YOUNGREN 'C',2 TWIN,"Pioneer Natural Resources USA, Inc.",189,Stevens,PANOMA GAS AREA,37.275625,-101.524466,,,gas,plugged,plug,,,1964-11-22,1964-12-22,1999-09-22,2974,0,Kansas Geological Survey / KCC,0
@@ -894,7 +894,7 @@ KS,15-189-19002,STEVENS CO 2 1,STEVENS CO 2,1,Northern Natural Gas Co.,189,Steve
 KS,15-189-19003,D. L. Haworth 1,D. L. Haworth,1,Texas Co.,189,Stevens,,37.032417,-101.166442,,,other,dry,plug,,,1945-10-06,1945-10-06,1945-10-06,667,0,Kansas Geological Survey / KCC,0
 KS,15-189-19004,D-HOFFMAN 1-8,D-HOFFMAN,1-8,"Lowry Exploration, Inc.",189,Stevens,HUGOTON GAS AREA,37.10112,-101.361327,,,gas,active,well,,,,1944-05-23,,2898,0,Kansas Geological Survey / KCC,0
 KS,15-189-19006,SIMS 'A' 1,SIMS 'A',1,"Eiger Operating Company, LLC",189,Stevens,PANOMA,37.18551,-101.464359,,,swd,active,swd,,,1974-03-25,1974-05-13,,1428,0,Kansas Geological Survey / KCC,0
-KS,15-189-19007,Beavers 1,Beavers,1,Pioneer Petroleum Co.,189,Stevens,HUGOTON GAS AREA,37.035768,-101.406232,,,gas,active,well,,,1930-08-27,1930-10-03,,2843,0,Kansas Geological Survey / KCC,0
+KS,15-189-19007,Beavers 1,Beavers,1,Walter Kuhn Drilling Co.,189,Stevens,HUGOTON GAS AREA,37.035768,-101.406232,,,gas,plugged,plug,,,1966-10-12,1962-10-04,1966-10-23,2940,0,Kansas Geological Survey / KCC,0
 KS,15-189-19008,CRAWFORD 1-31,CRAWFORD,1-31,PANHANDLE EAST PIPELINE,189,Stevens,,37.130136,-101.388521,,,gas,plugged,plug,,,,1927-08-30,1955-07-18,3502,0,Kansas Geological Survey / KCC,0
 KS,15-189-19009,RECTIFIER 14,RECTIFIER,14,"Eiger Operating Company, LLC",189,Stevens,,37.286304,-101.472939,,,cathodic,inactive,oth,,,,,,300,0,Kansas Geological Survey / KCC,0
 KS,15-189-19010,RECTIFIER 33,RECTIFIER,33,"Eiger Operating Company, LLC",189,Stevens,,37.359305,-101.448036,,,cathodic,inactive,oth,,,,,,300,0,Kansas Geological Survey / KCC,0
@@ -907,8 +907,8 @@ KS,15-189-19016,MEYERS NORTH,MEYERS,NORTH,STATE OF KANSAS FEE FUND,189,Stevens,,
 KS,15-189-19017,PARKER 1,PARKER,1,"Eiger Operating Company, LLC",189,Stevens,,37.264972,-101.212436,,,cathodic,inactive,oth,,,,,,300,0,Kansas Geological Survey / KCC,0
 KS,15-189-20001,WALLACE 'A' 2,WALLACE 'A',2,EXXONMOBIL Oil Corp,189,Stevens,HUGOTON GAS AREA,37.195525,-101.081311,,,gas,plugged,plug,,,1967-02-03,1967-03-16,2010-11-18,2730,0,Kansas Geological Survey / KCC,0
 KS,15-189-20002,HAMLIN 2,HAMLIN,2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.222639,-101.151417,,,gas,active,well,,,1967-02-02,1967-03-08,,2805,0,Kansas Geological Survey / KCC,0
-KS,15-189-20003,ROEHR 1-36,ROEHR,1-36,Banks Oil Co,189,Stevens,,37.041485,-101.177699,,,swd,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-189-20005,CARLILE 2,CARLILE,2,PALOMINO PETROLEUM,189,Stevens,,37.0415,-101.186743,,,swd,plugged,plug,,,,,1982-02-20,6610,0,Kansas Geological Survey / KCC,0
+KS,15-189-20003,ROEHR 1-36,ROEHR,1-36,SHELL OIL CO.,189,Stevens,GOOCH,37.041485,-101.177699,,,gas,active,well,,,1967-02-17,1967-03-05,,6640,0,Kansas Geological Survey / KCC,0
+KS,15-189-20005,CARLILE 2-36,CARLILE,2-36,Palomino Petroleum,189,Stevens,GOOCH,37.0415,-101.186743,,,oil,active,well,,,1967-05-12,1967-08-04,,6610,0,Kansas Geological Survey / KCC,0
 KS,15-189-20006,"CUNNINGHAM UNIT 126, was CREAMER ESTATE 1 3","CUNNINGHAM UNIT 126, was CREAMER ESTATE 1",3,EXXONMOBIL Oil Corp,189,Stevens,VOORHEES,37.084786,-101.300287,,,gas,plugged,plug,,,1967-07-07,1967-08-13,1984-10-13,6914,0,Kansas Geological Survey / KCC,0
 KS,15-189-20007,ANDERSON TRUST 3,ANDERSON TRUST,3,EXXONMOBIL Oil Corp,189,Stevens,CUTTER SOUTH,37.32229,-101.111488,,,swd,plugged,plug,,,1967-08-04,1967-08-24,1993-04-13,1550,0,Kansas Geological Survey / KCC,0
 KS,15-189-20008,ALBERT PEACHEY 1,ALBERT PEACHEY,1,MOBIL OIL CORP.,189,Stevens,VOORHEES,37.081326,-101.28716,,,other,dry,plug,,,1967-09-05,1967-09-22,1967-09-22,6927,0,Kansas Geological Survey / KCC,0
@@ -916,7 +916,7 @@ KS,15-189-20009,Larrabee 1,Larrabee,1,"American Warrior, Inc.",189,Stevens,LARRA
 KS,15-189-20010,BEVAN 1,BEVAN,1,AIKMAN BROTHERS CORP.,189,Stevens,,37.092154,-101.218751,,,other,dry,plug,,,1967-11-06,1967-11-23,1967-11-24,6900,0,Kansas Geological Survey / KCC,0
 KS,15-189-20011,HEGER UNIT 1,HEGER UNIT,1,PETROLEUM INC,189,Stevens,WALKEMEYER,37.161071,-101.200875,,,other,dry,plug,,,1967-10-08,1967-10-28,1967-10-28,6610,0,Kansas Geological Survey / KCC,0
 KS,15-189-20012,Larrabee 1-A Twin,Larrabee,1-A Twin,"American Warrior, Inc.",189,Stevens,LARRABEE,37.262461,-101.074429,,,gas,plugged,plug,,,1967-10-11,1968-01-11,2015-11-25,6500,0,Kansas Geological Survey / KCC,0
-KS,15-189-20013,DELLA E. HAWORTH 1,DELLA E. HAWORTH,1,SINCLAIR,189,Stevens,GOOCH,37.034258,-101.177713,,,other,dry,plug,,,1968-01-01,1968-06-20,1968-06-20,6621,0,Kansas Geological Survey / KCC,0
+KS,15-189-20013,DELLA E. HAWORTH 1-1,DELLA E. HAWORTH,1-1,Shell Oil Company,189,Stevens,GOOCH,37.034297,-101.177712,,,other,dry,plug,,,1968-01-10,1968-01-28,1968-01-28,6445,0,Kansas Geological Survey / KCC,0
 KS,15-189-20014,Larrabee 2,Larrabee,2,"American Warrior, Inc.",189,Stevens,LARRABEE,37.26239,-101.074479,,,oil,plugged,plug,,,1968-04-04,,2009-04-30,6205,0,Kansas Geological Survey / KCC,0
 KS,15-189-20015,FEDERAL 1-25,FEDERAL,1-25,BARNETT OIL CO.,189,Stevens,,37.066357,-101.073456,,,other,dry,plug,,,1968-05-17,1968-06-02,1968-06-02,6650,0,Kansas Geological Survey / KCC,0
 KS,15-189-20016,Larrabee 3,Larrabee,3,"American Warrior, Inc.",189,Stevens,LARRABEE,37.26964,-101.074525,,,oil,plugged,plug,,,1968-07-11,1968-09-05,2009-04-27,6190,0,Kansas Geological Survey / KCC,0
@@ -925,7 +925,7 @@ KS,15-189-20018,Iris 1,Iris,1,Blaik Oil Co.,189,Stevens,,37.00865,-101.336176,,,
 KS,15-189-20019,L. BLACK 1,L. BLACK,1,MARTIN & KELLER,189,Stevens,,37.345742,-101.070339,,,other,dry,plug,,,1968-10-13,1968-10-25,1968-10-25,5770,0,Kansas Geological Survey / KCC,0
 KS,15-189-20020,HARRISON 1,HARRISON,1,BLAIK OIL CO,189,Stevens,CENTER,37.128154,-101.304801,,,other,dry,plug,,,1968-10-14,1968-10-29,1968-10-29,6709,0,Kansas Geological Survey / KCC,0
 KS,15-189-20021,WILLIAM CUTTER 4,WILLIAM CUTTER,4,BEREXCO LLC,189,Stevens,CUTTER,37.38587,-101.070429,,,oil,plugged,plug,,,2001-10-29,2001-11-01,2024-07-11,5645,0,Kansas Geological Survey / KCC,0
-KS,15-189-20022,LYNDE 1,LYNDE,1,"Rosel Energy, Inc.",189,Stevens,,37.037923,-101.182218,,,swd,plugged,plug,,,,1969-10-29,1989-11-29,1699,0,Kansas Geological Survey / KCC,0
+KS,15-189-20022,Lynde 1-1,Lynde,1-1,Graham-Michaelis Drilling Co.,189,Stevens,Gooch,37.037923,-101.182218,,,other,dry,plug,,,1969-01-10,1969-01-26,1969-01-26,6620,0,Kansas Geological Survey / KCC,0
 KS,15-189-20023,Smith 'F' 2,Smith 'F',2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.311753,-101.506248,,,gas,active,well,,,1969-01-22,1969-02-24,,2870,0,Kansas Geological Survey / KCC,0
 KS,15-189-20024,Perrill Estate Unit 1,Perrill Estate Unit,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.013921,-101.496747,,,gas,active,well,,,1969-01-22,1969-03-10,,2908,0,Kansas Geological Survey / KCC,0
 KS,15-189-20025,Harold Parker Unit 1,Harold Parker Unit,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.013925,-101.478589,,,gas,active,well,,,1969-01-30,1969-03-19,,2920,0,Kansas Geological Survey / KCC,0
@@ -1194,7 +1194,7 @@ KS,15-189-20296,Mantzke 'A' 1,Mantzke 'A',1,"Eiger Operating Company, LLC",189,S
 KS,15-189-20297,Heintz 'D' 1,Heintz 'D',1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.035688,-101.487408,,,gas,active,well,,,1976-01-07,1976-02-05,,3045,0,Kansas Geological Survey / KCC,0
 KS,15-189-20298,Meister 'B' 1,Meister 'B',1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.013658,-101.487408,,,gas,active,well,,,1976-02-25,1976-03-29,,3070,0,Kansas Geological Survey / KCC,0
 KS,15-189-20299,YOUNG 'A' 1,YOUNG 'A',1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.094007,-101.523758,,,gas,inactive,well,,,1976-03-01,1976-03-27,,3065,0,Kansas Geological Survey / KCC,0
-KS,15-189-20300,SCHMIDT UNIT 1-2,SCHMIDT UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.202538,-101.371096,,,gas,active,well,,1994-06-22,1976-03-11,1976-04-09,,3025,0,Kansas Geological Survey / KCC,0
+KS,15-189-20300,SCHMIDT UNIT 1-2,SCHMIDT UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.202538,-101.371096,,,gas,inactive,well,,1994-06-22,1976-03-11,1976-04-09,,3025,0,Kansas Geological Survey / KCC,0
 KS,15-189-20301,STEBLETON UNIT 2-2,STEBLETON UNIT,2-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.224715,-101.352847,,,gas,active,well,,,1976-03-20,1976-04-16,,3165,0,Kansas Geological Survey / KCC,0
 KS,15-189-20302,EMMA ELLIOTT UNIT 1,EMMA ELLIOTT UNIT,1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.282672,-101.470625,,,gas,inactive,well,,,1976-04-05,1976-05-11,,3000,0,Kansas Geological Survey / KCC,0
 KS,15-189-20303,Larrabee 4,Larrabee,4,"Claassen Oil and Gas, Inc.",189,Stevens,LARRABEE,37.258834,-101.070006,,,oil,plugged,plug,,,1976-03-21,1976-04-05,1988-01-25,6200,0,Kansas Geological Survey / KCC,0
@@ -1243,7 +1243,7 @@ KS,15-189-20346,O. T. Gilbert Unit 2,O. T. Gilbert Unit,2,"Eiger Operating Compa
 KS,15-189-20347,RAPPGRIGSBY 2,RAPPGRIGSBY,2,"Eiger Operating Company, LLC",189,Stevens,,37.33703,-101.244575,,,gas,plugged,plug,,,2018-05-24,2018-05-24,2026-10-22,3015,0,Kansas Geological Survey / KCC,0
 KS,15-189-20348,Cox 'A' 2,Cox 'A',2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.0251,-101.523468,,,gas,active,well,,,1977-05-07,1977-06-02,,3065,0,Kansas Geological Survey / KCC,0
 KS,15-189-20349,RATCLIFF 'A' 1,RATCLIFF 'A',1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.217115,-101.370466,,,gas,active,well,,,1977-05-13,1977-06-20,,3060,0,Kansas Geological Survey / KCC,0
-KS,15-189-20350,HAWORTH UNIT 1-2,HAWORTH UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.046777,-101.207378,,,gas,active,well,,,1977-07-04,1979-07-03,,3180,0,Kansas Geological Survey / KCC,0
+KS,15-189-20350,HAWORTH UNIT 1-2,HAWORTH UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.046777,-101.207378,,,gas,inactive,well,,,1977-07-04,1979-07-03,,3180,0,Kansas Geological Survey / KCC,0
 KS,15-189-20351,T. G. HICKS UNIT 1,T. G. HICKS UNIT,1,MOBIL OIL,189,Stevens,PANOMA GAS AREA,37.10117,-101.515001,,,other,dry,plug,,,1977-06-10,1977-06-16,1977-06-16,1838,0,Kansas Geological Survey / KCC,0
 KS,15-189-20352,Roberts 'A' 1,Roberts 'A',1,Anadarko Petroleum Corporation,189,Stevens,Center Northwest,37.158787,-101.366403,,,oil,plugged,plug,,,1977-06-21,1977-08-26,1991-02-15,6600,0,Kansas Geological Survey / KCC,0
 KS,15-189-20353,Carrie Winter Unit 2,Carrie Winter Unit,2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.355109,-101.099886,,,gas,active,well,,,1977-06-19,1977-09-12,,3040,0,Kansas Geological Survey / KCC,0
@@ -1255,7 +1255,7 @@ KS,15-189-20358,E. CARPENTER #3 (84) UNIT 4,E. CARPENTER #3 (84) UNIT,4,"Eiger O
 KS,15-189-20359,STEWART UNIT 1-2,STEWART UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.224731,-101.316823,,,gas,active,well,,,1977-09-25,1977-11-03,,3050,0,Kansas Geological Survey / KCC,0
 KS,15-189-20360,REPUBLIC FEE UNIT 1-2,REPUBLIC FEE UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.239169,-101.316633,,,gas,active,well,,,1977-10-02,1977-10-10,,3044,0,Kansas Geological Survey / KCC,0
 KS,15-189-20361,LEMERT UNIT 2,LEMERT UNIT,2,"Chesapeake Operating, LLC",189,Stevens,WALKEMEYER NORTHWEST,37.20279,-101.24393,,,gas,plugged,plug,,,1977-10-01,1978-04-19,2015-02-24,6700,0,Kansas Geological Survey / KCC,0
-KS,15-189-20362,LOWREY UNIT 1-2,LOWREY UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.057744,-101.388445,,,gas,active,well,,,1977-10-15,1977-10-21,,3055,0,Kansas Geological Survey / KCC,0
+KS,15-189-20362,LOWREY UNIT 1-2,LOWREY UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.057744,-101.388445,,,gas,inactive,well,,,1977-10-15,1977-10-21,,3055,0,Kansas Geological Survey / KCC,0
 KS,15-189-20363,STURDY UNIT 1-2,STURDY UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.064799,-101.379319,,,gas,active,well,,,1977-10-24,1978-01-09,,3135,0,Kansas Geological Survey / KCC,0
 KS,15-189-20364,MALLORY 1-2,MALLORY,1-2,Quinque Oil & Gas Producing Company,189,Stevens,SHUCK NORTHWEST,37.206826,-101.076362,,,oil,plugged,plug,,,1977-11-17,1978-01-17,2007-01-29,6500,0,Kansas Geological Survey / KCC,0
 KS,15-189-20365,Morris 'C' 1,Morris 'C',1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.007058,-101.424388,,,gas,active,well,,,1978-03-25,1978-04-25,,3125,0,Kansas Geological Survey / KCC,0
@@ -1332,7 +1332,7 @@ KS,15-189-20436,STOUT 'C' 1-H,STOUT 'C',1-H,"Eiger Operating Company, LLC",189,S
 KS,15-189-20437,Mudd Trust 1,Mudd Trust,1,"Wichita Water, LLC",189,Stevens,WIDE AWAKE,37.02148,-101.071887,,,swd,plugged,plug,,,,,2015-07-31,6470,0,Kansas Geological Survey / KCC,0
 KS,15-189-20438,E S RAYDURE 1--2,E S RAYDURE,1--2,"Eiger Operating Company, LLC",189,Stevens,,37.035749,-101.370175,,,gas,active,well,,,1979-01-20,2019-06-10,,6900,0,Kansas Geological Survey / KCC,0
 KS,15-189-20439,ROBINSON 1,ROBINSON,1,Edison Operating Company LLC,189,Stevens,SKI,37.10038,-101.136467,,,gas,active,well,,,1979-01-30,1979-04-03,,6680,0,Kansas Geological Survey / KCC,0
-KS,15-189-20440,Holt Unit 1-3,Holt Unit,1-3,EXXONMOBIL Oil Corp,189,Stevens,GENTZLER NORTH,37.251824,-101.360086,,,gas,plugged,plug,,,2009-02-19,2009-02-19,2010-02-09,6500,0,Kansas Geological Survey / KCC,0
+KS,15-189-20440,HOLT UNIT 1-3,HOLT UNIT,1-3,EXXONMOBIL Oil Corp,189,Stevens,GENTZLER NORTH,37.251778,-101.359606,,,gas,active,well,,,1979-02-10,1979-05-12,,6500,0,Kansas Geological Survey / KCC,0
 KS,15-189-20441,DUNNE-HOFFMAN 'C' 2,DUNNE-HOFFMAN 'C',2,Anadarko Petroleum Corporation,189,Stevens,GENTZLER,37.166537,-101.415903,,,other,dry,plug,,,1979-03-05,1979-11-26,1979-11-26,6200,0,Kansas Geological Survey / KCC,0
 KS,15-189-20442,PARKER ESTATE FARM 3-4,PARKER ESTATE FARM,3-4,MOBIL OIL CORPORATION,189,Stevens,,37.061681,-101.238583,,,other,dry,plug,,,1978-03-02,1979-03-22,1979-03-22,6900,0,Kansas Geological Survey / KCC,0
 KS,15-189-20443,MCCLURE 'A' 3-16,MCCLURE 'A',3-16,"Eiger Operating Company, LLC",189,Stevens,YOUNGGREN EAST,37.264524,-101.451927,,,gas,active,well,,,1979-03-12,1980-06-11,,6066,0,Kansas Geological Survey / KCC,0
@@ -1399,7 +1399,7 @@ KS,15-189-20505,KIMZEY UNIT 1-2,KIMZEY UNIT,1-2,"Eiger Operating Company, LLC",1
 KS,15-189-20506,Sherwood-Winter Unit 1,Sherwood-Winter Unit,1,Scout Energy Management LLC,189,Stevens,PANOMA GAS AREA,37.13718,-101.345285,,,gas,plugged,plug,,,2011-08-06,2011-08-06,2021-11-17,3210,0,Kansas Geological Survey / KCC,0
 KS,15-189-20507,S. I. SIMPSON UNIT 1,S. I. SIMPSON UNIT,1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.209658,-101.280455,,,gas,inactive,well,,,1980-08-21,1981-02-19,,3100,0,Kansas Geological Survey / KCC,0
 KS,15-189-20508,HARRISON UNIT 2,HARRISON UNIT,2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.181061,-101.262417,,,gas,active,well,,,1980-08-27,1981-02-19,,3140,0,Kansas Geological Survey / KCC,0
-KS,15-189-20509,JONES UNIT 1-2,JONES UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.202595,-101.225994,,,gas,active,well,,,1980-09-02,1981-01-13,,3100,0,Kansas Geological Survey / KCC,0
+KS,15-189-20509,JONES UNIT 1-2,JONES UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.202595,-101.225994,,,gas,inactive,well,,,1980-09-02,1981-01-13,,3100,0,Kansas Geological Survey / KCC,0
 KS,15-189-20510,KENOYER UNIT 1-2,KENOYER UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.245961,-101.23508,,,gas,active,well,,,1980-09-15,1980-11-13,,3170,0,Kansas Geological Survey / KCC,0
 KS,15-189-20511,TILFORD UNIT 1-2,TILFORD UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.28253,-101.208176,,,gas,inactive,well,,,1980-09-21,1980-10-11,,3170,0,Kansas Geological Survey / KCC,0
 KS,15-189-20512,Barbee 1 Unit 2,Barbee 1 Unit,2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.171759,-101.273598,,,gas,active,well,,,2001-05-03,2001-05-09,,6700,0,Kansas Geological Survey / KCC,0
@@ -1418,7 +1418,7 @@ KS,15-189-20524,N J MADDEN 1,N J MADDEN,1,"Eiger Operating Company, LLC",189,Ste
 KS,15-189-20525,ARTHUR TAYLOR UNIT 1,ARTHUR TAYLOR UNIT,1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.239061,-101.2804,,,gas,active,well,,,1980-11-10,1980-12-06,,3120,0,Kansas Geological Survey / KCC,0
 KS,15-189-20526,LOUIS BROIDO UNIT 1,LOUIS BROIDO UNIT,1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.253369,-101.280431,,,gas,active,well,,,1980-11-16,1980-12-22,,3130,0,Kansas Geological Survey / KCC,0
 KS,15-189-20527,MOORE 1,MOORE,1,"Murfin Drilling Co., Inc.",189,Stevens,LARRABEE,37.25162,-101.07904,,,oil,plugged,plug,,,1981-07-01,1981-09-26,1995-12-21,6197,0,Kansas Geological Survey / KCC,0
-KS,15-189-20528,KINNEY CHESTER SAND UNIT 1002-W,KINNEY CHESTER SAND UNIT,1002-W,OXY USA Inc.,189,Stevens,KINNEY,37.044917,-101.087222,,,injection,plugged,plug,,1990-12-26,2000-09-22,2000-12-21,2010-01-08,6800,0,Kansas Geological Survey / KCC,0
+KS,15-189-20528,GRANT 'A' 2,GRANT 'A',2,CITIES SERVICE CO,189,Stevens,WIDE AWAKE,37.044919,-101.087196,,,oil,active,well,,,1981-01-12,1981-03-10,,6800,0,Kansas Geological Survey / KCC,0
 KS,15-189-20529,KUHN 2,KUHN,2,Anadarko E & P Onshore LLC,189,Stevens,PANOMA GAS AREA,37.231478,-101.258019,,,gas,plugged,plug,,,1981-02-12,1981-02-20,2013-12-25,3150,0,Kansas Geological Survey / KCC,0
 KS,15-189-20530,BOLES UNIT 2-3,BOLES UNIT,2-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.231654,-101.081354,,,gas,active,well,,,1981-02-09,1981-02-27,,3000,0,Kansas Geological Survey / KCC,0
 KS,15-189-20531,MANN UNIT 1-2,MANN UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.209997,-101.189565,,,gas,inactive,well,,,1981-02-15,1981-03-10,,3140,0,Kansas Geological Survey / KCC,0
@@ -1456,7 +1456,7 @@ KS,15-189-20563,SMITH 1,SMITH,1,"Oil Producers, Inc. of Kansas",189,Stevens,PANO
 KS,15-189-20564,CUNNINGHAM 1,CUNNINGHAM,1,MARSH TOM F INC,189,Stevens,PANOMA GAS AREA,37.067975,-101.55112,,,other,dry,plug,,,1982-04-10,1982-04-11,1982-04-14,1413,0,Kansas Geological Survey / KCC,0
 KS,15-189-20565,RICKART 1,RICKART,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.046886,-101.510686,,,gas,active,well,,,1945-07-30,1984-10-01,,2767,0,Kansas Geological Survey / KCC,0
 KS,15-189-20566,Young 1,Young,1,"HG Oil Holdings, LLC",189,Stevens,PANOMA GAS AREA,37.006676,-101.478685,,,gas,active,well,,,1982-02-28,1982-07-06,,3270,0,Kansas Geological Survey / KCC,0
-KS,15-189-20567,NORDLING 'A' 1,NORDLING 'A',1,Anadarko Petroleum Corporation,189,Stevens,HUGOTON GAS AREA,37.246369,-101.41819,,,gas,plugged,plug,,,1987-02-25,1987-04-28,1996-10-23,2959,0,Kansas Geological Survey / KCC,0
+KS,15-189-20567,NORDLING 'A' 1,NORDLING 'A',1,Anadarko Petroleum Corporation,189,Stevens,HUGOTON GAS AREA,37.246369,-101.41819,,,other,dry,plug,,,1982-06-10,1982-06-28,1982-06-29,6225,0,Kansas Geological Survey / KCC,0
 KS,15-189-20568,CULLISON 'B' 2-1,CULLISON 'B',2-1,"Continental Resources, Inc.",189,Stevens,CUTTER,37.378376,-101.102292,,,oil,active,well,,1982-03-11,1982-04-13,1982-04-30,,5920,0,Kansas Geological Survey / KCC,0
 KS,15-189-20569,Cullison 'C' 2-1,Cullison 'C',2-1,Flynn Energy Corp.,189,Stevens,CUTTER,37.385718,-101.093246,,,other,dry,plug,,1982-03-11,1982-03-24,1982-04-11,1982-04-11,5900,0,Kansas Geological Survey / KCC,0
 KS,15-189-20571,GREWELL 1,GREWELL,1,"HG Oil Holdings, LLC",189,Stevens,PANOMA GAS AREA,37.117351,-101.460857,,,gas,inactive,well,,,1982-04-04,1982-05-03,,3257,0,Kansas Geological Survey / KCC,0
@@ -1513,7 +1513,7 @@ KS,15-189-20623,BOOTH I-2,BOOTH,I-2,"Dorchester Hugoton, Ltd.",189,Stevens,HUGOT
 KS,15-189-20624,CUNNINGHAM 'A' 1,CUNNINGHAM 'A',1,"Marsh, Tom F., Inc.",189,Stevens,PANOMA GAS AREA,37.068926,-101.54821,,,other,dry,plug,,,1982-11-29,1982-12-02,1982-12-02,1438,0,Kansas Geological Survey / KCC,0
 KS,15-189-20625,ALBRITTEN TRUST UNIT 1-2,ALBRITTEN TRUST UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.122876,-101.280164,,,gas,inactive,well,,,1982-12-15,1983-01-17,,3190,0,Kansas Geological Survey / KCC,0
 KS,15-189-20626,Claggett 1,Claggett,1,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.02441,-101.338977,,,swd,active,swd,,,1982-11-02,1983-02-17,,1460,0,Kansas Geological Survey / KCC,0
-KS,15-189-20627,SKINNER UNIT 1-2,SKINNER UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.152191,-101.221786,,,gas,active,well,,,1982-11-30,1982-12-28,,3180,0,Kansas Geological Survey / KCC,0
+KS,15-189-20627,SKINNER UNIT 1-2,SKINNER UNIT,1-2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.152191,-101.221786,,,gas,inactive,well,,,1982-11-30,1982-12-28,,3180,0,Kansas Geological Survey / KCC,0
 KS,15-189-20628,FLOWER UNIT 1-3,FLOWER UNIT,1-3,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.166669,-101.226187,,,gas,active,well,,,1982-11-23,1982-12-28,,3165,0,Kansas Geological Survey / KCC,0
 KS,15-189-20629,LIGHTCAP FARM 2-3,LIGHTCAP FARM,2-3,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.195318,-101.207686,,,gas,inactive,well,,,1983-05-09,1983-06-22,,6494,0,Kansas Geological Survey / KCC,0
 KS,15-189-20630,LIGHTCAP UNIT 4-5,LIGHTCAP UNIT,4-5,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.19569,-101.189788,,,gas,active,well,,,1983-01-25,1983-05-11,,3130,0,Kansas Geological Survey / KCC,0
@@ -1523,7 +1523,7 @@ KS,15-189-20633,Dorth-Ehrhardt Unit 1,Dorth-Ehrhardt Unit,1,EXXONMOBIL Oil Corp,
 KS,15-189-20634,Raydure-Wiley Unit 1,Raydure-Wiley Unit,1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.035958,-101.352256,,,gas,active,well,,,1982-12-21,1983-01-27,,3210,0,Kansas Geological Survey / KCC,0
 KS,15-189-20635,Headrick-Quigley Unit 1,Headrick-Quigley Unit,1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.013829,-101.352277,,,gas,active,well,,,1983-01-01,1983-01-25,,3220,0,Kansas Geological Survey / KCC,0
 KS,15-189-20636,LITTELL 1 SWD,LITTELL,1 SWD,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.23585,-101.231211,,,swd,active,swd,,,1982-12-06,1983-06-14,,1520,0,Kansas Geological Survey / KCC,0
-KS,15-189-20637,J. C. CRUZAN 2-I,J. C. CRUZAN,2-I,Dorchester Minerals Operating LP,189,Stevens,HUGOTON GAS AREA,37.05719,-101.502068,,,gas,plugged,plug,,,1988-07-21,1988-08-26,1992-04-28,3275,0,Kansas Geological Survey / KCC,0
+KS,15-189-20637,HAWKINS 'A' 1,HAWKINS 'A',1,"Marsh, Tom F., Inc.",189,Stevens,PANOMA GAS AREA,37.05719,-101.502068,,,gas,active,well,,,1982-11-18,1982-12-15,,3275,0,Kansas Geological Survey / KCC,0
 KS,15-189-20638,THOMAS T. HOLT UNIT 2-10,THOMAS T. HOLT UNIT,2-10,Edison Operating Company LLC,189,Stevens,WALKEMEYER NORTHWEST,37.191914,-101.225748,,,gas,inactive,well,,,1983-01-12,1983-04-19,,6380,0,Kansas Geological Survey / KCC,0
 KS,15-189-20639,COX 1,COX,1,"Oil Producers, Inc. of Kansas",189,Stevens,PANOMA GAS AREA,37.054978,-101.523959,,,gas,plugged,plug,,,1982-12-07,1983-03-07,2024-04-17,3280,0,Kansas Geological Survey / KCC,0
 KS,15-189-20640,Laird 'A' 1,Laird 'A',1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.035828,-101.420038,,,gas,active,well,,,1982-12-09,1983-01-20,,3100,0,Kansas Geological Survey / KCC,0
@@ -1576,7 +1576,7 @@ KS,15-189-20690,MANN UNIT 4-6,MANN UNIT,4-6,"Eiger Operating Company, LLC",189,S
 KS,15-189-20691,CRAWFORD UNIT 2,CRAWFORD UNIT,2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.189391,-101.149937,,,gas,inactive,well,,,1984-05-17,1984-08-05,,3200,0,Kansas Geological Survey / KCC,0
 KS,15-189-20692,Helmley Unit 'A' 1-2,Helmley Unit 'A',1-2,EXXONMOBIL Oil Corp,189,Stevens,LARRABEE NORTHWEST,37.294933,-101.111031,,,gas,active,well,,,1984-01-27,1984-05-11,,6414,0,Kansas Geological Survey / KCC,0
 KS,15-189-20693,"CLIFT, C. R. 1","CLIFT, C. R.",1,NORTHERN NATURAL GAS PRODUCING CO.,189,Stevens,,37.302234,-101.07476,,,other,dry,plug,,,1984-01-06,1984-05-26,1984-05-31,6410,0,Kansas Geological Survey / KCC,0
-KS,15-189-20694,BOLES UNIT 1-3,BOLES UNIT,1-3,EXXONMOBIL Oil Corp,189,Stevens,HUGOTON GAS AREA,37.242176,-101.092263,,,gas,plugged,plug,,1996-11-07,1996-11-13,1996-11-13,1997-10-24,6380,0,Kansas Geological Survey / KCC,0
+KS,15-189-20694,TOM BOLES 'A' 1,TOM BOLES 'A',1,EXXONMOBIL Oil Corp,189,Stevens,BOLES,37.242176,-101.092263,,,oil,active,well,,,1984-01-01,1984-05-10,,6380,0,Kansas Geological Survey / KCC,0
 KS,15-189-20695,HAZEL DUNLAP UNIT 2,HAZEL DUNLAP UNIT,2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.365496,-101.118068,,,gas,active,well,,,1984-04-26,1984-07-06,,2873,0,Kansas Geological Survey / KCC,0
 KS,15-189-20696,BROLLIER 1-28,BROLLIER,1-28,FLYNN ENERGY,189,Stevens,HUGOTON GAS AREA,37.327436,-101.124679,,,other,dry,plug,,,1984-02-20,1984-08-17,1984-11-09,6100,0,Kansas Geological Survey / KCC,0
 KS,15-189-20697,CULLISON 'C' 2-3,CULLISON 'C',2-3,Flynn Energy Corp.,189,Stevens,CUTTER,37.382111,-101.093379,,,other,dry,plug,,1983-12-29,1984-01-29,1984-02-12,1984-02-12,5850,0,Kansas Geological Survey / KCC,0
@@ -1590,7 +1590,7 @@ KS,15-189-20704,"Brown, R. Unit 1-2","Brown, R. Unit",1-2,"Eiger Operating Compa
 KS,15-189-20705,KINNEY CHESTER SAND UNIT 503,KINNEY CHESTER SAND UNIT,503,"Eiger Operating Company, LLC",189,Stevens,,37.059231,-101.077928,,,oil,inactive,well,,,2018-02-14,2018-02-16,,6677,0,Kansas Geological Survey / KCC,0
 KS,15-189-20706,KINNEY CHESTER SAND UNIT 401,KINNEY CHESTER SAND UNIT,401,"Eiger Operating Company, LLC",189,Stevens,,37.055497,-101.086902,,,oil,inactive,well,,,2017-03-13,2017-03-17,,6630,0,Kansas Geological Survey / KCC,0
 KS,15-189-20707,MARCELLUS UNIT (Owen Dowdy 1) 2-7,MARCELLUS UNIT (Owen Dowdy 1),2-7,"American Warrior, Inc.",189,Stevens,SHUCK NORTHWEST,37.219014,-101.074505,,,oil,active,well,,,1984-03-02,1984-03-24,,6500,0,Kansas Geological Survey / KCC,0
-KS,15-189-20708,PEACHEY UNIT 1-3,PEACHEY UNIT,1-3,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.075994,-101.297961,,,gas,active,well,,,1984-03-26,1984-04-19,,3200,0,Kansas Geological Survey / KCC,0
+KS,15-189-20708,PEACHEY UNIT 1-3,PEACHEY UNIT,1-3,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.075994,-101.297961,,,gas,inactive,well,,,1984-03-26,1984-04-19,,3200,0,Kansas Geological Survey / KCC,0
 KS,15-189-20709,MUELLER UNIT 1-3,MUELLER UNIT,1-3,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.181054,-101.221306,,,gas,active,well,,,1984-04-11,1984-05-11,,3150,0,Kansas Geological Survey / KCC,0
 KS,15-189-20711,Haworth Unit 2-3,Haworth Unit,2-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.082184,-101.185893,,,gas,active,well,,,2011-07-29,2011-07-29,,6550,0,Kansas Geological Survey / KCC,0
 KS,15-189-20713,Vanderford 1-14,Vanderford,1-14,Midwestern Exploration Company,189,Stevens,WIDE AWAKE,37.010519,-101.091726,,,gas,plugged,plug,,,1984-03-20,1984-03-22,1998-01-05,6900,0,Kansas Geological Survey / KCC,0
@@ -1604,7 +1604,7 @@ KS,15-189-20720,Lambert Unit 2,Lambert Unit,2,"Eiger Operating Company, LLC",189
 KS,15-189-20721,BARBER UNIT 4,BARBER UNIT,4,EXXONMOBIL Oil Corp,189,Stevens,HUGOTON GAS AREA,37.173835,-101.207967,,,gas,plugged,plug,,1995-09-27,1995-10-21,1995-11-11,2009-01-14,6236,0,Kansas Geological Survey / KCC,0
 KS,15-189-20722,Statton Unit 1-2,Statton Unit,1-2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,36.999811,-101.364526,,,gas,active,well,,1994-01-26,1994-08-26,1994-09-14,,7050,0,Kansas Geological Survey / KCC,0
 KS,15-189-20723,DAVIS-WESTERN UNIT 1,DAVIS-WESTERN UNIT,1,EXXONMOBIL Oil Corp,189,Stevens,GENTZLER NORTH,37.246381,-101.388614,,,other,dry,plug,,,1984-05-23,1984-06-02,1984-06-02,6250,0,Kansas Geological Survey / KCC,0
-KS,15-189-20724,FINLEY UNIT 2,FINLEY UNIT,2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.235313,-101.207857,,,gas,active,well,,,1984-05-08,1984-07-27,,3200,0,Kansas Geological Survey / KCC,0
+KS,15-189-20724,FINLEY UNIT 2,FINLEY UNIT,2,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.235313,-101.207857,,,gas,inactive,well,,,1984-05-08,1984-07-27,,3200,0,Kansas Geological Survey / KCC,0
 KS,15-189-20725,KINNEY CHESTER SAND UNIT was FEDERAL LAND BANK E 3 303,KINNEY CHESTER SAND UNIT was FEDERAL LAND BANK E 3,303,"Eiger Operating Company, LLC",189,Stevens,WIDE AWAKE,37.066422,-101.068952,,,oil,active,well,,,1984-05-17,1984-07-10,,6650,0,Kansas Geological Survey / KCC,0
 KS,15-189-20726,COULTER UNIT 1-3,COULTER UNIT,1-3,MOBIL OIL,189,Stevens,GENTZLER,37.168143,-101.431485,,,gas,plugged,plug,,,1984-07-22,1984-09-15,1991-10-01,6216,0,Kansas Geological Survey / KCC,0
 KS,15-189-20727,KIMZEY 'B' 2,KIMZEY 'B',2,Anadarko Production Company,189,Stevens,,37.117514,-101.390917,,,other,dry,plug,,,1984-07-04,1984-07-20,1984-07-20,6700,0,Kansas Geological Survey / KCC,0
@@ -1713,7 +1713,7 @@ KS,15-189-20858,GRANT MORRELL 1-23,GRANT MORRELL,1-23,Edison Operating Company L
 KS,15-189-20860,Baker 1-3,Baker,1-3,Quinque Operating Company,189,Stevens,WIDE AWAKE,37.035031,-101.115458,,,oil_gas,plugged,plug,,,1985-06-13,1985-08-29,2020-04-15,6840,0,Kansas Geological Survey / KCC,0
 KS,15-189-20861,Bozarth 2,Bozarth,2,Sandlin Oil Corporation,189,Stevens,Hanke Southeast,37.01606,-101.263526,,,oil,plugged,plug,,,1985-06-29,1985-09-29,2015-09-10,7000,0,Kansas Geological Survey / KCC,0
 KS,15-189-20862,GLEN MARCELLUS 'C' 3,GLEN MARCELLUS 'C',3,"American Warrior, Inc.",189,Stevens,SHUCK NORTHWEST,37.23349,-101.074579,,,gas,active,well,,1984-10-18,1985-08-15,1985-10-03,,6345,0,Kansas Geological Survey / KCC,0
-KS,15-189-20863,A. E. BLAKE 1,A. E. BLAKE,1,"American Warrior, Inc.",189,Stevens,SHUCK NORTHWEST,37.208142,-101.079058,,,oil,active,well,,,1985-08-01,1985-09-07,,6434,0,Kansas Geological Survey / KCC,0
+KS,15-189-20863,A. E. BLAKE 1,A. E. BLAKE,1,"American Warrior, Inc.",189,Stevens,SHUCK NORTHWEST,37.208142,-101.079058,,,oil,inactive,well,,,1985-08-01,1985-09-07,,6434,0,Kansas Geological Survey / KCC,0
 KS,15-189-20864,Combes Unit 'B' 1-3,Combes Unit 'B',1-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.284191,-101.083618,,,gas,active,well,,1995-01-18,1995-03-22,1995-04-13,,6450,0,Kansas Geological Survey / KCC,0
 KS,15-189-20865,CITY OF HUGOTON FEE 2,CITY OF HUGOTON,FEE 2,"City of Hugoton, Kansas",189,Stevens,PANOMA GAS AREA,37.18034,-101.340259,,,gas,active,well,,,1985-08-08,1985-10-01,,3201,0,Kansas Geological Survey / KCC,0
 KS,15-189-20866,Banes 2,Banes,2,ARCO Oil & Gas Company,189,Stevens,Hanke Southeast,37.023328,-101.254489,,,other,dry,plug,,,1985-07-18,1985-08-04,1985-08-04,7000,0,Kansas Geological Survey / KCC,0
@@ -1965,7 +1965,7 @@ KS,15-189-21147,MOORHEAD 1-28,MOORHEAD,1-28,"Black Oak Exploration, LLC",189,Ste
 KS,15-189-21148,LANDER UNIT 1-3,LANDER UNIT,1-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.1521,-101.461166,,,gas,active,well,,,2001-08-11,2001-08-20,,2860,0,Kansas Geological Survey / KCC,0
 KS,15-189-21149,Brooks Unit 1-3,Brooks Unit,1-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.108514,-101.43362,,,gas,active,well,,,2001-10-05,2001-10-15,,6900,0,Kansas Geological Survey / KCC,0
 KS,15-189-21150,LEWIS 1-11,LEWIS,1-11,Lone Tree Oil & Gas LLC,189,Stevens,WALKEMEYER,37.11116,-101.194889,,,gas,active,well,,,1988-02-29,1988-04-30,,6800,0,Kansas Geological Survey / KCC,0
-KS,15-189-21151,LEFFLER UNIT 3,LEFFLER UNIT,3,"Riviera Operating, LLC",189,Stevens,HUGOTON,37.332727,-101.154317,,,gas,plugged,plug,,,2003-05-02,2003-05-09,2016-12-21,2910,0,Kansas Geological Survey / KCC,0
+KS,15-189-21151,LEFFLER UNIT 3,LEFFLER UNIT,3,EXXONMOBIL Oil Corp,189,Stevens,HUGOTON GAS AREA,37.332727,-101.154317,,,gas,active,well,,,1988-03-07,1988-05-02,,2910,0,Kansas Geological Survey / KCC,0
 KS,15-189-21152,Gaskill Unit 4,Gaskill Unit,4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.340663,-101.217073,,,gas,active,well,,,2002-02-15,2002-02-22,,2910,0,Kansas Geological Survey / KCC,0
 KS,15-189-21153,Glen Marcellus Unit 1-4,Glen Marcellus Unit,1-4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.215389,-101.074513,,,gas,active,well,,1996-02-15,1996-03-01,1996-03-26,,6450,0,Kansas Geological Survey / KCC,0
 KS,15-189-21154,A. E. BLAKE 2,A. E. BLAKE,2,"American Warrior, Inc.",189,Stevens,SHUCK NORTHWEST,37.211767,-101.079051,,,oil,active,well,,,1988-04-12,1988-05-09,,6458,0,Kansas Geological Survey / KCC,0
@@ -2050,7 +2050,7 @@ KS,15-189-21239,MCCREERY 3-33,MCCREERY,3-33,"Eiger Operating Company, LLC",189,S
 KS,15-189-21240,NEWBY 3-28,NEWBY,3-28,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.326409,-101.343548,,,gas,active,well,,,1988-08-15,1988-10-04,,3099,0,Kansas Geological Survey / KCC,0
 KS,15-189-21241,William Mast Unit 'B' 3,William Mast Unit 'B',3,Edison Operating Company LLC,189,Stevens,CAVE WEST,37.340552,-101.180813,,,gas,active,well,,,1988-09-12,1988-10-04,,6200,0,Kansas Geological Survey / KCC,0
 KS,15-189-21242,HAY 3-32,HAY,3-32,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.311952,-101.361767,,,gas,active,well,,,1988-11-03,1988-12-06,,3106,0,Kansas Geological Survey / KCC,0
-KS,15-189-21243,TEXACO 'A' 1,TEXACO 'A',1,Anadarko Petroleum Corporation,189,Stevens,DEMUTH,37.173744,-101.551509,,,gas,active,well,,,1995-04-20,1995-05-07,,6550,0,Kansas Geological Survey / KCC,0
+KS,15-189-21243,TEXACO 'A' 1,TEXACO 'A',1,Anadarko Petroleum Corporation,189,Stevens,DEMUTH,37.173743,-101.551327,,,gas,active,well,,,1988-08-24,1988-09-23,,6550,0,Kansas Geological Survey / KCC,0
 KS,15-189-21244,HERBEL 'A' 1,HERBEL 'A',1,BCE-Mach LLC,189,Stevens,FETERITA,37.077562,-101.533373,,,gas,active,well,,,1988-08-16,1988-09-21,,6850,0,Kansas Geological Survey / KCC,0
 KS,15-189-21245,LIGHT 'R' 1-H,LIGHT 'R',1-H,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.304234,-101.415707,,,gas,active,well,,,1988-08-17,1988-09-30,,2858,0,Kansas Geological Survey / KCC,0
 KS,15-189-21246,Hanlon 'A' 1-H,Hanlon 'A',1-H,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.093947,-101.388558,,,gas,active,well,,,1988-10-02,1988-11-02,,3036,0,Kansas Geological Survey / KCC,0
@@ -2132,7 +2132,7 @@ KS,15-189-21328,KELLY 'D' 2-H,KELLY 'D',2-H,"Eiger Operating Company, LLC",189,S
 KS,15-189-21329,MOSER 'C' 1-H,MOSER 'C',1-H,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.117477,-101.422447,,,gas,active,well,,,1989-04-27,1989-07-05,,2980,0,Kansas Geological Survey / KCC,0
 KS,15-189-21330,MOSER 'A' 2-H,MOSER 'A',2-H,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.122677,-101.433927,,,gas,active,well,,,1989-06-06,1989-09-15,,2945,0,Kansas Geological Survey / KCC,0
 KS,15-189-21331,Gregory 'E' 2-HI,Gregory 'E',2-HI,Anadarko Petroleum Corporation,189,Stevens,HUGOTON GAS AREA,37.144476,-101.47882,,,other,dry,plug,,,1989-05-12,1989-05-17,1989-05-17,1333,0,Kansas Geological Survey / KCC,0
-KS,15-189-21332,HERBEL 'A' 3,HERBEL 'A',3,Anadarko Petroleum Corporation,189,Stevens,HUGOTON GAS AREA,37.079149,-101.533491,,,other,dry,plug,,1996-07-31,1996-09-10,1996-09-14,1996-09-26,3012,0,Kansas Geological Survey / KCC,0
+KS,15-189-21332,HERBEL 'A' 3-H,HERBEL 'A',3-H,Anadarko Petroleum Corporation,189,Stevens,HUGOTON GAS AREA,37.079149,-101.533491,,,other,dry,plug,,,1989-07-21,1989-07-27,1989-07-28,1593,0,Kansas Geological Survey / KCC,0
 KS,15-189-21333,T. LIGHT 1-H,T. LIGHT,1-H,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.130076,-101.551527,,,gas,active,well,,,1989-07-07,1989-09-05,,2916,0,Kansas Geological Survey / KCC,0
 KS,15-189-21334,I. YOUNGREN 1HI,I. YOUNGREN,1HI,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.297293,-101.502268,,,gas,active,well,,1989-05-09,1989-05-25,1989-07-10,,2705,0,Kansas Geological Survey / KCC,0
 KS,15-189-21335,BARNES ESTATE 2-26,BARNES ESTATE,2-26,Bitter Spar LLC,189,Stevens,CUTTER SOUTH,37.320258,-101.092898,,,other,dry,plug,,1989-05-09,1989-05-25,1989-06-04,1989-06-04,6300,0,Kansas Geological Survey / KCC,0
@@ -2252,7 +2252,7 @@ KS,15-189-21455,Mobil 'A' 1-5,Mobil 'A',1-5,McCoy Petroleum Corporation,189,Stev
 KS,15-189-21456,Cullison 1-9,Cullison,1-9,BEREXCO LLC,189,Stevens,Cave,37.370343,-101.128027,,,gas,active,well,,1990-10-24,1990-10-30,1991-02-21,,5960,0,Kansas Geological Survey / KCC,0
 KS,15-189-21457,SECURITY ELEVATOR Gas Unit 'A' 3HI,SECURITY ELEVATOR Gas Unit 'A',3HI,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.362702,-101.488648,,,gas,active,well,,1990-10-29,1991-01-11,1991-03-01,,2758,0,Kansas Geological Survey / KCC,0
 KS,15-189-21458,HAHN Gas Unit 'A' 2HI,HAHN Gas Unit 'A',2HI,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.37718,-101.48873,,,gas,active,well,,1990-10-29,1990-11-23,1991-01-29,,2738,0,Kansas Geological Survey / KCC,0
-KS,15-189-21459,LAHEY A 5-24,LAHEY A,5-24,McCoy Petroleum Corporation,189,Stevens,,37.34123,-101.079366,,,oil_gas,active,well,,,2018-08-15,2018-08-22,,5825,0,Kansas Geological Survey / KCC,0
+KS,15-189-21459,LAHEY A 5-24,LAHEY A,5-24,McCoy Petroleum Corporation,189,Stevens,,37.34123,-101.079366,,,oil_gas,active,well,,,1999-09-24,1999-09-29,,5825,0,Kansas Geological Survey / KCC,0
 KS,15-189-21461,CARPENTER 1-36,CARPENTER,1-36,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.137089,-101.289247,,,gas,active,well,,1990-11-06,1990-11-15,1990-11-18,,2811,0,Kansas Geological Survey / KCC,0
 KS,15-189-21462,CARPENTER 1-28,CARPENTER,1-28,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.15178,-101.243766,,,gas,active,well,,1990-11-06,1990-11-12,1990-11-15,,2781,0,Kansas Geological Survey / KCC,0
 KS,15-189-21463,CARPENTER 1-20,CARPENTER,1-20,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.159282,-101.252841,,,gas,active,well,,1990-11-06,1990-11-08,1991-02-13,,2792,0,Kansas Geological Survey / KCC,0
@@ -2302,7 +2302,7 @@ KS,15-189-21506,Smith 'Z' 1-H,Smith 'Z',1-H,"Eiger Operating Company, LLC",189,S
 KS,15-189-21507,Lambert 'A' 2-11,Lambert 'A',2-11,McCoy Petroleum Corporation,189,Stevens,CUTTER,37.36395,-101.097651,,,other,dry,plug,,1991-06-17,1991-06-28,1991-07-11,1991-07-11,5900,0,Kansas Geological Survey / KCC,0
 KS,15-189-21508,Combes-Nipple Unit 1,Combes-Nipple Unit,1,"American Warrior, Inc.",189,Stevens,LARRABEE,37.28411,-101.074689,,,gas,plugged,plug,,1991-06-26,1991-07-26,1991-10-04,2020-03-03,6260,0,Kansas Geological Survey / KCC,0
 KS,15-189-21509,GRANDSTAFF 1-23,GRANDSTAFF,1-23,Medicine Bow Operating Company,189,Stevens,,37.332234,-101.19783,,,other,dry,plug,,1991-07-17,1991-07-25,1991-08-05,1991-08-06,6300,0,Kansas Geological Survey / KCC,0
-KS,15-189-21510,DAVIS 1-13,DAVIS,1-13,Kerr-McGee Oil & Gas Onshore LP,189,Stevens,LAHEY,37.345746,-101.074879,,,oil,active,well,,1991-08-08,1991-10-15,1991-11-14,,5852,0,Kansas Geological Survey / KCC,0
+KS,15-189-21510,Davis 1-13,Davis,1-13,"Enterra Resources, LLC",189,Stevens,LAHEY,37.345695,-101.074753,,,oil,inactive,well,,,2004-04-12,2004-04-26,,5852,0,Kansas Geological Survey / KCC,0
 KS,15-189-21511,Ruella Potts 1,Ruella Potts,1,Kerr-McGee Oil & Gas Onshore LP,189,Stevens,LAHEY,37.353193,-101.070566,,,oil,active,well,,,1997-02-27,1997-03-18,,5860,0,Kansas Geological Survey / KCC,0
 KS,15-189-21513,MLP SMITH 'A' 1,MLP SMITH 'A',1,OXY USA Inc.,189,Stevens,TONI-MIKE NORTHEAST,37.326546,-101.490084,,,oil,plugged,plug,,,1999-09-10,1999-09-17,2004-01-13,6158,0,Kansas Geological Survey / KCC,0
 KS,15-189-21514,"Fisher, R. J. 1","Fisher, R. J.",1,"Merit Energy Company, LLC",189,Stevens,Gooch,37.03053,-101.132546,,,gas,plugged,plug,,1991-09-20,1991-10-03,1991-12-24,2022-08-31,6700,0,Kansas Geological Survey / KCC,0
@@ -2407,7 +2407,7 @@ KS,15-189-21613,STATES 1-3 INF,STATES,1-3 INF,"Eiger Operating Company, LLC",189
 KS,15-189-21614,GUSTASON UNIT 4,GUSTASON UNIT,4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.239203,-101.479588,,,gas,active,well,,,2003-05-19,2003-05-22,,2853,0,Kansas Geological Survey / KCC,0
 KS,15-189-21615,GREENWOOD UNIT 1-3,GREENWOOD UNIT,1-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.100857,-101.415401,,,gas,active,well,,1994-03-04,1994-06-01,1994-07-01,,2950,0,Kansas Geological Survey / KCC,0
 KS,15-189-21616,R. CRAWFORD UNIT 4,R. CRAWFORD UNIT,4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.253753,-101.379881,,,gas,active,well,,1994-03-04,1994-03-25,1994-04-30,,2915,0,Kansas Geological Survey / KCC,0
-KS,15-189-21617,CAROLINE JOAN UNIT 1-13,CAROLINE JOAN UNIT,1-13,BP America Production Company,189,Stevens,PERRILL SOUTHWEST,37.349257,-101.506604,,,gas,plugged,plug,,1994-08-15,1994-08-18,1995-01-26,1996-03-04,5900,0,Kansas Geological Survey / KCC,0
+KS,15-189-21617,KANCO 'A' 1,KANCO 'A',1,Charter Production Company,189,Stevens,PERRILL SOUTHWEST,37.349257,-101.506604,,,other,dry,plug,,1994-03-08,1994-04-15,1994-05-01,1996-03-01,6004,0,Kansas Geological Survey / KCC,0
 KS,15-189-21618,BREWER UNIT 3,BREWER UNIT,3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.325968,-101.3118,,,gas,active,well,,,2000-01-26,2000-02-04,,2835,0,Kansas Geological Survey / KCC,0
 KS,15-189-21619,Gregory 'C' 2,Gregory 'C',2,"Bear Petroleum, LLC",189,Stevens,GENTZLER SOUTHWEST,37.137368,-101.478985,,,gas,plugged,plug,,1994-03-25,1994-04-19,1994-07-27,2016-11-15,6455,0,Kansas Geological Survey / KCC,0
 KS,15-189-21620,Jack Schriver Unit 3,Jack Schriver Unit,3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.384587,-101.273589,,,gas,active,well,,,1999-08-31,1999-09-07,,2850,0,Kansas Geological Survey / KCC,0
@@ -2577,7 +2577,7 @@ KS,15-189-21786,WING 1 UNIT 1-4,WING 1 UNIT,1-4,"Eiger Operating Company, LLC",1
 KS,15-189-21787,WING UNIT 1-4,WING UNIT,1-4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.21695,-101.244007,,,gas,active,well,,1994-08-25,1994-09-11,1994-10-08,,2993,0,Kansas Geological Survey / KCC,0
 KS,15-189-21788,JACKSON 'B' 1-H,JACKSON 'B',1-H,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.144451,-101.081158,,,gas,active,well,,1994-09-06,1994-09-13,1994-11-20,,3066,0,Kansas Geological Survey / KCC,0
 KS,15-189-21789,PARKER ESTATE 6-7,PARKER ESTATE,6-7,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.040989,-101.238168,,,gas,active,well,,,2000-04-20,2000-04-28,,2992,0,Kansas Geological Survey / KCC,0
-KS,15-189-21790,Davis 'A' 1,Davis 'A',1,"American Warrior, Inc.",189,Stevens,LARRABEE,37.285009,-101.071329,,,gas,inactive,well,,1994-09-01,1994-09-12,1994-09-30,,5640,0,Kansas Geological Survey / KCC,0
+KS,15-189-21790,Davis 'A' 1,Davis 'A',1,"American Warrior, Inc.",189,Stevens,LARRABEE,37.285009,-101.071329,,,gas,plugged,plug,,1994-09-01,1994-09-12,1994-09-30,2026-12-09,5640,0,Kansas Geological Survey / KCC,0
 KS,15-189-21791,QUIGG 'A' 1-33,QUIGG 'A',1-33,McCoy Petroleum Corporation,189,Stevens,GENTZLER,37.214562,-101.461133,,,gas,plugged,plug,,1994-09-02,1994-09-20,1995-02-01,1995-04-11,6200,0,Kansas Geological Survey / KCC,0
 KS,15-189-21792,Ellis 'B' 1-12,Ellis 'B',1-12,Bramble Oil Company,189,Stevens,Gentzler,37.192998,-101.394778,,,gas,plugged,plug,,1994-09-02,1994-09-08,1994-11-02,2006-02-24,6480,0,Kansas Geological Survey / KCC,0
 KS,15-189-21794,Claretta 1-14,Claretta,1-14,BEREXCO LLC,189,Stevens,CAVE WEST,37.347769,-101.198397,,,oil,plugged,plug,,1994-09-06,1994-10-06,1995-01-04,2022-12-15,6231,0,Kansas Geological Survey / KCC,0
@@ -2786,7 +2786,7 @@ KS,15-189-22001,Dowdy 'A' 1,Dowdy 'A',1,"Bear Petroleum, LLC",189,Stevens,GENTZL
 KS,15-189-22002,HARRISON 4 INF,HARRISON,4 INF,"Eiger Operating Company, LLC",189,Stevens,,36.999729,-101.388318,,,gas,active,well,,,2018-05-24,2018-05-24,,3015,0,Kansas Geological Survey / KCC,0
 KS,15-189-22003,BRUBAKER UNIT 2-4,BRUBAKER UNIT,2-4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.275624,-101.271208,,,gas,active,well,,1995-10-13,1995-11-03,1995-12-07,,2934,0,Kansas Geological Survey / KCC,0
 KS,15-189-22004,Sturdy 1-29,Sturdy,1-29,Manuel Corporation,189,Stevens,,37.059345,-101.371401,,,other,dry,plug,,1995-10-16,1995-10-21,1995-11-04,1995-11-04,6876,0,Kansas Geological Survey / KCC,0
-KS,15-189-22005,Bane Trust 'A' 1-6,Bane Trust 'A',1-6,BEREXCO LLC,189,Stevens,GENTZLER SOUTHWEST,37.125578,-101.484658,,,gas,plugged,plug,,1995-10-17,2000-01-29,2000-01-29,2013-05-30,6400,0,Kansas Geological Survey / KCC,0
+KS,15-189-22005,Bane Trust 'A' 1-6,Bane Trust 'A',1-6,Bramble Oil Company,189,Stevens,GENTZLER SOUTHWEST,37.125367,-101.484754,,,gas,active,well,,1995-10-17,1995-11-05,1995-12-06,,6400,0,Kansas Geological Survey / KCC,0
 KS,15-189-22006,BOLES UNIT 4-2,BOLES UNIT,4-2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.311207,-101.109095,,,gas,active,well,,1995-10-17,1995-11-17,1995-12-12,,2884,0,Kansas Geological Survey / KCC,0
 KS,15-189-22007,ROACH 1-4,ROACH,1-4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.239279,-101.433715,,,gas,active,well,,,2001-08-24,2001-08-31,,2860,0,Kansas Geological Survey / KCC,0
 KS,15-189-22008,PARKER ESTATE 5-2,PARKER ESTATE,5-2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.043075,-101.22547,,,gas,active,well,,,2000-02-24,2000-03-03,,2945,0,Kansas Geological Survey / KCC,0
@@ -2800,7 +2800,7 @@ KS,15-189-22015,Mitchell Unit 1-3,Mitchell Unit,1-3,"Eiger Operating Company, LL
 KS,15-189-22016,W. R. KENOYER UNIT 'B' 3,W. R. KENOYER UNIT 'B',3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.37004,-101.29461,,,gas,active,well,,1995-11-01,1995-12-08,1996-01-09,,2880,0,Kansas Geological Survey / KCC,0
 KS,15-189-22017,Keating Unit 1-2,Keating Unit,1-2,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.296779,-101.150035,,,gas,active,well,,1995-11-06,1995-11-28,1995-12-20,,2970,0,Kansas Geological Survey / KCC,0
 KS,15-189-22018,HOGAN UNIT 1-3,HOGAN UNIT,1-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.275109,-101.288938,,,gas,active,well,,,2000-04-03,2000-04-12,,2945,0,Kansas Geological Survey / KCC,0
-KS,15-189-22019,Helmley Unit 'A' 1-3,Helmley Unit 'A',1-3,EXXONMOBIL Oil Corp,189,Stevens,HUGOTON,37.28932,-101.113704,,,gas,plugged,plug,,,2001-06-28,2001-07-05,2013-03-14,2894,0,Kansas Geological Survey / KCC,0
+KS,15-189-22019,Helmley Unit 'A' 1-3,Helmley Unit 'A',1-3,EXXONMOBIL Oil Corp,189,Stevens,HUGOTON GAS AREA,37.28932,-101.113704,,,gas,active,well,,1995-11-09,1995-11-21,1996-12-06,,2894,0,Kansas Geological Survey / KCC,0
 KS,15-189-22020,LAMBERT 'B' 1,LAMBERT 'B',1,BEREXCO LLC,189,Stevens,CUTTER,37.360338,-101.09628,,,oil,active,well,,1995-11-14,1996-01-25,1996-03-05,,5810,0,Kansas Geological Survey / KCC,0
 KS,15-189-22021,Young 'C' 1,Young 'C',1,"Bear Petroleum, LLC",189,Stevens,CUTTER,37.3675,-101.092899,,,oil,plugged,plug,,1995-11-14,1995-12-15,1996-02-09,2011-12-22,5798,0,Kansas Geological Survey / KCC,0
 KS,15-189-22022,Davis 'K' 1,Davis 'K',1,"Enterra Resources, LLC",189,Stevens,CUTTER,37.36033,-101.083968,,,oil,inactive,well,,,1998-09-09,1998-10-07,,5800,0,Kansas Geological Survey / KCC,0
@@ -2933,7 +2933,7 @@ KS,15-189-22158,SALLEY UNIT 2-3,SALLEY UNIT,2-3,"Eiger Operating Company, LLC",1
 KS,15-189-22159,HUXMAN 'A' 1-3,HUXMAN 'A',1-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.057186,-101.487793,,,gas,active,well,,1997-04-18,1997-04-09,1997-05-20,,2881,0,Kansas Geological Survey / KCC,0
 KS,15-189-22160,Gooch Unit 2-3,Gooch Unit,2-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.025558,-101.222208,,,gas,active,well,,,2000-01-13,2000-01-26,,2975,0,Kansas Geological Survey / KCC,0
 KS,15-189-22161,FEDERAL LAND BANK 'F' 1,FEDERAL LAND BANK 'F',1,OXY USA Inc.,189,Stevens,,37.071174,-101.09294,,,oil,active,well,,1997-04-24,1997-04-30,1997-06-01,,6670,0,Kansas Geological Survey / KCC,0
-KS,15-189-22162,Oak 'A' 1,Oak 'A',1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.021068,-101.469538,,,gas,active,well,,1997-04-28,1997-05-31,1997-08-05,,7000,0,Kansas Geological Survey / KCC,0
+KS,15-189-22162,Oak 'A' 1,Oak 'A',1,"Eiger Operating Company, LLC",189,Stevens,PANOMA GAS AREA,37.021068,-101.469538,,,gas,inactive,well,,1997-04-28,1997-05-31,1997-08-05,,7000,0,Kansas Geological Survey / KCC,0
 KS,15-189-22163,Criss 'A' 2,Criss 'A',2,BCE-Mach LLC,189,Stevens,MOUSER,37.000915,-101.47649,,,gas,active,well,,1997-04-30,1997-05-17,1997-06-09,,7000,0,Kansas Geological Survey / KCC,0
 KS,15-189-22164,Keating Unit 3-4,Keating Unit,3-4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.274805,-101.154089,,,gas,active,well,,,2001-05-18,2001-05-25,,2961,0,Kansas Geological Survey / KCC,0
 KS,15-189-22165,MOOREHEAD UNIT 3,MOOREHEAD UNIT,3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.332974,-101.167489,,,gas,active,well,,1997-05-01,1997-06-03,1997-06-24,,2910,0,Kansas Geological Survey / KCC,0
@@ -2975,7 +2975,7 @@ KS,15-189-22203,MCNUTT UNIT 1-3,MCNUTT UNIT,1-3,"Eiger Operating Company, LLC",1
 KS,15-189-22204,DECAMP UNIT 'A' 2-4,DECAMP UNIT 'A',2-4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.217063,-101.135193,,,gas,active,well,,1997-06-20,1997-11-11,1997-12-08,,2969,0,Kansas Geological Survey / KCC,0
 KS,15-189-22205,LAMBERT UNIT 1-3,LAMBERT UNIT,1-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.282629,-101.25428,,,gas,active,well,,,2001-08-24,2001-08-31,,2989,0,Kansas Geological Survey / KCC,0
 KS,15-189-22206,Mann Unit 2-4,Mann Unit,2-4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.202506,-101.171609,,,gas,active,well,,,2001-03-28,2001-04-06,,2930,0,Kansas Geological Survey / KCC,0
-KS,15-189-22207,ALDERMAN UNIT 3,ALDERMAN UNIT,3,EXXONMOBIL Oil Corp,189,Stevens,HUGOTON,37.188119,-101.099539,,,gas,plugged,plug,,,2005-04-04,2005-05-11,2011-12-09,2954,0,Kansas Geological Survey / KCC,0
+KS,15-189-22207,ALDERMAN UNIT 3,ALDERMAN UNIT,3,EXXONMOBIL Oil Corp,189,Stevens,HUGOTON GAS AREA,37.188089,-101.099495,,,gas,active,well,,1997-06-20,1997-10-24,1997-11-19,,2954,0,Kansas Geological Survey / KCC,0
 KS,15-189-22208,"Carpenter,E 1 Unit 4","Carpenter,E 1 Unit",4,"Eiger Operating Company, LLC",189,Stevens,HUGOTON,37.144284,-101.271815,,,gas,active,well,,,2001-04-19,2001-04-25,,2940,0,Kansas Geological Survey / KCC,0
 KS,15-189-22209,LODGE ELMO UNIT 2-3,LODGE ELMO UNIT,2-3,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.115331,-101.24402,,,gas,active,well,,1997-06-20,1997-08-18,1997-09-24,,2961,0,Kansas Geological Survey / KCC,0
 KS,15-189-22210,Salley Unit 1-2,Salley Unit,1-2,Scout Energy Management LLC,189,Stevens,HUGOTON,37.038767,-101.203722,,,gas,plugged,plug,,,2000-07-27,2000-08-08,2024-05-10,2999,0,Kansas Geological Survey / KCC,0
@@ -3073,7 +3073,7 @@ KS,15-189-22306,Lightcap 1-28,Lightcap,1-28,"Zenergy, Inc.",189,Stevens,,37.3280
 KS,15-189-22307,MLP Muncy 'B' 1,MLP Muncy 'B',1,OXY USA Inc.,189,Stevens,DENIOUS,37.360315,-101.522547,,,other,dry,plug,,1999-03-29,1999-04-06,1999-04-20,1999-04-21,5950,0,Kansas Geological Survey / KCC,0
 KS,15-189-22308,MLP CAVNER 'A' 3,MLP CAVNER 'A',3,OXY USA Inc.,189,Stevens,YOUNGREN,37.30722,-101.494519,,,oil,plugged,plug,,1999-06-08,1999-06-18,1999-07-21,2010-07-09,6145,0,Kansas Geological Survey / KCC,0
 KS,15-189-22309,JENKINS 'C' 2,JENKINS 'C',2,"Par Resources, LLC",189,Stevens,SIMMONS,37.254907,-101.549241,,,gas,active,orphan,,,1999-11-03,1999-11-12,,6325,0,Kansas Geological Survey / KCC,0
-KS,15-189-22310,MLP Cavner 'B' 1,MLP Cavner 'B',1,OXY USA Inc.,189,Stevens,YOUNGGREN NORTHEAST,37.302409,-101.480853,,,oil,plugged,plug,,,2002-06-07,2002-06-17,2003-04-28,6265,0,Kansas Geological Survey / KCC,0
+KS,15-189-22310,MLP CAVNER 'B' 1,MLP CAVNER 'B',1,OXY USA Inc.,189,Stevens,YOUNGGREN NORTHEAST,37.302301,-101.480378,,,gas,plugged,plug,,1999-07-13,1999-07-17,1999-09-03,,6175,0,Kansas Geological Survey / KCC,0
 KS,15-189-22311,MLP YOUNGREN 'B' 1,MLP YOUNGREN 'B',1,"Eiger Operating Company, LLC",189,Stevens,,37.277485,-101.535772,,,gas,active,well,,,2011-03-20,2011-03-20,,6103,0,Kansas Geological Survey / KCC,0
 KS,15-189-22312,MLP CAVNER 'C' 1,MLP CAVNER 'C',1,OXY USA Inc.,189,Stevens,YOUNGREN NORTH,37.306823,-101.490918,,,swd,active,swd,,1999-07-28,1999-08-07,1999-08-25,,6150,0,Kansas Geological Survey / KCC,0
 KS,15-189-22313,HJV Cavner 'B' 1,HJV Cavner 'B',1,Anadarko Petroleum Corporation,189,Stevens,,37.307424,-101.502899,,,other,dry,plug,,1999-08-09,1999-08-27,1999-09-08,1999-09-08,6180,0,Kansas Geological Survey / KCC,0
@@ -3129,7 +3129,7 @@ KS,15-189-22364,HJV CORNELL UNIV A 1,HJV CORNELL UNIV A,1,BCE-Mach LLC,189,Steve
 KS,15-189-22366,Younggren 'N' 1,Younggren 'N',1,Anadarko Petroleum Corporation,189,Stevens,,37.289202,-101.506871,,,other,dry,plug,,2001-01-24,2001-03-17,2001-03-23,2001-03-23,1746,0,Kansas Geological Survey / KCC,0
 KS,15-189-22367,MLP CLOSE 'C' 1,MLP CLOSE 'C',1,OXY USA Inc.,189,Stevens,KINSLER EAST,37.302433,-101.549689,,,gas,plugged,plug,,,2005-11-18,2005-12-12,2009-11-06,5950,0,Kansas Geological Survey / KCC,0
 KS,15-189-22368,MLP CAVNER 'I' 1,MLP CAVNER 'I',1,OXY USA Inc.,189,Stevens,CIMARRON BEND,37.309042,-101.471593,,,oil,plugged,plug,,2001-02-09,2001-02-20,2001-03-23,2001-10-02,6250,0,Kansas Geological Survey / KCC,0
-KS,15-189-22369,Libby 'A' 2,Libby 'A',2,Anadarko Petroleum Corporation,189,Stevens,CIMARRON BEND,37.307354,-101.467391,,,gas,plugged,plug,,,2002-03-05,2002-03-13,2002-10-14,6225,0,Kansas Geological Survey / KCC,0
+KS,15-189-22369,Libby 'A' 2,Libby 'A',2,Anadarko Petroleum Corporation,189,Stevens,CIMARRON BEND,37.307241,-101.467076,,,oil,active,well,,2001-02-13,2001-02-25,2001-03-27,,6310,0,Kansas Geological Survey / KCC,0
 KS,15-189-22370,MLP Curtis 'B' 1,MLP Curtis 'B',1,OXY USA Inc.,189,Stevens,CIMARRON BEND,37.292175,-101.494214,,,oil,plugged,plug,,2001-02-13,2001-03-07,2001-03-17,2001-10-05,6225,0,Kansas Geological Survey / KCC,0
 KS,15-189-22371,McClure 'D' 5,McClure 'D',5,Chautauqua Oil and Gas LLC,189,Stevens,CIMARRON BEND,37.305513,-101.455738,,,oil,active,orphan,,2001-03-22,2001-05-15,2001-06-08,,6250,0,Kansas Geological Survey / KCC,0
 KS,15-189-22372,N. YOUNGGREN 'A' 1,N. YOUNGGREN 'A',1,Anadarko Petroleum Corporation,189,Stevens,,37.289016,-101.506779,,,other,dry,plug,,2001-03-27,2001-05-03,2001-05-11,2001-05-12,1616,0,Kansas Geological Survey / KCC,0
@@ -3164,7 +3164,7 @@ KS,15-189-22401,HJV Allbritten 'A' 1,HJV Allbritten 'A',1,Anadarko Petroleum Cor
 KS,15-189-22402,MLP Close 'F' 1,MLP Close 'F',1,"Oil Producers, Inc. of Kansas",189,Stevens,KINSLER EAST,37.307482,-101.555153,,,oil,plugged,plug,,2001-09-12,2001-10-15,2001-12-27,2004-06-28,5944,0,Kansas Geological Survey / KCC,0
 KS,15-189-22403,MLP Cavner 'K' 1,MLP Cavner 'K',1,Harris Oil & Gas Company,189,Stevens,CIMARRON BEND,37.316272,-101.466979,,,other,dry,plug,,2001-09-13,2001-09-23,2001-10-13,2001-10-13,6240,0,Kansas Geological Survey / KCC,0
 KS,15-189-22404,M. A. Rittenoure 11-3,M. A. Rittenoure,11-3,Four Star Oil & Gas Company,189,Stevens,SKI NORTHEAST,37.108211,-101.094535,,,gas,active,well,,2001-09-25,2001-10-30,2002-02-26,,6800,0,Kansas Geological Survey / KCC,0
-KS,15-189-22405,HJV Tilford 'A' 1,HJV Tilford 'A',1,"Three-D Resources, Inc.",189,Stevens,MOSCOW NORTHEAST,37.276398,-101.204098,,,gas,active,well,,,2006-01-11,2006-03-07,,6450,0,Kansas Geological Survey / KCC,0
+KS,15-189-22405,HJV TILFORD 'A' 1,HJV TILFORD 'A',1,"Merit Energy Company, LLC",189,Stevens,,37.276293,-101.204075,,,gas,active,well,,2001-10-16,2001-11-21,2002-02-21,,6450,0,Kansas Geological Survey / KCC,0
 KS,15-189-22406,HJV CHRISTOPHER 'A' 2,HJV CHRISTOPHER 'A',2,Anadarko Petroleum Corporation,189,Stevens,CIMARRON GAP,37.186475,-101.526288,,,other,dry,plug,,2001-10-16,2001-11-14,2001-11-26,2001-11-26,6350,0,Kansas Geological Survey / KCC,0
 KS,15-189-22407,ILLINOIS 'A' 1,ILLINOIS 'A',1,"Eiger Operating Company, LLC",189,Stevens,SKI SOUTHWEST,37.079023,-101.147352,,,gas,active,well,,2001-10-31,2002-01-11,2002-03-05,,6790,0,Kansas Geological Survey / KCC,0
 KS,15-189-22408,Stockstill 'A' 3,Stockstill 'A',3,OXY USA Inc.,189,Stevens,,37.078044,-101.130592,,,other,dry,plug,,2001-10-31,2001-12-08,2001-12-22,2001-12-22,6840,0,Kansas Geological Survey / KCC,0
@@ -3283,7 +3283,7 @@ KS,15-189-22529,Anderson Unit 3-27,Anderson Unit,3-27,"Eiger Operating Company, 
 KS,15-189-22530,Kirton 7-1,Kirton,7-1,"EOG Resources, Inc.",189,Stevens,MOUSER,37.013921,-101.484318,,,other,dry,plug,,2006-05-10,2006-06-27,2006-07-08,2006-07-08,6300,0,Kansas Geological Survey / KCC,0
 KS,15-189-22531,Prather Unit 3-29,Prather Unit,3-29,"Eiger Operating Company, LLC",189,Stevens,PANOMA,37.32176,-101.154355,,,gas,active,well,,2006-05-12,2006-07-14,2006-08-31,,3280,0,Kansas Geological Survey / KCC,0
 KS,15-189-22532,Republic Fee Unit 5-31,Republic Fee Unit,5-31,"Eiger Operating Company, LLC",189,Stevens,PANOMA,37.217081,-101.170058,,,gas,active,well,,2006-05-12,2006-07-24,2006-10-12,,3240,0,Kansas Geological Survey / KCC,0
-KS,15-189-22533,Verna 1-11,Verna,1-11,"EOG Resources, Inc.",189,Stevens,Verna,37.099045,-101.422793,,,oil,plugged,plug,,,2011-05-18,2011-05-24,2012-10-02,6690,0,Kansas Geological Survey / KCC,0
+KS,15-189-22533,Verna 1-11,Verna,1-11,"EOG Resources, Inc.",189,Stevens,Verna,37.099127,-101.422807,,,gas,active,well,,2006-05-12,2006-06-11,2006-07-14,,6690,0,Kansas Geological Survey / KCC,0
 KS,15-189-22535,Clodfelter 'B' 2,Clodfelter 'B',2,"Eiger Operating Company, LLC",189,Stevens,SKI SOUTHEAST,37.091098,-101.086552,,,gas,active,well,,2006-06-15,2006-06-29,2006-08-29,,6720,0,Kansas Geological Survey / KCC,0
 KS,15-189-22536,Brollier 3-28,Brollier,3-28,"Eiger Operating Company, LLC",189,Stevens,PANOMA,37.327436,-101.131421,,,gas,active,well,,2006-06-16,2006-07-19,2006-09-18,,3225,0,Kansas Geological Survey / KCC,0
 KS,15-189-22537,FINCHAM 2-18,FINCHAM,2-18,"Eiger Operating Company, LLC",189,Stevens,PANOMA,37.182774,-101.160347,,,gas,active,well,,,2011-07-26,2011-07-26,,3246,0,Kansas Geological Survey / KCC,0
@@ -3340,13 +3340,13 @@ KS,15-189-22598,Kuharic 29-1,Kuharic,29-1,"EOG Resources, Inc.",189,Stevens,Gent
 KS,15-189-22599,Central Plains 27-1,Central Plains,27-1,"EOG Resources, Inc.",189,Stevens,Renee,37.145476,-101.550547,,,other,dry,plug,,2007-06-07,2007-06-13,2007-08-02,2008-02-27,6600,0,Kansas Geological Survey / KCC,0
 KS,15-189-22600,Lohrens 'A' 2,Lohrens 'A',2,"Eiger Operating Company, LLC",189,Stevens,WALKEMEYER SOUTHEAST,37.111225,-101.159189,,,gas,active,well,,2007-06-15,2007-07-04,2007-08-14,,6350,0,Kansas Geological Survey / KCC,0
 KS,15-189-22601,UPC 23-1,UPC,23-1,"Palmer Oil, Inc.",189,Stevens,,37.24901,-101.31477,,,oil_gas,inactive,well,,2007-06-21,2007-07-06,2007-08-14,,6500,0,Kansas Geological Survey / KCC,0
-KS,15-189-22602,"CUTTER, W I UNIT 8","CUTTER, W I UNIT",8,BEREXCO LLC,189,Stevens,,37.374658,-101.074582,,,gas,active,well,,,2019-01-08,2019-01-14,,5810,0,Kansas Geological Survey / KCC,0
+KS,15-189-22602,CUTTER 8,CUTTER,8,BEREXCO LLC,189,Stevens,CUTTER,37.374658,-101.074582,,,gas,active,well,,,2008-02-04,2008-02-04,,5810,0,Kansas Geological Survey / KCC,0
 KS,15-189-22603,Deborah 12-1,Deborah,12-1,"EOG Resources, Inc.",189,Stevens,,37.101971,-101.405667,,,other,dry,plug,,2007-07-02,2007-07-13,2007-10-17,2011-10-07,6727,0,Kansas Geological Survey / KCC,0
 KS,15-189-22604,Dorothy 26-1,Dorothy,26-1,"Palmer Oil, Inc.",189,Stevens,,37.146,-101.531587,,,gas,inactive,well,,2007-07-06,2007-07-29,2007-09-08,,6639,0,Kansas Geological Survey / KCC,0
 KS,15-189-22605,Lola 2-21,Lola,2-21,XTO Energy Inc.,189,Stevens,CUTTER SOUTH,37.341178,-101.126827,,,oil,plugged,plug,,2007-07-09,2007-09-09,2007-10-25,2020-07-08,6400,0,Kansas Geological Survey / KCC,0
 KS,15-189-22606,Phyllis 15-1,Phyllis,15-1,"EOG Resources, Inc.",189,Stevens,DEMUTH,37.173579,-101.547837,,,oil,plugged,plug,,2007-08-17,2007-08-31,2007-10-11,2011-04-18,6600,0,Kansas Geological Survey / KCC,0
 KS,15-189-22607,Merriloy 2-10,Merriloy,2-10,Midwestern Exploration Company,189,Stevens,,37.012059,-101.105658,,,gas,plugged,plug,,2007-08-20,2007-09-18,2007-11-17,2016-09-29,6800,0,Kansas Geological Survey / KCC,0
-KS,15-189-22608,Parker 1-22,Parker,1-22,"Palmer Oil, Inc.",189,Stevens,,37.252768,-101.32661,,,swd,active,swd,,,,,,6500,0,Kansas Geological Survey / KCC,0
+KS,15-189-22608,Parker 1-22,Parker,1-22,"EOG Resources, Inc.",189,Stevens,,37.252708,-101.326544,,,swd,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-189-22609,Grace 'B' 2-10,Grace 'B',2-10,BEREXCO LLC,189,Stevens,,37.101953,-101.430446,,,gas,plugged,plug,,2007-08-29,2007-09-02,2007-09-13,2024-04-08,6480,0,Kansas Geological Survey / KCC,0
 KS,15-189-22610,Almeta 'G' 10-1,Almeta 'G',10-1,"EOG Resources, Inc.",189,Stevens,,37.099233,-101.431569,,,other,dry,plug,,2007-09-06,2007-09-19,2007-09-28,2007-09-28,6750,0,Kansas Geological Survey / KCC,0
 KS,15-189-22611,Willis 23-2,Willis,23-2,"Palmer Oil, Inc.",189,Stevens,,37.252644,-101.309662,,,oil_gas,inactive,well,,2007-09-07,2007-09-22,2007-10-10,,6500,0,Kansas Geological Survey / KCC,0
@@ -3577,7 +3577,7 @@ KS,15-189-22871,CUTTER 10,CUTTER,10,BEREXCO LLC,189,Stevens,CUTTER,37.385606,-10
 KS,15-189-22872,SCHMIDT 2-22,SCHMIDT,2-22,Trans Pacific Oil Corporation,189,Stevens,DENIOUS SOUTHWEST,37.335798,-101.553916,,,other,dry,plug,,2024-08-20,2024-09-06,2024-09-22,2024-09-22,6100,0,Kansas Geological Survey / KCC,1
 KS,15-189-22874,SHAFER D 4,SHAFER D,4,ELM III Operating Company LLC,189,Stevens,,37.23384,-101.505718,,,swd,active,swd,,2026-02-02,2026-03-25,2026-05-07,,1516,0,Kansas Geological Survey / KCC,1
 KS,15-189-30000,WHEELER UNIT 1-2,WHEELER UNIT,1-2,MOBIL OIL,189,Stevens,HUGOTON GAS AREA,37.108402,-101.198447,,,other,dry,plug,,,1965-03-01,1965-03-13,1965-03-13,6320,0,Kansas Geological Survey / KCC,0
-KS,15-189-30003,T. R. Gooch 'B' 1,T. R. Gooch 'B',1,Texaco Expl. and Prod. Inc.,189,Stevens,Gooch,37.034204,-101.159677,,,swd,plugged,plug,,,1994-05-29,1994-05-29,1994-05-29,6653,0,Kansas Geological Survey / KCC,0
+KS,15-189-30003,T. R. Gooch 'B' 1,T. R. Gooch 'B',1,Texaco Expl. and Prod. Inc.,189,Stevens,Gooch,37.034204,-101.159677,,,oil,active,well,,,1969-02-20,1969-02-20,,6570,0,Kansas Geological Survey / KCC,0
 KS,15-189-30005,STALCUP 'D' 1,STALCUP 'D',1,OXY USA Inc.,189,Stevens,Gooch,37.041455,-101.159667,,,gas,plugged,plug,,,1965-05-21,1965-07-15,2000-04-17,6651,0,Kansas Geological Survey / KCC,0
 KS,15-189-30006,"Jennison, E. E. 3","Jennison, E. E.",3,"Texaco, Inc.",189,Stevens,Gooch,37.026951,-101.150687,,,other,dry,plug,,,1965-06-10,1965-07-04,1965-07-07,6640,0,Kansas Geological Survey / KCC,0
 KS,15-189-30007,Streeter Gas Unit 1-15,Streeter Gas Unit,1-15,Kaiser-Francis Oil Co.,189,Stevens,Gooch,37.001299,-101.11659,,,gas,plugged,plug,,,1965-05-29,1965-08-05,1999-12-03,6800,0,Kansas Geological Survey / KCC,0
@@ -3596,7 +3596,7 @@ KS,15-189-30073,L. D. Gooch Unit 3,L. D. Gooch Unit,3,"Texaco, Inc.",189,Stevens
 KS,15-189-30077,"Headrick, J. A. 1","Headrick, J. A.",1,EXXONMOBIL Oil Corp,189,Stevens,,37.033997,-101.336199,,,gas,plugged,plug,,,1966-03-21,1966-04-18,1997-09-02,8000,0,Kansas Geological Survey / KCC,0
 KS,15-189-30078,Della Haworth 1,Della Haworth,1,"Eiger Operating Company, LLC",189,Stevens,Gooch,37.034219,-101.168669,,,oil,inactive,well,,,1966-01-07,1966-02-08,,6640,0,Kansas Geological Survey / KCC,0
 KS,15-189-30079,SPIKES 2-7,SPIKES,2-7,"Eiger Operating Company, LLC",189,Stevens,HUGOTON GAS AREA,37.362487,-101.389194,,,gas,active,well,,,1966-05-13,1966-05-24,,2680,0,Kansas Geological Survey / KCC,0
-KS,15-189-30080,Sughrue 'A' 1,Sughrue 'A',1,Anadarko Petroleum Corporation,189,Stevens,PANOMA,37.275374,-101.443317,,,gas,active,well,,,2001-12-11,2001-12-18,,3030,0,Kansas Geological Survey / KCC,0
+KS,15-189-30080,SUGHRUE 'A' 1,SUGHRUE 'A',1,Anadarko Petroleum Corporation,189,Stevens,PANOMA GAS AREA,37.275408,-101.443243,,,gas,active,well,,,1966-06-08,1966-06-22,,3030,0,Kansas Geological Survey / KCC,0
 KS,15-189-30083,SMITH 'C' 1,SMITH 'C',1,Anadarko Production Co.,189,Stevens,PANOMA GAS AREA,37.268158,-101.443247,,,other,dry,plug,,,1966-05-12,1966-05-19,1966-05-23,2892,0,Kansas Geological Survey / KCC,0
 KS,15-189-30084,PARKER ESTATE UNIT 1-2 SWD,PARKER ESTATE UNIT,1-2 SWD,"Eiger Operating Company, LLC",189,Stevens,VOORHEES,37.073888,-101.277657,,,swd,active,swd,,,1985-06-10,1985-06-18,,6850,0,Kansas Geological Survey / KCC,0
 KS,15-189-30085,HOWELL 'B' 2,HOWELL 'B',2,"Pioneer Natural Resources USA, Inc.",189,Stevens,PANOMA GAS AREA,37.255393,-101.472996,,,gas,plugged,plug,,,1965-12-06,1966-01-04,2001-02-06,3030,0,Kansas Geological Survey / KCC,0

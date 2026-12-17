@@ -203,7 +203,7 @@ KS,15-003-01171,WEISS 'D' 18,WEISS 'D',18,"RJ Energy, LLC",003,Anderson,,38.2204
 KS,15-003-01172,POSS E-9,POSS,E-9,GLENN SUPPLY CO.,003,Anderson,,38.33068,-95.174983,,,other,dry,plug,,1964-08-10,,,1964-08-01,720,0,Kansas Geological Survey / KCC,0
 KS,15-003-01173,POSS P-8,POSS,P-8,HOME STAKE PRODUCITON CO,003,Anderson,,38.331507,-95.164511,,,unknown,unknown,oth,,1957-09-24,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-01174,POSS F-10,POSS,F-10,"RJ Energy, LLC",003,Anderson,,38.331249,-95.170911,,,oil,active,well,,,,,,751,0,Kansas Geological Survey / KCC,0
-KS,15-003-01175,POSS F-16,POSS,F-16,Iantha Resources LLC,003,Anderson,,38.327963,-95.17156,,,oil,plugged,plug,,,,,2015-12-11,662,0,Kansas Geological Survey / KCC,0
+KS,15-003-01175,POSS F-16,POSS,F-16,Town Oil Company Inc.,003,Anderson,,38.327963,-95.17156,,,injection,active,swd,,1957-09-24,1957-11-05,1957-11-07,,662,0,Kansas Geological Survey / KCC,0
 KS,15-003-01176,POSS F-12,POSS,F-12,"RJ Energy, LLC",003,Anderson,GARNETT SHOESTRING,38.330014,-95.171159,,,oil,active,well,,,,,,718,0,Kansas Geological Survey / KCC,0
 KS,15-003-01177,POSS I-11,POSS,I-11,"RJ Energy, LLC",003,Anderson,,38.330307,-95.168899,,,oil,active,well,,1957-10-11,1957-10-17,1957-10-18,,724,0,Kansas Geological Survey / KCC,0
 KS,15-003-01178,POSS H-12,POSS,H-12,Town Oil Company Inc.,003,Anderson,,38.329723,-95.16976,,,injection,plugged,plug,,1957-10-11,1957-10-22,1957-10-25,1996-01-01,707,0,Kansas Geological Survey / KCC,0
@@ -219,7 +219,7 @@ KS,15-003-01187,POSS G-17,POSS,G-17,HOME STAKE PRODUCTION CO,003,Anderson,,38.32
 KS,15-003-01188,POSS C-15,POSS,C-15,Iantha Resources LLC,003,Anderson,,38.328531,-95.17311,,,oil,plugged,plug,,1958-02-11,1958-01-08,1958-01-29,2015-12-11,696,0,Kansas Geological Survey / KCC,0
 KS,15-003-01189,POSS D-12,POSS,D-12,"RJ Energy, LLC",003,Anderson,GARNETT SHOESTRING,38.329997,-95.172295,,,oil,active,well,,,,,,724,0,Kansas Geological Survey / KCC,0
 KS,15-003-01190,POSS D-14,POSS,D-14,"RJ Energy, LLC",003,Anderson,GARNETT SHOESTRING,38.329165,-95.172479,,,oil,active,well,,,,,,715,0,Kansas Geological Survey / KCC,0
-KS,15-003-01191,POSS D-16,POSS,D-16,Iantha Resources LLC,003,Anderson,,38.327949,-95.172661,,,oil,plugged,plug,,,,,2015-12-11,680,0,Kansas Geological Survey / KCC,0
+KS,15-003-01191,POSS D-16,POSS,D-16,Town Oil Company Inc.,003,Anderson,,38.327949,-95.172661,,,injection,active,swd,,1958-02-11,1958-01-16,1958-01-18,,680,0,Kansas Geological Survey / KCC,0
 KS,15-003-01192,POSS E-11,POSS,E-11,Iantha Resources LLC,003,Anderson,,38.33048,-95.171545,,,oil,plugged,plug,,1958-02-11,1958-05-13,1958-05-15,2018-05-10,746,0,Kansas Geological Survey / KCC,0
 KS,15-003-01193,POSS I-13,POSS,I-13,"RJ Energy, LLC",003,Anderson,,38.329313,-95.168995,,,oil,active,well,,1958-02-11,1957-11-02,1957-11-04,,679,0,Kansas Geological Survey / KCC,0
 KS,15-003-01194,POSS G-11,POSS,G-11,"RJ Energy, LLC",003,Anderson,,38.330332,-95.170429,,,oil,active,well,,1958-02-14,1958-01-10,1958-01-13,,739,0,Kansas Geological Survey / KCC,0
@@ -1188,7 +1188,7 @@ KS,15-003-02166,BABBS W-2,BABBS,W-2,"RJ Energy, LLC",003,Anderson,,38.221977,-95
 KS,15-003-02167,BABBS 10,BABBS,10,"RJ Energy, LLC",003,Anderson,,38.221794,-95.145123,,,oil,plugged,plug,,,,,2011-10-18,650,0,Kansas Geological Survey / KCC,0
 KS,15-003-02168,BABBS W-12,BABBS,W-12,"RJ Energy, LLC",003,Anderson,,38.222131,-95.145741,,,oil,plugged,plug,,,,,2011-10-13,650,0,Kansas Geological Survey / KCC,0
 KS,15-003-02169,LOCKWOOD 12-K (101),LOCKWOOD,12-K (101),"McGown Drilling, Inc.",003,Anderson,,38.088055,-95.122588,,,oil,active,well,,,,,,740,0,Kansas Geological Survey / KCC,0
-KS,15-003-02170,LOCKWOOD 15,LOCKWOOD,15,"McGown Drilling, Inc.",003,Anderson,,38.086385,-95.118086,,,oil,active,well,,,,,,800,0,Kansas Geological Survey / KCC,0
+KS,15-003-02170,LOCKWOOD 15,LOCKWOOD,15,"McGown Drilling, Inc.",003,Anderson,,38.086385,-95.118086,,,oil,inactive,well,,,,,,796,0,Kansas Geological Survey / KCC,0
 KS,15-003-02171,LOCKWOOD 13-E,LOCKWOOD,13-E,"McGown Drilling, Inc.",003,Anderson,,38.084154,-95.118639,,,oil,active,well,,,,,,735,0,Kansas Geological Survey / KCC,0
 KS,15-003-02172,LITLE 3,LITLE,3,"JRC Oil Co., Inc.",003,Anderson,,38.273706,-95.09113,,,oil,active,well,,,,,,680,0,Kansas Geological Survey / KCC,0
 KS,15-003-02173,LITLE 'A' 4,LITLE 'A',4,"JRC Oil Co., Inc.",003,Anderson,,38.275348,-95.09006,,,oil,active,well,,,,,,700,0,Kansas Geological Survey / KCC,0
@@ -1734,12 +1734,12 @@ KS,15-003-02712,NORTH UNIT W-12,NORTH UNIT,W-12,"RJ Energy, LLC",003,Anderson,,3
 KS,15-003-02713,NORTH UNIT O-36,NORTH UNIT,O-36,"RJ Energy, LLC",003,Anderson,,38.251129,-95.096857,,,oil,plugged,plug,,,,,2026-09-21,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02714,NORTH UNIT W-17,NORTH UNIT,W-17,"RJ Energy, LLC",003,Anderson,,38.250866,-95.09834,,,oil,plugged,plug,,,,,2026-10-06,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02715,NORTH UNIT O-6,NORTH UNIT,O-6,"RJ Energy, LLC",003,Anderson,,38.250785,-95.098887,,,oil,plugged,plug,,,,,2026-09-22,1016,0,Kansas Geological Survey / KCC,0
-KS,15-003-02716,NORTH UNIT 21,NORTH UNIT,21,"RJ Energy, LLC",003,Anderson,,38.25159,-95.098894,,,oil,inactive,well,,,,,,1016,0,Kansas Geological Survey / KCC,0
-KS,15-003-02717,NORTH UNIT 10,NORTH UNIT,10,"RJ Energy, LLC",003,Anderson,,38.251179,-95.099352,,,oil,inactive,well,,,,,,1016,0,Kansas Geological Survey / KCC,0
-KS,15-003-02718,NORTH UNIT W-13,NORTH UNIT,W-13,"RJ Energy, LLC",003,Anderson,,38.25154,-95.099967,,,oil,inactive,well,,,,,,1016,0,Kansas Geological Survey / KCC,0
+KS,15-003-02716,NORTH UNIT 21,NORTH UNIT,21,"RJ Energy, LLC",003,Anderson,,38.25159,-95.098894,,,oil,plugged,plug,,,,,2026-11-12,1016,0,Kansas Geological Survey / KCC,0
+KS,15-003-02717,NORTH UNIT 10,NORTH UNIT,10,"RJ Energy, LLC",003,Anderson,,38.251179,-95.099352,,,oil,plugged,plug,,,,,2026-11-09,1016,0,Kansas Geological Survey / KCC,0
+KS,15-003-02718,NORTH UNIT W-13,NORTH UNIT,W-13,"RJ Energy, LLC",003,Anderson,,38.25154,-95.099967,,,oil,plugged,plug,,,,,2026-11-12,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02719,NORTH UNIT O-22,NORTH UNIT,O-22,"RJ Energy, LLC",003,Anderson,,38.251125,-95.100954,,,oil,plugged,plug,,,,,2026-09-28,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02720,NORTH UNIT 2,NORTH UNIT,2,"RJ Energy, LLC",003,Anderson,,38.250245,-95.10233,,,oil,plugged,plug,,,,,2026-09-23,1016,0,Kansas Geological Survey / KCC,0
-KS,15-003-02721,NORTH UNIT O-16,NORTH UNIT,O-16,"RJ Energy, LLC",003,Anderson,,38.250694,-95.099863,,,oil,inactive,well,,,,,,1016,0,Kansas Geological Survey / KCC,0
+KS,15-003-02721,NORTH UNIT O-16,NORTH UNIT,O-16,"RJ Energy, LLC",003,Anderson,,38.250694,-95.099863,,,oil,plugged,plug,,,,,2026-11-03,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02722,NORTH UNIT O-13,NORTH UNIT,O-13,"RJ Energy, LLC",003,Anderson,,38.249582,-95.09986,,,oil,plugged,plug,,,,,2026-09-16,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02723,NORTH UNIT O-2,NORTH UNIT,O-2,"RJ Energy, LLC",003,Anderson,,38.252228,-95.101477,,,oil,plugged,plug,,,,,2026-11-05,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02724,NORTH UNIT S-12,NORTH UNIT,S-12,"RJ Energy, LLC",003,Anderson,,38.251945,-95.099141,,,oil,plugged,plug,,,,,2026-09-25,1016,0,Kansas Geological Survey / KCC,0
@@ -1751,18 +1751,18 @@ KS,15-003-02729,NORTH UNIT W-20,NORTH UNIT,W-20,"RJ Energy, LLC",003,Anderson,,3
 KS,15-003-02730,NORTH UNIT O-10,NORTH UNIT,O-10,"RJ Energy, LLC",003,Anderson,,38.253962,-95.099818,,,oil,plugged,plug,,,,,2026-09-28,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02731,NORTH UNIT O-17,NORTH UNIT,O-17,"RJ Energy, LLC",003,Anderson,,38.253937,-95.100856,,,oil,plugged,plug,,,,,2026-10-06,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02732,NORTH UNIT W-19,NORTH UNIT,W-19,"RJ Energy, LLC",003,Anderson,,38.254746,-95.10039,,,oil,plugged,plug,,,,,2026-10-12,1016,0,Kansas Geological Survey / KCC,0
-KS,15-003-02733,NORTH UNIT O-7,NORTH UNIT,O-7,"RJ Energy, LLC",003,Anderson,,38.252544,-95.098496,,,oil,inactive,well,,,,,,1016,0,Kansas Geological Survey / KCC,0
+KS,15-003-02733,NORTH UNIT O-7,NORTH UNIT,O-7,"RJ Energy, LLC",003,Anderson,,38.252544,-95.098496,,,oil,plugged,plug,,,,,2026-11-04,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02734,NORTH UNIT O-12,NORTH UNIT,O-12,"RJ Energy, LLC",003,Anderson,,38.255094,-95.099292,,,oil,plugged,plug,,,,,2026-10-12,1016,0,Kansas Geological Survey / KCC,0
-KS,15-003-02735,NORTH UNIT O-20,NORTH UNIT,O-20,"RJ Energy, LLC",003,Anderson,,38.255123,-95.099863,,,oil,inactive,well,,,,,,1016,0,Kansas Geological Survey / KCC,0
+KS,15-003-02735,NORTH UNIT O-20,NORTH UNIT,O-20,"RJ Energy, LLC",003,Anderson,,38.255123,-95.099863,,,oil,plugged,plug,,,,,2026-11-09,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02736,NORTH UNIT W-16,NORTH UNIT,W-16,"RJ Energy, LLC",003,Anderson,,38.254366,-95.098831,,,oil,plugged,plug,,,,,2026-10-07,1016,0,Kansas Geological Survey / KCC,0
-KS,15-003-02737,NORTH UNIT OW-2,NORTH UNIT,OW-2,"RJ Energy, LLC",003,Anderson,,38.256819,-95.100479,,,oil,inactive,well,,,,,,1016,0,Kansas Geological Survey / KCC,0
-KS,15-003-02738,NORTH UNIT W-15,NORTH UNIT,W-15,"RJ Energy, LLC",003,Anderson,,38.256777,-95.099191,,,oil,inactive,well,,,,,,1016,0,Kansas Geological Survey / KCC,0
+KS,15-003-02737,NORTH UNIT OW-2,NORTH UNIT,OW-2,"RJ Energy, LLC",003,Anderson,,38.256819,-95.100479,,,oil,plugged,plug,,,,,2026-10-27,1016,0,Kansas Geological Survey / KCC,0
+KS,15-003-02738,NORTH UNIT W-15,NORTH UNIT,W-15,"RJ Energy, LLC",003,Anderson,,38.256777,-95.099191,,,oil,plugged,plug,,,,,2026-10-29,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02739,NORTH UNIT O-21,NORTH UNIT,O-21,"RJ Energy, LLC",003,Anderson,,38.257515,-95.100919,,,oil,plugged,plug,,,,,2026-10-22,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02740,NORTH UNIT 25,NORTH UNIT,25,"RJ Energy, LLC",003,Anderson,,38.257481,-95.102622,,,oil,plugged,plug,,,,,2026-10-26,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02741,NORTH UNIT O-18,NORTH UNIT,O-18,"RJ Energy, LLC",003,Anderson,,38.256519,-95.102255,,,oil,plugged,plug,,,,,2026-11-06,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02742,NORTH UNIT 26,NORTH UNIT,26,"RJ Energy, LLC",003,Anderson,,38.255559,-95.102643,,,oil,plugged,plug,,,,,2026-10-23,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02743,NORTH UNIT O-19,NORTH UNIT,O-19,"RJ Energy, LLC",003,Anderson,,38.254586,-95.102282,,,oil,plugged,plug,,,,,2026-11-02,1016,0,Kansas Geological Survey / KCC,0
-KS,15-003-02744,NORTH UNIT 24,NORTH UNIT,24,"RJ Energy, LLC",003,Anderson,,38.258718,-95.101078,,,oil,inactive,well,,,,,,1016,0,Kansas Geological Survey / KCC,0
+KS,15-003-02744,NORTH UNIT 24,NORTH UNIT,24,"RJ Energy, LLC",003,Anderson,,38.258718,-95.101078,,,oil,plugged,plug,,,,,2026-10-28,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02745,NORTH UNIT O-14,NORTH UNIT,O-14,"RJ Energy, LLC",003,Anderson,,38.258419,-95.102231,,,oil,plugged,plug,,,,,2026-10-22,1016,0,Kansas Geological Survey / KCC,0
 KS,15-003-02746,GADELMAN D-2,GADELMAN,D-2,"RJ Energy, LLC",003,Anderson,,38.230726,-95.127565,,,oil,plugged,plug,,,,,2026-01-09,600,0,Kansas Geological Survey / KCC,0
 KS,15-003-02747,GADELMAN B-3,GADELMAN,B-3,"RJ Energy, LLC",003,Anderson,,38.234332,-95.126357,,,oil,plugged,plug,,,,,2026-02-12,600,0,Kansas Geological Survey / KCC,0
@@ -1797,13 +1797,13 @@ KS,15-003-02775,WEST BROOKS UI-35,WEST BROOKS,UI-35,"Southern Star Central Gas P
 KS,15-003-02776,VIETJE LUEDK UI 3,VIETJE LUEDK,UI 3,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.110659,-95.319023,,,injection,plugged,plug,,,,1948-09-30,2026-06-24,825,0,Kansas Geological Survey / KCC,0
 KS,15-003-02777,HASTERT 2,HASTERT,2,Martin Oil Properties,003,Anderson,,38.30674,-95.148127,,,oil,plugged,plug,,,,,1996-06-26,750,0,Kansas Geological Survey / KCC,0
 KS,15-003-02778,HASTERT 3,HASTERT,3,Martin Oil Properties,003,Anderson,,38.306391,-95.148452,,,oil,plugged,plug,,,,,1997-01-07,750,0,Kansas Geological Survey / KCC,0
-KS,15-003-02779,NORTH UNIT OW-10,NORTH UNIT,OW-10,"RJ Energy, LLC",003,Anderson,,38.249093,-95.098543,,,oil,plugged,plug,,,,,2026-10-02,,0,Kansas Geological Survey / KCC,0
-KS,15-003-02780,NORTH UNIT OW-11,NORTH UNIT,OW-11,"RJ Energy, LLC",003,Anderson,,38.249512,-95.098102,,,oil,plugged,plug,,,,,2026-10-02,,0,Kansas Geological Survey / KCC,0
+KS,15-003-02779,NORTH UNIT OW-10,NORTH UNIT,OW-10,"RJ Energy, LLC",003,Anderson,,38.249093,-95.098543,,,oil,plugged,plug,,,,,2026-10-02,750,0,Kansas Geological Survey / KCC,0
+KS,15-003-02780,NORTH UNIT OW-11,NORTH UNIT,OW-11,"RJ Energy, LLC",003,Anderson,,38.249512,-95.098102,,,oil,plugged,plug,,,,,2026-10-02,750,0,Kansas Geological Survey / KCC,0
 KS,15-003-02781,NORTH UNIT OW-12,NORTH UNIT,OW-12,"RJ Energy, LLC",003,Anderson,,38.249294,-95.097708,,,oil,plugged,plug,,,,,2026-10-09,,0,Kansas Geological Survey / KCC,0
-KS,15-003-02782,SELANDER OW-1,SELANDER,OW-1,Not Confirmed,003,Anderson,,38.266648,-95.103875,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-003-02783,NORTH UNIT OW-14,NORTH UNIT,OW-14,Not Confirmed,003,Anderson,,38.256033,-95.10013,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-003-02782,SELANDER OW-1,SELANDER,OW-1,"RJ Energy, LLC",003,Anderson,,38.266648,-95.103875,,,oil,plugged,plug,,,,,2026-11-17,650,0,Kansas Geological Survey / KCC,0
+KS,15-003-02783,NORTH UNIT OW-14,NORTH UNIT,OW-14,"RJ Energy, LLC",003,Anderson,,38.256033,-95.10013,,,oil,plugged,plug,,,,,2026-11-11,,0,Kansas Geological Survey / KCC,0
 KS,15-003-02784,NORTH UNIT OW-15,NORTH UNIT,OW-15,"RJ Energy, LLC",003,Anderson,,38.255105,-95.101416,,,oil,plugged,plug,,,,,2026-10-29,,0,Kansas Geological Survey / KCC,0
-KS,15-003-02785,NORTH UNIT OW-16,NORTH UNIT,OW-16,Not Confirmed,003,Anderson,,38.25683,-95.100482,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-003-02785,NORTH UNIT OW-16,NORTH UNIT,OW-16,Not Confirmed,003,Anderson,,38.25683,-95.100482,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-02786,NORTH UNIT OW-20,NORTH UNIT,OW-20,Not Confirmed,003,Anderson,,38.252463,-95.099897,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-02787,NORTH UNIT 9W,NORTH UNIT,9W,Not Confirmed,003,Anderson,,38.247561,-95.102054,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-09396,NORTH WELDA O-52,NORTH WELDA,O-52,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.188386,-95.303621,,,injection,active,swd,,,,,,955,0,Kansas Geological Survey / KCC,0
@@ -2166,7 +2166,7 @@ KS,15-003-19419,NORTH WELDA 76,NORTH WELDA,76,"Southern Star Central Gas Pipelin
 KS,15-003-19420,NORTH WELDA 77,NORTH WELDA,77,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.193685,-95.307847,,,injection,active,swd,,,,,,935,0,Kansas Geological Survey / KCC,0
 KS,15-003-19422,NORTH WELDA 79,NORTH WELDA,79,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.19019,-95.303483,,,injection,active,swd,,,,,,950,0,Kansas Geological Survey / KCC,0
 KS,15-003-19424,NORTH WELDA 81,NORTH WELDA,81,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.183256,-95.296467,,,injection,active,swd,,,,,,946,0,Kansas Geological Survey / KCC,0
-KS,15-003-19425,NORTH WELDA STORAGE FIELD 82,NORTH WELDA STORAGE FIELD,82,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.180982,-95.294589,,,injection,plugged,plug,,,,,1999-07-15,958,0,Kansas Geological Survey / KCC,0
+KS,15-003-19425,NORTH WELDA STORAGE FIELD 82,NORTH WELDA STORAGE FIELD,82,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.180982,-95.294589,,,gas,active,well,,,,1954-10-14,,958,0,Kansas Geological Survey / KCC,0
 KS,15-003-19426,NORTH WELDA O-1,NORTH WELDA,O-1,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.215301,-95.34129,,,test,active,well,,,,,,908,0,Kansas Geological Survey / KCC,0
 KS,15-003-19427,NORTH WELDA O-2,NORTH WELDA,O-2,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.209398,-95.338593,,,test,active,well,,,,,,915,0,Kansas Geological Survey / KCC,0
 KS,15-003-19428,NORTH WELDA 3,NORTH WELDA,3,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.206809,-95.330018,,,injection,active,swd,,,,,,931,0,Kansas Geological Survey / KCC,0
@@ -2963,7 +2963,7 @@ KS,15-003-20236,Perkins 1,Perkins,1,DUNNE EQUITIES INC,003,Anderson,,38.389163,-
 KS,15-003-20237,ZWIENER 1,ZWIENER,1,"DUNNE EQUITIES, INC.",003,Anderson,GARNETT SHOESTRING,38.272935,-95.285076,,,other,dry,plug,,1973-08-27,1973-08-29,1973-09-01,1973-09-01,1520,0,Kansas Geological Survey / KCC,0
 KS,15-003-20238,GILES 1,GILES,1,DUNNE EQUITIES,003,Anderson,GRAVES,38.305083,-95.103288,,,oil,active,well,,1973-08-31,1973-09-04,1973-09-12,,1310,0,Kansas Geological Survey / KCC,0
 KS,15-003-20239,SMETHERS 1,SMETHERS,1,"DUNNE EQUITIES, INC.",003,Anderson,SELMA,38.131419,-95.105494,,,oil,active,well,,1973-09-05,1973-09-09,1973-09-12,,1320,0,Kansas Geological Survey / KCC,0
-KS,15-003-20240,HIGHBERGER 1,HIGHBERGER,1,REED CAMERON K,003,Anderson,,38.310988,-95.499833,,,oil,active,well,,1973-09-07,1973-10-24,1973-10-31,,1915,0,Kansas Geological Survey / KCC,0
+KS,15-003-20240,HIGHBERGER 1,HIGHBERGER,1,CAMERON K REED,003,Anderson,,38.310988,-95.499833,,,oil,active,well,,1973-09-07,1973-10-24,1973-10-31,,1915,0,Kansas Geological Survey / KCC,0
 KS,15-003-20241,SNOUFFER 1,SNOUFFER,1,DUNNE EQUITIES,003,Anderson,,38.102943,-95.450551,,,other,dry,plug,,1973-09-10,1973-09-14,1973-09-19,1973-09-30,1582,0,Kansas Geological Survey / KCC,0
 KS,15-003-20242,LOEWE 1,LOEWE,1,DUNNE EQUITIES,003,Anderson,,38.181497,-95.390079,,,oil,active,well,,1973-09-13,1973-09-20,1973-09-23,,1600,0,Kansas Geological Survey / KCC,0
 KS,15-003-20243,MILLER 'A' 104,MILLER 'A',104,"McGown Drilling, Inc.",003,Anderson,KINCAID,38.090617,-95.122611,,,oil,active,well,,1973-10-15,1973-11-20,1973-12-12,,799,0,Kansas Geological Survey / KCC,0
@@ -3278,7 +3278,7 @@ KS,15-003-20554,NORTH UNIT 22,NORTH UNIT,22,"RJ Energy, LLC",003,Anderson,,38.25
 KS,15-003-20555,NORTH UNIT 21,NORTH UNIT,21,"RJ Energy, LLC",003,Anderson,,38.253343,-95.101692,,,oil,active,well,,1977-03-17,,,,760,0,Kansas Geological Survey / KCC,0
 KS,15-003-20556,STIFFLER 3,STIFFLER,3,CALDWELL GLENN,003,Anderson,CENTERVILLE,38.225241,-95.082745,,,oil,active,well,,1977-03-21,1977-03-25,1977-03-26,,743,0,Kansas Geological Survey / KCC,0
 KS,15-003-20557,KATTENHORN NORTH 6,KATTENHORN NORTH,6,"Williams Gas Pipeline Central, Inc.",003,Anderson,,38.195416,-95.30145,,,oil,plugged,plug,,1977-03-23,,,2001-08-20,751,0,Kansas Geological Survey / KCC,0
-KS,15-003-20558,STIFFLER 4,STIFFLER,4,Triple L,003,Anderson,,38.213049,-95.084721,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-003-20558,STIFFLER 4,STIFFLER,4,Triple L,003,Anderson,,38.213049,-95.084721,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-20559,STIFFLER 5,STIFFLER,5,CALDWELL GLENN,003,Anderson,CENTERVILLE,38.22346,-95.08321,,,oil,active,well,,1977-03-29,1977-03-30,1977-03-31,,756,0,Kansas Geological Survey / KCC,0
 KS,15-003-20560,KIRK 14,KIRK,14,B & B Oil Recovery,003,Anderson,BUSH CITY SHOESTRING,38.223036,-95.219916,,,oil,active,well,,1977-04-01,1977-04-18,1977-06-15,,852,0,Kansas Geological Survey / KCC,0
 KS,15-003-20561,"JONES FARMS, INC 1","JONES FARMS, INC",1,BAL-CO DRILLING COMPANY,003,Anderson,,38.095944,-95.315371,,,oil,active,well,,1977-04-05,,,,315,0,Kansas Geological Survey / KCC,0
@@ -3560,19 +3560,19 @@ KS,15-003-20839,MILLER 'B' 46,MILLER 'B',46,RICHARD ENGINEERING COMPANY,003,Ande
 KS,15-003-20840,MILLER 'B' 47,MILLER 'B',47,"McGown Drilling, Inc.",003,Anderson,,38.096872,-95.127678,,,oil,active,well,,1978-12-20,,,,808,0,Kansas Geological Survey / KCC,0
 KS,15-003-20841,MILLER 'B' 48,MILLER 'B',48,"Veenker Resources, Inc.",003,Anderson,,38.097742,-95.124555,,,oil,plugged,plug,,1978-12-20,,,2018-12-12,775,0,Kansas Geological Survey / KCC,0
 KS,15-003-20842,MILLER 'B' 112-V,MILLER 'B',112-V,"Veenker Resources, Inc.",003,Anderson,,38.097788,-95.128136,,,injection,plugged,plug,,,,,2007-03-09,790,0,Kansas Geological Survey / KCC,0
-KS,15-003-20843,MILLER 'B' 116-T,MILLER 'B',116-T,"McGown Drilling, Inc.",003,Anderson,,38.096701,-95.123814,,,injection,active,swd,,,,,,790,0,Kansas Geological Survey / KCC,0
-KS,15-003-20844,MILLER 'B' 116-V,MILLER 'B',116-V,"McGown Drilling, Inc.",003,Anderson,,38.098658,-95.124297,,,injection,active,swd,,,,,,792,0,Kansas Geological Survey / KCC,0
+KS,15-003-20843,MILLER 'B' 116-T,MILLER 'B',116-T,"McGown Drilling, Inc.",003,Anderson,,38.096701,-95.123814,,,injection,active,swd,,,,,,818,0,Kansas Geological Survey / KCC,0
+KS,15-003-20844,MILLER 'B' 116-V,MILLER 'B',116-V,"McGown Drilling, Inc.",003,Anderson,,38.098658,-95.124297,,,injection,active,swd,,,,,,818,0,Kansas Geological Survey / KCC,0
 KS,15-003-20845,MILLER 'B' 52,MILLER 'B',52,"Veenker Resources, Inc.",003,Anderson,,38.099337,-95.125051,,,oil,plugged,plug,,1978-12-20,,,2024-02-27,775,0,Kansas Geological Survey / KCC,0
 KS,15-003-20846,MILLER 'B' 53,MILLER 'B',53,RICHARD ENGINEERING COMPANY,003,Anderson,,38.100241,-95.123993,,,oil,active,well,,1978-12-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-20847,MILLER 'B' 114-X,MILLER 'B',114-X,"Veenker Resources, Inc.",003,Anderson,,38.100197,-95.125638,,,injection,plugged,plug,,,,,2012-03-06,782,0,Kansas Geological Survey / KCC,0
-KS,15-003-20848,MILLER 'B' 112-X,MILLER 'B',112-X,"Veenker Resources, Inc.",003,Anderson,,38.104757,-95.126768,,,injection,plugged,plug,,,,,1997-03-14,,0,Kansas Geological Survey / KCC,0
+KS,15-003-20848,MILLER 'B' 55,MILLER 'B',55,"Veenker Resources, Inc.",003,Anderson,,38.100117,-95.126842,,,oil,plugged,plug,,,,1979-11-27,1997-03-14,825,0,Kansas Geological Survey / KCC,0
 KS,15-003-20849,MILLER 'B' 56,MILLER 'B',56,RICHARD ENGINEERING COMPANY,003,Anderson,,38.099823,-95.128795,,,oil,active,well,,1978-12-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-20850,MILLER 'B' 57,MILLER 'B',57,"Veenker Resources, Inc.",003,Anderson,,38.101297,-95.124874,,,oil,plugged,plug,,1978-12-20,,,2023-04-20,793,0,Kansas Geological Survey / KCC,0
 KS,15-003-20851,MILLER 'B' 58,MILLER 'B',58,"Veenker Resources, Inc.",003,Anderson,,38.101213,-95.126327,,,oil,plugged,plug,,1978-12-20,,,2023-04-20,795,0,Kansas Geological Survey / KCC,0
 KS,15-003-20852,MILLER 'B' 59,MILLER 'B',59,"Veenker Resources, Inc.",003,Anderson,,38.101116,-95.12815,,,oil,plugged,plug,,1978-12-20,,,2023-04-20,777,0,Kansas Geological Survey / KCC,0
 KS,15-003-20853,MILLER 'B' 60,MILLER 'B',60,RICHARD ENGINEERING COMPANY,003,Anderson,,38.100925,-95.129818,,,oil,active,well,,1978-12-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-20854,MILLER 'B' 61,MILLER 'B',61,RICHARD ENGINEERING COMPANY,003,Anderson,,38.102407,-95.12326,,,oil,active,well,,1978-12-20,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-003-20855,MILLER 'B' 114-Z,MILLER 'B',114-Z,"McGown Drilling, Inc.",003,Anderson,,38.102442,-95.125464,,,injection,active,swd,,,,,,796,0,Kansas Geological Survey / KCC,0
+KS,15-003-20855,MILLER 'B' 114-Z,MILLER 'B',114-Z,"McGown Drilling, Inc.",003,Anderson,,38.102442,-95.125464,,,injection,active,swd,,,,,,818,0,Kansas Geological Survey / KCC,0
 KS,15-003-20856,MILLER 'B' 63,MILLER 'B',63,RICHARD ENGINEERING COMPANY,003,Anderson,,38.102287,-95.127222,,,oil,active,well,,1978-12-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-20857,MILLER 'B' 64,MILLER 'B',64,RICHARD ENGINEERING COMPANY,003,Anderson,,38.102158,-95.129101,,,oil,active,well,,1978-12-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-20858,B. BAIN TRACT 1 1,B. BAIN TRACT 1,1,"JAMES E RUSSELL PETROLEUM, INC.",003,Anderson,,38.056101,-95.30133,,,oil,active,well,,1979-01-29,,,,,0,Kansas Geological Survey / KCC,0
@@ -3972,7 +3972,7 @@ KS,15-003-21252,HERMRECK 3,HERMRECK,3,"SHOMOR DRILLING, INC.",003,Anderson,,38.2
 KS,15-003-21253,HERMRECK 2,HERMRECK,2,SHOMOR GAS & OIL CORP.,003,Anderson,,38.282014,-95.271097,,,oil,active,well,,1981-01-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-21254,HERMRECK 4,HERMRECK,4,SHOMOR GAS & OIL CORP.,003,Anderson,,38.282014,-95.271097,,,oil,active,well,,1981-01-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-21255,WHITE 4,WHITE,4,SHOMOR GAS & OIL CORP.,003,Anderson,,38.286447,-95.267029,,,oil,plugged,plug,,1981-01-14,,,1991-03-15,760,0,Kansas Geological Survey / KCC,0
-KS,15-003-21256,WHITE 5,WHITE,5,SHOMOR GAS & OIL CORP.,003,Anderson,,38.286443,-95.265984,,,oil,plugged,plug,,1981-01-14,1981-01-27,1981-02-25,1991-03-01,1050,0,Kansas Geological Survey / KCC,0
+KS,15-003-21256,WHITE 5,WHITE,5,Colt Energy Inc,003,Anderson,,38.286443,-95.265984,,,injection,plugged,plug,,,,,1991-03-15,,0,Kansas Geological Survey / KCC,0
 KS,15-003-21257,WHITE 6,WHITE,6,SHOMOR GAS & OIL CORP.,003,Anderson,,38.287271,-95.267029,,,oil,plugged,plug,,1981-01-14,,1981-02-17,1991-03-15,660,0,Kansas Geological Survey / KCC,0
 KS,15-003-21258,BAILEY 3,BAILEY,3,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.170228,-95.317059,,,oil,plugged,plug,,1981-01-12,,,2013-10-10,728,0,Kansas Geological Survey / KCC,0
 KS,15-003-21259,BAILEY 4,BAILEY,4,A.W. BRECHEISEN OIL CO.,003,Anderson,,38.177602,-95.333585,,,oil,active,well,,1981-01-12,,,,,0,Kansas Geological Survey / KCC,0
@@ -4585,7 +4585,7 @@ KS,15-003-21871,STRICKLER NORTH 1,STRICKLER NORTH,1,H.B.C. OIL COMPANY,003,Ander
 KS,15-003-21872,ALPERT 1,ALPERT,1,K K PRODUCTION,003,Anderson,GARNETT SHOESTRING,38.259752,-95.285586,,,oil,active,well,,1982-03-11,1983-03-20,1983-04-01,,922,0,Kansas Geological Survey / KCC,0
 KS,15-003-21873,PATTON 16,PATTON,16,"RJ Energy, LLC",003,Anderson,,38.206297,-95.089463,,,oil,plugged,plug,,1982-03-15,,,2019-05-13,776,0,Kansas Geological Survey / KCC,0
 KS,15-003-21874,PATTON 17,PATTON,17,"RJ Energy, LLC",003,Anderson,,38.21133,-95.085929,,,oil,plugged,plug,,1982-03-15,,,2014-04-03,791,0,Kansas Geological Survey / KCC,0
-KS,15-003-21875,CALDWELL ENTERPRISES (SELANDERS) 1,CALDWELL ENTERPRISES (SELANDERS),1,"RJ Energy, LLC",003,Anderson,,38.266652,-95.102938,,,oil,inactive,well,,1982-03-15,,,,790,0,Kansas Geological Survey / KCC,0
+KS,15-003-21875,CALDWELL ENTERPRISES (SELANDERS) 1,CALDWELL ENTERPRISES (SELANDERS),1,"RJ Energy, LLC",003,Anderson,,38.266652,-95.102938,,,oil,plugged,plug,,1982-03-15,,,2026-11-16,790,0,Kansas Geological Survey / KCC,0
 KS,15-003-21876,NORTH UNIT 46,NORTH UNIT,46,"RJ Energy, LLC",003,Anderson,,38.255474,-95.100558,,,oil,active,well,,1982-03-15,,,,755,0,Kansas Geological Survey / KCC,0
 KS,15-003-21877,ROBERT BARNETT SR. 3,ROBERT BARNETT SR.,3,LORAINE CLEAVER,003,Anderson,,38.121242,-95.337718,,,other,dry,plug,,1982-03-15,,,1982-04-01,881,0,Kansas Geological Survey / KCC,0
 KS,15-003-21878,ROBERT BARNETT SR. 4,ROBERT BARNETT SR.,4,"Cleaver, Loraine G. (deceased) Estate",003,Anderson,,38.121785,-95.340766,,,oil,plugged,plug,,1982-03-15,,1982-03-21,2001-06-11,1041,0,Kansas Geological Survey / KCC,0
@@ -4594,8 +4594,8 @@ KS,15-003-21880,BENJAMIN 3,BENJAMIN,3,"Southern Star Central Gas Pipeline, Inc."
 KS,15-003-21881,HILL 2,HILL,2,K-K PRODUCTION,003,Anderson,,38.260605,-95.295089,,,oil,active,well,,1982-03-17,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-21882,KANE 1,KANE,1,K-K PRODUCTION,003,Anderson,,38.262409,-95.285852,,,oil,active,well,,1982-03-17,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-21883,CROSS-ELLIOTT 20,CROSS-ELLIOTT,20,CROSS-ELLIOTT,003,Anderson,,38.195693,-95.328566,,,oil,active,well,,1982-03-23,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-003-21884,CALDWELL ENTERPRISES (SELANDER) 2,CALDWELL ENTERPRISES (SELANDER),2,"RJ Energy, LLC",003,Anderson,,38.266494,-95.104221,,,oil,inactive,well,,1982-03-29,,,,797,0,Kansas Geological Survey / KCC,0
-KS,15-003-21885,CALDWELL ENTERPRISES (SELANDER) 3,CALDWELL ENTERPRISES (SELANDER),3,"RJ Energy, LLC",003,Anderson,,38.267594,-95.102749,,,oil,inactive,well,,1982-03-29,,,,669,0,Kansas Geological Survey / KCC,0
+KS,15-003-21884,CALDWELL ENTERPRISES (SELANDER) 2,CALDWELL ENTERPRISES (SELANDER),2,"RJ Energy, LLC",003,Anderson,,38.266494,-95.104221,,,oil,plugged,plug,,1982-03-29,,,2026-11-16,797,0,Kansas Geological Survey / KCC,0
+KS,15-003-21885,CALDWELL ENTERPRISES (SELANDER) 3,CALDWELL ENTERPRISES (SELANDER),3,"RJ Energy, LLC",003,Anderson,,38.267594,-95.102749,,,oil,plugged,plug,,1982-03-29,,,2026-11-16,669,0,Kansas Geological Survey / KCC,0
 KS,15-003-21886,PATTON 18,PATTON,18,"RJ Energy, LLC",003,Anderson,,38.210712,-95.087545,,,oil,plugged,plug,,1982-03-29,,,2014-04-01,794,0,Kansas Geological Survey / KCC,0
 KS,15-003-21887,RUGG 1,RUGG,1,AUSTIN RUGG,003,Anderson,,38.273767,-95.098153,,,other,dry,plug,,1982-03-31,,,1982-06-01,650,0,Kansas Geological Survey / KCC,0
 KS,15-003-21888,BABCOCK 1,BABCOCK,1,SHO-MOR GAS & OIL CORPORATION,003,Anderson,,38.165792,-95.330346,,,other,dry,plug,,1982-03-31,,,1982-04-01,850,0,Kansas Geological Survey / KCC,0
@@ -4770,7 +4770,7 @@ KS,15-003-22063,NICHOLS 1,NICHOLS,1,"H.B.C. Oil, Inc.",003,Anderson,,38.171494,-
 KS,15-003-22065,SHIELDS 1,SHIELDS,1,"H.B.C. Oil, Inc.",003,Anderson,,38.095743,-95.299688,,,other,dry,plug,,1982-09-22,,,1982-09-01,923,0,Kansas Geological Survey / KCC,0
 KS,15-003-22066,MORGAN 1,MORGAN,1,"Bauer Oil Investment, LLC",003,Anderson,Garnett Shoestring,38.310482,-95.149046,,,oil,plugged,plug,,1982-09-24,1982-10-05,1982-10-09,2024-04-22,784,0,Kansas Geological Survey / KCC,0
 KS,15-003-22067,GARRISON 3,GARRISON,3,BELLWETHER EXPLORATION CO.,003,Anderson,,38.122743,-95.10668,,,oil,plugged,plug,,1982-09-24,,1982-10-01,1986-03-01,785,0,Kansas Geological Survey / KCC,0
-KS,15-003-22068,CHARLES W. GARRISON 4,CHARLES W. GARRISON,4,Siesta Oil Company,003,Anderson,,38.115879,-95.111345,,,oil,active,well,,1984-02-13,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-003-22068,CHARLES W. GARRISON 4,CHARLES W. GARRISON,4,Bellwether Exploration Company,003,Anderson,,38.115879,-95.111345,,,oil,active,well,,1982-09-24,,1982-09-29,,775,0,Kansas Geological Survey / KCC,0
 KS,15-003-22069,KANE 4,KANE,4,Blaufuss Oil LLC,003,Anderson,,38.259642,-95.285594,,,oil,active,well,,1982-09-24,,,,771,0,Kansas Geological Survey / KCC,0
 KS,15-003-22070,KANE 5,KANE,5,MILTON J. KENT,003,Anderson,,38.259649,-95.284569,,,other,dry,plug,,1982-09-29,,,1982-10-01,1086,0,Kansas Geological Survey / KCC,0
 KS,15-003-22071,CHARLES W. GARRISON 5,CHARLES W. GARRISON,5,Bellwether Exploration Company,003,Anderson,,38.120409,-95.110128,,,oil,plugged,plug,,1982-09-30,,1982-10-05,1986-03-01,945,0,Kansas Geological Survey / KCC,0
@@ -5346,7 +5346,7 @@ KS,15-003-22646,CLEM MCGHEE 17-INJ,CLEM MCGHEE,17-INJ,"Phoenix Kansas Energy, LL
 KS,15-003-22647,CLEM MCGHEE 18-INJ,CLEM MCGHEE,18-INJ,McFadden Oil Co.,003,Anderson,COLONY-WELDA,38.057381,-95.311448,,,injection,active,swd,,1985-06-06,1985-08-29,1985-10-02,,775,0,Kansas Geological Survey / KCC,0
 KS,15-003-22648,ELLIOTT 22,ELLIOTT,22,"Williams Gas Pipeline Central, Inc.",003,Anderson,,38.19517,-95.332203,,,injection,plugged,plug,,1985-06-12,,,1998-10-20,817,0,Kansas Geological Survey / KCC,0
 KS,15-003-22649,ELLIOTT 23,ELLIOTT,23,"Williams Gas Pipeline Central, Inc.",003,Anderson,,38.196045,-95.333028,,,injection,plugged,plug,,1985-06-12,1985-07-23,,1998-10-20,813,0,Kansas Geological Survey / KCC,0
-KS,15-003-22650,BALL 8,BALL,8,Cross and Cross,003,Anderson,WELDA NW,38.195785,-95.334347,,,injection,plugged,plug,,1985-06-12,,,2001-06-28,808,0,Kansas Geological Survey / KCC,0
+KS,15-003-22650,BALL 8,BALL,8,"Williams Gas Pipeline Central, Inc.",003,Anderson,,38.195785,-95.334347,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-003-22651,COOPER 21,COOPER,21,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,,38.122566,-95.312979,,,injection,plugged,plug,,,1985-06-25,,2009-11-03,847,0,Kansas Geological Survey / KCC,0
 KS,15-003-22652,MCGEE 5,MCGEE,5,CHAZ OIL CORP.,003,Anderson,,38.06852,-95.083192,,,unknown,drilling,well,,,1986-06-25,,,,0,Kansas Geological Survey / KCC,1
 KS,15-003-22653,COOPER 23,COOPER,23,"Ozark Resources, Inc.",003,Anderson,,38.123765,-95.312877,,,oil,plugged,plug,,1985-06-20,,,2009-10-28,865,0,Kansas Geological Survey / KCC,0
@@ -5486,7 +5486,7 @@ KS,15-003-22791,WILSON-MELCHER 'C' 8,WILSON-MELCHER 'C',8,"RJ Energy, LLC",003,A
 KS,15-003-22792,WHETSTONE 3,WHETSTONE,3,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.222638,-95.277358,,,oil,active,well,,1987-04-16,1987-04-18,1987-04-30,,865,0,Kansas Geological Survey / KCC,0
 KS,15-003-22793,HILL 1,HILL,1,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.228081,-95.142123,,,oil,plugged,plug,,1987-04-17,1987-05-12,1987-05-13,2012-09-11,682,0,Kansas Geological Survey / KCC,0
 KS,15-003-22794,HILL 2,HILL,2,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.226651,-95.144426,,,oil,plugged,plug,,1987-04-17,1987-05-14,1987-05-15,2024-03-01,793,0,Kansas Geological Survey / KCC,0
-KS,15-003-22795,HILL 3,HILL,3,"RJ Energy, LLC",003,Anderson,,38.225137,-95.147336,,,injection,inactive,swd,,,2026-04-27,2026-04-27,,712,0,Kansas Geological Survey / KCC,1
+KS,15-003-22795,HILL 3,HILL,3,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225137,-95.147336,,,oil,active,well,,1987-04-17,1987-05-18,1987-08-13,,712,0,Kansas Geological Survey / KCC,0
 KS,15-003-22796,WHETSTONE 4,WHETSTONE,4,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.222036,-95.273689,,,oil,plugged,plug,,1987-04-20,1987-04-20,1987-04-30,1973-08-01,864,0,Kansas Geological Survey / KCC,0
 KS,15-003-22797,WHETSTONE 5,WHETSTONE,5,"RJ Energy, LLC",003,Anderson,,38.221704,-95.277327,,,injection,active,swd,,,2025-07-30,2025-07-30,,866,0,Kansas Geological Survey / KCC,1
 KS,15-003-22798,WHETSTONE 6,WHETSTONE,6,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.223456,-95.271092,,,oil,active,well,,1987-04-23,1987-08-04,1987-09-01,,843,0,Kansas Geological Survey / KCC,0
@@ -5701,7 +5701,7 @@ KS,15-003-23007,IOWA COLLEGE 5,IOWA COLLEGE,5,"RJ Energy, LLC",003,Anderson,BUSH
 KS,15-003-23008,IOWA COLLEGE 6,IOWA COLLEGE,6,"RJ Energy, LLC",003,Anderson,,38.217032,-95.167206,,,injection,active,swd,,,,,,755,0,Kansas Geological Survey / KCC,0
 KS,15-003-23009,ODAFFER 1,ODAFFER,1,KENT OIL,003,Anderson,BUSH CITY SHOESTRING,38.222621,-95.180882,,,other,dry,plug,,,1989-07-24,1989-07-25,1989-07-25,804,0,Kansas Geological Survey / KCC,0
 KS,15-003-23010,BABBS 3,BABBS,3,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.219913,-95.142129,,,oil,plugged,plug,,,1989-07-09,1989-07-10,2009-05-18,692,0,Kansas Geological Survey / KCC,0
-KS,15-003-23011,BABBS 4,BABBS,4,"RJ Energy, LLC",003,Anderson,,38.220888,-95.141158,,,injection,active,swd,,,2024-04-25,2024-04-25,,667,0,Kansas Geological Survey / KCC,1
+KS,15-003-23011,BABBS 4,BABBS,4,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.220888,-95.141158,,,oil,active,well,,,1989-07-11,1989-07-12,,667,0,Kansas Geological Survey / KCC,0
 KS,15-003-23012,JCB UNIT 1 16,JCB UNIT 1,16,Colt Energy Inc,003,Anderson,,38.10538,-95.331725,,,oil,active,well,,,2000-10-20,2000-10-20,,903,0,Kansas Geological Survey / KCC,0
 KS,15-003-23013,JCB UNIT 1 17,JCB UNIT 1,17,Colt Energy Inc,003,Anderson,COLONY-WELDA,38.10623,-95.334825,,,oil,active,well,,,1989-10-28,1989-11-07,,910,0,Kansas Geological Survey / KCC,0
 KS,15-003-23014,JCB 18,JCB,18,Colt Energy Inc,003,Anderson,COLONY-WELDA,38.104538,-95.336361,,,oil,active,well,,,1989-07-11,1989-07-14,,910,0,Kansas Geological Survey / KCC,0
@@ -5810,7 +5810,7 @@ KS,15-003-23129,Martin 1,Martin,1,McFadden Oil Co.,003,Anderson,COLONY,38.108139
 KS,15-003-23130,MARTIN 2,MARTIN,2,McFadden Oil Co.,003,Anderson,COLONY-WELDA,38.108928,-95.35453,,,oil,active,well,,1990-09-19,1990-09-24,1990-10-11,,920,0,Kansas Geological Survey / KCC,0
 KS,15-003-23131,MATZ 1,MATZ,1,Adams Oil,003,Anderson,COLONY-WELDA,38.111883,-95.371693,,,oil,plugged,plug,,1990-09-19,1990-12-03,1990-12-06,1990-12-06,890,0,Kansas Geological Survey / KCC,0
 KS,15-003-23132,MATZ 3,MATZ,3,Adams Oil,003,Anderson,COLONY-WELDA,38.115912,-95.381416,,,other,dry,plug,,1990-09-19,1990-12-06,1990-12-08,1990-12-10,925,0,Kansas Geological Survey / KCC,0
-KS,15-003-23133,KARHOFF 1,KARHOFF,1,"RJ Energy, LLC",003,Anderson,,38.23433,-95.126948,,,injection,inactive,swd,,,2026-03-15,2026-03-15,,700,0,Kansas Geological Survey / KCC,1
+KS,15-003-23133,KARHOFF 1,KARHOFF,1,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.23433,-95.126948,,,oil,active,well,,1990-09-20,1990-10-02,1990-10-03,,700,0,Kansas Geological Survey / KCC,0
 KS,15-003-23134,IOWA COLLEGE 9,IOWA COLLEGE,9,"RJ Energy, LLC",003,Anderson,,38.217432,-95.168615,,,injection,active,swd,,,,,,747,0,Kansas Geological Survey / KCC,0
 KS,15-003-23135,CRAIG 2-90,CRAIG,2-90,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.279413,-95.073196,,,oil,plugged,plug,,1990-09-21,1990-10-10,1990-10-16,2021-05-13,1100,0,Kansas Geological Survey / KCC,0
 KS,15-003-23136,CRAIG 3-90,CRAIG,3-90,"RJ Energy, LLC",003,Anderson,,38.278887,-95.073862,,,oil,plugged,plug,,,,,2021-05-13,1100,0,Kansas Geological Survey / KCC,0
@@ -5907,7 +5907,7 @@ KS,15-003-23272,KITTLE 18,KITTLE,18,"RJ Energy, LLC",003,Anderson,,38.243663,-95
 KS,15-003-23273,KITTLE 19,KITTLE,19,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.243623,-95.112529,,,oil,active,well,,1990-12-05,1990-12-10,1990-12-17,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-23274,CONLEY A-4,CONLEY,A-4,"Conley, Harry",003,Anderson,COLONY-WELDA,38.093617,-95.353673,,,oil,active,well,,1990-12-05,1990-12-05,1990-12-23,,890,0,Kansas Geological Survey / KCC,0
 KS,15-003-23275,GADELMAN 'A' 1,GADELMAN 'A',1,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.230636,-95.13258,,,oil,active,well,,1991-02-05,1991-02-05,1991-02-05,,680,0,Kansas Geological Survey / KCC,0
-KS,15-003-23276,GADLEMAN 2,GADLEMAN,2,"RJ Energy, LLC",003,Anderson,,38.230659,-95.128171,,,injection,inactive,swd,,,2026-07-01,2026-07-01,,680,0,Kansas Geological Survey / KCC,1
+KS,15-003-23276,GADELMAN 2,GADELMAN,2,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.230659,-95.128171,,,oil,active,well,,1990-12-07,1990-12-18,1991-02-05,,680,0,Kansas Geological Survey / KCC,0
 KS,15-003-23277,SCULLY A 6,SCULLY A,6,McFadden Oil Co.,003,Anderson,COLONY-WELDA,38.099489,-95.353447,,,oil,active,well,,1990-12-10,1990-12-11,1990-12-27,,900,0,Kansas Geological Survey / KCC,0
 KS,15-003-23279,CONLEY A-5,CONLEY,A-5,"Conley, Harry",003,Anderson,COLONY-WELDA,38.092717,-95.35371,,,oil,active,well,,1990-12-11,1990-12-11,1990-12-16,,890,0,Kansas Geological Survey / KCC,0
 KS,15-003-23282,WATSON 3,WATSON,3,"Russell, James E. Petroleum, Inc.",003,Anderson,COLONY-WELDA,38.092506,-95.363961,,,other,dry,plug,,1990-12-12,1990-12-12,1990-12-20,1990-12-20,1002,0,Kansas Geological Survey / KCC,0
@@ -5970,9 +5970,9 @@ KS,15-003-23345,MCGEE 13-INJ,MCGEE,13-INJ,"JTC Oil, Inc.",003,Anderson,BLUE MOUN
 KS,15-003-23353,WATSON 7,WATSON,7,"Russell, James E. Petroleum, Inc.",003,Anderson,COLONY-WELDA,38.09591,-95.367681,,,other,dry,plug,,1991-03-06,1991-03-06,1991-03-15,1991-03-15,1187,0,Kansas Geological Survey / KCC,0
 KS,15-003-23354,WARE 'O' 7,WARE 'O',7,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225399,-95.187181,,,oil,plugged,plug,,1991-03-08,1991-03-11,1991-03-14,2012-10-24,880,0,Kansas Geological Survey / KCC,0
 KS,15-003-23355,GADELMAN 14,GADELMAN,14,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.23288,-95.126396,,,oil,active,well,,1991-03-08,1991-03-15,1991-03-20,,690,0,Kansas Geological Survey / KCC,0
-KS,15-003-23356,GADLEMAN 15,GADLEMAN,15,"RJ Energy, LLC",003,Anderson,,38.231713,-95.126431,,,injection,inactive,swd,,,2026-07-01,2026-07-01,,680,0,Kansas Geological Survey / KCC,1
+KS,15-003-23356,GADELMAN 15,GADELMAN,15,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.231713,-95.126431,,,oil,active,well,,1991-03-08,1991-03-20,1991-03-21,,680,0,Kansas Geological Survey / KCC,0
 KS,15-003-23357,GADELMAN 16,GADELMAN,16,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.231868,-95.126969,,,oil,active,well,,1991-03-08,1991-03-21,1991-03-22,,690,0,Kansas Geological Survey / KCC,0
-KS,15-003-23358,GADLEMAN 17,GADLEMAN,17,"RJ Energy, LLC",003,Anderson,,38.231855,-95.129319,,,injection,inactive,swd,,,2026-07-01,2026-07-01,,680,0,Kansas Geological Survey / KCC,1
+KS,15-003-23358,GADELMAN 17,GADELMAN,17,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.231855,-95.129319,,,oil,active,well,,1991-03-08,1991-03-14,1991-03-18,,680,0,Kansas Geological Survey / KCC,0
 KS,15-003-23359,PRACHT 2,PRACHT,2,"J.C.B. Resources, Inc.",003,Anderson,,38.243632,-95.407356,,,other,dry,plug,,1991-03-11,1991-03-12,1991-03-14,1991-03-14,922,0,Kansas Geological Survey / KCC,0
 KS,15-003-23360,KNOEPPEL 1-91,KNOEPPEL,1-91,Laymon Oil Company,003,Anderson,COLONY-WELDA,38.082601,-95.350197,,,oil,plugged,plug,,1991-03-11,1991-04-01,1991-04-09,1991-04-09,860,0,Kansas Geological Survey / KCC,0
 KS,15-003-23362,CONLEY A-7,CONLEY,A-7,"Conley, Harry",003,Anderson,COLONY-WELDA,38.091001,-95.353728,,,oil,inactive,well,,1991-03-13,1991-03-19,1991-03-29,,850,0,Kansas Geological Survey / KCC,0
@@ -6114,7 +6114,7 @@ KS,15-003-23517,MILWARD 1,MILWARD,1,Texas Industries,003,Anderson,,38.099142,-95
 KS,15-003-23518,ROOK UNIT 1 C-9,ROOK UNIT 1,C-9,"Russell, James E. Petroleum, Inc.",003,Anderson,,38.112851,-95.320934,,,oil,active,orphan,,1991-09-25,1991-09-30,,,900,0,Kansas Geological Survey / KCC,0
 KS,15-003-23519,KARHOFF 2,KARHOFF,2,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.233495,-95.121937,,,oil,active,well,,1991-09-27,1991-10-01,1991-10-02,,700,0,Kansas Geological Survey / KCC,0
 KS,15-003-23520,KARHOFF 3,KARHOFF,3,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.236713,-95.125669,,,oil,active,well,,1991-09-27,1991-10-02,1991-10-03,,690,0,Kansas Geological Survey / KCC,0
-KS,15-003-23521,KARHOFF 1,KARHOFF,1,"RJ Energy, LLC",003,Anderson,,38.230896,-95.124034,,,injection,inactive,swd,,,2026-03-15,2026-03-15,,680,0,Kansas Geological Survey / KCC,1
+KS,15-003-23521,KARHOFF 1,KARHOFF,1,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.230896,-95.124034,,,oil,active,well,,1991-09-27,1991-09-30,1991-10-14,,680,0,Kansas Geological Survey / KCC,0
 KS,15-003-23522,ADAMS 'A' 1,ADAMS 'A',1,"Pryor Oil Co., Inc.",003,Anderson,COLONY-WELDA,38.166697,-95.275668,,,oil,plugged,plug,,1991-09-27,1991-10-18,1991-10-23,1996-04-09,1015,0,Kansas Geological Survey / KCC,0
 KS,15-003-23523,CUNNINGHAM 7,CUNNINGHAM,7,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,COLONY-WELDA,38.117781,-95.313212,,,oil,plugged,plug,,1991-09-27,1991-10-07,1991-10-18,2009-11-06,883,0,Kansas Geological Survey / KCC,0
 KS,15-003-23524,KITTLE 15,KITTLE,15,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.241263,-95.113649,,,oil,active,well,,1991-09-30,1991-10-10,1992-02-05,,694,0,Kansas Geological Survey / KCC,0
@@ -6126,7 +6126,7 @@ KS,15-003-23530,COLE 1,COLE,1,"Pryor Oil Co., Inc.",003,Anderson,,38.155308,-95.
 KS,15-003-23531,RENYER 1,RENYER,1,"Pryor Oil Co., Inc.",003,Anderson,,38.184354,-95.475854,,,other,dry,plug,,1991-10-02,1991-11-15,1991-11-25,1991-11-25,1351,0,Kansas Geological Survey / KCC,0
 KS,15-003-23532,Dieker 1,Dieker,1,"Pryor Oil Co., Inc.",003,Anderson,,38.202506,-95.505306,,,other,dry,plug,,1991-10-02,1991-11-26,1991-12-04,1991-12-04,1060,0,Kansas Geological Survey / KCC,0
 KS,15-003-23533,KARHOFF 5,KARHOFF,5,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.236805,-95.124582,,,oil,active,well,,1991-10-03,1991-10-08,1991-10-09,,710,0,Kansas Geological Survey / KCC,0
-KS,15-003-23534,KARHOFF 4,KARHOFF,4,"RJ Energy, LLC",003,Anderson,,38.236555,-95.122344,,,injection,inactive,swd,,,2026-03-15,2026-03-15,,700,0,Kansas Geological Survey / KCC,1
+KS,15-003-23534,KARHOFF 4,KARHOFF,4,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.236555,-95.122344,,,oil,active,well,,1991-10-03,1991-10-07,1991-10-08,,700,0,Kansas Geological Survey / KCC,0
 KS,15-003-23535,KARHOFF 6,KARHOFF,6,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.231985,-95.122457,,,oil,active,well,,1991-10-03,1991-10-09,1991-10-10,,700,0,Kansas Geological Survey / KCC,0
 KS,15-003-23536,E. POWELL 1-91,E. POWELL,1-91,Laymon Oil Company,003,Anderson,COLONY-WELDA,38.100013,-95.308045,,,other,dry,plug,,1991-10-04,1991-10-08,1991-10-14,1991-10-14,860,0,Kansas Geological Survey / KCC,0
 KS,15-003-23537,KARHOFF 7,KARHOFF,7,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.235859,-95.126386,,,oil,active,well,,1991-10-04,1991-10-10,1991-10-11,,700,0,Kansas Geological Survey / KCC,0
@@ -6159,9 +6159,9 @@ KS,15-003-23572,ROSELL 15,ROSELL,15,"RJ Energy, LLC",003,Anderson,,38.250192,-95
 KS,15-003-23573,ROSELLE 10,ROSELLE,10,"RJ Energy, LLC",003,Anderson,,38.247472,-95.111101,,,oil,plugged,plug,,1991-10-28,1991-10-30,,2024-01-30,795,0,Kansas Geological Survey / KCC,0
 KS,15-003-23574,WILSON 10-91,WILSON,10-91,"Laymon Oil II, LLC",003,Anderson,COLONY-WELDA,38.088012,-95.350678,,,oil,plugged,plug,,1991-10-29,1991-10-29,1991-10-30,2004-05-03,900,0,Kansas Geological Survey / KCC,0
 KS,15-003-23575,UNIT I R-4,UNIT I,R-4,"Southern Star Central Gas Pipeline, Inc.",003,Anderson,COLONY-WELDA,38.106748,-95.323316,,,oil,plugged,plug,,1991-11-04,1991-11-21,1991-12-06,2019-06-13,910,0,Kansas Geological Survey / KCC,0
-KS,15-003-23576,KARHOFF 8,KARHOFF,8,"RJ Energy, LLC",003,Anderson,,38.235279,-95.121841,,,injection,inactive,swd,,,2026-03-15,2026-03-15,,690,0,Kansas Geological Survey / KCC,1
+KS,15-003-23576,KARHOFF 8,KARHOFF,8,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.235279,-95.121841,,,oil,active,well,,1991-11-18,1991-11-26,1991-11-27,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-23577,KARHOFF 9,KARHOFF,9,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.234416,-95.121855,,,oil,active,well,,1991-11-18,1991-11-25,1991-11-26,,690,0,Kansas Geological Survey / KCC,0
-KS,15-003-23578,KARHOFF 10,KARHOFF,10,"RJ Energy, LLC",003,Anderson,,38.232673,-95.121895,,,injection,inactive,swd,,,2026-03-15,2026-03-15,,690,0,Kansas Geological Survey / KCC,1
+KS,15-003-23578,KARHOFF 10,KARHOFF,10,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.232673,-95.121895,,,oil,active,well,,1991-11-18,1991-11-27,1991-11-29,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-23579,PEINE 4,PEINE,4,"Russell, James E. Petroleum, Inc.",003,Anderson,,38.068896,-95.319688,,,oil,active,orphan,,1991-11-25,1991-12-17,,,760,0,Kansas Geological Survey / KCC,0
 KS,15-003-23580,UNIT I-3 MILLER 6,UNIT I-3 MILLER,6,Colt Energy Inc,003,Anderson,,38.105832,-95.325624,,,oil,active,well,,1991-12-02,1992-04-27,1992-04-29,,880,0,Kansas Geological Survey / KCC,0
 KS,15-003-23582,MILLER UNIT 1-3 4,MILLER UNIT 1-3,4,Colt Energy Inc,003,Anderson,COLONY-WELDA,38.106758,-95.324654,,,oil,active,well,,1991-12-02,1992-04-07,1992-04-10,,882,0,Kansas Geological Survey / KCC,0
@@ -6182,7 +6182,7 @@ KS,15-003-23599,KARHOFF 12,KARHOFF,12,"RJ Energy, LLC",003,Anderson,BUSH CITY SH
 KS,15-003-23600,KARHOFF 13,KARHOFF,13,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.235154,-95.127216,,,oil,active,well,,1992-01-22,1992-02-01,1992-02-03,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-23601,MARTIN 5,MARTIN,5,McFadden Oil Co.,003,Anderson,COLONY,38.104493,-95.354657,,,injection,active,swd,,,,,,940,0,Kansas Geological Survey / KCC,0
 KS,15-003-23602,KARHOFF 14,KARHOFF,14,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.231203,-95.122791,,,oil,active,well,,1992-01-30,1992-02-04,1992-02-05,,690,0,Kansas Geological Survey / KCC,0
-KS,15-003-23603,KARHOFF 15,KARHOFF,15,"RJ Energy, LLC",003,Anderson,,38.231863,-95.124627,,,injection,inactive,swd,,,2026-03-15,2026-03-15,,700,0,Kansas Geological Survey / KCC,1
+KS,15-003-23603,KARHOFF 15,KARHOFF,15,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.231863,-95.124627,,,oil,active,well,,1992-01-30,1992-02-05,1992-02-06,,687,0,Kansas Geological Survey / KCC,0
 KS,15-003-23604,KARHOFF 16,KARHOFF,16,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.231869,-95.123621,,,oil,active,well,,1992-01-30,1992-02-06,1992-02-07,,700,0,Kansas Geological Survey / KCC,0
 KS,15-003-23605,KARHOFF 17,KARHOFF,17,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.233225,-95.123583,,,oil,active,well,,1992-01-30,1992-02-07,1992-02-10,,680,0,Kansas Geological Survey / KCC,0
 KS,15-003-23606,KARHOFF 18,KARHOFF,18,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.233065,-95.122551,,,oil,active,well,,1992-01-30,1992-02-11,1992-02-20,,680,0,Kansas Geological Survey / KCC,0
@@ -6191,7 +6191,7 @@ KS,15-003-23608,PEINE 2,PEINE,2,"J.C.B. Resources, Inc.",003,Anderson,COLONY-WEL
 KS,15-003-23609,PEINE 3,PEINE,3,"J.C.B. Resources, Inc.",003,Anderson,,38.099054,-95.363899,,,oil,inactive,well,,1992-01-30,1992-02-03,,,90,0,Kansas Geological Survey / KCC,0
 KS,15-003-23610,PEINE 4,PEINE,4,"J.C.B. Resources, Inc.",003,Anderson,,38.09996,-95.363881,,,oil,inactive,well,,1992-01-30,1992-02-03,,,950,0,Kansas Geological Survey / KCC,0
 KS,15-003-23611,PEINE 5,PEINE,5,"J.C.B. Resources, Inc.",003,Anderson,COLONY-WELDA,38.100866,-95.363863,,,other,dry,plug,,1992-01-30,1992-02-05,1992-02-07,1992-05-01,881,0,Kansas Geological Survey / KCC,0
-KS,15-003-23612,Frey 7,Frey,7,"King Oil, Inc.",003,Anderson,TONI-MIKE NORTHEAST,38.312682,-95.18796,,,injection,active,swd,,,,,,698,0,Kansas Geological Survey / KCC,0
+KS,15-003-23612,FREY 7,FREY,7,"Caldwell Enterprises, Inc.",003,Anderson,GARNETT SHOESTRING,38.312682,-95.18796,,,oil,active,well,,1992-02-06,1992-03-13,1992-03-12,,698,0,Kansas Geological Survey / KCC,0
 KS,15-003-23613,ALLEN 1,ALLEN,1,"J.C.B. Resources, Inc.",003,Anderson,,38.126249,-95.341638,,,oil,drilling,well,,1992-02-07,1992-02-11,,,900,0,Kansas Geological Survey / KCC,1
 KS,15-003-23614,FREY 8,FREY,8,"King Oil, Inc.",003,Anderson,GARNETT SHOESTRING,38.313517,-95.180613,,,oil,active,well,,1992-02-12,1992-03-11,1992-03-14,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-23615,FREY 9,FREY,9,"King Oil, Inc.",003,Anderson,GARNETT SHOESTRING,38.313529,-95.182285,,,oil,active,well,,1992-02-12,1992-03-12,1992-03-13,,690,0,Kansas Geological Survey / KCC,0
@@ -6291,7 +6291,7 @@ KS,15-003-23723,S. P. Johnson C-20,S. P. Johnson,C-20,"RJ Energy, LLC",003,Ander
 KS,15-003-23724,LIVINGSTON 3,LIVINGSTON,3,Kerr Management Company,003,Anderson,COLONY-WELDA,38.082897,-95.327267,,,other,dry,plug,,1992-12-17,1993-02-08,1993-02-10,1993-02-10,800,0,Kansas Geological Survey / KCC,0
 KS,15-003-23725,PEINE O-4,PEINE,O-4,"Russell, James E. Petroleum, Inc.",003,Anderson,COLONY-WELDA,38.070116,-95.324284,,,other,dry,plug,,1993-01-04,1993-01-27,1993-02-01,1993-06-10,800,0,Kansas Geological Survey / KCC,0
 KS,15-003-23726,MCADAM 9,MCADAM,9,"L & B Crude, Inc.",003,Anderson,COLONY-WELDA,38.060193,-95.305174,,,oil,plugged,plug,,1993-01-21,1993-03-15,1993-03-21,1994-09-28,820,0,Kansas Geological Survey / KCC,0
-KS,15-003-23727,HASTERT 1-T,HASTERT,1-T,"Bauer Oil Investment, LLC",003,Anderson,Garnett Shoestring,38.308144,-95.149904,,,oil,inactive,well,,1993-02-09,1993-05-25,1993-05-27,,840,0,Kansas Geological Survey / KCC,0
+KS,15-003-23727,HASTERT 1-T,HASTERT,1-T,"Bauer Oil Investment, LLC",003,Anderson,Garnett Shoestring,38.308144,-95.149904,,,oil,active,well,,1993-02-09,1993-05-25,1993-05-27,,840,0,Kansas Geological Survey / KCC,0
 KS,15-003-23728,LIVINGSTON 1,LIVINGSTON,1,Kerr Management Company,003,Anderson,COLONY-WELDA,38.082972,-95.334718,,,other,dry,plug,,1993-02-11,1993-03-17,1993-05-28,1993-05-28,800,0,Kansas Geological Survey / KCC,0
 KS,15-003-23730,POSS GW-11,POSS,GW-11,"RJ Energy, LLC",003,Anderson,GARNETT SHOESTRING,38.330914,-95.170279,,,injection,active,swd,,1993-02-24,1993-06-02,1993-08-24,,785,0,Kansas Geological Survey / KCC,0
 KS,15-003-23731,POSS GW-12,POSS,GW-12,"RJ Energy, LLC",003,Anderson,,38.32983,-95.170395,,,injection,active,swd,,1993-02-24,1993-06-23,1993-08-24,,755,0,Kansas Geological Survey / KCC,0
@@ -6337,7 +6337,7 @@ KS,15-003-23783,ROSELLE 10,ROSELLE,10,"RJ Energy, LLC",003,Anderson,,38.250242,-
 KS,15-003-23784,ROSELLE 2,ROSELLE,2,"RJ Energy, LLC",003,Anderson,,38.250052,-95.108609,,,oil,active,well,,1994-08-22,1994-11-08,,,691,0,Kansas Geological Survey / KCC,0
 KS,15-003-23785,ROSELL 16,ROSELL,16,"RJ Energy, LLC",003,Anderson,,38.248073,-95.111729,,,oil,plugged,plug,,1994-08-22,,,2024-01-05,755,0,Kansas Geological Survey / KCC,0
 KS,15-003-23786,SIMS 1,SIMS,1,"RJ Energy, LLC",003,Anderson,COLONY-WELDA,38.148564,-95.299236,,,oil,plugged,plug,,1994-08-29,1994-08-30,1994-09-02,1994-09-02,850,0,Kansas Geological Survey / KCC,0
-KS,15-003-23787,IOWA COLLEGE 12,IOWA COLLEGE,12,"RJ Energy, LLC",003,Anderson,,38.218287,-95.169862,,,injection,active,swd,,,,,,745,0,Kansas Geological Survey / KCC,0
+KS,15-003-23787,IOWA COLLEGE 12,IOWA COLLEGE,12,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.218287,-95.169862,,,oil,active,well,,1994-09-01,1994-09-26,1994-09-29,,745,0,Kansas Geological Survey / KCC,0
 KS,15-003-23788,MCADAM 10,MCADAM,10,"L & B Crude, Inc.",003,Anderson,COLONY-WELDA,38.060188,-95.303074,,,other,dry,plug,,1994-09-07,1994-09-08,1994-09-14,1994-09-14,771,0,Kansas Geological Survey / KCC,0
 KS,15-003-23789,Goodell 1-94,Goodell,1-94,"Pryor Oil Co., Inc.",003,Anderson,COLONY-WELDA,38.069492,-95.392195,,,other,dry,plug,,1994-09-14,1994-09-15,1994-09-22,1994-09-22,1294,0,Kansas Geological Survey / KCC,0
 KS,15-003-23790,DONAHUE 2,DONAHUE,2,"Williams Gas Pipeline Central, Inc.",003,Anderson,,38.13497,-95.294145,,,oil,plugged,plug,,1994-09-15,1994-10-03,,2000-09-27,877,0,Kansas Geological Survey / KCC,0
@@ -6431,7 +6431,7 @@ KS,15-003-23890,HASTERT 2-T,HASTERT,2-T,"Bauer Oil Investment, LLC",003,Anderson
 KS,15-003-23891,HASTERT 3-T,HASTERT,3-T,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.307081,-95.150053,,,oil,inactive,well,,1996-04-22,1996-04-30,1996-09-18,,529,0,Kansas Geological Survey / KCC,0
 KS,15-003-23892,HASTERT 4-T,HASTERT,4-T,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.306338,-95.14926,,,oil,plugged,plug,,,1996-06-28,1996-09-18,2026-10-30,798,0,Kansas Geological Survey / KCC,0
 KS,15-003-23893,HASTERT 5-T,HASTERT,5-T,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.309338,-95.150857,,,oil,active,well,,1996-04-22,1996-05-01,1996-07-03,,805,0,Kansas Geological Survey / KCC,0
-KS,15-003-23894,HASTERT 4-W,HASTERT,4-W,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.307569,-95.14799,,,injection,inactive,swd,,1996-04-22,1996-06-25,1997-02-01,,818,0,Kansas Geological Survey / KCC,0
+KS,15-003-23894,HASTERT 4-W,HASTERT,4-W,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.307569,-95.14799,,,injection,active,swd,,1996-04-22,1996-06-25,1997-02-01,,818,0,Kansas Geological Survey / KCC,0
 KS,15-003-23896,HASTERT 11-T,HASTERT,11-T,"Bauer Oil Investment, LLC",003,Anderson,Garnett Shoestring,38.308843,-95.148735,,,oil,inactive,well,,1996-04-22,1996-05-10,1996-09-18,,818,0,Kansas Geological Survey / KCC,0
 KS,15-003-23897,HASTERT 10-T,HASTERT,10-T,"Bauer Oil Investment, LLC",003,Anderson,Garnett Shoestring,38.306921,-95.147717,,,oil,active,well,,1996-04-22,1996-05-21,1996-07-03,,816,0,Kansas Geological Survey / KCC,0
 KS,15-003-23898,HASTERT 9-T,HASTERT,9-T,"Bauer Oil Investment, LLC",003,Anderson,Garnett Shoestring,38.308272,-95.148194,,,oil,active,well,,1996-04-22,1996-06-16,1996-07-03,,810,0,Kansas Geological Survey / KCC,0
@@ -6444,7 +6444,7 @@ KS,15-003-23905,HASTERT 12-T,HASTERT,12-T,"Bauer Oil Investment, LLC",003,Anders
 KS,15-003-23906,HASTERT 13-T,HASTERT,13-T,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.308668,-95.147207,,,oil,active,well,,1996-06-12,1996-09-13,1996-11-13,,804,0,Kansas Geological Survey / KCC,0
 KS,15-003-23907,HASTERT 14-T,HASTERT,14-T,Martin Oil Properties,003,Anderson,,38.315492,-95.149944,,,other,dry,plug,,1996-06-12,1996-06-17,1996-06-22,1996-06-22,818,0,Kansas Geological Survey / KCC,0
 KS,15-003-23908,HASTERT 15-T,HASTERT,15-T,"Bauer Oil Investment, LLC",003,Anderson,Garnett Shoestring,38.305496,-95.145003,,,oil,active,well,,1996-06-12,1996-09-22,1996-11-13,,830,0,Kansas Geological Survey / KCC,0
-KS,15-003-23909,KENT 14,KENT,14,"RJ Energy, LLC",003,Anderson,,38.22339,-95.137392,,,injection,active,swd,,,2024-03-26,2024-03-26,,666,0,Kansas Geological Survey / KCC,1
+KS,15-003-23909,KENT 14,KENT,14,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.22339,-95.137392,,,oil,active,well,,1996-06-20,1996-07-05,1996-07-10,,666,0,Kansas Geological Survey / KCC,0
 KS,15-003-23910,KENT 15,KENT,15,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.227872,-95.135932,,,oil,active,well,,1996-06-20,1996-07-06,1996-07-05,,700,0,Kansas Geological Survey / KCC,0
 KS,15-003-23911,EWING 'B' R-15,EWING 'B',R-15,"RJ Energy, LLC",003,Anderson,,38.219974,-95.15783,,,oil,active,well,,1996-07-09,1996-07-29,,,860,0,Kansas Geological Survey / KCC,0
 KS,15-003-23912,EWING B R-17,EWING B,R-17,"RJ Energy, LLC",003,Anderson,,38.219932,-95.159358,,,injection,active,swd,,,2021-10-26,2021-10-26,,884,0,Kansas Geological Survey / KCC,0
@@ -6484,7 +6484,7 @@ KS,15-003-23951,HASTERT 16-T,HASTERT,16-T,"Bauer Oil Investment, LLC",003,Anders
 KS,15-003-23952,HASTERT 18-T,HASTERT,18-T,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.304868,-95.146726,,,injection,active,swd,,1996-10-01,1996-10-11,1997-02-01,,846,0,Kansas Geological Survey / KCC,0
 KS,15-003-23953,LAWRENCE SEIFERT 1,LAWRENCE SEIFERT,1,Town Oil Company Inc.,003,Anderson,GREELEY,38.379428,-95.092819,,,other,dry,plug,,1996-10-07,1996-11-19,1996-11-25,1996-11-27,722,0,Kansas Geological Survey / KCC,0
 KS,15-003-23954,HASTERT 20-T,HASTERT,20-T,"Bauer Oil Investment, LLC",003,Anderson,Garnett Shoestring,38.305633,-95.142017,,,oil,active,well,,1996-10-11,1996-10-18,1997-01-20,,810,0,Kansas Geological Survey / KCC,0
-KS,15-003-23955,HASTERT 19-T,HASTERT,19-T,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.305488,-95.14764,,,injection,inactive,swd,,1996-10-11,1996-10-30,1997-02-01,,824,0,Kansas Geological Survey / KCC,0
+KS,15-003-23955,HASTERT 19-T,HASTERT,19-T,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.305488,-95.14764,,,injection,active,swd,,1996-10-11,1996-10-30,1997-02-01,,824,0,Kansas Geological Survey / KCC,0
 KS,15-003-23956,EASTBURN NICHOLS 1-WSW,EASTBURN NICHOLS,1-WSW,"Cleaver, Loraine G. (deceased) Estate",003,Anderson,,38.186777,-95.08,,,oil,active,well,,1996-10-11,,,,900,0,Kansas Geological Survey / KCC,0
 KS,15-003-23957,CLEVELAND CX-44 was 9-R,CLEVELAND,CX-44 was 9-R,"JRC Oil Co., Inc.",003,Anderson,BUSH CITY SHOESTRING,38.271097,-95.098581,,,oil,active,well,,1996-10-16,1996-11-16,1997-03-13,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-23959,STRICKLER 1-14,STRICKLER,1-14,"Pryor Oil Co., Inc.",003,Anderson,,38.045191,-95.293936,,,other,dry,plug,,1996-10-18,1996-10-27,1996-11-15,1996-11-15,937,0,Kansas Geological Survey / KCC,0
@@ -6768,7 +6768,7 @@ KS,15-003-24345,EAST HASTERT 'E' 1-IW,EAST HASTERT 'E',1-IW,"Bauer Oil Investmen
 KS,15-003-24346,EAST HASTERT 2-EIW,EAST HASTERT,2-EIW,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.304219,-95.142352,,,injection,active,swd,,2006-07-31,2006-08-17,2006-09-05,,890,0,Kansas Geological Survey / KCC,0
 KS,15-003-24347,EAST HASTERT 'E' 3-IW,EAST HASTERT 'E',3-IW,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.303421,-95.141273,,,injection,active,swd,,2006-07-31,2006-10-09,2006-10-19,,910,0,Kansas Geological Survey / KCC,0
 KS,15-003-24348,EAST HASTERT 'E' 4-IW,EAST HASTERT 'E',4-IW,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.306721,-95.140956,,,injection,active,swd,,2006-07-31,2006-10-05,2006-10-19,,820,0,Kansas Geological Survey / KCC,0
-KS,15-003-24349,EAST HASTERT 'E' 5-IW,EAST HASTERT 'E',5-IW,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.306016,-95.146494,,,injection,inactive,swd,,2006-07-31,2006-09-28,2006-10-19,,820,0,Kansas Geological Survey / KCC,0
+KS,15-003-24349,EAST HASTERT 'E' 5-IW,EAST HASTERT 'E',5-IW,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.306016,-95.146494,,,injection,active,swd,,2006-07-31,2006-09-28,2006-10-19,,820,0,Kansas Geological Survey / KCC,0
 KS,15-003-24350,EAST HASTERT 'E' 6-IW,EAST HASTERT 'E',6-IW,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.307721,-95.143454,,,injection,active,swd,,2006-07-31,2006-10-06,2006-11-16,,880,0,Kansas Geological Survey / KCC,0
 KS,15-003-24351,EAST HASTERT 'E' 7-IW,EAST HASTERT 'E',7-IW,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.304696,-95.143143,,,injection,active,swd,,2006-07-31,2006-08-18,2006-09-05,,820,0,Kansas Geological Survey / KCC,0
 KS,15-003-24352,EAST HASTERT 'E' 8-IW,EAST HASTERT 'E',8-IW,"Bauer Oil Investment, LLC",003,Anderson,GARNETT SHOESTRING,38.304989,-95.140371,,,injection,active,swd,,2006-07-31,2006-09-22,2006-10-19,,895,0,Kansas Geological Survey / KCC,0
@@ -6842,7 +6842,7 @@ KS,15-003-24424,BANDY 'BI' 20,BANDY 'BI',20,"JRC Oil Co., Inc.",003,Anderson,BUS
 KS,15-003-24427,Holloway 3,Holloway,3,J & M Production,003,Anderson,COLONY-WELDA SOUTHEAST,38.042017,-95.251231,,,other,dry,plug,,2007-05-16,2007-07-12,2007-07-18,2007-07-18,820,0,Kansas Geological Survey / KCC,0
 KS,15-003-24428,Holloway 4,Holloway,4,J & M Production,003,Anderson,COLONY-WELDA SOUTHEAST,38.042033,-95.248345,,,other,dry,plug,,2007-05-16,2007-07-14,2007-07-18,2007-07-18,1115,0,Kansas Geological Survey / KCC,0
 KS,15-003-24429,HILL 8,HILL,8,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.224445,-95.142043,,,oil,active,well,,2007-06-26,2007-07-10,2007-07-18,,701,0,Kansas Geological Survey / KCC,0
-KS,15-003-24430,HILL 9,HILL,9,"RJ Energy, LLC",003,Anderson,,38.224411,-95.140989,,,injection,active,swd,,,2024-04-25,2024-04-25,,675,0,Kansas Geological Survey / KCC,1
+KS,15-003-24430,HILL 9,HILL,9,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.224411,-95.140989,,,oil,active,well,,2007-06-26,2007-07-18,2007-07-20,,675,0,Kansas Geological Survey / KCC,0
 KS,15-003-24431,HILL 10,HILL,10,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.224476,-95.145553,,,oil,active,well,,2007-06-26,2007-07-20,2007-07-24,,686,0,Kansas Geological Survey / KCC,0
 KS,15-003-24432,HILL 11,HILL,11,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.223608,-95.145568,,,oil,active,well,,2007-06-26,2007-07-24,2007-07-26,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-24433,BABBS 6,BABBS,6,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.222609,-95.140958,,,oil,active,well,,2007-06-26,2007-08-07,2007-08-09,,655,0,Kansas Geological Survey / KCC,0
@@ -7068,7 +7068,7 @@ KS,15-003-24709,North Unit K-2,North Unit,K-2,"RJ Energy, LLC",003,Anderson,,38.
 KS,15-003-24710,North Unit K-3,North Unit,K-3,"RJ Energy, LLC",003,Anderson,,38.249582,-95.100793,,,oil,active,well,,2008-12-01,2008-12-23,2008-12-24,,790,0,Kansas Geological Survey / KCC,0
 KS,15-003-24712,West Van Winkle K-26,West Van Winkle,K-26,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.216782,-95.164874,,,oil,active,well,,2009-02-17,2009-03-03,2009-03-13,,767,0,Kansas Geological Survey / KCC,0
 KS,15-003-24713,West Van Winkle I-26,West Van Winkle,I-26,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.216054,-95.16489,,,oil,active,well,,2009-02-17,2009-03-04,2009-03-13,,770,0,Kansas Geological Survey / KCC,0
-KS,15-003-24714,WEST VAN WINKLE I-24,WEST VAN WINKLE,I-24,"RJ Energy, LLC",003,Anderson,,38.216156,-95.163511,,,injection,active,swd,,,,,,760,0,Kansas Geological Survey / KCC,0
+KS,15-003-24714,West Van Winkle I-24,West Van Winkle,I-24,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.216156,-95.163511,,,oil,active,well,,2009-02-17,2009-03-05,2009-03-13,,760,0,Kansas Geological Survey / KCC,0
 KS,15-003-24715,Duffield 2,Duffield,2,"Haas Petroleum, LLC",003,Anderson,COLONY,38.055434,-95.310563,,,oil,plugged,plug,,2009-03-19,2009-04-07,2009-04-22,2009-04-22,800,0,Kansas Geological Survey / KCC,0
 KS,15-003-24718,Fry 7,Fry,7,Black Star 231 Corp.,003,Anderson,,38.259965,-95.451447,,,other,dry,plug,,2009-06-15,2009-06-29,2009-07-07,2009-07-07,1202,0,Kansas Geological Survey / KCC,0
 KS,15-003-24719,Rickerson 1,Rickerson,1,"Gencarelli, Michael",003,Anderson,,38.284548,-95.218545,,,gas,active,well,,2009-06-26,2009-07-01,2009-09-01,,604,0,Kansas Geological Survey / KCC,0
@@ -7176,7 +7176,7 @@ KS,15-003-24860,West Wittman 8-T,West Wittman,8-T,"Tailwater, Inc.",003,Anderson
 KS,15-003-24861,West Wittman 9-T,West Wittman,9-T,"Tailwater, Inc.",003,Anderson,GARNETT SHOESTRING,38.303788,-95.193856,,,oil,active,orphan,,2010-06-28,2010-08-13,2010-09-27,,734,0,Kansas Geological Survey / KCC,0
 KS,15-003-24862,West Wittman 10-T,West Wittman,10-T,"Tailwater, Inc.",003,Anderson,GARNETT SHOESTRING,38.303883,-95.192631,,,oil,active,orphan,,2010-06-28,2010-08-16,2010-08-31,,737,0,Kansas Geological Survey / KCC,0
 KS,15-003-24863,West Wittman 11-T,West Wittman,11-T,"Tailwater, Inc.",003,Anderson,GARNETT SHOESTRING,38.304784,-95.192277,,,oil,active,orphan,,2010-06-28,2010-08-16,2010-09-01,,735,0,Kansas Geological Survey / KCC,0
-KS,15-003-24864,HILL 17,HILL,17,"RJ Energy, LLC",003,Anderson,,38.225329,-95.142034,,,injection,active,swd,,,2024-04-25,2024-04-25,,669,0,Kansas Geological Survey / KCC,1
+KS,15-003-24864,HILL 17,HILL,17,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225329,-95.142034,,,oil,active,well,,2008-10-10,2008-11-05,2008-11-07,,669,0,Kansas Geological Survey / KCC,0
 KS,15-003-24865,WEST WITTMAN 1-IW,WEST WITTMAN,1-IW,"Tailwater, Inc.",003,Anderson,,38.308019,-95.191635,,,injection,active,orphan,,2010-06-28,2010-08-10,2010-08-13,,735,0,Kansas Geological Survey / KCC,0
 KS,15-003-24866,WEST WITTMAN 2-IW,WEST WITTMAN,2-IW,"Tailwater, Inc.",003,Anderson,,38.306993,-95.192105,,,injection,active,orphan,,2010-06-28,2010-08-11,2010-08-13,,735,0,Kansas Geological Survey / KCC,0
 KS,15-003-24867,WEST WITTMAN 3-IW,WEST WITTMAN,3-IW,"Tailwater, Inc.",003,Anderson,,38.306064,-95.192291,,,injection,active,orphan,,2010-06-28,2010-08-12,2010-08-13,,735,0,Kansas Geological Survey / KCC,0
@@ -7190,15 +7190,15 @@ KS,15-003-24884,West Van Winkle M-17,West Van Winkle,M-17,"RJ Energy, LLC",003,A
 KS,15-003-24885,WEST VAN WINKLE L-18,WEST VAN WINKLE,L-18,"RJ Energy, LLC",003,Anderson,,38.217012,-95.160376,,,injection,active,swd,,,,,,742,0,Kansas Geological Survey / KCC,0
 KS,15-003-24886,West Van Winkle L-20,West Van Winkle,L-20,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.217014,-95.16152,,,oil,active,well,,2010-08-09,2011-06-17,2011-06-21,,723,0,Kansas Geological Survey / KCC,0
 KS,15-003-24887,WEST VAN WINKLE N-17,WEST VAN WINKLE,N-17,"RJ Energy, LLC",003,Anderson,,38.218369,-95.158847,,,injection,active,swd,,,2022-04-27,2022-04-27,,730,0,Kansas Geological Survey / KCC,0
-KS,15-003-24888,WEST VAN WINKLE N-18,WEST VAN WINKLE,N-18,"RJ Energy, LLC",003,Anderson,,38.217996,-95.159624,,,injection,active,swd,,,,,,720,0,Kansas Geological Survey / KCC,0
+KS,15-003-24888,West Van Winkle N-18,West Van Winkle,N-18,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.217996,-95.159624,,,oil,active,well,,2010-08-09,2010-08-30,2010-08-30,,720,0,Kansas Geological Survey / KCC,0
 KS,15-003-24889,West Van Winkle N-20,West Van Winkle,N-20,"RJ Energy, LLC",003,Anderson,,38.217944,-95.161,,,oil,active,well,,2010-08-09,2010-08-28,2010-08-28,,730,0,Kansas Geological Survey / KCC,0
 KS,15-003-24890,West Van Winkle N-22,West Van Winkle,N-22,"RJ Energy, LLC",003,Anderson,,38.217864,-95.16266,,,oil,active,well,,2010-08-09,2011-06-20,2011-06-21,,727,0,Kansas Geological Survey / KCC,0
-KS,15-003-24891,WEST VAN WINKLE O-20,WEST VAN WINKLE,O-20,"RJ Energy, LLC",003,Anderson,,38.218546,-95.160539,,,injection,active,swd,,,,,,730,0,Kansas Geological Survey / KCC,0
+KS,15-003-24891,West Van Winkle O-20,West Van Winkle,O-20,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.218546,-95.160539,,,oil,active,well,,2010-08-09,2010-08-27,2010-08-27,,730,0,Kansas Geological Survey / KCC,0
 KS,15-003-24892,West Van Winkle O-24,West Van Winkle,O-24,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.218714,-95.16378,,,oil,active,well,,2010-08-09,2011-06-10,2011-06-14,,746,0,Kansas Geological Survey / KCC,0
-KS,15-003-24893,WEST VAN WINKLE O-26,WEST VAN WINKLE,O-26,"RJ Energy, LLC",003,Anderson,,38.218737,-95.164959,,,injection,active,swd,,,,,,742,0,Kansas Geological Survey / KCC,0
+KS,15-003-24893,West Van Winkle O-26,West Van Winkle,O-26,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.218737,-95.164959,,,oil,active,well,,2010-08-09,2011-06-09,2011-06-09,,735,0,Kansas Geological Survey / KCC,0
 KS,15-003-24894,West Van Winkle U-22,West Van Winkle,U-22,"RJ Energy, LLC",003,Anderson,,38.221254,-95.16249,,,oil,active,well,,2010-08-09,2010-08-23,2010-08-23,,755,0,Kansas Geological Survey / KCC,0
 KS,15-003-24896,West Van Winkle V-23,West Van Winkle,V-23,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.221854,-95.16313,,,oil,active,well,,2010-08-09,2010-08-25,2010-08-25,,735,0,Kansas Geological Survey / KCC,0
-KS,15-003-24898,WEST VAN WINKLE M-15,WEST VAN WINKLE,M-15,"RJ Energy, LLC",003,Anderson,,38.217495,-95.157719,,,injection,active,swd,,,,,,727,0,Kansas Geological Survey / KCC,0
+KS,15-003-24898,West Van Winkle M-15,West Van Winkle,M-15,"RJ Energy, LLC",003,Anderson,,38.217495,-95.157719,,,oil,active,well,,2010-08-09,2010-09-03,2010-09-03,,727,0,Kansas Geological Survey / KCC,0
 KS,15-003-24899,West Van Winkle N-15,West Van Winkle,N-15,"RJ Energy, LLC",003,Anderson,,38.218314,-95.15777,,,oil,active,well,,2010-08-09,2010-09-06,2010-09-06,,730,0,Kansas Geological Survey / KCC,0
 KS,15-003-24900,WEST VAN WINKLE Q-24,WEST VAN WINKLE,Q-24,"RJ Energy, LLC",003,Anderson,,38.219563,-95.163777,,,injection,active,swd,,,2022-04-27,2022-04-27,,756,0,Kansas Geological Survey / KCC,0
 KS,15-003-24901,WEST VAN WINKLE S-30,WEST VAN WINKLE,S-30,"RJ Energy, LLC",003,Anderson,,38.220422,-95.167118,,,injection,active,swd,,,2022-04-27,2022-04-27,,757,0,Kansas Geological Survey / KCC,0
@@ -7218,7 +7218,7 @@ KS,15-003-24924,West Van Winkle U-34,West Van Winkle,U-34,"RJ Energy, LLC",003,A
 KS,15-003-24925,WEST VAN WINKLE U-36,WEST VAN WINKLE,U-36,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.221326,-95.17055,,,oil,active,well,,2010-10-18,2010-10-25,2010-11-03,,760,0,Kansas Geological Survey / KCC,0
 KS,15-003-24926,West Van Winkle W-36,West Van Winkle,W-36,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.222184,-95.17055,,,oil,active,well,,2010-10-18,2010-10-26,2010-11-03,,758,0,Kansas Geological Survey / KCC,0
 KS,15-003-24927,West Van Winkle Y-36,West Van Winkle,Y-36,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.222993,-95.170529,,,oil,active,well,,2010-10-18,2010-10-27,2010-11-03,,760,0,Kansas Geological Survey / KCC,0
-KS,15-003-24928,WEST VAN WINKLE AA-36,WEST VAN WINKLE,AA-36,"RJ Energy, LLC",003,Anderson,,38.224596,-95.170478,,,injection,active,swd,,,,,,760,0,Kansas Geological Survey / KCC,0
+KS,15-003-24928,WEST VAN WINKLE AA-36,WEST VAN WINKLE,AA-36,"RJ Energy, LLC",003,Anderson,,38.224596,-95.170478,,,injection,inactive,swd,,,,,,680,0,Kansas Geological Survey / KCC,0
 KS,15-003-24929,West Van Winkle AB-36,West Van Winkle,AB-36,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225364,-95.1704,,,oil,active,well,,2010-10-29,2010-11-05,2010-11-30,,756,0,Kansas Geological Survey / KCC,0
 KS,15-003-24930,West Van Winkle AC-36,West Van Winkle,AC-36,"RJ Energy, LLC",003,Anderson,,38.226177,-95.170354,,,oil,active,well,,2010-10-29,2010-11-08,2010-11-30,,754,0,Kansas Geological Survey / KCC,0
 KS,15-003-24931,West Van Winkle Z-36,West Van Winkle,Z-36,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.223758,-95.170295,,,oil,active,well,,2010-10-29,2010-11-03,2010-11-30,,752,0,Kansas Geological Survey / KCC,0
@@ -7338,7 +7338,7 @@ KS,15-003-25059,DANIEL DP-10,DANIEL,DP-10,"JRC Oil Co., Inc.",003,Anderson,BUSH 
 KS,15-003-25060,Daniel DN-14,Daniel,DN-14,"JRC Oil Co., Inc.",003,Anderson,BUSH CITY SHOESTRING,38.257537,-95.104564,,,oil,active,well,,2011-04-28,2011-06-06,2011-09-07,,810,0,Kansas Geological Survey / KCC,0
 KS,15-003-25061,DANIEL DP-14,DANIEL,DP-14,"JRC Oil Co., Inc.",003,Anderson,BUSH CITY SHOESTRING,38.257531,-95.103415,,,oil,active,well,,2011-04-28,2011-06-05,2011-06-09,,816,0,Kansas Geological Survey / KCC,0
 KS,15-003-25062,Ewing 'B' V-21,Ewing 'B',V-21,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.222124,-95.16125,,,oil,active,well,,2011-05-10,2011-06-23,2011-06-27,,720,0,Kansas Geological Survey / KCC,0
-KS,15-003-25063,WEST VAN WINKLE L-22,WEST VAN WINKLE,L-22,"RJ Energy, LLC",003,Anderson,,38.217016,-95.162684,,,injection,active,swd,,,,,,732,0,Kansas Geological Survey / KCC,0
+KS,15-003-25063,West Van Winkle L-22,West Van Winkle,L-22,"RJ Energy, LLC",003,Anderson,,38.217016,-95.162684,,,oil,active,well,,2011-05-10,2011-06-16,2011-06-17,,732,0,Kansas Geological Survey / KCC,0
 KS,15-003-25064,West Van Winkle L-24,West Van Winkle,L-24,"RJ Energy, LLC",003,Anderson,,38.217014,-95.16378,,,oil,active,well,,2011-05-10,2011-06-15,2011-06-17,,751,0,Kansas Geological Survey / KCC,0
 KS,15-003-25065,West Van Winkle L-28,West Van Winkle,L-28,"RJ Energy, LLC",003,Anderson,,38.217014,-95.16585,,,oil,active,well,,2011-05-10,2011-06-07,2011-06-08,,732,0,Kansas Geological Survey / KCC,0
 KS,15-003-25066,West Van Winkle N-21,West Van Winkle,N-21,"RJ Energy, LLC",003,Anderson,,38.218176,-95.161827,,,oil,active,well,,2011-05-10,2011-06-21,2011-06-22,,730,0,Kansas Geological Survey / KCC,0
@@ -7367,7 +7367,7 @@ KS,15-003-25089,SOBBA WSW-1,SOBBA,WSW-1,"RJ Energy, LLC",003,Anderson,,38.226573
 KS,15-003-25091,West Van Winkle F-20,West Van Winkle,F-20,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.215313,-95.161518,,,oil,active,well,,2011-06-20,2011-07-01,2011-07-05,,750,0,Kansas Geological Survey / KCC,0
 KS,15-003-25092,West Van Winkle F-22,West Van Winkle,F-22,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.21532,-95.162702,,,oil,active,well,,2011-06-20,2011-06-30,2011-07-01,,762,0,Kansas Geological Survey / KCC,0
 KS,15-003-25093,West Van Winkle F-24,West Van Winkle,F-24,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.215312,-95.163798,,,oil,active,well,,2011-06-20,2011-06-29,2011-07-01,,732,0,Kansas Geological Survey / KCC,0
-KS,15-003-25094,WEST VAN WINKLE F26,WEST VAN WINKLE,F26,"RJ Energy, LLC",003,Anderson,,38.215376,-95.164907,,,injection,active,swd,,,,,,735,0,Kansas Geological Survey / KCC,0
+KS,15-003-25094,West Van Winkle F-26,West Van Winkle,F-26,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.215376,-95.164907,,,oil,active,well,,2011-06-20,2011-06-28,2011-06-30,,735,0,Kansas Geological Survey / KCC,0
 KS,15-003-25095,West Van Winkle I-18,West Van Winkle,I-18,"RJ Energy, LLC",003,Anderson,,38.216164,-95.160309,,,oil,active,well,,2011-06-20,2011-07-11,2011-07-15,,760,0,Kansas Geological Survey / KCC,0
 KS,15-003-25096,West Van Winkle I-20,West Van Winkle,I-20,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.216085,-95.161441,,,oil,active,well,,2011-06-20,2011-07-08,2011-07-12,,755,0,Kansas Geological Survey / KCC,0
 KS,15-003-25097,West Van Winkle L-17,West Van Winkle,L-17,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.217014,-95.159238,,,oil,active,well,,2011-06-20,2011-07-13,2011-07-14,,730,0,Kansas Geological Survey / KCC,0
@@ -7399,12 +7399,12 @@ KS,15-003-25125,Martin 7-A,Martin,7-A,McFadden Oil Co.,003,Anderson,,38.104502,-
 KS,15-003-25126,Martin 8-A,Martin,8-A,McFadden Oil Co.,003,Anderson,,38.102669,-95.357893,,,oil,active,well,,2011-07-29,2011-08-08,2011-08-09,,915,0,Kansas Geological Survey / KCC,0
 KS,15-003-25127,Martin 9-A,Martin,9-A,McFadden Oil Co.,003,Anderson,,38.103633,-95.358252,,,oil,active,well,,2011-07-29,2011-08-09,2011-08-10,,913,0,Kansas Geological Survey / KCC,0
 KS,15-003-25128,Hill 18,Hill,18,"RJ Energy, LLC",003,Anderson,,38.226287,-95.142027,,,oil,active,well,,2011-08-01,2011-08-24,2011-08-26,,657,0,Kansas Geological Survey / KCC,0
-KS,15-003-25129,HILL 19,HILL,19,"RJ Energy, LLC",003,Anderson,,38.226251,-95.143177,,,injection,active,swd,,,2024-03-26,2024-03-26,,657,0,Kansas Geological Survey / KCC,1
+KS,15-003-25129,Hill 19,Hill,19,"RJ Energy, LLC",003,Anderson,,38.226251,-95.143177,,,oil,active,well,,2011-08-01,2011-08-23,2011-08-24,,657,0,Kansas Geological Survey / KCC,0
 KS,15-003-25130,Hill 20,Hill,20,"RJ Energy, LLC",003,Anderson,,38.226263,-95.144214,,,oil,active,well,,2011-08-01,2011-08-16,2011-08-17,,658,0,Kansas Geological Survey / KCC,0
 KS,15-003-25131,Hill 21,Hill,21,"RJ Energy, LLC",003,Anderson,,38.226319,-95.145437,,,oil,active,well,,2011-08-01,2011-08-15,2011-08-16,,659,0,Kansas Geological Survey / KCC,0
 KS,15-003-25132,Hill 22,Hill,22,"RJ Energy, LLC",003,Anderson,,38.225425,-95.146626,,,oil,active,well,,2011-08-01,2011-08-12,2011-08-15,,689,0,Kansas Geological Survey / KCC,0
 KS,15-003-25133,Hill 25,Hill,25,"RJ Energy, LLC",003,Anderson,,38.227142,-95.143166,,,oil,active,well,,2011-08-01,2011-08-22,2011-08-23,,655,0,Kansas Geological Survey / KCC,0
-KS,15-003-25134,HILL 26,HILL,26,"RJ Energy, LLC",003,Anderson,,38.227246,-95.144331,,,injection,active,swd,,,2024-03-26,2024-03-26,,656,0,Kansas Geological Survey / KCC,1
+KS,15-003-25134,Hill 26,Hill,26,"RJ Energy, LLC",003,Anderson,,38.227246,-95.144331,,,oil,active,well,,2011-08-01,2011-08-17,2011-08-22,,656,0,Kansas Geological Survey / KCC,0
 KS,15-003-25135,EAST WITTMAN 10-T,EAST WITTMAN,10-T,"Tailwater, Inc.",003,Anderson,Garnett Shoestring,38.304796,-95.190553,,,oil,active,orphan,,2011-08-01,2011-08-22,2011-09-14,,701,0,Kansas Geological Survey / KCC,0
 KS,15-003-25136,EAST WITTMAN 11-T,EAST WITTMAN,11-T,"Tailwater, Inc.",003,Anderson,,38.303914,-95.190537,,,oil,active,orphan,,2011-08-01,2011-08-23,2011-09-14,,701,0,Kansas Geological Survey / KCC,0
 KS,15-003-25137,EAST WITTMAN 12-T,EAST WITTMAN,12-T,"Tailwater, Inc.",003,Anderson,,38.303184,-95.190527,,,oil,active,orphan,,2011-08-01,2011-08-23,2011-09-14,,730,0,Kansas Geological Survey / KCC,0
@@ -7439,14 +7439,14 @@ KS,15-003-25165,South Kempnich 30-T,South Kempnich,30-T,SAG Oil Company LLC,003,
 KS,15-003-25166,South Kempnich 31-T,South Kempnich,31-T,SAG Oil Company LLC,003,Anderson,,38.294574,-95.185666,,,oil,inactive,well,,2011-08-01,2011-09-02,2011-09-07,,728,0,Kansas Geological Survey / KCC,0
 KS,15-003-25167,South Kempnich 32-T,South Kempnich,32-T,SAG Oil Company LLC,003,Anderson,,38.292819,-95.185657,,,oil,active,well,,2011-08-01,2011-08-29,2011-09-14,,735,0,Kansas Geological Survey / KCC,0
 KS,15-003-25168,South Kempnich 33-T,South Kempnich,33-T,SAG Oil Company LLC,003,Anderson,,38.29214,-95.186498,,,oil,active,well,,2011-08-01,2011-08-26,2011-09-14,,734,0,Kansas Geological Survey / KCC,0
-KS,15-003-25169,BABBS 16,BABBS,16,"RJ Energy, LLC",003,Anderson,,38.219979,-95.144616,,,injection,active,swd,,,2024-04-25,2024-04-25,,690,0,Kansas Geological Survey / KCC,1
+KS,15-003-25169,BABBS 16,BABBS,16,"RJ Energy, LLC",003,Anderson,,38.219979,-95.144616,,,oil,active,well,,2011-08-16,2011-08-26,2011-08-29,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-25170,BABBS 17,BABBS,17,"RJ Energy, LLC",003,Anderson,,38.220882,-95.144611,,,oil,active,well,,2011-08-16,2011-08-29,2011-08-30,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-25171,BABBS 18,BABBS,18,"RJ Energy, LLC",003,Anderson,,38.221777,-95.144762,,,oil,active,well,,2011-08-16,2011-08-30,2011-08-31,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-25172,BABBS 19,BABBS,19,"RJ Energy, LLC",003,Anderson,,38.222671,-95.144513,,,oil,active,well,,2011-08-16,2011-08-31,2011-09-02,,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-25173,BABBS 20,BABBS,20,"RJ Energy, LLC",003,Anderson,,38.221785,-95.145893,,,oil,active,well,,2011-08-16,2011-09-07,2011-09-08,,687,0,Kansas Geological Survey / KCC,0
 KS,15-003-25174,BABBS 21,BABBS,21,"RJ Energy, LLC",003,Anderson,,38.222384,-95.145895,,,oil,active,well,,2011-08-16,2011-09-02,2011-09-07,,668,0,Kansas Geological Survey / KCC,0
 KS,15-003-25175,KENT 22,KENT,22,"RJ Energy, LLC",003,Anderson,,38.22463,-95.136679,,,oil,active,well,,2011-08-16,2011-09-15,2011-09-16,,666,0,Kansas Geological Survey / KCC,0
-KS,15-003-25176,KENT 23,KENT,23,"RJ Energy, LLC",003,Anderson,,38.225347,-95.137363,,,injection,active,swd,,,2024-03-26,2024-03-26,,660,0,Kansas Geological Survey / KCC,1
+KS,15-003-25176,KENT 23,KENT,23,"RJ Energy, LLC",003,Anderson,,38.225347,-95.137363,,,oil,active,well,,2011-08-16,2011-09-13,2011-09-15,,660,0,Kansas Geological Survey / KCC,0
 KS,15-003-25177,KENT 25,KENT,25,"RJ Energy, LLC",003,Anderson,,38.225743,-95.139038,,,oil,active,well,,2011-08-16,2011-09-16,2011-09-19,,684,0,Kansas Geological Survey / KCC,0
 KS,15-003-25178,KENT 26,KENT,26,"RJ Energy, LLC",003,Anderson,,38.22418,-95.139011,,,oil,active,well,,2011-08-16,2011-09-19,2011-09-21,,664,0,Kansas Geological Survey / KCC,0
 KS,15-003-25179,EWING B V-18,EWING B,V-18,"RJ Energy, LLC",003,Anderson,,38.223334,-95.160112,,,injection,active,swd,,,,,,717,0,Kansas Geological Survey / KCC,0
@@ -7455,7 +7455,7 @@ KS,15-003-25181,EWING B W-17,EWING B,W-17,"RJ Energy, LLC",003,Anderson,,38.2229
 KS,15-003-25182,Ewing 'B' W-18,Ewing 'B',W-18,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.223172,-95.160146,,,oil,active,well,,2011-08-16,2011-09-13,2011-09-16,,715,0,Kansas Geological Survey / KCC,0
 KS,15-003-25183,EWING B W-21,EWING B,W-21,"RJ Energy, LLC",003,Anderson,,38.223063,-95.161255,,,injection,active,swd,,,,,,746,0,Kansas Geological Survey / KCC,0
 KS,15-003-25184,West Van Winkle D-18,West Van Winkle,D-18,"RJ Energy, LLC",003,Anderson,,38.214464,-95.160379,,,oil,active,well,,2011-08-16,2011-09-08,2011-09-09,,715,0,Kansas Geological Survey / KCC,0
-KS,15-003-25185,WEST VAN WINKLE D-20,WEST VAN WINKLE,D-20,"RJ Energy, LLC",003,Anderson,,38.214514,-95.161488,,,injection,active,swd,,,,,,721,0,Kansas Geological Survey / KCC,0
+KS,15-003-25185,West Van Winkle D-20,West Van Winkle,D-20,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.214514,-95.161488,,,oil,active,well,,2011-08-16,2011-09-10,2011-09-12,,721,0,Kansas Geological Survey / KCC,0
 KS,15-003-25186,West Van Winkle D-22,West Van Winkle,D-22,Sirius Energy Corp.,003,Anderson,,38.21446,-95.162655,,,other,dry,plug,,2011-08-16,2011-09-07,2011-10-13,2011-10-13,850,0,Kansas Geological Survey / KCC,0
 KS,15-003-25187,KENT 24,KENT,24,"RJ Energy, LLC",003,Anderson,,38.226481,-95.138511,,,oil,active,well,,2011-08-17,2011-09-08,2011-09-13,,691,0,Kansas Geological Survey / KCC,0
 KS,15-003-25188,KEMPNICH 47-T,KEMPNICH,47-T,SAG Oil Company LLC,003,Anderson,,38.302186,-95.191531,,,oil,active,well,,2011-09-08,2011-09-14,2011-09-28,,734,0,Kansas Geological Survey / KCC,0
@@ -7495,7 +7495,7 @@ KS,15-003-25221,HERMAN 14-A,HERMAN,14-A,"RJ Energy, LLC",003,Anderson,,38.2153,-
 KS,15-003-25222,HUNLEY 1-I,HUNLEY,1-I,"RJ Energy, LLC",003,Anderson,,38.223215,-95.206145,,,injection,plugged,plug,,2011-10-20,2011-11-04,2011-11-07,2022-06-30,845,0,Kansas Geological Survey / KCC,0
 KS,15-003-25223,HUNLEY 2-I,HUNLEY,2-I,"RJ Energy, LLC",003,Anderson,,38.223282,-95.204814,,,injection,plugged,plug,,2011-10-20,2011-10-26,2011-10-27,2022-06-28,846,0,Kansas Geological Survey / KCC,0
 KS,15-003-25224,PUGSLEY 4-A,PUGSLEY,4-A,"RJ Energy, LLC",003,Anderson,,38.221698,-95.206664,,,injection,active,swd,,,2022-08-17,2022-08-17,,877,0,Kansas Geological Survey / KCC,0
-KS,15-003-25225,HUNLEY 12-A,HUNLEY,12-A,"RJ Energy, LLC",003,Anderson,,38.225581,-95.211147,,,injection,active,swd,,,2022-07-21,2022-07-21,,817,0,Kansas Geological Survey / KCC,0
+KS,15-003-25225,Hunley 12-A,Hunley,12-A,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225581,-95.211147,,,oil,active,well,,2011-10-21,2021-11-14,2021-11-15,,817,0,Kansas Geological Survey / KCC,0
 KS,15-003-25226,PUGSLEY 5-A,PUGSLEY,5-A,"RJ Energy, LLC",003,Anderson,,38.222602,-95.206685,,,oil,active,well,,2011-10-21,2011-11-03,2011-11-04,,878,0,Kansas Geological Survey / KCC,0
 KS,15-003-25227,PUGSLEY 6-A,PUGSLEY,6-A,"RJ Energy, LLC",003,Anderson,,38.220232,-95.206614,,,injection,active,swd,,,2022-08-17,2022-08-17,,890,0,Kansas Geological Survey / KCC,0
 KS,15-003-25228,PUGSLEY 7-I,PUGSLEY,7-I,"RJ Energy, LLC",003,Anderson,,38.220413,-95.206039,,,injection,plugged,plug,,2011-10-21,2011-10-31,2011-11-01,2022-07-05,886,0,Kansas Geological Survey / KCC,0
@@ -7533,9 +7533,9 @@ KS,15-003-25264,Ewing 'B' K-11,Ewing 'B',K-11,"RJ Energy, LLC",003,Anderson,BUSH
 KS,15-003-25265,Ewing B L-10,Ewing B,L-10,"RJ Energy, LLC",003,Anderson,,38.217125,-95.153532,,,oil,active,well,,2011-12-13,2012-01-10,2012-01-11,,721,0,Kansas Geological Survey / KCC,0
 KS,15-003-25266,Ewing B L-13,Ewing B,L-13,"RJ Energy, LLC",003,Anderson,,38.217179,-95.155835,,,oil,active,well,,2011-12-13,2012-01-16,2012-01-17,,723,0,Kansas Geological Survey / KCC,0
 KS,15-003-25267,Ewing B M-10,Ewing B,M-10,"RJ Energy, LLC",003,Anderson,,38.217924,-95.153667,,,oil,active,well,,2011-12-13,2012-01-11,2012-01-13,,719,0,Kansas Geological Survey / KCC,0
-KS,15-003-25268,EWING B M-11,EWING B,M-11,"RJ Energy, LLC",003,Anderson,,38.217637,-95.154695,,,injection,active,swd,,,,,,730,0,Kansas Geological Survey / KCC,0
+KS,15-003-25268,Ewing B M-11,Ewing B,M-11,"RJ Energy, LLC",003,Anderson,,38.217637,-95.154695,,,oil,active,well,,2011-12-13,2012-01-12,2012-01-13,,730,0,Kansas Geological Survey / KCC,0
 KS,15-003-25269,Ewing B M-13,Ewing B,M-13,"RJ Energy, LLC",003,Anderson,,38.217923,-95.155946,,,oil,active,well,,2011-12-13,2012-01-17,2012-01-18,,729,0,Kansas Geological Survey / KCC,0
-KS,15-003-25270,EWING B O-10,EWING B,O-10,"RJ Energy, LLC",003,Anderson,,38.218781,-95.153494,,,injection,active,swd,,,,,,727,0,Kansas Geological Survey / KCC,0
+KS,15-003-25270,Ewing 'B' O-10,Ewing 'B',O-10,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.218781,-95.153494,,,oil,active,well,,2011-12-13,2012-01-23,2012-01-24,,727,0,Kansas Geological Survey / KCC,0
 KS,15-003-25271,Ewing B O-11,Ewing B,O-11,"RJ Energy, LLC",003,Anderson,,38.218773,-95.154806,,,oil,active,well,,2011-12-13,2012-01-20,2012-01-23,,731,0,Kansas Geological Survey / KCC,0
 KS,15-003-25272,Ewing B O-13,Ewing B,O-13,"RJ Energy, LLC",003,Anderson,,38.21875,-95.155774,,,oil,active,well,,2011-12-13,2012-01-19,2012-01-20,,723,0,Kansas Geological Survey / KCC,0
 KS,15-003-25273,Ewing B O-14,Ewing B,O-14,"RJ Energy, LLC",003,Anderson,,38.218933,-95.156686,,,oil,active,well,,2011-12-13,2012-01-18,2012-01-19,,723,0,Kansas Geological Survey / KCC,0
@@ -7722,20 +7722,20 @@ KS,15-003-25463,Ewing B X-13,Ewing B,X-13,"RJ Energy, LLC",003,Anderson,,38.2231
 KS,15-003-25464,Ewing B X-14,Ewing B,X-14,"RJ Energy, LLC",003,Anderson,,38.223282,-95.156876,,,oil,active,well,,2012-05-11,2012-06-19,2012-06-20,,722,0,Kansas Geological Survey / KCC,0
 KS,15-003-25465,Ewing B X-17,Ewing B,X-17,"RJ Energy, LLC",003,Anderson,,38.223783,-95.159167,,,oil,active,well,,2012-05-11,2012-06-25,2012-06-27,,722,0,Kansas Geological Survey / KCC,0
 KS,15-003-25466,Ewing B X-18,Ewing B,X-18,Sirius Energy Corp.,003,Anderson,,38.22408,-95.160254,,,other,dry,plug,,2012-05-11,2012-06-26,2012-06-27,2012-06-28,686,0,Kansas Geological Survey / KCC,0
-KS,15-003-25472,EWING B U-14,EWING B,U-14,"RJ Energy, LLC",003,Anderson,,38.221563,-95.156877,,,injection,active,swd,,,,,,720,0,Kansas Geological Survey / KCC,0
+KS,15-003-25472,Ewing B U-14,Ewing B,U-14,"RJ Energy, LLC",003,Anderson,,38.221563,-95.156877,,,oil,active,well,,2012-05-11,2012-06-07,2012-06-08,,720,0,Kansas Geological Survey / KCC,0
 KS,15-003-25473,Ewing B Q-13,Ewing B,Q-13,"RJ Energy, LLC",003,Anderson,,38.219653,-95.155747,,,oil,active,well,,2012-05-11,2012-05-16,2012-05-18,,717,0,Kansas Geological Survey / KCC,0
 KS,15-003-25474,Ewing B S-11,Ewing B,S-11,"RJ Energy, LLC",003,Anderson,,38.220542,-95.154596,,,oil,active,well,,2012-05-11,2012-05-18,2012-05-22,,720,0,Kansas Geological Survey / KCC,0
 KS,15-003-25475,EWING B S-13,EWING B,S-13,"RJ Energy, LLC",003,Anderson,,38.220513,-95.155748,,,injection,active,swd,,,,,,719,0,Kansas Geological Survey / KCC,0
 KS,15-003-25476,Ewing B S-14,Ewing B,S-14,"RJ Energy, LLC",003,Anderson,,38.220703,-95.156876,,,oil,active,well,,2012-05-11,2012-06-22,2012-06-27,,724,0,Kansas Geological Survey / KCC,0
-KS,15-003-25477,EWING B U-11,EWING B,U-11,"RJ Energy, LLC",003,Anderson,,38.221419,-95.154475,,,injection,active,swd,,,,,,717,0,Kansas Geological Survey / KCC,0
+KS,15-003-25477,Ewing B U-11,Ewing B,U-11,"RJ Energy, LLC",003,Anderson,,38.221419,-95.154475,,,oil,active,well,,2012-05-11,2012-06-08,2012-06-12,,717,0,Kansas Geological Survey / KCC,0
 KS,15-003-25478,Ewing B U-13,Ewing B,U-13,"RJ Energy, LLC",003,Anderson,,38.221402,-95.155745,,,oil,active,well,,2012-05-11,2012-06-06,2012-06-08,,717,0,Kansas Geological Survey / KCC,0
 KS,15-003-25479,Ewing B X-16,Ewing B,X-16,"RJ Energy, LLC",003,Anderson,,38.223727,-95.157964,,,oil,active,well,,2012-05-11,2012-06-20,2012-06-22,,722,0,Kansas Geological Survey / KCC,0
 KS,15-003-25480,Ewing B W-13,Ewing B,W-13,"RJ Energy, LLC",003,Anderson,,38.222262,-95.155747,,,oil,active,well,,2012-05-11,2012-06-11,2012-06-12,,719,0,Kansas Geological Survey / KCC,0
 KS,15-003-25481,Ewing B W-14,Ewing B,W-14,"RJ Energy, LLC",003,Anderson,,38.222422,-95.156878,,,oil,active,well,,2012-05-11,2012-06-14,2012-06-18,,719,0,Kansas Geological Survey / KCC,0
 KS,15-003-25485,Ewing B Y-11,Ewing B,Y-11,Sirius Energy Corp.,003,Anderson,,38.223939,-95.154594,,,other,dry,plug,,2012-05-11,2012-06-21,2012-06-22,2012-06-28,690,0,Kansas Geological Survey / KCC,0
-KS,15-003-25487,EWING B Y-13,EWING B,Y-13,"RJ Energy, LLC",003,Anderson,,38.223962,-95.155746,,,injection,active,swd,,,,,,722,0,Kansas Geological Survey / KCC,0
+KS,15-003-25487,Ewing B Y-13,Ewing B,Y-13,"RJ Energy, LLC",003,Anderson,,38.223962,-95.155746,,,oil,active,well,,2012-05-11,2012-06-18,2012-06-19,,722,0,Kansas Geological Survey / KCC,0
 KS,15-003-25488,Ewing B W-11,Ewing B,W-11,"RJ Energy, LLC",003,Anderson,,38.222242,-95.154595,,,oil,active,well,,2012-05-11,2012-06-12,2012-06-14,,719,0,Kansas Geological Survey / KCC,0
-KS,15-003-25489,EWING B Q-11,EWING B,Q-11,"RJ Energy, LLC",003,Anderson,,38.219648,-95.154456,,,injection,active,swd,,,,,,722,0,Kansas Geological Survey / KCC,0
+KS,15-003-25489,Ewing B Q-11,Ewing B,Q-11,"RJ Energy, LLC",003,Anderson,,38.219648,-95.154456,,,oil,active,well,,2012-05-11,2012-05-17,2012-05-18,,722,0,Kansas Geological Survey / KCC,0
 KS,15-003-25490,Cleveland CB-44,Cleveland,CB-44,"JRC Oil Co., Inc.",003,Anderson,BUSH CITY SHOESTRING,38.271027,-95.096352,,,oil,active,well,,2012-05-14,2012-05-24,2012-11-02,,762,0,Kansas Geological Survey / KCC,0
 KS,15-003-25491,Cleveland CZ-42,Cleveland,CZ-42,"JRC Oil Co., Inc.",003,Anderson,BUSH CITY SHOESTRING,38.270183,-95.097427,,,oil,active,well,,2012-05-14,2012-05-23,2012-06-29,,722,0,Kansas Geological Survey / KCC,0
 KS,15-003-25492,Cleveland CZ-44,Cleveland,CZ-44,"JRC Oil Co., Inc.",003,Anderson,BUSH CITY SHOESTRING,38.271003,-95.097595,,,oil,plugged,plug,,2012-05-14,2012-05-25,2012-06-01,2016-07-13,731,0,Kansas Geological Survey / KCC,0
@@ -7937,7 +7937,7 @@ KS,15-003-25707,Pedrow 12-IW,Pedrow,12-IW,SAG Oil Company LLC,003,Anderson,Garne
 KS,15-003-25708,Pedrow 13-IW,Pedrow,13-IW,SAG Oil Company LLC,003,Anderson,Garnett Shoestring,38.286156,-95.196933,,,injection,inactive,swd,,2012-12-13,2013-02-06,2013-02-08,,734,0,Kansas Geological Survey / KCC,0
 KS,15-003-25709,Pedrow 14-IW,Pedrow,14-IW,SAG Oil Company LLC,003,Anderson,Garnett Shoestring,38.286302,-95.195502,,,injection,active,swd,,2012-12-13,2013-01-14,2013-01-16,,732,0,Kansas Geological Survey / KCC,0
 KS,15-003-25710,Pedrow 15-IW,Pedrow,15-IW,SAG Oil Company LLC,003,Anderson,Garnett Shoestring,38.285586,-95.195205,,,injection,active,swd,,2012-12-13,2013-02-05,2013-02-11,,881,0,Kansas Geological Survey / KCC,0
-KS,15-003-25711,WEST VAN WINKLE U-28,WEST VAN WINKLE,U-28,"RJ Energy, LLC",003,Anderson,,38.221249,-95.16583,,,injection,active,swd,,,2022-06-08,2022-06-08,,745,0,Kansas Geological Survey / KCC,0
+KS,15-003-25711,West Van Winkle U-28,West Van Winkle,U-28,"RJ Energy, LLC",003,Anderson,,38.221249,-95.16583,,,oil,active,well,,2012-12-17,2013-01-10,2013-01-11,,745,0,Kansas Geological Survey / KCC,0
 KS,15-003-25712,West Van Winkle W-28,West Van Winkle,W-28,"RJ Energy, LLC",003,Anderson,,38.222151,-95.165935,,,oil,active,well,,2012-12-17,2013-01-11,2013-01-16,,748,0,Kansas Geological Survey / KCC,0
 KS,15-003-25713,EWING B H-11,EWING B,H-11,"RJ Energy, LLC",003,Anderson,,38.215893,-95.154683,,,injection,active,swd,,,,,,720,0,Kansas Geological Survey / KCC,0
 KS,15-003-25714,SOBBA 19,SOBBA,19,"RJ Energy, LLC",003,Anderson,,38.223689,-95.258869,,,injection,active,swd,,,2024-12-10,2024-12-10,,797,0,Kansas Geological Survey / KCC,1
@@ -7959,7 +7959,7 @@ KS,15-003-25729,Mader Sec. 9 1-T,Mader Sec. 9,1-T,"Tailwater, Inc.",003,Anderson
 KS,15-003-25730,Hill 23,Hill,23,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.22705,-95.140876,,,oil,active,well,,2012-12-27,2012-08-20,2012-08-21,,699,0,Kansas Geological Survey / KCC,0
 KS,15-003-25731,Hill 24,Hill,24,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.227134,-95.141993,,,oil,active,well,,2012-12-27,2012-08-16,2012-08-20,,670,0,Kansas Geological Survey / KCC,0
 KS,15-003-25732,Hill 27,Hill,27,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.228037,-95.141998,,,oil,active,well,,2012-12-27,2012-08-22,2012-08-23,,659,0,Kansas Geological Survey / KCC,0
-KS,15-003-25733,HILL 28,HILL,28,"RJ Energy, LLC",003,Anderson,,38.227961,-95.140825,,,injection,active,swd,,,2024-04-25,2024-04-25,,666,0,Kansas Geological Survey / KCC,1
+KS,15-003-25733,Hill 28,Hill,28,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.227961,-95.140825,,,oil,active,well,,2012-12-27,2012-08-21,2012-08-22,,666,0,Kansas Geological Survey / KCC,0
 KS,15-003-25734,Hill 30,Hill,30,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.228077,-95.143125,,,other,dry,plug,,2012-12-27,2012-08-23,2012-08-24,2012-08-24,636,0,Kansas Geological Survey / KCC,0
 KS,15-003-25735,Winfrey 1-IW,Winfrey,1-IW,SAG Oil Company LLC,003,Anderson,Garnett Shoestring,38.290968,-95.192807,,,injection,inactive,swd,,2013-01-10,2013-01-14,2013-01-14,,860,0,Kansas Geological Survey / KCC,0
 KS,15-003-25736,Winfrey 2-IW,Winfrey,2-IW,SAG Oil Company LLC,003,Anderson,Garnett Shoestring,38.289808,-95.192378,,,injection,inactive,swd,,2013-01-10,2013-02-22,2013-02-25,,729,0,Kansas Geological Survey / KCC,0
@@ -7986,7 +7986,7 @@ KS,15-003-25757,Ewing 'B' G-14,Ewing 'B',G-14,"RJ Energy, LLC",003,Anderson,BUSH
 KS,15-003-25758,Ewing 'B' I-13,Ewing 'B',I-13,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.216413,-95.155818,,,oil,active,well,,2013-02-04,2013-03-14,2013-03-15,,691,0,Kansas Geological Survey / KCC,0
 KS,15-003-25759,EWING B I-14,EWING B,I-14,"RJ Energy, LLC",003,Anderson,,38.216258,-95.156785,,,injection,active,swd,,,,,,719,0,Kansas Geological Survey / KCC,0
 KS,15-003-25760,Ewing B L-15,Ewing B,L-15,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.217384,-95.156879,,,oil,active,well,,2013-02-04,2013-03-13,2013-03-15,,719,0,Kansas Geological Survey / KCC,0
-KS,15-003-25761,West Van Winkle V-29,West Van Winkle,V-29,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.221688,-95.166386,,,injection,active,swd,,,,,,751,0,Kansas Geological Survey / KCC,0
+KS,15-003-25761,West Van Winkle V-29,West Van Winkle,V-29,Sirius Energy Corp.,003,Anderson,BUSH CITY SHOESTRING,38.221688,-95.166386,,,oil,active,well,,2013-02-04,2013-02-14,2013-02-18,,751,0,Kansas Geological Survey / KCC,0
 KS,15-003-25765,J. S. Johnson 8-I,J. S. Johnson,8-I,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.227112,-95.257464,,,injection,plugged,plug,,2013-02-07,2013-02-18,2013-02-19,2023-01-12,793,0,Kansas Geological Survey / KCC,0
 KS,15-003-25766,Liddle 1,Liddle,1,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.218949,-95.203866,,,oil,active,well,,2013-02-07,2013-03-21,2013-03-26,,893,0,Kansas Geological Survey / KCC,0
 KS,15-003-25767,Liddle 2,Liddle,2,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.218043,-95.203887,,,oil,active,well,,2013-02-07,2013-03-18,2013-03-19,,858,0,Kansas Geological Survey / KCC,0
@@ -8066,7 +8066,7 @@ KS,15-003-25877,Kent 30,Kent,30,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRI
 KS,15-003-25878,Hill 29,Hill,29,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.228892,-95.140854,,,oil,active,well,,2013-06-04,2013-06-14,2013-06-18,,641,0,Kansas Geological Survey / KCC,0
 KS,15-003-25879,Hill 32,Hill,32,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.22971,-95.140856,,,oil,active,well,,2013-06-04,2013-06-18,2013-06-19,,638,0,Kansas Geological Survey / KCC,0
 KS,15-003-25880,Kent 31,Kent,31,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.228988,-95.139005,,,oil,active,well,,2013-06-21,2013-06-26,2013-06-27,,650,0,Kansas Geological Survey / KCC,0
-KS,15-003-25881,KENT 32,KENT,32,"RJ Energy, LLC",003,Anderson,,38.229812,-95.139,,,injection,active,swd,,,2024-03-26,2024-03-26,,650,0,Kansas Geological Survey / KCC,1
+KS,15-003-25881,Kent 32,Kent,32,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.229812,-95.139,,,oil,active,well,,2013-06-21,2013-06-27,2013-06-28,,650,0,Kansas Geological Survey / KCC,0
 KS,15-003-25882,Zastrow 18-HP,Zastrow,18-HP,Ballou Oil Well Service,003,Anderson,GARNETT SHOESTRING,38.315696,-95.155127,,,oil,active,well,,2013-06-28,2013-07-02,2013-07-03,,780,0,Kansas Geological Survey / KCC,0
 KS,15-003-25883,Zastrow 21-HP,Zastrow,21-HP,Ballou Oil Well Service,003,Anderson,Garnett Shoestring,38.314739,-95.153674,,,oil,active,well,,2013-06-28,2013-07-15,2013-07-16,,826,0,Kansas Geological Survey / KCC,0
 KS,15-003-25884,Zastrow 24-HP,Zastrow,24-HP,Ballou Oil Well Service,003,Anderson,GARNETT SHOESTRING,38.313866,-95.153489,,,oil,active,well,,2013-06-28,2013-07-14,2013-07-16,,820,0,Kansas Geological Survey / KCC,0
@@ -8152,7 +8152,7 @@ KS,15-003-25980,Zastrow 43-HP,Zastrow,43-HP,Ballou Oil Well Service,003,Anderson
 KS,15-003-25981,Wisner K-3,Wisner,K-3,"King Oil, Inc.",003,Anderson,BUSH CITY SHOESTRING,38.219316,-95.279684,,,oil,active,well,,2013-09-13,2013-09-20,2013-09-24,,861,0,Kansas Geological Survey / KCC,0
 KS,15-003-25983,Wismer K-5,Wismer,K-5,"King Oil, Inc.",003,Anderson,BUSH CITY SHOESTRING,38.218494,-95.280163,,,oil,active,well,,2013-09-13,2013-09-27,2013-09-30,,851,0,Kansas Geological Survey / KCC,0
 KS,15-003-25984,Wismer K-6,Wismer,K-6,"King Oil, Inc.",003,Anderson,BUSH CITY SHOESTRING,38.218497,-95.281276,,,oil,active,well,,2013-09-13,2013-09-25,2013-09-26,,833,0,Kansas Geological Survey / KCC,0
-KS,15-003-25985,NORTH UNIT KW-3,NORTH UNIT,KW-3,"RJ Energy, LLC",003,Anderson,,38.253178,-95.100448,,,injection,active,swd,,,2023-10-30,2023-12-07,,768,0,Kansas Geological Survey / KCC,0
+KS,15-003-25985,North Unit KW-3,North Unit,KW-3,"King Oil, Inc.",003,Anderson,BUSH CITY SHOESTRING,38.253178,-95.100448,,,oil,active,well,,2013-09-13,2013-09-18,2013-09-19,,768,0,Kansas Geological Survey / KCC,0
 KS,15-003-25990,Eastburn 47i,Eastburn,47i,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.187821,-95.07941,,,injection,active,swd,,2013-09-13,2013-09-24,2013-10-09,,682,0,Kansas Geological Survey / KCC,0
 KS,15-003-25994,EASTBURN 40,EASTBURN,40,"RJ Energy, LLC",003,Anderson,,38.183834,-95.078333,,,injection,active,swd,,,2022-08-31,2022-08-31,,710,0,Kansas Geological Survey / KCC,0
 KS,15-003-25996,Eastburn 50i,Eastburn,50i,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.187094,-95.078691,,,injection,active,swd,,2013-09-13,2013-10-01,2013-10-09,,682,0,Kansas Geological Survey / KCC,0
@@ -8291,7 +8291,7 @@ KS,15-003-26134,Ewing 'B' P-8,Ewing 'B',P-8,"RJ Energy, LLC",003,Anderson,BUSH C
 KS,15-003-26135,Ewing 'B' R-6,Ewing 'B',R-6,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.220461,-95.150988,,,oil,active,well,,2014-04-07,2014-04-30,2014-05-01,,720,0,Kansas Geological Survey / KCC,0
 KS,15-003-26136,Ewing 'B' S-8,Ewing 'B',S-8,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.220602,-95.152169,,,oil,active,well,,2014-04-07,2014-04-23,2014-04-28,,719,0,Kansas Geological Survey / KCC,0
 KS,15-003-26137,Ewing 'B' U-6,Ewing 'B',U-6,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.221263,-95.151018,,,oil,active,well,,2014-04-07,2014-04-29,2014-04-30,,720,0,Kansas Geological Survey / KCC,0
-KS,15-003-26138,EWING B U-8,EWING B,U-8,"RJ Energy, LLC",003,Anderson,,38.221472,-95.152201,,,injection,active,swd,,,,,,718,0,Kansas Geological Survey / KCC,0
+KS,15-003-26138,Ewing 'B' U-8,Ewing 'B',U-8,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.221472,-95.152201,,,oil,active,well,,2014-04-07,2014-04-28,2014-04-29,,718,0,Kansas Geological Survey / KCC,0
 KS,15-003-26139,Daniel DO-15,Daniel,DO-15,"JRC Oil Co., Inc.",003,Anderson,BUSH CITY SHOESTRING,38.257973,-95.103863,,,injection,inactive,swd,,2014-04-10,2014-05-07,2014-05-08,,799,0,Kansas Geological Survey / KCC,0
 KS,15-003-26140,Daniel DM-15,Daniel,DM-15,"JRC Oil Co., Inc.",003,Anderson,BUSH CITY SHOESTRING,38.25798,-95.104838,,,injection,inactive,swd,,2014-04-10,2014-05-05,2014-05-06,,793,0,Kansas Geological Survey / KCC,0
 KS,15-003-26141,Daniel DM-13,Daniel,DM-13,"JRC Oil Co., Inc.",003,Anderson,BUSH CITY SHOESTRING,38.257086,-95.10491,,,injection,inactive,swd,,2014-04-10,2014-05-06,2014-05-07,,797,0,Kansas Geological Survey / KCC,0
@@ -8324,7 +8324,7 @@ KS,15-003-26171,Ewing 'B' 3-09,Ewing 'B',3-09,"RJ Energy, LLC",003,Anderson,BUSH
 KS,15-003-26172,Ewing B R-4,Ewing B,R-4,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.220414,-95.149799,,,oil,active,well,,2014-05-13,2014-06-09,2014-06-11,,722,0,Kansas Geological Survey / KCC,0
 KS,15-003-26173,Ewing B U-4,Ewing B,U-4,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.221262,-95.149797,,,oil,active,well,,2014-05-13,2014-06-11,2014-06-12,,721,0,Kansas Geological Survey / KCC,0
 KS,15-003-26174,Ewing B V-4,Ewing B,V-4,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.222113,-95.149798,,,oil,active,well,,2014-05-13,2014-06-12,2014-06-13,,698,0,Kansas Geological Survey / KCC,0
-KS,15-003-26175,EWING B V-6,EWING B,V-6,"RJ Energy, LLC",003,Anderson,,38.222114,-95.151016,,,injection,active,swd,,,,,,722,0,Kansas Geological Survey / KCC,0
+KS,15-003-26175,Ewing B V-6,Ewing B,V-6,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.222114,-95.151016,,,oil,active,well,,2014-05-13,2014-06-11,2014-06-12,,716,0,Kansas Geological Survey / KCC,0
 KS,15-003-26176,Ewing B W-6,Ewing B,W-6,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.222962,-95.151018,,,oil,active,well,,2014-05-13,2014-06-13,2014-06-16,,681,0,Kansas Geological Survey / KCC,0
 KS,15-003-26177,Ewing B W-8,Ewing B,W-8,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.222312,-95.152168,,,oil,active,well,,2014-05-13,2014-06-12,2014-06-13,,720,0,Kansas Geological Survey / KCC,0
 KS,15-003-26178,Burns/Allen 2,Burns/Allen,2,"Hunt Oil, LLC",003,Anderson,,38.262218,-95.179963,,,injection,active,swd,,2014-05-13,2014-05-19,2014-05-20,,842,0,Kansas Geological Survey / KCC,0
@@ -8771,7 +8771,7 @@ KS,15-003-26729,WEST VAN WINKLE 2A,WEST VAN WINKLE,2A,"RJ Energy, LLC",003,Ander
 KS,15-003-26730,WEST VAN WINKLE 2BI,WEST VAN WINKLE,2BI,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.214504,-95.157928,,,injection,active,swd,,2021-08-20,2021-09-01,2021-09-02,,850,0,Kansas Geological Survey / KCC,0
 KS,15-003-26731,WEST VAN WINKLE 3BI,WEST VAN WINKLE,3BI,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.216259,-95.15792,,,injection,active,swd,,2021-08-20,2021-09-07,2021-09-08,,844,0,Kansas Geological Survey / KCC,0
 KS,15-003-26732,WEST VAN WINKLE 4BI,WEST VAN WINKLE,4BI,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.218989,-95.16035,,,other,dry,plug,,2021-08-20,2021-09-09,2021-09-10,2021-09-10,810,0,Kansas Geological Survey / KCC,0
-KS,15-003-26733,WEST VAN WINKLE 5BI,WEST VAN WINKLE,5BI,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.213632,-95.159163,,,injection,active,swd,,2021-08-20,2021-08-31,2021-09-01,,840,0,Kansas Geological Survey / KCC,0
+KS,15-003-26733,WEST VAN WINKLE 5BI,WEST VAN WINKLE,5BI,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.213632,-95.159163,,,injection,plugged,plug,,2021-08-20,2021-08-31,2021-09-01,2026-11-17,840,0,Kansas Geological Survey / KCC,0
 KS,15-003-26734,WEST VAN WINKLE 6BI,WEST VAN WINKLE,6BI,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.215431,-95.159063,,,injection,active,swd,,2021-08-20,2021-08-25,2021-08-27,,853,0,Kansas Geological Survey / KCC,0
 KS,15-003-26735,WEST VAN WINKLE 7BI,WEST VAN WINKLE,7BI,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.217249,-95.15898,,,injection,active,swd,,2021-08-20,2021-08-23,2021-08-24,,846,0,Kansas Geological Survey / KCC,0
 KS,15-003-26736,WEST VAN WINKLE 6B,WEST VAN WINKLE,6B,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.214533,-95.159031,,,oil,active,well,,2021-08-20,2021-08-27,2021-08-31,,840,0,Kansas Geological Survey / KCC,0
@@ -8804,7 +8804,7 @@ KS,15-003-26763,WEST VAN WINKLE 13I,WEST VAN WINKLE,13I,"RJ Energy, LLC",003,And
 KS,15-003-26764,WEST VAN WINKLE 8A,WEST VAN WINKLE,8A,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225499,-95.163843,,,oil,active,well,,2021-10-14,2021-10-21,2021-10-22,,841,0,Kansas Geological Survey / KCC,0
 KS,15-003-26765,WEST VAN WINKLE 9A,WEST VAN WINKLE,9A,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.22623,-95.162291,,,oil,active,well,,2021-10-14,2021-10-20,2021-10-21,,841,0,Kansas Geological Survey / KCC,0
 KS,15-003-26766,WEST VAN WINKLE 10A,WEST VAN WINKLE,10A,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225383,-95.166128,,,oil,active,well,,2021-10-20,2021-10-18,2021-10-19,,712,0,Kansas Geological Survey / KCC,0
-KS,15-003-26767,WEST VAN WINKLE 14I,WEST VAN WINKLE,14I,"RJ Energy, LLC",003,Anderson,,38.225343,-95.167074,,,injection,active,swd,,,,,,706,0,Kansas Geological Survey / KCC,0
+KS,15-003-26767,WEST VAN WINKLE 14I,WEST VAN WINKLE,14I,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225343,-95.167074,,,oil,active,well,,2021-10-22,2021-10-26,2021-11-01,,706,0,Kansas Geological Survey / KCC,0
 KS,15-003-26768,WEST VAN WINKLE 11A,WEST VAN WINKLE,11A,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225481,-95.168248,,,other,dry,plug,,2021-10-22,2021-11-01,2021-11-02,2021-11-03,690,0,Kansas Geological Survey / KCC,0
 KS,15-003-26769,EWING 3BI,EWING,3BI,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.226086,-95.165868,,,injection,active,swd,,2021-10-25,2021-11-12,2021-11-15,,680,0,Kansas Geological Survey / KCC,0
 KS,15-003-26770,EWING 5BI,EWING,5BI,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.223023,-95.161026,,,injection,active,swd,,2021-10-25,2021-11-09,2021-11-10,,856,0,Kansas Geological Survey / KCC,0
@@ -9061,7 +9061,7 @@ KS,15-003-27026,BAILEY KREITLER 3A,BAILEY KREITLER,3A,"RJ Energy, LLC",003,Ander
 KS,15-003-27027,BAILEY KREITLER 3W,BAILEY KREITLER,3W,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.20144,-95.083322,,,injection,active,swd,,2023-12-28,2024-03-25,2024-03-26,,630,0,Kansas Geological Survey / KCC,1
 KS,15-003-27028,KENT 46,KENT,46,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225914,-95.138271,,,oil,active,well,,2023-12-28,2024-01-31,2024-02-01,,691,0,Kansas Geological Survey / KCC,1
 KS,15-003-27029,KENT 47,KENT,47,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225012,-95.139185,,,oil,active,well,,2023-12-28,2024-02-01,2024-02-02,,691,0,Kansas Geological Survey / KCC,1
-KS,15-003-27030,KENT 39,KENT,39,"RJ Energy, LLC",003,Anderson,,38.229821,-95.137865,,,injection,active,swd,,,2024-06-18,2024-06-18,,661,0,Kansas Geological Survey / KCC,1
+KS,15-003-27030,KENT 39,KENT,39,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.229821,-95.137865,,,oil,active,well,,2023-12-28,2024-02-09,2024-02-12,,661,0,Kansas Geological Survey / KCC,1
 KS,15-003-27031,KENT 4IR,KENT,4IR,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.224185,-95.136505,,,injection,active,swd,,2023-12-28,2024-02-06,2024-02-07,,678,0,Kansas Geological Survey / KCC,1
 KS,15-003-27032,KENT 13I,KENT,13I,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.228988,-95.137968,,,injection,active,swd,,2023-12-28,2024-02-02,2024-02-06,,661,0,Kansas Geological Survey / KCC,1
 KS,15-003-27033,KENT 2IR,KENT,2IR,"RJ Energy, LLC",003,Anderson,BUSH CITY SHOESTRING,38.225982,-95.135405,,,injection,active,swd,,2023-12-28,2024-02-07,2024-02-08,,661,0,Kansas Geological Survey / KCC,1
@@ -9307,14 +9307,14 @@ KS,15-003-27282,LISA 10I,LISA,10I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.1
 KS,15-003-27283,LISA 10,LISA,10,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.189635,-95.086374,,,oil,active,well,,2026-05-14,2026-05-27,2026-05-28,,630,0,Kansas Geological Survey / KCC,1
 KS,15-003-27284,LISA 11,LISA,11,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.189726,-95.087389,,,oil,active,well,,2026-05-14,2026-05-28,2026-06-03,,620,0,Kansas Geological Survey / KCC,1
 KS,15-003-27285,LISA 13,LISA,13,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.18993,-95.089004,,,oil,active,well,,2026-05-14,2026-06-04,2026-06-05,,587,0,Kansas Geological Survey / KCC,1
-KS,15-003-27286,LISA 11I,LISA,11I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.188898,-95.08607,,,injection,drilling,swd,,2026-05-21,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-003-27286,LISA 11I,LISA,11I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.188898,-95.08607,,,injection,drilling,swd,,2026-05-21,2026-07-24,2026-07-27,,615,0,Kansas Geological Survey / KCC,1
 KS,15-003-27287,LISA 12I,LISA,12I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.189178,-95.089159,,,injection,inactive,swd,,2026-05-21,2026-06-05,2026-06-11,,630,0,Kansas Geological Survey / KCC,1
 KS,15-003-27288,LISA 14,LISA,14,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.188942,-95.088317,,,oil,active,well,,2026-05-21,2026-06-10,2026-06-11,,630,0,Kansas Geological Survey / KCC,1
 KS,15-003-27289,LISA 15,LISA,15,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.189013,-95.08738,,,oil,active,well,,2026-05-21,2026-06-11,2026-06-12,,630,0,Kansas Geological Survey / KCC,1
 KS,15-003-27290,LISA 14I,LISA,14I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.188212,-95.087066,,,injection,inactive,swd,,2026-06-08,2026-07-09,2026-07-10,,610,0,Kansas Geological Survey / KCC,1
-KS,15-003-27291,LISA 16,LISA,16,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.187991,-95.085868,,,oil,drilling,well,,2026-06-08,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-003-27291,LISA 16,LISA,16,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.187991,-95.085868,,,oil,active,well,,2026-06-08,2026-07-23,2026-07-24,,615,0,Kansas Geological Survey / KCC,1
 KS,15-003-27292,LISA 17,LISA,17,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.188352,-95.088463,,,oil,active,well,,2026-06-08,2026-06-12,2026-06-17,,630,0,Kansas Geological Survey / KCC,1
-KS,15-003-27293,LISA 16I,LISA,16I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.18727,-95.086218,,,injection,drilling,swd,,2026-06-10,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-003-27293,LISA 16I,LISA,16I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.18727,-95.086218,,,injection,drilling,swd,,2026-06-10,2026-07-22,2026-07-23,,616,0,Kansas Geological Survey / KCC,1
 KS,15-003-27294,LISA 17I,LISA,17I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.187687,-95.088436,,,injection,inactive,swd,,2026-06-10,2026-06-30,2026-07-01,,637,0,Kansas Geological Survey / KCC,1
 KS,15-003-27295,LISA 23,LISA,23,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.186304,-95.086086,,,oil,inactive,well,,2026-06-10,2026-06-16,2026-06-17,,617,0,Kansas Geological Survey / KCC,1
 KS,15-003-27296,LISA 21,LISA,21,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.187359,-95.087236,,,oil,active,well,,2026-06-10,2026-06-15,2026-06-16,,622,0,Kansas Geological Survey / KCC,1
@@ -9339,16 +9339,16 @@ KS,15-003-27314,LISA 9,LISA,9,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.18097
 KS,15-003-27315,LISA 20I,LISA,20I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.181107,-95.085215,,,injection,inactive,swd,,2026-06-24,2026-06-25,2026-06-26,,660,0,Kansas Geological Survey / KCC,1
 KS,15-003-27316,LISA 26,LISA,26,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.181784,-95.083252,,,oil,active,well,,2026-06-24,2026-07-14,2026-07-15,,629,0,Kansas Geological Survey / KCC,1
 KS,15-003-27317,LISA 27,LISA,27,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.182441,-95.082305,,,oil,active,well,,2026-06-24,2026-07-13,2026-07-14,,610,0,Kansas Geological Survey / KCC,1
-KS,15-003-27318,LISA 1I,LISA,1I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.183073,-95.07903,,,other,dry,plug,,2026-07-07,,,2026-07-28,650,0,Kansas Geological Survey / KCC,1
-KS,15-003-27319,LISA 5I,LISA,5I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.183127,-95.080578,,,injection,drilling,swd,,2026-07-07,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-003-27318,LISA 1I,LISA,1I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.183073,-95.07903,,,other,dry,plug,,2026-07-07,2026-07-21,2026-07-22,2026-07-28,661,0,Kansas Geological Survey / KCC,1
+KS,15-003-27319,EASTBURN 28I,EASTBURN,28I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.183127,-95.080578,,,injection,drilling,swd,,2026-07-07,2026-07-16,2026-07-20,,661,0,Kansas Geological Survey / KCC,1
 KS,15-003-27320,LISA 8I,LISA,8I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.188547,-95.093574,,,unknown,permit,well,,2026-07-07,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-003-27321,LISA 26I,LISA,26I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.190217,-95.090215,,,unknown,permit,well,,2026-07-07,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-003-27322,LISA 29,LISA,29,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.183106,-95.081608,,,oil,drilling,well,,2026-07-07,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-003-27323,LISA 30,LISA,30,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.183007,-95.079814,,,oil,drilling,well,,2026-07-07,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-003-27322,EASTBURN 47A,EASTBURN,47A,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.183106,-95.081608,,,oil,active,well,,2026-07-07,2026-07-16,2026-07-17,,630,0,Kansas Geological Survey / KCC,1
+KS,15-003-27323,EASTBURN 48A,EASTBURN,48A,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.183007,-95.079814,,,oil,active,well,,2026-07-07,2026-07-20,2026-07-21,,661,0,Kansas Geological Survey / KCC,1
 KS,15-003-27324,LISA 31,LISA,31,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.188428,-95.092396,,,unknown,permit,well,,2026-07-07,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-003-27325,LISA 5I,LISA,5I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.181878,-95.082306,,,injection,drilling,swd,,2026-07-14,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-003-27326,LISA 1I,LISA,1I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.182437,-95.081488,,,injection,inactive,swd,,2026-07-14,2026-07-15,2026-07-16,,630,0,Kansas Geological Survey / KCC,1
-KS,15-003-27327,LISA 28,LISA,28,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.18248,-95.08034,,,oil,drilling,well,,2026-07-14,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-003-27327,LISA 28,LISA,28,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.18248,-95.08034,,,oil,active,well,,2026-07-14,2026-07-27,2026-07-28,,653,0,Kansas Geological Survey / KCC,1
 KS,15-003-27328,MCMENEMY 1W,MCMENEMY,1W,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.180881,-95.089383,,,injection,drilling,swd,,2026-07-27,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-003-27329,MCMENEMY 2W,MCMENEMY,2W,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.180722,-95.087356,,,injection,drilling,swd,,2026-07-27,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-003-27330,MCMENEMY 9,MCMENEMY,9,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.180746,-95.088299,,,oil,drilling,well,,2026-07-27,,,,,0,Kansas Geological Survey / KCC,1
@@ -9357,7 +9357,7 @@ KS,15-003-27332,LISA 24,LISA,24,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.181
 KS,15-003-27333,LISA 29,LISA,29,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.181192,-95.08231,,,unknown,permit,well,,2026-08-04,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-003-27334,LISA 9I,LISA,9I,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.181692,-95.082449,,,other,dry,plug,,2026-08-04,,,2026-08-13,625,0,Kansas Geological Survey / KCC,1
 KS,15-003-27335,NORTH WELSH 15,NORTH WELSH,15,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.179848,-95.092117,,,unknown,permit,well,,2026-08-04,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-003-27336,NORTH WELSH 1W,NORTH WELSH,1W,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.179842,-95.090969,,,other,dry,plug,,2026-08-04,,,2026-08-11,,0,Kansas Geological Survey / KCC,1
+KS,15-003-27336,NORTH WELSH 1W,NORTH WELSH,1W,"RJ Energy, LLC",003,Anderson,CENTERVILLE,38.179842,-95.090969,,,other,dry,plug,,2026-08-04,,,2026-08-11,650,0,Kansas Geological Survey / KCC,1
 KS,15-003-27337,LOCKWOOD 201,LOCKWOOD,201,"McGown Drilling, Inc.",003,Anderson,KINCAID,38.086053,-95.118095,,,oil,drilling,well,,2026-09-28,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-003-27338,LOCKWOOD 212I,LOCKWOOD,212I,"McGown Drilling, Inc.",003,Anderson,KINCAID,38.08592,-95.11999,,,injection,drilling,swd,,2026-09-28,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-003-28204,CLEVELAND WI-36,CLEVELAND,WI-36,JRC,003,Anderson,,38.270633,-95.094497,,,injection,plugged,plug,,,,,1990-07-01,652,0,Kansas Geological Survey / KCC,0
@@ -10259,9 +10259,9 @@ KS,15-003-71282,WHITE 1,WHITE,1,KANLEG OIL CO.,003,Anderson,,38.210361,-95.16559
 KS,15-003-71286,P. A. HARDESTY 1,P. A. HARDESTY,1,W. A. BUSH,003,Anderson,,38.191309,-95.198173,,,other,dry,plug,,,,,1952-10-01,850,0,Kansas Geological Survey / KCC,0
 KS,15-003-71291,ENOCH 1,ENOCH,1,FRED W. HARTMAN,003,Anderson,,38.256517,-95.086894,,,other,dry,plug,,,,,1942-01-01,633,0,Kansas Geological Survey / KCC,0
 KS,15-003-71292,GULL 1,GULL,1,SCHERMERHORN OIL CORP.,003,Anderson,,38.247343,-95.076635,,,gas,plugged,plug,,,,,1946-04-01,500,0,Kansas Geological Survey / KCC,0
-KS,15-003-71293,KEMLER 1,KEMLER,1,SCHERMERHORN OIL CORP.,003,Anderson,,38.244102,-95.092758,,,oil,plugged,plug,,,,,1946-11-01,751,0,Kansas Geological Survey / KCC,0
-KS,15-003-71294,KEMLER 4,KEMLER,4,SCHERMERHORN OIL CORP.,003,Anderson,,38.242957,-95.09162,,,oil,plugged,plug,,,,,1946-12-01,754,0,Kansas Geological Survey / KCC,0
-KS,15-003-71295,KEMLER 5,KEMLER,5,SCHERMERHORN OIL CORP.,003,Anderson,,38.242957,-95.09162,,,oil,plugged,plug,,,,,1946-11-01,755,0,Kansas Geological Survey / KCC,0
+KS,15-003-71293,KEMLER 1,KEMLER,1,SCHERMERHORN OIL CORP.,003,Anderson,,38.244102,-95.092758,,,oil,plugged,plug,,,1928-02-18,1928-02-28,1946-11-01,751,0,Kansas Geological Survey / KCC,0
+KS,15-003-71294,KEMLER 4,KEMLER,4,SCHERMERHORN OIL CORP.,003,Anderson,,38.242957,-95.09162,,,oil,plugged,plug,,,1928-03-28,1928-04-08,1946-12-01,754,0,Kansas Geological Survey / KCC,0
+KS,15-003-71295,KEMLER 5,KEMLER,5,SCHERMERHORN OIL CORP.,003,Anderson,,38.242957,-95.09162,,,oil,plugged,plug,,,1928-04-19,1928-04-29,1946-11-01,755,0,Kansas Geological Survey / KCC,0
 KS,15-003-71296,KEMLER 26,KEMLER,26,SCHERMERHORN OIL CORP.,003,Anderson,,38.25075,-95.076625,,,oil,plugged,plug,,,,,1958-11-01,768,0,Kansas Geological Survey / KCC,0
 KS,15-003-71297,KEMLER 0-11,KEMLER,0-11,SCHERMERHORN OIL CORP.,003,Anderson,,38.244102,-95.092758,,,oil,plugged,plug,,,,,1956-11-01,731,0,Kansas Geological Survey / KCC,0
 KS,15-003-71298,LALLMAN 1,LALLMAN,1,S. A. LANE,003,Anderson,,38.251917,-95.080059,,,other,dry,plug,,,,,1953-05-01,583,0,Kansas Geological Survey / KCC,0
@@ -10299,13 +10299,13 @@ KS,15-003-71341,ROSELLE 25,ROSELLE,25,SCHERMERHORN OIL CORP.,003,Anderson,,38.25
 KS,15-003-71342,ROSELLE ?-41,ROSELLE,?-41,MARMON OIL CO.,003,Anderson,,38.256587,-95.096038,,,other,dry,plug,,,,,1975-07-01,740,0,Kansas Geological Survey / KCC,0
 KS,15-003-71347,ROSELLE RB-38,ROSELLE,RB-38,XENIA CORP,003,Anderson,,38.248462,-95.111663,,,oil,plugged,plug,,,,,1992-07-01,653,0,Kansas Geological Survey / KCC,0
 KS,15-003-71350,ROSELLE 6,ROSELLE,6,OKO OIL & GAS CO.,003,Anderson,,38.249813,-95.102974,,,oil,plugged,plug,,,,,1942-01-01,533,0,Kansas Geological Survey / KCC,0
-KS,15-003-71355,ROSS 3,ROSS,3,SCHERMERHORN OIL CORP.,003,Anderson,,38.246383,-95.095022,,,oil,plugged,plug,,,,,1946-10-01,754,0,Kansas Geological Survey / KCC,0
-KS,15-003-71356,ROSS 5,ROSS,5,SCHERMERHORN OIL CORP.,003,Anderson,,38.24752,-95.09615,,,oil,plugged,plug,,,,,1946-10-01,770,0,Kansas Geological Survey / KCC,0
-KS,15-003-71357,ROSS 6,ROSS,6,SCHERMERHORN OIL CORP.,003,Anderson,,38.248666,-95.099562,,,oil,plugged,plug,,,,,1946-11-01,760,0,Kansas Geological Survey / KCC,0
+KS,15-003-71355,ROSS 3,ROSS,3,SCHERMERHORN OIL CORP.,003,Anderson,,38.246383,-95.095022,,,oil,plugged,plug,,,1928-02-20,1928-03-04,1946-10-01,754,0,Kansas Geological Survey / KCC,0
+KS,15-003-71356,ROSS 5,ROSS,5,SCHERMERHORN OIL CORP.,003,Anderson,,38.24752,-95.09615,,,oil,plugged,plug,,,1928-05-01,1928-05-06,1946-10-01,770,0,Kansas Geological Survey / KCC,0
+KS,15-003-71357,ROSS 6,ROSS,6,SCHERMERHORN OIL CORP.,003,Anderson,,38.248666,-95.099562,,,oil,plugged,plug,,,1928-05-18,1928-05-22,1946-11-01,760,0,Kansas Geological Survey / KCC,0
 KS,15-003-71361,ROSS 12,ROSS,12,SCHERMERHORN OIL CORP.,003,Anderson,,38.252072,-95.100664,,,oil,plugged,plug,,,,,1946-10-01,750,0,Kansas Geological Survey / KCC,0
 KS,15-003-71362,ROSS 13,ROSS,13,SCHERMERHORN OIL CORP.,003,Anderson,,38.252072,-95.100664,,,oil,plugged,plug,,,,,1946-10-01,763,0,Kansas Geological Survey / KCC,0
 KS,15-003-71363,ROSS 14,ROSS,14,SCHERMERHORN OIL CORP.,003,Anderson,,38.252072,-95.100664,,,oil,plugged,plug,,,,,1946-10-01,755,0,Kansas Geological Survey / KCC,0
-KS,15-003-71365,WASHBURN COLLEGE W-3,WASHBURN COLLEGE,W-3,SCHERMERHORN OIL CORP.,003,Anderson,,38.252072,-95.100664,,,other,dry,plug,,,,,1949-06-01,746,0,Kansas Geological Survey / KCC,0
+KS,15-003-71365,WASHBURN COLLEGE W-3,WASHBURN COLLEGE,W-3,SCHERMERHORN OIL CORP.,003,Anderson,,38.252072,-95.100664,,,other,dry,plug,,,1928-01-08,1928-01-23,1949-06-01,746,0,Kansas Geological Survey / KCC,0
 KS,15-003-71366,DANIEL 124-W,DANIEL,124-W,JRC,003,Anderson,,38.249921,-95.107797,,,injection,plugged,plug,,,,,1995-11-01,660,0,Kansas Geological Survey / KCC,0
 KS,15-003-71367,Daniel 141-W,Daniel,141-W,"JRC Oil Co., Inc.",003,Anderson,BUSH CITY SHOESTRING,38.248905,-95.107984,,,injection,plugged,plug,,,,,1996-02-01,672,0,Kansas Geological Survey / KCC,0
 KS,15-003-71368,DANIEL 118-W,DANIEL,118-W,JRC,003,Anderson,,38.251816,-95.107888,,,injection,plugged,plug,,,,,1995-08-01,638,0,Kansas Geological Survey / KCC,0

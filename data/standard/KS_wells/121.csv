@@ -52,7 +52,7 @@ KS,15-121-01015,MCKOON 98,MCKOON,98,FOUR J OIL CO.,121,Miami,,38.526077,-95.0384
 KS,15-121-01016,MCKOON 99,MCKOON,99,FOUR J OIL CO.,121,Miami,,38.525171,-95.038645,,,oil,active,well,,,,,,350,0,Kansas Geological Survey / KCC,0
 KS,15-121-01017,MCKOON 100,MCKOON,100,FOUR J OIL CO.,121,Miami,,38.524722,-95.039661,,,oil,active,well,,,,,,350,0,Kansas Geological Survey / KCC,0
 KS,15-121-01018,HANSEN F-14,HANSEN,F-14,A.L. ANDERSON & H.M BRISTOL,121,Miami,,38.629495,-94.784138,,,oil,active,well,,1957-12-11,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-01019,RIGNEY SOUTH P-17,RIGNEY SOUTH,P-17,"Triple - I, Inc.",121,Miami,,38.57935,-94.714045,,,oil,active,well,,1986-01-07,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-01019,RIGNEY SOUTH P-17,RIGNEY SOUTH,P-17,TRIPLE-I ENERGY CORP.,121,Miami,,38.57935,-94.714045,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01020,BURRIS 4-HT,BURRIS,4-HT,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.578398,-94.710031,,,oil,plugged,plug,,,2013-07-25,2013-07-25,2026-08-04,537,0,Kansas Geological Survey / KCC,0
 KS,15-121-01021,FEEBECK 1-G,FEEBECK,1-G,"JTC Oil, Inc.",121,Miami,,38.53691,-95.014632,,,oil,inactive,well,,,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-01022,MCCLUSKEY RANCH 89-0,MCCLUSKEY RANCH,89-0,"MCCLUSKEY, WILLIAM H.",121,Miami,,38.406828,-94.764154,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -264,7 +264,7 @@ KS,15-121-01231,F. W. BLACK 21,F. W. BLACK,21,HART & BUSTER,121,Miami,,38.582051
 KS,15-121-01232,F. W. BLACK 40,F. W. BLACK,40,HART & BUSTER,121,Miami,,38.582122,-94.969491,,,oil,active,well,,1960-07-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01233,F. W. BLACK ?,F. W. BLACK,?,J.C. HART & V. BUSTER,121,Miami,,38.589271,-94.960168,,,gas,active,well,,1960-05-09,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01234,D. R. TRAVIS 49,D. R. TRAVIS,49,HART & BUSTER,121,Miami,,38.583742,-94.969118,,,injection,active,swd,,1962-06-18,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-01235,TRAVIS 50,TRAVIS,50,"Black-Travis, Inc.",121,Miami,,38.583827,-94.968289,,,injection,plugged,plug,,,,,2013-11-09,391,0,Kansas Geological Survey / KCC,0
+KS,15-121-01235,D. R. TRAVIS 50,D. R. TRAVIS,50,HART & BUSTER,121,Miami,,38.583827,-94.968289,,,injection,active,swd,,1962-07-16,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01236,D. R. TRAVIS 47,D. R. TRAVIS,47,HART & BUSTER,121,Miami,,38.582122,-94.969491,,,injection,active,swd,,1960-11-02,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01237,TRAVIS 48,TRAVIS,48,"Black-Travis, Inc.",121,Miami,,38.582312,-94.969214,,,injection,plugged,plug,,,,,2020-05-12,560,0,Kansas Geological Survey / KCC,0
 KS,15-121-01238,D. R. TRAVIS 51,D. R. TRAVIS,51,"Black-Travis, Inc.",121,Miami,,38.583592,-94.970392,,,oil,inactive,well,,1962-07-16,,,,560,0,Kansas Geological Survey / KCC,0
@@ -626,7 +626,7 @@ KS,15-121-01594,CAYLOR 'A' 2,CAYLOR 'A',2,K-B OIL CO,121,Miami,,38.520196,-95.04
 KS,15-121-01595,CAYLOR 'A' 1,CAYLOR 'A',1,K-B OIL CO,121,Miami,,38.519732,-95.039742,,,oil,active,well,,1965-11-19,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01596,STELLA CAYLOR 9,STELLA CAYLOR,9,W. R. ZWINK,121,Miami,,38.519727,-95.038583,,,oil,active,well,,1961-08-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01597,STELLA CAYLOR 4-INJ,STELLA CAYLOR,4-INJ,W. R. ZWINK,121,Miami,,38.519727,-95.038583,,,injection,active,swd,,1961-09-05,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-01598,MIDDAUGH PC-2,MIDDAUGH,PC-2,BRUN-JACK DRILLING CO.,121,Miami,,38.409484,-94.748764,,,oil,plugged,plug,,1984-03-06,,,1984-04-01,170,0,Kansas Geological Survey / KCC,0
+KS,15-121-01598,MIDDAUGH PC-2,MIDDAUGH,PC-2,BRUN-JACK DRILLING CO.,121,Miami,,38.409484,-94.748764,,,oil,active,well,,,,,,170,0,Kansas Geological Survey / KCC,0
 KS,15-121-01599,MIDDAUGH IA-1,MIDDAUGH,IA-1,"Reed Oil, LLC",121,Miami,,38.407452,-94.751486,,,injection,active,swd,,,,,,204,0,Kansas Geological Survey / KCC,0
 KS,15-121-01600,MIDDAUGH IB-1,MIDDAUGH,IB-1,"Reed Oil, LLC",121,Miami,,38.407457,-94.750027,,,injection,active,swd,,,,,,175,0,Kansas Geological Survey / KCC,0
 KS,15-121-01601,MIDDAUGH IB-2,MIDDAUGH,IB-2,"Reed Oil, LLC",121,Miami,,38.408617,-94.749884,,,injection,active,swd,,,,,,216,0,Kansas Geological Survey / KCC,0
@@ -740,14 +740,14 @@ KS,15-121-01710,MASSEY GPS 009,MASSEY GPS,009,,121,Miami,,38.412182,-94.710921,,
 KS,15-121-01711,ROLLE TOUT 1-A,ROLLE TOUT,1-A,"AMOS OIL PRODUCING CO., INC.",121,Miami,,38.593596,-94.73068,,,other,dry,plug,,1959-11-23,,,1959-12-01,600,0,Kansas Geological Survey / KCC,0
 KS,15-121-01712,ARZBERGER 2,ARZBERGER,2,AUGUSTA ARZBEGER,121,Miami,,38.533483,-94.777499,,,other,dry,plug,,1958-12-22,,,1958-12-01,283,0,Kansas Geological Survey / KCC,0
 KS,15-121-01713,JIM KAY 1,JIM KAY,1,JIM KAY - LANDOWNER,121,Miami,,38.581875,-94.743642,,,gas,active,well,,1957-09-28,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-01714,MIDDAUGH OW-IE-E,MIDDAUGH,OW-IE-E,BRUN-JACK DRILLING CO.,121,Miami,,38.409309,-94.745886,,,oil,active,well,,1985-04-22,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-01715,COOK 1-OWW,COOK,1-OWW,"Triple - I, Inc.",121,Miami,,38.389731,-94.964275,,,oil,active,well,,1984-11-27,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-01714,MIDDAUGH OW-IE-E,MIDDAUGH,OW-IE-E,BRUN-JACK DRILLING CO.,121,Miami,,38.409309,-94.745886,,,unknown,unknown,oth,,,,,,140,0,Kansas Geological Survey / KCC,0
+KS,15-121-01715,COOK 1,COOK,1,TRIPLE-I ENERGY CORP.,121,Miami,,38.389731,-94.964275,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01716,SULLIVAN 1,SULLIVAN,1,BALLOU OIL WEL SERVICE,121,Miami,,38.553142,-94.893707,,,unknown,unknown,oth,,,,,,310,0,Kansas Geological Survey / KCC,0
 KS,15-121-01717,JOHNSON B-6,JOHNSON,B-6,FOUR J OIL CO.,121,Miami,,38.5211,-95.040243,,,unknown,unknown,oth,,,,,,500,0,Kansas Geological Survey / KCC,0
-KS,15-121-01718,HOLLINGER 29,HOLLINGER,29,"Johnson, Donald L.(deceased)",121,Miami,,38.589657,-94.978928,,,oil,active,well,,1985-04-10,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-01718,HOLLINGER 29,HOLLINGER,29,DONALD JOHNSON,121,Miami,,38.589657,-94.978928,,,unknown,unknown,oth,,,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-01719,WILSON 5-2,WILSON,5-2,"CONTINENTAL EXPLORATION, INC.",121,Miami,,38.634437,-95.047943,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01720,WILSON 6-4,WILSON,6-4,"CONTINENTAL EXPLORATION, INC.",121,Miami,,38.635801,-95.050901,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-01721,WILSON 11-P,WILSON,11-P,"Continental Exploration, Inc.",121,Miami,,38.635363,-95.051326,,,oil,active,well,,1983-05-03,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-01721,WILSON 11-P,WILSON,11-P,"CONTINENTAL EXPLORATION, INC.",121,Miami,,38.635363,-95.051326,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01722,WILSON 12-W,WILSON,12-W,"CONTINENTAL EXPLORATION, INC.",121,Miami,,38.636216,-95.051666,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01723,SAVAGE SAV04,SAVAGE,SAV04,,121,Miami,,38.594128,-94.877711,,,oil,plugged,plug,,,,,2006-07-17,304,0,Kansas Geological Survey / KCC,0
 KS,15-121-01724,SAVAGE SAV13,SAVAGE,SAV13,,121,Miami,,38.595375,-94.877502,,,injection,plugged,plug,,,,,2006-08-01,300,0,Kansas Geological Survey / KCC,0
@@ -945,10 +945,10 @@ KS,15-121-01921,Schulties 6,Schulties,6,"Bobcat Oilfield Service, Inc.",121,Miam
 KS,15-121-01922,Schulties 8,Schulties,8,"Eastern Kansas Operating, LLC",121,Miami,LOUISBURG,38.614525,-94.636566,,,injection,plugged,plug,,,,,2023-02-07,364,0,Kansas Geological Survey / KCC,0
 KS,15-121-01923,EBECK-GUGLE 19-I,EBECK-GUGLE,19-I,Captain's Oil Inc.,121,Miami,PAOLA-RANTOUL,38.662991,-95.039342,,,injection,active,swd,,,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-01924,EBECK 6-I,EBECK,6-I,Reese Oil Company,121,Miami,,38.661175,-95.041644,,,oil,active,well,,,1977-05-01,1977-05-01,,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-01925,EBECK-GUGLE 7-I,EBECK-GUGLE,7-I,"Redtail Resources, LLC",121,Miami,PAOLA-RANTOUL,38.660269,-95.041639,,,oil,active,well,,,,,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-01925,EBECK-GUGLE 7-I,EBECK-GUGLE,7-I,Captain's Oil Inc.,121,Miami,PAOLA-RANTOUL,38.660269,-95.041639,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01926,Cayot 22-77,Cayot,22-77,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.637727,-95.033917,,,injection,active,swd,,,,,,732,0,Kansas Geological Survey / KCC,0
-KS,15-121-01927,Cayot 19-77,Cayot,19-77,Reese Oil Company,121,Miami,PAOLA-RANTOUL,38.638904,-95.033684,,,oil,active,well,,,1977-10-01,1977-10-02,,692,0,Kansas Geological Survey / KCC,0
-KS,15-121-01928,Cayot 17-77-5,Cayot,17-77-5,Reese Oil Company,121,Miami,PAOLA-RANTOUL,38.640104,-95.032145,,,oil,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-01927,Cayot 19-77,Cayot,19-77,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.639011,-95.033772,,,injection,plugged,plug,,,,,2010-08-05,692,0,Kansas Geological Survey / KCC,0
+KS,15-121-01928,Cayot 17-77-5,Cayot,17-77-5,Captain's Oil Inc.,121,Miami,PAOLA-RANTOUL,38.640241,-95.032145,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-01929,MCHALE 13-B,MCHALE,13-B,Reese Oil Company,121,Miami,,38.584486,-94.648322,,,oil,plugged,plug,,,,,1989-03-16,400,0,Kansas Geological Survey / KCC,0
 KS,15-121-01930,BLACK 26,BLACK,26,"Black-Travis, Inc.",121,Miami,,38.583395,-94.956841,,,injection,inactive,swd,,,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-01931,BLACK 23,BLACK,23,"Black-Travis, Inc.",121,Miami,PAOLA-RANTOUL,38.583312,-94.963843,,,injection,active,swd,,,1993-01-01,1993-01-01,,550,0,Kansas Geological Survey / KCC,0
@@ -1022,7 +1022,7 @@ KS,15-121-01998,JOHNSON 39-79,JOHNSON,39-79,"Bobcat Oilfield Service, Inc.",121,
 KS,15-121-01999,JOHNSON I,JOHNSON,I,"Bobcat Oilfield Service, Inc.",121,Miami,,38.663113,-95.058042,,,oil,active,well,,,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-02000,MCCANN W-1,MCCANN,W-1,"Bobcat Oilfield Service, Inc.",121,Miami,,38.636047,-95.020879,,,injection,active,swd,,,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-02001,SCHMITT M-7,SCHMITT,M-7,Superior Oilfield Services LLC,121,Miami,,38.582334,-94.944379,,,oil,active,well,,,,,,570,0,Kansas Geological Survey / KCC,0
-KS,15-121-02002,NUTT (KELLY) AW-3,NUTT (KELLY),AW-3,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.651733,-95.039546,,,oil,active,well,,,,,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-02002,NUTT (KELLY) AW-3,NUTT (KELLY),AW-3,Town Oil Company Inc.,121,Miami,PAOLA-RANTOUL,38.651733,-95.039546,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02003,PETERSON SG-31,PETERSON,SG-31,"Rickerson, Russell",121,Miami,,38.462127,-94.96124,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02004,PETERSON SC-31,PETERSON,SC-31,"Rickerson, Russell",121,Miami,,38.465665,-94.956888,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02005,PETERSON SE-31,PETERSON,SE-31,"Rickerson, Russell",121,Miami,,38.465681,-94.957936,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -1115,12 +1115,12 @@ KS,15-121-02095,BAKER I-19,BAKER,I-19,Ad Astra Oil Corporation,121,Miami,,38.458
 KS,15-121-02096,IOWA COLLEGE E 9,IOWA COLLEGE,E 9,"Bauer Oil Investment, LLC",121,Miami,,38.452899,-94.953067,,,injection,plugged,plug,,,,,2009-05-17,450,0,Kansas Geological Survey / KCC,0
 KS,15-121-02097,IOWA COLLEGE F 9,IOWA COLLEGE,F 9,"Bauer Oil Investment, LLC",121,Miami,,38.452809,-94.951407,,,injection,active,swd,,,,,,370,0,Kansas Geological Survey / KCC,0
 KS,15-121-02098,IOWA COLLEGE H 9,IOWA COLLEGE,H 9,"Bauer Oil Investment, LLC",121,Miami,,38.452706,-94.951113,,,injection,active,swd,,,,,,380,0,Kansas Geological Survey / KCC,0
-KS,15-121-02099,MCCREA 1 INP,MCCREA,1 INP,Nickell & Son Oil & Salvage,121,Miami,,38.458778,-94.956288,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-02099,MCCREA 1 INP,MCCREA,1 INP,Nickell & Son Oil & Salvage,121,Miami,,38.458778,-94.956288,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02100,MCCREA C-2,MCCREA,C-2,Nickell & Son Oil & Salvage,121,Miami,,38.459618,-94.95784,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02101,MCCREA D-1,MCCREA,D-1,Nickell & Son Oil & Salvage,121,Miami,,38.459608,-94.956862,,,injection,plugged,plug,,,,,1993-11-19,350,0,Kansas Geological Survey / KCC,0
 KS,15-121-02102,MCCREA F-1,MCCREA,F-1,Nickell & Son Oil & Salvage,121,Miami,,38.457034,-94.956254,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02103,MCCREA SC 15,MCCREA,SC 15,Nickell & Son Oil & Salvage,121,Miami,,38.455761,-94.95658,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-02104,MCCREA SC 17,MCCREA,SC 17,Nickell & Son Oil & Salvage,121,Miami,,38.457685,-94.956756,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-02104,MCCREA SC 17,MCCREA,SC 17,Nickell & Son Oil & Salvage,121,Miami,,38.457685,-94.956756,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02105,BAKER A-13,BAKER,A-13,"SCZ Resources, LLC",121,Miami,,38.454817,-94.955244,,,injection,plugged,plug,,,,,,400,0,Kansas Geological Survey / KCC,0
 KS,15-121-02106,HUFFMAN 1-F,HUFFMAN,1-F,Rogers Construction LLC,121,Miami,,38.648258,-95.048094,,,injection,active,swd,,1967-01-01,,,,690,0,Kansas Geological Survey / KCC,0
 KS,15-121-02107,HUFFMAN 9-2,HUFFMAN,9-2,Rogers Construction LLC,121,Miami,,38.649808,-95.047844,,,injection,active,swd,,1967-01-01,,,,690,0,Kansas Geological Survey / KCC,0
@@ -1136,7 +1136,7 @@ KS,15-121-02116,BLACK 1,BLACK,1,Ballou Oil Well Service,121,Miami,PAOLA-RANTOUL,
 KS,15-121-02117,BLACK 2,BLACK,2,Ballou Oil Well Service,121,Miami,PAOLA-RANTOUL,38.566238,-95.062689,,,oil,active,well,,,,,,625,0,Kansas Geological Survey / KCC,0
 KS,15-121-02118,COOK OW 5 W,COOK,OW 5 W,"JTC Oil, Inc.",121,Miami,,38.391606,-94.960934,,,oil,plugged,plug,,,,,2017-11-16,450,0,Kansas Geological Survey / KCC,0
 KS,15-121-02119,COOK OW 7 W,COOK,OW 7 W,"JTC Oil, Inc.",121,Miami,,38.391605,-94.961974,,,oil,plugged,plug,,,,,2021-03-10,448,0,Kansas Geological Survey / KCC,0
-KS,15-121-02120,COOK (OW 12 W) OW 51 W,COOK (OW 12 W),OW 51 W,"JTC Oil, Inc.",121,Miami,,38.390797,-94.964798,,,oil,plugged,plug,,,,,2017-11-16,500,0,Kansas Geological Survey / KCC,0
+KS,15-121-02120,COOK (OW 12 W) OW-51-W,COOK (OW 12 W),OW-51-W,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.390797,-94.964798,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02121,CHISAM OW 8 W,CHISAM,OW 8 W,Ballou Oil Well Service,121,Miami,BEAGLE,38.393814,-94.96248,,,oil,active,well,,,,,,620,0,Kansas Geological Survey / KCC,0
 KS,15-121-02122,CORNETT 03 (COR03),CORNETT,03 (COR03),,121,Miami,,38.448838,-94.938185,,,gas,plugged,plug,,,,,2011-01-07,425,0,Kansas Geological Survey / KCC,0
 KS,15-121-02123,CORNETT 05 (COR05),CORNETT,05 (COR05),,121,Miami,,38.449101,-94.939494,,,gas,plugged,plug,,,,,2010-12-22,365,0,Kansas Geological Survey / KCC,0
@@ -1161,7 +1161,7 @@ KS,15-121-02141,JAMES PLAYER 3,JAMES PLAYER,3,Global Energy LLC,121,Miami,,38.56
 KS,15-121-02142,JAMES PLAYER 8,JAMES PLAYER,8,Global Energy LLC,121,Miami,,38.567726,-95.026689,,,oil,inactive,well,,,,,,545,0,Kansas Geological Survey / KCC,0
 KS,15-121-02143,FOLKS 'FI' 5,FOLKS 'FI',5,"Clark Oil, LLC",121,Miami,,38.685267,-95.048294,,,oil,active,well,,,,,,707,0,Kansas Geological Survey / KCC,0
 KS,15-121-02144,FOLKS 'FI' 6,FOLKS 'FI',6,"Clark Oil, LLC",121,Miami,,38.685271,-95.050606,,,oil,plugged,plug,,,,,2021-11-24,701,0,Kansas Geological Survey / KCC,0
-KS,15-121-02145,FOLKS F-5,FOLKS,F-5,"Clark Oil, LLC",121,Miami,,38.684541,-95.049442,,,gas,inactive,well,,,2021-11-24,2021-11-24,,501,0,Kansas Geological Survey / KCC,0
+KS,15-121-02145,FOLKS 'F' 5,FOLKS 'F',5,"Clark Oil, LLC",121,Miami,,38.684541,-95.049442,,,oil,active,well,,,,,,701,0,Kansas Geological Survey / KCC,0
 KS,15-121-02146,MOSHER 21,MOSHER,21,"Bauer Oil Investment, LLC",121,Miami,,38.688886,-95.043353,,,oil,active,well,,,,,,702,0,Kansas Geological Survey / KCC,0
 KS,15-121-02147,MOSHER 26,MOSHER,26,"Bauer Oil Investment, LLC",121,Miami,,38.693418,-95.044587,,,oil,active,well,,,,,,698,0,Kansas Geological Survey / KCC,0
 KS,15-121-02148,MOSHER 27,MOSHER,27,"Bauer Oil Investment, LLC",121,Miami,,38.693416,-95.042275,,,oil,active,well,,,,,,700,0,Kansas Geological Survey / KCC,0
@@ -1306,9 +1306,9 @@ KS,15-121-02287,OREST JONES OW-5,OREST JONES,OW-5,"Bobcat Oilfield Service, Inc.
 KS,15-121-02288,OREST JONES OW-6,OREST JONES,OW-6,"Bobcat Oilfield Service, Inc.",121,Miami,,38.556911,-94.646841,,,oil,plugged,plug,,,,,2012-11-15,450,0,Kansas Geological Survey / KCC,0
 KS,15-121-02289,OREST JONES 15,OREST JONES,15,"Bobcat Oilfield Service, Inc.",121,Miami,,38.558993,-94.644922,,,oil,active,well,,,,,,442,0,Kansas Geological Survey / KCC,0
 KS,15-121-02290,TRAVIS 18,TRAVIS,18,"Black-Travis, Inc.",121,Miami,,38.578593,-94.973846,,,injection,active,swd,,,,,,600,0,Kansas Geological Survey / KCC,0
-KS,15-121-02291,LOOMER 13 6,LOOMER,13 6,"Klondike Investments, Inc.",121,Miami,,38.607764,-95.018761,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-02291,LOOMER 13 6,LOOMER,13 6,"Klondike Investments, Inc.",121,Miami,,38.607764,-95.018761,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02292,LOOMER 4-P,LOOMER,4-P,"Klondike Investments, Inc.",121,Miami,,38.607776,-95.019391,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-02293,LOOMER 5-W,LOOMER,5-W,"Klondike Investments, Inc.",121,Miami,,38.607794,-95.020213,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-02293,LOOMER 5-W,LOOMER,5-W,"Klondike Investments, Inc.",121,Miami,,38.607794,-95.020213,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02294,LOOMER WN,LOOMER,WN,"Klondike Investments, Inc.",121,Miami,,38.607792,-95.020231,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02295,BROOKS 8-W,BROOKS,8-W,"Reusch Well Service, Inc.",121,Miami,,38.595769,-95.000034,,,injection,plugged,plug,,,,,2017-02-10,790,0,Kansas Geological Survey / KCC,0
 KS,15-121-02296,BROOKS 1 6 W,BROOKS,1 6 W,"Reusch Well Service, Inc.",121,Miami,,38.594799,-94.99766,,,injection,plugged,plug,,,,,2017-02-08,790,0,Kansas Geological Survey / KCC,0
@@ -1560,12 +1560,12 @@ KS,15-121-02550,Harbison OW-11,Harbison,OW-11,"Klondike Investments, Inc.",121,M
 KS,15-121-02551,Harbison OW-7,Harbison,OW-7,"Zeta Energy, LLC",121,Miami,,38.603695,-95.013673,,,oil,inactive,well,,,,,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-02552,Harbison OW-10,Harbison,OW-10,"Zeta Energy, LLC",121,Miami,,38.60397,-95.015034,,,oil,inactive,well,,,,,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-02553,Harbison OW-9,Harbison,OW-9,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.604036,-95.014519,,,oil,plugged,plug,,,,,2014-10-28,575,0,Kansas Geological Survey / KCC,0
-KS,15-121-02554,Harbison OW-12,Harbison,OW-12,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.604112,-95.012898,,,oil,plugged,plug,,,,,2014-09-17,575,0,Kansas Geological Survey / KCC,0
+KS,15-121-02554,Harbison OW-12,Harbison,OW-12,"Klondike Investments, Inc.",121,Miami,,38.604115,-95.012898,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02555,Harbison OW-8,Harbison,OW-8,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.60413,-95.013912,,,oil,plugged,plug,,,,,2014-08-29,600,0,Kansas Geological Survey / KCC,0
 KS,15-121-02556,Harbison OW-13,Harbison,OW-13,"Klondike Investments, Inc.",121,Miami,,38.604766,-95.014813,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02557,Harbison OW-14,Harbison,OW-14,"Klondike Investments, Inc.",121,Miami,,38.604997,-95.014463,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02558,Harbison OW-15,Harbison,OW-15,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.605014,-95.015779,,,oil,plugged,plug,,,,,2014-08-29,600,0,Kansas Geological Survey / KCC,0
-KS,15-121-02559,Harbison OW-16,Harbison,OW-16,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.60588,-95.016263,,,oil,plugged,plug,,,,,2014-09-23,525,0,Kansas Geological Survey / KCC,0
+KS,15-121-02559,Harbison OW-16,Harbison,OW-16,"Klondike Investments, Inc.",121,Miami,,38.60588,-95.016263,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02560,Harbison OW-17,Harbison,OW-17,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.606059,-95.017328,,,oil,plugged,plug,,,,,2014-09-24,525,0,Kansas Geological Survey / KCC,0
 KS,15-121-02561,Harbison OW-18,Harbison,OW-18,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.60613,-95.01683,,,oil,plugged,plug,,,,,2014-08-12,600,0,Kansas Geological Survey / KCC,0
 KS,15-121-02562,Harbison OW-19,Harbison,OW-19,"Klondike Investments, Inc.",121,Miami,,38.606765,-95.017846,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -1665,7 +1665,7 @@ KS,15-121-02657,NELSON NEL 01,NELSON,NEL 01,KCC Fee Fund Plug,121,Miami,,38.5181
 KS,15-121-02658,ROSEBERRY-PECK 1,ROSEBERRY-PECK,1,"Hughes Services, LLC",121,Miami,,38.502674,-95.043037,,,oil,inactive,well,,,,,,662,0,Kansas Geological Survey / KCC,0
 KS,15-121-02659,OLD RESIDENTIAL 1,OLD RESIDENTIAL,1,Landowner,121,Miami,,38.431798,-94.855917,,,gas,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02660,TERBROCK OW-16,TERBROCK,OW-16,"JTC Oil, Inc.",121,Miami,,38.539282,-94.955759,,,oil,plugged,plug,,,,,2016-04-20,350,0,Kansas Geological Survey / KCC,0
-KS,15-121-02661,KERN 4,KERN,4,Superior Oilfield Services LLC,121,Miami,,38.653948,-94.792267,,,injection,active,swd,,,2016-04-15,2016-04-15,,677,0,Kansas Geological Survey / KCC,0
+KS,15-121-02661,KERN 4,KERN,4,"JTC Oil, Inc.",121,Miami,,38.653948,-94.792267,,,injection,active,swd,,,2016-04-15,2016-04-15,,677,0,Kansas Geological Survey / KCC,0
 KS,15-121-02662,DENISE 1,DENISE,1,"BREISACH, ALBERT",121,Miami,,38.430501,-94.851444,,,gas,plugged,plug,,,,,1950-01-04,510,0,Kansas Geological Survey / KCC,0
 KS,15-121-02663,MERRIALL 2,MERRIALL,2,G.W. HARMAN,121,Miami,,38.426898,-94.851405,,,other,dry,plug,,,,1937-09-05,1937-09-08,480,0,Kansas Geological Survey / KCC,0
 KS,15-121-02664,STROUP 1,STROUP,1,FRANK MORGAN,121,Miami,,38.424201,-94.847914,,,other,dry,plug,,,,1964-04-28,1964-04-28,278,0,Kansas Geological Survey / KCC,0
@@ -1959,7 +1959,7 @@ KS,15-121-02957,YOUNG R42,YOUNG,R42,Not Confirmed,121,Miami,,38.646175,-94.77456
 KS,15-121-02958,YOUNG N38,YOUNG,N38,Briscoe Oil Operating Co.,121,Miami,,38.644564,-94.775558,,,oil,plugged,plug,,,1953-08-19,,1991-08-10,405,0,Kansas Geological Survey / KCC,0
 KS,15-121-02959,YOUNG R-40,YOUNG,R-40,Briscoe Oil Operating Co.,121,Miami,,38.645482,-94.772775,,,oil,plugged,plug,,,1953-08-02,,1991-08-21,449,0,Kansas Geological Survey / KCC,0
 KS,15-121-02960,,,,SOMERSET ENERGY,121,Miami,,38.647411,-94.774438,,,oil,active,well,,,,,,430,0,Kansas Geological Survey / KCC,0
-KS,15-121-02961,YOUNG P 42,YOUNG,P 42,"Somerset Energy, Inc.",121,Miami,,38.646166,-94.776094,,,injection,plugged,plug,,,,,,445,0,Kansas Geological Survey / KCC,0
+KS,15-121-02961,,,,SOMERSET ENERGY,121,Miami,,38.646306,-94.775908,,,oil,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02962,YOUNG S 37,YOUNG,S 37,Briscoe Oil Operating Co.,121,Miami,,38.644123,-94.772547,,,injection,plugged,plug,,,,,1991-06-20,325,0,Kansas Geological Survey / KCC,0
 KS,15-121-02963,YOUNG S 39,YOUNG,S 39,Briscoe Oil Operating Co.,121,Miami,,38.64503,-94.772547,,,injection,plugged,plug,,,,,1991-06-18,410,0,Kansas Geological Survey / KCC,0
 KS,15-121-02964,YOUNG M 37,YOUNG,M 37,Briscoe Oil Operating Co.,121,Miami,,38.644109,-94.776013,,,injection,plugged,plug,,,,,1991-07-11,396,0,Kansas Geological Survey / KCC,0
@@ -1997,7 +1997,7 @@ KS,15-121-02995,BEEBE OW-1,BEEBE,OW-1,Ballou Energy,121,Miami,PAOLA-RANTOUL,38.5
 KS,15-121-02996,KARIGAN OW-1,KARIGAN,OW-1,Not Confirmed,121,Miami,,38.555832,-94.974409,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02997,KARIGAN OW-2,KARIGAN,OW-2,Not Confirmed,121,Miami,,38.55632,-94.979975,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-02998,WATKINS BAIRD OW-6,WATKINS BAIRD,OW-6,"Prairie Oil, LLC",121,Miami,,38.6735,-95.062669,,,oil,plugged,plug,,,,,2026-05-27,735,0,Kansas Geological Survey / KCC,0
-KS,15-121-02999,WATKINS BAIRD OW-7,WATKINS BAIRD,OW-7,"Prairie Oil, LLC",121,Miami,,38.674718,-95.064397,,,oil,inactive,well,,,,,,735,0,Kansas Geological Survey / KCC,0
+KS,15-121-02999,WATKINS BAIRD OW-7,WATKINS BAIRD,OW-7,"Prairie Oil, LLC",121,Miami,,38.674718,-95.064397,,,oil,plugged,plug,,,,,2026-11-12,735,0,Kansas Geological Survey / KCC,0
 KS,15-121-03000,JAMES OW1,JAMES,OW1,Not Confirmed,121,Miami,,38.484673,-94.999159,,,gas,plugged,plug,,,,,2025-12-23,350,0,Kansas Geological Survey / KCC,0
 KS,15-121-03001,JAMES OW2,JAMES,OW2,Not Confirmed,121,Miami,,38.483445,-94.984409,,,gas,plugged,plug,,,,,2025-12-23,350,0,Kansas Geological Survey / KCC,0
 KS,15-121-03002,BRISTOL OW-1,BRISTOL,OW-1,"Honey Well, LLC",121,Miami,,38.547728,-94.968874,,,oil,plugged,plug,,,,,2025-11-17,400,0,Kansas Geological Survey / KCC,0
@@ -2010,7 +2010,7 @@ KS,15-121-03008,LEE OW2,LEE,OW2,Not Confirmed,121,Miami,,38.564342,-94.910112,,,
 KS,15-121-03009,L.S. TARR II OW-1,L.S. TARR II,OW-1,Not Confirmed,121,Miami,,38.617957,-95.032022,,,oil,plugged,plug,,,,,2026-05-27,630,0,Kansas Geological Survey / KCC,0
 KS,15-121-03010,HAINES OW-1,HAINES,OW-1,"Black-Travis, Inc.",121,Miami,,38.541773,-94.956362,,,oil,plugged,plug,,,,,2026-10-30,350,0,Kansas Geological Survey / KCC,0
 KS,15-121-03011,TERBROCK OW-7,TERBROCK,OW-7,"Black-Travis, Inc.",121,Miami,,38.541742,-94.957443,,,oil,inactive,well,,,,,,350,0,Kansas Geological Survey / KCC,0
-KS,15-121-03012,RAYL OW-1,RAYL,OW-1,Not Confirmed,121,Miami,,38.54355,-95.051945,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-03012,RAYL OW-1,RAYL,OW-1,Not Confirmed,121,Miami,,38.54355,-95.051945,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-19000,MIDDAUGH IA-2,MIDDAUGH,IA-2,Dale E. Jackson Production Co.,121,Miami,,38.408394,-94.751513,,,injection,plugged,plug,,1966-07-01,,,1998-06-24,215,0,Kansas Geological Survey / KCC,0
 KS,15-121-19001,MIDDAUGH IA-3,MIDDAUGH,IA-3,Dale E. Jackson Production Co.,121,Miami,,38.409493,-94.751503,,,injection,plugged,plug,,1966-07-01,,,1998-06-24,205,0,Kansas Geological Survey / KCC,0
 KS,15-121-19002,SOUTH TRAVIS OG-1,SOUTH TRAVIS,OG-1,"Black-Travis, Inc.",121,Miami,,38.578178,-94.972288,,,gas,plugged,plug,,,,,1998-12-15,403,0,Kansas Geological Survey / KCC,0
@@ -2506,7 +2506,7 @@ KS,15-121-19496,FREEMAN O-19,FREEMAN,O-19,Steve's Oilfield Service,121,Miami,,38
 KS,15-121-19497,FREEMAN S-15,FREEMAN,S-15,Steve's Oilfield Service,121,Miami,,38.549476,-94.959953,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-19498,FREEMAN S-13,FREEMAN,S-13,Steve's Oilfield Service,121,Miami,,38.549465,-94.959953,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-19499,ABC 34,ABC,34,,121,Miami,,38.555488,-94.965652,,,oil,plugged,plug,,,,,2004-04-19,551,0,Kansas Geological Survey / KCC,0
-KS,15-121-19500,SHARP 11,SHARP,11,"Prairie Oil, LLC",121,Miami,,38.626428,-95.058779,,,oil,active,well,,,,,,690,0,Kansas Geological Survey / KCC,0
+KS,15-121-19500,SHARP 11,SHARP,11,Rogers Construction LLC,121,Miami,,38.626428,-95.058779,,,oil,active,well,,,,,,690,0,Kansas Geological Survey / KCC,0
 KS,15-121-19501,NELSON NORTH 1,NELSON NORTH,1,,121,Miami,,38.524067,-95.035174,,,oil,plugged,plug,,,,,2004-03-19,305,0,Kansas Geological Survey / KCC,0
 KS,15-121-19502,NELSON NORTH 29,NELSON NORTH,29,,121,Miami,,38.52606,-95.037793,,,oil,plugged,plug,,,,,2004-03-18,300,0,Kansas Geological Survey / KCC,0
 KS,15-121-19503,TRAVIS 32,TRAVIS,32,,121,Miami,,38.585686,-94.964835,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -2853,7 +2853,7 @@ KS,15-121-19844,F. BOEHM E-4,F. BOEHM,E-4,"JTC Oil, Inc.",121,Miami,,38.625863,-
 KS,15-121-19845,H. A. DUNN B-4,H. A. DUNN,B-4,"GLENN LAYTON, JR.",121,Miami,,38.626245,-95.04456,,,oil,active,well,,1963-08-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-19846,H. A. DUNN A-4,H. A. DUNN,A-4,MONT CLAIR OIL CO.,121,Miami,,38.626228,-95.042239,,,oil,active,well,,1961-10-27,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-19847,PFLUG B-4,PFLUG,B-4,MONT CLAIR OIL CO.,121,Miami,,38.633498,-95.042172,,,oil,active,well,,1961-10-27,,1961-10-26,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-19848,NUTT (KELLY) CW-1,NUTT (KELLY),CW-1,Town Oil Company Inc.,121,Miami,PAOLA-RANTOUL,38.653628,-95.040988,,,injection,plugged,plug,,,,,2011-04-01,688,0,Kansas Geological Survey / KCC,0
+KS,15-121-19848,NUTT 2-OW,NUTT,2-OW,Town Oil Company Inc.,121,Miami,PAOLA-RANTOUL,38.65364,-95.040081,,,oil,active,well,,,,,,688,0,Kansas Geological Survey / KCC,0
 KS,15-121-19849,NUTT (KELLY) BW-3,NUTT (KELLY),BW-3,Town Oil Company Inc.,121,Miami,PAOLA-RANTOUL,38.652493,-95.039641,,,injection,plugged,plug,,,,,1996-04-04,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-19850,FOREST 2,FOREST,2,"GLENN LAYTON, JR.",121,Miami,,38.626293,-95.060731,,,other,dry,plug,,1961-12-13,,,1974-06-01,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-19851,KLEIN K-13,KLEIN,K-13,AMBASSADOR OIL CORP.,121,Miami,,38.627978,-95.05951,,,injection,plugged,plug,,1956-12-05,,,1961-01-01,660,0,Kansas Geological Survey / KCC,0
@@ -2948,8 +2948,8 @@ KS,15-121-19939,VANDEVENTER VK-53,VANDEVENTER,VK-53,ANDERSON & BRISTOL,121,Miami
 KS,15-121-19940,VANDEVENTER VK-51,VANDEVENTER,VK-51,ANDERSON & BRISTOL,121,Miami,,38.651748,-94.760805,,,swd,active,swd,,1958-03-31,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-19941,VANDEVENTER VK-49,VANDEVENTER,VK-49,ANDERSON & BRISTOL,121,Miami,,38.651448,-94.760839,,,injection,active,swd,,1958-03-31,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-19942,BARKIS 3,BARKIS,3,HALES & HANNIGAN,121,Miami,PAOLA-RANTOUL,38.659988,-94.779458,,,other,dry,plug,,1959-12-22,,,1960-01-01,1036,0,Kansas Geological Survey / KCC,0
-KS,15-121-19943,BARKIS 2,BARKIS,2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.66017,-94.778795,,,oil,active,well,,1959-12-22,,,,695,0,Kansas Geological Survey / KCC,0
-KS,15-121-19944,BARKIS 1,BARKIS,1,Superior Oilfield Services LLC,121,Miami,,38.660994,-94.778787,,,oil,active,well,,1959-09-01,1959-08-20,1959-09-01,,696,0,Kansas Geological Survey / KCC,0
+KS,15-121-19943,BARKIS 2,BARKIS,2,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.66017,-94.778795,,,oil,active,well,,1959-12-22,,,,695,0,Kansas Geological Survey / KCC,0
+KS,15-121-19944,BARKIS 1,BARKIS,1,"JTC Oil, Inc.",121,Miami,,38.660994,-94.778787,,,oil,active,well,,1959-09-01,1959-08-20,1959-09-01,,696,0,Kansas Geological Survey / KCC,0
 KS,15-121-19945,NEVIOUS 1-A,NEVIOUS,1-A,BIG LAKE DEVELOPMENT,121,Miami,,38.659599,-94.771314,,,other,dry,plug,,1959-10-26,,,1959-11-01,668,0,Kansas Geological Survey / KCC,0
 KS,15-121-19946,NEVIUS 1,NEVIUS,1,"JOHNSON, KENNETH R.",121,Miami,,38.652311,-94.771373,,,other,dry,plug,,1964-09-05,,,1964-08-01,479,0,Kansas Geological Survey / KCC,0
 KS,15-121-19947,NEVIUS 2,NEVIUS,2,"JOHNSON, KENNETH R.",121,Miami,,38.656858,-94.779439,,,other,dry,plug,,1964-08-27,,,1964-09-01,615,0,Kansas Geological Survey / KCC,0
@@ -3584,7 +3584,7 @@ KS,15-121-20580,R. W. HOWELL 1,R. W. HOWELL,1,R. W. HOWELL,121,Miami,,38.507374,
 KS,15-121-20581,EASLEY 1,EASLEY,1,ELMER SIEG,121,Miami,,38.555355,-95.048958,,,other,dry,plug,,1977-10-09,,,1977-11-01,600,0,Kansas Geological Survey / KCC,0
 KS,15-121-20582,EASLEY 2,EASLEY,2,ELMER SIEG,121,Miami,,38.555355,-95.048958,,,oil,active,well,,1977-11-09,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20583,TARR II was TARR 1 6,TARR II was TARR 1,6,Justin Energy Corporation,121,Miami,,38.63862,-95.027575,,,oil,active,well,,1977-11-10,1977-11-14,1977-11-29,,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-20584,MILLER 3,MILLER,3,"McMullin, Douglas",121,Miami,,38.620263,-95.063029,,,injection,active,swd,,,,,,650,0,Kansas Geological Survey / KCC,0
+KS,15-121-20584,MILLER 3,MILLER,3,HARDING OIL COMPANY,121,Miami,,38.620263,-95.063029,,,oil,active,well,,1977-11-10,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20585,MILLER 4,MILLER,4,HARDING OIL COMPANY,121,Miami,,38.619912,-95.063288,,,oil,active,well,,1977-11-10,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20586,TARR II 7,TARR II,7,Justin Energy Corporation,121,Miami,,38.638598,-95.025982,,,oil,active,well,,1977-11-14,1977-11-17,1977-11-29,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-20587,HICKS 1,HICKS,1,"JTC Oil, Inc.",121,Miami,,38.529122,-95.037851,,,oil,active,well,,1977-11-16,,,,550,0,Kansas Geological Survey / KCC,0
@@ -3594,7 +3594,7 @@ KS,15-121-20590,SCHENDEL R8-77,SCHENDEL,R8-77,"Bobcat Oilfield Service, Inc.",12
 KS,15-121-20591,NESCH 3,NESCH,3,BLOOMER & EVANS,121,Miami,,38.654953,-95.060098,,,oil,active,well,,1977-11-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20592,TARR II 9,TARR II,9,Justin Energy Corporation,121,Miami,,38.638508,-95.022411,,,oil,active,well,,1977-11-28,1977-12-02,1977-12-14,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-20593,TRIPLETT PE-4,TRIPLETT,PE-4,PET ENTERPRISES,121,Miami,PAOLA-RANTOUL,38.67393,-95.059143,,,oil,active,well,,1977-12-05,1977-12-03,1978-01-08,,667,0,Kansas Geological Survey / KCC,0
-KS,15-121-20594,SHARP S-1,SHARP,S-1,"Prairie Oil, LLC",121,Miami,PAOLA-RANTOUL,38.626431,-95.062114,,,oil,active,well,,1977-12-08,1977-12-07,1977-12-09,,690,0,Kansas Geological Survey / KCC,0
+KS,15-121-20594,SHARP S-1,SHARP,S-1,Rogers Construction LLC,121,Miami,PAOLA-RANTOUL,38.626431,-95.062114,,,oil,active,well,,1977-12-08,1977-12-07,1977-12-09,,690,0,Kansas Geological Survey / KCC,0
 KS,15-121-20595,SCHUKNECKT 5-WINJ,SCHUKNECKT,5-WINJ,Vast Petroleum Corporation,121,Miami,,38.559534,-94.896048,,,injection,plugged,plug,,1977-12-12,,,2023-01-24,371,0,Kansas Geological Survey / KCC,0
 KS,15-121-20596,PRICE 24,PRICE,24,"JOHNSON, DONALD L.",121,Miami,,38.594887,-94.935257,,,other,dry,plug,,1977-12-14,,1978-01-06,1978-01-06,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-20597,ELLIS 21,ELLIS,21,"Johnson Oil Co., LLC",121,Miami,,38.587439,-94.936298,,,oil,active,well,,1977-12-14,,,,680,0,Kansas Geological Survey / KCC,0
@@ -3609,11 +3609,11 @@ KS,15-121-20605,PERDUE 21,PERDUE,21,Ballou Energy,121,Miami,,38.599977,-94.99093
 KS,15-121-20606,PHILLIPS A-25,PHILLIPS,A-25,"KEHM, INC.",121,Miami,,38.662709,-95.051279,,,oil,active,well,,1978-01-03,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20607,BAIRD HD-1,BAIRD,HD-1,"Prairie Oil, LLC",121,Miami,,38.668906,-95.057964,,,oil,plugged,plug,,1978-01-05,,,2025-09-02,735,0,Kansas Geological Survey / KCC,0
 KS,15-121-20608,MCKOON 1,MCKOON,1,TECH OIL COMPANY OF WICHITA,121,Miami,,38.524297,-95.042038,,,oil,active,well,,1978-01-12,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-20609,SHARP S-2,SHARP,S-2,"Prairie Oil, LLC",121,Miami,,38.627255,-95.062105,,,oil,active,well,,1978-01-11,1977-12-10,1977-12-14,,690,0,Kansas Geological Survey / KCC,0
+KS,15-121-20609,SHARP S-2,SHARP,S-2,Rogers Construction LLC,121,Miami,,38.627255,-95.062105,,,oil,active,well,,1978-01-11,1977-12-10,1977-12-14,,690,0,Kansas Geological Survey / KCC,0
 KS,15-121-20610,MILLER 1,MILLER,1,EARNEST F. MILLER,121,Miami,,38.561938,-94.656428,,,gas,active,well,,1978-01-27,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-20611,SHARP S-3,SHARP,S-3,"Prairie Oil, LLC",121,Miami,,38.626407,-95.060855,,,oil,active,well,,1978-02-06,1978-02-03,1978-02-08,,690,0,Kansas Geological Survey / KCC,0
+KS,15-121-20611,SHARP S-3,SHARP,S-3,Rogers Construction LLC,121,Miami,,38.626407,-95.060855,,,oil,active,well,,1978-02-06,1978-02-03,1978-02-08,,690,0,Kansas Geological Survey / KCC,0
 KS,15-121-20612,BEEBE 12,BEEBE,12,Ballou Energy,121,Miami,,38.589819,-94.966647,,,oil,inactive,well,,1978-02-06,,,,650,0,Kansas Geological Survey / KCC,0
-KS,15-121-20613,SHARP S-4,SHARP,S-4,"Prairie Oil, LLC",121,Miami,PAOLA-RANTOUL,38.62736,-95.060994,,,oil,active,well,,1978-02-23,1978-02-22,1978-02-27,,650,0,Kansas Geological Survey / KCC,0
+KS,15-121-20613,SHARP S-4,SHARP,S-4,Rogers Construction LLC,121,Miami,PAOLA-RANTOUL,38.62736,-95.060994,,,oil,active,well,,1978-02-23,1978-02-22,1978-02-27,,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-20614,SCHMITT O-6,SCHMITT,O-6,BLACKSTONE LEO T,121,Miami,PAOLA-RANTOUL,38.58325,-94.944558,,,oil,active,well,,1978-03-06,1978-03-15,1979-03-20,,610,0,Kansas Geological Survey / KCC,0
 KS,15-121-20615,SCHMITT L-2,SCHMITT,L-2,LEO T. BLACKSTONE,121,Miami,,38.581416,-94.942267,,,oil,active,well,,1978-03-06,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20616,KILL D-1,KILL,D-1,"C & R Well Service, a General Partnership",121,Miami,PAOLA-RANTOUL,38.568131,-94.976999,,,oil,plugged,plug,,1978-03-09,1978-03-08,1978-03-12,2014-10-27,680,0,Kansas Geological Survey / KCC,0
@@ -3647,7 +3647,7 @@ KS,15-121-20648,JURGENS J-2,JURGENS,J-2,A. C. JURGENS,121,Miami,,38.584227,-94.9
 KS,15-121-20649,MCCLUSKEY RANCH 1,MCCLUSKEY RANCH,1,WILLIAM H. MCCLUSKEY,121,Miami,,38.405479,-94.758627,,,gas,active,well,,1978-05-30,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20650,MCCLUSKEY RANCH 2,MCCLUSKEY RANCH,2,WILLIAM H. MCCLUSKEY,121,Miami,,38.41279,-94.753995,,,oil,active,well,,1978-05-31,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20651,Cayot 11-78,Cayot,11-78,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.638939,-95.036947,,,injection,plugged,plug,,,,,2024-11-26,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-20652,SHARP S-5,SHARP,S-5,"P & W Petroleum, Inc.",121,Miami,,38.626806,-95.061529,,,swd,active,swd,,1978-06-01,1978-06-30,1978-07-02,,650,0,Kansas Geological Survey / KCC,0
+KS,15-121-20652,SHARP S 5,SHARP,S 5,Rogers Construction LLC,121,Miami,,38.626806,-95.061529,,,oil,active,well,,,2012-12-30,2013-01-01,,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-20653,Cayot 12-78,Cayot,12-78,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.637748,-95.037019,,,injection,plugged,plug,,,,,2024-12-03,721,0,Kansas Geological Survey / KCC,0
 KS,15-121-20654,CAYLOR K-1,CAYLOR,K-1,"Poverty Knob Production, LLC",121,Miami,,38.527519,-95.04954,,,oil,active,well,,1978-06-08,,,,600,0,Kansas Geological Survey / KCC,0
 KS,15-121-20655,CAYLOR K-2,CAYLOR,K-2,"Poverty Knob Production, LLC",121,Miami,,38.527563,-95.050721,,,oil,active,well,,1978-06-08,,,,600,0,Kansas Geological Survey / KCC,0
@@ -3776,7 +3776,7 @@ KS,15-121-20778,MEYERS 4 78,MEYERS,4 78,Rogers Construction LLC,121,Miami,PAOLA-
 KS,15-121-20779,MARY MEYERS 3-78,MARY MEYERS,3-78,REESE EXPL,121,Miami,PAOLA-RANTOUL,38.653334,-95.027737,,,other,dry,plug,,1978-10-23,1978-10-23,1978-10-24,1980-01-01,750,0,Kansas Geological Survey / KCC,0
 KS,15-121-20780,MARY MEYERS 4-78,MARY MEYERS,4-78,REESE EXPLORATION INC.,121,Miami,,38.655673,-95.023127,,,other,dry,plug,,1978-10-26,1978-10-26,1978-10-27,1980-01-01,750,0,Kansas Geological Survey / KCC,0
 KS,15-121-20781,HICKS 4,HICKS,4,"JTC Oil, Inc.",121,Miami,,38.534047,-95.040284,,,oil,active,well,,1978-10-30,,,,550,0,Kansas Geological Survey / KCC,0
-KS,15-121-20782,SHARP S-6,SHARP,S-6,"Prairie Oil, LLC",121,Miami,,38.625698,-95.062207,,,oil,active,well,,1978-11-02,1978-10-31,1978-11-02,,650,0,Kansas Geological Survey / KCC,0
+KS,15-121-20782,SHARP S-6,SHARP,S-6,Rogers Construction LLC,121,Miami,,38.625698,-95.062207,,,oil,active,well,,1978-11-02,1978-10-31,1978-11-02,,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-20783,CRAWFORD 2-C,CRAWFORD,2-C,FLEETWOOD CORPORATION,121,Miami,,38.668737,-94.764276,,,gas,active,well,,1979-11-02,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20784,KERN 2,KERN,2,TOWN OIL COMPANY,121,Miami,,38.653936,-94.792852,,,other,dry,plug,,1978-11-02,,,1978-12-01,765,0,Kansas Geological Survey / KCC,0
 KS,15-121-20785,KERN 3,KERN,3,TOWN OIL COMPANY,121,Miami,,38.650907,-94.788108,,,other,dry,plug,,1978-11-02,,,1978-12-01,610,0,Kansas Geological Survey / KCC,0
@@ -3798,15 +3798,15 @@ KS,15-121-20800,JOECKEL 1,JOECKEL,1,JACK G. ROWLETT JR.,121,Miami,,38.564092,-94
 KS,15-121-20801,MILLER 7,MILLER,7,"McMullin, Douglas",121,Miami,,38.622489,-95.061259,,,oil,active,well,,1978-11-20,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-20802,MILLER 8,MILLER,8,"HARDING OIL, INC.",121,Miami,,38.621104,-95.061916,,,other,dry,plug,,1978-11-20,,,1978-12-01,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-20803,MANLEY 1,MANLEY,1,ROBERT G. HALL,121,Miami,,38.559667,-94.978479,,,oil,active,well,,1978-11-27,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-20804,SHARP S-8,SHARP,S-8,"Prairie Oil, LLC",121,Miami,,38.626386,-95.059871,,,injection,active,swd,,,,,,670,0,Kansas Geological Survey / KCC,0
+KS,15-121-20804,SHARP S-8,SHARP,S-8,Rogers Construction LLC,121,Miami,,38.626386,-95.059871,,,injection,active,swd,,,,,,670,0,Kansas Geological Survey / KCC,0
 KS,15-121-20805,YOUNG 100,YOUNG,100,"Somerset Energy, Inc.",121,Miami,,38.643745,-94.774519,,,oil,inactive,well,,1978-12-01,,1979-02-22,,463,0,Kansas Geological Survey / KCC,0
 KS,15-121-20806,DONNER was BEETS 2,DONNER was BEETS,2,VICTOR OIL & SUPPLY CO.,121,Miami,,38.602831,-95.009938,,,oil,active,well,,1978-11-30,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-20807,RAYMOND CAYLOR K-4,RAYMOND CAYLOR,K-4,"Poverty Knob Production, LLC",121,Miami,,38.527536,-95.047356,,,oil,active,well,,1978-12-06,,,,600,0,Kansas Geological Survey / KCC,0
-KS,15-121-20808,SHARP S-7,SHARP,S-7,"Prairie Oil, LLC",121,Miami,,38.625584,-95.061169,,,injection,active,swd,,,,,,678,0,Kansas Geological Survey / KCC,0
-KS,15-121-20809,SHARP S-9,SHARP,S-9,"Prairie Oil, LLC",121,Miami,,38.625039,-95.062239,,,oil,active,well,,1978-12-06,1978-12-04,1978-12-07,,690,0,Kansas Geological Survey / KCC,0
+KS,15-121-20808,SHARP S-7,SHARP,S-7,Rogers Construction LLC,121,Miami,,38.625584,-95.061169,,,injection,active,swd,,,,,,678,0,Kansas Geological Survey / KCC,0
+KS,15-121-20809,SHARP S-9,SHARP,S-9,Rogers Construction LLC,121,Miami,,38.625039,-95.062239,,,oil,active,well,,1978-12-06,1978-12-04,1978-12-07,,690,0,Kansas Geological Survey / KCC,0
 KS,15-121-20810,MILLER 9,MILLER,9,"HARDING OIL, INC.",121,Miami,,38.620006,-95.061923,,,oil,active,well,,1978-12-06,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20811,BREWER 1-A,BREWER,1-A,MID-STATES ENERGY CORPP.,121,Miami,,38.584837,-95.009667,,,oil,active,well,,1978-12-08,,,,670,0,Kansas Geological Survey / KCC,0
-KS,15-121-20812,SHARP S-10,SHARP,S-10,"P & W Petroleum, Inc.",121,Miami,PAOLA-RANTOUL,38.627025,-95.059395,,,oil,active,well,,1978-12-11,1978-12-07,1979-01-10,,685,0,Kansas Geological Survey / KCC,0
+KS,15-121-20812,SHARP S 10,SHARP,S 10,Rogers Construction LLC,121,Miami,,38.627025,-95.059395,,,oil,active,well,,,2012-12-30,2013-01-01,,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-20813,ELLIS 25,ELLIS,25,"Johnson Oil Co., LLC",121,Miami,,38.587414,-94.934094,,,oil,active,well,,1978-12-11,,,,680,0,Kansas Geological Survey / KCC,0
 KS,15-121-20814,ELLIS 26,ELLIS,26,"Johnson Oil Co., LLC",121,Miami,,38.586188,-94.934711,,,oil,active,well,,1978-12-11,,,,680,0,Kansas Geological Survey / KCC,0
 KS,15-121-20815,BEEBE 13,BEEBE,13,Ballou Energy,121,Miami,,38.590646,-94.966501,,,oil,inactive,well,,1978-12-14,,,,650,0,Kansas Geological Survey / KCC,0
@@ -3854,14 +3854,14 @@ KS,15-121-20857,PEACOCK 11,PEACOCK,11,"Hat Creek Cattle Company, a General Partn
 KS,15-121-20858,PEACOCK 7,PEACOCK,7,"Hat Creek Cattle Company, a General Partnership",121,Miami,,38.404555,-94.761571,,,oil,plugged,plug,,1979-03-19,,,1995-10-01,275,0,Kansas Geological Survey / KCC,0
 KS,15-121-20859,KEPPLE 9,KEPPLE,9,MARVIN STROBEL,121,Miami,,38.564254,-94.897402,,,oil,active,well,,1979-03-26,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20860,KEPPLE 10,KEPPLE,10,MARVIN STROBEL,121,Miami,,38.564188,-94.896459,,,oil,active,well,,1979-03-26,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-20861,KEPPLE 11,KEPPLE,11,"Pratt, Ernie D.",121,Miami,,38.564638,-94.898334,,,gas,active,well,,,,1990-05-29,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-20861,KEPPLE 11,KEPPLE,11,MARVIN STROBEL,121,Miami,,38.564638,-94.898334,,,oil,active,well,,1979-03-26,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20862,KEPPLE 12,KEPPLE,12,MARVIN STROBEL,121,Miami,,38.564958,-94.896653,,,oil,active,well,,1979-03-26,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20863,PEACOCK 13,PEACOCK,13,"Hat Creek Cattle Company, a General Partnership",121,Miami,,38.40317,-94.763311,,,oil,plugged,plug,,,,,1995-10-02,285,0,Kansas Geological Survey / KCC,0
-KS,15-121-20864,SHARPE S-12,SHARPE,S-12,"P & W Petroleum, Inc.",121,Miami,PAOLA-RANTOUL,38.625358,-95.058837,,,oil,active,well,,1979-04-02,1979-03-30,1979-04-03,,715,0,Kansas Geological Survey / KCC,0
+KS,15-121-20864,SHARP S 12,SHARP,S 12,Rogers Construction LLC,121,Miami,,38.625358,-95.058837,,,oil,active,well,,,2012-12-30,2013-01-01,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-20865,MEYERS 1-79,MEYERS,1-79,Rogers Construction LLC,121,Miami,PAOLA-RANTOUL,38.654199,-95.033914,,,oil,active,well,,1979-04-02,1979-07-01,1979-09-01,,673,0,Kansas Geological Survey / KCC,0
 KS,15-121-20866,MEYERS 2-79,MEYERS,2-79,Rogers Construction LLC,121,Miami,PAOLA-RANTOUL,38.655611,-95.033855,,,oil,active,well,,1979-04-02,1979-07-01,1979-09-01,,676,0,Kansas Geological Survey / KCC,0
 KS,15-121-20867,MEYERS 3-79,MEYERS,3-79,Rogers Construction LLC,121,Miami,PAOLA-RANTOUL,38.656893,-95.033901,,,oil,active,well,,1979-04-02,1979-07-01,1979-09-01,,683,0,Kansas Geological Survey / KCC,0
-KS,15-121-20868,SHARPE S-13,SHARPE,S-13,"Prairie Oil, LLC",121,Miami,PAOLA-RANTOUL,38.624635,-95.060343,,,oil,active,well,,1979-04-09,1979-04-10,1979-05-25,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-20868,SHARPE S-13,SHARPE,S-13,Rogers Construction LLC,121,Miami,PAOLA-RANTOUL,38.624635,-95.060343,,,oil,active,well,,1979-04-09,1979-04-10,1979-05-25,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-20869,CRAWFORD 1-1,CRAWFORD,1-1,FLEETWOOD CORPORATION,121,Miami,,38.670569,-94.766604,,,other,dry,plug,,1979-04-09,,,1980-07-01,1548,0,Kansas Geological Survey / KCC,0
 KS,15-121-20870,BLANCHON 1,BLANCHON,1,JOHN BLANCHON,121,Miami,,38.708149,-94.685077,,,other,dry,plug,,1979-04-11,,,1979-04-01,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-20871,MEYERS 4-79,MEYERS,4-79,Reese Oil Company,121,Miami,PAOLA-RANTOUL,38.658019,-95.034118,,,oil,plugged,plug,,1979-04-11,1979-07-01,1979-09-01,1983-10-10,677,0,Kansas Geological Survey / KCC,0
@@ -3877,10 +3877,10 @@ KS,15-121-20882,RAYMOND CAYLOR K-11,RAYMOND CAYLOR,K-11,"Poverty Knob Production
 KS,15-121-20883,EVERHART-SOUTH 16,EVERHART-SOUTH,16,Town Oil Company Inc.,121,Miami,,38.604074,-94.820891,,,oil,plugged,plug,,1979-05-04,,,2025-04-30,450,0,Kansas Geological Survey / KCC,0
 KS,15-121-20884,WEST CAYLOR 4,WEST CAYLOR,4,"KEHM, INC.",121,Miami,,38.535731,-95.047238,,,oil,active,well,,1979-05-07,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20885,LEDFORD 1,LEDFORD,1,"KEHM, INC.",121,Miami,,38.52965,-95.02592,,,oil,active,well,,1979-05-07,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-20886,SHARP S-15,SHARP,S-15,"Prairie Oil, LLC",121,Miami,PAOLA-RANTOUL,38.625472,-95.06013,,,oil,active,well,,1979-05-07,1979-05-17,1979-05-19,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-20886,SHARP S-15,SHARP,S-15,Rogers Construction LLC,121,Miami,PAOLA-RANTOUL,38.625472,-95.06013,,,oil,active,well,,1979-05-07,1979-05-17,1979-05-19,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-20887,SOUTH CONE PW 1,SOUTH CONE,PW 1,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.665749,-95.052647,,,oil,inactive,well,,1979-05-07,1979-05-07,1979-07-10,,680,0,Kansas Geological Survey / KCC,0
 KS,15-121-20888,SOUTH CONE PW 2,SOUTH CONE,PW 2,P & W OIL,121,Miami,PAOLA-RANTOUL,38.657653,-95.05327,,,oil,active,well,,1979-05-07,1979-05-10,1979-07-10,,680,0,Kansas Geological Survey / KCC,0
-KS,15-121-20889,SHARP S-14,SHARP,S-14,"Prairie Oil, LLC",121,Miami,PAOLA-RANTOUL,38.624437,-95.058791,,,oil,active,well,,1979-05-08,1979-05-14,1979-06-14,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-20889,SHARP S-14,SHARP,S-14,Rogers Construction LLC,121,Miami,PAOLA-RANTOUL,38.624437,-95.058791,,,oil,active,well,,1979-05-08,1979-05-14,1979-06-14,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-20890,RAYMOND CAYLOR WEST K-1,RAYMOND CAYLOR WEST,K-1,"KEHM, INC.",121,Miami,,38.540191,-95.057717,,,oil,plugged,plug,,1979-05-10,,,1999-04-06,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-20891,RAYMOND CAYLOR WEST K-2,RAYMOND CAYLOR WEST,K-2,"KEHM, INC.",121,Miami,,38.53897,-95.060586,,,oil,active,well,,1979-05-10,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20892,MEYERS 11-79,MEYERS,11-79,Rogers Construction LLC,121,Miami,PAOLA-RANTOUL,38.651893,-95.030597,,,oil,active,well,,1979-05-10,1979-07-11,1979-09-25,,695,0,Kansas Geological Survey / KCC,0
@@ -3940,9 +3940,9 @@ KS,15-121-20947,MCCLUSKEY RANCH 19,MCCLUSKEY RANCH,19,WILLIAM H. MCCLUSKEY,121,M
 KS,15-121-20948,GEIGER 6,GEIGER,6,JACK G. ROWLETT JR.,121,Miami,,38.564681,-94.890425,,,oil,active,well,,1979-06-27,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-20949,BOOZE 2,BOOZE,2,"Bogle Oilfield Services, LLC",121,Miami,,38.631705,-95.048025,,,injection,plugged,plug,,,,,2023-02-22,742,0,Kansas Geological Survey / KCC,0
 KS,15-121-20950,BOOZE B-3,BOOZE,B-3,"Bogle Oilfield Services, LLC",121,Miami,,38.631308,-95.047144,,,oil,plugged,plug,,1979-07-02,1979-06-28,1979-07-02,2023-02-21,738,0,Kansas Geological Survey / KCC,0
-KS,15-121-20951,SHARP S-16,SHARP,S-16,"P & W Petroleum, Inc.",121,Miami,PAOLA-RANTOUL,38.62384,-95.059551,,,oil,active,well,,1979-07-09,1979-07-09,1979-08-27,,650,0,Kansas Geological Survey / KCC,0
-KS,15-121-20952,SHARP S-17,SHARP,S-17,"Prairie Oil, LLC",121,Miami,,38.623958,-95.060823,,,injection,active,swd,,,,,,720,0,Kansas Geological Survey / KCC,0
-KS,15-121-20953,SHARP S-18,SHARP,S-18,"P & W Petroleum, Inc.",121,Miami,PAOLA-RANTOUL,38.624113,-95.061959,,,oil,active,well,,1979-07-09,1979-07-16,1979-07-19,,650,0,Kansas Geological Survey / KCC,0
+KS,15-121-20951,SHARP S 16,SHARP,S 16,Rogers Construction LLC,121,Miami,,38.62384,-95.059551,,,oil,active,well,,,2012-12-30,2013-01-01,,650,0,Kansas Geological Survey / KCC,0
+KS,15-121-20952,SHARP S-17,SHARP,S-17,Rogers Construction LLC,121,Miami,,38.623958,-95.060823,,,injection,active,swd,,,,,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-20953,SHARP S 18,SHARP,S 18,Rogers Construction LLC,121,Miami,,38.624113,-95.061959,,,oil,active,well,,,2016-06-30,2016-06-30,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-20954,JOHNSON 19-79,JOHNSON,19-79,"Bobcat Oilfield Service, Inc.",121,Miami,,38.66207,-95.060618,,,oil,plugged,plug,,1979-07-09,1979-07-09,1979-08-01,2026-07-22,672,0,Kansas Geological Survey / KCC,0
 KS,15-121-20955,JOHNSON 20-79,JOHNSON,20-79,"Bobcat Oilfield Service, Inc.",121,Miami,,38.661163,-95.060605,,,oil,active,well,,1979-07-09,1979-07-10,1979-08-01,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-20956,JOHNSON 21-79,JOHNSON,21-79,"Bobcat Oilfield Service, Inc.",121,Miami,,38.660596,-95.061437,,,oil,active,well,,1979-07-09,1979-07-11,1979-08-01,,700,0,Kansas Geological Survey / KCC,0
@@ -4168,7 +4168,7 @@ KS,15-121-21179,CARTER 29,CARTER,29,"Bobcat Oilfield Service, Inc.",121,Miami,,3
 KS,15-121-21180,CARTER 32,CARTER,32,"Bobcat Oilfield Service, Inc.",121,Miami,,38.539483,-95.045957,,,oil,plugged,plug,,1979-11-27,,,1999-03-29,384,0,Kansas Geological Survey / KCC,0
 KS,15-121-21181,CARTER 45,CARTER,45,"Bobcat Oilfield Service, Inc.",121,Miami,,38.535742,-95.041401,,,oil,plugged,plug,,1979-11-27,,,1999-04-09,340,0,Kansas Geological Survey / KCC,0
 KS,15-121-21182,VAUGHN 1,VAUGHN,1,Hughes Drilling Co.,121,Miami,,38.535415,-94.976806,,,oil,inactive,well,,1979-11-28,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-21183,SHARP S-19,SHARP,S-19,"Prairie Oil, LLC",121,Miami,,38.623257,-95.060369,,,oil,active,well,,1979-11-29,1979-11-29,1979-12-03,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-21183,SHARP S-19,SHARP,S-19,Rogers Construction LLC,121,Miami,,38.623257,-95.060369,,,oil,active,well,,1979-11-29,1979-11-29,1979-12-03,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-21184,SHIELDS A-3,SHIELDS,A-3,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.659355,-95.043911,,,oil,active,well,,1979-11-29,1979-11-01,1979-12-01,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-21185,SHIELDS A-4,SHIELDS,A-4,"Bobcat Oilfield Service, Inc.",121,Miami,,38.659382,-95.042808,,,oil,active,well,,1979-11-29,1979-11-19,1979-11-19,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-21186,BREWER 6-B,BREWER,6-B,"K G & B., INC.",121,Miami,,38.5133,-95.019616,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -4242,7 +4242,7 @@ KS,15-121-21253,MCKOON J-4,MCKOON,J-4,"TDR Construction, Inc.",121,Miami,PAOLA-R
 KS,15-121-21254,HUNT D-1,HUNT,D-1,M. J. T. Enterprises,121,Miami,,38.491765,-95.027837,,,oil,active,well,,1980-01-04,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-21255,BROMELL 1,BROMELL,1,H. ZANDER CORPORATION,121,Miami,,38.440297,-94.964484,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-21256,BRICKMAN 1,BRICKMAN,1,Hughes Drilling Co.,121,Miami,,38.564871,-95.044408,,,oil,active,well,,1980-01-07,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-21257,SHARP S-20,SHARP,S-20,"Prairie Oil, LLC",121,Miami,PAOLA-RANTOUL,38.623264,-95.061409,,,oil,active,well,,1980-01-10,1980-01-09,1980-01-20,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-21257,SHARP S-20,SHARP,S-20,Rogers Construction LLC,121,Miami,PAOLA-RANTOUL,38.623264,-95.061409,,,oil,active,well,,1980-01-10,1980-01-09,1980-01-20,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-21258,BRICKMAN 2,BRICKMAN,2,Hughes Drilling Co.,121,Miami,,38.570767,-95.043248,,,oil,active,well,,1980-01-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-21259,CUMMINGS 2,CUMMINGS,2,SCIMITAR RESOURCES,121,Miami,,38.626293,-95.060731,,,oil,active,well,,1980-01-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-21260,MCKOON L-4,MCKOON,L-4,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.525617,-95.043685,,,oil,inactive,well,,1980-01-14,1980-01-18,1980-03-30,,509,0,Kansas Geological Survey / KCC,0
@@ -6025,8 +6025,8 @@ KS,15-121-23186,TRIAN B 8,TRIAN B,8,Somerset Oil Co,121,Miami,,38.60623,-94.8114
 KS,15-121-23187,Trian 'B' 9,Trian 'B',9,Somerset Oil Co,121,Miami,PAOLA-RANTOUL,38.606475,-94.810236,,,injection,active,swd,,,2012-02-15,2012-02-15,,769,0,Kansas Geological Survey / KCC,0
 KS,15-121-23188,BURGOON 1,BURGOON,1,DON MCGINNIS,121,Miami,,38.400563,-95.042952,,,oil,active,well,,1981-07-27,,1981-03-06,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-23189,CODDINGTON 'B' 3,CODDINGTON 'B',3,DON MCGINNIS,121,Miami,,38.553158,-94.978488,,,oil,active,well,,1981-07-27,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-23190,KERN 5,KERN,5,Superior Oilfield Services LLC,121,Miami,,38.654771,-94.792153,,,oil,active,well,,1981-07-27,,,,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-23191,KERN 6,KERN,6,Superior Oilfield Services LLC,121,Miami,,38.653123,-94.79215,,,oil,active,well,,1981-07-27,,1981-08-20,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-23190,KERN 5,KERN,5,"JTC Oil, Inc.",121,Miami,,38.654771,-94.792153,,,oil,active,well,,1981-07-27,,,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-23191,KERN 6,KERN,6,"JTC Oil, Inc.",121,Miami,,38.653123,-94.79215,,,oil,active,well,,1981-07-27,,1981-08-20,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-23192,MAXON 2,MAXON,2,ROBERT A. MASON PRODUCTION CO.,121,Miami,,38.416304,-94.73946,,,oil,active,well,,1981-07-27,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-23193,MAXON 3,MAXON,3,ROBERT A. MASON PRODUCTION CO.,121,Miami,,38.417225,-94.740604,,,oil,active,well,,1981-07-27,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-23194,CORTNER 5,CORTNER,5,HOWELL-PIONEER,121,Miami,,38.498744,-95.001911,,,unknown,unknown,oth,,1981-07-27,,,,,0,Kansas Geological Survey / KCC,0
@@ -6526,7 +6526,7 @@ KS,15-121-23696,SLYTER 2,SLYTER,2,LESTER SEHUENEMAN,121,Miami,,38.592329,-94.861
 KS,15-121-23697,COPPERHEAD 4,COPPERHEAD,4,Hughes Drilling Co.,121,Miami,,38.580797,-95.058334,,,oil,active,well,,1982-01-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-23698,COPPERHEAD 5,COPPERHEAD,5,Hughes Drilling Co.,121,Miami,,38.580797,-95.058334,,,oil,active,well,,1982-01-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-23699,OWENS 22-A,OWENS,22-A,SHO-MOR GAS & OIL CORP.,121,Miami,PAOLA-RANTOUL,38.498744,-95.001911,,,unknown,unknown,oth,,1982-01-18,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-23700,OWENS 23-A,OWENS,23-A,Town Oil Company Inc.,121,Miami,PAOLA-RANTOUL,38.502227,-94.998685,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-23700,OWENS 23-A,OWENS,23-A,SHO-MOR GAS & OIL CORP.,121,Miami,PAOLA-RANTOUL,38.501398,-94.998336,,,unknown,unknown,oth,,1982-01-18,,,,642,0,Kansas Geological Survey / KCC,0
 KS,15-121-23701,OWENS 24-A,OWENS,24-A,SHO-MOR GAS & OIL CORP.,121,Miami,PAOLA-RANTOUL,38.498744,-95.001911,,,unknown,unknown,oth,,1982-01-18,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-23702,KORINC P-45,KORINC,P-45,KORINC COMPANY,121,Miami,,38.420088,-94.753937,,,oil,active,well,,1982-01-18,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-23703,KORINC P-46,KORINC,P-46,KORINC COMPANY,121,Miami,,38.420088,-94.753937,,,oil,active,well,,1982-01-18,,,,,0,Kansas Geological Survey / KCC,0
@@ -6658,12 +6658,12 @@ KS,15-121-23834,DIVINE 3,DIVINE,3,C & L OIL COMPANY,121,Miami,,38.454452,-94.909
 KS,15-121-23835,MCCASKEY 5,MCCASKEY,5,BLACKSTONE LEO T,121,Miami,PAOLA-RANTOUL,38.576985,-94.939205,,,oil,active,well,,1982-03-16,1982-03-16,1982-04-17,,508,0,Kansas Geological Survey / KCC,0
 KS,15-121-23836,BRINK WOLVERTON 1,BRINK WOLVERTON,1,CORNELIUS BROTHERS,121,Miami,,38.681387,-94.828384,,,other,dry,plug,,1982-03-16,,,1982-03-01,600,0,Kansas Geological Survey / KCC,0
 KS,15-121-23837,JOE BUTEL 1,JOE BUTEL,1,W. S. W. ENTERPRISES,121,Miami,,38.595317,-94.936157,,,other,dry,plug,,1982-03-16,,,1982-03-01,628,0,Kansas Geological Survey / KCC,0
-KS,15-121-23838,WEAVER 1,WEAVER,1,Superior Oilfield Services LLC,121,Miami,,38.652401,-94.798697,,,oil,active,well,,1982-03-17,1992-09-25,1992-09-25,,736,0,Kansas Geological Survey / KCC,0
+KS,15-121-23838,WEAVER 1,WEAVER,1,"JTC Oil, Inc.",121,Miami,,38.652401,-94.798697,,,oil,active,well,,1982-03-17,1992-09-25,1992-09-25,,736,0,Kansas Geological Survey / KCC,0
 KS,15-121-23839,WEAVER 2,WEAVER,2,"M.V.A.EXPLORATION, LTD.",121,Miami,,38.646563,-94.812896,,,oil,active,well,,1982-03-17,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-23840,MIAMI COUNTY LIVESTOCK COMPANY 1,MIAMI COUNTY LIVESTOCK COMPANY,1,LESTER SCHEUNEMAN,121,Miami,,38.549473,-94.886997,,,oil,active,well,,1982-03-18,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-23841,LOWE 1,LOWE,1,"OPEF PARTNERSHIP, a General Partnership",121,Miami,,38.629047,-95.010926,,,oil,plugged,plug,,1982-03-19,1982-03-24,1982-03-27,2019-08-15,684,0,Kansas Geological Survey / KCC,0
 KS,15-121-23842,WOODS 1,WOODS,1,"CORPORATE PETROLEUM, INC.",121,Miami,,38.537486,-94.662545,,,oil,active,well,,1982-03-22,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-23843,WEAVER 2,WEAVER,2,Superior Oilfield Services LLC,121,Miami,,38.65399,-94.798609,,,injection,active,swd,,,2023-04-12,2023-04-12,,730,0,Kansas Geological Survey / KCC,0
+KS,15-121-23843,WEAVER 2,WEAVER,2,"JTC Oil, Inc.",121,Miami,,38.65399,-94.798609,,,injection,active,swd,,,2023-04-12,2023-04-12,,730,0,Kansas Geological Survey / KCC,0
 KS,15-121-23845,HAY 10,HAY,10,"M.V.A. EXPLORATION, LTD.",121,Miami,,38.415173,-95.052081,,,oil,active,well,,1982-03-23,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-23846,BRINK WOLVERTON 'A' 1,BRINK WOLVERTON 'A',1,CORNELIUS BROTHERS,121,Miami,,38.681918,-94.827333,,,other,dry,plug,,1982-03-23,,,1982-03-01,600,0,Kansas Geological Survey / KCC,0
 KS,15-121-23847,M. GUILFOYLE 1,M. GUILFOYLE,1,C L & P ENERGY,121,Miami,,38.454452,-94.909112,,,unknown,unknown,oth,,1982-03-23,,,,,0,Kansas Geological Survey / KCC,0
@@ -6837,8 +6837,8 @@ KS,15-121-24015,D. FOLKS 8-82,D. FOLKS,8-82,STERLING DEVELOPMENT CO.,121,Miami,P
 KS,15-121-24016,D. FOLKS 9-82,D. FOLKS,9-82,"Sterling Development Co., Inc.",121,Miami,PAOLA-RANTOUL,38.699718,-95.047813,,,oil,active,orphan,,1982-06-10,1982-06-28,1982-07-21,,716,0,Kansas Geological Survey / KCC,0
 KS,15-121-24017,MITCHELL 1,MITCHELL,1,LEN MITCHELL,121,Miami,,38.638268,-94.940025,,,gas,active,well,,1982-06-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-24018,SCHUKNECHT 14,SCHUKNECHT,14,TOWN OIL COMPANY,121,Miami,,38.552124,-94.896702,,,oil,active,well,,1982-06-14,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-24019,KERN 7,KERN,7,Superior Oilfield Services LLC,121,Miami,,38.650781,-94.796196,,,oil,active,well,,1982-06-14,1982-07-07,1982-07-10,,681,0,Kansas Geological Survey / KCC,0
-KS,15-121-24020,KERN 8,KERN,8,Superior Oilfield Services LLC,121,Miami,,38.651687,-94.796198,,,oil,active,well,,1982-06-14,1982-07-12,1982-07-14,,685,0,Kansas Geological Survey / KCC,0
+KS,15-121-24019,KERN 7,KERN,7,"JTC Oil, Inc.",121,Miami,,38.650781,-94.796196,,,oil,active,well,,1982-06-14,1982-07-07,1982-07-10,,681,0,Kansas Geological Survey / KCC,0
+KS,15-121-24020,KERN 8,KERN,8,"JTC Oil, Inc.",121,Miami,,38.651687,-94.796198,,,oil,active,well,,1982-06-14,1982-07-12,1982-07-14,,685,0,Kansas Geological Survey / KCC,0
 KS,15-121-24021,KERN 9,KERN,9,TOWN OIL COMPANY,121,Miami,,38.652594,-94.7962,,,oil,active,well,,1982-06-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-24022,EGGELSTON 17,EGGELSTON,17,EVANS & BLOOMER,121,Miami,PAOLA-RANTOUL,38.60629,-95.057313,,,oil,plugged,plug,,1982-06-04,1982-07-21,1982-07-27,1982-07-31,825,0,Kansas Geological Survey / KCC,0
 KS,15-121-24023,EVERHART-SOUTH 20,EVERHART-SOUTH,20,Town Oil Company Inc.,121,Miami,,38.603279,-94.819412,,,oil,plugged,plug,,1982-06-18,,,2025-05-01,450,0,Kansas Geological Survey / KCC,0
@@ -7149,8 +7149,8 @@ KS,15-121-25329,O'BRIEN 18,O'BRIEN,18,"Poverty Knob Production, LLC",121,Miami,,
 KS,15-121-25330,O'BRIEN 19,O'BRIEN,19,"Poverty Knob Production, LLC",121,Miami,,38.507332,-95.03105,,,oil,active,well,,1982-12-30,,,,614,0,Kansas Geological Survey / KCC,0
 KS,15-121-25331,KUHN 2,KUHN,2,TOWN OIL COMPANY,121,Miami,,38.648917,-94.799555,,,oil,active,well,,1983-01-03,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-25332,KERN 9,KERN,9,"Somerset Energy Enterprises, LLC",121,Miami,,38.652594,-94.7962,,,oil,plugged,plug,,1983-01-03,1983-02-07,1983-02-10,2022-01-27,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-25333,KERN 10,KERN,10,Superior Oilfield Services LLC,121,Miami,,38.650799,-94.795041,,,oil,active,well,,1983-01-03,1983-01-18,1983-01-18,,687,0,Kansas Geological Survey / KCC,0
-KS,15-121-25334,KERN 11,KERN,11,Superior Oilfield Services LLC,121,Miami,,38.650817,-94.793885,,,oil,active,well,,1983-01-03,1983-01-18,1983-01-18,,690,0,Kansas Geological Survey / KCC,0
+KS,15-121-25333,KERN 10,KERN,10,"JTC Oil, Inc.",121,Miami,,38.650799,-94.795041,,,oil,active,well,,1983-01-03,1983-01-18,1983-01-18,,687,0,Kansas Geological Survey / KCC,0
+KS,15-121-25334,KERN 11,KERN,11,"JTC Oil, Inc.",121,Miami,,38.650817,-94.793885,,,oil,active,well,,1983-01-03,1983-01-18,1983-01-18,,690,0,Kansas Geological Survey / KCC,0
 KS,15-121-25335,GOETZ 12,GOETZ,12,TOWN OIL COMPANY,121,Miami,,38.498744,-95.001911,,,unknown,unknown,oth,,1983-01-03,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-25336,GOETZ 20,GOETZ,20,TOWN OIL COMPANY,121,Miami,,38.498744,-95.001911,,,unknown,unknown,oth,,1983-01-03,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-25337,GOETZ 28,GOETZ,28,"Altavista Energy, Inc.",121,Miami,,38.502872,-94.992908,,,oil,active,well,,1983-01-03,,,,630,0,Kansas Geological Survey / KCC,0
@@ -7249,7 +7249,7 @@ KS,15-121-25430,HERBERT SCHERMAN 2,HERBERT SCHERMAN,2,Moka Corporation,121,Miami
 KS,15-121-25431,COLEMAN 1,COLEMAN,1,Strata Energy Resources Corp.,121,Miami,,38.606284,-95.050878,,,oil,active,well,,1983-03-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-25432,KOHLENBERG 3,KOHLENBERG,3,Town Oil Company Inc.,121,Miami,,38.554681,-94.690755,,,oil,plugged,plug,,1983-03-24,,1983-05-06,2000-04-21,515,0,Kansas Geological Survey / KCC,0
 KS,15-121-25433,NEVIUS S-106,NEVIUS,S-106,"Altavista Energy, Inc.",121,Miami,,38.66008,-94.777659,,,oil,plugged,plug,,1983-03-24,,,2015-04-24,710,0,Kansas Geological Survey / KCC,0
-KS,15-121-25434,STAHL 1,STAHL,1,Superior Oilfield Services LLC,121,Miami,,38.657266,-94.783515,,,oil,active,well,,1983-03-24,,,,670,0,Kansas Geological Survey / KCC,0
+KS,15-121-25434,STAHL 1,STAHL,1,"JTC Oil, Inc.",121,Miami,,38.657266,-94.783515,,,oil,active,well,,1983-03-24,,,,670,0,Kansas Geological Survey / KCC,0
 KS,15-121-25435,STAHL 2,STAHL,2,"Altavista Energy, Inc.",121,Miami,,38.657264,-94.7846,,,oil,plugged,plug,,1983-03-24,,,2015-04-28,626,0,Kansas Geological Survey / KCC,0
 KS,15-121-25436,WILSON 806,WILSON,806,Ballou Oil Well Service,121,Miami,PAOLA-RANTOUL,38.636121,-95.050718,,,oil,plugged,plug,,1983-03-25,1982-10-18,1982-10-22,2015-11-12,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-25437,WILSON 808,WILSON,808,Ballou Oil Well Service,121,Miami,PAOLA-RANTOUL,38.63636,-95.049967,,,oil,inactive,well,,1983-03-25,1983-04-02,1983-04-07,,785,0,Kansas Geological Survey / KCC,0
@@ -7262,7 +7262,7 @@ KS,15-121-25443,RAYMOND 11,RAYMOND,11,"Burns, William J.",121,Miami,,38.623666,-
 KS,15-121-25444,MCCOY 1,MCCOY,1,Eighty-One Oil Exploration Co.,121,Miami,,38.563651,-94.983802,,,other,dry,plug,,1983-04-01,,,1983-04-01,860,0,Kansas Geological Survey / KCC,0
 KS,15-121-25445,Orest Jones 5-W,Orest Jones,5-W,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.557889,-94.647421,,,injection,active,swd,,1983-04-04,,,,475,0,Kansas Geological Survey / KCC,0
 KS,15-121-25446,BARKIS 5,BARKIS,5,"Altavista Energy, Inc.",121,Miami,,38.658268,-94.778877,,,oil,plugged,plug,,1983-04-06,,,2015-04-22,690,0,Kansas Geological Survey / KCC,0
-KS,15-121-25447,BARKIS 6,BARKIS,6,Superior Oilfield Services LLC,121,Miami,,38.659174,-94.780035,,,oil,active,well,,1983-04-06,,,,662,0,Kansas Geological Survey / KCC,0
+KS,15-121-25447,BARKIS 6,BARKIS,6,"JTC Oil, Inc.",121,Miami,,38.659174,-94.780035,,,oil,active,well,,1983-04-06,,,,662,0,Kansas Geological Survey / KCC,0
 KS,15-121-25448,NEVIUS S-107,NEVIUS,S-107,"Altavista Energy, Inc.",121,Miami,,38.658964,-94.777686,,,oil,plugged,plug,,1983-04-06,,,2015-04-24,710,0,Kansas Geological Survey / KCC,0
 KS,15-121-25449,FAYNE-CAYLOR 4,FAYNE-CAYLOR,4,"Triple - I, Inc.",121,Miami,,38.419913,-95.008728,,,oil,active,well,,1983-04-08,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-25450,WILLIAM PLAYER 'G' 1,WILLIAM PLAYER 'G',1,Ram Gas & Oil Corporation,121,Miami,,38.578353,-95.030601,,,oil,active,well,,1983-04-11,,,,,0,Kansas Geological Survey / KCC,0
@@ -7384,7 +7384,7 @@ KS,15-121-25566,BURRIS C 25,BURRIS C,25,"Triple - I, Inc.",121,Miami,,38.570791,
 KS,15-121-25567,BURRIS C 26,BURRIS C,26,"Triple - I, Inc.",121,Miami,,38.574097,-94.699324,,,oil,active,well,,1983-05-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-25568,BURRIS C 28,BURRIS C,28,"Triple - I, Inc.",121,Miami,,38.574097,-94.699324,,,oil,active,well,,1983-05-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-25569,BRISTOW F-1,BRISTOW,F-1,Fiesta Oil & Gas Corporation,121,Miami,,38.535728,-94.957362,,,oil,active,well,,1983-05-20,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-25570,STAHL 3,STAHL,3,Superior Oilfield Services LLC,121,Miami,,38.657262,-94.785896,,,oil,active,well,,1983-05-23,,,,650,0,Kansas Geological Survey / KCC,0
+KS,15-121-25570,STAHL 3,STAHL,3,"JTC Oil, Inc.",121,Miami,,38.657262,-94.785896,,,oil,active,well,,1983-05-23,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-25571,BURRIS B 1,BURRIS B,1,"Triple - I, Inc.",121,Miami,LOUISBURG,38.57122,-94.712735,,,oil,active,well,,1983-05-24,1983-06-16,1983-07-01,,660,0,Kansas Geological Survey / KCC,0
 KS,15-121-25573,BURRIS B 5,BURRIS B,5,"Triple - I, Inc.",121,Miami,,38.571107,-94.708118,,,oil,active,well,,1983-05-24,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-25574,BURRIS B 27,BURRIS B,27,"Triple - I, Inc.",121,Miami,LOUISBURG,38.573882,-94.710407,,,oil,active,well,,1983-05-24,1983-05-19,1983-05-21,,680,0,Kansas Geological Survey / KCC,0
@@ -7442,7 +7442,7 @@ KS,15-121-25627,Burris 'A' 28-INJ,Burris 'A',28-INJ,"Bobcat Oilfield Service, In
 KS,15-121-25628,BURRIS 29-INJ,BURRIS,29-INJ,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.580688,-94.710793,,,injection,plugged,plug,,1983-06-03,,,2005-09-15,520,0,Kansas Geological Survey / KCC,0
 KS,15-121-25629,BURRIS 30-INJ,BURRIS,30-INJ,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.580716,-94.711948,,,injection,plugged,plug,,1983-06-03,,,2005-09-15,524,0,Kansas Geological Survey / KCC,0
 KS,15-121-25630,RIGNEY SOUTH 17,RIGNEY SOUTH,17,"Triple - I, Inc.",121,Miami,,38.583979,-94.73139,,,oil,active,well,,1983-06-06,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-25631,Rigney 18-W,Rigney,18-W,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.583773,-94.711643,,,injection,active,swd,,,,,,495,0,Kansas Geological Survey / KCC,0
+KS,15-121-25631,RIGNEY SOUTH 18,RIGNEY SOUTH,18,"Triple - I, Inc.",121,Miami,,38.583773,-94.711643,,,oil,plugged,plug,,1983-06-06,,,1986-04-01,400,0,Kansas Geological Survey / KCC,0
 KS,15-121-25632,Rigney 19,Rigney,19,"Bobcat Oilfield Service, Inc.",121,Miami,,38.583862,-94.710461,,,oil,active,well,,1983-06-06,1983-06-24,1983-06-25,,540,0,Kansas Geological Survey / KCC,0
 KS,15-121-25633,RIGNEY SOUTH 21,RIGNEY SOUTH,21,"Triple - I, Inc.",121,Miami,,38.583964,-94.726772,,,oil,active,well,,1983-06-06,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-25634,RIGNEY SOUTH 25,RIGNEY SOUTH,25,"Triple - I, Inc.",121,Miami,,38.584885,-94.731377,,,oil,active,well,,1983-06-06,,,,,0,Kansas Geological Survey / KCC,0
@@ -7833,7 +7833,7 @@ KS,15-121-26021,HINES 11,HINES,11,Miami County Production LLC,121,Miami,,38.5471
 KS,15-121-26022,HINES 12,HINES,12,Miami County Production LLC,121,Miami,,38.548956,-95.005759,,,injection,active,swd,,1983-12-01,1984-01-26,1984-01-26,,454,0,Kansas Geological Survey / KCC,0
 KS,15-121-26023,HINES 13,HINES,13,Miami County Production LLC,121,Miami,,38.547922,-95.005675,,,injection,active,swd,,1983-12-01,1984-02-01,1984-02-01,,437,0,Kansas Geological Survey / KCC,0
 KS,15-121-26024,HINES 14,HINES,14,Miami County Production LLC,121,Miami,PAOLA-RANTOUL,38.548406,-95.005989,,,oil,active,well,,1983-12-01,1984-01-04,1984-01-04,,458,0,Kansas Geological Survey / KCC,0
-KS,15-121-26025,ANDERSON 3,ANDERSON,3,"Bobcat Oilfield Service, Inc.",121,Miami,,38.608937,-95.008202,,,injection,plugged,plug,,,2017-08-14,2017-08-14,2026-05-04,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-26025,ANDERSON 3,ANDERSON,3,"Bobcat Oilfield Service, Inc.",121,Miami,,38.608937,-95.008202,,,oil,active,well,,1983-12-02,1983-12-02,,,685,0,Kansas Geological Survey / KCC,0
 KS,15-121-26026,CHAMBERS 2 or 12,CHAMBERS,2 or 12,"Chambers, Joel L.",121,Miami,PAOLA-RANTOUL,38.624779,-94.978869,,,oil,active,well,,1983-12-02,1983-12-05,1983-12-12,,820,0,Kansas Geological Survey / KCC,0
 KS,15-121-26027,SHOFNER 3,SHOFNER,3,"Sadler Oil Enterprises, Inc.",121,Miami,,38.596515,-94.973573,,,oil,active,well,,1983-12-02,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26028,CRAWFORD 3-83,CRAWFORD,3-83,"Jeffries, Peter",121,Miami,PAOLA-RANTOUL,38.600182,-94.828959,,,oil,active,well,,1983-12-02,1983-12-03,1983-12-04,,800,0,Kansas Geological Survey / KCC,0
@@ -7866,7 +7866,7 @@ KS,15-121-26054,KORINC P-63,KORINC,P-63,"Korinc Company, The",121,Miami,,38.4272
 KS,15-121-26055,KORINC P-64,KORINC,P-64,"Korinc Company, The",121,Miami,,38.431755,-94.756645,,,oil,active,well,,1984-01-16,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26056,HOLLIS HUNT 1,HOLLIS HUNT,1,Town Oil Company Inc.,121,Miami,,38.540073,-95.003293,,,other,dry,plug,,1984-01-16,,1984-01-26,1984-02-06,655,0,Kansas Geological Survey / KCC,0
 KS,15-121-26057,HOLLIS HUNT 2,HOLLIS HUNT,2,Town Oil Company Inc.,121,Miami,,38.539167,-95.003287,,,other,dry,plug,,1984-01-16,,1984-02-09,1984-02-10,635,0,Kansas Geological Survey / KCC,0
-KS,15-121-26058,KERN 13,KERN,13,Superior Oilfield Services LLC,121,Miami,,38.652629,-94.793889,,,oil,active,well,,1984-01-11,1984-01-26,1984-01-26,,685,0,Kansas Geological Survey / KCC,0
+KS,15-121-26058,KERN 13,KERN,13,"JTC Oil, Inc.",121,Miami,,38.652629,-94.793889,,,oil,active,well,,1984-01-11,1984-01-26,1984-01-26,,685,0,Kansas Geological Survey / KCC,0
 KS,15-121-26059,COLBERT 3,COLBERT,3,ROBERT EDWARDS,121,Miami,,38.469257,-94.946394,,,unknown,unknown,oth,,1984-01-23,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26060,COLBERT 4,COLBERT,4,ROBERT EDWARDS,121,Miami,,38.469257,-94.946394,,,unknown,unknown,oth,,1984-01-23,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26061,CARTER T-9,CARTER,T-9,Vast Petroleum Corporation,121,Miami,,38.537598,-94.885408,,,oil,plugged,plug,,1984-01-23,,,2023-01-16,351,0,Kansas Geological Survey / KCC,0
@@ -7928,8 +7928,8 @@ KS,15-121-26130,KORINC P-71,KORINC,P-71,"Korinc Company, The",121,Miami,,38.4284
 KS,15-121-26131,KORINC P-72,KORINC,P-72,"Korinc Company, The",121,Miami,BLACK,38.428463,-94.754809,,,other,dry,plug,,1984-03-08,1984-03-13,1984-03-14,1984-03-31,265,0,Kansas Geological Survey / KCC,0
 KS,15-121-26132,BAUER B-2,BAUER,B-2,"Bobcat Oilfield Service, Inc.",121,Miami,,38.559962,-94.649778,,,oil,plugged,plug,,1984-03-12,,,2013-07-02,516,0,Kansas Geological Survey / KCC,0
 KS,15-121-26133,BAUER B-2,BAUER,B-2,Town Oil Company Inc.,121,Miami,,38.558085,-94.642663,,,other,dry,plug,,1984-03-12,,,1984-05-01,340,0,Kansas Geological Survey / KCC,0
-KS,15-121-26134,ALICE KUHN B-1,ALICE KUHN,B-1,Superior Oilfield Services LLC,121,Miami,,38.649709,-94.798462,,,oil,active,well,,1984-03-12,,,,900,0,Kansas Geological Survey / KCC,0
-KS,15-121-26135,ALICE KUHN B-2,ALICE KUHN,B-2,Superior Oilfield Services LLC,121,Miami,,38.649824,-94.797477,,,oil,active,well,,1984-03-12,,,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-26134,ALICE KUHN B-1,ALICE KUHN,B-1,"JTC Oil, Inc.",121,Miami,,38.649709,-94.798462,,,oil,active,well,,1984-03-12,,,,900,0,Kansas Geological Survey / KCC,0
+KS,15-121-26135,ALICE KUHN B-2,ALICE KUHN,B-2,"JTC Oil, Inc.",121,Miami,,38.649824,-94.797477,,,oil,active,well,,1984-03-12,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-26138,KORINC P-73,KORINC,P-73,"Korinc Company, The",121,Miami,,38.429367,-94.755957,,,oil,active,well,,1984-03-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26139,M. GLAZE 1,M. GLAZE,1,R.S. Glaze Drilling,121,Miami,,38.680142,-95.017436,,,oil,active,well,,1984-03-19,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26140,MOYLAN 384-1,MOYLAN,384-1,THOMAS F. MOYLAN,121,Miami,,38.440228,-94.760707,,,unknown,unknown,oth,,1984-03-21,,,,,0,Kansas Geological Survey / KCC,0
@@ -8026,7 +8026,7 @@ KS,15-121-26239,HOLLINGER I-5,HOLLINGER,I-5,"Jackson, Levi",121,Miami,,38.612302
 KS,15-121-26240,HOLLINGER I-6,HOLLINGER,I-6,"Aegean Petroleums, Inc.",121,Miami,PAOLA-RANTOUL,38.612205,-95.020742,,,oil,active,well,,1984-07-12,1984-07-19,1984-07-20,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-26242,GOOD 17,GOOD,17,"Bobcat Oilfield Service, Inc.",121,Miami,,38.583948,-94.721902,,,oil,plugged,plug,,1984-07-13,,,2024-04-19,470,0,Kansas Geological Survey / KCC,0
 KS,15-121-26243,REEVES 1,REEVES,1,Town Oil Company Inc.,121,Miami,,38.588393,-94.916368,,,other,dry,plug,,1984-07-16,,,1984-07-01,540,0,Kansas Geological Survey / KCC,0
-KS,15-121-26244,BROWN A-5,BROWN,A-5,"DA Energy, LLC",121,Miami,,38.549798,-95.006951,,,injection,active,swd,,1984-07-16,1984-10-05,1984-10-09,,500,0,Kansas Geological Survey / KCC,0
+KS,15-121-26244,BROWN A-5,BROWN,A-5,"DA Energy, LLC",121,Miami,,38.549798,-95.006951,,,injection,inactive,swd,,1984-07-16,1984-10-05,1984-10-09,,500,0,Kansas Geological Survey / KCC,0
 KS,15-121-26245,BROWN B-4,BROWN,B-4,"DA Energy, LLC",121,Miami,,38.550181,-95.00736,,,oil,active,well,,1984-07-11,1984-10-01,1984-10-03,,500,0,Kansas Geological Survey / KCC,0
 KS,15-121-26246,ROHRER 1-I,ROHRER,1-I,"Simca Oil, Inc.",121,Miami,,38.559199,-94.945053,,,injection,plugged,plug,,1984-07-17,,1984-07-17,1989-11-17,392,0,Kansas Geological Survey / KCC,0
 KS,15-121-26247,ROHRER 1,ROHRER,1,"Simca Oil, Inc.",121,Miami,,38.559659,-94.945631,,,oil,plugged,plug,,1984-07-17,,,1989-11-17,358,0,Kansas Geological Survey / KCC,0
@@ -8049,7 +8049,7 @@ KS,15-121-26263,WARREN FISHER 1-A,WARREN FISHER,1-A,G & H Oil,121,Miami,PAOLA-RA
 KS,15-121-26264,WARREN FISHER 2-A,WARREN FISHER,2-A,Triple L,121,Miami,PAOLA-RANTOUL,38.560601,-95.024358,,,oil,active,well,,1984-07-24,1984-08-04,1984-08-15,,558,0,Kansas Geological Survey / KCC,0
 KS,15-121-26265,BURRIS B 17-W,BURRIS B,17-W,"Miller, Jeff",121,Miami,,38.575155,-94.705045,,,injection,plugged,plug,,1984-07-24,,1984-08-15,1999-05-27,520,0,Kansas Geological Survey / KCC,0
 KS,15-121-26266,BURRIS 'B' 18-W,BURRIS 'B',18-W,"Miller, Jeff",121,Miami,,38.575148,-94.704083,,,injection,plugged,plug,,1984-07-24,,,1999-05-27,,0,Kansas Geological Survey / KCC,0
-KS,15-121-26268,SHARP 22,SHARP,22,"Prairie Oil, LLC",121,Miami,,38.624752,-95.061339,,,oil,active,well,,1984-07-26,,,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-26268,SHARP 22,SHARP,22,Rogers Construction LLC,121,Miami,,38.624752,-95.061339,,,oil,active,well,,1984-07-26,,,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-26269,PRESBYTERIAN CHURCH N-1,PRESBYTERIAN CHURCH,N-1,Town Oil Company Inc.,121,Miami,,38.527797,-94.711829,,,other,dry,plug,,1984-07-26,,,1984-07-01,660,0,Kansas Geological Survey / KCC,0
 KS,15-121-26271,ELLIS 32,ELLIS,32,"Johnson Oil Co., LLC",121,Miami,PAOLA-RANTOUL,38.586997,-94.935324,,,oil,active,well,,1984-07-30,1984-08-01,1984-08-08,,880,0,Kansas Geological Survey / KCC,0
 KS,15-121-26272,BEEBE 6,BEEBE,6,Petroleum Production Corporation,121,Miami,,38.582552,-95.052066,,,oil,active,well,,1984-07-30,,,,,0,Kansas Geological Survey / KCC,0
@@ -8147,8 +8147,8 @@ KS,15-121-26382,EASTMAN 5,EASTMAN,5,"Logsdon, Richard E.",121,Miami,,38.575448,-
 KS,15-121-26383,EASTMAN 6,EASTMAN,6,"Logsdon, Richard E.",121,Miami,,38.576355,-94.979306,,,oil,plugged,plug,,1984-10-10,,,1984-08-01,629,0,Kansas Geological Survey / KCC,0
 KS,15-121-26384,QUALIZZA 3,QUALIZZA,3,"Milliken, D. M.",121,Miami,,38.633746,-94.648283,,,other,dry,plug,,1984-10-11,,,1984-10-17,550,0,Kansas Geological Survey / KCC,0
 KS,15-121-26387,WITHAM 5,WITHAM,5,Witham Oil Company,121,Miami,,38.581712,-95.057192,,,oil,active,well,,1984-10-15,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-26388,NEVIUS AW 3,NEVIUS,AW 3,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659578,-94.778202,,,injection,active,swd,,,,,,694,0,Kansas Geological Survey / KCC,0
-KS,15-121-26389,BARKIS AW 4,BARKIS,AW 4,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.660451,-94.778316,,,injection,active,swd,,,,,,750,0,Kansas Geological Survey / KCC,0
+KS,15-121-26388,NEVIUS AW 3,NEVIUS,AW 3,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659578,-94.778202,,,injection,active,swd,,,,,,694,0,Kansas Geological Survey / KCC,0
+KS,15-121-26389,BARKIS AW 4,BARKIS,AW 4,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.660451,-94.778316,,,injection,active,swd,,,,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-121-26393,BUSSELL 1,BUSSELL,1,HOWELL OIL COMPANY,121,Miami,,38.484069,-95.056352,,,unknown,unknown,oth,,1984-10-24,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26396,GARDNER 6,GARDNER,6,Vast Petroleum Corporation,121,Miami,,38.622028,-94.637021,,,oil,plugged,plug,,1984-10-26,,,2024-01-05,390,0,Kansas Geological Survey / KCC,0
 KS,15-121-26397,GARDNER 7,GARDNER,7,Vast Petroleum Corporation,121,Miami,,38.620839,-94.63881,,,oil,plugged,plug,,1984-10-26,,,2024-01-05,390,0,Kansas Geological Survey / KCC,0
@@ -8239,7 +8239,7 @@ KS,15-121-26507,Maschler 7,Maschler,7,"Bauer Oil Investment, LLC",121,Miami,LOUI
 KS,15-121-26508,Gallehugh 8,Gallehugh,8,"Bauer Oil Investment, LLC",121,Miami,LOUISBURG,38.585359,-94.681563,,,oil,inactive,well,,,,,,450,0,Kansas Geological Survey / KCC,0
 KS,15-121-26509,KORINC P-103,KORINC,P-103,"Korinc Company, The",121,Miami,,38.417255,-94.756256,,,oil,active,well,,1985-03-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26510,JOHNSON 7,JOHNSON,7,"Reusch Well Service, Inc.",121,Miami,PAOLA-RANTOUL,38.629955,-95.007511,,,oil,active,well,,1985-03-26,1985-03-28,1985-07-06,,720,0,Kansas Geological Survey / KCC,0
-KS,15-121-26511,MILLS I 1,MILLS,I 1,"Mills, Ralph A.",121,Miami,,38.585914,-94.71427,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-26511,MILLS 1-INJ,MILLS,1-INJ,"Mills, Ralph A.",121,Miami,,38.585914,-94.71427,,,injection,inactive,swd,,1985-03-26,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26512,ROHRER 4,ROHRER,4,"Simca Oil, Inc.",121,Miami,,38.556941,-94.94562,,,oil,active,well,,1985-03-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26513,ROHRER 5-I,ROHRER,5-I,"Simca Oil, Inc.",121,Miami,,38.557387,-94.945045,,,injection,active,swd,,1985-03-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26514,JOHNSON 1-85,JOHNSON,1-85,"Bobcat Oilfield Service, Inc.",121,Miami,,38.663785,-95.056739,,,water_supply,plugged,plug,,1985-03-28,,,2026-07-17,1300,0,Kansas Geological Survey / KCC,0
@@ -8252,7 +8252,7 @@ KS,15-121-26520,DELLA BURNS BD-4,DELLA BURNS,BD-4,Timberlake Energy Corporation,
 KS,15-121-26524,JOECKEL CW-3,JOECKEL,CW-3,Town Oil Company Inc.,121,Miami,,38.564622,-94.933628,,,injection,plugged,plug,,1985-10-22,1985-08-15,1985-08-20,2001-12-27,677,0,Kansas Geological Survey / KCC,0
 KS,15-121-26525,JOECKEL CW-5,JOECKEL,CW-5,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.565277,-94.934711,,,injection,plugged,plug,,,,,2014-07-25,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-26526,JOECKEL CW-7,JOECKEL,CW-7,Town Oil Company Inc.,121,Miami,,38.565597,-94.933364,,,injection,plugged,plug,,1985-10-24,1985-09-06,1985-09-23,2001-12-27,701,0,Kansas Geological Survey / KCC,0
-KS,15-121-26527,JOECKEL CW-8,JOECKEL,CW-8,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.56634,-94.933226,,,injection,plugged,plug,,,,,2016-08-29,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-26527,JOECKEL CW-8,JOECKEL,CW-8,Town Oil Company Inc.,121,Miami,,38.56634,-94.933226,,,oil,active,well,,1985-10-22,1985-08-03,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26528,JOECKEL CW-9,JOECKEL,CW-9,"Zeta Energy, LLC",121,Miami,,38.566394,-94.934369,,,injection,active,swd,,,,,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-26529,JOECKEL CW-10,JOECKEL,CW-10,"Kansas Resource Exploration & Development, LLC",121,Miami,,38.567126,-94.934245,,,injection,plugged,plug,,,,,2016-06-29,782,0,Kansas Geological Survey / KCC,0
 KS,15-121-26530,RUSH REENER 4,RUSH REENER,4,"Black-Travis, Inc.",121,Miami,,38.565216,-94.978483,,,oil,active,well,,1985-04-26,,,,600,0,Kansas Geological Survey / KCC,0
@@ -8406,8 +8406,8 @@ KS,15-121-26718,GREENHEAD FARMS 5,GREENHEAD FARMS,5,"Jomarka II, Ltd.",121,Miami
 KS,15-121-26720,AYRES 8,AYRES,8,"True North Energy, LLC",121,Miami,,38.562777,-94.901929,,,oil,plugged,plug,,1986-01-29,,,2022-06-20,400,0,Kansas Geological Survey / KCC,0
 KS,15-121-26728,STAHL 4,STAHL,4,Town Oil Company Inc.,121,Miami,PAOLA-RANTOUL,38.656359,-94.783471,,,oil,plugged,plug,,1986-01-29,1986-02-17,1986-02-20,1986-02-28,645,0,Kansas Geological Survey / KCC,0
 KS,15-121-26733,GOETZ D-2,GOETZ,D-2,TOWN OIL CO.,121,Miami,,38.494264,-94.995598,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-26735,KERN 'E' 1,KERN 'E',1,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.6535,-94.796202,,,oil,active,well,,1986-01-29,1986-01-30,1987-12-15,,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-26736,KERN 'E' 2,KERN 'E',2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.653518,-94.795047,,,oil,active,well,,1986-01-29,1986-02-11,1987-12-15,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-26735,KERN 'E' 1,KERN 'E',1,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.6535,-94.796202,,,oil,active,well,,1986-01-29,1986-01-30,1987-12-15,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-26736,KERN 'E' 2,KERN 'E',2,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.653518,-94.795047,,,oil,active,well,,1986-01-29,1986-02-11,1987-12-15,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-26742,CLINTON 1,CLINTON,1,"Clinton, Orville L., Jr.",121,Miami,PAOLA-RANTOUL,38.570589,-94.948314,,,oil,active,orphan,,1986-02-06,1986-02-12,1986-02-14,,780,0,Kansas Geological Survey / KCC,0
 KS,15-121-26743,DRUERY THORN 2,DRUERY THORN,2,"Reusch Well Service, Inc.",121,Miami,THORN,38.737807,-95.039623,,,gas,inactive,well,,1986-02-12,1986-02-11,1986-02-14,,734,0,Kansas Geological Survey / KCC,0
 KS,15-121-26744,FISHER 1,FISHER,1,"Adent, William A. Incorporated",121,Miami,,38.691971,-94.840329,,,oil_gas,plugged,plug,,1986-02-13,,,1986-02-01,1003,0,Kansas Geological Survey / KCC,0
@@ -8474,7 +8474,7 @@ KS,15-121-26811,RED ROSE 5,RED ROSE,5,Ballou Oil Well Service,121,Miami,,38.5641
 KS,15-121-26812,GOETZ G-10,GOETZ,G-10,"Altavista Energy, Inc.",121,Miami,,38.503394,-94.995344,,,gas,active,well,,,1987-05-15,,,266,0,Kansas Geological Survey / KCC,0
 KS,15-121-26813,MARVIN CAYLOR B-1,MARVIN CAYLOR,B-1,"JTC Oil, Inc.",121,Miami,,38.530059,-95.036674,,,oil,active,well,,1987-05-15,1987-06-01,,,550,0,Kansas Geological Survey / KCC,0
 KS,15-121-26814,MARVIN CAYLOR B-2,MARVIN CAYLOR,B-2,"JTC Oil, Inc.",121,Miami,,38.529835,-95.035721,,,oil,active,well,,,1987-05-22,,,550,0,Kansas Geological Survey / KCC,0
-KS,15-121-26815,TYRELL (TYRRELL) 10 (1-OW),TYRELL (TYRRELL),10 (1-OW),Hoppin Oil Company,121,Miami,,38.499114,-94.929508,,,oil,plugged,plug,,,,,1995-03-12,250,0,Kansas Geological Survey / KCC,0
+KS,15-121-26815,TYRELL (TYRRELL) 10,TYRELL (TYRRELL),10,"DUKE, R. N.",121,Miami,,38.499114,-94.929508,,,oil,plugged,plug,,,,,1987-07-07,280,0,Kansas Geological Survey / KCC,0
 KS,15-121-26816,TYRELL (TYRRELL) 11,TYRELL (TYRRELL),11,"DUKE, R. N.",121,Miami,,38.50076,-94.930291,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-26817,TYRELL (TYRRELL) 12,TYRELL (TYRRELL),12,"DUKE, R. N.",121,Miami,,38.500095,-94.93082,,,oil,plugged,plug,,,,,1995-01-12,250,0,Kansas Geological Survey / KCC,0
 KS,15-121-26818,TYRELL (TYRRELL) E-3,TYRELL (TYRRELL),E-3,"DUKE, R. N.",121,Miami,,38.499894,-94.929866,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -8660,7 +8660,7 @@ KS,15-121-27024,TARR II DT-24,TARR II,DT-24,Justin Energy Corporation,121,Miami,
 KS,15-121-27025,BOOZE N-14,BOOZE,N-14,Hightree Oil LLC,121,Miami,PAOLA-RANTOUL,38.638587,-95.047331,,,oil,active,well,,1990-08-08,1990-07-14,1990-07-16,,693,0,Kansas Geological Survey / KCC,0
 KS,15-121-27026,BOOZE 6,BOOZE,6,R.S. Glaze Drilling,121,Miami,,38.637619,-95.049064,,,oil,active,well,,1990-08-08,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-27027,BAKER 5 (NI-7),BAKER,5 (NI-7),Independence Energy LLC,121,Miami,,38.455897,-94.953078,,,oil,active,well,,1990-08-09,,,,400,0,Kansas Geological Survey / KCC,0
-KS,15-121-27028,Baker NI-6,Baker,NI-6,"Midwest Energy, a General Partnership",121,Miami,PAOLA-RANTOUL,38.457104,-94.953762,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-27028,BAKER 6 (NI-6),BAKER,6 (NI-6),"SCZ Resources, LLC",121,Miami,,38.457104,-94.953762,,,oil,plugged,plug,,1990-08-09,,,2015-09-03,400,0,Kansas Geological Survey / KCC,0
 KS,15-121-27029,BAKER 12 (NI-5),BAKER,12 (NI-5),Independence Energy LLC,121,Miami,,38.458827,-94.953113,,,oil,active,well,,1990-08-09,,,,350,0,Kansas Geological Survey / KCC,0
 KS,15-121-27030,BAKER 8 (NI-1),BAKER,8 (NI-1),Independence Energy LLC,121,Miami,,38.457113,-94.951545,,,oil,active,well,,1990-08-09,1990-11-26,,,350,0,Kansas Geological Survey / KCC,0
 KS,15-121-27031,BAKER 7 (NI-80),BAKER,7 (NI-80),Independence Energy LLC,121,Miami,,38.455864,-94.951545,,,oil,active,well,,1990-08-09,,,,350,0,Kansas Geological Survey / KCC,0
@@ -8734,7 +8734,7 @@ KS,15-121-27105,HAYES E-3,HAYES,E-3,Miami County Production LLC,121,Miami,PAOLA-
 KS,15-121-27106,HAYES 'G' 3,HAYES 'G',3,Miami County Production LLC,121,Miami,PAOLA-RANTOUL,38.548824,-95.008608,,,injection,active,swd,,,,,,470,0,Kansas Geological Survey / KCC,0
 KS,15-121-27107,HAYES 'C' 2,HAYES 'C',2,Miami County Production LLC,121,Miami,PAOLA-RANTOUL,38.547022,-95.009718,,,injection,active,swd,,,,,,500,0,Kansas Geological Survey / KCC,0
 KS,15-121-27108,JOHNSON 'A' 1,JOHNSON 'A',1,"Reusch Well Service, Inc.",121,Miami,PAOLA-RANTOUL,38.631295,-95.009134,,,oil,active,well,,1991-01-10,1991-01-30,1991-02-12,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-27111,JOHNSON 1-INJ,JOHNSON,1-INJ,"Reusch Well Service, Inc.",121,Miami,,38.630456,-95.0104,,,injection,active,swd,,1991-01-10,1991-03-30,1991-04-05,,689,0,Kansas Geological Survey / KCC,0
+KS,15-121-27111,JOHNSON 1-INJ,JOHNSON,1-INJ,"Reusch Well Service, Inc.",121,Miami,,38.630456,-95.0104,,,injection,active,swd,,1991-01-10,1991-03-30,1991-04-05,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-27112,JOHNSON 2-INJ,JOHNSON,2-INJ,"Reusch Well Service, Inc.",121,Miami,,38.630347,-95.009394,,,injection,active,swd,,1991-01-10,1991-03-20,1991-03-29,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-27113,JOHNSON 3-INJ,JOHNSON,3-INJ,"Reusch Well Service, Inc.",121,Miami,PAOLA-RANTOUL,38.630351,-95.008351,,,injection,active,swd,,1991-01-10,1991-02-26,1991-03-19,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-27119,MOYLAN 91-1,MOYLAN,91-1,"Wang, Yongfeng",121,Miami,BLACK,38.435552,-94.768843,,,gas,active,well,,1991-01-22,1991-02-05,1991-02-18,,510,0,Kansas Geological Survey / KCC,0
@@ -8773,9 +8773,9 @@ KS,15-121-27156,PEACOCK 91-1,PEACOCK,91-1,"McCluskey, William H.Trust",121,Miami
 KS,15-121-27157,PEACOCK 91-2,PEACOCK,91-2,"McCluskey, William H.Trust",121,Miami,BLACK,38.412633,-94.759759,,,other,dry,plug,,1991-06-24,1991-07-12,1991-08-05,1991-08-05,300,0,Kansas Geological Survey / KCC,0
 KS,15-121-27158,PEACOCK EAST PE 91-2,PEACOCK EAST,PE 91-2,"Hat Creek Cattle Company, a General Partnership",121,Miami,,38.407243,-94.753052,,,injection,plugged,plug,,,,,2023-11-14,250,0,Kansas Geological Survey / KCC,0
 KS,15-121-27159,PEACOCK EAST 91-1,PEACOCK EAST,91-1,"Hat Creek Cattle Company, a General Partnership",121,Miami,BLACK,38.407881,-94.752491,,,oil,plugged,plug,,1991-07-08,1991-07-16,1991-07-27,2023-11-14,240,0,Kansas Geological Survey / KCC,0
-KS,15-121-27160,YOUNG L 38 A,YOUNG,L 38 A,"Somerset Energy, Inc.",121,Miami,,38.643793,-94.779483,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-27160,YOUNG L-38-A,YOUNG,L-38-A,Briscoe Oil Operating Co.,121,Miami,PAOLA-RANTOUL,38.643793,-94.779483,,,oil,active,well,,1991-07-09,1991-07-09,1991-07-11,,406,0,Kansas Geological Survey / KCC,0
 KS,15-121-27161,YOUNG J-38-A,YOUNG,J-38-A,Briscoe Oil Operating Co.,121,Miami,,38.643788,-94.780775,,,oil,active,orphan,,1991-07-10,1991-07-11,,,450,0,Kansas Geological Survey / KCC,0
-KS,15-121-27162,YOUNG P 38,YOUNG,P 38,"Somerset Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.643766,-94.776045,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-27162,YOUNG P-38-A,YOUNG,P-38-A,Briscoe Oil Operating Co.,121,Miami,,38.643766,-94.776045,,,oil,active,well,,1991-07-10,1991-07-14,,,450,0,Kansas Geological Survey / KCC,0
 KS,15-121-27163,YOUNG N-38-A,YOUNG,N-38-A,Briscoe Oil Operating Co.,121,Miami,,38.643765,-94.777638,,,oil,plugged,plug,,1991-07-10,1991-07-14,,2024-04-23,403,0,Kansas Geological Survey / KCC,0
 KS,15-121-27164,WEST 4,WEST,4,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.694389,-95.033692,,,oil,active,well,,1991-07-17,1991-08-12,1991-08-27,,703,0,Kansas Geological Survey / KCC,0
 KS,15-121-27165,WEST 5,WEST,5,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.693459,-95.033704,,,oil,active,well,,1991-07-17,1991-08-01,1991-08-27,,723,0,Kansas Geological Survey / KCC,0
@@ -8796,7 +8796,7 @@ KS,15-121-27179,PETERSON was PETERSON AA-1 SG 29,PETERSON was PETERSON AA-1,SG 2
 KS,15-121-27180,WEST 8,WEST,8,"JTC Oil, Inc.",121,Miami,,38.693438,-95.03247,,,oil,active,well,,1991-08-12,1991-08-14,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-121-27181,COOK W-47,COOK,W-47,"JTC Oil, Inc.",121,Miami,,38.390509,-94.961884,,,injection,plugged,plug,,1991-08-14,1991-08-20,,2017-11-16,515,0,Kansas Geological Survey / KCC,0
 KS,15-121-27182,CHISAM 10-W,CHISAM,10-W,Ballou Oil Well Service,121,Miami,,38.394662,-94.958275,,,injection,active,swd,,,,,,515,0,Kansas Geological Survey / KCC,0
-KS,15-121-27183,YOUNG R 40 A,YOUNG,R 40 A,"Somerset Energy, Inc.",121,Miami,,38.644973,-94.774428,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-27183,YOUNG R-40-A,YOUNG,R-40-A,Briscoe Oil Operating Co.,121,Miami,PAOLA-RANTOUL,38.644973,-94.774428,,,oil,active,well,,1991-08-21,1991-08-22,1991-08-21,,450,0,Kansas Geological Survey / KCC,0
 KS,15-121-27184,WEST 9,WEST,9,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.693481,-95.031368,,,oil,active,well,,1991-08-22,1991-08-16,1991-08-27,,723,0,Kansas Geological Survey / KCC,0
 KS,15-121-27188,KITCHEN WSW-1,KITCHEN,WSW-1,"Poverty Knob Production, LLC",121,Miami,,38.487397,-95.029056,,,water_supply,active,ws,,1991-08-28,,,,550,0,Kansas Geological Survey / KCC,0
 KS,15-121-27194,FLINSBAUGH 1-A,FLINSBAUGH,1-A,"Poverty Knob Production, LLC",121,Miami,PAOLA-RANTOUL,38.507209,-95.025006,,,oil,inactive,well,,1991-08-29,1991-08-30,1991-09-05,,710,0,Kansas Geological Survey / KCC,0
@@ -8873,7 +8873,7 @@ KS,15-121-27280,O'BRIEN 9,O'BRIEN,9,"Poverty Knob Production, LLC",121,Miami,,38
 KS,15-121-27284,COOK 2-W,COOK,2-W,"JTC Oil, Inc.",121,Miami,BEAGLE,38.392362,-94.96033,,,injection,plugged,plug,,1992-08-10,1992-08-19,1992-09-17,2018-01-30,520,0,Kansas Geological Survey / KCC,0
 KS,15-121-27287,COOK 1-W,COOK,1-W,Town Oil Company Inc.,121,Miami,BEAGLE,38.392614,-94.961363,,,injection,plugged,plug,,1992-08-10,1992-08-17,1992-09-17,2013-07-02,540,0,Kansas Geological Survey / KCC,0
 KS,15-121-27289,ASHLEY 1,ASHLEY,1,Town Oil Company Inc.,121,Miami,,38.686728,-94.801849,,,gas,plugged,plug,,1992-09-02,1992-09-04,1992-09-10,1992-09-30,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-27290,WEAVER 3,WEAVER,3,Superior Oilfield Services LLC,121,Miami,,38.65489,-94.798607,,,injection,active,swd,,,2023-04-12,2023-04-12,,735,0,Kansas Geological Survey / KCC,0
+KS,15-121-27290,WEAVER 3,WEAVER,3,"JTC Oil, Inc.",121,Miami,,38.65489,-94.798607,,,injection,active,swd,,,2023-04-12,2023-04-12,,735,0,Kansas Geological Survey / KCC,0
 KS,15-121-27291,ASHLEY 2,ASHLEY,2,"Ashley, William M.",121,Miami,,38.676449,-94.825624,,,gas,plugged,plug,,1992-09-24,1992-09-29,1993-03-01,1992-10-01,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-27292,CARTER 92-1,CARTER,92-1,"Carter, Bradford L. and Lila L.",121,Miami,LOUISBURG,38.518002,-94.716844,,,gas,active,well,,1992-09-28,1992-10-09,1992-10-16,,100,0,Kansas Geological Survey / KCC,0
 KS,15-121-27293,MILLS 2-INJ,MILLS,2-INJ,"Mills, Ralph A.",121,Miami,LOUISBURG,38.585917,-94.715197,,,injection,inactive,swd,,1992-10-02,1992-10-20,1993-03-18,,396,0,Kansas Geological Survey / KCC,0
@@ -8903,7 +8903,7 @@ KS,15-121-27318,LOOMER WSW-1,LOOMER,WSW-1,"Jackson, Levi",121,Miami,,38.608039,-
 KS,15-121-27320,OYSTER 11,OYSTER,11,HB Energy LLC,121,Miami,PAOLA-RANTOUL,38.577776,-94.951539,,,oil,active,well,,1993-02-10,1993-02-23,1993-08-16,,661,0,Kansas Geological Survey / KCC,0
 KS,15-121-27321,BURNS BG-3,BURNS,BG-3,Timberlake Energy Corporation,121,Miami,PAOLA-RANTOUL,38.494171,-95.030876,,,oil,plugged,plug,,1993-03-25,1993-05-24,1993-05-27,2023-03-02,540,0,Kansas Geological Survey / KCC,0
 KS,15-121-27324,KUHN S-102,KUHN,S-102,"Somerset Energy, Inc.",121,Miami,,38.652165,-94.759839,,,oil,active,well,,1993-05-17,1993-11-08,,,450,0,Kansas Geological Survey / KCC,0
-KS,15-121-27325,KUHN 1 W,KUHN,1 W,"Somerset Energy, Inc.",121,Miami,,38.651851,-94.761505,,,injection,active,swd,,,,,,480,0,Kansas Geological Survey / KCC,0
+KS,15-121-27325,KUHN 1-WINJ,KUHN,1-WINJ,"Triple T Oil, LLC",121,Miami,PAOLA-RANTOUL,38.651851,-94.761505,,,injection,active,swd,,1993-05-17,1993-10-26,1994-02-02,,480,0,Kansas Geological Survey / KCC,0
 KS,15-121-27326,Booze 6-WW,Booze,6-WW,Hightree Oil LLC,121,Miami,PAOLA-RANTOUL,38.639086,-95.049297,,,injection,active,swd,,1993-05-24,1993-06-18,1993-06-22,,710,0,Kansas Geological Survey / KCC,0
 KS,15-121-27327,BOOZE W-23,BOOZE,W-23,Hightree Oil LLC,121,Miami,PAOLA-RANTOUL,38.639914,-95.049552,,,oil,active,well,,1993-05-25,1993-06-15,1993-06-17,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-27333,SOUTH CONE 1-93,SOUTH CONE,1-93,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.662445,-95.051786,,,oil,active,well,,1993-09-03,1993-09-13,1993-10-24,,700,0,Kansas Geological Survey / KCC,0
@@ -8955,8 +8955,8 @@ KS,15-121-27392,WILLIAMSON 8,WILLIAMSON,8,"Bauer Oil Investment, LLC",121,Miami,
 KS,15-121-27394,WILLIAMSON WSW-1,WILLIAMSON,WSW-1,"Bauer Oil Investment, LLC",121,Miami,PAOLA-RANTOUL,38.450061,-94.959125,,,water_supply,plugged,plug,,1996-04-15,1996-04-23,1996-10-08,2024-10-07,912,0,Kansas Geological Survey / KCC,0
 KS,15-121-27395,WILLIAMSON 6-W,WILLIAMSON,6-W,"Bauer Oil Investment, LLC",121,Miami,,38.450237,-94.960888,,,injection,plugged,plug,,,1996-04-15,1996-10-08,2024-10-08,442,0,Kansas Geological Survey / KCC,0
 KS,15-121-27396,WILLIAMSON 7-W,WILLIAMSON,7-W,"Bauer Oil Investment, LLC",121,Miami,,38.450335,-94.959679,,,injection,plugged,plug,,,1996-04-24,1996-10-08,2024-12-19,425,0,Kansas Geological Survey / KCC,0
-KS,15-121-27397,BARKIS BW-2,BARKIS,BW-2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.658821,-94.779375,,,injection,active,swd,,1996-04-17,1996-05-15,,,750,0,Kansas Geological Survey / KCC,0
-KS,15-121-27398,BARKIS AW-2,BARKIS,AW-2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.658792,-94.778444,,,injection,active,swd,,1996-04-17,1996-07-10,,,750,0,Kansas Geological Survey / KCC,0
+KS,15-121-27397,BARKIS BW-2,BARKIS,BW-2,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.658821,-94.779375,,,injection,active,swd,,1996-04-17,1996-05-15,,,750,0,Kansas Geological Survey / KCC,0
+KS,15-121-27398,BARKIS AW-2,BARKIS,AW-2,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.658792,-94.778444,,,injection,active,swd,,1996-04-17,1996-07-10,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-121-27401,HENNING HS-4,HENNING,HS-4,"Diamond B Miami Flood, Ltd.",121,Miami,PAOLA-RANTOUL,38.650263,-95.059144,,,oil,plugged,plug,,1996-04-25,1996-08-19,1997-09-13,2013-08-16,215,0,Kansas Geological Survey / KCC,0
 KS,15-121-27402,HENNING HS-3,HENNING,HS-3,"Diamond B Miami Flood, Ltd.",121,Miami,PAOLA-RANTOUL,38.650307,-95.058503,,,water_supply,plugged,plug,,1996-04-25,1996-07-05,1996-08-07,2016-11-23,215,0,Kansas Geological Survey / KCC,0
 KS,15-121-27403,HENNING HS-2,HENNING,HS-2,"Diamond B Miami Flood, Ltd.",121,Miami,PAOLA-RANTOUL,38.650515,-95.058972,,,oil,plugged,plug,,1996-04-25,1996-05-28,1996-07-03,2013-08-16,215,0,Kansas Geological Survey / KCC,0
@@ -9362,7 +9362,7 @@ KS,15-121-28322,GILLILAND 1,GILLILAND,1,"R. J. Wise Enterprises, Inc.",121,Miami
 KS,15-121-28330,DEER 23-18,DEER,23-18,Canary Operating Corporation,121,Miami,LOUISBURG,38.659947,-94.690971,,,gas,active,orphan,,2006-12-14,,,,644,0,Kansas Geological Survey / KCC,0
 KS,15-121-28331,DEER 25-18,DEER,25-18,Canary Operating Corporation,121,Miami,LOUISBURG,38.658227,-94.693226,,,gas,plugged,plug,,2006-12-14,2007-04-24,2007-06-20,2023-02-13,664,0,Kansas Geological Survey / KCC,0
 KS,15-121-28332,CONE 51-H,CONE,51-H,"JTC Oil, Inc.",121,Miami,,38.661998,-95.048799,,,oil,active,well,,2006-12-18,2006-12-18,2006-12-28,,720,0,Kansas Geological Survey / KCC,0
-KS,15-121-28333,WEAVER 4,WEAVER,4,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.655822,-94.798553,,,oil,active,well,,2006-12-20,2006-12-28,2007-01-15,,718,0,Kansas Geological Survey / KCC,0
+KS,15-121-28333,WEAVER 4,WEAVER,4,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.655822,-94.798553,,,oil,active,well,,2006-12-20,2006-12-28,2007-01-15,,718,0,Kansas Geological Survey / KCC,0
 KS,15-121-28334,BOYSCOUT 'B' 1,BOYSCOUT 'B',1,"Bobcat Oilfield Service, Inc.",121,Miami,RANTOUL,38.571499,-95.05668,,,oil,active,well,,2006-12-26,2007-01-10,2007-02-01,,657,0,Kansas Geological Survey / KCC,0
 KS,15-121-28335,BOYSCOUT 'C' 35,BOYSCOUT 'C',35,"Bobcat Oilfield Service, Inc.",121,Miami,,38.57193,-95.059296,,,oil,active,well,,2006-12-26,2007-05-03,2007-05-17,,654,0,Kansas Geological Survey / KCC,0
 KS,15-121-28336,BOYSCOUT 'A' 1,BOYSCOUT 'A',1,"Bobcat Oilfield Service, Inc.",121,Miami,RANTOUL,38.57068,-95.056662,,,oil,active,well,,2006-12-27,2007-01-06,2007-01-10,,675,0,Kansas Geological Survey / KCC,0
@@ -9372,7 +9372,7 @@ KS,15-121-28344,CONE 'HP' 52,CONE 'HP',52,"JTC Oil, Inc.",121,Miami,,38.661116,-
 KS,15-121-28345,CONE 'HP' 53,CONE 'HP',53,"JTC Oil, Inc.",121,Miami,,38.661125,-95.048755,,,oil,active,well,,2007-01-10,2007-03-08,2007-03-20,,725,0,Kansas Geological Survey / KCC,0
 KS,15-121-28348,CONE 56-HP,CONE,56-HP,"JTC Oil, Inc.",121,Miami,,38.662103,-95.047471,,,oil,inactive,well,,2007-01-10,,,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-28349,CONE 57-HP,CONE,57-HP,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.661569,-95.048208,,,oil,active,well,,,,,,725,0,Kansas Geological Survey / KCC,0
-KS,15-121-28352,BARKIS 'A' 4,BARKIS 'A',4,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659168,-94.778927,,,oil,active,well,,2007-01-17,2007-02-20,2007-05-01,,722,0,Kansas Geological Survey / KCC,0
+KS,15-121-28352,BARKIS 'A' 4,BARKIS 'A',4,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659168,-94.778927,,,oil,active,well,,2007-01-17,2007-02-20,2007-05-01,,722,0,Kansas Geological Survey / KCC,0
 KS,15-121-28353,BOYSCOUT 'F' 8,BOYSCOUT 'F',8,"Bobcat Oilfield Service, Inc.",121,Miami,RANTOUL,38.575414,-95.061994,,,oil,active,well,,2007-01-22,2007-08-08,2007-08-14,,660,0,Kansas Geological Survey / KCC,0
 KS,15-121-28354,BOYSCOUT 'G' 7,BOYSCOUT 'G',7,"Bobcat Oilfield Service, Inc.",121,Miami,RANTOUL,38.57528,-95.061328,,,oil,active,well,,2007-01-22,2007-06-14,2007-06-20,,650,0,Kansas Geological Survey / KCC,0
 KS,15-121-28355,BOYSCOUT 'H' 5,BOYSCOUT 'H',5,"Bobcat Oilfield Service, Inc.",121,Miami,RANTOUL,38.576864,-95.059212,,,oil,active,well,,2007-01-22,2007-06-06,2007-06-08,,720,0,Kansas Geological Survey / KCC,0
@@ -9755,7 +9755,7 @@ KS,15-121-28915,Howell Gorges BSP HG-6,Howell Gorges,BSP HG-6,"Poverty Knob Prod
 KS,15-121-28917,Criswell 10,Criswell,10,"Eastern Kansas Operating, LLC",121,Miami,LOUISBURG,38.617386,-94.6293,,,oil,plugged,plug,,2011-08-02,2012-04-11,2012-05-11,2023-02-03,370,0,Kansas Geological Survey / KCC,0
 KS,15-121-28918,CRISWELL 11,CRISWELL,11,"Eastern Kansas Operating, LLC",121,Miami,LOUISBURG,38.616447,-94.6293,,,oil,plugged,plug,,2011-08-02,2012-04-18,2012-05-11,2023-02-06,382,0,Kansas Geological Survey / KCC,0
 KS,15-121-28919,CRISWELL 12,CRISWELL,12,Central States Energy LLC,121,Miami,LOUISBURG,38.615511,-94.629353,,,other,dry,plug,,2011-08-02,2012-05-23,2012-08-16,2012-08-16,350,0,Kansas Geological Survey / KCC,0
-KS,15-121-28920,Donner I-3,Donner,I-3,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.601768,-95.006158,,,injection,active,swd,,,,,,712,0,Kansas Geological Survey / KCC,0
+KS,15-121-28920,Donner I-3,Donner,I-3,"L & P Enterprises, LLC",121,Miami,,38.601768,-95.006158,,,oil,active,well,,2011-08-09,2011-09-14,2011-09-16,,712,0,Kansas Geological Survey / KCC,0
 KS,15-121-28921,Donner D-8,Donner,D-8,"L & P Enterprises, LLC",121,Miami,,38.602341,-95.004264,,,oil,active,well,,2011-08-09,2011-09-21,2011-09-23,,733,0,Kansas Geological Survey / KCC,0
 KS,15-121-28922,Donner D-10,Donner,D-10,"L & P Enterprises, LLC",121,Miami,,38.602341,-95.007114,,,oil,active,well,,2011-08-09,2011-09-16,2011-09-20,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-28923,SILVER G-1,SILVER,G-1,"Silver, Allen",121,Miami,,38.458457,-94.753168,,,other,dry,plug,,2011-08-23,2011-08-29,2011-09-16,2011-09-16,350,0,Kansas Geological Survey / KCC,0
@@ -10048,7 +10048,7 @@ KS,15-121-29333,Orest Jones 2AW-12,Orest Jones,2AW-12,"Bobcat Oilfield Service, 
 KS,15-121-29334,Orest Jones 3AW-12,Orest Jones,3AW-12,"Bobcat Oilfield Service, Inc.",121,Miami,,38.557896,-94.648533,,,injection,active,swd,,2012-10-18,2012-10-25,2013-02-20,,480,0,Kansas Geological Survey / KCC,0
 KS,15-121-29335,Orest Jones 4AW-12,Orest Jones,4AW-12,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.556212,-94.648507,,,injection,active,swd,,2012-10-18,2012-10-24,2013-02-20,,475,0,Kansas Geological Survey / KCC,0
 KS,15-121-29337,West 2i-HP,West,2i-HP,"JTC Oil, Inc.",121,Miami,,38.693021,-95.031987,,,injection,active,swd,,2012-10-18,2012-12-06,2012-12-07,,680,0,Kansas Geological Survey / KCC,0
-KS,15-121-29338,Orest Jones 3A-12,Orest Jones,3A-12,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.558801,-94.643546,,,injection,plugged,plug,,,,,2017-08-15,503,0,Kansas Geological Survey / KCC,0
+KS,15-121-29338,Orest Jones 3A-12,Orest Jones,3A-12,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.558801,-94.643546,,,oil,active,well,,2012-10-19,2012-11-02,2013-02-20,,510,0,Kansas Geological Survey / KCC,0
 KS,15-121-29339,Orest Jones 4A-12,Orest Jones,4A-12,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.557993,-94.643678,,,oil,plugged,plug,,2012-10-19,2012-11-09,2013-02-20,2017-08-15,510,0,Kansas Geological Survey / KCC,0
 KS,15-121-29340,Orest Jones 5AW-12,Orest Jones,5AW-12,"Bobcat Oilfield Service, Inc.",121,Miami,,38.560213,-94.645533,,,injection,active,swd,,2012-10-19,2012-10-30,2013-02-20,,460,0,Kansas Geological Survey / KCC,0
 KS,15-121-29341,Orest Jones 6AW-12,Orest Jones,6AW-12,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.55856,-94.644168,,,oil,plugged,plug,,2012-10-19,2012-10-31,2013-02-20,2017-08-15,495,0,Kansas Geological Survey / KCC,0
@@ -10261,11 +10261,11 @@ KS,15-121-29597,DONNER D-21,DONNER,D-21,"L & P Enterprises, LLC",121,Miami,PAOLA
 KS,15-121-29598,HEELER W10,HEELER,W10,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.590266,-95.003848,,,oil,plugged,plug,,2013-08-15,2013-09-05,2013-09-09,2021-01-14,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-29599,HEELER W11,HEELER,W11,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.589359,-95.00385,,,oil,plugged,plug,,2013-08-15,2013-08-31,2013-09-04,2021-01-14,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-29600,Donner D6A,Donner,D6A,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.601271,-95.009113,,,oil,active,well,,2013-08-19,2013-09-09,2013-09-10,,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-29606,Weaver 5,Weaver,5,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.650763,-94.797352,,,oil,active,well,,2013-08-28,2013-09-03,2013-10-01,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-29607,Weaver 6,Weaver,6,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.650745,-94.798564,,,oil,active,well,,2013-08-29,2013-09-04,2013-10-01,,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-29608,Barkis CW-2,Barkis,CW-2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.65979,-94.779394,,,injection,active,swd,,2013-08-29,2013-09-06,2013-10-01,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-29609,Barkis 9,Barkis,9,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.660168,-94.779985,,,oil,active,well,,2013-08-29,2013-09-05,2013-10-01,,720,0,Kansas Geological Survey / KCC,0
-KS,15-121-29610,Stahl 4,Stahl,4,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.656465,-94.785886,,,oil,active,well,,2013-08-29,2013-09-09,2013-10-17,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-29606,Weaver 5,Weaver,5,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.650763,-94.797352,,,oil,active,well,,2013-08-28,2013-09-03,2013-10-01,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-29607,Weaver 6,Weaver,6,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.650745,-94.798564,,,oil,active,well,,2013-08-29,2013-09-04,2013-10-01,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-29608,Barkis CW-2,Barkis,CW-2,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.65979,-94.779394,,,injection,active,swd,,2013-08-29,2013-09-06,2013-10-01,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-29609,Barkis 9,Barkis,9,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.660168,-94.779985,,,oil,active,well,,2013-08-29,2013-09-05,2013-10-01,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-29610,Stahl 4,Stahl,4,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.656465,-94.785886,,,oil,active,well,,2013-08-29,2013-09-09,2013-10-17,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-29611,West Rogers - Aikens 105,West Rogers - Aikens,105,"Crude Kin Oil Company, Inc.",121,Miami,LOUISBURG,38.605067,-94.650228,,,oil,active,well,,2013-09-06,2013-09-30,2013-10-17,,462,0,Kansas Geological Survey / KCC,0
 KS,15-121-29612,RENNER P-10,RENNER,P-10,"Black-Travis, Inc.",121,Miami,PAOLA-RANTOUL,38.566958,-94.979638,,,oil,active,well,,2013-09-10,2013-09-16,2013-09-25,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-29613,Jones 1W-13,Jones,1W-13,"Bobcat Oilfield Service, Inc.",121,Miami,LOUISBURG,38.560269,-94.644239,,,injection,active,swd,,2013-09-11,2013-09-25,2013-09-27,,475,0,Kansas Geological Survey / KCC,0
@@ -10645,7 +10645,7 @@ KS,15-121-30282,Wilson 'A' P-27,Wilson 'A',P-27,"JTC Oil, Inc.",121,Miami,PAOLA-
 KS,15-121-30283,Wilson 'A' I-16,Wilson 'A',I-16,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.517588,-94.97589,,,injection,active,swd,,2014-04-11,2014-04-23,2014-05-14,,620,0,Kansas Geological Survey / KCC,0
 KS,15-121-30285,Hays KR-16,Hays,KR-16,"Kansas Resource Exploration & Development, LLC",121,Miami,PAOLA-RANTOUL,38.482626,-95.038229,,,other,dry,plug,,2014-04-11,2014-04-22,2014-04-23,2014-04-23,506,0,Kansas Geological Survey / KCC,0
 KS,15-121-30286,Doherty KR-2,Doherty,KR-2,Justin Energy Corporation,121,Miami,PAOLA-RANTOUL,38.563164,-94.935109,,,oil,active,well,,2014-04-11,2014-04-28,2014-05-02,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-30287,HAYS KR-8,HAYS,KR-8,L & A Energy LP,121,Miami,,38.483571,-95.038114,,,injection,inactive,swd,,,2025-12-19,2025-12-19,,560,0,Kansas Geological Survey / KCC,1
+KS,15-121-30287,Hays KR-8,Hays,KR-8,L & A Energy LP,121,Miami,PAOLA-RANTOUL,38.483571,-95.038114,,,oil,active,well,,2014-04-11,2014-04-18,2014-05-21,,560,0,Kansas Geological Survey / KCC,0
 KS,15-121-30288,Doherty KR-3,Doherty,KR-3,Justin Energy Corporation,121,Miami,PAOLA-RANTOUL,38.563156,-94.933955,,,oil,active,well,,2014-04-11,2014-04-23,2014-05-02,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-30293,Doherty KR-26,Doherty,KR-26,Justin Energy Corporation,121,Miami,PAOLA-RANTOUL,38.560445,-94.935097,,,oil,active,well,,2014-04-11,2014-04-30,2014-05-14,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-30295,Bartlett KRI-16,Bartlett,KRI-16,L & A Energy LP,121,Miami,PAOLA-RANTOUL,38.484243,-95.038542,,,injection,active,swd,,2014-04-11,2014-04-16,2014-05-15,,580,0,Kansas Geological Survey / KCC,0
@@ -10860,15 +10860,15 @@ KS,15-121-30565,Fred Hughes P2,Fred Hughes,P2,"Peoples Oil, LLC",121,Miami,PAOLA
 KS,15-121-30566,Tarr I D-17,Tarr I,D-17,"Diamond B Miami Flood, Ltd.",121,Miami,PAOLA-RANTOUL,38.643816,-95.025077,,,oil,plugged,plug,,2014-08-11,2014-08-19,2014-08-20,2014-08-20,682,0,Kansas Geological Survey / KCC,0
 KS,15-121-30567,Tarr I D-18,Tarr I,D-18,Justin Energy Corporation,121,Miami,PAOLA-RANTOUL,38.643008,-95.025409,,,oil,active,well,,2014-08-11,2014-09-19,2014-09-22,,677,0,Kansas Geological Survey / KCC,0
 KS,15-121-30568,Tarr I D-19,Tarr I,D-19,Justin Energy Corporation,121,Miami,PAOLA-RANTOUL,38.642195,-95.025408,,,oil,active,well,,2014-08-11,2014-09-17,2014-09-18,,680,0,Kansas Geological Survey / KCC,0
-KS,15-121-30569,Weaver I-1,Weaver,I-1,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.651183,-94.798071,,,injection,active,swd,,2014-08-12,2014-09-16,2014-09-23,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30570,Weaver 7,Weaver,7,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.65167,-94.797354,,,oil,active,well,,2014-08-12,2014-09-09,2014-09-10,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30571,Weaver I-2,Weaver,I-2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.651175,-94.799303,,,injection,active,swd,,2014-08-12,2014-09-15,2014-09-16,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30572,Weaver I-3,Weaver,I-3,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.65116,-94.800452,,,injection,active,swd,,2014-08-12,2014-09-14,2014-09-15,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30577,Weaver 8,Weaver,8,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.65165,-94.798597,,,oil,active,well,,2014-08-13,2014-09-05,2014-09-08,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30578,Weaver 9,Weaver,9,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.650726,-94.799768,,,oil,active,well,,2014-08-13,2014-08-28,2014-09-02,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30579,Weaver 10,Weaver,10,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.651632,-94.79977,,,oil,active,well,,2014-08-13,2014-09-04,2014-09-05,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30580,Weaver 12,Weaver,12,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.650688,-94.802184,,,oil,active,well,,2014-08-13,2014-09-10,2014-09-11,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30581,Weaver 13,Weaver,13,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.651614,-94.800926,,,oil,active,well,,2014-08-13,2014-09-03,2014-09-04,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30569,Weaver I-1,Weaver,I-1,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.651183,-94.798071,,,injection,active,swd,,2014-08-12,2014-09-16,2014-09-23,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30570,Weaver 7,Weaver,7,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.65167,-94.797354,,,oil,active,well,,2014-08-12,2014-09-09,2014-09-10,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30571,Weaver I-2,Weaver,I-2,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.651175,-94.799303,,,injection,active,swd,,2014-08-12,2014-09-15,2014-09-16,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30572,Weaver I-3,Weaver,I-3,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.65116,-94.800452,,,injection,active,swd,,2014-08-12,2014-09-14,2014-09-15,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30577,Weaver 8,Weaver,8,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.65165,-94.798597,,,oil,active,well,,2014-08-13,2014-09-05,2014-09-08,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30578,Weaver 9,Weaver,9,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.650726,-94.799768,,,oil,active,well,,2014-08-13,2014-08-28,2014-09-02,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30579,Weaver 10,Weaver,10,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.651632,-94.79977,,,oil,active,well,,2014-08-13,2014-09-04,2014-09-05,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30580,Weaver 12,Weaver,12,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.650688,-94.802184,,,oil,active,well,,2014-08-13,2014-09-10,2014-09-11,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30581,Weaver 13,Weaver,13,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.651614,-94.800926,,,oil,active,well,,2014-08-13,2014-09-03,2014-09-04,,780,0,Kansas Geological Survey / KCC,0
 KS,15-121-30588,East Goetz A-30,East Goetz,A-30,"Altavista Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.505584,-94.991994,,,oil,plugged,plug,,2014-08-14,2014-08-18,2014-08-20,2024-11-23,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-30589,East Goetz A-31,East Goetz,A-31,"Altavista Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.505557,-94.989688,,,oil,plugged,plug,,2014-08-14,2014-08-20,2014-08-22,2024-11-23,620,0,Kansas Geological Survey / KCC,0
 KS,15-121-30590,East Goetz A-32,East Goetz,A-32,"Altavista Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.504692,-94.99088,,,oil,active,well,,2014-08-14,2014-08-22,2014-08-26,,640,0,Kansas Geological Survey / KCC,0
@@ -10916,9 +10916,9 @@ KS,15-121-30642,Joeckel KR-19,Joeckel,KR-19,"Zeta Energy, LLC",121,Miami,PAOLA-R
 KS,15-121-30643,Joeckel KR-26,Joeckel,KR-26,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.567733,-94.935104,,,oil,active,well,,2014-09-09,2014-09-15,2014-09-29,,562,0,Kansas Geological Survey / KCC,0
 KS,15-121-30644,Joeckel KR-33,Joeckel,KR-33,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.566837,-94.93626,,,oil,active,well,,2014-09-09,2014-09-17,2014-09-29,,522,0,Kansas Geological Survey / KCC,0
 KS,15-121-30645,West Goetz A-21,West Goetz,A-21,"Altavista Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.500153,-94.996416,,,oil,active,well,,2014-09-09,2014-09-12,2014-09-15,,640,0,Kansas Geological Survey / KCC,0
-KS,15-121-30652,Weaver I-7,Weaver,I-7,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.651235,-94.797034,,,injection,active,swd,,2014-09-09,2014-09-24,2014-09-25,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30653,Weaver I-8,Weaver,I-8,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.652124,-94.797103,,,injection,active,swd,,2014-09-09,2014-09-24,2014-09-26,,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-30654,Weaver 15,Weaver,15,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.650708,-94.800924,,,oil,active,well,,2014-09-11,2014-09-25,2014-09-26,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30652,Weaver I-7,Weaver,I-7,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.651235,-94.797034,,,injection,active,swd,,2014-09-09,2014-09-24,2014-09-25,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30653,Weaver I-8,Weaver,I-8,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.652124,-94.797103,,,injection,active,swd,,2014-09-09,2014-09-24,2014-09-26,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-30654,Weaver 15,Weaver,15,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.650708,-94.800924,,,oil,active,well,,2014-09-11,2014-09-25,2014-09-26,,780,0,Kansas Geological Survey / KCC,0
 KS,15-121-30655,Tarr II Ti-17,Tarr II,Ti-17,Justin Energy Corporation,121,Miami,PAOLA-RANTOUL,38.637019,-95.021547,,,injection,active,swd,,2014-09-11,2014-10-01,2014-10-03,,711,0,Kansas Geological Survey / KCC,0
 KS,15-121-30656,Tarr II Ti-18,Tarr II,Ti-18,Justin Energy Corporation,121,Miami,PAOLA-RANTOUL,38.636997,-95.02036,,,injection,active,swd,,2014-09-11,2014-09-30,2014-10-01,,731,0,Kansas Geological Survey / KCC,0
 KS,15-121-30657,Beatty i-1A,Beatty,i-1A,"Diamond B Miami Flood, Ltd.",121,Miami,PAOLA-RANTOUL,38.647019,-95.054785,,,injection,active,swd,,2014-09-11,2014-08-18,2014-08-19,,701,0,Kansas Geological Survey / KCC,0
@@ -10941,14 +10941,14 @@ KS,15-121-30674,Joeckel KRI-P23,Joeckel,KRI-P23,"Zeta Energy, LLC",121,Miami,PAO
 KS,15-121-30675,Joeckel KRI-P29,Joeckel,KRI-P29,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.567348,-94.935707,,,injection,active,swd,,2014-09-17,2014-09-22,2014-10-07,,552,0,Kansas Geological Survey / KCC,0
 KS,15-121-30676,Joeckel KRI-P30,Joeckel,KRI-P30,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.567636,-94.934748,,,injection,active,swd,,2014-09-17,2014-09-23,2014-10-07,,532,0,Kansas Geological Survey / KCC,0
 KS,15-121-30677,Joeckel KRI-P37,Joeckel,KRI-P37,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.566648,-94.934806,,,injection,active,swd,,2014-09-17,2014-09-25,2014-11-05,,512,0,Kansas Geological Survey / KCC,0
-KS,15-121-30680,Alice Kuhn 3,Alice Kuhn,3,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.649753,-94.799785,,,oil,active,well,,2014-09-19,2015-04-02,2015-04-07,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30684,Alice Kuhn 7,Alice Kuhn,7,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.648886,-94.797424,,,oil,active,well,,2014-09-19,2015-04-10,2015-04-14,,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-30685,Alice Kuhn 8,Alice Kuhn,8,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.648866,-94.798632,,,oil,active,well,,2014-09-19,2015-04-09,2015-04-14,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30686,Alice Kuhn 9,Alice Kuhn,9,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.648847,-94.799788,,,oil,active,well,,2014-09-19,2015-04-06,2015-04-09,,800,0,Kansas Geological Survey / KCC,0
-KS,15-121-30688,Alice Kuhn I-1,Alice Kuhn,I-1,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.649249,-94.798197,,,injection,active,swd,,2014-09-19,2015-04-14,2015-04-15,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30689,Alice Kuhn I-2,Alice Kuhn,I-2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.649328,-94.799254,,,injection,active,swd,,2014-09-19,2015-03-23,2015-03-30,,800,0,Kansas Geological Survey / KCC,0
-KS,15-121-30690,Alice Kuhn I-3,Alice Kuhn,I-3,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.650108,-94.798086,,,injection,active,swd,,2014-09-19,2015-04-16,2015-04-17,,800,0,Kansas Geological Survey / KCC,0
-KS,15-121-30691,Alice Kuhn I-4,Alice Kuhn,I-4,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.650097,-94.799217,,,injection,active,swd,,2014-09-19,2015-04-15,2015-04-16,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30680,Alice Kuhn 3,Alice Kuhn,3,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.649753,-94.799785,,,oil,active,well,,2014-09-19,2015-04-02,2015-04-07,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30684,Alice Kuhn 7,Alice Kuhn,7,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.648886,-94.797424,,,oil,active,well,,2014-09-19,2015-04-10,2015-04-14,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-30685,Alice Kuhn 8,Alice Kuhn,8,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.648866,-94.798632,,,oil,active,well,,2014-09-19,2015-04-09,2015-04-14,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30686,Alice Kuhn 9,Alice Kuhn,9,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.648847,-94.799788,,,oil,active,well,,2014-09-19,2015-04-06,2015-04-09,,800,0,Kansas Geological Survey / KCC,0
+KS,15-121-30688,Alice Kuhn I-1,Alice Kuhn,I-1,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.649249,-94.798197,,,injection,active,swd,,2014-09-19,2015-04-14,2015-04-15,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30689,Alice Kuhn I-2,Alice Kuhn,I-2,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.649328,-94.799254,,,injection,active,swd,,2014-09-19,2015-03-23,2015-03-30,,800,0,Kansas Geological Survey / KCC,0
+KS,15-121-30690,Alice Kuhn I-3,Alice Kuhn,I-3,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.650108,-94.798086,,,injection,active,swd,,2014-09-19,2015-04-16,2015-04-17,,800,0,Kansas Geological Survey / KCC,0
+KS,15-121-30691,Alice Kuhn I-4,Alice Kuhn,I-4,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.650097,-94.799217,,,injection,active,swd,,2014-09-19,2015-04-15,2015-04-16,,780,0,Kansas Geological Survey / KCC,0
 KS,15-121-30706,Hays KR-33,Hays,KR-33,"Kansas Resource Exploration & Development, LLC",121,Miami,PAOLA-RANTOUL,38.479758,-94.936188,,,other,dry,plug,,2014-09-26,2014-10-08,2014-10-17,2014-10-17,500,0,Kansas Geological Survey / KCC,0
 KS,15-121-30711,Hollinger KR-24,Hollinger,KR-24,"Jackson, Levi",121,Miami,PAOLA-RANTOUL,38.611874,-95.021069,,,oil,active,well,,2014-09-26,2014-11-12,2014-11-26,,741,0,Kansas Geological Survey / KCC,0
 KS,15-121-30713,Hollinger KR-30,Hollinger,KR-30,"Kansas Resource Exploration & Development, LLC",121,Miami,PAOLA-RANTOUL,38.610967,-95.021058,,,other,dry,plug,,2014-09-26,2014-10-30,2014-10-31,2014-10-31,701,0,Kansas Geological Survey / KCC,0
@@ -10969,7 +10969,7 @@ KS,15-121-30737,Owen AI-53,Owen,AI-53,"Altavista Energy, Inc.",121,Miami,PAOLA-R
 KS,15-121-30738,Owen AI-57,Owen,AI-57,"Altavista Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.502927,-95.003706,,,injection,active,swd,,2014-09-29,2015-01-09,2015-01-14,,680,0,Kansas Geological Survey / KCC,0
 KS,15-121-30739,Owen AI-51,Owen,AI-51,"Altavista Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.505607,-95.00263,,,injection,active,swd,,2014-09-29,2015-01-22,2015-01-23,,680,0,Kansas Geological Survey / KCC,0
 KS,15-121-30744,SLOAN C4,SLOAN,C4,"SCZ Resources, LLC",121,Miami,PAOLA-RANTOUL,38.538667,-94.933872,,,injection,plugged,plug,,,,,2020-12-18,670,0,Kansas Geological Survey / KCC,0
-KS,15-121-30747,Kover 2,Kover,2,"Somerset Energy, Inc.",121,Miami,,38.528424,-95.056473,,,oil,active,well,,2014-10-03,2015-06-29,2015-08-25,,580,0,Kansas Geological Survey / KCC,0
+KS,15-121-30747,Kover 2,Kover,2,Lance Oil LLC,121,Miami,,38.528424,-95.056473,,,oil,active,well,,2014-10-03,2015-06-29,2015-08-25,,580,0,Kansas Geological Survey / KCC,0
 KS,15-121-30749,Loomer KR-2,Loomer,KR-2,"Kansas Resource Exploration & Development, LLC",121,Miami,PAOLA-RANTOUL,38.614557,-95.018793,,,other,dry,plug,,2014-10-06,2014-11-10,2014-11-11,2014-11-11,721,0,Kansas Geological Survey / KCC,0
 KS,15-121-30750,Loomer KR-25,Loomer,KR-25,"Jackson, Levi",121,Miami,PAOLA-RANTOUL,38.609137,-95.01988,,,oil,active,well,,2014-10-06,2014-10-21,2014-11-26,,761,0,Kansas Geological Survey / KCC,0
 KS,15-121-30751,Loomer KR-29,Loomer,KR-29,"Jackson, Levi",121,Miami,PAOLA-RANTOUL,38.608231,-95.019869,,,oil,active,well,,2014-10-06,2014-10-17,2014-11-07,,784,0,Kansas Geological Survey / KCC,0
@@ -11000,9 +11000,9 @@ KS,15-121-30783,Travis KR-37,Travis,KR-37,"Black-Travis, Inc.",121,Miami,PAOLA-R
 KS,15-121-30788,Sloan G1,Sloan,G1,"SCZ Resources, LLC",121,Miami,PAOLA-RANTOUL,38.541343,-94.929311,,,oil,plugged,plug,,2014-10-17,2014-10-22,2014-10-24,2014-10-24,625,0,Kansas Geological Survey / KCC,0
 KS,15-121-30789,Robert Player Fontus 3,Robert Player,Fontus 3,Global Energy LLC,121,Miami,PAOLA-RANTOUL,38.576287,-95.039257,,,oil,active,well,,2014-10-17,2014-11-06,2014-11-19,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-30794,Ledford TB-2,Ledford,TB-2,Thunderbolt Construction Corp.,121,Miami,,38.532612,-95.02232,,,oil,plugged,plug,,2014-10-22,2014-11-05,2014-11-28,2024-02-23,540,0,Kansas Geological Survey / KCC,0
-KS,15-121-30795,Kern I-2,Kern,I-2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.652209,-94.795699,,,injection,active,swd,,2014-10-22,2015-03-23,2015-03-30,,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-30796,Kern I-3,Kern,I-3,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.653168,-94.795648,,,injection,active,swd,,2014-10-22,2015-04-16,2015-04-17,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-30797,Kern I-1,Kern,I-1,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.651209,-94.795697,,,injection,active,swd,,2014-10-23,2015-03-31,2015-04-01,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-30795,Kern I-2,Kern,I-2,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.652209,-94.795699,,,injection,active,swd,,2014-10-22,2015-03-23,2015-03-30,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-30796,Kern I-3,Kern,I-3,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.653168,-94.795648,,,injection,active,swd,,2014-10-22,2015-04-16,2015-04-17,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-30797,Kern I-1,Kern,I-1,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.651209,-94.795697,,,injection,active,swd,,2014-10-23,2015-03-31,2015-04-01,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-30802,Cartwright KRI-3,Cartwright,KRI-3,"Poverty Knob Production, LLC",121,Miami,PAOLA-RANTOUL,38.475901,-95.048902,,,injection,active,swd,,2014-10-23,2014-11-19,2015-01-05,,582,0,Kansas Geological Survey / KCC,0
 KS,15-121-30803,Cartwright KRI-8,Cartwright,KRI-8,"Poverty Knob Production, LLC",121,Miami,PAOLA-RANTOUL,38.475156,-95.048818,,,injection,active,swd,,2014-10-23,2014-11-18,2015-01-05,,582,0,Kansas Geological Survey / KCC,0
 KS,15-121-30804,Cartwright KRI-13,Cartwright,KRI-13,"Poverty Knob Production, LLC",121,Miami,PAOLA-RANTOUL,38.474228,-95.048797,,,injection,active,swd,,2014-10-23,2014-11-17,2015-01-05,,582,0,Kansas Geological Survey / KCC,0
@@ -11042,7 +11042,7 @@ KS,15-121-30883,Qin 4,Qin,4,"Qin's Investment, LLC",121,Miami,PAOLA-RANTOUL,38.6
 KS,15-121-30884,Qin 5,Qin,5,"Qin's Investment, LLC",121,Miami,PAOLA-RANTOUL,38.684706,-95.031266,,,oil,active,well,,2014-11-24,2014-12-12,2014-12-16,,860,0,Kansas Geological Survey / KCC,0
 KS,15-121-30885,Qin I-6,Qin,I-6,"Qin's Investment, LLC",121,Miami,PAOLA-RANTOUL,38.685107,-95.031798,,,injection,active,swd,,2014-11-24,2014-12-15,2014-12-24,,840,0,Kansas Geological Survey / KCC,0
 KS,15-121-30886,Qin 10,Qin,10,"Qin's Investment, LLC",121,Miami,PAOLA-RANTOUL,38.687387,-95.029928,,,oil,plugged,plug,,2014-11-25,2014-12-09,2014-12-30,2014-12-30,820,0,Kansas Geological Survey / KCC,0
-KS,15-121-30887,Kover 1,Kover,1,"Somerset Energy, Inc.",121,Miami,,38.52933,-95.056472,,,oil,active,well,,2014-12-02,2015-06-23,2015-08-25,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-30887,Kover 1,Kover,1,Lance Oil LLC,121,Miami,,38.52933,-95.056472,,,oil,active,well,,2014-12-02,2015-06-23,2015-08-25,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-30897,Loomer KRI-25,Loomer,KRI-25,"Jackson, Levi",121,Miami,PAOLA-RANTOUL,38.608518,-95.020352,,,injection,active,swd,,2014-12-03,2015-02-18,2015-02-24,,770,0,Kansas Geological Survey / KCC,0
 KS,15-121-30899,Loomer KRI-30,Loomer,KRI-30,"Jackson, Levi",121,Miami,PAOLA-RANTOUL,38.60786,-95.019472,,,injection,active,swd,,2014-12-03,2015-02-13,2015-02-26,,765,0,Kansas Geological Survey / KCC,0
 KS,15-121-30900,Terbrock W-1,Terbrock,W-1,"Black-Travis, Inc.",121,Miami,PAOLA-RANTOUL,38.541068,-94.957617,,,injection,active,swd,,2014-12-09,2015-01-20,2015-01-22,,400,0,Kansas Geological Survey / KCC,0
@@ -11074,56 +11074,56 @@ KS,15-121-30951,ROY BEETS I-3,ROY BEETS,I-3,"Poverty Knob Production, LLC",121,M
 KS,15-121-30952,ROY BEETS P-1,ROY BEETS,P-1,"Poverty Knob Production, LLC",121,Miami,PAOLA-RANTOUL,38.503761,-95.032193,,,oil,active,well,,2015-02-26,2015-04-01,2015-04-06,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-30954,ROY BEETS I-4,ROY BEETS,I-4,"Poverty Knob Production, LLC",121,Miami,PAOLA-RANTOUL,38.503526,-95.034505,,,injection,active,swd,,2015-02-26,2015-03-30,2015-04-02,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-30957,North Hanson T-4,North Hanson,T-4,"Somerset Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.641842,-94.776329,,,other,dry,plug,,2015-03-04,2015-03-10,2015-04-08,2015-04-08,460,0,Kansas Geological Survey / KCC,0
-KS,15-121-30960,Barkis T-1,Barkis,T-1,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.663597,-94.785675,,,injection,active,swd,,2015-03-04,2015-03-16,2015-03-23,,900,0,Kansas Geological Survey / KCC,0
-KS,15-121-30961,Barkis T-2,Barkis,T-2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.661807,-94.785706,,,injection,active,swd,,2015-03-04,2015-03-17,2015-03-23,,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-30963,D. PETTIT P-58,D. PETTIT,P-58,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.46959,-94.953723,,,oil,plugged,plug,,2015-03-06,2015-03-10,2015-04-01,2019-09-07,640,0,Kansas Geological Survey / KCC,0
+KS,15-121-30960,Barkis T-1,Barkis,T-1,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.663597,-94.785675,,,injection,active,swd,,2015-03-04,2015-03-16,2015-03-23,,900,0,Kansas Geological Survey / KCC,0
+KS,15-121-30961,Barkis T-2,Barkis,T-2,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.661807,-94.785706,,,injection,active,swd,,2015-03-04,2015-03-17,2015-03-23,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-30963,D. PETTIT P-58,D. PETTIT,P-58,"JTC Oil, Inc.",121,Miami,,38.46959,-94.953723,,,oil,plugged,plug,,,,,2026-12-01,640,0,Kansas Geological Survey / KCC,0
 KS,15-121-30964,Terbrock I-12,Terbrock,I-12,"Black-Travis, Inc.",121,Miami,PAOLA-RANTOUL,38.539458,-94.957448,,,injection,active,swd,,2015-03-10,2015-03-16,2015-03-23,,360,0,Kansas Geological Survey / KCC,0
 KS,15-121-30965,Terbrock P-16,Terbrock,P-16,"Black-Travis, Inc.",121,Miami,PAOLA-RANTOUL,38.538933,-94.956897,,,oil,active,well,,2015-03-10,2015-03-16,2015-03-23,,360,0,Kansas Geological Survey / KCC,0
 KS,15-121-30966,Terbrock P-17,Terbrock,P-17,"Black-Travis, Inc.",121,Miami,PAOLA-RANTOUL,38.538953,-94.958005,,,oil,active,well,,2015-03-10,2015-03-16,2015-03-23,,360,0,Kansas Geological Survey / KCC,0
 KS,15-121-30967,RENNER W-10,RENNER,W-10,"Black-Travis, Inc.",121,Miami,PAOLA-RANTOUL,38.565906,-94.976916,,,injection,active,swd,,2015-03-18,2015-03-25,2015-03-27,,620,0,Kansas Geological Survey / KCC,0
-KS,15-121-30976,Kern 16,Kern,16,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.654424,-94.795049,,,oil,active,well,,2015-03-23,2015-03-30,2015-04-01,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30976,Kern 16,Kern,16,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.654424,-94.795049,,,oil,active,well,,2015-03-23,2015-03-30,2015-04-01,,780,0,Kansas Geological Survey / KCC,0
 KS,15-121-30978,ROY BEETS I-6,ROY BEETS,I-6,"Poverty Knob Production, LLC",121,Miami,PAOLA-RANTOUL,38.503086,-95.029497,,,injection,active,swd,,2015-03-30,2015-04-09,2015-04-13,,680,0,Kansas Geological Survey / KCC,0
 KS,15-121-30979,ROY BEETS I-5,ROY BEETS,I-5,"Poverty Knob Production, LLC",121,Miami,PAOLA-RANTOUL,38.503554,-95.035517,,,injection,active,swd,,2015-03-30,2015-04-03,2015-04-10,,680,0,Kansas Geological Survey / KCC,0
 KS,15-121-30980,ROY BEETS P-2,ROY BEETS,P-2,"Poverty Knob Production, LLC",121,Miami,PAOLA-RANTOUL,38.50376,-95.03213,,,oil,plugged,plug,,2015-03-31,2015-04-09,2015-04-10,2025-10-06,690,0,Kansas Geological Survey / KCC,0
-KS,15-121-30981,Kern I-4,Kern,I-4,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.654219,-94.795678,,,injection,active,swd,,2015-04-02,2016-01-28,2016-01-29,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30982,Barkis A-10,Barkis,A-10,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.664512,-94.785705,,,oil,active,well,,2015-04-03,2015-04-09,2015-04-13,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-30981,Kern I-4,Kern,I-4,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.654219,-94.795678,,,injection,active,swd,,2015-04-02,2016-01-28,2016-01-29,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30982,Barkis A-10,Barkis,A-10,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.664512,-94.785705,,,oil,active,well,,2015-04-03,2015-04-09,2015-04-13,,760,0,Kansas Geological Survey / KCC,0
 KS,15-121-30983,Barkis A-11,Barkis,A-11,"Altavista Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.663604,-94.786869,,,other,dry,plug,,2015-04-03,2015-04-16,2015-04-17,2015-04-17,683,0,Kansas Geological Survey / KCC,0
-KS,15-121-30984,Barkis A-12,Barkis,A-12,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.662699,-94.785722,,,oil,active,well,,2015-04-03,2015-04-13,2015-04-14,,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-30985,Barkis A-13,Barkis,A-13,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.661791,-94.786886,,,oil,active,well,,2015-04-03,2015-04-15,2015-04-16,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-30986,Barkis A-14,Barkis,A-14,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.660887,-94.785739,,,oil,active,well,,2015-04-03,2015-04-14,2015-04-15,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-30989,Barkis A-15,Barkis,A-15,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659979,-94.786903,,,oil,active,well,,2015-04-06,2015-04-22,2015-04-23,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-30984,Barkis A-12,Barkis,A-12,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.662699,-94.785722,,,oil,active,well,,2015-04-03,2015-04-13,2015-04-14,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-30985,Barkis A-13,Barkis,A-13,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.661791,-94.786886,,,oil,active,well,,2015-04-03,2015-04-15,2015-04-16,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-30986,Barkis A-14,Barkis,A-14,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.660887,-94.785739,,,oil,active,well,,2015-04-03,2015-04-14,2015-04-15,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-30989,Barkis A-15,Barkis,A-15,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659979,-94.786903,,,oil,active,well,,2015-04-06,2015-04-22,2015-04-23,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-30990,BRISTOW P-33,BRISTOW,P-33,"Honey Well, LLC",121,Miami,PAOLA-RANTOUL,38.546065,-94.962819,,,oil,active,well,,2015-04-09,2015-04-16,2015-04-22,,380,0,Kansas Geological Survey / KCC,0
 KS,15-121-30991,BRISTOW P-34,BRISTOW,P-34,"Honey Well, LLC",121,Miami,PAOLA-RANTOUL,38.544244,-94.961655,,,oil,active,well,,2015-04-09,2015-04-16,2015-04-22,,380,0,Kansas Geological Survey / KCC,0
-KS,15-121-30993,Barkis AI-11,Barkis,AI-11,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.662782,-94.786933,,,injection,active,swd,,2015-04-14,2015-04-17,2015-04-21,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-30994,Barkis AI-12,Barkis,AI-12,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.660956,-94.786964,,,injection,active,swd,,2015-04-14,2015-04-21,2015-04-22,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-30995,Stahl AI-10,Stahl,AI-10,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.656918,-94.786494,,,injection,active,swd,,2015-04-14,2015-06-16,2015-06-18,,720,0,Kansas Geological Survey / KCC,0
-KS,15-121-30997,Stahl A-10,Stahl,A-10,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.656358,-94.784626,,,oil,active,well,,2015-04-16,2015-05-22,2015-06-03,,680,0,Kansas Geological Survey / KCC,0
-KS,15-121-30998,Stahl AI-11,Stahl,AI-11,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.656857,-94.784975,,,injection,active,swd,,2015-04-16,2015-06-11,2015-06-12,,660,0,Kansas Geological Survey / KCC,0
-KS,15-121-30999,Stahl AI-12,Stahl,AI-12,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.656828,-94.784076,,,injection,active,swd,,2015-04-16,2015-06-10,2015-06-11,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-31000,Stahl AI-13,Stahl,AI-13,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.656058,-94.786548,,,injection,active,swd,,2015-04-16,2015-06-19,2015-06-22,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-30993,Barkis AI-11,Barkis,AI-11,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.662782,-94.786933,,,injection,active,swd,,2015-04-14,2015-04-17,2015-04-21,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-30994,Barkis AI-12,Barkis,AI-12,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.660956,-94.786964,,,injection,active,swd,,2015-04-14,2015-04-21,2015-04-22,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-30995,Stahl AI-10,Stahl,AI-10,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.656918,-94.786494,,,injection,active,swd,,2015-04-14,2015-06-16,2015-06-18,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-30997,Stahl A-10,Stahl,A-10,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.656358,-94.784626,,,oil,active,well,,2015-04-16,2015-05-22,2015-06-03,,680,0,Kansas Geological Survey / KCC,0
+KS,15-121-30998,Stahl AI-11,Stahl,AI-11,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.656857,-94.784975,,,injection,active,swd,,2015-04-16,2015-06-11,2015-06-12,,660,0,Kansas Geological Survey / KCC,0
+KS,15-121-30999,Stahl AI-12,Stahl,AI-12,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.656828,-94.784076,,,injection,active,swd,,2015-04-16,2015-06-10,2015-06-11,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-31000,Stahl AI-13,Stahl,AI-13,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.656058,-94.786548,,,injection,active,swd,,2015-04-16,2015-06-19,2015-06-22,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-31001,Stahl A-20,Stahl,A-20,"Altavista Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.651828,-94.783514,,,other,dry,plug,,2015-04-17,2015-06-13,2015-06-15,2015-06-15,860,0,Kansas Geological Survey / KCC,0
-KS,15-121-31003,Barkis A-19,Barkis,A-19,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.661795,-94.784575,,,oil,active,well,,2015-04-20,2015-04-27,2015-04-28,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31004,Barkis A-20,Barkis,A-20,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659982,-94.784592,,,oil,active,well,,2015-04-20,2015-04-23,2015-04-27,,720,0,Kansas Geological Survey / KCC,0
-KS,15-121-31005,Nevius AI-14,Nevius,AI-14,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.66058,-94.777085,,,injection,active,swd,,2015-04-21,2015-05-14,2015-05-19,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-31006,Nevius A-11,Nevius,A-11,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659994,-94.777658,,,oil,active,well,,2015-04-21,2015-04-28,2015-04-29,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-31007,Nevius A-12,Nevius,A-12,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659194,-94.776535,,,oil,active,well,,2015-04-21,2015-05-04,2015-05-05,,720,0,Kansas Geological Survey / KCC,0
-KS,15-121-31008,Nevius A-13,Nevius,A-13,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.660902,-94.776494,,,oil,active,well,,2015-04-21,2015-04-30,2015-05-01,,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-31009,Nevius AI-10,Nevius,AI-10,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659208,-94.777662,,,oil,active,well,,2015-04-21,2015-05-05,2015-05-06,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-31010,Nevius AI-11,Nevius,AI-11,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.661012,-94.777659,,,oil,active,well,,2015-04-21,2015-04-29,2015-04-30,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-31011,Nevius AI-12,Nevius,AI-12,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659662,-94.777073,,,injection,active,swd,,2015-04-21,2015-05-12,2015-05-13,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-31003,Barkis A-19,Barkis,A-19,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.661795,-94.784575,,,oil,active,well,,2015-04-20,2015-04-27,2015-04-28,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31004,Barkis A-20,Barkis,A-20,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659982,-94.784592,,,oil,active,well,,2015-04-20,2015-04-23,2015-04-27,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-31005,Nevius AI-14,Nevius,AI-14,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.66058,-94.777085,,,injection,active,swd,,2015-04-21,2015-05-14,2015-05-19,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-31006,Nevius A-11,Nevius,A-11,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659994,-94.777658,,,oil,active,well,,2015-04-21,2015-04-28,2015-04-29,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-31007,Nevius A-12,Nevius,A-12,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659194,-94.776535,,,oil,active,well,,2015-04-21,2015-05-04,2015-05-05,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-31008,Nevius A-13,Nevius,A-13,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.660902,-94.776494,,,oil,active,well,,2015-04-21,2015-04-30,2015-05-01,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-31009,Nevius AI-10,Nevius,AI-10,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659208,-94.777662,,,oil,active,well,,2015-04-21,2015-05-05,2015-05-06,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-31010,Nevius AI-11,Nevius,AI-11,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.661012,-94.777659,,,oil,active,well,,2015-04-21,2015-04-29,2015-04-30,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-31011,Nevius AI-12,Nevius,AI-12,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659662,-94.777073,,,injection,active,swd,,2015-04-21,2015-05-12,2015-05-13,,760,0,Kansas Geological Survey / KCC,0
 KS,15-121-31012,Nevius AI-13,Nevius,AI-13,"Altavista Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.659996,-94.776503,,,other,dry,plug,,2015-04-21,2015-05-01,2015-05-04,2015-05-04,651,0,Kansas Geological Survey / KCC,0
-KS,15-121-31014,Barkis AI-13,Barkis,AI-13,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659981,-94.785748,,,injection,active,swd,,2015-04-21,2015-06-22,2015-06-23,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-31014,Barkis AI-13,Barkis,AI-13,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659981,-94.785748,,,injection,active,swd,,2015-04-21,2015-06-22,2015-06-23,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-31015,DONNER D30,DONNER,D30,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.604445,-95.008771,,,oil,active,well,,2015-04-22,2015-05-13,2015-05-19,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-31016,DONNER D31,DONNER,D31,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.605351,-95.008759,,,oil,active,well,,2015-04-22,2015-05-19,2015-06-10,,725,0,Kansas Geological Survey / KCC,0
 KS,15-121-31017,DONNER D32,DONNER,D32,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.606257,-95.008746,,,oil,active,well,,2015-04-22,2015-06-09,2015-06-10,,727,0,Kansas Geological Survey / KCC,0
 KS,15-121-31018,DONNER D33,DONNER,D33,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.607163,-95.008733,,,oil,active,well,,2015-04-22,2015-06-10,2015-06-11,,716,0,Kansas Geological Survey / KCC,0
-KS,15-121-31019,Barkis A-40,Barkis,A-40,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.661129,-94.780116,,,oil,active,well,,2015-05-06,2015-05-11,2015-05-12,,740,0,Kansas Geological Survey / KCC,0
-KS,15-121-31020,Barkis AI-40,Barkis,AI-40,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.660636,-94.779421,,,injection,active,swd,,2015-05-06,2015-05-07,2015-05-08,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31021,Stahl A-9,Stahl,A-9,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.656356,-94.785782,,,oil,active,well,,2015-05-07,2015-06-03,2015-06-09,,680,0,Kansas Geological Survey / KCC,0
-KS,15-121-31022,Stahl A-11,Stahl,A-11,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.656359,-94.783471,,,oil,active,well,,2015-05-07,2015-05-20,2015-05-22,,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-31023,Stahl A-12,Stahl,A-12,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.65726,-94.786929,,,oil,active,well,,2015-05-07,2015-06-15,2015-06-16,,720,0,Kansas Geological Survey / KCC,0
-KS,15-121-31024,Stahl A-13,Stahl,A-13,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.657264,-94.784618,,,oil,active,well,,2015-05-07,2015-06-09,2015-06-10,,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-31025,Stahl A-14,Stahl,A-14,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.655448,-94.786946,,,oil,active,well,,2015-05-08,2015-06-18,2015-06-19,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-31019,Barkis A-40,Barkis,A-40,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.661129,-94.780116,,,oil,active,well,,2015-05-06,2015-05-11,2015-05-12,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-31020,Barkis AI-40,Barkis,AI-40,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.660636,-94.779421,,,injection,active,swd,,2015-05-06,2015-05-07,2015-05-08,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31021,Stahl A-9,Stahl,A-9,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.656356,-94.785782,,,oil,active,well,,2015-05-07,2015-06-03,2015-06-09,,680,0,Kansas Geological Survey / KCC,0
+KS,15-121-31022,Stahl A-11,Stahl,A-11,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.656359,-94.783471,,,oil,active,well,,2015-05-07,2015-05-20,2015-05-22,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-31023,Stahl A-12,Stahl,A-12,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.65726,-94.786929,,,oil,active,well,,2015-05-07,2015-06-15,2015-06-16,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-31024,Stahl A-13,Stahl,A-13,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.657264,-94.784618,,,oil,active,well,,2015-05-07,2015-06-09,2015-06-10,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-31025,Stahl A-14,Stahl,A-14,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.655448,-94.786946,,,oil,active,well,,2015-05-08,2015-06-18,2015-06-19,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-31026,Hart IW-1,Hart,IW-1,"Hart, Nick and Connie",121,Miami,PAOLA-RANTOUL,38.605545,-95.001198,,,injection,active,swd,,2015-05-14,2015-07-24,2015-07-27,,744,0,Kansas Geological Survey / KCC,0
 KS,15-121-31027,Hart IW-2,Hart,IW-2,"Hart, Nick and Connie",121,Miami,PAOLA-RANTOUL,38.604447,-95.001216,,,injection,active,swd,,2015-05-14,2015-07-27,2015-07-28,,738,0,Kansas Geological Survey / KCC,0
 KS,15-121-31028,Hart IW-3,Hart,IW-3,"Hart, Nick and Connie",121,Miami,PAOLA-RANTOUL,38.603445,-95.001232,,,injection,active,swd,,2015-05-14,2015-07-20,2015-07-21,,750,0,Kansas Geological Survey / KCC,0
@@ -11144,24 +11144,24 @@ KS,15-121-31042,FEEBECK-THOMPSON I-4,FEEBECK-THOMPSON,I-4,Miami County Productio
 KS,15-121-31043,FEEBECK-THOMPSON I-3,FEEBECK-THOMPSON,I-3,Miami County Production LLC,121,Miami,PAOLA-RANTOUL,38.540067,-95.008548,,,injection,active,swd,,2015-05-15,2015-06-11,2015-06-16,,420,0,Kansas Geological Survey / KCC,0
 KS,15-121-31044,Alpert B1,Alpert,B1,Ballou Energy,121,Miami,PAOLA-RANTOUL,38.586913,-94.899209,,,oil,plugged,plug,,2015-06-23,2015-08-05,2015-08-16,2025-04-07,224,0,Kansas Geological Survey / KCC,0
 KS,15-121-31045,West Weaver 1,West Weaver,1,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.643277,-94.808806,,,oil,plugged,plug,,2015-06-26,2015-08-03,2015-08-07,2026-04-08,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-31048,West Weaver 4,West Weaver,4,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.644398,-94.80885,,,oil,inactive,well,,2015-06-26,2015-07-31,2015-08-07,,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-31050,West Weaver 6,West Weaver,6,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.648404,-94.808842,,,oil,inactive,well,,2015-06-26,2015-07-28,2015-07-30,,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-31052,West Weaver 8,West Weaver,8,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.643315,-94.813427,,,oil,inactive,well,,2015-06-26,2015-08-04,2015-08-07,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-31048,West Weaver 4,West Weaver,4,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.644398,-94.80885,,,oil,inactive,well,,2015-06-26,2015-07-31,2015-08-07,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-31050,West Weaver 6,West Weaver,6,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.648404,-94.808842,,,oil,inactive,well,,2015-06-26,2015-07-28,2015-07-30,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-31052,West Weaver 8,West Weaver,8,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.643315,-94.813427,,,oil,inactive,well,,2015-06-26,2015-08-04,2015-08-07,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-31053,Williamson 11,Williamson,11,"Bauer Oil Investment, LLC",121,Miami,,38.450672,-94.960432,,,oil,plugged,plug,,2015-06-29,,,2024-09-13,420,0,Kansas Geological Survey / KCC,0
 KS,15-121-31054,HECKERSON P-1,HECKERSON,P-1,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.469066,-95.047607,,,oil,plugged,plug,,2015-06-29,2015-08-13,2015-08-21,2015-08-21,760,0,Kansas Geological Survey / KCC,0
 KS,15-121-31055,Rebel A-1,Rebel,A-1,"Altavista Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.627906,-94.807674,,,other,dry,plug,,2015-07-01,2015-07-06,2015-07-13,2015-07-13,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-31058,BAKER WSW-1,BAKER,WSW-1,Independence Energy LLC,121,Miami,PAOLA-RANTOUL,38.457941,-94.954097,,,water_supply,active,ws,,2015-07-07,2015-11-20,2015-11-24,,977,0,Kansas Geological Survey / KCC,0
-KS,15-121-31059,Morrow A-8,Morrow,A-8,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.653663,-94.769629,,,oil,inactive,well,,2015-07-07,2015-07-13,2015-07-14,,700,0,Kansas Geological Survey / KCC,0
+KS,15-121-31059,Morrow A-8,Morrow,A-8,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.653663,-94.769629,,,oil,inactive,well,,2015-07-07,2015-07-13,2015-07-14,,700,0,Kansas Geological Survey / KCC,0
 KS,15-121-31061,Kuhn A-3,Kuhn,A-3,"Somerset Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.652777,-94.765856,,,oil,inactive,well,,2015-07-14,2015-07-14,2015-07-15,,760,0,Kansas Geological Survey / KCC,0
 KS,15-121-31062,Kuhn A-9,Kuhn,A-9,"Somerset Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.655489,-94.767017,,,oil,inactive,well,,2015-07-15,2015-07-15,2015-07-16,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-31066,Kuhn A-1,Kuhn,A-1,"Somerset Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.65277,-94.767012,,,oil,inactive,well,,2015-07-16,2015-07-17,2015-07-27,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-31070,Kuhn A-13,Kuhn,A-13,"Somerset Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.654582,-94.767015,,,oil,inactive,well,,2015-07-16,2015-07-16,2015-07-17,,700,0,Kansas Geological Survey / KCC,0
-KS,15-121-31071,Morrow A-9,Morrow,A-9,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.652757,-94.769638,,,oil,inactive,well,,2015-07-16,2015-07-27,2015-07-28,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-31071,Morrow A-9,Morrow,A-9,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.652757,-94.769638,,,oil,inactive,well,,2015-07-16,2015-07-27,2015-07-28,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-31072,FEEBECK-THOMPSON I-5,FEEBECK-THOMPSON,I-5,Miami County Production LLC,121,Miami,PAOLA-RANTOUL,38.538518,-95.008529,,,injection,active,swd,,2015-07-17,2015-07-22,2015-07-24,,420,0,Kansas Geological Survey / KCC,0
 KS,15-121-31073,FEEBECK-THOMPSON I-6,FEEBECK-THOMPSON,I-6,Miami County Production LLC,121,Miami,PAOLA-RANTOUL,38.538589,-95.007606,,,injection,active,swd,,2015-07-17,2015-07-22,2015-07-24,,420,0,Kansas Geological Survey / KCC,0
 KS,15-121-31074,FEEBECK-THOMPSON I-7,FEEBECK-THOMPSON,I-7,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.541879,-95.006102,,,injection,plugged,plug,,2015-07-17,2015-08-07,2015-08-17,2025-09-03,420,0,Kansas Geological Survey / KCC,0
 KS,15-121-31075,FEEBECK-THOMPSON I-8,FEEBECK-THOMPSON,I-8,Miami County Production LLC,121,Miami,PAOLA-RANTOUL,38.540252,-95.006204,,,injection,active,swd,,2015-07-17,2015-08-07,2015-08-17,,420,0,Kansas Geological Survey / KCC,0
-KS,15-121-31077,West Weaver 9,West Weaver,9,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.647429,-94.811112,,,oil,inactive,well,,2015-07-30,2015-07-30,2015-07-31,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-31077,West Weaver 9,West Weaver,9,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.647429,-94.811112,,,oil,inactive,well,,2015-07-30,2015-07-30,2015-07-31,,760,0,Kansas Geological Survey / KCC,0
 KS,15-121-31078,SNOUFFER A-4,SNOUFFER,A-4,"Somerset Energy, Inc.",121,Miami,,38.627188,-94.784769,,,injection,inactive,swd,,,2026-04-09,2026-04-09,,600,0,Kansas Geological Survey / KCC,1
 KS,15-121-31079,Oyster I-1,Oyster,I-1,HB Energy LLC,121,Miami,PAOLA-RANTOUL,38.572849,-94.947861,,,injection,active,swd,,2015-08-06,2015-08-12,2015-08-13,,780,0,Kansas Geological Survey / KCC,0
 KS,15-121-31080,HAHN BSI-HN7,HAHN,BSI-HN7,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.463439,-95.054217,,,injection,active,swd,,2015-08-06,2015-08-12,2015-08-21,,540,0,Kansas Geological Survey / KCC,0
@@ -11181,9 +11181,9 @@ KS,15-121-31103,SHOFNER D5,SHOFNER,D5,"Zeta Energy, LLC",121,Miami,,38.599451,-9
 KS,15-121-31104,SHOFNER D6,SHOFNER,D6,"Zeta Energy, LLC",121,Miami,,38.598353,-94.970417,,,oil,active,well,,,2024-03-04,2024-03-04,,695,0,Kansas Geological Survey / KCC,1
 KS,15-121-31105,SHOFNER D7,SHOFNER,D7,"Zeta Energy, LLC",121,Miami,,38.59945,-94.969036,,,oil,active,well,,,2024-03-04,2024-03-04,,686,0,Kansas Geological Survey / KCC,1
 KS,15-121-31106,SHOFNER D8,SHOFNER,D8,"Zeta Energy, LLC",121,Miami,,38.598351,-94.969018,,,oil,active,well,,,2024-03-04,2024-03-04,,681,0,Kansas Geological Survey / KCC,1
-KS,15-121-31107,SHOFNER D9,SHOFNER,D9,"Zeta Energy, LLC",121,Miami,,38.597253,-94.968999,,,oil,active,well,,,2023-10-20,2023-10-20,,979,0,Kansas Geological Survey / KCC,0
-KS,15-121-31108,SHOFNER D10,SHOFNER,D10,"Zeta Energy, LLC",121,Miami,,38.596155,-94.96898,,,oil,active,well,,,2023-10-20,2023-10-20,,699,0,Kansas Geological Survey / KCC,0
-KS,15-121-31109,SHOFNER D11,SHOFNER,D11,"Zeta Energy, LLC",121,Miami,,38.595056,-94.968961,,,oil,active,well,,,2023-10-20,2023-10-20,,695,0,Kansas Geological Survey / KCC,0
+KS,15-121-31107,Shofner D9,Shofner,D9,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.597253,-94.968999,,,oil,active,well,,2015-09-25,2015-10-07,2015-10-08,,979,0,Kansas Geological Survey / KCC,0
+KS,15-121-31108,Shofner D10,Shofner,D10,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.596155,-94.96898,,,oil,active,well,,2015-09-25,2015-10-08,2015-10-09,,699,0,Kansas Geological Survey / KCC,0
+KS,15-121-31109,Shofner D11,Shofner,D11,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.595056,-94.968961,,,oil,active,well,,2015-09-25,2015-10-09,2015-10-12,,695,0,Kansas Geological Survey / KCC,0
 KS,15-121-31110,Shofner DI-1,Shofner,DI-1,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.596523,-94.972912,,,injection,inactive,swd,,2015-09-25,2024-02-13,2024-02-13,,701,0,Kansas Geological Survey / KCC,1
 KS,15-121-31111,SHOFNER DI-2,SHOFNER,DI-2,"Zeta Energy, LLC",121,Miami,,38.597657,-94.972746,,,injection,inactive,swd,,,2023-09-21,2023-09-21,,723,0,Kansas Geological Survey / KCC,0
 KS,15-121-31112,Shofner DI-3,Shofner,DI-3,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.598753,-94.972698,,,injection,inactive,swd,,2015-09-25,2024-02-13,2024-02-13,,722,0,Kansas Geological Survey / KCC,1
@@ -11222,7 +11222,7 @@ KS,15-121-31147,Ellis D-11,Ellis,D-11,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL
 KS,15-121-31148,Ellis D-12,Ellis,D-12,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.555282,-95.023069,,,oil,active,well,,2015-10-27,2015-12-08,2015-12-09,,588,0,Kansas Geological Survey / KCC,0
 KS,15-121-31149,Ellis D-13,Ellis,D-13,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.554363,-95.023047,,,oil,active,well,,2015-10-27,2015-11-23,2015-11-24,,608,0,Kansas Geological Survey / KCC,0
 KS,15-121-31150,Ellis D-14,Ellis,D-14,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.555289,-95.02195,,,oil,plugged,plug,,2015-10-27,2015-12-11,2016-11-11,2026-01-29,22,0,Kansas Geological Survey / KCC,0
-KS,15-121-31154,ELLIS DI-1,ELLIS,DI-1,"Zeta Energy, LLC",121,Miami,,38.555981,-95.026908,,,injection,active,swd,,,2019-09-04,2019-09-04,,674,0,Kansas Geological Survey / KCC,0
+KS,15-121-31154,Ellis DI-1,Ellis,DI-1,Zeta Energy LLC,121,Miami,PAOLA-RANTOUL,38.555981,-95.026908,,,injection,active,swd,,2015-10-27,2015-11-10,2015-11-11,,674,0,Kansas Geological Survey / KCC,0
 KS,15-121-31155,Ellis DI-2,Ellis,DI-2,Zeta Energy LLC,121,Miami,PAOLA-RANTOUL,38.555119,-95.026862,,,injection,active,swd,,2015-10-27,2015-11-12,2015-11-13,,667,0,Kansas Geological Survey / KCC,0
 KS,15-121-31156,ELLIS DI-3,ELLIS,DI-3,"Zeta Energy, LLC",121,Miami,,38.554242,-95.026915,,,injection,active,swd,,,2019-09-04,2019-09-04,,673,0,Kansas Geological Survey / KCC,0
 KS,15-121-31157,ELLIS DI-4,ELLIS,DI-4,"Zeta Energy, LLC",121,Miami,,38.555637,-95.023924,,,injection,active,swd,,,2019-09-18,2019-09-18,,599,0,Kansas Geological Survey / KCC,0
@@ -11336,7 +11336,7 @@ KS,15-121-31305,HICKS P-16,HICKS,P-16,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38
 KS,15-121-31306,CAYLOR I-1,CAYLOR,I-1,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.529567,-95.03732,,,injection,active,swd,,2016-10-10,2016-11-04,2016-11-30,,560,0,Kansas Geological Survey / KCC,0
 KS,15-121-31307,EVERHART I-2 2016,EVERHART,I-2 2016,Town Oil Company Inc.,121,Miami,PAOLA-RANTOUL,38.602405,-94.821549,,,injection,plugged,plug,,2016-10-19,2016-10-21,2016-10-25,2025-03-26,732,0,Kansas Geological Survey / KCC,0
 KS,15-121-31308,EVERHART I-3 2016,EVERHART,I-3 2016,Town Oil Company Inc.,121,Miami,PAOLA-RANTOUL,38.603077,-94.819787,,,injection,plugged,plug,,2016-10-19,2016-10-26,2016-10-28,2025-03-25,742,0,Kansas Geological Survey / KCC,0
-KS,15-121-31309,WEST WEAVER 5,WEST WEAVER,5,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.647035,-94.808991,,,oil,inactive,well,,2016-10-28,2016-12-01,2016-12-02,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-31309,WEST WEAVER 5,WEST WEAVER,5,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.647035,-94.808991,,,oil,inactive,well,,2016-10-28,2016-12-01,2016-12-02,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-31310,SNOUFFER A-10,SNOUFFER,A-10,"Triple T Oil, LLC",121,Miami,PAOLA-RANTOUL,38.624405,-94.783555,,,oil,active,well,,2016-12-06,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-31311,SNOUFFER A-14,SNOUFFER,A-14,"Triple T Oil, LLC",121,Miami,PAOLA-RANTOUL,38.623499,-94.783558,,,oil,active,well,,2016-12-06,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-31312,SNOUFFER I-1,SNOUFFER,I-1,"Triple T Oil, LLC",121,Miami,PAOLA-RANTOUL,38.623045,-94.784137,,,injection,active,swd,,2016-12-06,,,,,0,Kansas Geological Survey / KCC,0
@@ -11426,7 +11426,7 @@ KS,15-121-31402,PHILLIPS DP-2 A,PHILLIPS,DP-2 A,"Diamond B Miami Flood, Ltd.",12
 KS,15-121-31403,PHILLIPS DP-1 A,PHILLIPS,DP-1 A,"Diamond B Miami Flood, Ltd.",121,Miami,PAOLA-RANTOUL,38.644894,-95.055358,,,oil,active,well,,2017-10-23,2017-11-13,2018-02-09,,672,0,Kansas Geological Survey / KCC,0
 KS,15-121-31404,HUNT 100,HUNT,100,Town Oil Company Inc.,121,Miami,PAOLA-RANTOUL,38.55478,-95.029855,,,oil,active,well,,2017-10-30,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-31405,HUNT 5W,HUNT,5W,Town Oil Company Inc.,121,Miami,PAOLA-RANTOUL,38.55524,-95.030398,,,injection,active,swd,,2017-10-30,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-31406,WEST WEAVER I-1,WEST WEAVER,I-1,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.646998,-94.809442,,,injection,inactive,swd,,2017-11-09,2017-12-05,2017-12-06,,740,0,Kansas Geological Survey / KCC,0
+KS,15-121-31406,WEST WEAVER I-1,WEST WEAVER,I-1,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.646998,-94.809442,,,injection,inactive,swd,,2017-11-09,2017-12-05,2017-12-06,,740,0,Kansas Geological Survey / KCC,0
 KS,15-121-31407,WINDLER A-42,WINDLER,A-42,"Altavista Energy, Inc.",121,Miami,BLOCK,38.475452,-94.767276,,,oil,active,well,,2017-11-09,2017-11-21,2017-11-22,,560,0,Kansas Geological Survey / KCC,0
 KS,15-121-31408,WINDLER A-43,WINDLER,A-43,"Altavista Energy, Inc.",121,Miami,BLOCK,38.473914,-94.767282,,,oil,active,well,,2017-11-09,2017-11-20,2017-11-21,,560,0,Kansas Geological Survey / KCC,0
 KS,15-121-31409,SCHMITT I-27,SCHMITT,I-27,"R.T. Enterprises of Kansas, Inc.",121,Miami,PAOLA-RANTOUL,38.584552,-94.938197,,,injection,active,swd,,2017-11-15,,,,,0,Kansas Geological Survey / KCC,0
@@ -11483,16 +11483,16 @@ KS,15-121-31474,SCHMITT I-48,SCHMITT,I-48,Superior Oilfield Services LLC,121,Mia
 KS,15-121-31475,SCHMITT 51,SCHMITT,51,"R.T. Enterprises of Kansas, Inc.",121,Miami,PAOLA-RANTOUL,38.582293,-94.9388,,,oil,active,well,,2018-05-15,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-31476,SCHMITT 59,SCHMITT,59,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.581387,-94.938811,,,oil,active,well,,2018-05-15,2018-10-29,2018-10-31,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-31477,SCHMITT I-55,SCHMITT,I-55,Superior Oilfield Services LLC,121,Miami,,38.581288,-94.938487,,,injection,active,swd,,,2019-05-22,2019-05-22,,720,0,Kansas Geological Survey / KCC,0
-KS,15-121-31478,WEAVER I-4,WEAVER,I-4,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.652114,-94.797933,,,injection,active,swd,,2018-06-06,2018-06-26,2018-06-27,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31479,WEAVER I-5,WEAVER,I-5,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.652096,-94.799088,,,injection,active,swd,,2018-06-06,2018-06-25,2018-06-26,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31480,WEAVER I-6,WEAVER,I-6,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.652078,-94.800244,,,injection,active,swd,,2018-06-06,2018-06-22,2018-06-26,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31481,WEAVER I-9,WEAVER,I-9,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.653874,-94.799344,,,injection,active,swd,,2018-06-06,2018-10-25,2018-10-29,,800,0,Kansas Geological Survey / KCC,0
-KS,15-121-31484,WEAVER 11,WEAVER,11,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.652538,-94.799772,,,oil,active,well,,2018-06-06,2018-06-22,2018-06-25,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31485,WEAVER 14,WEAVER,14,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.654404,-94.79897,,,oil,active,well,,2018-06-06,2018-10-26,2018-10-30,,800,0,Kansas Geological Survey / KCC,0
-KS,15-121-31486,WEAVER 16,WEAVER,16,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.652576,-94.797356,,,oil,active,well,,2018-06-06,2018-06-27,2018-06-28,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31487,WEAVER 17,WEAVER,17,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.653495,-94.797578,,,oil,active,well,,2018-06-06,2018-06-28,2018-06-29,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31488,WEAVER 18,WEAVER,18,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.654359,-94.79764,,,oil,active,well,,2018-06-06,2018-10-19,2018-10-23,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31489,WEAVER 19,WEAVER,19,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.655251,-94.797649,,,oil,active,well,,2018-06-06,2018-10-22,2018-10-23,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31478,WEAVER I-4,WEAVER,I-4,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.652114,-94.797933,,,injection,active,swd,,2018-06-06,2018-06-26,2018-06-27,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31479,WEAVER I-5,WEAVER,I-5,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.652096,-94.799088,,,injection,active,swd,,2018-06-06,2018-06-25,2018-06-26,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31480,WEAVER I-6,WEAVER,I-6,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.652078,-94.800244,,,injection,active,swd,,2018-06-06,2018-06-22,2018-06-26,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31481,WEAVER I-9,WEAVER,I-9,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.653874,-94.799344,,,injection,active,swd,,2018-06-06,2018-10-25,2018-10-29,,800,0,Kansas Geological Survey / KCC,0
+KS,15-121-31484,WEAVER 11,WEAVER,11,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.652538,-94.799772,,,oil,active,well,,2018-06-06,2018-06-22,2018-06-25,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31485,WEAVER 14,WEAVER,14,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.654404,-94.79897,,,oil,active,well,,2018-06-06,2018-10-26,2018-10-30,,800,0,Kansas Geological Survey / KCC,0
+KS,15-121-31486,WEAVER 16,WEAVER,16,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.652576,-94.797356,,,oil,active,well,,2018-06-06,2018-06-27,2018-06-28,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31487,WEAVER 17,WEAVER,17,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.653495,-94.797578,,,oil,active,well,,2018-06-06,2018-06-28,2018-06-29,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31488,WEAVER 18,WEAVER,18,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.654359,-94.79764,,,oil,active,well,,2018-06-06,2018-10-19,2018-10-23,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31489,WEAVER 19,WEAVER,19,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.655251,-94.797649,,,oil,active,well,,2018-06-06,2018-10-22,2018-10-23,,780,0,Kansas Geological Survey / KCC,0
 KS,15-121-31490,FEEBECK-THOMPSON C-3,FEEBECK-THOMPSON,C-3,Miami County Production LLC,121,Miami,PAOLA-RANTOUL,38.541044,-95.008438,,,oil,active,well,,2018-06-19,2018-07-10,2018-07-12,,420,0,Kansas Geological Survey / KCC,0
 KS,15-121-31491,FEEBECK-THOMPSON C-4,FEEBECK-THOMPSON,C-4,Miami County Production LLC,121,Miami,PAOLA-RANTOUL,38.539249,-95.007357,,,oil,active,well,,2018-06-19,2018-07-09,2018-07-12,,420,0,Kansas Geological Survey / KCC,0
 KS,15-121-31493,ALAN SCHENDEL S10,ALAN SCHENDEL,S10,Hodges Oil,121,Miami,PAOLA-RANTOUL,38.629855,-95.040608,,,injection,active,swd,,2018-07-13,2018-08-28,2018-09-04,,740,0,Kansas Geological Survey / KCC,0
@@ -11502,9 +11502,9 @@ KS,15-121-31496,ALAN SCHENDEL 20,ALAN SCHENDEL,20,Hodges Oil,121,Miami,PAOLA-RAN
 KS,15-121-31497,DONNER I16,DONNER,I16,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.603979,-95.008932,,,oil,active,well,,2018-08-07,2018-09-10,2018-09-12,,731,0,Kansas Geological Survey / KCC,0
 KS,15-121-31498,DONNER D7A,DONNER,D7A,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.601285,-95.010712,,,oil,active,well,,2018-08-08,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-31499,DONNER D34,DONNER,D34,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.602946,-95.005433,,,oil,active,well,,2018-08-08,2018-09-12,2018-09-13,,722,0,Kansas Geological Survey / KCC,0
-KS,15-121-31500,BARKIS SB-1,BARKIS,SB-1,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.662036,-94.780108,,,oil,active,well,,2018-08-14,2018-11-02,2018-11-08,,745,0,Kansas Geological Survey / KCC,0
-KS,15-121-31501,BARKIS SB-2,BARKIS,SB-2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.661127,-94.781272,,,oil,active,well,,2018-08-14,2018-10-31,2018-11-02,,722,0,Kansas Geological Survey / KCC,0
-KS,15-121-31502,BARKIS SB-3,BARKIS,SB-3,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.660221,-94.781281,,,oil,active,well,,2018-08-14,2018-12-10,2018-12-11,,711,0,Kansas Geological Survey / KCC,0
+KS,15-121-31500,BARKIS SB-1,BARKIS,SB-1,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.662036,-94.780108,,,oil,active,well,,2018-08-14,2018-11-02,2018-11-08,,745,0,Kansas Geological Survey / KCC,0
+KS,15-121-31501,BARKIS SB-2,BARKIS,SB-2,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.661127,-94.781272,,,oil,active,well,,2018-08-14,2018-10-31,2018-11-02,,722,0,Kansas Geological Survey / KCC,0
+KS,15-121-31502,BARKIS SB-3,BARKIS,SB-3,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.660221,-94.781281,,,oil,active,well,,2018-08-14,2018-12-10,2018-12-11,,711,0,Kansas Geological Survey / KCC,0
 KS,15-121-31503,BARKIS SB-4,BARKIS,SB-4,S & B Operating LLC,121,Miami,PAOLA-RANTOUL,38.659074,-94.785756,,,other,dry,plug,,2018-08-14,2018-11-08,2018-11-14,2018-11-14,647,0,Kansas Geological Survey / KCC,0
 KS,15-121-31506,ALAN SCHENDEL 6,ALAN SCHENDEL,6,Hodges Oil,121,Miami,PAOLA-RANTOUL,38.635399,-95.042309,,,oil,inactive,well,,2018-08-29,2018-08-29,2018-09-04,,760,0,Kansas Geological Survey / KCC,0
 KS,15-121-31507,SCHENDEL R4-18,SCHENDEL,R4-18,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.650999,-95.039294,,,oil,active,well,,2018-08-30,2018-10-17,2018-10-18,,721,0,Kansas Geological Survey / KCC,0
@@ -11534,8 +11534,8 @@ KS,15-121-31530,MCCANN WW-22,MCCANN,WW-22,"Bobcat Oilfield Service, Inc.",121,Mi
 KS,15-121-31531,MCCANN WW-23,MCCANN,WW-23,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.633897,-95.018307,,,injection,active,swd,,2018-09-28,2018-10-26,2018-10-31,,720,0,Kansas Geological Survey / KCC,0
 KS,15-121-31532,MCCANN WW-24,MCCANN,WW-24,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.632278,-95.018327,,,injection,active,swd,,2018-09-28,2018-11-02,2018-11-13,,681,0,Kansas Geological Survey / KCC,0
 KS,15-121-31533,MCCANN WW-25,MCCANN,WW-25,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.631861,-95.017259,,,injection,active,swd,,2018-09-28,2018-11-19,2018-11-21,,721,0,Kansas Geological Survey / KCC,0
-KS,15-121-31534,WEAVER 20,WEAVER,20,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.653416,-94.798751,,,oil,active,well,,2018-10-23,2018-10-23,2018-10-25,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31535,WEAVER 21,WEAVER,21,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.653435,-94.799837,,,oil,active,well,,2018-10-23,2018-10-24,2018-10-25,,800,0,Kansas Geological Survey / KCC,0
+KS,15-121-31534,WEAVER 20,WEAVER,20,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.653416,-94.798751,,,oil,active,well,,2018-10-23,2018-10-23,2018-10-25,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31535,WEAVER 21,WEAVER,21,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.653435,-94.799837,,,oil,active,well,,2018-10-23,2018-10-24,2018-10-25,,800,0,Kansas Geological Survey / KCC,0
 KS,15-121-31536,COMPTON 6,COMPTON,6,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL,38.614729,-95.03106,,,oil,active,well,,2018-10-25,2018-11-16,2019-10-24,,713,0,Kansas Geological Survey / KCC,0
 KS,15-121-31537,COMPTON 7,COMPTON,7,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL,38.613812,-95.029939,,,oil,active,well,,2018-10-25,2018-11-14,2019-10-24,,820,0,Kansas Geological Survey / KCC,0
 KS,15-121-31538,WEAVER 22,WEAVER,22,"Triple T Oil, LLC",121,Miami,PAOLA-RANTOUL,38.65067,-94.80334,,,oil,active,well,,2018-10-25,,,,,0,Kansas Geological Survey / KCC,0
@@ -11563,12 +11563,12 @@ KS,15-121-31562,WEAVER I-12,WEAVER,I-12,"Triple T Oil, LLC",121,Miami,PAOLA-RANT
 KS,15-121-31563,WEAVER I-13,WEAVER,I-13,"Triple T Oil, LLC",121,Miami,PAOLA-RANTOUL,38.65395,-94.798161,,,injection,active,swd,,2018-11-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-31564,WEAVER I-14,WEAVER,I-14,"Triple T Oil, LLC",121,Miami,PAOLA-RANTOUL,38.653982,-94.797163,,,injection,active,swd,,2018-11-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-31565,WEAVER I-15,WEAVER,I-15,"Triple T Oil, LLC",121,Miami,PAOLA-RANTOUL,38.654965,-94.797158,,,injection,active,swd,,2018-11-28,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-31567,BARKIS SB-9,BARKIS,SB-9,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.660219,-94.782436,,,oil,active,well,,2018-12-04,2018-12-11,2018-12-12,,726,0,Kansas Geological Survey / KCC,0
-KS,15-121-31568,BARKIS SB-10,BARKIS,SB-10,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659313,-94.782445,,,oil,active,well,,2018-12-04,2018-12-12,2018-12-17,,718,0,Kansas Geological Survey / KCC,0
-KS,15-121-31569,BARKIS SB-11,BARKIS,SB-11,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.659315,-94.781114,,,oil,active,well,,2018-12-04,2018-12-18,2018-12-19,,709,0,Kansas Geological Survey / KCC,0
-KS,15-121-31571,BARKIS SB-13,BARKIS,SB-13,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.658405,-94.783609,,,oil,active,well,,2018-12-13,2018-12-17,2018-12-18,,719,0,Kansas Geological Survey / KCC,0
-KS,15-121-31572,BARKIS SB-14,BARKIS,SB-14,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.658407,-94.782453,,,oil,active,well,,2018-12-13,2018-12-20,2018-12-21,,712,0,Kansas Geological Survey / KCC,0
-KS,15-121-31573,BARKIS SB-15,BARKIS,SB-15,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.658409,-94.781123,,,oil,active,well,,2018-12-19,2018-12-19,2018-12-20,,696,0,Kansas Geological Survey / KCC,0
+KS,15-121-31567,BARKIS SB-9,BARKIS,SB-9,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.660219,-94.782436,,,oil,active,well,,2018-12-04,2018-12-11,2018-12-12,,726,0,Kansas Geological Survey / KCC,0
+KS,15-121-31568,BARKIS SB-10,BARKIS,SB-10,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659313,-94.782445,,,oil,active,well,,2018-12-04,2018-12-12,2018-12-17,,718,0,Kansas Geological Survey / KCC,0
+KS,15-121-31569,BARKIS SB-11,BARKIS,SB-11,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.659315,-94.781114,,,oil,active,well,,2018-12-04,2018-12-18,2018-12-19,,709,0,Kansas Geological Survey / KCC,0
+KS,15-121-31571,BARKIS SB-13,BARKIS,SB-13,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.658405,-94.783609,,,oil,active,well,,2018-12-13,2018-12-17,2018-12-18,,719,0,Kansas Geological Survey / KCC,0
+KS,15-121-31572,BARKIS SB-14,BARKIS,SB-14,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.658407,-94.782453,,,oil,active,well,,2018-12-13,2018-12-20,2018-12-21,,712,0,Kansas Geological Survey / KCC,0
+KS,15-121-31573,BARKIS SB-15,BARKIS,SB-15,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.658409,-94.781123,,,oil,active,well,,2018-12-19,2018-12-19,2018-12-20,,696,0,Kansas Geological Survey / KCC,0
 KS,15-121-31574,HUNT 16-I,HUNT,16-I,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL,38.497097,-95.017457,,,injection,active,swd,,2019-02-05,2019-03-27,2019-03-28,,579,0,Kansas Geological Survey / KCC,0
 KS,15-121-31575,HUNT 17-I,HUNT,17-I,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL,38.496,-95.01898,,,injection,active,swd,,2019-02-05,2019-03-25,2019-03-26,,580,0,Kansas Geological Survey / KCC,0
 KS,15-121-31576,HUNT 18-I,HUNT,18-I,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL,38.497002,-95.018736,,,injection,active,swd,,2019-02-05,2019-03-26,2019-03-27,,580,0,Kansas Geological Survey / KCC,0
@@ -11636,15 +11636,15 @@ KS,15-121-31653,HUNT 25-I,HUNT,25-I,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL
 KS,15-121-31654,HUNT 24-I,HUNT,24-I,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL,38.497997,-95.020809,,,other,dry,plug,,2021-10-07,2021-10-12,2021-10-14,2021-10-14,565,0,Kansas Geological Survey / KCC,0
 KS,15-121-31655,HUNT 26-I,HUNT,26-I,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL,38.497376,-95.019944,,,injection,active,swd,,2021-10-07,2021-10-18,2021-10-19,,578,0,Kansas Geological Survey / KCC,0
 KS,15-121-31656,KITCHEN 9-W,KITCHEN,9-W,"Poverty Knob Production, LLC",121,Miami,PAOLA-RANTOUL,38.505599,-95.028075,,,injection,active,swd,,2021-10-11,2021-10-20,2021-10-22,,621,0,Kansas Geological Survey / KCC,0
-KS,15-121-31657,WEST WADDLE I-11,WEST WADDLE,I-11,L & A Energy LP,121,Miami,PAOLA-RANTOUL,38.46354,-95.057531,,,injection,active,swd,,2021-10-28,2021-11-10,2021-11-16,,560,0,Kansas Geological Survey / KCC,0
+KS,15-121-31657,WEST WADDLE I-11,WEST WADDLE,I-11,L & A Energy LP,121,Miami,PAOLA-RANTOUL,38.463532,-95.057531,,,injection,active,swd,,2021-10-28,2021-11-10,2021-11-16,,560,0,Kansas Geological Survey / KCC,0
 KS,15-121-31658,WEST WADDLE 10,WEST WADDLE,10,L & A Energy LP,121,Miami,PAOLA-RANTOUL,38.464661,-95.056968,,,oil,active,well,,2021-10-29,2021-11-08,2021-11-16,,560,0,Kansas Geological Survey / KCC,0
-KS,15-121-31659,WEST WADDLE I-10,WEST WADDLE,I-10,L & A Energy LP,121,Miami,PAOLA-RANTOUL,38.464309,-95.057493,,,injection,active,swd,,2021-10-29,2021-11-09,2021-11-16,,580,0,Kansas Geological Survey / KCC,0
+KS,15-121-31659,WEST WADDLE I-10,WEST WADDLE,I-10,L & A Energy LP,121,Miami,PAOLA-RANTOUL,38.464311,-95.0575,,,injection,active,swd,,2021-10-29,2021-11-09,2021-11-16,,580,0,Kansas Geological Survey / KCC,0
 KS,15-121-31660,WEST WADDLE 11,WEST WADDLE,11,L & A Energy LP,121,Miami,PAOLA-RANTOUL,38.463956,-95.058018,,,oil,active,well,,2021-10-29,2021-11-11,2021-11-16,,580,0,Kansas Geological Survey / KCC,0
 KS,15-121-31664,WARD 5,WARD,5,"TDR Construction, Inc.",121,Miami,PAOLA-RANTOUL,38.663389,-94.794907,,,oil,inactive,well,,2021-11-04,2022-01-10,2022-01-15,,820,0,Kansas Geological Survey / KCC,0
-KS,15-121-31667,KERN 14,KERN,14,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.654874,-94.796293,,,oil,active,well,,2022-01-04,2022-05-23,2022-05-24,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31668,KERN 15,KERN,15,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.655778,-94.796267,,,oil,active,well,,2022-01-04,2022-05-24,2022-06-13,,780,0,Kansas Geological Survey / KCC,0
-KS,15-121-31669,KERN 17,KERN,17,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.655598,-94.795125,,,oil,active,well,,2022-01-04,2022-01-28,2022-01-31,,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-31670,KERN 18,KERN,18,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.656671,-94.796241,,,oil,active,well,,2022-01-04,2022-06-13,2022-06-14,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31667,KERN 14,KERN,14,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.654874,-94.796293,,,oil,active,well,,2022-01-04,2022-05-23,2022-05-24,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31668,KERN 15,KERN,15,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.655778,-94.796267,,,oil,active,well,,2022-01-04,2022-05-24,2022-06-13,,780,0,Kansas Geological Survey / KCC,0
+KS,15-121-31669,KERN 17,KERN,17,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.655598,-94.795125,,,oil,active,well,,2022-01-04,2022-01-28,2022-01-31,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-31670,KERN 18,KERN,18,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.656671,-94.796241,,,oil,active,well,,2022-01-04,2022-06-13,2022-06-14,,780,0,Kansas Geological Survey / KCC,0
 KS,15-121-31673,KERN 23,KERN,23,"Somerset Energy Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.65579,-94.794071,,,other,dry,plug,,2022-01-04,2022-05-20,2022-05-23,2022-07-13,800,0,Kansas Geological Survey / KCC,0
 KS,15-121-31680,JADLOW 1,JADLOW,1,"Jadlow, Sally",121,Miami,,38.650008,-94.968515,,,gas,active,well,,2022-02-21,2022-03-02,2022-03-04,,325,0,Kansas Geological Survey / KCC,0
 KS,15-121-31681,WISEMAN (CRAM) N5,WISEMAN (CRAM),N5,"L & P Enterprises, LLC",121,Miami,PAOLA-RANTOUL,38.600742,-95.00834,,,injection,active,swd,,2022-04-14,2022-06-14,2022-06-16,,755,0,Kansas Geological Survey / KCC,0
@@ -11652,12 +11652,12 @@ KS,15-121-31684,HARBISON 51,HARBISON,51,"Zeta Energy, LLC",121,Miami,PAOLA-RANTO
 KS,15-121-31685,HARBISON 50,HARBISON,50,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.604878,-95.016487,,,oil,active,well,,2022-05-05,2022-06-06,2022-06-08,,698,0,Kansas Geological Survey / KCC,0
 KS,15-121-31686,HARBISON 49,HARBISON,49,"Zeta Energy, LLC",121,Miami,PAOLA-RANTOUL,38.601997,-95.011906,,,oil,active,well,,2022-05-05,2022-06-08,2022-06-10,,727,0,Kansas Geological Survey / KCC,0
 KS,15-121-31687,WEST WEAVER 2,WEST WEAVER,2,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.644398,-94.80885,,,oil,plugged,plug,,2022-05-13,2022-06-16,2022-06-17,2026-04-08,760,0,Kansas Geological Survey / KCC,0
-KS,15-121-31689,WEST WEAVER 3,WEST WEAVER,3,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.645502,-94.808845,,,oil,inactive,well,,2022-05-16,2022-06-14,2022-06-15,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-31689,WEST WEAVER 3,WEST WEAVER,3,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.645502,-94.808845,,,oil,inactive,well,,2022-05-16,2022-06-14,2022-06-15,,760,0,Kansas Geological Survey / KCC,0
 KS,15-121-31690,HUNT 28-I,HUNT,28-I,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL,38.496293,-95.015923,,,injection,active,swd,,2022-05-23,2022-06-14,2022-06-15,,596,0,Kansas Geological Survey / KCC,0
 KS,15-121-31701,BEETS WW3-I,BEETS,WW3-I,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL,38.616257,-95.027258,,,injection,active,swd,,2022-06-01,2022-06-10,2022-06-14,,745,0,Kansas Geological Survey / KCC,0
-KS,15-121-31702,WEAVER 23,WEAVER,23,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.656155,-94.797626,,,oil,active,well,,2022-06-16,2022-06-22,2022-06-24,,800,0,Kansas Geological Survey / KCC,0
-KS,15-121-31703,KERN 12-A,KERN,12-A,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.651716,-94.795064,,,oil,active,well,,2022-06-16,2022-06-28,2022-06-29,,720,0,Kansas Geological Survey / KCC,0
-KS,15-121-31704,KERN 9-A,KERN,9-A,Superior Oilfield Services LLC,121,Miami,PAOLA-RANTOUL,38.65269,-94.796197,,,oil,active,well,,2022-06-16,2022-06-29,2022-07-06,,760,0,Kansas Geological Survey / KCC,0
+KS,15-121-31702,WEAVER 23,WEAVER,23,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.656155,-94.797626,,,oil,active,well,,2022-06-16,2022-06-22,2022-06-24,,800,0,Kansas Geological Survey / KCC,0
+KS,15-121-31703,KERN 12-A,KERN,12-A,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.651716,-94.795064,,,oil,active,well,,2022-06-16,2022-06-28,2022-06-29,,720,0,Kansas Geological Survey / KCC,0
+KS,15-121-31704,KERN 9-A,KERN,9-A,"JTC Oil, Inc.",121,Miami,PAOLA-RANTOUL,38.65269,-94.796197,,,oil,active,well,,2022-06-16,2022-06-29,2022-07-06,,760,0,Kansas Geological Survey / KCC,0
 KS,15-121-31705,HOWLIER (WARD) 7,HOWLIER (WARD),7,Justin Energy Corporation,121,Miami,PAOLA-RANTOUL,38.580036,-95.059014,,,other,dry,plug,,2022-06-20,2022-05-29,2022-06-01,2022-07-21,735,0,Kansas Geological Survey / KCC,0
 KS,15-121-31706,BEETS 11,BEETS,11,M. J. T. Enterprises,121,Miami,PAOLA-RANTOUL,38.615607,-95.027667,,,oil,active,well,,2022-06-21,2022-06-27,2022-06-29,,730,0,Kansas Geological Survey / KCC,0
 KS,15-121-31708,SHIELDS D-1,SHIELDS,D-1,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.662103,-95.046404,,,oil,active,well,,2022-08-10,2022-09-09,2022-09-12,,715,0,Kansas Geological Survey / KCC,0
@@ -11687,9 +11687,9 @@ KS,15-121-31731,SHIELDS 39W-22,SHIELDS,39W-22,"Bobcat Oilfield Service, Inc.",12
 KS,15-121-31732,SHIELDS 34W-22,SHIELDS,34W-22,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.66423,-95.043505,,,injection,active,swd,,2022-08-17,2022-09-28,2022-09-29,,716,0,Kansas Geological Survey / KCC,0
 KS,15-121-31733,WINDLER AI-45,WINDLER,AI-45,"Altavista Energy, Inc.",121,Miami,BLOCK,38.476193,-94.7673,,,oil,active,well,,2022-09-08,2022-09-08,2022-09-09,,560,0,Kansas Geological Survey / KCC,0
 KS,15-121-31734,HOLTZ AI-1,HOLTZ,AI-1,"Altavista Energy, Inc.",121,Miami,BLOCK,38.477208,-94.76828,,,oil,active,well,,2022-09-08,2022-09-08,2022-09-09,,560,0,Kansas Geological Survey / KCC,0
-KS,15-121-31735,KOVER I-1,KOVER,I-1,"Somerset Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.528879,-95.05705,,,injection,active,swd,,2022-09-15,2022-09-28,2022-09-29,,600,0,Kansas Geological Survey / KCC,0
-KS,15-121-31736,KOVER 3,KOVER,3,"Somerset Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.529335,-95.057626,,,oil,active,well,,2022-09-15,2022-09-26,2022-09-27,,580,0,Kansas Geological Survey / KCC,0
-KS,15-121-31737,KOVER 4,KOVER,4,"Somerset Energy, Inc.",121,Miami,PAOLA-RANTOUL,38.528429,-95.057627,,,oil,active,well,,2022-09-15,2022-09-27,2022-09-28,,580,0,Kansas Geological Survey / KCC,0
+KS,15-121-31735,KOVER I-1,KOVER,I-1,Lance Oil LLC,121,Miami,PAOLA-RANTOUL,38.528879,-95.05705,,,injection,active,swd,,2022-09-15,2022-09-28,2022-09-29,,600,0,Kansas Geological Survey / KCC,0
+KS,15-121-31736,KOVER 3,KOVER,3,Lance Oil LLC,121,Miami,PAOLA-RANTOUL,38.529335,-95.057626,,,oil,active,well,,2022-09-15,2022-09-26,2022-09-27,,580,0,Kansas Geological Survey / KCC,0
+KS,15-121-31737,KOVER 4,KOVER,4,Lance Oil LLC,121,Miami,PAOLA-RANTOUL,38.528429,-95.057627,,,oil,active,well,,2022-09-15,2022-09-27,2022-09-28,,580,0,Kansas Geological Survey / KCC,0
 KS,15-121-31738,ALVA SCHENDEL 19-22,ALVA SCHENDEL,19-22,"Bobcat Oilfield Service, Inc.",121,Miami,,38.641699,-95.045264,,,oil,active,well,,2022-10-03,2022-10-13,2022-10-14,,721,0,Kansas Geological Survey / KCC,0
 KS,15-121-31739,ALVA SCHENDEL 22-22,ALVA SCHENDEL,22-22,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.638247,-95.045264,,,oil,active,well,,2022-10-03,2022-11-02,2022-11-02,,705,0,Kansas Geological Survey / KCC,0
 KS,15-121-31740,ALVA SCHENDEL 20-22,ALVA SCHENDEL,20-22,"Bobcat Oilfield Service, Inc.",121,Miami,PAOLA-RANTOUL,38.640548,-95.045263,,,oil,active,well,,2022-10-03,2022-10-18,2022-10-19,,721,0,Kansas Geological Survey / KCC,0
@@ -14282,23 +14282,23 @@ KS,15-121-73452,FINN 3,FINN,3,ANDY ANDERSON,121,Miami,,38.576207,-94.916154,,,ga
 KS,15-121-73453,RINGER 1,RINGER,1,ART SANDS,121,Miami,,38.603099,-94.822101,,,gas,plugged,plug,,,,,1948-10-01,490,0,Kansas Geological Survey / KCC,0
 KS,15-121-90000,SLATER M R 6,SLATER M R,6,,121,Miami,,38.491449,-95.034707,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90001,WYLIE,WYLIE,,,121,Miami,,38.458736,-95.061051,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-90002,BOOZE C 6 W,BOOZE C,6 W,"Williams, Gerald E.",121,Miami,,38.637207,-95.052426,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-90002,BOOZE C 6-W,BOOZE C,6-W,"Williams, Gerald E.",121,Miami,,38.637207,-95.052426,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90005,BOOZE C 3-8,BOOZE C,3-8,"Williams, Gerald E.",121,Miami,,38.6372,-95.05064,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90007,BOOZE C 3-6,BOOZE C,3-6,"Williams, Gerald E.",121,Miami,,38.637202,-95.051165,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-90008,BOOZE C 3 4,BOOZE C,3 4,"Williams, Gerald E.",121,Miami,,38.637205,-95.051778,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-90008,BOOZE C 3-4,BOOZE C,3-4,"Williams, Gerald E.",121,Miami,,38.637205,-95.051778,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90010,BOOZE C 3-2,BOOZE C,3-2,"Williams, Gerald E.",121,Miami,,38.637207,-95.052933,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-90011,BOOZE C 1 12,BOOZE C,1 12,"Williams, Gerald E.",121,Miami,,38.637183,-95.050465,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-90011,BOOZE C 1-12,BOOZE C,1-12,"Williams, Gerald E.",121,Miami,,38.637183,-95.050465,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90012,BLACK-NICHOL 1,BLACK-NICHOL,1,"Black-Travis, Inc.",121,Miami,,38.583262,-94.958912,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90013,BOOZE C 3-W,BOOZE C,3-W,"Williams, Gerald E.",121,Miami,,38.637186,-95.052041,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90017,,,,,121,Miami,,38.629934,-95.060703,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-90020,BOOZE C 1 4,BOOZE C,1 4,"Williams, Gerald E.",121,Miami,,38.637186,-95.052531,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-90020,BOOZE C 1-4,BOOZE C,1-4,"Williams, Gerald E.",121,Miami,,38.637186,-95.052531,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90024,NICHOLSON 1,NICHOLSON,1,,121,Miami,,38.589148,-94.939088,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90027,MILLER 1-W,MILLER,1-W,"Diamond Star Oil, Inc.",121,Miami,,38.581943,-94.678846,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90029,MCHALE 17-W,MCHALE,17-W,,121,Miami,,38.577199,-94.644392,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-121-90031,BOOZE C 1 10,BOOZE C,1 10,"Williams, Gerald E.",121,Miami,,38.637182,-95.05099,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-90031,BOOZE C 1 10,BOOZE C,1 10,"Williams, Gerald E.",121,Miami,,38.637182,-95.05099,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90032,CODDINGTON DM-2,CODDINGTON,DM-2,"Pelican Resources, Inc.",121,Miami,,38.544522,-94.953816,,,injection,plugged,plug,,,,,1992-07-01,393,0,Kansas Geological Survey / KCC,0
 KS,15-121-90038,MILLER 7-W-1,MILLER,7-W-1,Nickell & Son Oil & Salvage,121,Miami,,38.455213,-94.898722,,,injection,plugged,plug,,,,,1995-03-30,383,0,Kansas Geological Survey / KCC,0
-KS,15-121-90052,BOOZE C 1 8,BOOZE C,1 8,"Williams, Gerald E.",121,Miami,,38.637184,-95.051533,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-121-90052,BOOZE C 1-8,BOOZE C,1-8,"Williams, Gerald E.",121,Miami,,38.637184,-95.051533,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90057,BOOZE C 1-2,BOOZE C,1-2,"Williams, Gerald E.",121,Miami,,38.637185,-95.053056,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90061,HOLLINGER 11-2,HOLLINGER,11-2,"Klondike Investments, Inc.",121,Miami,,38.607975,-95.029051,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-121-90065,,,,"Pioneer Petroleum, Inc.",121,Miami,,38.501915,-94.932341,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0

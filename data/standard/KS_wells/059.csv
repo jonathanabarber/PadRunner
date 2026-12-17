@@ -13,7 +13,7 @@ KS,15-059-00013,J. J. HEIDMER 1,J. J. HEIDMER,1,LYNN J J,059,Franklin,,38.656602
 KS,15-059-00014,KOONTZ 1,KOONTZ,1,HOLLETT B O,059,Franklin,,38.471998,-95.306665,,,other,dry,plug,,,1941-10-01,1941-11-28,,1618,0,Kansas Geological Survey / KCC,0
 KS,15-059-00017,ALPERT 2,ALPERT,2,CLARK ETAL,059,Franklin,,38.52719,-95.103598,,,other,dry,plug,,,1925-01-01,1925-10-18,,950,0,Kansas Geological Survey / KCC,0
 KS,15-059-00019,WHITEHEAD 1,WHITEHEAD,1,BLACK ET AL,059,Franklin,,38.587184,-95.05957,,,other,dry,plug,,,1935-03-01,1935-04-29,,1158,0,Kansas Geological Survey / KCC,0
-KS,15-059-00020,Eneihen 3,Eneihen,3,Ballou Oil Well Service,059,Franklin,PAOLA-RANTOUL,38.599328,-95.118837,,,injection,active,swd,,,1993-11-10,1993-11-29,,694,0,Kansas Geological Survey / KCC,0
+KS,15-059-00020,Eneihen 3,Eneihen,3,C.G. Frisby,059,Franklin,PAOLA-RANTOUL,38.599328,-95.118837,,,oil,plugged,plug,,,1981-06-01,1981-06-03,1973-07-01,694,0,Kansas Geological Survey / KCC,0
 KS,15-059-00021,B. CARTER 1,B. CARTER,1,Jo Mc Go,059,Franklin,PAOLA-RANTOUL,38.491217,-95.124661,,,oil,plugged,plug,,,1995-12-29,1996-01-04,1998-06-02,601,0,Kansas Geological Survey / KCC,0
 KS,15-059-00141,BALL 1,BALL,1,CONNELL OIL CO,059,Franklin,,38.471121,-95.393981,,,other,dry,plug,,,1926-08-12,1926-12-31,,2377,0,Kansas Geological Survey / KCC,0
 KS,15-059-00165,HAHN 12-D,HAHN,12-D,"JTC Oil, Inc.",059,Franklin,,38.468401,-95.066149,,,oil,plugged,plug,,,,1980-04-29,2025-12-19,400,0,Kansas Geological Survey / KCC,0
@@ -37,7 +37,7 @@ KS,15-059-01016,ROYER 1-5,ROYER,1-5,,059,Franklin,,38.676163,-95.066288,,,oil,pl
 KS,15-059-01017,F. S. ROYER 2-W-2,F. S. ROYER,2-W-2,,059,Franklin,,38.677285,-95.066686,,,injection,plugged,plug,,,,,2006-09-19,650,0,Kansas Geological Survey / KCC,0
 KS,15-059-01018,ROYER 10,ROYER,10,,059,Franklin,,38.678017,-95.068062,,,injection,plugged,plug,,,,,2006-09-19,650,0,Kansas Geological Survey / KCC,0
 KS,15-059-01019,F. S. ROYER 3-W-2,F. S. ROYER,3-W-2,,059,Franklin,,38.678937,-95.068283,,,injection,plugged,plug,,,,,2006-09-19,650,0,Kansas Geological Survey / KCC,0
-KS,15-059-01020,FSROYER (ELKHOUND II-FSR17) 9W,FSROYER (ELKHOUND II-FSR17),9W,KCC Fee Fund Plug,059,Franklin,,38.678595,-95.068869,,,oil,plugged,plug,,,,,2006-12-08,650,0,Kansas Geological Survey / KCC,0
+KS,15-059-01020,ROYER 9-W,ROYER,9-W,Elkhound Resources Inc,059,Franklin,,38.678661,-95.068639,,,injection,plugged,plug,,,,,2006-12-08,650,0,Kansas Geological Survey / KCC,0
 KS,15-059-01021,F. D. BELL 1-F-W,F. D. BELL,1-F-W,,059,Franklin,,38.679634,-95.075143,,,injection,plugged,plug,,,,,2006-09-15,650,0,Kansas Geological Survey / KCC,0
 KS,15-059-01022,BELL 6-F,BELL,6-F,,059,Franklin,,38.674859,-95.083191,,,oil,plugged,plug,,,,,2006-08-21,650,0,Kansas Geological Survey / KCC,0
 KS,15-059-01023,F. D. BELL 7-W-3,F. D. BELL,7-W-3,,059,Franklin,,38.680743,-95.077538,,,injection,plugged,plug,,,,,2006-09-28,650,0,Kansas Geological Survey / KCC,0
@@ -742,7 +742,7 @@ KS,15-059-19062,Bench 5,Bench,5,J & L Enterprise,059,Franklin,,38.59547,-95.1255
 KS,15-059-19063,PECKHAM OW-2,PECKHAM,OW-2,Hodges Oil,059,Franklin,,38.605941,-95.128415,,,oil,plugged,plug,,,,,1999-10-14,600,0,Kansas Geological Survey / KCC,0
 KS,15-059-19064,BRAUN 7,BRAUN,7,"Vickers Farms Oil Venture, a General Partnership",059,Franklin,,38.616893,-95.129183,,,oil,plugged,plug,,,,1981-10-12,1999-10-08,700,0,Kansas Geological Survey / KCC,0
 KS,15-059-19065,O'CONNER OW-1,O'CONNER,OW-1,"Xenia Corporation, The",059,Franklin,,38.590563,-95.127393,,,injection,plugged,plug,,,,,1999-11-15,780,0,Kansas Geological Survey / KCC,0
-KS,15-059-19066,DOUDNA OW-1,DOUDNA,OW-1,"Xenia Corporation, The",059,Franklin,,38.592743,-95.122333,,,oil,plugged,plug,,,,,1999-11-16,710,0,Kansas Geological Survey / KCC,0
+KS,15-059-19066,DOUDNA OW-1,DOUDNA,OW-1,"Xenia Corporation, The",059,Franklin,,38.592743,-95.122333,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-19067,DOUDNA OW-2,DOUDNA,OW-2,"Xenia Corporation, The",059,Franklin,,38.593269,-95.125438,,,oil,plugged,plug,,,,,1999-11-17,700,0,Kansas Geological Survey / KCC,0
 KS,15-059-19068,DOUDNA OW-3,DOUDNA,OW-3,"Xenia Corporation, The",059,Franklin,,38.59166,-95.123813,,,oil,plugged,plug,,,,,1999-11-15,709,0,Kansas Geological Survey / KCC,0
 KS,15-059-19069,Doudna 2-82,Doudna,2-82,"Xenia Corporation, The",059,Franklin,PAOLA-RANTOUL,38.590592,-95.122829,,,oil,plugged,plug,,,,,1999-11-11,715,0,Kansas Geological Survey / KCC,0
@@ -884,8 +884,8 @@ KS,15-059-19207,SPRINGER 1,SPRINGER,1,"Gillins, Corey",059,Franklin,,38.53726,-9
 KS,15-059-19208,SPRINGER 2,SPRINGER,2,"Doudna, Mark A.",059,Franklin,,38.537749,-95.074645,,,oil,active,orphan,,1980-09-24,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-19209,WILLIAMS 17-P,WILLIAMS,17-P,"Altavista Energy, Inc.",059,Franklin,,38.728713,-95.146331,,,oil,plugged,plug,,,,1963-05-07,2013-07-03,820,0,Kansas Geological Survey / KCC,0
 KS,15-059-19210,WILLIAMS 19-P,WILLIAMS,19-P,"Altavista Energy, Inc.",059,Franklin,,38.729263,-95.144964,,,oil,plugged,plug,,,,1963-07-22,2013-07-03,812,0,Kansas Geological Survey / KCC,0
-KS,15-059-19211,Williams 122 S,Williams,122 S,"Altavista Energy, Inc.",059,Franklin,BALDWIN,38.727898,-95.140462,,,injection,plugged,plug,,,,,2013-07-08,802,0,Kansas Geological Survey / KCC,0
-KS,15-059-19212,WILLIAMS 120 Q,WILLIAMS,120 Q,"Altavista Energy, Inc.",059,Franklin,BALDWIN,38.728863,-95.143162,,,injection,plugged,plug,,,,,2013-07-08,802,0,Kansas Geological Survey / KCC,0
+KS,15-059-19211,WILLIAMS 122 S,WILLIAMS,122 S,"Altavista Energy, Inc.",059,Franklin,BALDWIN,38.727727,-95.140592,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-059-19212,WILLIAMS 120 Q,WILLIAMS,120 Q,"Altavista Energy, Inc.",059,Franklin,BALDWIN,38.728424,-95.143256,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-19213,WILLIAMS 118-Q,WILLIAMS,118-Q,"Altavista Energy, Inc.",059,Franklin,,38.728416,-95.144378,,,oil,inactive,well,,,,1963-07-16,,783,0,Kansas Geological Survey / KCC,0
 KS,15-059-19214,OTIS BROERS 1,OTIS BROERS,1,HUGHES BROTHERS DRILLING CO.,059,Franklin,BALDWIN,38.713176,-95.126017,,,oil,active,well,,1968-01-02,,,,800,0,Kansas Geological Survey / KCC,0
 KS,15-059-19215,BYRAM 1,BYRAM,1,"Bearpaw Petroleum, Inc.",059,Franklin,,38.710002,-95.075716,,,oil,active,orphan,,1982-04-23,1982-07-07,1982-07-16,,842,0,Kansas Geological Survey / KCC,0
@@ -927,7 +927,7 @@ KS,15-059-19262,A. CARTER 16,A. CARTER,16,"BG-5, Inc.",059,Franklin,,38.488269,-
 KS,15-059-19263,A. CARTER 1,A. CARTER,1,"BG-5, Inc.",059,Franklin,,38.491311,-95.116075,,,oil,active,well,,,,,,598,0,Kansas Geological Survey / KCC,0
 KS,15-059-19264,A. CARTER 3,A. CARTER,3,"BG-5, Inc.",059,Franklin,,38.488833,-95.115944,,,oil,active,well,,,,,,574,0,Kansas Geological Survey / KCC,0
 KS,15-059-19265,A. CARTER 4,A. CARTER,4,"BG-5, Inc.",059,Franklin,,38.487587,-95.115965,,,oil,plugged,plug,,,,,1998-05-28,550,0,Kansas Geological Survey / KCC,0
-KS,15-059-19266,A. CARTER 5,A. CARTER,5,"BG-5, Inc.",059,Franklin,,38.486376,-95.115945,,,oil,active,well,,,,,,579,0,Kansas Geological Survey / KCC,0
+KS,15-059-19266,A. CARTER 5,A. CARTER,5,"BG-5, Inc.",059,Franklin,,38.486376,-95.115945,,,oil,inactive,well,,,,,,596,0,Kansas Geological Survey / KCC,0
 KS,15-059-19267,A. CARTER 6,A. CARTER,6,"BG-5, Inc.",059,Franklin,,38.485191,-95.115813,,,oil,active,well,,,,,,601,0,Kansas Geological Survey / KCC,0
 KS,15-059-19268,A. CARTER 7,A. CARTER,7,"BG-5, Inc.",059,Franklin,,38.483723,-95.115816,,,oil,active,well,,,,,,613,0,Kansas Geological Survey / KCC,0
 KS,15-059-19269,A. CARTER 8,A. CARTER,8,"BG-5, Inc.",059,Franklin,,38.482537,-95.115911,,,oil,active,well,,,,,,625,0,Kansas Geological Survey / KCC,0
@@ -952,7 +952,7 @@ KS,15-059-19287,HOWELL-FEE 4,HOWELL-FEE,4,"BG-5, Inc.",059,Franklin,,38.492178,-
 KS,15-059-19288,Howell-Fee 5,Howell-Fee,5,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.493122,-95.112663,,,oil,active,well,,,,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-059-19289,HOWELL-FEE 6,HOWELL-FEE,6,"BG-5, Inc.",059,Franklin,,38.493976,-95.11263,,,oil,active,well,,,,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-059-19290,HOWELL-FEE 7,HOWELL-FEE,7,"BG-5, Inc.",059,Franklin,,38.493691,-95.113796,,,oil,active,well,,,,,,750,0,Kansas Geological Survey / KCC,0
-KS,15-059-19291,HOWELL-FEE 8,HOWELL-FEE,8,"BG-5, Inc.",059,Franklin,,38.493514,-95.114982,,,oil,inactive,well,,,,,,750,0,Kansas Geological Survey / KCC,0
+KS,15-059-19291,HOWELL-FEE 8,HOWELL-FEE,8,"BG-5, Inc.",059,Franklin,,38.493514,-95.114982,,,oil,inactive,well,,,,,,628,0,Kansas Geological Survey / KCC,0
 KS,15-059-19292,HOWELL-FEE 9,HOWELL-FEE,9,"BG-5, Inc.",059,Franklin,,38.49321,-95.116016,,,oil,active,well,,,,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-059-19293,HOWELL-FEE 10,HOWELL-FEE,10,"BG-5, Inc.",059,Franklin,,38.494076,-95.116234,,,oil,active,well,,,,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-059-19294,HOWELL-FEE 11,HOWELL-FEE,11,"BG-5, Inc.",059,Franklin,,38.494495,-95.114518,,,oil,active,well,,,,,,750,0,Kansas Geological Survey / KCC,0
@@ -1519,9 +1519,9 @@ KS,15-059-19881,LIDIKAY 11-W-10,LIDIKAY,11-W-10,"Haas Petroleum, LLC",059,Frankl
 KS,15-059-19882,LIDIKAY 11-W-9,LIDIKAY,11-W-9,"Haas Petroleum, LLC",059,Franklin,,38.683464,-95.087502,,,injection,active,swd,,,,,,749,0,Kansas Geological Survey / KCC,0
 KS,15-059-19883,E. LIDIKAY 11-W-8,E. LIDIKAY,11-W-8,"Haas Petroleum, LLC",059,Franklin,,38.683942,-95.087045,,,injection,active,swd,,,,,,732,0,Kansas Geological Survey / KCC,0
 KS,15-059-19884,LIDIKAY 11-W-7,LIDIKAY,11-W-7,Elkhound Resources Inc,059,Franklin,,38.684274,-95.086814,,,injection,plugged,plug,,1959-12-09,,,1995-11-21,796,0,Kansas Geological Survey / KCC,0
-KS,15-059-19885,LIDIKAY 11-W-5,LIDIKAY,11-W-5,"Haas Petroleum, LLC",059,Franklin,,38.686248,-95.085113,,,injection,plugged,plug,,,,,2009-07-14,735,0,Kansas Geological Survey / KCC,0
+KS,15-059-19885,LIDIKAY 11-W-5,LIDIKAY,11-W-5,"Haas Petroleum, LLC",059,Franklin,,38.686248,-95.085113,,,injection,active,swd,,1959-11-16,,,,735,0,Kansas Geological Survey / KCC,0
 KS,15-059-19886,LIDIKAY 10-W-2,LIDIKAY,10-W-2,"Haas Petroleum, LLC",059,Franklin,,38.681696,-95.085826,,,injection,active,swd,,1959-06-04,,,,734,0,Kansas Geological Survey / KCC,0
-KS,15-059-19887,E. LIDIKAY 11-W-6,E. LIDIKAY,11-W-6,"Haas Petroleum, LLC",059,Franklin,,38.684807,-95.086396,,,injection,plugged,plug,,,,,2015-01-09,737,0,Kansas Geological Survey / KCC,0
+KS,15-059-19887,E. LIDIKAY 11-W-6,E. LIDIKAY,11-W-6,"Haas Petroleum, LLC",059,Franklin,,38.684807,-95.086396,,,injection,active,swd,,1959-12-02,,,,737,0,Kansas Geological Survey / KCC,0
 KS,15-059-19888,LIDIKAY 12-W-4,LIDIKAY,12-W-4,"Haas Petroleum, LLC",059,Franklin,,38.686613,-95.087863,,,injection,active,swd,,1959-04-29,,,,793,0,Kansas Geological Survey / KCC,0
 KS,15-059-19889,LIDIKAY 10-W-3-F,LIDIKAY,10-W-3-F,"Haas Petroleum, LLC",059,Franklin,PAOLA-RANTOUL,38.681218,-95.086224,,,injection,plugged,plug,,,,,2022-05-12,738,0,Kansas Geological Survey / KCC,0
 KS,15-059-19890,LIDIKAY 11-W-1,LIDIKAY,11-W-1,"Haas Petroleum, LLC",059,Franklin,,38.682558,-95.088273,,,injection,active,swd,,1959-09-24,,,,731,0,Kansas Geological Survey / KCC,0
@@ -1530,15 +1530,15 @@ KS,15-059-19892,LIDIKAY 10-W-5,LIDIKAY,10-W-5,"Haas Petroleum, LLC",059,Franklin
 KS,15-059-19893,LIDIKAY 7-F-W,LIDIKAY,7-F-W,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.682789,-95.091632,,,injection,active,swd,,,,,,716,0,Kansas Geological Survey / KCC,0
 KS,15-059-19894,LIDIKAY 5-F-W,LIDIKAY,5-F-W,"Haas Petroleum, LLC",059,Franklin,PAOLA-RANTOUL,38.682176,-95.085435,,,injection,active,swd,,,,,,682,0,Kansas Geological Survey / KCC,0
 KS,15-059-19895,LIDIKAY 1-F-W,LIDIKAY,1-F-W,L & A Energy LP,059,Franklin,,38.683717,-95.090654,,,injection,active,swd,,,,,,718,0,Kansas Geological Survey / KCC,0
-KS,15-059-19896,LIDIKAY 10-W-4,LIDIKAY,10-W-4,"Haas Petroleum, LLC",059,Franklin,PAOLA-RANTOUL,38.682624,-95.085087,,,injection,plugged,plug,,,,,2015-06-24,737,0,Kansas Geological Survey / KCC,0
+KS,15-059-19896,LIDIKAY 10-W-4,LIDIKAY,10-W-4,"Haas Petroleum, LLC",059,Franklin,,38.682624,-95.085087,,,injection,active,swd,,1959-06-04,,,,737,0,Kansas Geological Survey / KCC,0
 KS,15-059-19897,LIDIKAY 19-W-F,LIDIKAY,19-W-F,"Haas Petroleum, LLC",059,Franklin,,38.681163,-95.089463,,,injection,active,swd,,,,,,785,0,Kansas Geological Survey / KCC,0
 KS,15-059-19898,LIDIKAY 13-W-4,LIDIKAY,13-W-4,"Haas Petroleum, LLC",059,Franklin,,38.687607,-95.090462,,,injection,active,swd,,,,,,793,0,Kansas Geological Survey / KCC,0
-KS,15-059-19899,Lidikay 13-W-1,Lidikay,13-W-1,"Haas Petroleum, LLC",059,Franklin,PAOLA-RANTOUL,38.688085,-95.090072,,,injection,plugged,plug,,,,,,823,0,Kansas Geological Survey / KCC,0
+KS,15-059-19899,LIDIKAY 13-W-1,LIDIKAY,13-W-1,"Haas Petroleum, LLC",059,Franklin,,38.688085,-95.090072,,,injection,active,swd,,,,,,823,0,Kansas Geological Survey / KCC,0
 KS,15-059-19900,LIDIKAY 11-W-3,LIDIKAY,11-W-3,"Haas Petroleum, LLC",059,Franklin,,38.686624,-95.084728,,,injection,active,swd,,1959-11-12,,,,741,0,Kansas Geological Survey / KCC,0
 KS,15-059-19901,LIDIKAY 12-W-6,LIDIKAY,12-W-6,"Haas Petroleum, LLC",059,Franklin,,38.686163,-95.08825,,,injection,active,swd,,,,,,792,0,Kansas Geological Survey / KCC,0
 KS,15-059-19902,LIDIKAY 12-W-3,LIDIKAY,12-W-3,"Haas Petroleum, LLC",059,Franklin,,38.687064,-95.087483,,,injection,active,swd,,1959-04-25,,,,778,0,Kansas Geological Survey / KCC,0
 KS,15-059-19903,Lidikay 12-W-2,Lidikay,12-W-2,"Haas Petroleum, LLC",059,Franklin,PAOLA-RANTOUL,38.687569,-95.087148,,,injection,active,swd,,,,,,777,0,Kansas Geological Survey / KCC,0
-KS,15-059-19904,Lidikay 12-W-1,Lidikay,12-W-1,"Haas Petroleum, LLC",059,Franklin,PAOLA-RANTOUL,38.688008,-95.08675,,,injection,plugged,plug,,,,,2015-01-09,750,0,Kansas Geological Survey / KCC,0
+KS,15-059-19904,LIDIKAY 12-W-1,LIDIKAY,12-W-1,"Haas Petroleum, LLC",059,Franklin,,38.688008,-95.08675,,,injection,active,swd,,1959-04-18,,,,761,0,Kansas Geological Survey / KCC,0
 KS,15-059-19905,Lidikay 11-W-12,Lidikay,11-W-12,"Haas Petroleum, LLC",059,Franklin,PAOLA-RANTOUL,38.681614,-95.089055,,,injection,plugged,plug,,,,,2015-07-09,783,0,Kansas Geological Survey / KCC,0
 KS,15-059-19906,LIDIKAY 11-W-4,LIDIKAY,11-W-4,Elkhound Resources Inc,059,Franklin,,38.685589,-95.085414,,,injection,plugged,plug,,1959-11-12,,,1995-12-20,751,0,Kansas Geological Survey / KCC,0
 KS,15-059-19907,LIDIKAY 11-W-2,LIDIKAY,11-W-2,Elkhound Resources Inc,059,Franklin,,38.688258,-95.08539,,,injection,plugged,plug,,1959-11-09,,,1995-11-21,752,0,Kansas Geological Survey / KCC,0
@@ -2083,7 +2083,7 @@ KS,15-059-20453,STANBRO 1-LB,STANBRO,1-LB,"L & B OIL, INC.",059,Franklin,,38.562
 KS,15-059-20454,STANBRO 2-LB,STANBRO,2-LB,"L & B OIL, INC.",059,Franklin,,38.561746,-95.068629,,,oil,active,well,,1977-12-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-20455,STANBRO 3-LB,STANBRO,3-LB,"L & B OIL, INC.",059,Franklin,,38.559036,-95.072152,,,oil,active,well,,1977-12-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-20456,JUDSON 1-LB,JUDSON,1-LB,"L & B OIL, INC.",059,Franklin,,38.559928,-95.068633,,,oil,active,well,,1977-12-28,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-059-20457,JUDSON 'A' 2-LB,JUDSON 'A',2-LB,"Sieg Energy, Inc.",059,Franklin,,38.558868,-95.070788,,,injection,active,swd,,,,,,516,0,Kansas Geological Survey / KCC,0
+KS,15-059-20457,JUDSON 2-LB,JUDSON,2-LB,L & B OIL,059,Franklin,PAOLA-RANTOUL,38.558868,-95.070788,,,oil,active,well,,1977-12-28,1978-01-18,1978-01-21,,516,0,Kansas Geological Survey / KCC,0
 KS,15-059-20458,JUDSON 3-LB,JUDSON,3-LB,"L & B OIL, INC.",059,Franklin,,38.559014,-95.067462,,,oil,active,well,,1977-12-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-20459,RICHARDS 5,RICHARDS,5,"Big Wehner Drilling, LLC",059,Franklin,,38.591338,-95.147511,,,oil,active,well,,1978-01-09,,,,667,0,Kansas Geological Survey / KCC,0
 KS,15-059-20460,RICHARDS 6,RICHARDS,6,NICKERSON FINCH,059,Franklin,,38.590031,-95.151414,,,oil,plugged,plug,,1978-01-09,,,1984-10-01,620,0,Kansas Geological Survey / KCC,0
@@ -2118,7 +2118,7 @@ KS,15-059-20488,JACKMAN 2-B,JACKMAN,2-B,"BG-5, Inc.",059,Franklin,,38.492346,-95
 KS,15-059-20489,JACKMAN 3-B,JACKMAN,3-B,"BG-5, Inc.",059,Franklin,,38.492379,-95.128016,,,oil,inactive,well,,,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-059-20490,JACKMAN 4-B,JACKMAN,4-B,"L & B OIL, INC.",059,Franklin,,38.49224,-95.127704,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-20491,JACKMAN 5-B,JACKMAN,5-B,"BG-5, Inc.",059,Franklin,,38.492413,-95.130617,,,oil,inactive,well,,,,,,700,0,Kansas Geological Survey / KCC,0
-KS,15-059-20492,RAUCH 2,RAUCH,2,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.492444,-95.149588,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-059-20492,RAUCH 2,RAUCH,2,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.492444,-95.149588,,,oil,inactive,well,,,,,,769,0,Kansas Geological Survey / KCC,0
 KS,15-059-20493,SAVAGE 5,SAVAGE,5,"Cutler Oil, LLC",059,Franklin,,38.51168,-95.121085,,,oil,active,well,,1978-04-17,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-059-20494,SAVAGE 6,SAVAGE,6,"Cutler Oil, LLC",059,Franklin,,38.513218,-95.121081,,,oil,active,well,,1978-04-17,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-059-20495,SAVAGE 7,SAVAGE,7,"Cutler Oil, LLC",059,Franklin,,38.512482,-95.120156,,,oil,active,well,,1978-04-17,,,,650,0,Kansas Geological Survey / KCC,0
@@ -2275,7 +2275,7 @@ KS,15-059-20645,DIMOUSH 28,DIMOUSH,28,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38
 KS,15-059-20646,FINCH-NUSS 4-A,FINCH-NUSS,4-A,BILL NUSS,059,Franklin,,38.593488,-95.068959,,,oil,active,well,,1978-11-01,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-20647,CHAMBERS 7,CHAMBERS,7,RADER OIL,059,Franklin,PAOLA-RANTOUL,38.639161,-95.125714,,,other,dry,plug,,1978-11-01,1978-11-20,1978-11-24,1978-11-30,731,0,Kansas Geological Survey / KCC,0
 KS,15-059-20648,SLAVEN 8,SLAVEN,8,Ballou Oil Well Service,059,Franklin,PAOLA-RANTOUL,38.639229,-95.133573,,,oil,active,well,,1978-11-01,1978-11-25,1979-06-01,,740,0,Kansas Geological Survey / KCC,0
-KS,15-059-20649,EGIDY 9,EGIDY,9,"BG-5, Inc.",059,Franklin,,38.475162,-95.113193,,,oil,inactive,well,,,,,,690,0,Kansas Geological Survey / KCC,0
+KS,15-059-20649,EGIDY 9,EGIDY,9,"BG-5, Inc.",059,Franklin,,38.475162,-95.113193,,,oil,inactive,well,,,,,,620,0,Kansas Geological Survey / KCC,0
 KS,15-059-20650,EGIDY 10,EGIDY,10,R & R Partners,059,Franklin,,38.465289,-95.109688,,,oil,plugged,plug,,,,,1981-02-26,700,0,Kansas Geological Survey / KCC,0
 KS,15-059-20651,DIMOUSH 29,DIMOUSH,29,"BG-5, Inc.",059,Franklin,,38.485261,-95.132742,,,oil,inactive,well,,1978-11-01,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-059-20652,DIMOUSH 30,DIMOUSH,30,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.490632,-95.136067,,,injection,active,swd,,,1978-12-01,1978-12-28,,707,0,Kansas Geological Survey / KCC,0
@@ -3355,7 +3355,7 @@ KS,15-059-21735,VAN HORN 5,VAN HORN,5,"Black-Travis, Inc.",059,Franklin,,38.6543
 KS,15-059-21736,BROWN 6,BROWN,6,Scott Works LLC,059,Franklin,,38.64734,-95.13079,,,oil,active,well,,1981-01-16,,,,720,0,Kansas Geological Survey / KCC,0
 KS,15-059-21738,BIVINS 5,BIVINS,5,"Black-Travis, Inc.",059,Franklin,PAOLA-RANTOUL,38.658779,-95.136586,,,oil,active,well,,1981-01-16,1981-04-23,1981-04-29,,741,0,Kansas Geological Survey / KCC,0
 KS,15-059-21739,BIVINS 6,BIVINS,6,"Black-Travis, Inc.",059,Franklin,,38.656392,-95.133229,,,oil,active,well,,1981-01-16,,,,740,0,Kansas Geological Survey / KCC,0
-KS,15-059-21740,FLYNN 4,FLYNN,4,"Flynn, Dale",059,Franklin,,38.726048,-95.139157,,,gas,plugged,plug,,,1994-12-07,1994-12-23,2001-07-17,844,0,Kansas Geological Survey / KCC,0
+KS,15-059-21740,FLYNN 4,FLYNN,4,Dale Flynn,059,Franklin,BALDWIN,38.726048,-95.139157,,,oil,active,well,,1981-01-19,1981-01-30,1981-02-13,,845,0,Kansas Geological Survey / KCC,0
 KS,15-059-21741,FLYNN 5,FLYNN,5,"Flynn, Dale",059,Franklin,,38.725928,-95.146924,,,oil,plugged,plug,,1981-01-19,1981-01-30,1981-02-05,2001-07-16,868,0,Kansas Geological Survey / KCC,0
 KS,15-059-21742,BLEAKLEY BL-8,BLEAKLEY,BL-8,Colt Energy Inc,059,Franklin,LELOUP,38.705622,-95.177077,,,other,dry,plug,,1981-01-19,1981-01-20,1981-01-23,1984-10-01,726,0,Kansas Geological Survey / KCC,0
 KS,15-059-21743,RAYMOND SCOTT 1,RAYMOND SCOTT,1,BEN NITCHER,059,Franklin,,38.709931,-95.170017,,,oil,active,well,,1981-01-23,,,,,0,Kansas Geological Survey / KCC,0
@@ -3665,7 +3665,7 @@ KS,15-059-22051,DAVIS 10,DAVIS,10,"Diamond Star Oil, Inc.",059,Franklin,,38.5312
 KS,15-059-22053,BRADY 20,BRADY,20,"House, Dustin",059,Franklin,,38.528735,-95.100591,,,oil,active,well,,1981-07-01,,,,725,0,Kansas Geological Survey / KCC,0
 KS,15-059-22054,CHAMBERS 1,CHAMBERS,1,J. CHAMBERS,059,Franklin,,38.440797,-95.129929,,,unknown,unknown,oth,,1981-07-02,,1981-07-17,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-22055,H. FLORA 15,H. FLORA,15,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.487817,-95.14943,,,oil,active,well,,1981-07-06,1981-11-15,1982-04-21,,753,0,Kansas Geological Survey / KCC,0
-KS,15-059-22056,FLORA 16,FLORA,16,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.487089,-95.149248,,,injection,active,swd,,,,,,762,0,Kansas Geological Survey / KCC,0
+KS,15-059-22056,FLORA 16,FLORA,16,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.486845,-95.149245,,,injection,active,swd,,,,,,762,0,Kansas Geological Survey / KCC,0
 KS,15-059-22057,H. FLORA 17,H. FLORA,17,"G. O. C. , INC.",059,Franklin,,38.47866,-95.14005,,,oil,active,well,,1981-07-06,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-22058,H. FLORA 18,H. FLORA,18,"BG-5, Inc.",059,Franklin,,38.485099,-95.149438,,,oil,active,well,,1981-07-06,1982-07-25,1982-11-04,,767,0,Kansas Geological Survey / KCC,0
 KS,15-059-22059,ORSER 9,ORSER,9,"JTC Oil, Inc.",059,Franklin,,38.500138,-95.116936,,,oil,active,well,,1981-07-09,,,,636,0,Kansas Geological Survey / KCC,0
@@ -3682,7 +3682,7 @@ KS,15-059-22069,AMMERMAN 2,AMMERMAN,2,"Tenk, Lawrence O.",059,Franklin,,38.60134
 KS,15-059-22070,ALBERT RAUCH 3,ALBERT RAUCH,3,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.492344,-95.148255,,,oil,inactive,well,,1981-07-20,1981-07-15,1981-08-24,,743,0,Kansas Geological Survey / KCC,0
 KS,15-059-22071,ALBERT RAUCH 4,ALBERT RAUCH,4,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.49325,-95.148237,,,oil,inactive,well,,1981-07-20,1981-07-27,1981-08-25,,737,0,Kansas Geological Survey / KCC,0
 KS,15-059-22072,H. FLORA 13,H. FLORA,13,"G. O. C. , INC.",059,Franklin,,38.491322,-95.14001,,,oil,active,well,,1981-07-20,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-059-22073,Flora 14,Flora,14,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.488657,-95.149239,,,oil,active,well,,,2013-11-01,2013-11-01,,761,0,Kansas Geological Survey / KCC,0
+KS,15-059-22073,FLORA 14,FLORA,14,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.488657,-95.149239,,,injection,active,swd,,,,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-059-22074,TRENT-BURKDOLL 22,TRENT-BURKDOLL,22,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.490526,-95.145759,,,oil,active,well,,1981-07-20,1981-07-07,1981-10-19,,750,0,Kansas Geological Survey / KCC,0
 KS,15-059-22075,TRENT-BURKDOLL 23,TRENT-BURKDOLL,23,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.487961,-95.147135,,,injection,active,swd,,,,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-059-22076,TRENT-BURKDOLL 24,TRENT-BURKDOLL,24,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.48733,-95.146818,,,oil,active,well,,1981-07-20,1981-08-25,1983-05-17,,752,0,Kansas Geological Survey / KCC,0
@@ -3703,7 +3703,7 @@ KS,15-059-22090,SCHWEIGER 1,SCHWEIGER,1,EVANS & BLOOMER,059,Franklin,,38.491767,
 KS,15-059-22091,EVANS NORTH 7,EVANS NORTH,7,"Big Wehner Drilling, LLC",059,Franklin,,38.589086,-95.137844,,,oil,active,well,,1981-08-03,,,,607,0,Kansas Geological Survey / KCC,0
 KS,15-059-22092,BROCK 1,BROCK,1,"MCGINNIS ENTERPRISES, INC.",059,Franklin,,38.564079,-95.159108,,,other,dry,plug,,1981-08-03,,,1981-08-01,780,0,Kansas Geological Survey / KCC,0
 KS,15-059-22093,BROCK 2,BROCK,2,"MCGINNIS ENTERPRISES, INC.",059,Franklin,,38.564062,-95.157709,,,other,dry,plug,,1981-08-03,,,1981-08-01,620,0,Kansas Geological Survey / KCC,0
-KS,15-059-22094,FLORA 9,FLORA,9,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.487747,-95.148089,,,oil,active,well,,,,,,750,0,Kansas Geological Survey / KCC,0
+KS,15-059-22094,FLORA 9,FLORA,9,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.487747,-95.148089,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-22095,H. FLORA 10,H. FLORA,10,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.486908,-95.14828,,,oil,active,well,,1981-08-03,1981-07-20,1981-12-18,,750,0,Kansas Geological Survey / KCC,0
 KS,15-059-22096,H. FLORA 11,H. FLORA,11,"G. O. C., INC.",059,Franklin,,38.486097,-95.148112,,,oil,plugged,plug,,1981-08-03,,,2009-08-11,675,0,Kansas Geological Survey / KCC,0
 KS,15-059-22097,H. FLORA 12,H. FLORA,12,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.485096,-95.148285,,,oil,active,well,,1981-08-03,1982-07-05,1982-08-16,,763,0,Kansas Geological Survey / KCC,0
@@ -4333,7 +4333,7 @@ KS,15-059-22739,ANDERSON 17,ANDERSON,17,Hoehn Oil LLC,059,Franklin,,38.604492,-9
 KS,15-059-22740,MELVIN FOLKS 3,MELVIN FOLKS,3,"B & N Oil, LLC",059,Franklin,,38.697537,-95.059325,,,oil,inactive,well,,1982-07-02,,,,722,0,Kansas Geological Survey / KCC,0
 KS,15-059-22741,JOHN E. BURKDOLL 1,JOHN E. BURKDOLL,1,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.484119,-95.146948,,,oil,active,well,,1982-07-02,1982-08-12,1982-11-08,,755,0,Kansas Geological Survey / KCC,0
 KS,15-059-22742,MAXWELL 1,MAXWELL,1,GARY MAXWELL,059,Franklin,,38.619769,-95.23115,,,oil_gas,plugged,plug,,1982-07-06,1982-07-20,1982-07-23,1982-07-31,809,0,Kansas Geological Survey / KCC,0
-KS,15-059-22743,CARTER A 1-E,CARTER A,1-E,"BG-5, Inc.",059,Franklin,,38.485805,-95.115243,,,injection,active,swd,,,2026-02-01,2026-02-01,,566,0,Kansas Geological Survey / KCC,1
+KS,15-059-22743,A. CARTER 1-E,A. CARTER,1-E,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.485805,-95.115243,,,injection,active,swd,,1982-07-06,1982-07-17,1983-02-15,,566,0,Kansas Geological Survey / KCC,0
 KS,15-059-22744,HAIGHT 9,HAIGHT,9,"Zeta Energy, LLC",059,Franklin,,38.591182,-95.073705,,,oil,plugged,plug,,1982-07-06,,,2024-10-21,603,0,Kansas Geological Survey / KCC,0
 KS,15-059-22745,DOUDNA 2-82,DOUDNA,2-82,"REESE EXPLORATION, INC.",059,Franklin,,38.590408,-95.122828,,,oil,active,well,,1982-07-08,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-22746,DOUDNA 1-82,DOUDNA,1-82,"Xenia Corporation, The",059,Franklin,,38.592997,-95.121687,,,oil,plugged,plug,,1982-07-08,,,1999-11-17,700,0,Kansas Geological Survey / KCC,0
@@ -4590,7 +4590,7 @@ KS,15-059-23002,FAYE MATTESON II-3,FAYE MATTESON,II-3,"RH Capital-Beets, LLC",05
 KS,15-059-23003,P. CAYLOR 4,P. CAYLOR,4,Howell Oil Co.,059,Franklin,,38.521216,-95.068216,,,oil,active,well,,1982-11-08,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-23004,AVERILL 14,AVERILL,14,"Sieg Energy, Inc.",059,Franklin,PAOLA-RANTOUL,38.702683,-95.073346,,,oil,plugged,plug,,1982-11-08,1982-11-09,1982-11-27,2007-06-27,760,0,Kansas Geological Survey / KCC,0
 KS,15-059-23005,AVERILL 15,AVERILL,15,"Sieg Energy, Inc.",059,Franklin,PAOLA-RANTOUL,38.703432,-95.073311,,,oil,plugged,plug,,1982-11-08,1982-11-09,1982-11-27,2007-06-27,780,0,Kansas Geological Survey / KCC,0
-KS,15-059-23006,AVERILL APC-16,AVERILL,APC-16,"Sieg Energy, Inc.",059,Franklin,,38.703082,-95.07388,,,injection,plugged,plug,,,,1982-11-27,2007-06-27,780,0,Kansas Geological Survey / KCC,0
+KS,15-059-23006,AVERILL APC-16,AVERILL,APC-16,PIONEER WELL SERVICE,059,Franklin,PAOLA-RANTOUL,38.703082,-95.07388,,,oil,active,well,,1982-11-08,1982-11-10,1982-11-27,,780,0,Kansas Geological Survey / KCC,0
 KS,15-059-23007,AVERILL 18,AVERILL,18,"Pioneer Petroleum, Inc.",059,Franklin,PAOLA-RANTOUL,38.700798,-95.072029,,,oil,plugged,plug,,1982-11-08,1982-11-11,1983-01-14,2007-07-09,860,0,Kansas Geological Survey / KCC,0
 KS,15-059-23008,JUMET 4,JUMET,4,"Triple - I, Inc.",059,Franklin,,38.53767,-95.097299,,,other,dry,plug,,1982-11-10,,,1982-11-01,800,0,Kansas Geological Survey / KCC,0
 KS,15-059-23009,JOHNSON 6,JOHNSON,6,"Finch's Drilling, Inc.",059,Franklin,,38.524408,-95.069968,,,oil,active,well,,1982-11-10,,,,,0,Kansas Geological Survey / KCC,0
@@ -4687,8 +4687,8 @@ KS,15-059-23101,AUBRY ABCP-13,AUBRY,ABCP-13,COASTAL PETROLEUM CORP.,059,Franklin
 KS,15-059-23102,AUBRY ABCP-14,AUBRY,ABCP-14,COASTAL PETROLEUM CORP.,059,Franklin,PAOLA-RANTOUL,38.581062,-95.095193,,,oil,plugged,plug,,1982-12-20,1982-12-21,1983-11-14,2014-02-07,500,0,Kansas Geological Survey / KCC,0
 KS,15-059-23103,AUBRY ABCP15,AUBRY,ABCP15,Coastal Petroleum Corporation,059,Franklin,,38.580293,-95.09747,,,oil,active,well,,1982-12-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-23104,BURKDOLL J E 7,BURKDOLL J E,7,"BG-5, Inc.",059,Franklin,,38.482888,-95.145866,,,injection,active,swd,,,,,,677,0,Kansas Geological Survey / KCC,0
-KS,15-059-23105,J E BURKDOLL 5,J E BURKDOLL,5,"BG-5, Inc.",059,Franklin,,38.482007,-95.145938,,,injection,active,swd,,,,,,775,0,Kansas Geological Survey / KCC,0
-KS,15-059-23106,JOHN E. BURKDOLL 6,JOHN E. BURKDOLL,6,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.484112,-95.144643,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-059-23105,JOHN E. BURKDOLL 5,JOHN E. BURKDOLL,5,"BG-5, Inc.",059,Franklin,,38.482007,-95.145938,,,injection,active,swd,,,2022-05-25,2022-05-25,,775,0,Kansas Geological Survey / KCC,0
+KS,15-059-23106,JOHN E. BURKDOLL 6,JOHN E. BURKDOLL,6,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.484112,-95.144643,,,oil,active,well,,,,,,760,0,Kansas Geological Survey / KCC,0
 KS,15-059-23107,PECKHAM 8,PECKHAM,8,Hodges Oil,059,Franklin,,38.606388,-95.125138,,,oil,active,well,,1982-12-27,,,,716,0,Kansas Geological Survey / KCC,0
 KS,15-059-23108,PECKHAM 9,PECKHAM,9,Hodges Oil,059,Franklin,,38.607019,-95.125678,,,oil,active,well,,1982-12-27,,,,673,0,Kansas Geological Survey / KCC,0
 KS,15-059-23111,HERMES 18,HERMES,18,Rader Oil Company,059,Franklin,,38.611296,-95.12962,,,oil,plugged,plug,,1982-12-29,,,1999-06-08,713,0,Kansas Geological Survey / KCC,0
@@ -4723,7 +4723,7 @@ KS,15-059-23139,CAYLOR 'B' 29-A,CAYLOR 'B',29-A,Rantoul Energy Corp.,059,Frankli
 KS,15-059-23140,MERSMANN 1,MERSMANN,1,Rader Exploration Co.,059,Franklin,,38.472534,-95.363289,,,other,dry,plug,,1983-02-16,,,1983-03-01,1519,0,Kansas Geological Survey / KCC,0
 KS,15-059-23141,WISEMAN 4,WISEMAN,4,"Haas Petroleum, LLC",059,Franklin,,38.710106,-95.05747,,,oil,active,orphan,,1983-02-24,,,,734,0,Kansas Geological Survey / KCC,0
 KS,15-059-23142,TRENT BURKDOLL 44,TRENT BURKDOLL,44,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.485186,-95.145794,,,oil,active,well,,1983-02-24,1983-03-02,1983-04-29,,765,0,Kansas Geological Survey / KCC,0
-KS,15-059-23143,TRENT-BURKDOLL 45,TRENT-BURKDOLL,45,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.485113,-95.144395,,,oil,active,well,,,2011-01-01,2011-01-01,,752,0,Kansas Geological Survey / KCC,0
+KS,15-059-23143,TRENT-BURKDOLL 45,TRENT-BURKDOLL,45,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.485113,-95.144395,,,injection,active,swd,,,,,,759,0,Kansas Geological Survey / KCC,0
 KS,15-059-23145,PETTY 1 SWD,PETTY,1 SWD,"Hughes Drilling Co, a General Partnership",059,Franklin,,38.680461,-95.093355,,,swd,active,swd,,1983-02-25,1983-02-25,1983-03-12,,1300,0,Kansas Geological Survey / KCC,0
 KS,15-059-23146,MCKAIG 1,MCKAIG,1,Colt Energy Inc,059,Franklin,LELOUP,38.709961,-95.176237,,,oil,plugged,plug,,1983-03-07,1983-03-16,1983-04-15,1998-06-04,890,0,Kansas Geological Survey / KCC,0
 KS,15-059-23147,MCKAIG 2,MCKAIG,2,Colt Energy Inc,059,Franklin,LELOUP,38.710868,-95.176242,,,oil,plugged,plug,,1983-03-07,1983-03-18,1983-04-15,1998-06-04,800,0,Kansas Geological Survey / KCC,0
@@ -5785,7 +5785,7 @@ KS,15-059-24295,FRITTS NELSON 1,FRITTS NELSON,1,"Oil Drillers and Developers, In
 KS,15-059-24296,FRED FERGUSON 1,FRED FERGUSON,1,"Oil Drillers and Developers, Inc.",059,Franklin,NORWOOD WEST,38.716011,-95.259886,,,oil,active,orphan,,1987-12-09,1987-12-18,1988-06-22,,1000,0,Kansas Geological Survey / KCC,0
 KS,15-059-24297,EDWARD SEYLER 2-4,EDWARD SEYLER,2-4,"Oil Drillers and Developers, Inc.",059,Franklin,LELOUP,38.670538,-95.159998,,,gas,plugged,plug,,1988-01-14,1988-01-07,1988-06-20,2023-11-07,920,0,Kansas Geological Survey / KCC,0
 KS,15-059-24298,SAVAGE 33,SAVAGE,33,"Cutler Oil, LLC",059,Franklin,PAOLA-RANTOUL,38.509787,-95.114634,,,oil,active,well,,1988-01-04,1988-05-20,1988-08-01,,844,0,Kansas Geological Survey / KCC,0
-KS,15-059-24301,FRITTS RODNEY 1,FRITTS RODNEY,1,"Oil Drillers and Developers, Inc.",059,Franklin,OTTAWA,38.654717,-95.210598,,,gas,inactive,well,,1988-01-22,1988-02-08,1988-10-17,,940,0,Kansas Geological Survey / KCC,0
+KS,15-059-24301,FRITTS RODNEY 1,FRITTS RODNEY,1,"Foster, Cari",059,Franklin,OTTAWA,38.654717,-95.210598,,,gas,inactive,well,,1988-01-22,1988-02-08,1988-10-17,,940,0,Kansas Geological Survey / KCC,0
 KS,15-059-24302,LESTER SCOTT 2,LESTER SCOTT,2,"RH Capital-Beets, LLC",059,Franklin,NORWOOD SOUTHEAST,38.694045,-95.189003,,,oil,inactive,well,,1988-02-08,1988-01-19,1988-01-22,,907,0,Kansas Geological Survey / KCC,0
 KS,15-059-24303,SCHULTZ 1,SCHULTZ,1,"McConathy Production Co., Inc.",059,Franklin,PAOLA-RANTOUL,38.550859,-95.134897,,,gas,active,orphan,,1988-02-16,1988-03-08,1988-12-15,,1000,0,Kansas Geological Survey / KCC,0
 KS,15-059-24304,DAVIDSON 1,DAVIDSON,1,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.501015,-95.139428,,,gas,inactive,well,,1988-02-16,1988-02-28,1988-09-07,,720,0,Kansas Geological Survey / KCC,0
@@ -6167,7 +6167,7 @@ KS,15-059-24759,EVERSMEYER CW-6,EVERSMEYER,CW-6,"R.T. Enterprises of Kansas, Inc
 KS,15-059-24760,EVERSMEYER CW-7,EVERSMEYER,CW-7,"R.T. Enterprises of Kansas, Inc.",059,Franklin,PAOLA-RANTOUL,38.671864,-95.114464,,,injection,active,swd,,1993-07-26,1994-07-01,1994-09-12,,702,0,Kansas Geological Survey / KCC,0
 KS,15-059-24761,EVERSMEYER CW-5,EVERSMEYER,CW-5,"R.T. Enterprises of Kansas, Inc.",059,Franklin,PAOLA-RANTOUL,38.672002,-95.11667,,,injection,active,swd,,1993-07-26,1994-07-11,1994-09-12,,701,0,Kansas Geological Survey / KCC,0
 KS,15-059-24762,EVERSMEYER BW-2,EVERSMEYER,BW-2,"R.T. Enterprises of Kansas, Inc.",059,Franklin,PAOLA-RANTOUL,38.672848,-95.120045,,,injection,plugged,plug,,1993-07-26,1994-07-21,1994-09-12,2020-10-05,713,0,Kansas Geological Survey / KCC,0
-KS,15-059-24764,BARNETT G-5,BARNETT,G-5,Barnett Oil LLC,059,Franklin,PAOLA-RANTOUL,38.665906,-95.100188,,,oil,active,well,,,1993-08-26,1994-09-20,,700,0,Kansas Geological Survey / KCC,0
+KS,15-059-24764,BARNETT G-5,BARNETT,G-5,Barnett Oil,059,Franklin,PAOLA-RANTOUL,38.665955,-95.099125,,,oil,active,well,,1993-08-25,1993-08-26,1993-08-29,,700,0,Kansas Geological Survey / KCC,0
 KS,15-059-24765,BARNETT 3-B,BARNETT,3-B,Barnett Oil LLC,059,Franklin,PAOLA-RANTOUL,38.663303,-95.105167,,,oil,active,well,,,1993-09-01,1994-09-20,,750,0,Kansas Geological Survey / KCC,0
 KS,15-059-24766,PLUNKETT 1,PLUNKETT,1,"Caldwell Enterprises, Inc.",059,Franklin,PAOLA-RANTOUL,38.411423,-95.111339,,,other,dry,plug,,1993-09-09,1993-11-04,1993-11-05,1993-11-30,735,0,Kansas Geological Survey / KCC,0
 KS,15-059-24767,ANTONE 4,ANTONE,4,"Black-Travis, Inc.",059,Franklin,OTTAWA SOUTH,38.568925,-95.291445,,,oil,active,well,,1993-09-21,1993-09-30,,,840,0,Kansas Geological Survey / KCC,0
@@ -6954,7 +6954,7 @@ KS,15-059-25862,Russell BSP-RL2,Russell,BSP-RL2,"BG-5, Inc.",059,Franklin,,38.48
 KS,15-059-25863,Russell BSI-RL1,Russell,BSI-RL1,"BG-5, Inc.",059,Franklin,,38.483498,-95.107648,,,injection,active,swd,,2011-12-07,2012-01-23,2012-01-30,,700,0,Kansas Geological Survey / KCC,0
 KS,15-059-25864,Russell BSI-RL2,Russell,BSI-RL2,"BG-5, Inc.",059,Franklin,,38.481354,-95.10763,,,injection,active,swd,,2011-12-07,2012-01-14,2012-03-06,,675,0,Kansas Geological Survey / KCC,0
 KS,15-059-25865,Russell BSI-RL3,Russell,BSI-RL3,"BG-5, Inc.",059,Franklin,,38.480103,-95.107854,,,injection,active,swd,,2011-12-07,2012-01-09,2012-03-06,,720,0,Kansas Geological Survey / KCC,0
-KS,15-059-25866,Russell BSI-RL4,Russell,BSI-RL4,"BG-5, Inc.",059,Franklin,,38.48351,-95.10943,,,injection,active,swd,,2011-12-07,2012-01-12,2012-03-06,,659,0,Kansas Geological Survey / KCC,0
+KS,15-059-25866,Russell BSI-RL4,Russell,BSI-RL4,"BG-5, Inc.",059,Franklin,,38.48351,-95.10943,,,injection,active,swd,,2011-12-07,2012-01-12,2012-03-06,,680,0,Kansas Geological Survey / KCC,0
 KS,15-059-25867,Russell BSI-RL5,Russell,BSI-RL5,"BG-5, Inc.",059,Franklin,,38.482183,-95.109245,,,injection,active,swd,,2011-12-07,2012-01-20,2012-02-29,,1000,0,Kansas Geological Survey / KCC,0
 KS,15-059-25868,Russell BSI-RL6,Russell,BSI-RL6,"BG-5, Inc.",059,Franklin,,38.481007,-95.109151,,,injection,active,swd,,2011-12-07,2012-01-11,2012-02-29,,672,0,Kansas Geological Survey / KCC,0
 KS,15-059-25869,Russell BSI-RL7,Russell,BSI-RL7,"BG-5, Inc.",059,Franklin,,38.483211,-95.110717,,,injection,active,swd,,2011-12-07,2012-01-11,2012-02-29,,680,0,Kansas Geological Survey / KCC,0
@@ -7177,8 +7177,8 @@ KS,15-059-26194,Alexander BSP-AL11,Alexander,BSP-AL11,"BG-5, Inc.",059,Franklin,
 KS,15-059-26195,Alexander BSP-AL14,Alexander,BSP-AL14,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.451933,-95.116618,,,oil,active,well,,2012-08-15,2012-08-28,2012-10-10,,780,0,Kansas Geological Survey / KCC,0
 KS,15-059-26196,Alexander BSP-AL15,Alexander,BSP-AL15,"BG-5, Inc.",059,Franklin,,38.451985,-95.112575,,,oil,active,well,,2012-08-15,2012-09-05,2012-10-19,,742,0,Kansas Geological Survey / KCC,0
 KS,15-059-26197,Groshong I-5,Groshong,I-5,"Four Corners Oil, LLC",059,Franklin,,38.73025,-95.150388,,,injection,active,swd,,2012-08-20,2013-04-30,2013-05-01,,956,0,Kansas Geological Survey / KCC,0
-KS,15-059-26198,SOUTH MCMILLEN I-4,SOUTH MCMILLEN,I-4,"Hughes Drilling Co, a General Partnership",059,Franklin,,38.679073,-95.161139,,,injection,active,swd,,,,,,827,0,Kansas Geological Survey / KCC,0
-KS,15-059-26199,SOUTH MCMILLEN I-5,SOUTH MCMILLEN,I-5,"Hughes Drilling Co, a General Partnership",059,Franklin,,38.679078,-95.162488,,,injection,active,swd,,,,,,806,0,Kansas Geological Survey / KCC,0
+KS,15-059-26198,South McMillen I-4,South McMillen,I-4,"Hughes Drilling Co, a General Partnership",059,Franklin,LELOUP,38.679073,-95.161139,,,injection,active,swd,,2012-08-22,2023-04-18,2023-04-18,,827,0,Kansas Geological Survey / KCC,0
+KS,15-059-26199,South McMillen I-5,South McMillen,I-5,"Hughes Drilling Co, a General Partnership",059,Franklin,LELOUP,38.679078,-95.162488,,,injection,active,swd,,2012-08-22,2023-04-14,2023-04-14,,806,0,Kansas Geological Survey / KCC,0
 KS,15-059-26201,Farmer I-2,Farmer,I-2,"L & P Enterprises, LLC",059,Franklin,,38.471852,-95.122555,,,other,dry,plug,,2012-08-23,2012-09-10,2012-09-14,2012-09-14,610,0,Kansas Geological Survey / KCC,0
 KS,15-059-26203,Alden WW-1,Alden,WW-1,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.656337,-95.104104,,,injection,active,swd,,2012-08-27,2014-02-03,2014-02-03,,700,0,Kansas Geological Survey / KCC,0
 KS,15-059-26204,ALDEN 19,ALDEN,19,L & A Energy LP,059,Franklin,,38.656714,-95.084442,,,oil,active,well,,2012-08-27,2012-10-05,2012-10-08,,688,0,Kansas Geological Survey / KCC,0
@@ -7263,7 +7263,7 @@ KS,15-059-26316,South Fiehler 50,South Fiehler,50,"R.T. Enterprises of Kansas, I
 KS,15-059-26317,Egidy BSP-EG14,Egidy,BSP-EG14,"BG-5, Inc.",059,Franklin,,38.476294,-95.115431,,,oil,plugged,plug,,2012-11-27,,,2023-08-02,760,0,Kansas Geological Survey / KCC,0
 KS,15-059-26323,WEST LIDIKAY 57,WEST LIDIKAY,57,L & A Energy LP,059,Franklin,,38.688708,-95.094062,,,injection,active,swd,,,,,,800,0,Kansas Geological Survey / KCC,0
 KS,15-059-26325,West Lidikay 63,West Lidikay,63,"TDR Construction, Inc.",059,Franklin,,38.689617,-95.096387,,,oil,plugged,plug,,2012-11-29,2013-11-29,2013-12-31,2016-10-28,820,0,Kansas Geological Survey / KCC,0
-KS,15-059-26326,WEST LIDIKAY 64,WEST LIDIKAY,64,L & A Energy LP,059,Franklin,,38.689642,-95.095252,,,injection,active,swd,,,,,,820,0,Kansas Geological Survey / KCC,0
+KS,15-059-26326,West Lidikay 64,West Lidikay,64,"TDR Construction, Inc.",059,Franklin,,38.689642,-95.095252,,,oil,active,well,,2012-11-29,2013-11-28,2013-12-31,,820,0,Kansas Geological Survey / KCC,0
 KS,15-059-26327,West Lidikay 65,West Lidikay,65,L & A Energy LP,059,Franklin,,38.689614,-95.094072,,,oil,active,well,,2012-11-29,2013-12-03,2013-12-31,,820,0,Kansas Geological Survey / KCC,0
 KS,15-059-26331,Egidy BSP-EG22,Egidy,BSP-EG22,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.476766,-95.114935,,,oil,active,well,,2012-12-03,2012-12-12,2013-01-11,,742,0,Kansas Geological Survey / KCC,0
 KS,15-059-26332,Egidy BSP-EG23,Egidy,BSP-EG23,"BG-5, Inc.",059,Franklin,PAOLA-RANTOUL,38.476777,-95.113807,,,oil,active,well,,2012-12-03,2012-12-10,2013-01-11,,736,0,Kansas Geological Survey / KCC,0
@@ -7774,7 +7774,7 @@ KS,15-059-27153,W. BROERS I-1,W. BROERS,I-1,"Hughes Drilling Co, a General Partn
 KS,15-059-27154,W. BROERS I-2,W. BROERS,I-2,"Hughes Drilling Co, a General Partnership",059,Franklin,LELOUP,38.683726,-95.166508,,,injection,active,swd,,2017-05-16,2017-07-13,2017-07-17,,793,0,Kansas Geological Survey / KCC,0
 KS,15-059-27155,W. BROERS I-3,W. BROERS,I-3,"Hughes Drilling Co, a General Partnership",059,Franklin,LELOUP,38.68475,-95.166489,,,injection,active,swd,,2017-05-16,2017-07-18,2017-07-20,,792,0,Kansas Geological Survey / KCC,0
 KS,15-059-27156,W. BROERS I-4,W. BROERS,I-4,"Hughes Drilling Co, a General Partnership",059,Franklin,LELOUP,38.686019,-95.16656,,,injection,active,swd,,2017-05-16,2017-07-24,2017-07-25,,740,0,Kansas Geological Survey / KCC,0
-KS,15-059-27157,MARK LEACH I-1,MARK LEACH,I-1,"Midstates Energy Operating, LLC",059,Franklin,NORWOOD,38.729489,-95.205969,,,injection,active,swd,,,2017-01-18,2017-01-18,,799,0,Kansas Geological Survey / KCC,0
+KS,15-059-27157,MARK LEACH I-1,MARK LEACH,I-1,"Midstates Energy Operating, LLC",059,Franklin,NORWOOD,38.729489,-95.205969,,,oil,active,well,,2017-10-10,2017-11-07,2017-11-08,,799,0,Kansas Geological Survey / KCC,0
 KS,15-059-27158,MARK LEACH I-2,MARK LEACH,I-2,"Midstates Energy Operating, LLC",059,Franklin,NORWOOD,38.728599,-95.205998,,,injection,active,swd,,2017-10-10,2017-11-09,2017-11-10,,780,0,Kansas Geological Survey / KCC,0
 KS,15-059-27159,RUSSELL LEACH I-1,RUSSELL LEACH,I-1,"Midstates Energy Operating, LLC",059,Franklin,NORWOOD,38.72897,-95.202998,,,oil,active,well,,2017-10-10,2017-11-08,2017-11-09,,791,0,Kansas Geological Survey / KCC,0
 KS,15-059-27160,SPENCER I-3,SPENCER,I-3,Miami County Production LLC,059,Franklin,PAOLA-RANTOUL,38.51536,-95.12309,,,injection,active,swd,,2017-10-30,2017-10-30,2017-11-01,,760,0,Kansas Geological Survey / KCC,0
@@ -7829,8 +7829,8 @@ KS,15-059-27242,DEMPSAY KOI-6,DEMPSAY,KOI-6,Utah Oil LLC,059,Franklin,PAOLA-RANT
 KS,15-059-27252,NORTH HOEHN I-9,NORTH HOEHN,I-9,Justin Energy Corporation,059,Franklin,PAOLA-RANTOUL,38.65083,-95.108904,,,injection,active,swd,,2020-01-08,2020-01-22,2020-01-23,,698,0,Kansas Geological Survey / KCC,0
 KS,15-059-27253,NORTH HOEHN 16,NORTH HOEHN,16,Justin Energy Corporation,059,Franklin,PAOLA-RANTOUL,38.651275,-95.108376,,,oil,active,well,,2020-01-08,2020-01-21,2020-01-23,,684,0,Kansas Geological Survey / KCC,0
 KS,15-059-27265,REVEY 15,REVEY,15,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.710122,-95.114247,,,oil,active,well,,2020-04-28,2020-09-09,2020-09-17,,800,0,Kansas Geological Survey / KCC,0
-KS,15-059-27267,MAUSLEIN I-1,MAUSLEIN,I-1,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.671878,-95.100014,,,injection,active,swd,,2020-10-13,2020-10-19,2020-11-09,,740,0,Kansas Geological Survey / KCC,0
-KS,15-059-27268,MAUSLEIN I-2,MAUSLEIN,I-2,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.667335,-95.099566,,,injection,active,swd,,2020-10-13,2020-11-05,2020-11-09,,720,0,Kansas Geological Survey / KCC,0
+KS,15-059-27267,MAUSLEIN I-1,MAUSLEIN,I-1,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.671889,-95.100014,,,injection,active,swd,,2020-10-13,2020-10-19,2020-11-09,,740,0,Kansas Geological Survey / KCC,0
+KS,15-059-27268,MAUSLEIN I-2,MAUSLEIN,I-2,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.667338,-95.099531,,,injection,active,swd,,2020-10-13,2020-11-05,2020-11-09,,720,0,Kansas Geological Survey / KCC,0
 KS,15-059-27269,WISEMAN 3,WISEMAN,3,L & A Energy LP,059,Franklin,BALDWIN,38.71557,-95.129842,,,oil,active,well,,2020-12-11,2021-01-18,2021-01-22,,940,0,Kansas Geological Survey / KCC,0
 KS,15-059-27270,WISEMAN 14,WISEMAN,14,L & A Energy LP,059,Franklin,BALDWIN,38.715611,-95.128616,,,oil,active,well,,2020-12-11,2021-10-14,2021-10-15,,940,0,Kansas Geological Survey / KCC,0
 KS,15-059-27277,WISEMAN 4,WISEMAN,4,L & A Energy LP,059,Franklin,BALDWIN,38.714612,-95.129836,,,oil,active,well,,2020-12-14,2021-01-20,2021-01-22,,920,0,Kansas Geological Survey / KCC,0
@@ -7838,7 +7838,7 @@ KS,15-059-27280,NORTH HOEHN 10,NORTH HOEHN,10,Justin Energy Corporation,059,Fran
 KS,15-059-27281,NORTH HOEHN I-10,NORTH HOEHN,I-10,Justin Energy Corporation,059,Franklin,PAOLA-RANTOUL,38.649107,-95.106989,,,injection,active,swd,,2021-01-13,2021-03-31,2021-04-01,,700,0,Kansas Geological Survey / KCC,0
 KS,15-059-27282,WISEMAN 2,WISEMAN,2,L & A Energy LP,059,Franklin,BALDWIN,38.716506,-95.129792,,,oil,active,well,,2021-01-22,2021-03-05,2021-03-24,,920,0,Kansas Geological Survey / KCC,0
 KS,15-059-27283,WISEMAN 13,WISEMAN,13,L & A Energy LP,059,Franklin,BALDWIN,38.71468,-95.128631,,,oil,active,well,,2021-01-22,2021-03-08,2021-03-30,,920,0,Kansas Geological Survey / KCC,0
-KS,15-059-27284,WISEMAN I-1,WISEMAN,I-1,L & A Energy LP,059,Franklin,BALDWIN,38.715096,-95.129236,,,injection,active,swd,,2021-01-22,2021-01-22,2021-03-03,,920,0,Kansas Geological Survey / KCC,0
+KS,15-059-27284,WISEMAN I-1,WISEMAN,I-1,L & A Energy LP,059,Franklin,BALDWIN,38.715096,-95.129236,,,injection,active,swd,,2021-01-22,2021-01-22,2021-03-03,,940,0,Kansas Geological Survey / KCC,0
 KS,15-059-27285,WISEMAN I-2,WISEMAN,I-2,L & A Energy LP,059,Franklin,BALDWIN,38.714252,-95.129609,,,injection,active,swd,,2021-01-22,2021-10-06,2021-10-08,,920,0,Kansas Geological Survey / KCC,0
 KS,15-059-27286,WISEMAN I-3,WISEMAN,I-3,L & A Energy LP,059,Franklin,BALDWIN,38.716022,-95.129179,,,injection,active,swd,,2021-01-22,2021-09-29,2021-10-01,,920,0,Kansas Geological Survey / KCC,0
 KS,15-059-27287,WISEMAN 1,WISEMAN,1,L & A Energy LP,059,Franklin,BALDWIN,38.713736,-95.129623,,,oil,active,well,,2021-01-22,2021-09-28,2021-10-01,,940,0,Kansas Geological Survey / KCC,0
@@ -7862,13 +7862,14 @@ KS,15-059-27312,NOE 6-W,NOE,6-W,Superior Oilfield Services LLC,059,Franklin,PAOL
 KS,15-059-27315,NOE 7-W,NOE,7-W,Superior Oilfield Services LLC,059,Franklin,PAOLA-RANTOUL,38.517929,-95.107055,,,injection,active,swd,,2021-10-27,2021-11-02,2021-11-08,,720,0,Kansas Geological Survey / KCC,0
 KS,15-059-27316,SOUTH BECKMEYER I-63,SOUTH BECKMEYER,I-63,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.695889,-95.094807,,,injection,active,swd,,2021-12-02,2022-03-03,2022-03-04,,780,0,Kansas Geological Survey / KCC,0
 KS,15-059-27317,JONES 7,JONES,7,Utah Oil LLC,059,Franklin,PAOLA-RANTOUL,38.565071,-95.121558,,,oil,active,well,,2021-12-14,2022-06-16,2022-06-27,,636,0,Kansas Geological Survey / KCC,0
-KS,15-059-27318,BROERS-ZG 1,BROERS-ZG,1,"Groshong Oil, LLC",059,Franklin,BALDWIN,38.731929,-95.149696,,,oil,active,well,,2022-02-28,2022-07-01,2022-07-08,,882,0,Kansas Geological Survey / KCC,0
+KS,15-059-27318,BROERS-ZG 1,BROERS-ZG,1,"Groshong Oil, LLC",059,Franklin,,38.731929,-95.149696,,,injection,active,swd,,,2024-04-01,2024-04-01,,882,0,Kansas Geological Survey / KCC,1
 KS,15-059-27319,BROERS-ZG 2,BROERS-ZG,2,"Groshong Oil, LLC",059,Franklin,BALDWIN,38.734881,-95.151521,,,oil,active,well,,2022-02-28,2022-07-12,2022-08-22,,888,0,Kansas Geological Survey / KCC,0
 KS,15-059-27320,WISEMAN 17,WISEMAN,17,L & A Energy LP,059,Franklin,BALDWIN,38.718395,-95.12856,,,oil,active,well,,2022-03-03,2022-03-17,2022-03-28,,940,0,Kansas Geological Survey / KCC,0
 KS,15-059-27322,SOUTH BECKMEYER 73,SOUTH BECKMEYER,73,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.695432,-95.094207,,,oil,active,well,,2022-03-03,2022-04-18,2022-04-19,,780,0,Kansas Geological Survey / KCC,0
 KS,15-059-27323,WISEMAN 16,WISEMAN,16,L & A Energy LP,059,Franklin,BALDWIN,38.717434,-95.128589,,,oil,active,well,,2022-03-04,2022-03-08,2022-03-09,,960,0,Kansas Geological Survey / KCC,0
 KS,15-059-27328,WISEMAN 27,WISEMAN,27,L & A Energy LP,059,Franklin,BALDWIN,38.718376,-95.127365,,,oil,active,well,,2022-03-28,2022-04-01,2022-04-05,,960,0,Kansas Geological Survey / KCC,0
 KS,15-059-27329,WISEMAN 18,WISEMAN,18,L & A Energy LP,059,Franklin,BALDWIN,38.719378,-95.128594,,,oil,active,well,,2022-03-30,2022-03-31,2022-04-01,,920,0,Kansas Geological Survey / KCC,0
+KS,15-059-27330,WISEMAN 6,WISEMAN,6,"TDR Construction, Inc.",059,Franklin,BALDWIN,38.718437,-95.129818,,,oil,active,well,,2022-04-01,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-059-27331,WISEMAN 26,WISEMAN,26,L & A Energy LP,059,Franklin,BALDWIN,38.717453,-95.127384,,,oil,active,well,,2022-04-01,2022-04-05,2022-04-06,,940,0,Kansas Geological Survey / KCC,0
 KS,15-059-27332,WISEMAN 20,WISEMAN,20,L & A Energy LP,059,Franklin,BALDWIN,38.721352,-95.128581,,,oil,active,well,,2022-04-01,2022-04-07,2022-04-08,,900,0,Kansas Geological Survey / KCC,0
 KS,15-059-27336,WISEMAN 19,WISEMAN,19,L & A Energy LP,059,Franklin,BALDWIN,38.7203,-95.128554,,,oil,active,well,,2022-04-01,2022-04-06,2022-04-07,,920,0,Kansas Geological Survey / KCC,0
@@ -7953,12 +7954,12 @@ KS,15-059-27495,JAMES BAKER I-2,JAMES BAKER,I-2,"RH Capital-Beets, LLC",059,Fran
 KS,15-059-27496,JAMES BAKER WSW,JAMES BAKER,WSW,"RH Capital-Beets, LLC",059,Franklin,NORWOOD,38.720491,-95.204561,,,water_supply,active,ws,,2025-04-24,2025-05-06,2025-06-15,,1270,0,Kansas Geological Survey / KCC,1
 KS,15-059-27497,JAMES BAKER I-1,JAMES BAKER,I-1,"RH Capital-Beets, LLC",059,Franklin,NORWOOD,38.719507,-95.20362,,,injection,active,swd,,2025-04-24,2025-05-05,2025-06-15,,732,0,Kansas Geological Survey / KCC,1
 KS,15-059-27498,REINKE KOI-8,REINKE,KOI-8,Utah Oil LLC,059,Franklin,PAOLA-RANTOUL,38.561698,-95.127911,,,injection,active,swd,,2025-05-27,2025-07-07,2025-07-15,,768,0,Kansas Geological Survey / KCC,1
-KS,15-059-27499,REVEY 25,REVEY,25,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.716304,-95.116855,,,oil,inactive,well,,2025-05-27,2025-07-16,2025-07-17,,820,0,Kansas Geological Survey / KCC,1
-KS,15-059-27503,REVEY 51,REVEY,51,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.714495,-95.118153,,,oil,inactive,well,,2025-05-27,2025-07-28,2025-07-29,,820,0,Kansas Geological Survey / KCC,1
+KS,15-059-27499,REVEY 25,REVEY,25,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.716304,-95.116855,,,oil,active,well,,2025-05-27,2025-07-16,2025-07-17,,820,0,Kansas Geological Survey / KCC,1
+KS,15-059-27503,REVEY 51,REVEY,51,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.714495,-95.118153,,,oil,active,well,,2025-05-27,2025-07-28,2025-07-29,,820,0,Kansas Geological Survey / KCC,1
 KS,15-059-27508,REVEY 54,REVEY,54,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.713589,-95.118154,,,oil,active,well,,2025-05-27,2025-07-22,2025-07-23,,820,0,Kansas Geological Survey / KCC,1
-KS,15-059-27509,REVEY 48,REVEY,48,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.715401,-95.118152,,,oil,inactive,well,,2025-05-27,2025-07-29,2025-07-30,,820,0,Kansas Geological Survey / KCC,1
-KS,15-059-27510,REVEY 45,REVEY,45,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.716307,-95.118151,,,oil,inactive,well,,2025-07-14,2025-07-17,2025-07-18,,820,0,Kansas Geological Survey / KCC,1
-KS,15-059-27511,REVEY 26,REVEY,26,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.715398,-95.116856,,,oil,inactive,well,,2025-07-14,2025-07-18,2025-07-22,,820,0,Kansas Geological Survey / KCC,1
+KS,15-059-27509,REVEY 48,REVEY,48,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.715401,-95.118152,,,oil,active,well,,2025-05-27,2025-07-29,2025-07-30,,820,0,Kansas Geological Survey / KCC,1
+KS,15-059-27510,REVEY 45,REVEY,45,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.716307,-95.118151,,,oil,active,well,,2025-07-14,2025-07-17,2025-07-18,,820,0,Kansas Geological Survey / KCC,1
+KS,15-059-27511,REVEY 26,REVEY,26,"Southern Sky Energy, LLC",059,Franklin,PAOLA-RANTOUL,38.715398,-95.116856,,,oil,active,well,,2025-07-14,2025-07-18,2025-07-22,,820,0,Kansas Geological Survey / KCC,1
 KS,15-059-27512,COONS 14B,COONS,14B,"TDR Construction, Inc.",059,Franklin,,38.704347,-95.106868,,,oil,active,well,,2025-07-16,2026-04-06,2026-04-07,,800,0,Kansas Geological Survey / KCC,1
 KS,15-059-27513,DUFFY 1B,DUFFY,1B,"TDR Construction, Inc.",059,Franklin,,38.701857,-95.104496,,,oil,active,well,,2025-07-16,2026-04-09,2026-04-13,,820,0,Kansas Geological Survey / KCC,1
 KS,15-059-27514,DUFFY 6T,DUFFY,6T,"TDR Construction, Inc.",059,Franklin,PAOLA-RANTOUL,38.700453,-95.104081,,,injection,active,swd,,2025-07-16,2026-04-08,2026-04-09,,860,0,Kansas Geological Survey / KCC,1
@@ -8002,14 +8003,14 @@ KS,15-059-27552,MOLDENHAUER 29 TDR,MOLDENHAUER,29 TDR,"TDR Construction, Inc.",0
 KS,15-059-27553,MOLDENHAUER 30 TDR,MOLDENHAUER,30 TDR,"TDR Construction, Inc.",059,Franklin,PAOLA-RANTOUL,38.707734,-95.10641,,,unknown,permit,well,,2026-05-07,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-059-27554,MOLDENHAUER 31 TDR,MOLDENHAUER,31 TDR,"TDR Construction, Inc.",059,Franklin,PAOLA-RANTOUL,38.70773,-95.105254,,,unknown,permit,well,,2026-05-07,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-059-27555,MAUSLEIN LA-2,MAUSLEIN,LA-2,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.669615,-95.093775,,,oil,active,well,,2026-05-11,2026-05-26,2026-05-27,,760,0,Kansas Geological Survey / KCC,1
-KS,15-059-27556,COUGHENOUR LA-2,COUGHENOUR,LA-2,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.682715,-95.076101,,,oil,inactive,well,,2026-05-14,2026-05-27,2026-06-12,,800,0,Kansas Geological Survey / KCC,1
-KS,15-059-27557,COUGHENOUR LA-3,COUGHENOUR,LA-3,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.681824,-95.077247,,,oil,inactive,well,,2026-05-14,2026-06-12,2026-06-15,,820,0,Kansas Geological Survey / KCC,1
+KS,15-059-27556,COUGHENOUR LA-2,COUGHENOUR,LA-2,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.682715,-95.076101,,,oil,active,well,,2026-05-14,2026-05-27,2026-06-12,,800,0,Kansas Geological Survey / KCC,1
+KS,15-059-27557,COUGHENOUR LA-3,COUGHENOUR,LA-3,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.681824,-95.077247,,,oil,active,well,,2026-05-14,2026-06-12,2026-06-15,,820,0,Kansas Geological Survey / KCC,1
 KS,15-059-27558,WISEMAN 505,WISEMAN,505,L & A Energy LP,059,Franklin,BALDWIN,38.723571,-95.124328,,,unknown,permit,well,,2026-05-14,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-059-27559,WISEMAN 52,WISEMAN,52,L & A Energy LP,059,Franklin,BALDWIN,38.722665,-95.124329,,,unknown,permit,well,,2026-05-18,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-059-27560,WISEMAN 525,WISEMAN,525,L & A Energy LP,059,Franklin,BALDWIN,38.722668,-95.125486,,,unknown,permit,well,,2026-05-18,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-059-27561,WISEMAN I-50,WISEMAN,I-50,L & A Energy LP,059,Franklin,BALDWIN,38.723119,-95.124907,,,unknown,permit,well,,2026-05-18,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-059-27562,WISEMAN I-51,WISEMAN,I-51,L & A Energy LP,059,Franklin,BALDWIN,38.723116,-95.12375,,,unknown,permit,well,,2026-05-18,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-059-27563,COUGHENOUR LA-1,COUGHENOUR,LA-1,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.683637,-95.077266,,,oil,inactive,well,,2026-05-18,2026-06-15,2026-06-16,,820,0,Kansas Geological Survey / KCC,1
+KS,15-059-27563,COUGHENOUR LA-1,COUGHENOUR,LA-1,L & A Energy LP,059,Franklin,PAOLA-RANTOUL,38.683637,-95.077266,,,oil,active,well,,2026-05-18,2026-06-15,2026-06-16,,820,0,Kansas Geological Survey / KCC,1
 KS,15-059-27564,BLUNK KOI-1,BLUNK,KOI-1,Utah Oil LLC,059,Franklin,PAOLA-RANTOUL,38.569331,-95.125243,,,injection,inactive,swd,,2026-05-18,2026-07-03,2026-07-09,,515,0,Kansas Geological Survey / KCC,1
 KS,15-059-27565,JONES 10,JONES,10,Utah Oil LLC,059,Franklin,PAOLA-RANTOUL,38.564811,-95.128535,,,unknown,permit,well,,2026-05-22,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-059-70002,HAYS 24-W,HAYS,24-W,Kramer Oil Field Service Inc,059,Franklin,,38.637436,-95.10641,,,unknown,plugged,plug,,,,,1998-02-11,550,0,Kansas Geological Survey / KCC,0

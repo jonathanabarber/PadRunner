@@ -906,7 +906,7 @@ KS,15-107-19845,HARVEY OW-3,HARVEY,OW-3,"Bobcat Oilfield Service, Inc.",107,Linn
 KS,15-107-19846,HARVEY OW-5,HARVEY,OW-5,"Bobcat Oilfield Service, Inc.",107,Linn,,38.331297,-94.889059,,,oil,active,well,,,,1963-12-31,,325,0,Kansas Geological Survey / KCC,0
 KS,15-107-19847,HARVEY OW-6,HARVEY,OW-6,"Bobcat Oilfield Service, Inc.",107,Linn,,38.331929,-94.889039,,,oil,active,well,,,,1963-12-31,,325,0,Kansas Geological Survey / KCC,0
 KS,15-107-19848,HARVEY OW-7,HARVEY,OW-7,"Bobcat Oilfield Service, Inc.",107,Linn,,38.332415,-94.889054,,,oil,plugged,plug,,,,1963-12-31,2011-05-10,325,0,Kansas Geological Survey / KCC,0
-KS,15-107-19849,Harvey OW-8,Harvey,OW-8,"Bobcat Oilfield Service, Inc.",107,Linn,,38.332834,-94.885615,,,oil,plugged,plug,,,,1963-12-31,2013-07-09,300,0,Kansas Geological Survey / KCC,0
+KS,15-107-19849,HARVEY OW-8,HARVEY,OW-8,"Bobcat Oilfield Service, Inc.",107,Linn,,38.33283,-94.885755,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-19850,HARVEY OW-9,HARVEY,OW-9,"Bobcat Oilfield Service, Inc.",107,Linn,,38.331406,-94.884147,,,oil,plugged,plug,,,,1963-12-31,2011-05-10,325,0,Kansas Geological Survey / KCC,0
 KS,15-107-19851,HARVEY 9,HARVEY,9,"Bobcat Oilfield Service, Inc.",107,Linn,,38.331515,-94.890463,,,injection,plugged,plug,,,,,2011-05-09,325,0,Kansas Geological Survey / KCC,0
 KS,15-107-19852,HILL H-1,HILL,H-1,Peterson Oil Co LLC,107,Linn,CENTERVILLE,38.234415,-94.982169,,,injection,active,swd,,,,,,546,0,Kansas Geological Survey / KCC,0
@@ -1017,8 +1017,8 @@ KS,15-107-19959,U-KAN (SIGHT) OW-1,U-KAN (SIGHT),OW-1,"Bobcat Oilfield Service, 
 KS,15-107-19960,EASTWOOD 16,EASTWOOD,16,"D & L Services, Inc.",107,Linn,,38.222338,-94.959466,,,oil,active,well,,,,1984-01-01,,495,0,Kansas Geological Survey / KCC,0
 KS,15-107-19961,Woirhaye OW-1,Woirhaye,OW-1,Town Oil Company Inc.,107,Linn,,38.344175,-94.943912,,,oil,plugged,plug,,,,,2013-07-02,615,0,Kansas Geological Survey / KCC,0
 KS,15-107-19962,JAYHAWK-LINN HIGH SCHOOL JLN 01,JAYHAWK-LINN HIGH SCHOOL,JLN 01,,107,Linn,,38.132226,-94.830373,,,gas,plugged,plug,,,,,2012-03-06,501,0,Kansas Geological Survey / KCC,0
-KS,15-107-19963,WOLLARD A 4,WOLLARD A,4,Palmer Clint,107,Linn,,38.291598,-94.999205,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-107-19964,WOLLARD A 3,WOLLARD A,3,Palmer Clint,107,Linn,,38.292523,-94.99562,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-107-19963,WOLLARD A 4,WOLLARD A,4,Palmer Clint,107,Linn,,38.291598,-94.999205,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-107-19964,WOLLARD A 3,WOLLARD A,3,Palmer Clint,107,Linn,,38.292523,-94.99562,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-19965,WOLLARD A 2,WOLLARD A,2,Palmer Clint,107,Linn,,38.289759,-95.014148,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-19966,Polhamus Old well #1,Polhamus,Old well #1,Town Oil Company Inc.,107,Linn,,38.342,-94.946685,,,oil,plugged,plug,,,,,2016-09-27,640,0,Kansas Geological Survey / KCC,0
 KS,15-107-19967,Shinkle Old Well #1,Shinkle,Old Well #1,Town Oil Company Inc.,107,Linn,,38.34016,-94.944876,,,oil,plugged,plug,,,,,2016-09-27,640,0,Kansas Geological Survey / KCC,0
@@ -1141,7 +1141,7 @@ KS,15-107-20086,BAKER H-12,BAKER,H-12,"MORAY OIL COMPANY, INC.",107,Linn,,38.334
 KS,15-107-20087,North Baker J-6,North Baker,J-6,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.335275,-94.892647,,,oil,active,well,,1969-11-19,,,,276,0,Kansas Geological Survey / KCC,0
 KS,15-107-20088,North Baker H-6,North Baker,H-6,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.335281,-94.894181,,,oil,plugged,plug,,1969-11-21,,,2013-07-31,296,0,Kansas Geological Survey / KCC,0
 KS,15-107-20089,North Baker F-6,North Baker,F-6,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.335277,-94.895823,,,oil,plugged,plug,,1969-11-21,,,2013-07-31,300,0,Kansas Geological Survey / KCC,0
-KS,15-107-20090,BAKER R 6,BAKER,R 6,"Bobcat Oilfield Service, Inc.",107,Linn,,38.335249,-94.886512,,,oil,active,well,,,2013-02-05,2013-02-05,,314,0,Kansas Geological Survey / KCC,0
+KS,15-107-20090,BAKER R-6,BAKER,R-6,"Bobcat Oilfield Service, Inc.",107,Linn,,38.335249,-94.886512,,,injection,active,swd,,,,,,314,0,Kansas Geological Survey / KCC,0
 KS,15-107-20091,BAKER P-6,BAKER,P-6,"Bobcat Oilfield Service, Inc.",107,Linn,,38.335253,-94.888042,,,oil,plugged,plug,,1969-11-21,,,2012-09-25,332,0,Kansas Geological Survey / KCC,0
 KS,15-107-20092,North Baker F-4,North Baker,F-4,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.336537,-94.89571,,,injection,active,swd,,,,,,295,0,Kansas Geological Survey / KCC,0
 KS,15-107-20093,BAKER N-4,BAKER,N-4,"Bobcat Oilfield Service, Inc.",107,Linn,,38.336517,-94.889578,,,oil,plugged,plug,,1969-11-24,,,2012-09-25,306,0,Kansas Geological Survey / KCC,0
@@ -1162,11 +1162,11 @@ KS,15-107-20107,BAKER T-6,BAKER,T-6,"Bobcat Oilfield Service, Inc.",107,Linn,,38
 KS,15-107-20108,BAKER T-2,BAKER,T-2,"Bobcat Oilfield Service, Inc.",107,Linn,,38.33769,-94.8851,,,oil,plugged,plug,,1969-12-01,,,2016-05-25,317,0,Kansas Geological Survey / KCC,0
 KS,15-107-20109,BAKER R-2,BAKER,R-2,"Bobcat Oilfield Service, Inc.",107,Linn,,38.337666,-94.886501,,,oil,plugged,plug,,1969-12-01,,,2013-08-01,340,0,Kansas Geological Survey / KCC,0
 KS,15-107-20110,BAKER T-4,BAKER,T-4,"Bobcat Oilfield Service, Inc.",107,Linn,,38.336451,-94.884973,,,oil,active,well,,1969-12-01,,,,318,0,Kansas Geological Survey / KCC,0
-KS,15-107-20111,BAKER X-2,BAKER,X-2,"Bobcat Oilfield Service, Inc.",107,Linn,,38.337697,-94.882262,,,injection,plugged,plug,,,,,2012-10-08,272,0,Kansas Geological Survey / KCC,0
+KS,15-107-20111,BAKER X-2,BAKER,X-2,"MORAY OIL CO., INC.",107,Linn,,38.337697,-94.882262,,,oil,active,well,,1969-12-01,,,,300,0,Kansas Geological Survey / KCC,0
 KS,15-107-20112,BAKER X-4,BAKER,X-4,"Bobcat Oilfield Service, Inc.",107,Linn,,38.336438,-94.881905,,,oil,plugged,plug,,1969-12-01,,,2013-07-30,294,0,Kansas Geological Survey / KCC,0
 KS,15-107-20113,BAKER V-4 was Y-4,BAKER,V-4 was Y-4,"Bobcat Oilfield Service, Inc.",107,Linn,,38.336445,-94.883439,,,oil,active,well,,1969-12-01,,,,293,0,Kansas Geological Survey / KCC,0
-KS,15-107-20114,BAKER V-2,BAKER,V-2,"Bobcat Oilfield Service, Inc.",107,Linn,,38.337648,-94.883629,,,injection,plugged,plug,,,,,2012-10-08,304,0,Kansas Geological Survey / KCC,0
-KS,15-107-20115,BAKER X-6,BAKER,X-6,"Bobcat Oilfield Service, Inc.",107,Linn,,38.335379,-94.882031,,,injection,plugged,plug,,,,,2012-10-08,298,0,Kansas Geological Survey / KCC,0
+KS,15-107-20114,BAKER V-2,BAKER,V-2,"MORAY OIL COMPANY, INC.",107,Linn,,38.337648,-94.883629,,,gas,active,well,,1969-12-01,,,,300,0,Kansas Geological Survey / KCC,0
+KS,15-107-20115,BAKER X-6,BAKER,X-6,"MORAY OIL CO., INC.",107,Linn,,38.335379,-94.882031,,,oil,active,well,,1969-12-01,,,,300,0,Kansas Geological Survey / KCC,0
 KS,15-107-20116,BAKER V-6,BAKER,V-6,"MORAY OIL COMPANY, INC.",107,Linn,,38.335212,-94.883548,,,oil,active,well,,1969-12-01,,,,300,0,Kansas Geological Survey / KCC,0
 KS,15-107-20117,Snyder R-14,Snyder,R-14,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.330448,-94.886613,,,injection,plugged,plug,,,,,2012-10-03,323,0,Kansas Geological Survey / KCC,0
 KS,15-107-20118,SNYDER R-16,SNYDER,R-16,"Bobcat Oilfield Service, Inc.",107,Linn,,38.32922,-94.886532,,,oil,active,well,,1969-12-02,,,,320,0,Kansas Geological Survey / KCC,0
@@ -1216,15 +1216,15 @@ KS,15-107-20161,LIGHT L-24,LIGHT,L-24,"MORAY OIL COMPANY, INC.",107,Linn,,38.327
 KS,15-107-20162,SNYDER T-16,SNYDER,T-16,"Bobcat Oilfield Service, Inc.",107,Linn,,38.32922,-94.884964,,,oil,active,well,,1969-12-18,,,,331,0,Kansas Geological Survey / KCC,0
 KS,15-107-20163,Snyder X-14,Snyder,X-14,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.330448,-94.881981,,,injection,plugged,plug,,,,,2012-10-04,331,0,Kansas Geological Survey / KCC,0
 KS,15-107-20164,Snyder V-14,Snyder,V-14,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.330428,-94.883462,,,injection,plugged,plug,,,,,2013-09-11,327,0,Kansas Geological Survey / KCC,0
-KS,15-107-20165,Snyder T-14,Snyder,T-14,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.330431,-94.885048,,,injection,plugged,plug,,,,,2012-10-04,327,0,Kansas Geological Survey / KCC,0
+KS,15-107-20165,SNYDER T-14,SNYDER,T-14,"MORAY OIL COMPANY, INC.",107,Linn,,38.330431,-94.885048,,,oil,active,well,,1969-12-18,,,,300,0,Kansas Geological Survey / KCC,0
 KS,15-107-20166,SNYDER V-16,SNYDER,V-16,"Bobcat Oilfield Service, Inc.",107,Linn,,38.32922,-94.883413,,,oil,active,well,,1969-12-18,,,,332,0,Kansas Geological Survey / KCC,0
 KS,15-107-20167,SNYDER X-16,SNYDER,X-16,"Bobcat Oilfield Service, Inc.",107,Linn,,38.32922,-94.881862,,,oil,active,well,,1969-12-29,,,,333,0,Kansas Geological Survey / KCC,0
-KS,15-107-20168,Snyder T-18,Snyder,T-18,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.328031,-94.885099,,,injection,plugged,plug,,,,,2012-10-03,326,0,Kansas Geological Survey / KCC,0
+KS,15-107-20168,SNYDER T-18,SNYDER,T-18,"MORAY OIL COMPANY, INC.",107,Linn,,38.328031,-94.885099,,,oil,active,well,,1969-12-29,,,,300,0,Kansas Geological Survey / KCC,0
 KS,15-107-20169,MCCANN N-8,MCCANN,N-8,"MORAY OIL CO., INC.",107,Linn,,38.334655,-94.885767,,,oil,active,well,,1969-12-23,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-20170,MCCANN P-8,MCCANN,P-8,"MORAY OIL COMPANY, INC.",107,Linn,,38.334655,-94.885767,,,oil,active,well,,1969-12-23,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-20171,MCCANN P-10,MCCANN,P-10,"MORAY OIL COMPANY, INC.",107,Linn,,38.334655,-94.885767,,,oil,active,well,,1969-12-23,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-20172,SNYDER V-18,SNYDER,V-18,"MORAY OIL COMPANY, INC.",107,Linn,,38.328048,-94.883561,,,oil,active,well,,1969-12-29,,,,300,0,Kansas Geological Survey / KCC,0
-KS,15-107-20173,Snyder X-18,Snyder,X-18,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.328048,-94.881996,,,injection,plugged,plug,,,,,2012-10-03,309,0,Kansas Geological Survey / KCC,0
+KS,15-107-20173,SNYDER X-18,SNYDER,X-18,"MORAY OIL COMPANY, INC.",107,Linn,,38.328048,-94.881996,,,oil,active,well,,1969-12-29,,,,300,0,Kansas Geological Survey / KCC,0
 KS,15-107-20177,MCCANN R-8,MCCANN,R-8,"MORAY OIL COMPANY, INC.",107,Linn,,38.334655,-94.885767,,,oil,active,well,,1969-12-29,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-20178,MCCANN T-8,MCCANN,T-8,"MORAY OIL COMPANY, INC.",107,Linn,,38.334655,-94.885767,,,oil,active,well,,1969-12-29,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-20179,MCCANN V-8,MCCANN,V-8,"MORAY OIL COMPANY, INC.",107,Linn,,38.334655,-94.885767,,,oil,active,well,,1969-12-29,,,,,0,Kansas Geological Survey / KCC,0
@@ -1281,7 +1281,7 @@ KS,15-107-20229,BURNETT N-4,BURNETT,N-4,"MORAY OIL CO., INC.",107,Linn,,38.34192
 KS,15-107-20230,CROXTON 6-B,CROXTON,6-B,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.342493,-94.8985,,,oil,plugged,plug,,,,,2003-10-23,290,0,Kansas Geological Survey / KCC,0
 KS,15-107-20231,CROXTON 8-B,CROXTON,8-B,"Bobcat Oilfield Service, Inc.",107,Linn,,38.34255,-94.898753,,,oil,active,well,,1970-05-08,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-20232,CROXTON 8-D,CROXTON,8-D,"MORAY OIL CO., INC.",107,Linn,,38.34191,-94.894991,,,oil,active,well,,1970-05-08,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-107-20233,KLAWONN F-8,KLAWONN,F-8,"Bobcat Oilfield Service, Inc.",107,Linn,,38.342537,-94.895685,,,injection,plugged,plug,,,,,2003-10-15,,0,Kansas Geological Survey / KCC,0
+KS,15-107-20233,KLAWONN-CROXTON 8-F,KLAWONN-CROXTON,8-F,"Bobcat Oilfield Service, Inc.",107,Linn,,38.342537,-94.895685,,,oil,active,well,,1970-05-08,,,,266,0,Kansas Geological Survey / KCC,0
 KS,15-107-20234,CROXTON 8-H,CROXTON,8-H,"MORAY OIL CO., INC.",107,Linn,,38.34191,-94.894991,,,oil,active,well,,1970-05-08,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-20235,CROXTON 8-J,CROXTON,8-J,"MORAY OIL CO., INC.",107,Linn,,38.34191,-94.894991,,,oil,active,well,,1970-05-08,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-20236,CROXTON 8-L,CROXTON,8-L,"MORAY OIL CO., INC.",107,Linn,,38.34191,-94.894991,,,oil,active,well,,1970-05-08,,,,,0,Kansas Geological Survey / KCC,0
@@ -1374,7 +1374,7 @@ KS,15-107-20323,STROUP 31B4,STROUP,31B4,"MORAY OIL COMPANY, INC.",107,Linn,,38.3
 KS,15-107-20324,STROUP 31B6,STROUP,31B6,"MORAY OIL COMPANY, INC.",107,Linn,,38.348531,-94.900364,,,oil,plugged,plug,,1971-01-28,,,1997-11-12,256,0,Kansas Geological Survey / KCC,0
 KS,15-107-20325,STROUP 31D2,STROUP,31D2,"MORAY OIL COMPANY, INC.",107,Linn,,38.346125,-94.906511,,,oil,active,well,,1971-01-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-20326,STROUP 31D6,STROUP,31D6,"MORAY OIL COMPANY, INC.",107,Linn,,38.348534,-94.901898,,,oil,plugged,plug,,1971-01-28,,,1997-11-12,300,0,Kansas Geological Survey / KCC,0
-KS,15-107-20327,STROUP 31 F 4,STROUP,31 F 4,KCC Fee Fund Plug,107,Linn,,38.347328,-94.903437,,,injection,plugged,plug,,,,,1997-11-05,300,0,Kansas Geological Survey / KCC,0
+KS,15-107-20327,STROUP 31F4,STROUP,31F4,"MORAY OIL COMPANY, INC.",107,Linn,,38.347328,-94.903437,,,oil,plugged,plug,,1971-01-28,,,1997-11-05,300,0,Kansas Geological Survey / KCC,0
 KS,15-107-20328,STROUP 31F6,STROUP,31F6,"MORAY OIL COMPANY, INC.",107,Linn,,38.348536,-94.903432,,,oil,plugged,plug,,1971-01-28,,,1997-11-12,287,0,Kansas Geological Survey / KCC,0
 KS,15-107-20329,HOLT 1,HOLT,1,BERNARD R HOLT,107,Linn,,38.149835,-94.65409,,,gas,active,well,,1971-01-28,1971-01-22,1971-02-08,,190,0,Kansas Geological Survey / KCC,0
 KS,15-107-20330,BURNETT VV-20,BURNETT,VV-20,"MORAY OIL COMPANY, INC.",107,Linn,,38.327286,-94.867366,,,oil,active,well,,1971-02-01,,,,,0,Kansas Geological Survey / KCC,0
@@ -1402,12 +1402,12 @@ KS,15-107-20359,BURNETT V-12,BURNETT,V-12,"MORAY OIL COMPANY, INC.",107,Linn,,38
 KS,15-107-20360,BURNETT X-12,BURNETT,X-12,"MORAY OIL COMPANY, INC.",107,Linn,,38.344978,-94.881869,,,oil,active,well,,1971-04-06,,,,642,0,Kansas Geological Survey / KCC,0
 KS,15-107-20361,STROUP 31B8,STROUP,31B8,"MORAY OIL COMPANY, INC.",107,Linn,,38.349739,-94.900359,,,oil,plugged,plug,,1971-04-06,,,1997-11-12,296,0,Kansas Geological Survey / KCC,0
 KS,15-107-20362,STROUP 31D8,STROUP,31D8,"MORAY OIL COMPANY, INC.",107,Linn,,38.349742,-94.901893,,,oil,plugged,plug,,1971-04-06,,,1997-11-13,274,0,Kansas Geological Survey / KCC,0
-KS,15-107-20363,STROUP 31 F 8,STROUP,31 F 8,KCC Fee Fund Plug,107,Linn,,38.349744,-94.903427,,,injection,plugged,plug,,,,,1997-11-13,299,0,Kansas Geological Survey / KCC,0
+KS,15-107-20363,STROUP 31F8,STROUP,31F8,"MORAY OIL COMPANY, INC.",107,Linn,,38.349744,-94.903427,,,oil,plugged,plug,,1971-04-06,,,1997-11-13,299,0,Kansas Geological Survey / KCC,0
 KS,15-107-20364,STROUP 31B10,STROUP,31B10,"MORAY OIL COMPANY, INC.",107,Linn,,38.350948,-94.900354,,,oil,active,well,,1971-04-06,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-20365,STROUP 31D10,STROUP,31D10,"MORAY OIL COMPANY, INC.",107,Linn,,38.35095,-94.901888,,,oil,plugged,plug,,1971-04-06,,,1997-11-14,281,0,Kansas Geological Survey / KCC,0
 KS,15-107-20366,STROUP 31F10,STROUP,31F10,"MORAY OIL COMPANY, INC.",107,Linn,,38.350953,-94.903422,,,oil,plugged,plug,,1971-04-06,,,1997-11-13,281,0,Kansas Geological Survey / KCC,0
 KS,15-107-20367,STROUP 31B12,STROUP,31B12,"MORAY OIL COMPANY, INC.",107,Linn,,38.352156,-94.900348,,,oil,plugged,plug,,1971-04-06,,,1995-06-07,312,0,Kansas Geological Survey / KCC,0
-KS,15-107-20368,STROUP 31 D 12,STROUP,31 D 12,WADE QUARRIES,107,Linn,,38.352158,-94.901883,,,injection,plugged,plug,,,,,1995-06-07,304,0,Kansas Geological Survey / KCC,0
+KS,15-107-20368,STROUP 31D12,STROUP,31D12,"MORAY OIL COMPANY, INC.",107,Linn,,38.352158,-94.901883,,,oil,plugged,plug,,1971-04-06,,,1995-06-04,304,0,Kansas Geological Survey / KCC,0
 KS,15-107-20369,STROUP 31F12,STROUP,31F12,"MORAY OIL COMPANY, INC.",107,Linn,,38.352161,-94.903417,,,oil,plugged,plug,,1971-04-06,,,1997-11-13,307,0,Kansas Geological Survey / KCC,0
 KS,15-107-20370,BURNETT 4-Y 4J10,BURNETT 4-Y,4J10,Nickell Drilling,107,Linn,,38.34002,-94.874191,,,injection,plugged,plug,,,,,1995-02-01,291,0,Kansas Geological Survey / KCC,0
 KS,15-107-20371,BURNETT 4-Y 4J12,BURNETT 4-Y,4J12,Nickell Drilling,107,Linn,,38.338812,-94.874202,,,oil,plugged,plug,,1971-04-06,,,1995-02-01,296,0,Kansas Geological Survey / KCC,0
@@ -2156,7 +2156,7 @@ KS,15-107-21124,ARBOGAST 4,ARBOGAST,4,"MCGOWN DRILLING, INC.",107,Linn,,38.16422
 KS,15-107-21125,ARBOGAST 5,ARBOGAST,5,"MCGOWN DRILLING, INC.",107,Linn,,38.164223,-94.910757,,,oil,active,well,,1981-07-27,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21126,WEBBER DAIRY FARM S-1,WEBBER DAIRY FARM,S-1,"SCIMITAR RESOURCES, LTD.",107,Linn,,38.124359,-95.043019,,,oil,drilling,well,,1981-07-30,1981-08-06,,,,0,Kansas Geological Survey / KCC,1
 KS,15-107-21127,LOWE 1,LOWE,1,JAMES E LOWE,107,Linn,,38.381104,-94.834494,,,oil,active,well,,1981-07-30,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-107-21128,WURTZ 1 M,WURTZ,1 M,Nickell & Son Oil & Salvage,107,Linn,,38.217253,-94.953639,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-107-21128,WURTZ 1-M,WURTZ,1-M,Nickell & Son Oil & Salvage,107,Linn,,38.217253,-94.953639,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21129,WURTZ 2 M,WURTZ,2 M,Nickell & Son Oil & Salvage,107,Linn,,38.215074,-94.952432,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21130,WURTZ 3-M,WURTZ,3-M,"Wegner, Mark",107,Linn,,38.218185,-94.952416,,,oil,plugged,plug,,1981-08-03,,,2018-06-14,510,0,Kansas Geological Survey / KCC,0
 KS,15-107-21131,FRANCIS 64-28,FRANCIS,64-28,"PROTAAL RESOURCES, INC.",107,Linn,,38.183316,-94.76982,,,oil,active,well,,1981-08-05,,,,,0,Kansas Geological Survey / KCC,0
@@ -2259,7 +2259,7 @@ KS,15-107-21227,MOORE 12,MOORE,12,Bomber Oil Inc.,107,Linn,,38.349214,-94.945119
 KS,15-107-21228,MOORE 14,MOORE,14,Bomber Oil Inc.,107,Linn,,38.35035,-94.944626,,,oil,active,well,,1981-10-21,,,,666,0,Kansas Geological Survey / KCC,0
 KS,15-107-21229,MOORE 15,MOORE,15,Mico Oil & Gas,107,Linn,,38.347304,-94.943446,,,oil,active,well,,1981-10-21,,,,660,0,Kansas Geological Survey / KCC,0
 KS,15-107-21230,MOORE 16,MOORE,16,Bomber Oil Inc.,107,Linn,,38.350931,-94.943005,,,oil,active,well,,1981-10-21,,,,692,0,Kansas Geological Survey / KCC,0
-KS,15-107-21231,MOORE 5-W,MOORE,5-W,Bomber Oil Inc.,107,Linn,GOODRICH-PARKER,38.348153,-94.943441,,,injection,active,swd,,,,,,670,0,Kansas Geological Survey / KCC,0
+KS,15-107-21231,MOORE 17,MOORE,17,Mico Oil & Gas,107,Linn,,38.348153,-94.943441,,,oil,active,well,,1981-10-21,,,,670,0,Kansas Geological Survey / KCC,0
 KS,15-107-21232,MOORE 18,MOORE,18,MOORE OIL COMPANY,107,Linn,,38.358183,-94.951138,,,oil,active,well,,1981-10-21,,1982-11-13,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21233,PENKA 1,PENKA,1,Ballou Oil Well Service,107,Linn,,38.285014,-95.044749,,,oil,active,well,,1981-10-27,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-107-21234,PENKA 2,PENKA,2,WESTPORT PETROLEUM CORP.,107,Linn,,38.285274,-95.044581,,,oil,plugged,plug,,1981-10-27,,,2000-04-19,600,0,Kansas Geological Survey / KCC,0
@@ -2725,13 +2725,13 @@ KS,15-107-21698,PIPER 37,PIPER,37,"Triple - I, Inc.",107,Linn,GOODRICH-PARKER,38
 KS,15-107-21699,TUCKER 3-W,TUCKER,3-W,TRIPLE-I ENERGY CORPORATION,107,Linn,,38.367512,-94.971092,,,injection,plugged,plug,,1983-04-08,,,2004-11-09,720,0,Kansas Geological Survey / KCC,0
 KS,15-107-21700,TUCKER 4-W,TUCKER,4-W,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.367497,-94.969916,,,injection,active,swd,,1983-04-08,,,,720,0,Kansas Geological Survey / KCC,0
 KS,15-107-21701,TUCKER 5-W,TUCKER,5-W,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.367507,-94.968887,,,injection,active,swd,,1983-04-08,1983-04-12,1983-09-08,,720,0,Kansas Geological Survey / KCC,0
-KS,15-107-21702,TUCKER 6,TUCKER,6,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.367139,-94.970492,,,oil,inactive,well,,1983-04-08,1983-04-28,1983-07-05,,740,0,Kansas Geological Survey / KCC,0
-KS,15-107-21703,TUCKER 7,TUCKER,7,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.367129,-94.969341,,,oil,inactive,well,,1983-04-08,1983-05-05,1983-09-08,,740,0,Kansas Geological Survey / KCC,0
+KS,15-107-21702,TUCKER 6,TUCKER,6,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.367139,-94.970492,,,oil,active,well,,1983-04-08,1983-04-28,1983-07-05,,740,0,Kansas Geological Survey / KCC,0
+KS,15-107-21703,TUCKER 7,TUCKER,7,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.367129,-94.969341,,,oil,active,well,,1983-04-08,1983-05-05,1983-09-08,,740,0,Kansas Geological Survey / KCC,0
 KS,15-107-21704,Tucker 7-W,Tucker,7-W,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.366618,-94.969958,,,injection,active,swd,,1983-04-08,1983-04-24,1983-09-08,,720,0,Kansas Geological Survey / KCC,0
 KS,15-107-21705,TUCKER 8-W,TUCKER,8-W,TRIPLE-I ENERGY CORPORATION,107,Linn,,38.36668,-94.971119,,,injection,plugged,plug,,1983-04-08,,,2004-11-09,720,0,Kansas Geological Survey / KCC,0
 KS,15-107-21706,TUCKER 9 W,TUCKER,9 W,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.366626,-94.972256,,,injection,active,swd,,,,,,700,0,Kansas Geological Survey / KCC,0
-KS,15-107-21707,TUCKER 10,TUCKER,10,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.366242,-94.971638,,,oil,inactive,well,,1983-04-08,1983-05-17,1983-09-06,,720,0,Kansas Geological Survey / KCC,0
-KS,15-107-21708,TUCKER 11,TUCKER,11,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.366251,-94.972789,,,oil,inactive,well,,1983-04-08,1983-05-10,1983-09-06,,700,0,Kansas Geological Survey / KCC,0
+KS,15-107-21707,TUCKER 10,TUCKER,10,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.366242,-94.971638,,,oil,active,well,,1983-04-08,1983-05-17,1983-09-06,,720,0,Kansas Geological Survey / KCC,0
+KS,15-107-21708,TUCKER 11,TUCKER,11,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.366251,-94.972789,,,oil,active,well,,1983-04-08,1983-05-10,1983-09-06,,700,0,Kansas Geological Survey / KCC,0
 KS,15-107-21709,TUCKER 12-W,TUCKER,12-W,TRIPLE-I ENERGY CORPORATION,107,Linn,,38.365832,-94.972267,,,injection,plugged,plug,,1983-04-08,,,2004-10-11,720,0,Kansas Geological Survey / KCC,0
 KS,15-107-21710,JACKSON 39-W,JACKSON,39-W,"Triple - I, Inc.",107,Linn,,38.363988,-94.98029,,,injection,active,swd,,1983-04-11,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21711,TUCKER 1-SWD,TUCKER,1-SWD,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.366627,-94.969334,,,swd,active,swd,,,,,,1315,0,Kansas Geological Survey / KCC,0
@@ -2758,7 +2758,7 @@ KS,15-107-21731,TEAGARDEN IJ-14,TEAGARDEN,IJ-14,"J & J Oil, a General Partnershi
 KS,15-107-21732,TEAGARDEN PJ-26,TEAGARDEN,PJ-26,"J & J Oil, a General Partnership",107,Linn,LACYGNE-CADMUS,38.334372,-94.836158,,,oil,plugged,plug,,1983-04-21,1983-04-26,1983-08-15,1989-05-10,90,0,Kansas Geological Survey / KCC,0
 KS,15-107-21733,TEAGARDEN PJ-27,TEAGARDEN,PJ-27,"J & J Oil, a General Partnership",107,Linn,LACYGNE-CADMUS,38.334367,-94.834415,,,oil,plugged,plug,,1983-04-21,1983-05-08,1983-08-15,1989-05-10,83,0,Kansas Geological Survey / KCC,0
 KS,15-107-21734,PERSON PJ-30,PERSON,PJ-30,Samuel Jackson Production Co,107,Linn,LACYGNE-CADMUS,38.330382,-94.851768,,,oil,active,well,,1983-04-21,1983-05-13,1983-08-15,,211,0,Kansas Geological Survey / KCC,0
-KS,15-107-21735,TUCKER 9,TUCKER,9,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.366233,-94.970486,,,oil,inactive,well,,1983-04-22,1983-06-19,1983-09-06,,700,0,Kansas Geological Survey / KCC,0
+KS,15-107-21735,TUCKER 9,TUCKER,9,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.366233,-94.970486,,,oil,active,well,,1983-04-22,1983-06-19,1983-09-06,,700,0,Kansas Geological Survey / KCC,0
 KS,15-107-21736,TUCKER 12,TUCKER,12,"Crude Kin Oil Company, Inc.",107,Linn,,38.365345,-94.972783,,,oil,inactive,well,,1983-04-22,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-107-21737,TUCKER 13,TUCKER,13,"Crude Kin Oil Company, Inc.",107,Linn,,38.365336,-94.971632,,,oil,inactive,well,,1983-04-22,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-107-21738,TUCKER 13-W,TUCKER,13-W,"Triple - I, Inc.",107,Linn,,38.365784,-94.971059,,,injection,active,swd,,1983-04-22,,,,,0,Kansas Geological Survey / KCC,0
@@ -2825,7 +2825,7 @@ KS,15-107-21798,WOLLARD 68-W,WOLLARD,68-W,"Triple - I, Inc.",107,Linn,,38.366703
 KS,15-107-21799,NELSON N-583-2,NELSON,N-583-2,JAYHAWK DRILLING,107,Linn,LACYGNE-CADMUS,38.310415,-94.741713,,,gas,active,well,,1983-05-19,1983-05-23,1983-06-07,,508,0,Kansas Geological Survey / KCC,0
 KS,15-107-21800,WADE 1,WADE,1,Nickell Drilling,107,Linn,,38.344768,-94.697145,,,oil,active,well,,1983-05-19,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21801,WESTBY 1,WESTBY,1,Dahl Drilling Company,107,Linn,,38.388454,-94.987034,,,oil,active,well,,1983-05-20,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-107-21802,TUCKER 4,TUCKER,4,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.367158,-94.972794,,,oil,inactive,well,,1983-05-23,1983-06-13,1983-09-04,,700,0,Kansas Geological Survey / KCC,0
+KS,15-107-21802,TUCKER 4,TUCKER,4,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.367158,-94.972794,,,oil,active,well,,1983-05-23,1983-06-13,1983-09-04,,700,0,Kansas Geological Survey / KCC,0
 KS,15-107-21803,TUCKER 8,TUCKER,8,"Triple - I, Inc.",107,Linn,GOODRICH-PARKER,38.366223,-94.969335,,,other,dry,plug,,1983-05-23,1983-06-27,1983-09-08,1983-07-01,676,0,Kansas Geological Survey / KCC,0
 KS,15-107-21804,JACKSON 32,JACKSON,32,"Triple - I, Inc.",107,Linn,,38.363538,-94.982014,,,oil,active,well,,1983-05-23,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21805,JACKSON 33,JACKSON,33,"Triple - I, Inc.",107,Linn,GOODRICH-PARKER,38.364444,-94.982019,,,oil,active,well,,1983-05-23,1983-06-01,1983-07-01,,720,0,Kansas Geological Survey / KCC,0
@@ -2914,7 +2914,7 @@ KS,15-107-21887,WEBBER 7,WEBBER,7,"Triple - I, Inc.",107,Linn,BLUE MOUND,38.1225
 KS,15-107-21888,WEBBER 8,WEBBER,8,"Triple - I, Inc.",107,Linn,,38.120709,-95.040707,,,oil,active,well,,1983-06-22,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21889,BROWNRIGG 'A' 17,BROWNRIGG 'A',17,J&S Jackson Oil,107,Linn,,38.28543,-95.025895,,,oil,active,well,,1983-06-22,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-107-21890,KLAUSNER 2,KLAUSNER,2,"Klausner, John M.",107,Linn,,38.364266,-94.763323,,,oil,active,well,,1983-06-23,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-107-21891,TUCKER 5,TUCKER,5,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.367148,-94.971643,,,oil,inactive,well,,1983-06-23,1983-06-22,1983-09-06,,700,0,Kansas Geological Survey / KCC,0
+KS,15-107-21891,TUCKER 5,TUCKER,5,"Crude Kin Oil Company, Inc.",107,Linn,GOODRICH-PARKER,38.367148,-94.971643,,,oil,active,well,,1983-06-23,1983-06-22,1983-09-06,,700,0,Kansas Geological Survey / KCC,0
 KS,15-107-21892,"DAY, J. 33-WINJ","DAY, J.",33-WINJ,"Triple - I, Inc.",107,Linn,,38.387819,-94.966528,,,injection,inactive,swd,,1983-06-23,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21893,"DAY, J. 36-WINJ","DAY, J.",36-WINJ,"Triple - I, Inc.",107,Linn,,38.387473,-94.965399,,,injection,active,swd,,1983-06-23,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21894,"DAY, J. 50-WINJ","DAY, J.",50-WINJ,"Triple - I, Inc.",107,Linn,,38.384789,-94.969996,,,injection,active,swd,,1983-06-23,,,,,0,Kansas Geological Survey / KCC,0
@@ -2939,7 +2939,7 @@ KS,15-107-21912,COX B-4,COX,B-4,Bailey Sharon,107,Linn,GOODRICH-PARKER,38.288122
 KS,15-107-21913,FUNK 1,FUNK,1,"Greer, David H.",107,Linn,,38.272548,-95.00373,,,other,dry,plug,,1983-07-14,,,1983-07-01,920,0,Kansas Geological Survey / KCC,0
 KS,15-107-21914,EWING D-2,EWING,D-2,"RJ Energy, LLC",107,Linn,BLUE MOUND,38.110971,-95.065401,,,oil,plugged,plug,,1983-07-15,1983-07-19,1983-08-26,2022-11-17,875,0,Kansas Geological Survey / KCC,0
 KS,15-107-21915,JOHNSON 1,JOHNSON,1,"McGown Drilling, Inc.",107,Linn,,38.235001,-94.914141,,,other,dry,plug,,1983-07-18,1983-07-19,1983-07-21,1983-07-21,500,0,Kansas Geological Survey / KCC,0
-KS,15-107-21916,NELSON N-783-7,NELSON,N-783-7,"McCluskey, William H.Trust",107,Linn,LACYGNE-CADMUS,38.307746,-94.741726,,,gas,plugged,plug,,1992-01-09,1991-01-21,1992-02-11,1994-07-01,416,0,Kansas Geological Survey / KCC,0
+KS,15-107-21916,NELSON N-783-7,NELSON,N-783-7,JAYHAWK DRILLING,107,Linn,LACYGNE-CADMUS,38.307746,-94.741726,,,gas,plugged,plug,,1983-07-18,1983-07-19,1983-07-26,1994-07-01,197,0,Kansas Geological Survey / KCC,0
 KS,15-107-21917,EWING H-8,EWING,H-8,"Triple - I, Inc.",107,Linn,,38.114593,-95.071511,,,oil,active,well,,1983-07-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-21918,WALTON 1,WALTON,1,"Frew, Bill",107,Linn,,38.038051,-94.988677,,,oil,plugged,plug,,1983-07-21,,,1998-05-23,630,0,Kansas Geological Survey / KCC,0
 KS,15-107-21919,WALTON 2,WALTON,2,"Frew, Bill",107,Linn,,38.038048,-94.989788,,,oil,plugged,plug,,1983-07-21,,,1998-05-22,630,0,Kansas Geological Survey / KCC,0
@@ -3746,7 +3746,7 @@ KS,15-107-22770,COBB 2-85,COBB,2-85,"Big E Drilling, Inc.",107,Linn,,38.063234,-
 KS,15-107-22772,COBB 4-85,COBB,4-85,"Big E Drilling, Inc.",107,Linn,,38.064444,-94.978002,,,oil,plugged,plug,,1985-10-24,1985-10-25,1985-10-26,1985-10-26,700,0,Kansas Geological Survey / KCC,0
 KS,15-107-22773,WEBER 'B' 4,WEBER 'B',4,"Cook, Clifton E.",107,Linn,BLUE MOUND,38.127368,-95.05789,,,oil,plugged,plug,,1985-11-26,1985-12-02,1985-12-06,1999-09-09,860,0,Kansas Geological Survey / KCC,0
 KS,15-107-22774,WEBER 'B' 11,WEBER 'B',11,"Cook, Clifton E.",107,Linn,,38.129166,-95.057299,,,injection,plugged,plug,,,1989-10-26,1989-11-20,1999-09-09,849,0,Kansas Geological Survey / KCC,0
-KS,15-107-22775,WEBER B 12,WEBER B,12,Nickell & Son Oil & Salvage,107,Linn,,38.12639,-95.057899,,,swd,plugged,plug,,,,,1998-12-03,,0,Kansas Geological Survey / KCC,0
+KS,15-107-22775,WEBER 'B' 12,WEBER 'B',12,"Cook, Clifton E.",107,Linn,BLUE MOUND,38.12639,-95.057899,,,other,dry,plug,,1985-11-26,1985-12-15,1985-12-15,,619,0,Kansas Geological Survey / KCC,0
 KS,15-107-22776,BOYDSTON 10-85,BOYDSTON,10-85,"Big E Drilling, Inc.",107,Linn,,38.239902,-94.955419,,,oil,plugged,plug,,1985-12-05,,,1988-03-01,450,0,Kansas Geological Survey / KCC,0
 KS,15-107-22777,KLAMM 1,KLAMM,1,Nickell & Son Oil & Salvage,107,Linn,,38.279916,-95.050694,,,oil,active,well,,1985-12-09,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-22778,MCGEE 2,MCGEE,2,"General Oil Company, Inc.",107,Linn,,38.175866,-95.014372,,,other,dry,plug,,1985-12-16,,,,,0,Kansas Geological Survey / KCC,0
@@ -3950,9 +3950,9 @@ KS,15-107-22986,COX I-22,COX,I-22,"Viva International, Inc.",107,Linn,,38.131173
 KS,15-107-22987,COX I-23,COX,I-23,"Viva International, Inc.",107,Linn,,38.13029,-95.039015,,,injection,plugged,plug,,1988-03-21,1988-04-12,,2023-04-14,680,0,Kansas Geological Survey / KCC,0
 KS,15-107-22988,NELSON N488-21,NELSON,N488-21,"Nation, Myrl",107,Linn,LACYGNE-CADMUS,38.334999,-94.749639,,,gas,inactive,well,,1988-04-11,1988-04-16,1988-04-29,,192,0,Kansas Geological Survey / KCC,0
 KS,15-107-22989,MILLER 3W-88,MILLER,3W-88,"Cinab, Inc.",107,Linn,BLUE MOUND,38.127754,-95.059614,,,injection,plugged,plug,,1988-04-13,1988-04-17,1988-04-20,1998-02-10,860,0,Kansas Geological Survey / KCC,0
-KS,15-107-22990,MILLER 10 88,MILLER,10 88,"Cinab, Inc.",107,Linn,,38.128202,-95.059037,,,injection,plugged,plug,,,,,1998-02-11,,0,Kansas Geological Survey / KCC,0
+KS,15-107-22990,MILLER 10-88,MILLER,10-88,"Cinab, Inc.",107,Linn,BLUE MOUND,38.128184,-95.060184,,,oil,active,well,,1988-04-13,1988-04-18,1988-05-06,,880,0,Kansas Geological Survey / KCC,0
 KS,15-107-22991,MILLER 11-88,MILLER,11-88,"Cinab, Inc.",107,Linn,BLUE MOUND,38.129108,-95.059029,,,oil,plugged,plug,,1988-04-13,1988-05-01,1988-05-06,1998-02-12,880,0,Kansas Geological Survey / KCC,0
-KS,15-107-22992,MILLER 12 88,MILLER,12 88,"Cinab, Inc.",107,Linn,,38.128211,-95.060184,,,injection,plugged,plug,,,,,1998-02-12,,0,Kansas Geological Survey / KCC,0
+KS,15-107-22992,MILLER 12-88,MILLER,12-88,"Cinab, Inc.",107,Linn,BLUE MOUND,38.127316,-95.06146,,,oil,active,well,,1988-04-13,1988-08-15,1988-08-23,,879,0,Kansas Geological Survey / KCC,0
 KS,15-107-22993,YOUVAN 3,YOUVAN,3,"Cook, Jack E.",107,Linn,MOUND CITY,38.199587,-94.747143,,,gas,active,orphan,,1988-04-29,1988-05-16,1988-08-08,,500,0,Kansas Geological Survey / KCC,0
 KS,15-107-22994,SHAW 1,SHAW,1,"Cook, Jack E.",107,Linn,MOUND CITY,38.172965,-94.757453,,,gas,active,orphan,,1988-04-29,1988-05-12,1988-07-15,,752,0,Kansas Geological Survey / KCC,0
 KS,15-107-22995,ATHERTON 1,ATHERTON,1,"Cook, Jack E.",107,Linn,,38.174349,-94.749368,,,gas,active,well,,1988-04-29,,,,,0,Kansas Geological Survey / KCC,0
@@ -4031,7 +4031,7 @@ KS,15-107-23070,HOLMES N 1-89 TWIN,HOLMES N,1-89 TWIN,"Blanchard, James R.",107,
 KS,15-107-23071,HOLMES N 5-89,HOLMES N,5-89,"Blanchard, James R.",107,Linn,BLUE MOUND,38.090365,-95.068611,,,oil,plugged,plug,,,1989-04-26,1989-05-04,2016-10-27,920,0,Kansas Geological Survey / KCC,0
 KS,15-107-23072,DALE WRIGHT 23-89,DALE WRIGHT,23-89,"RJ Energy, LLC",107,Linn,BLUE MOUND,38.125216,-95.027713,,,oil,plugged,plug,,,1989-04-30,1989-06-01,2022-10-10,700,0,Kansas Geological Survey / KCC,0
 KS,15-107-23073,DALE WRIGHT 24-89,DALE WRIGHT,24-89,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.125104,-95.026196,,,oil,active,well,,,1989-05-07,1989-05-10,,720,0,Kansas Geological Survey / KCC,0
-KS,15-107-23074,MILLER 16 89,MILLER,16 89,"Cinab, Inc.",107,Linn,,38.13093,-95.060161,,,injection,plugged,plug,,,,,1998-02-10,,0,Kansas Geological Survey / KCC,0
+KS,15-107-23074,MILLER 16-89,MILLER,16-89,"Cinab, Inc.",107,Linn,BLUE MOUND,38.13093,-95.060161,,,oil,plugged,plug,,,1989-05-10,1989-05-15,1998-02-10,880,0,Kansas Geological Survey / KCC,0
 KS,15-107-23075,MILLER 15-89,MILLER,15-89,"Cinab, Inc.",107,Linn,BLUE MOUND,38.129101,-95.061445,,,oil,active,well,,,1989-05-03,1989-05-15,,859,0,Kansas Geological Survey / KCC,0
 KS,15-107-23076,MILLER 5-W,MILLER,5-W,"Cinab, Inc.",107,Linn,,38.128587,-95.060754,,,injection,plugged,plug,,,1989-05-08,1989-05-30,1998-02-09,880,0,Kansas Geological Survey / KCC,0
 KS,15-107-23077,TEAGARDEN 9 INJ,TEAGARDEN,9 INJ,Samuel Jackson Production Co,107,Linn,LACYGNE-CADMUS,38.334525,-94.849093,,,injection,active,swd,,,1989-06-06,1989-07-27,,249,0,Kansas Geological Survey / KCC,0
@@ -4046,7 +4046,7 @@ KS,15-107-23085,TEAGARDEN 'J' 8,TEAGARDEN 'J',8,Samuel Jackson Production Co,107
 KS,15-107-23086,TEAGARDEN 'J' 12,TEAGARDEN 'J',12,Samuel Jackson Production Co,107,Linn,LACYGNE-CADMUS,38.33496,-94.850606,,,oil,active,well,,,1989-06-02,1989-07-08,,247,0,Kansas Geological Survey / KCC,0
 KS,15-107-23087,MILLER 17-89,MILLER,17-89,"Cinab, Inc.",107,Linn,BLUE MOUND,38.129897,-95.061439,,,oil,plugged,plug,,,1989-05-15,1989-05-26,1998-02-25,872,0,Kansas Geological Survey / KCC,0
 KS,15-107-23088,MILLER 18-89,MILLER,18-89,"Cinab, Inc.",107,Linn,BLUE MOUND,38.127322,-95.062138,,,oil,plugged,plug,,,1989-05-22,1989-05-26,1998-02-25,894,0,Kansas Geological Survey / KCC,0
-KS,15-107-23089,MILLER 19 89,MILLER,19 89,"Cinab, Inc.",107,Linn,,38.129134,-95.062123,,,injection,plugged,plug,,,,,1998-02-25,,0,Kansas Geological Survey / KCC,0
+KS,15-107-23089,MILLER 19-89,MILLER,19-89,"Cinab, Inc.",107,Linn,BLUE MOUND,38.1282,-95.062131,,,oil,plugged,plug,,,1989-05-17,1989-05-26,1998-02-25,859,0,Kansas Geological Survey / KCC,0
 KS,15-107-23090,MILLER 6-W-89,MILLER,6-W-89,"Cinab, Inc.",107,Linn,,38.127773,-95.061908,,,injection,plugged,plug,,,1989-05-24,1989-05-30,1998-02-19,880,0,Kansas Geological Survey / KCC,0
 KS,15-107-23091,HOLMES S 1-89,HOLMES S,1-89,STERLING EXPL.,107,Linn,,38.081764,-95.076723,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-23092,BRADLEY 10,BRADLEY,10,"RJ Energy, LLC",107,Linn,,38.048833,-94.993596,,,injection,plugged,plug,,,1989-07-21,,2021-09-29,798,0,Kansas Geological Survey / KCC,0
@@ -4094,7 +4094,7 @@ KS,15-107-23133,TEAGARDEN 'A' 7,TEAGARDEN 'A',7,Samuel Jackson Production Co,107
 KS,15-107-23134,TEAGARDEN 7 INJ,TEAGARDEN,7 INJ,Samuel Jackson Production Co,107,Linn,,38.334535,-94.847841,,,injection,active,swd,,,1990-06-14,1990-07-20,,247,0,Kansas Geological Survey / KCC,0
 KS,15-107-23135,MECKE 1,MECKE,1,Coen Energy Corporation,107,Linn,BLUE MOUND SOUTH,38.043525,-95.007011,,,oil,active,well,,,1989-12-07,1989-12-30,,680,0,Kansas Geological Survey / KCC,0
 KS,15-107-23136,WRIGHT IE-3,WRIGHT,IE-3,"JACKSON, DALE PROD.",107,Linn,,38.143747,-95.029875,,,other,dry,plug,,,1989-12-05,,1989-12-06,641,0,Kansas Geological Survey / KCC,0
-KS,15-107-23137,MILLER 20 89,MILLER,20 89,"Cinab, Inc.",107,Linn,,38.127322,-95.062138,,,injection,plugged,plug,,,,,1998-02-11,,0,Kansas Geological Survey / KCC,0
+KS,15-107-23137,MILLER 20-89,MILLER,20-89,"Cinab, Inc.",107,Linn,BLUE MOUND,38.126361,-95.062146,,,oil,active,well,,,1990-01-29,1990-03-24,,882,0,Kansas Geological Survey / KCC,0
 KS,15-107-23138,MILLER 21-89,MILLER,21-89,"Cinab, Inc.",107,Linn,BLUE MOUND,38.129106,-95.062123,,,oil,plugged,plug,,,1990-01-31,1990-03-23,1998-02-19,882,0,Kansas Geological Survey / KCC,0
 KS,15-107-23139,MILLER 7-89-W,MILLER,7-89-W,"Cinab, Inc.",107,Linn,,38.129503,-95.061894,,,oil,plugged,plug,,,1990-02-12,,1998-02-11,882,0,Kansas Geological Survey / KCC,0
 KS,15-107-23140,MILLER 8-89-W,MILLER,8-89-W,"Cinab, Inc.",107,Linn,,38.129518,-95.060399,,,oil,plugged,plug,,,1990-02-12,,1998-02-26,881,0,Kansas Geological Survey / KCC,0
@@ -4110,7 +4110,7 @@ KS,15-107-23152,WEBBER 18,WEBBER,18,"325 Energy Operations, LLC",107,Linn,,38.12
 KS,15-107-23153,MECKE 5,MECKE,5,Coen Energy Corporation,107,Linn,,38.043522,-95.01024,,,oil,plugged,plug,,1990-01-11,1990-01-26,,1990-06-18,650,0,Kansas Geological Survey / KCC,0
 KS,15-107-23154,GOODBODY G-90-1,GOODBODY,G-90-1,"Goodbody, Forestine C.",107,Linn,,38.050876,-94.855738,,,gas,plugged,plug,,1990-02-06,1990-02-16,1990-04-03,1990-04-03,450,0,Kansas Geological Survey / KCC,0
 KS,15-107-23155,MILLER 22-90,MILLER,22-90,"Cinab, Inc.",107,Linn,BLUE MOUND,38.129903,-95.062116,,,other,dry,plug,,1990-02-14,1990-02-21,1991-06-18,,881,0,Kansas Geological Survey / KCC,0
-KS,15-107-23156,MILLER 23 90,MILLER,23 90,"Cinab, Inc.",107,Linn,,38.13092,-95.059014,,,injection,plugged,plug,,,,,1998-02-25,,0,Kansas Geological Survey / KCC,0
+KS,15-107-23156,MILLER 23-90,MILLER,23-90,"Cinab, Inc.",107,Linn,BLUE MOUND,38.129081,-95.059151,,,other,dry,plug,,1990-02-14,1990-02-26,1990-04-01,,872,0,Kansas Geological Survey / KCC,0
 KS,15-107-23157,DALE WRIGHT 21-W,DALE WRIGHT,21-W,"RJ Energy, LLC",107,Linn,Blue Mound,38.135332,-95.032956,,,injection,plugged,plug,,1990-03-24,1990-07-12,1990-08-01,2022-11-08,700,0,Kansas Geological Survey / KCC,0
 KS,15-107-23158,DALE WRIGHT 22-W,DALE WRIGHT,22-W,"RJ Energy, LLC",107,Linn,Blue Mound,38.136584,-95.03296,,,injection,plugged,plug,,1990-03-14,1990-07-13,1990-08-01,2022-11-08,700,0,Kansas Geological Survey / KCC,0
 KS,15-107-23159,DALE WRIGHT 23-W,DALE WRIGHT,23-W,"Viva International, Inc.",107,Linn,Blue Mound,38.128251,-95.029726,,,injection,plugged,plug,,1990-03-14,1990-09-15,1990-09-19,2011-05-18,687,0,Kansas Geological Survey / KCC,0
@@ -4532,7 +4532,7 @@ KS,15-107-23717,DODSON 2,DODSON,2,"Becker, Mike",107,Linn,,38.21493,-95.014746,,
 KS,15-107-23718,DODSON 3,DODSON,3,"Becker, Mike",107,Linn,,38.222208,-95.015388,,,oil,active,well,,2003-03-31,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-23719,DODSON 4,DODSON,4,"Becker, Mike",107,Linn,,38.221302,-95.015396,,,oil,active,well,,2003-03-31,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-107-23720,DODSON 5,DODSON,5,"Becker, Mike",107,Linn,,38.220396,-95.015403,,,oil,active,well,,2003-03-31,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-107-23721,FAUSETT SWD 1,FAUSETT,SWD 1,Peterson Oil Co LLC,107,Linn,,38.219289,-95.007211,,,swd,active,swd,,,2023-07-25,2023-07-25,,1357,0,Kansas Geological Survey / KCC,0
+KS,15-107-23721,FAUSETT 1-SWD,FAUSETT,1-SWD,Peterson Oil Co LLC,107,Linn,CENTERVILLE,38.219289,-95.007211,,,swd,active,swd,,2003-04-04,2003-06-09,2003-06-19,,1357,0,Kansas Geological Survey / KCC,0
 KS,15-107-23722,MILLER 7-A,MILLER,7-A,"Viva International, Inc.",107,Linn,BLUE MOUND,38.124315,-95.034827,,,oil,plugged,plug,,2003-04-04,2003-04-15,2003-04-17,2023-04-25,688,0,Kansas Geological Survey / KCC,0
 KS,15-107-23723,MILLER 9-A,MILLER,9-A,"Viva International, Inc.",107,Linn,BLUE MOUND,38.121899,-95.034846,,,oil,plugged,plug,,2003-04-04,2003-04-11,2003-04-14,2023-04-25,690,0,Kansas Geological Survey / KCC,0
 KS,15-107-23724,Breuel 15,Breuel,15,"Rolling Meadows Oil & Gas Development, LLC",107,Linn,CENTERVILLE,38.227568,-94.995815,,,oil,active,well,,2003-04-09,2003-04-18,2003-05-12,,581,0,Kansas Geological Survey / KCC,0
@@ -5227,7 +5227,7 @@ KS,15-107-24630,Randall I12-11,Randall,I12-11,"McGown Drilling, Inc.",107,Linn,,
 KS,15-107-24632,Cobb 1-T,Cobb,1-T,Thornberry Family Partnership Ltd.,107,Linn,,38.062006,-94.982929,,,oil,active,well,,2012-08-23,2012-09-06,2012-09-11,,595,0,Kansas Geological Survey / KCC,0
 KS,15-107-24633,Lanham (363) 022222 AA-2,Lanham (363) 022222,AA-2,"Jackson, Ethan",107,Linn,,38.167746,-94.968305,,,oil,active,well,,2012-08-27,2012-09-12,2012-09-14,,688,0,Kansas Geological Survey / KCC,0
 KS,15-107-24634,Lanham (363) 022222 AA-3,Lanham (363) 022222,AA-3,"Jackson, Ethan",107,Linn,,38.167746,-94.967035,,,oil,active,well,,2012-08-27,2012-09-14,2012-09-17,,687,0,Kansas Geological Survey / KCC,0
-KS,15-107-24635,LANHAM (363) 022222 BB3-I,LANHAM (363) 022222,BB3-I,"Jackson, Ethan",107,Linn,,38.167395,-94.967632,,,oil,active,well,,,2024-09-18,2024-09-18,,714,0,Kansas Geological Survey / KCC,1
+KS,15-107-24635,Lanham (363) 022222 BB3-i,Lanham (363) 022222,BB3-i,"Jackson, Ethan",107,Linn,,38.167416,-94.967645,,,injection,active,swd,,2012-08-27,2012-09-17,2012-09-18,,684,0,Kansas Geological Survey / KCC,0
 KS,15-107-24636,Mitchell Family Trust 252121 M12-i,Mitchell Family Trust 252121,M12-i,Colt Energy Inc,107,Linn,CENTERVILLE,38.183146,-95.045384,,,injection,active,swd,,2012-09-04,2012-10-11,2012-10-15,,861,0,Kansas Geological Survey / KCC,0
 KS,15-107-24637,Mitchell Family Trust 252121 M10-i,Mitchell Family Trust 252121,M10-i,Colt Energy Inc,107,Linn,CENTERVILLE,38.183056,-95.047379,,,injection,active,swd,,2012-09-05,2012-10-15,2012-10-18,,861,0,Kansas Geological Survey / KCC,0
 KS,15-107-24638,Mitchell Family Trust 252121 M11-i,Mitchell Family Trust 252121,M11-i,Colt Energy Inc,107,Linn,CENTERVILLE,38.182986,-95.046538,,,injection,active,swd,,2012-09-05,2012-10-08,2012-10-10,,861,0,Kansas Geological Survey / KCC,0
@@ -5462,7 +5462,7 @@ KS,15-107-24988,STAINBROOK 17W-14,STAINBROOK,17W-14,"Bobcat Oilfield Service, In
 KS,15-107-24989,STAINBROOK 18W-14,STAINBROOK,18W-14,"Bobcat Oilfield Service, Inc.",107,Linn,,38.325577,-94.878915,,,injection,active,swd,,,2022-05-19,2022-05-19,,350,0,Kansas Geological Survey / KCC,0
 KS,15-107-24990,STAINBROOK 19W-14,STAINBROOK,19W-14,"Bobcat Oilfield Service, Inc.",107,Linn,,38.325538,-94.877844,,,injection,active,swd,,,2022-05-19,2022-05-19,,351,0,Kansas Geological Survey / KCC,0
 KS,15-107-24991,STAINBROOK 20W-14,STAINBROOK,20W-14,"Bobcat Oilfield Service, Inc.",107,Linn,,38.325598,-94.876607,,,injection,active,swd,,,2022-05-19,2022-05-19,,350,0,Kansas Geological Survey / KCC,0
-KS,15-107-24992,STAINBROOK 21W-14,STAINBROOK,21W-14,"Bobcat Oilfield Service, Inc.",107,Linn,,38.325526,-94.875485,,,injection,active,swd,,,2022-07-15,2022-07-15,,350,0,Kansas Geological Survey / KCC,0
+KS,15-107-24992,Stainbrook 21W-14,Stainbrook,21W-14,"Bobcat Oilfield Service, Inc.",107,Linn,LACYGNE-CADMUS,38.325526,-94.875485,,,injection,active,swd,,2014-04-02,2014-06-16,2014-06-17,,350,0,Kansas Geological Survey / KCC,0
 KS,15-107-24993,STAINBROOK 22W-14,STAINBROOK,22W-14,"Bobcat Oilfield Service, Inc.",107,Linn,,38.325617,-94.874435,,,injection,active,swd,,,2022-05-20,2022-05-20,,341,0,Kansas Geological Survey / KCC,0
 KS,15-107-24994,STAINBROOK 24W-14,STAINBROOK,24W-14,"Bobcat Oilfield Service, Inc.",107,Linn,,38.325486,-94.871995,,,injection,active,swd,,,2022-05-20,2022-05-20,,351,0,Kansas Geological Survey / KCC,0
 KS,15-107-24995,STAINBROOK 25W-14,STAINBROOK,25W-14,"Bobcat Oilfield Service, Inc.",107,Linn,,38.324666,-94.880087,,,injection,active,swd,,,2022-05-20,2022-05-20,,350,0,Kansas Geological Survey / KCC,0
@@ -5722,24 +5722,24 @@ KS,15-107-25352,DIRTY HARRY 6,DIRTY HARRY,6,"McGown Drilling, Inc.",107,Linn,,38
 KS,15-107-25353,DIRTY HARRY 7,DIRTY HARRY,7,"McGown Drilling, Inc.",107,Linn,,38.139343,-94.843755,,,oil,plugged,plug,,2021-06-14,2021-06-18,2021-08-02,2026-07-08,511,0,Kansas Geological Survey / KCC,0
 KS,15-107-25354,WAKEFIELD 9A,WAKEFIELD,9A,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.097073,-95.064894,,,oil,active,well,,2021-11-12,2021-12-10,2021-12-13,,938,0,Kansas Geological Survey / KCC,0
 KS,15-107-25355,WAKEFIELD 5A,WAKEFIELD,5A,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.099181,-95.063213,,,oil,active,well,,2021-11-12,2021-12-14,2021-12-15,,886,0,Kansas Geological Survey / KCC,0
-KS,15-107-25356,WAKEFIELD 6I,WAKEFIELD,6I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.098331,-95.062881,,,injection,active,swd,,2021-11-12,2021-12-13,2021-12-14,,878,0,Kansas Geological Survey / KCC,0
-KS,15-107-25357,WAKEFIELD 7I,WAKEFIELD,7I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.099998,-95.063414,,,injection,active,swd,,2021-11-12,2021-12-15,2021-12-16,,886,0,Kansas Geological Survey / KCC,0
+KS,15-107-25356,WAKEFIELD 6I,WAKEFIELD,6I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.098317,-95.06294,,,injection,active,swd,,2021-11-12,2021-12-13,2021-12-14,,878,0,Kansas Geological Survey / KCC,0
+KS,15-107-25357,WAKEFIELD 7I,WAKEFIELD,7I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.099952,-95.063481,,,injection,active,swd,,2021-11-12,2021-12-15,2021-12-16,,886,0,Kansas Geological Survey / KCC,0
 KS,15-107-25358,WAKEFIELD 6A,WAKEFIELD,6A,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.098397,-95.061779,,,oil,active,well,,2021-11-15,2021-12-08,2021-12-09,,931,0,Kansas Geological Survey / KCC,0
 KS,15-107-25359,WAKEFIELD 8A,WAKEFIELD,8A,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.102332,-95.062895,,,oil,active,well,,2021-11-15,2021-12-06,2021-12-07,,888,0,Kansas Geological Survey / KCC,0
 KS,15-107-25360,WAKEFIELD 1A,WAKEFIELD,1A,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.096436,-95.063656,,,oil,active,well,,2021-11-15,2021-12-03,2021-12-06,,931,0,Kansas Geological Survey / KCC,0
 KS,15-107-25361,WAKEFIELD 4A,WAKEFIELD,4A,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.101715,-95.065097,,,oil,active,well,,2021-11-15,2021-11-19,2021-11-22,,851,0,Kansas Geological Survey / KCC,0
-KS,15-107-25362,WAKEFIELD 2I,WAKEFIELD,2I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.098916,-95.064178,,,injection,active,swd,,2021-11-15,2021-11-30,2021-12-01,,921,0,Kansas Geological Survey / KCC,0
+KS,15-107-25362,WAKEFIELD 2I,WAKEFIELD,2I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.098858,-95.064151,,,injection,active,swd,,2021-11-15,2021-11-30,2021-12-01,,921,0,Kansas Geological Survey / KCC,0
 KS,15-107-25363,WAKEFIELD 7A,WAKEFIELD,7A,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.100181,-95.062415,,,oil,active,well,,2021-11-15,2021-12-07,2021-12-08,,888,0,Kansas Geological Survey / KCC,0
-KS,15-107-25364,WAKEFIELD 5I,WAKEFIELD,5I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.096365,-95.062563,,,injection,active,swd,,2021-11-15,2021-12-09,2021-12-10,,913,0,Kansas Geological Survey / KCC,0
-KS,15-107-25365,WAKEFIELD 1I,WAKEFIELD,1I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.097244,-95.063781,,,injection,active,swd,,2021-11-15,2021-12-02,2021-12-03,,931,0,Kansas Geological Survey / KCC,0
+KS,15-107-25364,WAKEFIELD 5I,WAKEFIELD,5I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.096396,-95.062587,,,injection,active,swd,,2021-11-15,2021-12-09,2021-12-10,,913,0,Kansas Geological Survey / KCC,0
+KS,15-107-25365,WAKEFIELD 1I,WAKEFIELD,1I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.097222,-95.063795,,,injection,active,swd,,2021-11-15,2021-12-02,2021-12-03,,931,0,Kansas Geological Survey / KCC,0
 KS,15-107-25366,WAKEFIELD 3A,WAKEFIELD,3A,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.099783,-95.064462,,,oil,active,well,,2021-11-15,2021-11-29,2021-11-30,,921,0,Kansas Geological Survey / KCC,0
 KS,15-107-25367,WAKEFIELD 2A,WAKEFIELD,2A,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.098036,-95.063964,,,oil,active,well,,2021-11-15,2021-12-01,2021-12-02,,931,0,Kansas Geological Survey / KCC,0
-KS,15-107-25368,WAKEFIELD 3I,WAKEFIELD,3I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.100699,-95.064815,,,injection,active,swd,,2021-11-15,2021-11-22,2021-11-29,,886,0,Kansas Geological Survey / KCC,0
+KS,15-107-25368,WAKEFIELD 3I,WAKEFIELD,3I,"325 Energy Operations, LLC",107,Linn,BLUE MOUND,38.100626,-95.064895,,,injection,active,swd,,2021-11-15,2021-11-22,2021-11-29,,886,0,Kansas Geological Survey / KCC,0
 KS,15-107-25369,DUNAVAN PA2,DUNAVAN,PA2,Dale E. Jackson Production Co.,107,Linn,CENTERVILLE,38.175619,-94.862091,,,oil,active,well,,2021-11-16,2021-12-16,2021-12-22,,438,0,Kansas Geological Survey / KCC,0
 KS,15-107-25370,DUNAVAN PB2,DUNAVAN,PB2,Dale E. Jackson Production Co.,107,Linn,CENTERVILLE,38.176525,-94.862107,,,oil,active,well,,2021-11-16,2021-12-13,2021-12-15,,441,0,Kansas Geological Survey / KCC,0
 KS,15-107-25371,DUNAVAN PC2,DUNAVAN,PC2,Dale E. Jackson Production Co.,107,Linn,CENTERVILLE,38.177431,-94.862123,,,oil,active,well,,2021-11-16,2021-12-22,2022-01-13,,457,0,Kansas Geological Survey / KCC,0
-KS,15-107-25372,BREUEL 704,BREUEL,704,"Rolling Meadows Oil & Gas Development, LLC",107,Linn,CENTERVILLE,38.230007,-94.992026,,,injection,active,swd,,2021-11-18,2021-12-02,2021-12-03,,616,0,Kansas Geological Survey / KCC,0
-KS,15-107-25373,BREUEL 708,BREUEL,708,"Rolling Meadows Oil & Gas Development, LLC",107,Linn,CENTERVILLE,38.232537,-94.989617,,,injection,active,swd,,2021-11-18,2021-12-01,2021-12-03,,580,0,Kansas Geological Survey / KCC,0
+KS,15-107-25372,BREUEL 704,BREUEL,704,"Rolling Meadows Oil & Gas Development, LLC",107,Linn,CENTERVILLE,38.230007,-94.992026,,,injection,active,swd,,2021-11-18,2021-12-02,2021-12-03,,640,0,Kansas Geological Survey / KCC,0
+KS,15-107-25373,BREUEL 708,BREUEL,708,"Rolling Meadows Oil & Gas Development, LLC",107,Linn,CENTERVILLE,38.232537,-94.989617,,,injection,active,swd,,2021-11-18,2021-12-01,2021-12-03,,600,0,Kansas Geological Survey / KCC,0
 KS,15-107-25376,OAKWOOD UNIT/BALL 7I,OAKWOOD UNIT/BALL,7I,"325 Energy Operations, LLC",107,Linn,OAKWOOD RANCH,38.15258,-95.044478,,,injection,active,swd,,2021-12-07,2022-01-27,2022-01-28,,830,0,Kansas Geological Survey / KCC,0
 KS,15-107-25377,OAKWOOD UNIT/WEBER 1I,OAKWOOD UNIT/WEBER,1I,"325 Energy Operations, LLC",107,Linn,OAKWOOD RANCH,38.148148,-95.045358,,,injection,active,swd,,2021-12-10,2022-01-12,2022-01-13,,811,0,Kansas Geological Survey / KCC,0
 KS,15-107-25378,OAKWOOD UNIT/BALL 4I,OAKWOOD UNIT/BALL,4I,"325 Energy Operations, LLC",107,Linn,OAKWOOD RANCH,38.151764,-95.043546,,,injection,active,swd,,2021-12-10,2022-01-26,2022-01-27,,811,0,Kansas Geological Survey / KCC,0

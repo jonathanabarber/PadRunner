@@ -213,7 +213,7 @@ KS,15-125-01214,RIPLEY 8-B,RIPLEY,8-B,Rock Petroleum LLC,125,Montgomery,,37.0917
 KS,15-125-01215,RIPLEY 9-B,RIPLEY,9-B,Rock Petroleum LLC,125,Montgomery,,37.093464,-95.766172,,,oil,active,well,,,,,,1148,0,Kansas Geological Survey / KCC,0
 KS,15-125-01216,RIPLEY 10-B,RIPLEY,10-B,Rock Petroleum LLC,125,Montgomery,,37.091555,-95.766381,,,oil,active,well,,,,1964-10-22,,1170,0,Kansas Geological Survey / KCC,0
 KS,15-125-01217,CARNES 3-B,CARNES,3-B,"Cunningham Crude, a General Partnership",125,Montgomery,,37.021302,-95.755097,,,oil_gas,active,well,,,,,,1200,0,Kansas Geological Survey / KCC,0
-KS,15-125-01218,MELANDER 'A' SHINNN 1 was N-1,MELANDER 'A',SHINNN 1 was N-1,"Rockin Bar Nothin Ranch, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.099509,-95.854999,,,injection,active,swd,,,,,,692,0,Kansas Geological Survey / KCC,0
+KS,15-125-01218,MELANDER 'A' was SHINN N-1,MELANDER 'A' was SHINN,N-1,ART & M COMPANY,125,Montgomery,WAYSIDE-HAVANA,37.099509,-95.854999,,,oil,active,well,,,,1975-09-16,,693,0,Kansas Geological Survey / KCC,0
 KS,15-125-01219,MARTIN OW-1,MARTIN,OW-1,,125,Montgomery,,37.036679,-95.800301,,,oil,plugged,plug,,,,,2005-09-26,1200,0,Kansas Geological Survey / KCC,0
 KS,15-125-01220,FUNK MANUFACTURING OW-1,FUNK MANUFACTURING,OW-1,,125,Montgomery,,37.100017,-95.582126,,,oil,plugged,plug,,,,,2005-09-26,650,0,Kansas Geological Survey / KCC,0
 KS,15-125-01221,EASTEP OW-1,EASTEP,OW-1,"Layne Energy Operating, LLC",125,Montgomery,,37.309091,-95.640621,,,oil,plugged,plug,,,,,2005-09-08,960,0,Kansas Geological Survey / KCC,0
@@ -237,8 +237,8 @@ KS,15-125-01238,KF was MELANDER 6,KF was MELANDER,6,"Cunningham Crude, a General
 KS,15-125-01239,KF was MELANDER 7,KF was MELANDER,7,"Cunningham Crude, a General Partnership",125,Montgomery,,37.115727,-95.862417,,,oil,active,well,,,,,,677,0,Kansas Geological Survey / KCC,0
 KS,15-125-01240,KF was MELANDER 8,KF was MELANDER,8,"Cunningham Crude, a General Partnership",125,Montgomery,,37.115729,-95.863898,,,oil,active,well,,,,,,678,0,Kansas Geological Survey / KCC,0
 KS,15-125-01241,KF was MELANDER 9,KF was MELANDER,9,"Cunningham Crude, a General Partnership",125,Montgomery,,37.114499,-95.860878,,,oil,active,well,,,,,,680,0,Kansas Geological Survey / KCC,0
-KS,15-125-01242,KF was MELANDER 10,KF was MELANDER,10,"Cunningham Crude, a General Partnership",125,Montgomery,,37.116336,-95.861653,,,oil,active,well,,,,,,700,0,Kansas Geological Survey / KCC,0
-KS,15-125-01243,KF was MELANDER 11,KF was MELANDER,11,"Cunningham Crude, a General Partnership",125,Montgomery,,37.116377,-95.8601,,,oil,active,well,,,,,,700,0,Kansas Geological Survey / KCC,0
+KS,15-125-01242,KF 10,KF,10,"Cunningham Crude, a General Partnership",125,Montgomery,,37.116336,-95.861653,,,injection,active,swd,,,2026-09-18,2026-09-18,,685,0,Kansas Geological Survey / KCC,1
+KS,15-125-01243,KF 11,KF,11,"Cunningham Crude, a General Partnership",125,Montgomery,,37.116377,-95.8601,,,injection,active,swd,,,2026-09-18,2026-09-18,,682,0,Kansas Geological Survey / KCC,1
 KS,15-125-01244,KF was MELANDER 12,KF was MELANDER,12,"Cunningham Crude, a General Partnership",125,Montgomery,,37.110846,-95.857939,,,oil,plugged,plug,,,,,2025-09-16,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-01245,KF was MELANDER 13,KF was MELANDER,13,"Cunningham Crude, a General Partnership",125,Montgomery,,37.111129,-95.85947,,,oil,active,well,,,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-01246,KF was MELANDER 14,KF was MELANDER,14,"Cunningham Crude, a General Partnership",125,Montgomery,,37.111009,-95.861009,,,oil,plugged,plug,,,,,2025-03-21,693,0,Kansas Geological Survey / KCC,0
@@ -618,7 +618,7 @@ KS,15-125-01626,SNELL W-2,SNELL,W-2,WHEELER & HADDAN,125,Montgomery,,37.082435,-
 KS,15-125-01627,SHROCK (BLEX) 2-F,SHROCK (BLEX),2-F,"Deer Run Oil Lease, LLC",125,Montgomery,,37.082423,-95.81431,,,injection,active,swd,,,,,,545,0,Kansas Geological Survey / KCC,0
 KS,15-125-01628,SHROCK (BLEX) 1-F,SHROCK (BLEX),1-F,"Deer Run Oil Lease, LLC",125,Montgomery,,37.08264,-95.815526,,,injection,active,swd,,,,,,555,0,Kansas Geological Survey / KCC,0
 KS,15-125-01629,SHROCK (BLEX) 3-F,SHROCK (BLEX),3-F,"Deer Run Oil Lease, LLC",125,Montgomery,,37.08343,-95.815431,,,injection,active,swd,,,,,,540,0,Kansas Geological Survey / KCC,0
-KS,15-125-01630,GRUVER 13,GRUVER,13,"Gruver, Incorporated",125,Montgomery,,37.208308,-95.805271,,,oil,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-01630,GRUVER 13,GRUVER,13,Taylor Well Service,125,Montgomery,,37.208308,-95.805271,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-01631,NEWMAN 2,NEWMAN,2,New Donna Lee Oil Company,125,Montgomery,,37.371022,-95.628554,,,oil,plugged,plug,,,,,2006-02-16,850,0,Kansas Geological Survey / KCC,0
 KS,15-125-01632,NEWMAN 3,NEWMAN,3,New Donna Lee Oil Company,125,Montgomery,,37.372899,-95.630877,,,oil,plugged,plug,,,,,2006-02-20,850,0,Kansas Geological Survey / KCC,0
 KS,15-125-01633,NEWMAN 8,NEWMAN,8,New Donna Lee Oil Company,125,Montgomery,,37.37355,-95.633868,,,oil,plugged,plug,,,,,2006-03-07,850,0,Kansas Geological Survey / KCC,0
@@ -922,7 +922,7 @@ KS,15-125-01945,KING-DAY 12,KING-DAY,12,"Kelt Energy, Inc.",125,Montgomery,,37.0
 KS,15-125-01946,DAY 13,DAY,13,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.063626,-95.580471,,,injection,plugged,plug,,,,,1997-05-05,,0,Kansas Geological Survey / KCC,0
 KS,15-125-01947,DAY (SHE 08) 4,DAY (SHE 08),4,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.06258,-95.583746,,,injection,plugged,plug,,,,,2010-01-13,,0,Kansas Geological Survey / KCC,0
 KS,15-125-01948,KING-DAY 68,KING-DAY,68,"Kelt Energy, Inc.",125,Montgomery,,37.060941,-95.582493,,,injection,plugged,plug,,,,,1993-10-22,615,0,Kansas Geological Survey / KCC,0
-KS,15-125-01949,Defenbaugh DWI-B,Defenbaugh,DWI-B,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.111714,-95.882122,,,injection,active,swd,,,2009-11-03,2009-11-03,,710,0,Kansas Geological Survey / KCC,0
+KS,15-125-01949,DEFENBAUGH DWI-B,DEFENBAUGH,DWI-B,Magnum Engineering Company,125,Montgomery,,37.111714,-95.882122,,,unknown,unknown,oth,,,,,,710,0,Kansas Geological Survey / KCC,0
 KS,15-125-01950,BECKLEY 5,BECKLEY,5,"J. D. & M., Inc.",125,Montgomery,,37.314949,-95.600356,,,injection,active,swd,,,,,,853,0,Kansas Geological Survey / KCC,0
 KS,15-125-01951,BECKLEY 9,BECKLEY,9,"J. D. & M., Inc.",125,Montgomery,,37.314853,-95.593493,,,oil,active,well,,,,,,850,0,Kansas Geological Survey / KCC,0
 KS,15-125-01952,BECKLEY 11,BECKLEY,11,"J. D. & M., Inc.",125,Montgomery,,37.316775,-95.600647,,,oil,active,well,,,,,,850,0,Kansas Geological Survey / KCC,0
@@ -1184,7 +1184,7 @@ KS,15-125-02223,205 E. JEFFERSON ST COFFEYVILLE APT. 001,205 E. JEFFERSON ST COF
 KS,15-125-02224,CLUBINE 1,CLUBINE,1,"Clubine, Jim L.",125,Montgomery,,37.191551,-95.785766,,,oil,active,well,,,,,,1200,0,Kansas Geological Survey / KCC,0
 KS,15-125-02225,SHAW/KDOT HWY 75 AB-001,SHAW/KDOT HWY 75,AB-001,,125,Montgomery,,37.104016,-95.922831,,,oil,plugged,plug,,,,,2009-11-12,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-02226,BARNES II LAS-07,BARNES II,LAS-07,,125,Montgomery,,37.088871,-95.753304,,,oil,plugged,plug,,,,,2010-09-28,400,0,Kansas Geological Survey / KCC,0
-KS,15-125-02227,MCDANIELS 1,MCDANIELS,1,,125,Montgomery,,37.036641,-95.802474,,,swd,active,swd,,,,,,1600,0,Kansas Geological Survey / KCC,0
+KS,15-125-02227,MCDANIELS 1,MCDANIELS,1,Finney Oil Company,125,Montgomery,,37.036641,-95.802474,,,swd,active,swd,,,,,,1600,0,Kansas Geological Survey / KCC,0
 KS,15-125-02228,SNELL 100,SNELL,100,"Deer Run Oil Lease, LLC",125,Montgomery,,37.084605,-95.818758,,,oil,active,well,,,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-125-02229,SNELL 101,SNELL,101,"Deer Run Oil Lease, LLC",125,Montgomery,,37.084861,-95.816697,,,oil,active,well,,,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-125-02230,SNELL 102,SNELL,102,"Deer Run Oil Lease, LLC",125,Montgomery,,37.088806,-95.819265,,,oil,active,well,,,,,,650,0,Kansas Geological Survey / KCC,0
@@ -1276,7 +1276,7 @@ KS,15-125-02315,SACK 11,SACK,11,"J. D. & M., Inc.",125,Montgomery,,37.330777,-95
 KS,15-125-02316,SACK 12,SACK,12,"J. D. & M., Inc.",125,Montgomery,,37.331164,-95.61084,,,oil,active,well,,,,,,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-02317,SEWELL 2,SEWELL,2,Higgins Oil & Gas Company,125,Montgomery,,37.169035,-95.81241,,,injection,plugged,plug,,,,,2011-08-24,1070,0,Kansas Geological Survey / KCC,0
 KS,15-125-02318,TERMAIN 1,TERMAIN,1,Magnum Engineering Company,125,Montgomery,,37.112271,-95.88351,,,oil,plugged,plug,,,,2011-08-08,2011-08-18,640,0,Kansas Geological Survey / KCC,0
-KS,15-125-02319,FOBIAN 13,FOBIAN,13,"Heller, Phillip & Charlene",125,Montgomery,,37.032576,-95.90103,,,injection,active,swd,,,1991-06-20,1991-07-27,,1339,0,Kansas Geological Survey / KCC,0
+KS,15-125-02319,FOBIAN 13,FOBIAN,13,"G & J Oil Company, Inc.",125,Montgomery,,37.032584,-95.90102,,,other,dry,plug,,,,,1985-10-01,1320,0,Kansas Geological Survey / KCC,0
 KS,15-125-02320,BARSCH 12-30,BARSCH,12-30,Core S&S LLC,125,Montgomery,,37.355587,-95.602675,,,oil,inactive,well,,,,,,931,0,Kansas Geological Survey / KCC,0
 KS,15-125-02321,BARSCH 12-31,BARSCH,12-31,Core S&S LLC,125,Montgomery,,37.357007,-95.606055,,,oil,inactive,well,,,,,,950,0,Kansas Geological Survey / KCC,0
 KS,15-125-02322,BARSCH 12-32,BARSCH,12-32,Core S&S LLC,125,Montgomery,,37.361968,-95.604752,,,oil,inactive,well,,,,,,950,0,Kansas Geological Survey / KCC,0
@@ -1325,7 +1325,7 @@ KS,15-125-02366,POWELL 3,POWELL,3,"A. R. & R., Ltd.",125,Montgomery,,37.078935,-
 KS,15-125-02369,JANZEN A-02,JANZEN,A-02,"Fidelity Energy, Inc.",125,Montgomery,,37.206907,-95.888156,,,oil,plugged,plug,,,,,2012-11-02,380,0,Kansas Geological Survey / KCC,0
 KS,15-125-02370,JANZEN A-03,JANZEN,A-03,"Fidelity Energy, Inc.",125,Montgomery,,37.205893,-95.889026,,,oil,plugged,plug,,,,,2012-10-16,1300,0,Kansas Geological Survey / KCC,0
 KS,15-125-02371,JANZEN A-01,JANZEN,A-01,"Fidelity Energy, Inc.",125,Montgomery,,37.205306,-95.886464,,,oil,plugged,plug,,,,,2012-10-19,800,0,Kansas Geological Survey / KCC,0
-KS,15-125-02372,SIMMONS 1 W,SIMMONS,1 W,Elk City Oil Field Service,125,Montgomery,,37.246726,-95.918821,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-02372,SIMMONS 1-W,SIMMONS,1-W,Elk City Oil Field Service,125,Montgomery,,37.246726,-95.918821,,,swd,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-02373,PETERSON 'A' B-20,PETERSON 'A',B-20,Taft Oil and Gas LLC,125,Montgomery,,37.110175,-95.913958,,,oil,plugged,plug,,,,,2025-04-11,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-02374,PETERSON 'A' E-122,PETERSON 'A',E-122,Taft Oil and Gas LLC,125,Montgomery,,37.107712,-95.914016,,,oil,plugged,plug,,,,,2025-04-15,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-02375,PETERSON 'A' OW-6,PETERSON 'A',OW-6,Taft Oil and Gas LLC,125,Montgomery,,37.107211,-95.918626,,,oil,plugged,plug,,,,,2025-04-09,700,0,Kansas Geological Survey / KCC,0
@@ -1373,12 +1373,12 @@ KS,15-125-02417,WILSON 5,WILSON,5,"BPG Capital, LLC",125,Montgomery,,37.072338,-
 KS,15-125-02418,HOUSEL 1,HOUSEL,1,John's Pulling Service,125,Montgomery,,37.30472,-95.546357,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-02419,ALLEN H 112 A,ALLEN,H 112 A,"Horton, Jack",125,Montgomery,,37.116326,-95.900892,,,injection,plugged,plug,,,,,2004-09-09,720,0,Kansas Geological Survey / KCC,0
 KS,15-125-02420,BUTLER W 4,BUTLER,W 4,"Butler, Harold F.",125,Montgomery,,37.16606,-95.821888,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-02421,ELIAS W-1,ELIAS,W-1,"Elder, Stephen M.",125,Montgomery,,37.073327,-95.600436,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-02421,ELIAS W-1,ELIAS,W-1,DONALD ELDER,125,Montgomery,,37.073327,-95.600436,,,oil,active,well,,,1966-11-01,1966-11-24,,495,0,Kansas Geological Survey / KCC,0
 KS,15-125-02422,FISHER 2-W,FISHER,2-W,DWARF Oil Company,125,Montgomery,SORGHUM HOLLOW,37.225082,-95.922175,,,injection,active,orphan,,,,,,918,0,Kansas Geological Survey / KCC,0
 KS,15-125-02423,NUNNELEY 8-F,NUNNELEY,8-F,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.087017,-95.821041,,,injection,active,swd,,,,,,640,0,Kansas Geological Survey / KCC,0
 KS,15-125-02424,DALBY 21,DALBY,21,New Donna Lee Oil Company,125,Montgomery,,37.10068,-95.930589,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-02425,HELLON 1-A,HELLON,1-A,BMG INC,125,Montgomery,,37.010653,-95.57073,,,injection,plugged,plug,,,1976-07-08,1976-07-11,,1181,0,Kansas Geological Survey / KCC,0
-KS,15-125-02426,SPIER 14,SPIER,14,Sandhills Oil Co.,125,Montgomery,,37.217972,-95.931312,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-02426,SPIER 14,SPIER,14,Sandhills Oil Co.,125,Montgomery,,37.217972,-95.931312,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-02427,WALLIS 1-I,WALLIS,1-I,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.31924,-95.706769,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-02428,WHITE 40-28,WHITE,40-28,"Horton, John",125,Montgomery,,37.145585,-95.886547,,,oil,plugged,plug,,,,,2023-03-31,750,0,Kansas Geological Survey / KCC,0
 KS,15-125-02429,WHITE 41-28,WHITE,41-28,"Horton, John",125,Montgomery,,37.144032,-95.883928,,,oil,plugged,plug,,,,,2023-07-10,750,0,Kansas Geological Survey / KCC,0
@@ -1553,7 +1553,7 @@ KS,15-125-02601,PATTERSON/SEWELL PAT 19,PATTERSON/SEWELL,PAT 19,,125,Montgomery,
 KS,15-125-02602,PATTERSON/SEWELL PAT 20,PATTERSON/SEWELL,PAT 20,,125,Montgomery,,37.160694,-95.815088,,,injection,plugged,plug,,,,,2012-03-07,940,0,Kansas Geological Survey / KCC,0
 KS,15-125-02603,PATTERSON/SEWELL PAT 22,PATTERSON/SEWELL,PAT 22,,125,Montgomery,,37.164937,-95.813813,,,swd,plugged,plug,,,,,2012-03-30,1000,0,Kansas Geological Survey / KCC,0
 KS,15-125-02604,PENDLETON A 40,PENDLETON,A 40,New Donna Lee Oil Company,125,Montgomery,,37.103141,-95.944794,,,injection,plugged,plug,,,,,2023-11-13,510,0,Kansas Geological Survey / KCC,0
-KS,15-125-02605,CLUBINE W 1,CLUBINE,W 1,Foster Gas Corporation,125,Montgomery,,37.213411,-95.873174,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-02605,CLUBINE W 1,CLUBINE,W 1,Foster Gas Corporation,125,Montgomery,,37.213411,-95.873174,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-02606,ZINSER 6,ZINSER,6,"Bridwell, Kayla & Gary",125,Montgomery,,37.196053,-95.901288,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-02607,PATTERSON/SEWELL SEW 13,PATTERSON/SEWELL,SEW 13,,125,Montgomery,,37.164527,-95.816155,,,oil,plugged,plug,,,,,2012-04-05,1155,0,Kansas Geological Survey / KCC,0
 KS,15-125-02608,PATTERSON/SEWELL PAT 16,PATTERSON/SEWELL,PAT 16,,125,Montgomery,,37.161473,-95.815927,,,oil,plugged,plug,,,,,2012-04-02,1140,0,Kansas Geological Survey / KCC,0
@@ -1728,7 +1728,7 @@ KS,15-125-02776,WEST BETTS 8,WEST BETTS,8,"Stonegate Ranch, LLC",125,Montgomery,
 KS,15-125-02777,WEST BETTS 1,WEST BETTS,1,"Stonegate Ranch, LLC",125,Montgomery,,37.082013,-95.858071,,,oil,inactive,well,,,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-02778,WEST BETTS 2,WEST BETTS,2,"Stonegate Ranch, LLC",125,Montgomery,,37.084386,-95.8596,,,oil,inactive,well,,,,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-02779,WEST BETTS 3,WEST BETTS,3,"Stonegate Ranch, LLC",125,Montgomery,,37.081649,-95.85917,,,oil,inactive,well,,,,,,700,0,Kansas Geological Survey / KCC,0
-KS,15-125-02781,WEBBER W J C 1,WEBBER W J C,1,Elk City Oil Field Service,125,Montgomery,,37.247098,-95.907471,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-02781,WEBBER W J C 1,WEBBER W J C,1,Elk City Oil Field Service,125,Montgomery,,37.247098,-95.907471,,,swd,inactive,swd,,,1953-08-12,1953-09-10,,966,0,Kansas Geological Survey / KCC,0
 KS,15-125-02782,C.O. LARRY WHITE WHI 07,C.O. LARRY WHITE,WHI 07,,125,Montgomery,,37.1107,-95.539176,,,gas,plugged,plug,,,,,2014-08-19,550,0,Kansas Geological Survey / KCC,0
 KS,15-125-02783,C.O. LARRY WHITE WHI 08,C.O. LARRY WHITE,WHI 08,,125,Montgomery,,37.107972,-95.534344,,,other,dry,plug,,,,,2014-08-20,475,0,Kansas Geological Survey / KCC,0
 KS,15-125-02784,C.O. LARRY WHITE WHI 09,C.O. LARRY WHITE,WHI 09,,125,Montgomery,,37.111677,-95.537185,,,other,dry,plug,,,,,2014-08-15,700,0,Kansas Geological Survey / KCC,0
@@ -2163,12 +2163,12 @@ KS,15-125-03221,BLAES OW2,BLAES,OW2,Not Confirmed,125,Montgomery,,37.316062,-95.
 KS,15-125-03222,BLAES OW3,BLAES,OW3,Not Confirmed,125,Montgomery,,37.315906,-95.582696,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-03223,MITCHELL OW1,MITCHELL,OW1,Not Confirmed,125,Montgomery,,37.131399,-95.892539,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-03224,MITCHELL OW2,MITCHELL,OW2,Not Confirmed,125,Montgomery,,37.12902,-95.895359,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-03225,MITCHELL OW3,MITCHELL,OW3,Not Confirmed,125,Montgomery,,37.127773,-95.896909,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-03225,MITCHELL OW3,MITCHELL,OW3,Not Confirmed,125,Montgomery,,37.127773,-95.896909,,,oil,plugged,plug,,,,,2026-11-18,739,0,Kansas Geological Survey / KCC,0
 KS,15-125-03226,MITCHELL OW4,MITCHELL,OW4,Not Confirmed,125,Montgomery,,37.126837,-95.894681,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-03227,MITCHELL OW5,MITCHELL,OW5,Not Confirmed,125,Montgomery,,37.126212,-95.896098,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-03228,MITCHELL OW6,MITCHELL,OW6,Not Confirmed,125,Montgomery,,37.12557,-95.894745,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-03227,MITCHELL OW5,MITCHELL,OW5,Not Confirmed,125,Montgomery,,37.126212,-95.896098,,,oil,plugged,plug,,,,,2026-11-19,483,0,Kansas Geological Survey / KCC,0
+KS,15-125-03228,MITCHELL OW6,MITCHELL,OW6,Not Confirmed,125,Montgomery,,37.12557,-95.894745,,,oil,plugged,plug,,,,,2026-12-01,409,0,Kansas Geological Survey / KCC,0
 KS,15-125-03229,MITCHELL OW7,MITCHELL,OW7,Not Confirmed,125,Montgomery,,37.125581,-95.894094,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-03230,MITCHELL OW8,MITCHELL,OW8,Not Confirmed,125,Montgomery,,37.125585,-95.893298,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-03230,MITCHELL OW8,MITCHELL,OW8,Not Confirmed,125,Montgomery,,37.125585,-95.893298,,,oil,plugged,plug,,,,,2026-11-20,714,0,Kansas Geological Survey / KCC,0
 KS,15-125-03231,PETERSON OW1,PETERSON,OW1,Not Confirmed,125,Montgomery,,37.108893,-95.910869,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-03232,PETERSON OW2,PETERSON,OW2,Not Confirmed,125,Montgomery,,37.108882,-95.910876,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-03233,PETERSON OW3,PETERSON,OW3,Not Confirmed,125,Montgomery,,37.108314,-95.915158,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -2269,7 +2269,7 @@ KS,15-125-03327,KING OW3,KING,OW3,Not Confirmed,125,Montgomery,,37.298307,-95.58
 KS,15-125-03328,KING OW4,KING,OW4,Not Confirmed,125,Montgomery,,37.297455,-95.580612,,,oil,plugged,plug,,,,,2026-04-20,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-03329,KING OW5,KING,OW5,Not Confirmed,125,Montgomery,,37.296499,-95.578963,,,oil,plugged,plug,,,,,2026-05-20,550,0,Kansas Geological Survey / KCC,0
 KS,15-125-03330,KING OW6,KING,OW6,Not Confirmed,125,Montgomery,,37.301114,-95.582488,,,oil,plugged,plug,,,,,2026-05-07,540,0,Kansas Geological Survey / KCC,0
-KS,15-125-03331,JEFFREY LAYTON OW1,JEFFREY LAYTON,OW1,Not Confirmed,125,Montgomery,,37.112984,-95.789021,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-03331,JEFFREY LAYTON OW1,JEFFREY LAYTON,OW1,Not Confirmed,125,Montgomery,,37.112984,-95.789021,,,unknown,plugged,plug,,,,,2026-11-13,480,0,Kansas Geological Survey / KCC,0
 KS,15-125-03332,BOOTH 1,BOOTH,1,VEEDER SUPPLY & DEVELOPMENT CO.,125,Montgomery,,37.005892,-95.957972,,,other,dry,plug,,,1954-10-22,1954-10-22,2026-02-24,1958,0,Kansas Geological Survey / KCC,0
 KS,15-125-03333,WILLIAMS OW1,WILLIAMS,OW1,Not Confirmed,125,Montgomery,,37.314917,-95.577061,,,gas,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-03334,BLAES OW4,BLAES,OW4,Not Confirmed,125,Montgomery,,37.319968,-95.575236,,,gas,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -2291,6 +2291,7 @@ KS,15-125-03349,MARKLE OW1,MARKLE,OW1,Not Confirmed,125,Montgomery,,37.303267,-9
 KS,15-125-03350,MARKLE OW2,MARKLE,OW2,Not Confirmed,125,Montgomery,,37.302158,-95.585343,,,oil,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-03351,GOODE OW-1,GOODE,OW-1,Not Confirmed,125,Montgomery,,37.298942,-95.635508,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-03352,MOLEY OW1,MOLEY,OW1,Not Confirmed,125,Montgomery,,37.046061,-95.617719,,,gas,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-03353,LACKEY OG-1,LACKEY,OG-1,Not Confirmed,125,Montgomery,,37.173647,-95.550745,,,oil_gas,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-03529,LANGFORD 3,LANGFORD,3,HUDSON-PRIEST,125,Montgomery,JEFFERSON-SYCAMORE,37.140925,-95.679928,,,gas,active,well,,,1980-02-16,1981-05-01,,1200,0,Kansas Geological Survey / KCC,0
 KS,15-125-05805,DENEL 1,DENEL,1,CLANARY OIL,125,Montgomery,,37.036285,-95.804471,,,oil,active,well,,,1924-01-01,1924-08-29,,1724,0,Kansas Geological Survey / KCC,0
 KS,15-125-05806,DENEL 2,DENEL,2,CLANARY OIL,125,Montgomery,,37.036302,-95.806826,,,other,dry,plug,,,1925-01-01,1925-01-02,,1751,0,Kansas Geological Survey / KCC,0
@@ -2877,7 +2878,7 @@ KS,15-125-19568,BARNETT 7,BARNETT,7,"Boeckman, Robert",125,Montgomery,,37.119608
 KS,15-125-19569,BARNETT 9,BARNETT,9,"Boeckman, Robert",125,Montgomery,WAYSIDE-HAVANA,37.119618,-95.835444,,,oil,plugged,plug,,,,,2002-03-27,1370,0,Kansas Geological Survey / KCC,0
 KS,15-125-19570,ELSHEIMER 9,ELSHEIMER,9,Highpoint Production L.L.C.,125,Montgomery,,37.027997,-95.869268,,,oil,plugged,plug,,,,,2002-06-21,1391,0,Kansas Geological Survey / KCC,0
 KS,15-125-19571,MARKLE 2,MARKLE,2,,125,Montgomery,,37.276514,-95.57776,,,oil,plugged,plug,,,,,2002-03-19,675,0,Kansas Geological Survey / KCC,0
-KS,15-125-19572,JANZEN 2-F,JANZEN,2-F,Texas State Oil Company,125,Montgomery,CHEROKEE BASIN COAL AREA,37.206639,-95.887711,,,gas,plugged,plug,,,1999-07-12,1999-12-01,2016-12-02,1654,0,Kansas Geological Survey / KCC,0
+KS,15-125-19572,JANZEN 2-F,JANZEN,2-F,,125,Montgomery,,37.20664,-95.88712,,,oil_gas,active,well,,,,,,1654,0,Kansas Geological Survey / KCC,0
 KS,15-125-19573,KELLENBERGER 2,KELLENBERGER,2,"Kelt Energy, Inc.",125,Montgomery,,37.11869,-95.904266,,,swd,plugged,plug,,,,1981-07-13,1996-03-13,500,0,Kansas Geological Survey / KCC,0
 KS,15-125-19574,WATSON 1 OWWO,WATSON,1 OWWO,"Perkins Oil Enterprises, Inc.",125,Montgomery,,37.063711,-95.941872,,,other,dry,plug,,,,,2002-05-06,1495,0,Kansas Geological Survey / KCC,0
 KS,15-125-19576,WHITE 6,WHITE,6,"Matador, Inc.",125,Montgomery,TYRO,37.02078,-95.805541,,,oil,plugged,plug,,,,,2002-11-11,1350,0,Kansas Geological Survey / KCC,0
@@ -3073,7 +3074,7 @@ KS,15-125-19771,SIMMONS SIM 09,SIMMONS,SIM 09,,125,Montgomery,,37.244474,-95.912
 KS,15-125-19772,SIMMONS SIM 07,SIMMONS,SIM 07,,125,Montgomery,,37.243197,-95.915281,,,oil,plugged,plug,,,,,2003-10-29,800,0,Kansas Geological Survey / KCC,0
 KS,15-125-19773,SIMMONS SIM 06,SIMMONS,SIM 06,,125,Montgomery,,37.242805,-95.916951,,,oil,plugged,plug,,,,,2003-10-31,800,0,Kansas Geological Survey / KCC,0
 KS,15-125-19774,SIMMONS SIM 05,SIMMONS,SIM 05,,125,Montgomery,,37.245719,-95.918654,,,oil,plugged,plug,,,,,2003-10-29,800,0,Kansas Geological Survey / KCC,0
-KS,15-125-19775,CASEY 8-21,CASEY,8-21,"RedBud Oil & Gas Operating, LLC",125,Montgomery,BREWSTER,37.249869,-95.658078,,,swd,active,swd,,2003-12-05,2004-02-01,2004-02-17,,2000,0,Kansas Geological Survey / KCC,0
+KS,15-125-19775,CASEY 8,CASEY,8,,125,Montgomery,Brewster,37.249869,-95.658078,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-19776,Heins 12-19 SWD,Heins,12-19 SWD,"RedBud Oil & Gas Operating, LLC",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.244688,-95.598216,,,swd,active,swd,,2003-12-05,2004-02-16,2004-02-26,,1885,0,Kansas Geological Survey / KCC,0
 KS,15-125-19777,SIMMONS 16,SIMMONS,16,,125,Montgomery,,37.247414,-95.914068,,,oil,plugged,plug,,,,,2003-11-11,800,0,Kansas Geological Survey / KCC,0
 KS,15-125-19778,SIMMONS 17,SIMMONS,17,,125,Montgomery,,37.246579,-95.91422,,,oil,plugged,plug,,,,,2003-11-12,800,0,Kansas Geological Survey / KCC,0
@@ -3383,7 +3384,7 @@ KS,15-125-20088,SCHULTHEISS 4-A,SCHULTHEISS,4-A,M & C,125,Montgomery,,37.318428,
 KS,15-125-20089,SCHULTHEISS 5-A,SCHULTHEISS,5-A,M & C,125,Montgomery,,37.318428,-95.588938,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-20090,SCHUETZ 1,SCHUETZ,1,RELIANCE OIL CORPORATION,125,Montgomery,,37.073284,-95.719705,,,unknown,unknown,oth,,1967-11-27,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-20091,CITIES SERVICE 2,CITIES SERVICE,2,VEEDER-LAWSON-FLEMING,125,Montgomery,,37.116743,-95.719751,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-20092,Coleman 3 (2?),Coleman,3 (2?),Harper Oil Co.,125,Montgomery,BELAIRE,37.199753,-95.548132,,,oil,inactive,well,,,1967-12-15,1968-01-25,,1562,0,Kansas Geological Survey / KCC,0
+KS,15-125-20092,COLEMAN 3,COLEMAN,3,Harper Oil Co.,125,Montgomery,,37.199753,-95.548132,,,oil,inactive,well,,,1967-12-15,1968-01-25,,1562,0,Kansas Geological Survey / KCC,0
 KS,15-125-20093,CARPENTER 9,CARPENTER,9,GEO. KERASOTES,125,Montgomery,,37.115832,-95.718617,,,oil,active,well,,,,,,805,0,Kansas Geological Survey / KCC,0
 KS,15-125-20094,SWEARINGEN 16-A,SWEARINGEN,16-A,L. R. OAKLEAF,125,Montgomery,,37.314492,-95.6119,,,unknown,unknown,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-20095,MASON 1,MASON,1,SHULTHIS PROPERTIES,125,Montgomery,,37.120441,-95.619054,,,other,dry,plug,,,,,1968-02-01,650,0,Kansas Geological Survey / KCC,0
@@ -3682,7 +3683,7 @@ KS,15-125-20388,Blundell 3,Blundell,3,H & H Oil Co.,125,Montgomery,CANEY,37.0208
 KS,15-125-20389,NITZ 4,NITZ,4,WM. BONLING,125,Montgomery,,37.129548,-95.767243,,,other,dry,plug,,1971-11-17,,1971-11-17,1971-11-17,478,0,Kansas Geological Survey / KCC,0
 KS,15-125-20390,CLUBINE 6,CLUBINE,6,EUGENE STRAUSS,125,Montgomery,,37.375239,-95.618121,,,other,dry,plug,,,,,1971-12-01,857,0,Kansas Geological Survey / KCC,0
 KS,15-125-20391,CLUBINE 1,CLUBINE,1,G. J. WILLIS INDUST.,125,Montgomery,,37.309028,-95.623594,,,oil,active,well,,,,,,897,0,Kansas Geological Survey / KCC,0
-KS,15-125-20392,WALKER 3-B,WALKER,3-B,ROBERT WALKER,125,Montgomery,,37.303925,-95.5889,,,unknown,unknown,oth,,,,1977-04-26,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-20392,WALKER 3-B,WALKER,3-B,"J. D. & M., Inc.",125,Montgomery,,37.308567,-95.598554,,,oil,plugged,plug,,,,,1971-11-01,850,0,Kansas Geological Survey / KCC,0
 KS,15-125-20393,CLUBINE 2,CLUBINE,2,G. J. WILLIS INDUST.,125,Montgomery,,37.309028,-95.623594,,,oil,active,well,,,,,,616,0,Kansas Geological Survey / KCC,0
 KS,15-125-20394,CLUBINE 3,CLUBINE,3,Rick's Well Service,125,Montgomery,,37.307049,-95.623838,,,injection,active,orphan,,,,,,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-20395,IRVIN CLUBINE 4,IRVIN CLUBINE,4,WILLIS IND.,125,Montgomery,,37.304567,-95.629239,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -3701,7 +3702,7 @@ KS,15-125-20407,GOODWIN 2,GOODWIN,2,PATTON H A,125,Montgomery,COFFEYVILLE-CHERRY
 KS,15-125-20408,COLE 5,COLE,5,PJS Ranch LLC,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.284202,-95.59932,,,oil,active,well,,1972-03-01,1972-03-01,1973-02-07,,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-20409,COLE 6,COLE,6,PJS Ranch LLC,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.283454,-95.60143,,,oil,active,well,,1972-03-01,1972-03-04,1973-02-07,,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-20410,WHITE 11,WHITE,11,DALE GADDY,125,Montgomery,,37.289899,-95.611113,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-20411,SEWELL 11-1,SEWELL,11-1,H&H OIL COMPANY,125,Montgomery,JEFFERSON-SYCAMORE,37.168697,-95.819462,,,swd,active,swd,,1972-03-13,1972-03-15,1973-04-13,,1205,0,Kansas Geological Survey / KCC,0
+KS,15-125-20411,SEWELL 11-1,SEWELL,11-1,H & H OIL COMPANY,125,Montgomery,JEFFERSON-SYCAMORE,37.168697,-95.819462,,,swd,active,swd,,1972-03-13,1972-03-15,1973-04-13,,1205,0,Kansas Geological Survey / KCC,0
 KS,15-125-20412,SEWELL 12-1,SEWELL,12-1,H & H OIL COMPANY,125,Montgomery,JEFFERSON-SYCAMORE,37.169718,-95.810414,,,swd,active,swd,,1972-03-13,1972-03-15,1973-04-16,,1200,0,Kansas Geological Survey / KCC,0
 KS,15-125-20413,PATTERSON 17,PATTERSON,17,LAYTON OIL COMPANY,125,Montgomery,,37.163291,-95.81584,,,unknown,unknown,oth,,1972-03-23,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-20414,LASSMAN 13,LASSMAN,13,LYLE SMITH,125,Montgomery,,37.274663,-95.589144,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -3739,7 +3740,7 @@ KS,15-125-20445,RIPLEY 'A' 2,RIPLEY 'A',2,Rock Petroleum LLC,125,Montgomery,JEFF
 KS,15-125-20446,RIPLEY 'A' 3,RIPLEY 'A',3,Rock Petroleum LLC,125,Montgomery,JEFFERSON-SYCAMORE,37.092592,-95.767527,,,oil,plugged,plug,,,1972-07-25,1972-08-10,2025-03-11,1159,0,Kansas Geological Survey / KCC,0
 KS,15-125-20447,RIPLEY 'A' 4,RIPLEY 'A',4,Rock Petroleum LLC,125,Montgomery,JEFFERSON-SYCAMORE,37.09283,-95.76865,,,oil,plugged,plug,,,1972-08-01,1972-08-15,2025-03-11,1118,0,Kansas Geological Survey / KCC,0
 KS,15-125-20448,BEURSKENS 1,BEURSKENS,1,New Donna Lee Oil Company,125,Montgomery,,37.344745,-95.611804,,,oil,active,orphan,,,,1972-08-19,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-20449,BROWNING 1,BROWNING,1,H&H OIL CO,125,Montgomery,JEFFERSON-SYCAMORE,37.168379,-95.809543,,,oil,active,well,,,1972-08-17,1972-08-19,,1188,0,Kansas Geological Survey / KCC,0
+KS,15-125-20449,BROWNING 1,BROWNING,1,H & H OIL CO,125,Montgomery,JEFFERSON-SYCAMORE,37.168379,-95.809543,,,oil,active,well,,,1972-08-17,1972-08-19,,1188,0,Kansas Geological Survey / KCC,0
 KS,15-125-20450,BROWNING 2,BROWNING,2,H&H OIL CO,125,Montgomery,JEFFERSON-SYCAMORE,37.169613,-95.809388,,,oil,active,well,,,1972-08-25,1972-08-30,,1210,0,Kansas Geological Survey / KCC,0
 KS,15-125-20451,BROWNING 3,BROWNING,3,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.170027,-95.809548,,,gas,plugged,plug,,,1972-08-21,1972-08-26,2010-08-26,1210,0,Kansas Geological Survey / KCC,0
 KS,15-125-20452,COLLINS 1-INJ,COLLINS,1-INJ,Padgett Oil Inc.,125,Montgomery,,37.028244,-95.778726,,,injection,plugged,plug,,,,,2010-10-27,1253,0,Kansas Geological Survey / KCC,0
@@ -3914,7 +3915,7 @@ KS,15-125-20620,GARRETT-DYER B T-22,GARRETT-DYER B,T-22,LAYTON OIL,125,Montgomer
 KS,15-125-20621,GARRETT-DYER B T-24,GARRETT-DYER B,T-24,"Horton, John",125,Montgomery,WAYSIDE-HAVANA,37.122418,-95.892546,,,oil,active,well,,,1975-03-06,1975-06-19,,726,0,Kansas Geological Survey / KCC,0
 KS,15-125-20622,RIGGLE S-125,RIGGLE,S-125,LAYTON OIL,125,Montgomery,WAYSIDE-HAVANA,37.123119,-95.891716,,,injection,plugged,plug,,1974-12-30,1975-11-22,1975-12-02,2026-10-21,715,0,Kansas Geological Survey / KCC,0
 KS,15-125-20623,GARRETT-DYER A V-20,GARRETT-DYER A,V-20,"Horton, John",125,Montgomery,WAYSIDE-HAVANA,37.120489,-95.895646,,,oil,active,well,,,1975-04-18,1975-09-12,,730,0,Kansas Geological Survey / KCC,0
-KS,15-125-20624,GARRETT-DYER A V-22,GARRETT-DYER A,V-22,"Horton, John",125,Montgomery,WAYSIDE-HAVANA,37.120503,-95.894131,,,oil,active,well,,,1975-04-03,1975-09-12,,750,0,Kansas Geological Survey / KCC,0
+KS,15-125-20624,DYER V-22,DYER,V-22,"Horton, John",125,Montgomery,,37.120503,-95.894131,,,injection,active,swd,,,2026-06-11,2026-06-11,,750,0,Kansas Geological Survey / KCC,1
 KS,15-125-20625,GARRETT-DYER 'A' V-24,GARRETT-DYER 'A',V-24,"Horton, John",125,Montgomery,WAYSIDE-HAVANA,37.120454,-95.892654,,,oil,active,well,,,1975-07-02,1975-10-01,,754,0,Kansas Geological Survey / KCC,0
 KS,15-125-20626,GARRETT-DYER A X-20 or X-30,GARRETT-DYER A,X-20 or X-30,"Horton, John",125,Montgomery,WAYSIDE-HAVANA,37.11869,-95.895837,,,oil,inactive,well,,,1975-04-24,1975-05-04,,730,0,Kansas Geological Survey / KCC,0
 KS,15-125-20627,GARRETT-DYER 'A' X-24,GARRETT-DYER 'A',X-24,"Horton, John",125,Montgomery,WAYSIDE-HAVANA,37.118659,-95.892738,,,oil,inactive,well,,,1975-06-30,1975-07-02,,728,0,Kansas Geological Survey / KCC,0
@@ -4073,13 +4074,13 @@ KS,15-125-20782,WILEY 8,WILEY,8,H&H OIL,125,Montgomery,WAYSIDE-HAVANA,37.137691,
 KS,15-125-20783,GREER 1-W,GREER,1-W,WARNER R W,125,Montgomery,JEFFERSON-SYCAMORE,37.205325,-95.832348,,,other,dry,plug,,,1975-11-28,1975-11-30,,1212,0,Kansas Geological Survey / KCC,0
 KS,15-125-20784,PETERSON A L-117,PETERSON A,L-117,Taft Oil and Gas LLC,125,Montgomery,WAYSIDE-HAVANA,37.104361,-95.916999,,,injection,plugged,plug,,,,,2025-04-25,785,0,Kansas Geological Survey / KCC,0
 KS,15-125-20785,GILLMAN 1,GILLMAN,1,Production Maintenance Service,125,Montgomery,JEFFERSON-SYCAMORE,37.071348,-95.729854,,,oil,active,orphan,,,1975-10-30,1975-11-10,,338,0,Kansas Geological Survey / KCC,0
-KS,15-125-20786,Mitchell P-20,Mitchell,P-20,Layton Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.125947,-95.895593,,,oil,active,orphan,,,1975-11-07,1976-04-14,,720,0,Kansas Geological Survey / KCC,0
+KS,15-125-20786,Mitchell P-20,Mitchell,P-20,Layton Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.125947,-95.895593,,,oil,plugged,plug,,,1975-11-07,1976-04-14,2026-11-17,661,0,Kansas Geological Survey / KCC,0
 KS,15-125-20787,MITCHELL O-117,MITCHELL,O-117,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.126671,-95.897786,,,injection,plugged,plug,,,,,2023-08-03,710,0,Kansas Geological Survey / KCC,0
-KS,15-125-20788,Mitchell P-22,Mitchell,P-22,Layton Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.125946,-95.894078,,,oil,active,orphan,,,1975-11-10,1976-04-16,,722,0,Kansas Geological Survey / KCC,0
-KS,15-125-20789,Mitchell P-16,Mitchell,P-16,Layton Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.125817,-95.898771,,,oil,active,orphan,,,1975-11-25,1976-04-14,,734,0,Kansas Geological Survey / KCC,0
+KS,15-125-20788,Mitchell P-22,Mitchell,P-22,Layton Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.125946,-95.894078,,,oil,plugged,plug,,,1975-11-10,1976-04-16,2026-11-17,693,0,Kansas Geological Survey / KCC,0
+KS,15-125-20789,Mitchell P-16,Mitchell,P-16,Layton Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.125817,-95.898771,,,oil,plugged,plug,,,1975-11-25,1976-04-14,2026-11-18,693,0,Kansas Geological Survey / KCC,0
 KS,15-125-20790,MITCHELL O-125,MITCHELL,O-125,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.127671,-95.892588,,,injection,plugged,plug,,,,,2023-07-14,710,0,Kansas Geological Survey / KCC,0
 KS,15-125-20791,Mitchell P-18,Mitchell,P-18,Layton Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.125578,-95.896765,,,oil,active,orphan,,,1975-11-22,1976-04-14,,730,0,Kansas Geological Survey / KCC,0
-KS,15-125-20792,MITCHELL N-14,MITCHELL,N-14,LAYTON OIL,125,Montgomery,WAYSIDE-HAVANA,37.127387,-95.900048,,,oil,active,orphan,,,1975-12-02,1976-12-10,,730,0,Kansas Geological Survey / KCC,0
+KS,15-125-20792,MITCHELL N-14,MITCHELL,N-14,LAYTON OIL,125,Montgomery,WAYSIDE-HAVANA,37.127387,-95.900048,,,oil,plugged,plug,,,1975-12-02,1976-12-10,2026-11-19,661,0,Kansas Geological Survey / KCC,0
 KS,15-125-20793,MITCHELL O-115,MITCHELL,O-115,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.127799,-95.898438,,,injection,plugged,plug,,,,,2023-08-02,710,0,Kansas Geological Survey / KCC,0
 KS,15-125-20794,MITCHELL O-119,MITCHELL,O-119,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.12686,-95.896398,,,injection,plugged,plug,,,,,2023-08-03,710,0,Kansas Geological Survey / KCC,0
 KS,15-125-20795,MITCHELL O-121,MITCHELL,O-121,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.126814,-95.894831,,,injection,plugged,plug,,,,,2023-08-09,600,0,Kansas Geological Survey / KCC,0
@@ -4103,7 +4104,7 @@ KS,15-125-20812,MITCHELL M-115,MITCHELL,M-115,"Chipmunk's Oil & Gas Lease Oper.,
 KS,15-125-20813,MITCHELL M-117,MITCHELL,M-117,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,WAYSIDE-HAVANA,37.128702,-95.897755,,,injection,plugged,plug,,,,,2023-08-14,710,0,Kansas Geological Survey / KCC,0
 KS,15-125-20814,MITCHELL M-119,MITCHELL,M-119,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,WAYSIDE-HAVANA,37.128664,-95.896116,,,injection,plugged,plug,,,,,2023-08-15,710,0,Kansas Geological Survey / KCC,0
 KS,15-125-20815,MITCHELL M-121,MITCHELL,M-121,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,WAYSIDE-HAVANA,37.129009,-95.895349,,,injection,plugged,plug,,,,,2023-07-11,585,0,Kansas Geological Survey / KCC,0
-KS,15-125-20816,MITCHELL M-123,MITCHELL,M-123,LAYTON OIL COMPANY,125,Montgomery,,37.129118,-95.89393,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-20816,MITCHELL M-123,MITCHELL,M-123,LAYTON OIL COMPANY,125,Montgomery,,37.129118,-95.89393,,,oil,plugged,plug,,,,,2026-11-25,630,0,Kansas Geological Survey / KCC,0
 KS,15-125-20817,MITCHELL M-125,MITCHELL,M-125,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,WAYSIDE-HAVANA,37.128253,-95.891663,,,injection,plugged,plug,,,,,2023-08-28,680,0,Kansas Geological Survey / KCC,0
 KS,15-125-20818,MITCHELL L-14,MITCHELL,L-14,"Gerts An Oil, LLC",125,Montgomery,WAYSIDE-HAVANA,37.129855,-95.900052,,,oil,inactive,well,,,1977-01-07,1977-03-20,,703,0,Kansas Geological Survey / KCC,0
 KS,15-125-20819,Mitchell L-16,Mitchell,L-16,"Gerts An Oil, LLC",125,Montgomery,WAYSIDE-HAVANA,37.129541,-95.898622,,,oil,inactive,well,,,1976-03-26,1976-11-22,,778,0,Kansas Geological Survey / KCC,0
@@ -4172,9 +4173,9 @@ KS,15-125-20881,NY (SHEARHART) H-16,NY (SHEARHART),H-16,"G & J Oil Company, Inc.
 KS,15-125-20882,NY (SHEARHART) H-22,NY (SHEARHART),H-22,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.13323,-95.894197,,,oil,inactive,well,,,1976-06-14,1976-09-14,,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-20883,SHEARHART G-115,SHEARHART,G-115,LAYTON OIL COMPANY,125,Montgomery,,37.132273,-95.900971,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-20884,NY (SHEARHART) G-117,NY (SHEARHART),G-117,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.134152,-95.897851,,,injection,active,swd,,,1976-04-23,1976-04-27,,706,0,Kansas Geological Survey / KCC,0
-KS,15-125-20885,NY (SHEARHART) G-119,NY (SHEARHART),G-119,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.134006,-95.896366,,,injection,plugged,plug,,,,,2010-07-22,712,0,Kansas Geological Survey / KCC,0
+KS,15-125-20885,NY (SHEARHART) G-119,NY (SHEARHART),G-119,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.134006,-95.896366,,,injection,active,swd,,,1976-04-10,1976-04-13,,712,0,Kansas Geological Survey / KCC,0
 KS,15-125-20886,NY (SHEARHART) G-121,NY (SHEARHART),G-121,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.134051,-95.894848,,,injection,active,swd,,,1976-04-08,1976-04-09,,731,0,Kansas Geological Survey / KCC,0
-KS,15-125-20887,NY (SHEARHART) G-123,NY (SHEARHART),G-123,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.134117,-95.89325,,,injection,plugged,plug,,,,,2010-07-22,735,0,Kansas Geological Survey / KCC,0
+KS,15-125-20887,NY (SHEARHART) G-123,NY (SHEARHART),G-123,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.134117,-95.89325,,,injection,active,swd,,,1976-04-06,1976-04-08,,735,0,Kansas Geological Survey / KCC,0
 KS,15-125-20888,SHEARHART G-125,SHEARHART,G-125,LAYTON OIL COMPANY,125,Montgomery,,37.132273,-95.900971,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-20889,NY (SHEARHART) F-18,NY (SHEARHART),F-18,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.134995,-95.897192,,,oil,inactive,well,,,1976-06-23,1976-12-10,,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-20890,SHEARHART F-20,SHEARHART,F-20,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.135035,-95.895697,,,oil,active,well,,,1976-06-21,1976-09-11,,707,0,Kansas Geological Survey / KCC,0
@@ -4239,7 +4240,7 @@ KS,15-125-20950,NORTH MELANDER 25,NORTH MELANDER,25,H E BOOTS,125,Montgomery,,37
 KS,15-125-20951,SHINN N-17,SHINN,N-17,ART & M COMPANY,125,Montgomery,,37.102719,-95.846588,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-20952,WIDMER 1,WIDMER,1,PEARCE H A,125,Montgomery,,37.02477,-95.94068,,,gas,active,well,,,1976-06-04,1976-07-27,,1847,0,Kansas Geological Survey / KCC,0
 KS,15-125-20953,MOBERLY 2,MOBERLY,2,"J. D. & M., Inc.",125,Montgomery,NEODESHA,37.334043,-95.610065,,,oil,active,well,,,1976-05-24,1976-06-02,,900,0,Kansas Geological Survey / KCC,0
-KS,15-125-20954,Mitchell N-22,Mitchell,N-22,Layton Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.127846,-95.895414,,,oil,active,orphan,,,1976-06-11,1976-12-10,,708,0,Kansas Geological Survey / KCC,0
+KS,15-125-20954,Mitchell N-22,Mitchell,N-22,Layton Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.127846,-95.895414,,,oil,plugged,plug,,,1976-06-11,1976-12-10,2026-11-17,676,0,Kansas Geological Survey / KCC,0
 KS,15-125-20955,"HAYDEN, was MELANDER 50","HAYDEN, was MELANDER",50,ART & M COMPANY,125,Montgomery,WAYSIDE-HAVANA,37.079044,-95.842229,,,oil,plugged,plug,,,,,2020-05-27,482,0,Kansas Geological Survey / KCC,0
 KS,15-125-20956,PRICE 10,PRICE,10,JOHN HOUSEL,125,Montgomery,,37.225483,-95.5238,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-20957,PRICE 11,PRICE,11,JOHN HOUSEL,125,Montgomery,,37.22512,-95.523156,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -4427,11 +4428,11 @@ KS,15-125-21138,JOHNSON 1-D,JOHNSON,1-D,DODSON PRODUCTION,125,Montgomery,,37.361
 KS,15-125-21139,THIESSEN 1,THIESSEN,1,"BORUM, BROWN, BORUM",125,Montgomery,,37.116822,-95.77402,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21140,THIESSEN 2,THIESSEN,2,"BORUM, BROWN, BORUM",125,Montgomery,,37.116822,-95.77402,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21141,RASH 'C' 1,RASH 'C',1,TURNER DRILLING COMPANY,125,Montgomery,,37.331628,-95.613474,,,other,dry,plug,,,,,1976-12-01,969,0,Kansas Geological Survey / KCC,0
-KS,15-125-21142,RIGGLE R-26,RIGGLE,R-26,LAYTON OIL,125,Montgomery,WAYSIDE-HAVANA,37.124068,-95.89108,,,oil,plugged,plug,,1976-12-14,1976-12-28,1977-12-31,2026-10-28,785,0,Kansas Geological Survey / KCC,0
+KS,15-125-21142,RIGGLE R-26,RIGGLE,R-26,LAYTON OIL,125,Montgomery,WAYSIDE-HAVANA,37.124068,-95.89108,,,oil,plugged,plug,,1976-12-14,1976-12-28,1977-12-31,2026-10-28,661,0,Kansas Geological Survey / KCC,0
 KS,15-125-21143,RIGGLE Q-127,RIGGLE,Q-127,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.124841,-95.890347,,,injection,plugged,plug,,1976-12-14,,,2023-08-30,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-21144,RIGGLE Q-129,RIGGLE,Q-129,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.124791,-95.888846,,,injection,plugged,plug,,1976-12-14,,,2023-08-31,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-21145,RIGGLE R-28,RIGGLE,R-28,LAYTON OIL COMPANY,125,Montgomery,,37.124022,-95.889555,,,oil,active,well,,1976-12-15,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-21146,RIGGLE R-30,RIGGLE,R-30,LAYTON OIL COMPANY,125,Montgomery,,37.124062,-95.888122,,,oil,active,orphan,,1976-12-15,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-21146,RIGGLE R-30,RIGGLE,R-30,LAYTON OIL COMPANY,125,Montgomery,,37.124062,-95.888122,,,oil,plugged,plug,,1976-12-15,,,2026-10-27,669,0,Kansas Geological Survey / KCC,0
 KS,15-125-21147,RIGGLE Q-131,RIGGLE,Q-131,LAYTON OIL COMPANY,125,Montgomery,,37.124811,-95.887291,,,injection,active,swd,,1976-12-15,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21148,RIGGLE S-127,RIGGLE,S-127,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.123181,-95.890457,,,injection,plugged,plug,,1976-12-15,,,2023-08-30,655,0,Kansas Geological Survey / KCC,0
 KS,15-125-21149,RIGGLE S-129,RIGGLE,S-129,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.12316,-95.888826,,,injection,plugged,plug,,1976-12-15,,,2023-08-29,650,0,Kansas Geological Survey / KCC,0
@@ -4459,7 +4460,7 @@ KS,15-125-21170,RIGGLE Y-131,RIGGLE,Y-131,LAYTON OIL COMPANY,125,Montgomery,,37.
 KS,15-125-21171,RASH 'C' 2,RASH 'C',2,TURNER DRILLING COMPANY,125,Montgomery,,37.331588,-95.608933,,,other,dry,plug,,,,,1976-12-01,931,0,Kansas Geological Survey / KCC,0
 KS,15-125-21172,DEFENBAUGH 11,DEFENBAUGH,11,"G & J Oil Company, Inc.",125,Montgomery,,37.127234,-95.870424,,,oil,active,well,,,,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-125-21173,CALDWELL 1,CALDWELL,1,FRONTIER PIPELINE COMPANY,125,Montgomery,,37.362062,-95.529844,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-21174,RIGGLE R-32,RIGGLE,R-32,LAYTON OIL COMPANY,125,Montgomery,,37.124039,-95.886624,,,oil,active,orphan,,1976-12-28,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-21174,RIGGLE R-32,RIGGLE,R-32,LAYTON OIL COMPANY,125,Montgomery,,37.124039,-95.886624,,,oil,plugged,plug,,1976-12-28,,,2026-10-27,434,0,Kansas Geological Survey / KCC,0
 KS,15-125-21175,RIGGLE R-34,RIGGLE,R-34,LAYTON OIL COMPANY,125,Montgomery,,37.123969,-95.883864,,,oil,active,well,,1976-12-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21176,RIGGLE R-36,RIGGLE,R-36,LAYTON OIL COMPANY,125,Montgomery,,37.124417,-95.883293,,,oil,active,well,,1976-12-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21177,RIGGLE S-133,RIGGLE,S-133,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.12312,-95.885817,,,injection,plugged,plug,,,,,2023-08-25,700,0,Kansas Geological Survey / KCC,0
@@ -4489,7 +4490,7 @@ KS,15-125-21200,RIGGLE W-135,RIGGLE,W-135,LAYTON OIL COMPANY,125,Montgomery,,37.
 KS,15-125-21201,REED 7,REED,7,J. D. KENWOTHLY,125,Montgomery,,37.069965,-95.839982,,,unknown,unknown,oth,,,1977-01-01,1977-01-07,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21202,SHELLY 1,SHELLY,1,GREAT SOUTHWEST & ETAL,125,Montgomery,,37.23827,-95.948715,,,other,dry,plug,,,1977-01-30,1977-02-13,1977-03-01,1910,0,Kansas Geological Survey / KCC,0
 KS,15-125-21203,CLYDE KOGER 1,CLYDE KOGER,1,D. .M. BARNES,125,Montgomery,,37.055481,-95.835509,,,other,dry,plug,,,,,1954-09-01,1350,0,Kansas Geological Survey / KCC,0
-KS,15-125-21204,POWELL 2,POWELL,2,Hardin Irrevocable Trust,125,Montgomery,,37.077714,-95.903671,,,injection,plugged,plug,,,,,2013-11-19,836,0,Kansas Geological Survey / KCC,0
+KS,15-125-21204,POWELL 2,POWELL,2,JIM HARDIN,125,Montgomery,,37.077714,-95.903671,,,oil,active,well,,,1977-01-25,1977-01-28,,837,0,Kansas Geological Survey / KCC,0
 KS,15-125-21205,BRAGG G-14,BRAGG,G-14,LAYTON OIL COMPANY,125,Montgomery,,37.117765,-95.900957,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21206,TAYLOR G-16,TAYLOR,G-16,"Horton, John",125,Montgomery,WAYSIDE-HAVANA,37.116838,-95.898694,,,oil,active,well,,,1977-03-05,1977-03-17,,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-21207,BRAGG G-18,BRAGG,G-18,LAYTON OIL COMPANY,125,Montgomery,,37.117765,-95.900957,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -4693,8 +4694,8 @@ KS,15-125-21406,D. H. Martin 'B' 4,D. H. Martin 'B',4,"G & J Oil Company, Inc.",
 KS,15-125-21407,ORVILLE WRIGHT 2,ORVILLE WRIGHT,2,DENNIS WOOLDRIDGE,125,Montgomery,JEFFERSON-SYCAMORE,37.007382,-95.720479,,,oil,active,well,,1977-06-27,1977-06-26,1977-06-30,,1344,0,Kansas Geological Survey / KCC,0
 KS,15-125-21408,A. J. MELANDER 40,A. J. MELANDER,40,"Deer Run Oil Lease, LLC",125,Montgomery,,37.075679,-95.837018,,,oil,active,well,,,,,,650,0,Kansas Geological Survey / KCC,0
 KS,15-125-21409,A. J. MELANDER 41,A. J. MELANDER,41,"Deer Run Oil Lease, LLC",125,Montgomery,,37.076526,-95.835764,,,oil,active,well,,,,,,680,0,Kansas Geological Survey / KCC,0
-KS,15-125-21410,Melander 42,Melander,42,"Deer Run Oil Lease, LLC",125,Montgomery,WAYSIDE-HAVANA,37.076652,-95.834558,,,injection,plugged,plug,,,,,,695,0,Kansas Geological Survey / KCC,0
-KS,15-125-21411,A. J. Melander 44,A. J. Melander,44,"Deer Run Oil Lease, LLC",125,Montgomery,WAYSIDE-HAVANA,37.079029,-95.830975,,,injection,active,swd,,,,,,676,0,Kansas Geological Survey / KCC,0
+KS,15-125-21410,Melander 42,Melander,42,"Deer Run Oil Lease, LLC",125,Montgomery,WAYSIDE-HAVANA,37.076652,-95.834558,,,oil,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-21411,A. J. MELANDER 44,A. J. MELANDER,44,"C & G Drilling, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.079029,-95.830975,,,oil,active,well,,,1977-07-01,1977-07-07,,676,0,Kansas Geological Survey / KCC,0
 KS,15-125-21412,C. BRADY 4,C. BRADY,4,D.M. BARNES,125,Montgomery,WC,37.073707,-95.858774,,,oil,plugged,plug,,,,1977-04-05,1991-11-04,656,0,Kansas Geological Survey / KCC,0
 KS,15-125-21413,C. BRADY 9,C. BRADY,9,D. M. BARNES,125,Montgomery,,37.073876,-95.864957,,,oil,active,well,,,,1978-08-12,,682,0,Kansas Geological Survey / KCC,0
 KS,15-125-21414,A. J. MELANDER 43,A. J. MELANDER,43,"Deer Run Oil Lease, LLC",125,Montgomery,,37.077821,-95.83267,,,oil,active,well,,,,,,695,0,Kansas Geological Survey / KCC,0
@@ -4870,8 +4871,8 @@ KS,15-125-21585,SCHWATKEN 1,SCHWATKEN,1,BILL WILLIS,125,Montgomery,,37.320498,-9
 KS,15-125-21589,LLOYD G. MEEK 1,LLOYD G. MEEK,1,"DAN RALICKI & ASSOCIATES, INC.",125,Montgomery,,37.000159,-95.764079,,,oil_gas,active,well,,1977-11-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21590,LLOYD G. MEEK 2,LLOYD G. MEEK,2,"DAN RALICKI & ASSOCIATES, INC.",125,Montgomery,,36.999706,-95.764104,,,oil,active,well,,1977-11-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21591,CRANE-DAY 5,CRANE-DAY,5,D. C. MARCHANT,125,Montgomery,,37.291234,-95.810544,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-21592,MITCHELL L-24,MITCHELL,L-24,"Gerts An Oil, LLC",125,Montgomery,,37.129524,-95.89256,,,injection,active,swd,,,,,,722,0,Kansas Geological Survey / KCC,0
-KS,15-125-21593,WILMOTH 1 A,WILMOTH,1 A,Willis Petroleum Company,125,Montgomery,,37.012873,-95.784064,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-21592,MITCHELL L-24,MITCHELL,L-24,"Gerts An Oil, LLC",125,Montgomery,WAYSIDE-HAVANA,37.129524,-95.89256,,,oil,active,well,,,1977-11-18,1977-12-06,,722,0,Kansas Geological Survey / KCC,0
+KS,15-125-21593,WILMOTH 1,WILMOTH,1,COFFEYVILLE GAS CO.,125,Montgomery,,37.012874,-95.784071,,,oil,active,well,,1977-11-15,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21594,DYER-BREWER T-8,DYER-BREWER,T-8,LAYTON OIL COMPANY,125,Montgomery,,37.122311,-95.904736,,,unknown,unknown,oth,,,1977-11-23,1978-07-22,,969,0,Kansas Geological Survey / KCC,0
 KS,15-125-21595,MCMILLIN 4,MCMILLIN,4,Finney Oil Company,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.162714,-95.633565,,,oil_gas,inactive,well,,,1977-11-24,1978-01-30,,1538,0,Kansas Geological Survey / KCC,0
 KS,15-125-21596,DYER-BREWER T-10,DYER-BREWER,T-10,LAYTON OIL COMPANY,125,Montgomery,,37.122298,-95.903214,,,unknown,unknown,oth,,,1977-11-27,1978-07-22,,904,0,Kansas Geological Survey / KCC,0
@@ -4971,7 +4972,7 @@ KS,15-125-21691,MCCONNELL 7,MCCONNELL,7,PETH DRLG,125,Montgomery,WAYSIDE-HAVANA,
 KS,15-125-21692,MCCONNELL 8,MCCONNELL,8,DWARF Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.079429,-95.797114,,,oil,active,orphan,,,1978-03-22,1978-03-23,,550,0,Kansas Geological Survey / KCC,0
 KS,15-125-21693,MCCONNELL 9,MCCONNELL,9,PETH DRILLING COMPANY,125,Montgomery,,37.073267,-95.792125,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21694,M. L. BEVER CT-1,M. L. BEVER,CT-1,EARTH RESOURCES,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.157589,-95.604228,,,other,dry,plug,,,1978-03-16,1978-03-16,,510,0,Kansas Geological Survey / KCC,0
-KS,15-125-21695,CANNON 1 M,CANNON,1 M,Shrewd Crude,125,Montgomery,,37.032201,-95.763733,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-21695,Cannon M-1,Cannon,M-1,Shrewd Crude,125,Montgomery,TYRO,37.032201,-95.763733,,,swd,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21696,SPEIRS 1-36,SPEIRS,1-36,"Benson Mineral Group, Inc.",125,Montgomery,,37.220224,-95.929063,,,unknown,unknown,oth,,,,1979-10-01,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-21697,GREEN THUMB was MARTIN 1,GREEN THUMB was MARTIN,1,"Reichenberger, Chad",125,Montgomery,,37.277767,-95.746746,,,gas,active,well,,,,,,1060,0,Kansas Geological Survey / KCC,0
 KS,15-125-21698,BEVER 1,BEVER,1,D. C. GREEN,125,Montgomery,,37.131314,-95.755958,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -5167,7 +5168,7 @@ KS,15-125-21890,NY (SHEARHART) H-24,NY (SHEARHART),H-24,"G & J Oil Company, Inc.
 KS,15-125-21891,FEE 2,FEE,2,HAZLETT W H,125,Montgomery,WAYSIDE-HAVANA,37.122246,-95.874071,,,other,dry,plug,,,1978-09-28,1978-10-07,1978-10-31,1505,0,Kansas Geological Survey / KCC,0
 KS,15-125-21892,DANCER 3,DANCER,3,HARDIN OIL,125,Montgomery,WAYSIDE-HAVANA,37.075212,-95.900099,,,oil,active,well,,,1978-10-03,1979-01-03,,865,0,Kansas Geological Survey / KCC,0
 KS,15-125-21893,THOMPSON 'B' 1,THOMPSON 'B',1,EARTH SCIENTISTS LTD,125,Montgomery,TYRO,37.000689,-95.845326,,,gas,active,well,,1978-09-28,1979-03-07,1979-04-05,,1495,0,Kansas Geological Survey / KCC,0
-KS,15-125-21894,MCDANIELS A-2,MCDANIELS,A-2,"Potato Creek, L.L.C.",125,Montgomery,TYRO,37.031092,-95.806538,,,swd,plugged,plug,,,,,2010-02-24,1744,0,Kansas Geological Survey / KCC,0
+KS,15-125-21894,MCDANIELS A-2,MCDANIELS,A-2,COGASCO EXPLORATION CO.,125,Montgomery,TYRO,37.031092,-95.806538,,,oil,active,well,,1978-09-28,,,,1744,0,Kansas Geological Survey / KCC,0
 KS,15-125-21895,MCDANIELS A-3,MCDANIELS,A-3,COGASCO EXPLORATION CO.,125,Montgomery,,37.032999,-95.807076,,,oil,active,well,,1978-09-28,,,,1750,0,Kansas Geological Survey / KCC,0
 KS,15-125-21896,MCDANIELS A-1,MCDANIELS,A-1,Finney Oil Company,125,Montgomery,TYRO,37.031146,-95.804773,,,oil_gas,active,well,,1978-09-28,1979-05-21,1979-06-16,,1725,0,Kansas Geological Survey / KCC,0
 KS,15-125-21897,PORK TENDER 1,PORK TENDER,1,Finney Oil Company,125,Montgomery,,37.038547,-95.803602,,,oil_gas,active,well,,,,,,1725,0,Kansas Geological Survey / KCC,0
@@ -5410,7 +5411,7 @@ KS,15-125-22134,BAXTER 'A' 3,BAXTER 'A',3,DIAMOND OIL PRODUCERS,125,Montgomery,J
 KS,15-125-22135,PAULL E-125,PAULL,E-125,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.108099,-95.910077,,,injection,plugged,plug,,,,,2023-09-21,710,0,Kansas Geological Survey / KCC,0
 KS,15-125-22136,CLUBINE 1,CLUBINE,1,MONTGOMERY COUNTY CRUDE PRODUCTION,125,Montgomery,,37.37715,-95.629465,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22137,CLUBINE 2,CLUBINE,2,MONTGOMERY COUNTY CRUDE PRODUCTION,125,Montgomery,,37.37715,-95.629465,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-22138,DURST 4,DURST,4,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.09012,-95.891296,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-22138,DURST 4,DURST,4,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.09012,-95.891296,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22139,BAXTER 'B' 1,BAXTER 'B',1,DIAMOND OIL PRODUCERS,125,Montgomery,JEFFERSON-SYCAMORE,37.304999,-95.642387,,,oil,inactive,well,,,1979-05-17,1979-06-01,,695,0,Kansas Geological Survey / KCC,0
 KS,15-125-22140,BAXTER 'B' 2,BAXTER 'B',2,DIAMOND OIL PRODUCERS,125,Montgomery,JEFFERSON-SYCAMORE,37.30558,-95.639339,,,oil_gas,inactive,well,,,1979-05-18,1979-05-20,,983,0,Kansas Geological Survey / KCC,0
 KS,15-125-22141,BAXTER 'B' 3,BAXTER 'B',3,DIAMOND OIL PRODUCERS,125,Montgomery,JEFFERSON-SYCAMORE,37.303357,-95.63915,,,oil,inactive,well,,,1979-05-20,1979-05-22,,738,0,Kansas Geological Survey / KCC,0
@@ -5419,7 +5420,7 @@ KS,15-125-22143,Clubine 1,Clubine,1,"Lamoreaux Homes, Inc.",125,Montgomery,WAYSI
 KS,15-125-22144,LESSMAN 1,LESSMAN,1,"LAMOREAUX HOMES, INC.",125,Montgomery,TYRO,37.00014,-95.802062,,,oil,active,well,,1979-05-18,1979-05-16,1979-07-16,,1567,0,Kansas Geological Survey / KCC,0
 KS,15-125-22145,WALLACE 1-24,WALLACE,1-24,"Benson Mineral Group, Inc.",125,Montgomery,,37.156926,-95.723068,,,gas,plugged,plug,,,1979-05-25,1979-05-26,2015-07-30,1112,0,Kansas Geological Survey / KCC,0
 KS,15-125-22146,BELLAIRS 1,BELLAIRS,1,D. C. GREEN,125,Montgomery,,37.150717,-95.640657,,,other,dry,plug,,,,,1981-12-01,1062,0,Kansas Geological Survey / KCC,0
-KS,15-125-22147,Cathy Defenbaugh 3,Cathy Defenbaugh,3,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.113141,-95.877929,,,injection,active,swd,,,,,,735,0,Kansas Geological Survey / KCC,0
+KS,15-125-22147,CRED-KATHY 3,CRED-KATHY,3,Magnum Engineering Company,125,Montgomery,,37.113141,-95.877929,,,oil,active,well,,1979-05-22,,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-125-22148,B. WHITE 1,B. WHITE,1,"TRIANGLE PETROLEUM COMPANY, INC.",125,Montgomery,,37.116781,-95.755922,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22149,POST 14,POST,14,M Y S OIL COMPANY,125,Montgomery,,37.212636,-95.617342,,,unknown,unknown,oth,,1979-05-30,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22150,KELLENBERGER 13-B,KELLENBERGER,13-B,"Cunningham Crude, a General Partnership",125,Montgomery,,37.095547,-95.86798,,,oil,active,well,,1979-05-31,,,,700,0,Kansas Geological Survey / KCC,0
@@ -5440,7 +5441,7 @@ KS,15-125-22164,MICHAELS 1,MICHAELS,1,C. W. BARNES,125,Montgomery,,37.08903,-95.
 KS,15-125-22165,GREEN 1,GREEN,1,M. S. GREEN,125,Montgomery,,37.233477,-95.865065,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22166,REITZ 1,REITZ,1,LARRY REITZ,125,Montgomery,TYRO,37.028605,-95.853692,,,oil,active,well,,1980-09-04,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22167,BETTS T&T 'A' 1,BETTS T&T 'A',1,Hunter Oil Company,125,Montgomery,,37.051437,-95.83713,,,oil,plugged,plug,,,1992-12-29,,1994-06-02,1250,0,Kansas Geological Survey / KCC,0
-KS,15-125-22168,BETTS 3,BETTS,3,Stack Production,125,Montgomery,,37.049721,-95.837135,,,injection,plugged,plug,,,,,1994-06-02,,0,Kansas Geological Survey / KCC,0
+KS,15-125-22168,BETTS 3,BETTS,3,Hunter Oil Company,125,Montgomery,,37.049721,-95.837135,,,oil,plugged,plug,,,1979-06-17,1979-06-20,1994-06-02,1376,0,Kansas Geological Survey / KCC,0
 KS,15-125-22169,UNIVERSAL ATLAS 17,UNIVERSAL ATLAS,17,Harper Oil Co.,125,Montgomery,BREWSTER,37.205516,-95.683055,,,oil,active,well,,,1979-06-29,1979-08-07,,1354,0,Kansas Geological Survey / KCC,0
 KS,15-125-22170,SHERWIN-WILLIAMS 1,SHERWIN-WILLIAMS,1,SHERWIN-WILLIAMS,125,Montgomery,,37.043213,-95.64575,,,unknown,unknown,oth,,,1979-03-13,1979-04-20,,1998,0,Kansas Geological Survey / KCC,0
 KS,15-125-22171,JOHN BRANDENBERG 1,JOHN BRANDENBERG,1,"Springer, Lee A.",125,Montgomery,,37.324413,-95.753375,,,gas,active,well,,,,,,975,0,Kansas Geological Survey / KCC,0
@@ -5492,7 +5493,7 @@ KS,15-125-22216,SWEARINGEN 2,SWEARINGEN,2,DALE GADDY,125,Montgomery,,37.319539,-
 KS,15-125-22217,CARPENTER 1,CARPENTER,1,ROGER L.CARPENTER,125,Montgomery,,37.057008,-95.661236,,,other,dry,plug,,,,,1989-05-23,939,0,Kansas Geological Survey / KCC,0
 KS,15-125-22218,LAYTON-KURTIS 2,LAYTON-KURTIS,2,TEGO INC,125,Montgomery,WAYSIDE-HAVANA,37.127436,-95.823113,,,gas,active,well,,,1979-08-18,1979-08-25,,1425,0,Kansas Geological Survey / KCC,0
 KS,15-125-22219,KOGER 1,KOGER,1,GATOR OIL COMPANY,125,Montgomery,,37.056156,-95.836791,,,oil,inactive,well,,,1979-09-27,1979-11-28,,1392,0,Kansas Geological Survey / KCC,0
-KS,15-125-22220,KOGER 2,KOGER,2,Stack Production,125,Montgomery,,37.054655,-95.836656,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-22220,Koger 2,Koger,2,Stack Production,125,Montgomery,TYRO,37.054655,-95.836656,,,injection,inactive,swd,,,,,,1395,0,Kansas Geological Survey / KCC,0
 KS,15-125-22221,KOGER 3,KOGER,3,GATOR OIL COMPANY,125,Montgomery,,37.056394,-95.836634,,,unknown,unknown,oth,,,,1980-04-10,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22222,Koger 4,Koger,4,Finney Oil Company,125,Montgomery,TYRO,37.052687,-95.834738,,,injection,active,swd,,,,,,1397,0,Kansas Geological Survey / KCC,0
 KS,15-125-22223,FOBIAN F-6,FOBIAN,F-6,"Heller, Phillip & Charlene",125,Montgomery,,37.033677,-95.906032,,,oil,active,well,,1979-08-27,,,,1500,0,Kansas Geological Survey / KCC,0
@@ -5549,7 +5550,7 @@ KS,15-125-22273,MCCONNELL EAST 1,MCCONNELL EAST,1,GATOR OIL COMPANY,125,Montgome
 KS,15-125-22274,MCCONNELL EAST 2,MCCONNELL EAST,2,GATOR OIL COMPANY,125,Montgomery,,37.073267,-95.792125,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22275,MCCONNELL EAST 3,MCCONNELL EAST,3,GATOR OIL COMPANY,125,Montgomery,,37.073267,-95.792125,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22276,MCCONNELL EAST 4,MCCONNELL EAST,4,DWARF Oil Company,125,Montgomery,JEFFERSON-SYCAMORE,37.07908,-95.790474,,,oil,active,orphan,,,1979-12-21,1979-12-23,,1230,0,Kansas Geological Survey / KCC,0
-KS,15-125-22277,WITTH DONALD 2,WITTH DONALD,2,Coyote Oil Co.,125,Montgomery,,37.174715,-95.755357,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-22277,WITTUM 2,WITTUM,2,Coyote Oil Co.,125,Montgomery,,37.174715,-95.755357,,,injection,inactive,swd,,,1979-10-09,1979-10-26,,1128,0,Kansas Geological Survey / KCC,0
 KS,15-125-22278,JABBEN 1,JABBEN,1,C. W. BARNES,125,Montgomery,,37.069335,-95.856419,,,other,dry,plug,,,,1979-10-06,1993-08-29,814,0,Kansas Geological Survey / KCC,0
 KS,15-125-22279,BARNHART 1,BARNHART,1,C. W. BARNES,125,Montgomery,,37.140897,-95.849864,,,other,dry,plug,,,,,1981-09-01,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-22280,CUMMIN 2,CUMMIN,2,DON C. CUMMIN,125,Montgomery,,37.156773,-95.906718,,,other,dry,plug,,,,,1979-10-01,781,0,Kansas Geological Survey / KCC,0
@@ -5569,7 +5570,7 @@ KS,15-125-22293,GARRETT-DYER WSW-5-A,GARRETT-DYER,WSW-5-A,LAYTON OIL COMPANY,125
 KS,15-125-22294,J. LOWERY 1,J. LOWERY,1,LLOYD GEORGE,125,Montgomery,,37.025555,-95.561356,,,gas,active,well,,1979-10-18,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22295,DEFENBAUGH 4,DEFENBAUGH,4,J & R OIL,125,Montgomery,WAYSIDE-HAVANA,37.11438,-95.831842,,,oil,active,well,,,1979-10-19,1979-10-21,,690,0,Kansas Geological Survey / KCC,0
 KS,15-125-22296,SHEIK 'A' 1,SHEIK 'A',1,New Donna Lee Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.094452,-95.930264,,,swd,active,orphan,,1979-10-18,1979-08-22,1979-08-25,,765,0,Kansas Geological Survey / KCC,0
-KS,15-125-22297,SHAW W-1,SHAW,W-1,"Jones Oil Exploration, LLC",125,Montgomery,,37.111752,-95.921606,,,swd,active,swd,,,,,,450,0,Kansas Geological Survey / KCC,0
+KS,15-125-22297,SHAW W-1,SHAW,W-1,"Jones Oil Exploration, LLC",125,Montgomery,WAYSIDE-HAVANA,37.111752,-95.921606,,,swd,active,swd,,,1979-10-20,1979-10-21,,450,0,Kansas Geological Survey / KCC,0
 KS,15-125-22298,DENNIS 15-20,DENNIS,15-20,"Gateway Resources U.S.A., Inc.",125,Montgomery,BREWSTER,37.153949,-95.682468,,,gas,active,orphan,,,1979-10-26,2001-03-05,,1181,0,Kansas Geological Survey / KCC,0
 KS,15-125-22299,JOHNSON 5,JOHNSON,5,A J OIL CO.,125,Montgomery,,37.014198,-95.895791,,,oil,active,well,,1980-08-18,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22300,WILSON DW 1,WILSON,DW 1,DWARF Oil Company,125,Montgomery,,37.052179,-95.801988,,,swd,active,orphan,,,1985-09-18,1985-09-19,,2035,0,Kansas Geological Survey / KCC,0
@@ -5719,7 +5720,7 @@ KS,15-125-22444,WILLIAM BLAES 7,WILLIAM BLAES,7,"Blaes, Jenny L",125,Montgomery,
 KS,15-125-22445,Ramon White 1,Ramon White,1,JMDR Holdings LLC,125,Montgomery,,37.026177,-95.809142,,,swd,active,swd,,2012-07-13,2012-07-17,2012-08-29,,1820,0,Kansas Geological Survey / KCC,0
 KS,15-125-22446,POWELL 2,POWELL,2,C. H. TUCKER JR.,125,Montgomery,,37.333595,-95.629331,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22447,WILEY G-111,WILEY,G-111,Energy Management Co.,125,Montgomery,WAYSIDE-HAVANA,37.133703,-95.839005,,,injection,plugged,plug,,,1960-02-08,1981-05-27,2005-12-22,664,0,Kansas Geological Survey / KCC,0
-KS,15-125-22448,MITCHELL P-24,MITCHELL,P-24,LAYTON OIL,125,Montgomery,WAYSIDE-HAVANA,37.125603,-95.892517,,,oil,active,orphan,,,1980-02-11,1980-10-17,,695,0,Kansas Geological Survey / KCC,0
+KS,15-125-22448,MITCHELL P-24,MITCHELL,P-24,LAYTON OIL,125,Montgomery,WAYSIDE-HAVANA,37.125603,-95.892517,,,oil,plugged,plug,,,1980-02-11,1980-10-17,2026-11-24,598,0,Kansas Geological Survey / KCC,0
 KS,15-125-22449,RASH 'A' 6,RASH 'A',6,"Jackson, Joshua and ReaCreisha",125,Montgomery,,37.327109,-95.614596,,,oil,inactive,well,,,,,,925,0,Kansas Geological Survey / KCC,0
 KS,15-125-22450,RASH 'A' 7,RASH 'A',7,"Jackson, Joshua and ReaCreisha",125,Montgomery,,37.3271,-95.613461,,,oil,inactive,well,,,,,,925,0,Kansas Geological Survey / KCC,0
 KS,15-125-22451,RASH 'A' 8,RASH 'A',8,"Jackson, Joshua and ReaCreisha",125,Montgomery,,37.328005,-95.613464,,,oil,inactive,well,,,,,,925,0,Kansas Geological Survey / KCC,0
@@ -5882,7 +5883,7 @@ KS,15-125-22607,ABBIE NORRIS N-151,ABBIE NORRIS,N-151,LAYTON OIL COMPANY,125,Mon
 KS,15-125-22610,KF was ABBIE NORRIS Y-149,KF was ABBIE NORRIS,Y-149,"Cunningham Crude, a General Partnership",125,Montgomery,,37.11744,-95.873758,,,injection,active,swd,,1980-05-12,1980-10-09,1980-10-11,,704,0,Kansas Geological Survey / KCC,0
 KS,15-125-22611,Gullick Y-151,Gullick,Y-151,Finney Oil Company,125,Montgomery,,37.117659,-95.872218,,,injection,active,swd,,,,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-125-22612,KF was ABBIE NORRIS Y-153,KF was ABBIE NORRIS,Y-153,"Cunningham Crude, a General Partnership",125,Montgomery,,37.117514,-95.87071,,,injection,plugged,plug,,1980-05-12,,1983-04-18,2013-03-15,726,0,Kansas Geological Survey / KCC,0
-KS,15-125-22613,Gullick Y-155,Gullick,Y-155,Finney Oil Company,125,Montgomery,,37.117608,-95.869226,,,injection,active,swd,,,,,,750,0,Kansas Geological Survey / KCC,0
+KS,15-125-22613,ABBIE NORRIS Y-155,ABBIE NORRIS,Y-155,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.117608,-95.869226,,,injection,active,swd,,1980-05-12,,1983-05-10,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22614,FISHER B-2,FISHER,B-2,DWARF Oil Company,125,Montgomery,,37.2211,-95.925127,,,oil,active,orphan,,1980-05-15,,,,930,0,Kansas Geological Survey / KCC,0
 KS,15-125-22615,WILMER ROMIG 1,WILMER ROMIG,1,SUE OIL COMPANY,125,Montgomery,,37.275767,-95.665571,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-22616,Burrows 2,Burrows,2,Rock Petroleum LLC,125,Montgomery,CANEY,37.011744,-95.888319,,,oil,active,well,,1980-05-16,,,,1378,0,Kansas Geological Survey / KCC,0
@@ -5896,8 +5897,8 @@ KS,15-125-22623,OVERLOOK DEVELOPMENT 3,OVERLOOK DEVELOPMENT,3,Shorts Production 
 KS,15-125-22624,OVERLOOK DEVELOPMENT 4,OVERLOOK DEVELOPMENT,4,Shorts Production LLC,125,Montgomery,CANEY,37.064778,-95.858013,,,oil,active,well,,1980-05-16,1980-06-07,1980-08-20,,850,0,Kansas Geological Survey / KCC,0
 KS,15-125-22625,OVERLOOK DEVELOPMENT 5,OVERLOOK DEVELOPMENT,5,MASEK OIL,125,Montgomery,WAYSIDE-HAVANA,37.068493,-95.870262,,,other,dry,plug,,,1980-06-09,1980-06-11,1980-10-01,1533,0,Kansas Geological Survey / KCC,0
 KS,15-125-22626,OVERLOOK DEVELOPMENT 6,OVERLOOK DEVELOPMENT,6,Shorts Production LLC,125,Montgomery,CANEY,37.054512,-95.863504,,,oil,active,well,,1980-05-16,1980-05-26,1980-08-19,,845,0,Kansas Geological Survey / KCC,0
-KS,15-125-22627,OVERLOOK 7,OVERLOOK,7,Shorts Production LLC,125,Montgomery,,37.05814,-95.861949,,,oil,active,well,,,2015-11-16,2015-11-17,,774,0,Kansas Geological Survey / KCC,0
-KS,15-125-22628,OVERLOOK DEVELOPMENT 8,OVERLOOK DEVELOPMENT,8,Shorts Production LLC,125,Montgomery,,37.060614,-95.862713,,,injection,active,swd,,,,,,1544,0,Kansas Geological Survey / KCC,0
+KS,15-125-22627,OVERLOOK 7,OVERLOOK,7,Masek Oil Co.,125,Montgomery,,37.05814,-95.861949,,,oil,active,well,,1980-06-02,,1980-08-19,,1569,0,Kansas Geological Survey / KCC,0
+KS,15-125-22628,OVERLOOK DEVELOPMENT 8,OVERLOOK DEVELOPMENT,8,Shorts Production LLC,125,Montgomery,CANEY,37.060614,-95.862713,,,oil,active,well,,1980-05-16,1980-05-31,1980-08-19,,800,0,Kansas Geological Survey / KCC,0
 KS,15-125-22629,OVERLOOK DEVELOPMENT 9,OVERLOOK DEVELOPMENT,9,Shorts Production LLC,125,Montgomery,CANEY,37.061783,-95.861955,,,oil,active,well,,1980-05-16,1980-06-02,1980-08-19,,1372,0,Kansas Geological Survey / KCC,0
 KS,15-125-22630,OVERLOOK DEVELOPMENT 10,OVERLOOK DEVELOPMENT,10,Shorts Production LLC,125,Montgomery,CANEY,37.064192,-95.860477,,,oil,active,well,,1980-05-16,1980-06-05,1980-08-19,,861,0,Kansas Geological Survey / KCC,0
 KS,15-125-22631,MORROW 1,MORROW,1,Hunter Oil Company,125,Montgomery,,37.056281,-95.87037,,,gas,active,well,,,1980-04-06,1992-12-22,,1544,0,Kansas Geological Survey / KCC,0
@@ -6353,7 +6354,7 @@ KS,15-125-23093,HERSHEY 23,HERSHEY,23,JAMES B. URBAN PETROLEUM CO.,125,Montgomer
 KS,15-125-23094,SIMMONS 8,SIMMONS,8,JAMES B. URBAN PETROLEUM COMPANY,125,Montgomery,,37.019716,-95.720663,,,oil_gas,active,well,,1980-11-10,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-23095,SIMMONS 2,SIMMONS,2,JAMES B. URBAN PETROLEUM COMPANY,125,Montgomery,,37.019754,-95.727486,,,oil_gas,active,well,,1980-01-10,,,,949,0,Kansas Geological Survey / KCC,0
 KS,15-125-23096,MARTIN 1,MARTIN,1,DIAMOND OIL PRODUCERS,125,Montgomery,,37.281159,-95.536417,,,unknown,unknown,oth,,1980-11-10,,1980-11-13,,832,0,Kansas Geological Survey / KCC,0
-KS,15-125-23097,SUTTON 2,SUTTON,2,Not Confirmed,125,Montgomery,,37.282068,-95.536478,,,injection,inactive,swd,,,,,,825,0,Kansas Geological Survey / KCC,0
+KS,15-125-23097,MARTIN 2,MARTIN,2,DIAMOND OIL PRODUCERS,125,Montgomery,,37.282068,-95.536478,,,oil,active,well,,1980-11-10,1980-11-24,1980-11-26,,825,0,Kansas Geological Survey / KCC,0
 KS,15-125-23098,MARTIN 3,MARTIN,3,DIAMOND OIL PRODUCERS,125,Montgomery,,37.282875,-95.536535,,,unknown,unknown,oth,,1980-11-10,,1980-12-01,,802,0,Kansas Geological Survey / KCC,0
 KS,15-125-23099,MARTIN 4,MARTIN,4,DIAMOND OIL PRODUCERS,125,Montgomery,,37.283782,-95.536581,,,unknown,unknown,oth,,1980-11-10,,1980-12-03,,787,0,Kansas Geological Survey / KCC,0
 KS,15-125-23100,MARTIN 5,MARTIN,5,DIAMOND OIL PRODUCERS,125,Montgomery,,37.281507,-95.53533,,,unknown,unknown,oth,,1980-11-10,,1980-12-05,,777,0,Kansas Geological Survey / KCC,0
@@ -6684,7 +6685,7 @@ KS,15-125-23427,COTTERILL 3,COTTERILL,3,DOUBLE D & L OIL,125,Montgomery,,37.2928
 KS,15-125-23428,COTTERILL 4,COTTERILL,4,DOUBLE D & L OIL,125,Montgomery,,37.293786,-95.607908,,,unknown,unknown,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-23429,DENNY 8,DENNY,8,ARTHUR GENE DENNY,125,Montgomery,,37.117092,-95.828419,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-23430,PATTERSON 1-11,PATTERSON,1-11,"BENSON MINERAL GROUP, INC.",125,Montgomery,,37.098135,-95.962433,,,oil,active,well,,1981-01-10,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-23431,GORDON 1-A,GORDON,1-A,IONA OIL COMPANY,125,Montgomery,,37.178121,-95.811248,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-23431,GORDON 1-A,GORDON,1-A,IONA OIL COMPANY,125,Montgomery,,37.178121,-95.811248,,,oil,plugged,plug,,,,,2026-11-17,1010,0,Kansas Geological Survey / KCC,0
 KS,15-125-23432,GORDON 1-A,GORDON,1-A,IONA OIL COMPANY,125,Montgomery,,37.175059,-95.810543,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-23433,BARNETT 5-21-29,BARNETT,5-21-29,JOHN A. MASEK,125,Montgomery,,37.064091,-95.90424,,,oil_gas,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-23434,BARNETT 6 21 29,BARNETT,6 21 29,C & G Oil Company,125,Montgomery,,37.06532,-95.905028,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -6860,7 +6861,7 @@ KS,15-125-23605,BOB LYON 14,BOB LYON,14,LYON OIL COMPANY,125,Montgomery,,37.0003
 KS,15-125-23606,BOB LYON 15,BOB LYON,15,LYON OIL COMPANY,125,Montgomery,,37.000646,-95.69289,,,oil,active,well,,1981-02-20,,1981-02-25,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-23607,WALKER 1-L,WALKER,1-L,LUTTRELL JAMES E,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.303925,-95.5889,,,oil,active,well,,1981-02-26,1981-02-28,1981-03-16,,846,0,Kansas Geological Survey / KCC,0
 KS,15-125-23608,CARTER III 1K-W,CARTER III,1K-W,"Hawn, Rick",125,Montgomery,,37.009534,-95.897122,,,injection,active,swd,,,1981-02-26,1981-03-16,,1527,0,Kansas Geological Survey / KCC,0
-KS,15-125-23609,CARTER III 2 KW,CARTER III,2 KW,"Hawn, Rick",125,Montgomery,,37.010402,-95.89662,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-23609,CARTER III 2K-W,CARTER III,2K-W,"Hawn, Rick",125,Montgomery,,37.010402,-95.89662,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-23610,FARLOW 1,FARLOW,1,PLAINS DRILLING COMPANY,125,Montgomery,,37.146635,-95.882797,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-23611,GUTSCHENRITTER 2,GUTSCHENRITTER,2,"Gutschenritter, Tony",125,Montgomery,,37.371312,-95.755765,,,oil,plugged,plug,,1981-02-24,,,2017-12-22,750,0,Kansas Geological Survey / KCC,0
 KS,15-125-23612,JOHNSON 7,JOHNSON,7,A-J OIL COMPANY,125,Montgomery,,37.01326,-95.893612,,,oil,active,well,,,1981-03-20,1981-03-23,,1420,0,Kansas Geological Survey / KCC,0
@@ -7253,7 +7254,7 @@ KS,15-125-23999,CLARK 2-42-19,CLARK,2-42-19,JOHN A. MASEK OIL COMPANY,125,Montgo
 KS,15-125-24000,CLARK 4-42-19,CLARK,4-42-19,MASEK JOHN A,125,Montgomery,WAYSIDE-HAVANA,37.076302,-95.91101,,,oil,active,well,,,1981-06-22,1981-07-20,,933,0,Kansas Geological Survey / KCC,0
 KS,15-125-24001,LAGAL 4-24-20,LAGAL,4-24-20,JOHN A. MASEK DBA MASEK OIL COMPANY,125,Montgomery,WAYSIDE-HAVANA,37.068839,-95.902689,,,oil,active,well,,,1981-06-27,1981-06-29,,950,0,Kansas Geological Survey / KCC,0
 KS,15-125-24002,LAGAL 5-34-20,LAGAL,5-34-20,JOHN A. MASEK OIL COMPANY,125,Montgomery,,37.074314,-95.901223,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-24003,LAGAL 6-34-20,LAGAL,6-34-20,C & G Oil Company,125,Montgomery,,37.068847,-95.903263,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-24003,LAGAL 6-34-20,LAGAL,6-34-20,JOHN A. MASEK OIL COMPANY,125,Montgomery,WAYSIDE-HAVANA,37.068847,-95.903263,,,oil,active,well,,,1981-06-21,1981-06-30,,951,0,Kansas Geological Survey / KCC,0
 KS,15-125-24004,LAGAL 7-24-20,LAGAL,7-24-20,JOHN A. MASEK OIL COMPANY,125,Montgomery,WAYSIDE-HAVANA,37.06886,-95.904196,,,oil,active,well,,,1981-06-26,1981-06-27,,953,0,Kansas Geological Survey / KCC,0
 KS,15-125-24005,POWELL 44-18,POWELL,44-18,MASEK OIL,125,Montgomery,WAYSIDE-HAVANA,37.082647,-95.912543,,,other,dry,plug,,,1981-06-30,1981-07-02,1983-07-01,605,0,Kansas Geological Survey / KCC,0
 KS,15-125-24006,ZIMMERMAN 1,ZIMMERMAN,1,SUNRISE OIL CORPORATION,125,Montgomery,,37.020405,-95.688094,,,oil,active,well,,1981-06-08,,,,1981,0,Kansas Geological Survey / KCC,0
@@ -7317,7 +7318,7 @@ KS,15-125-24063,ENLOE A 10,ENLOE A,10,TED L KING,125,Montgomery,,37.003772,-95.7
 KS,15-125-24064,ENLOE A 11,ENLOE A,11,TED L KING,125,Montgomery,,37.005144,-95.712565,,,oil,active,well,,1981-06-26,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-24065,ENLOE A 12,ENLOE A,12,TED L KING,125,Montgomery,,37.005144,-95.712565,,,oil,active,well,,1981-06-26,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-24066,BARNETT 1-31-29,BARNETT,1-31-29,J. A. MASEK DBA MASEK OIL,125,Montgomery,,37.059742,-95.901143,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-24067,BARNETT 3-31-29,BARNETT,3-31-29,C & G Oil Company,125,Montgomery,,37.065153,-95.897506,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-24067,BARNETT 3-31-29,BARNETT,3-31-29,C & G Oil Company,125,Montgomery,,37.065153,-95.897506,,,injection,inactive,swd,,,1981-07-08,1981-07-09,,909,0,Kansas Geological Survey / KCC,0
 KS,15-125-24068,BARNETT 4-31-29,BARNETT,4-31-29,J. A. MASEK DBA MASEK OIL,125,Montgomery,,37.063998,-95.899694,,,oil,plugged,plug,,,,,1981-07-01,800,0,Kansas Geological Survey / KCC,0
 KS,15-125-24069,CLARK 4-41-19,CLARK,4-41-19,"United States Exploration, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.078609,-95.910643,,,gas,plugged,plug,,,1981-07-21,1981-08-17,1998-12-18,882,0,Kansas Geological Survey / KCC,0
 KS,15-125-24070,CLARK 5-41-19,CLARK,5-41-19,MASEK OIL,125,Montgomery,WAYSIDE-HAVANA,37.071362,-95.912497,,,oil,active,well,,,1981-07-20,1981-08-25,,930,0,Kansas Geological Survey / KCC,0
@@ -7380,7 +7381,7 @@ KS,15-125-24127,MANN 3-A,MANN,3-A,"Cunningham Crude, a General Partnership",125,
 KS,15-125-24128,MANN 5-A,MANN,5-A,"Cunningham Crude, a General Partnership",125,Montgomery,,37.123744,-95.948856,,,oil,plugged,plug,,1981-07-13,1981-09-22,1981-09-22,1982-01-01,840,0,Kansas Geological Survey / KCC,0
 KS,15-125-24129,MANN 7-A,MANN,7-A,GATOR OIL CO.,125,Montgomery,,37.12473,-95.947155,,,oil,active,well,,1981-07-13,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-24130,MANN 9-A,MANN,9-A,GATOR OIL CO.,125,Montgomery,,37.122314,-95.947165,,,oil,active,well,,1981-07-13,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-24131,MANN A-B 3,MANN A-B,3,"Cunningham Crude, a General Partnership",125,Montgomery,WAYSIDE-HAVANA,37.122361,-95.954726,,,injection,active,swd,,,,,,601,0,Kansas Geological Survey / KCC,0
+KS,15-125-24131,MANN 3,MANN,3,GATOR OIL CO.,125,Montgomery,,37.122361,-95.954726,,,oil,active,well,,1981-07-13,,,,601,0,Kansas Geological Survey / KCC,0
 KS,15-125-24132,OWENS I-1,OWENS,I-1,Teresa Douglas,125,Montgomery,OWENS,37.050618,-95.839713,,,injection,plugged,plug,,,,,2004-09-16,1366,0,Kansas Geological Survey / KCC,0
 KS,15-125-24133,MCCONNELL EAST 5,MCCONNELL EAST,5,DWARF Oil Company,125,Montgomery,,37.080103,-95.789754,,,oil,active,orphan,,1981-07-13,1981-05-21,1981-05-22,,1260,0,Kansas Geological Survey / KCC,0
 KS,15-125-24134,THORTON 5,THORTON,5,Finney Oil Company,125,Montgomery,,37.095804,-95.900769,,,oil,active,well,,1981-07-14,,,,850,0,Kansas Geological Survey / KCC,0
@@ -7572,7 +7573,7 @@ KS,15-125-24321,HARPER 12,HARPER,12,Harper Oil Co.,125,Montgomery,,37.280122,-95
 KS,15-125-24322,HARPER 13,HARPER,13,Harper Oil Co.,125,Montgomery,,37.280114,-95.530629,,,oil,active,well,,1981-09-04,,,,1000,0,Kansas Geological Survey / KCC,0
 KS,15-125-24323,HARPER 14,HARPER,14,Harper Oil Co.,125,Montgomery,,37.280105,-95.529495,,,oil,active,well,,1981-09-04,,,,1000,0,Kansas Geological Survey / KCC,0
 KS,15-125-24324,HARPER 15,HARPER,15,"Harper, John D.",125,Montgomery,,37.267075,-95.526588,,,oil,plugged,plug,,,,,1995-12-04,828,0,Kansas Geological Survey / KCC,0
-KS,15-125-24325,DRISKEL 5,DRISKEL,5,"Cavaness, David T.",125,Montgomery,,37.321563,-95.54593,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-24325,DRISKEL 5,DRISKEL,5,"Cavaness, David T.",125,Montgomery,,37.321563,-95.54593,,,swd,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-24326,G. RHODES 1,G. RHODES,1,BLACK STAR PETROLEUM CORP.,125,Montgomery,,37.016626,-95.801739,,,other,dry,plug,,1981-09-09,,,1982-07-01,1598,0,Kansas Geological Survey / KCC,0
 KS,15-125-24327,G. RHODES 2,G. RHODES,2,BLACK STAR PETROLEUM,125,Montgomery,,37.015255,-95.81098,,,oil,active,well,,1981-09-08,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-24328,TRAXSON 7,TRAXSON,7,"Kaylee Oil Company, Inc.",125,Montgomery,,37.195846,-95.538536,,,swd,plugged,plug,,,1989-09-02,,1993-12-01,1545,0,Kansas Geological Survey / KCC,0
@@ -7602,7 +7603,7 @@ KS,15-125-24351,CATLETT 5,CATLETT,5,Finney Oil Company,125,Montgomery,,37.209449
 KS,15-125-24352,BLEX 1,BLEX,1,PRO OIL & GAS,125,Montgomery,,37.073511,-95.828636,,,unknown,unknown,oth,,1981-09-18,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-24353,BLEX 2,BLEX,2,PRO OIL & GAS,125,Montgomery,,37.073511,-95.828636,,,unknown,unknown,oth,,1981-09-18,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-24354,BISH B-12,BISH,B-12,"BPG Capital, LLC",125,Montgomery,,37.102421,-95.928163,,,oil,plugged,plug,,1981-09-15,,,2025-03-28,850,0,Kansas Geological Survey / KCC,0
-KS,15-125-24355,MURDOCK 3,MURDOCK,3,Triple J L.L.C.,125,Montgomery,,37.117022,-95.577139,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-24355,Murdock 3,Murdock,3,Triple J L.L.C.,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.117022,-95.577139,,,swd,inactive,swd,,1981-09-16,1981-09-14,1982-03-02,,1193,0,Kansas Geological Survey / KCC,0
 KS,15-125-24356,ABRAHAM 1-93,ABRAHAM,1-93,MEGA OIL CO.,125,Montgomery,,37.32669,-95.541867,,,other,dry,plug,,,,,1993-08-11,650,0,Kansas Geological Survey / KCC,0
 KS,15-125-24357,ABRAHAM 2-93,ABRAHAM,2-93,MEGA OIL CO C/O ROGER HOLT,125,Montgomery,,37.328439,-95.542897,,,other,dry,plug,,,,,1993-08-11,650,0,Kansas Geological Survey / KCC,0
 KS,15-125-24358,ABRAHAM 3-93,ABRAHAM,3-93,MEGA OIL CO C/O ROGER HOLT,125,Montgomery,,37.326709,-95.542898,,,other,dry,plug,,,,,1993-08-11,650,0,Kansas Geological Survey / KCC,0
@@ -7702,7 +7703,7 @@ KS,15-125-24452,A. J. MELANDER 75,A. J. MELANDER,75,"Deer Run Oil Lease, LLC",12
 KS,15-125-24453,A. J. MELANDER 76,A. J. MELANDER,76,"Deer Run Oil Lease, LLC",125,Montgomery,,37.078065,-95.83659,,,oil,active,well,,1981-10-14,,,,688,0,Kansas Geological Survey / KCC,0
 KS,15-125-24454,PENDLETON A-59,PENDLETON,A-59,New Donna Lee Oil Company,125,Montgomery,,37.097706,-95.94032,,,injection,plugged,plug,,,,,2023-10-19,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-24455,PENDLETON C-60,PENDLETON,C-60,SUNRISE OIL CORP.,125,Montgomery,,37.096741,-95.930295,,,oil,active,well,,1981-10-14,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-24456,PENDLETON D-59,PENDLETON,D-59,New Donna Lee Oil Company,125,Montgomery,,37.096795,-95.940356,,,oil,plugged,plug,,,,,2023-10-18,900,0,Kansas Geological Survey / KCC,0
+KS,15-125-24456,PENDLETON D-59,PENDLETON,D-59,New Donna Lee Oil Company,125,Montgomery,,37.096795,-95.940356,,,injection,active,swd,,,,,,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-24457,PENDLETON D-60,PENDLETON,D-60,New Donna Lee Oil Company,125,Montgomery,,37.09682,-95.939163,,,injection,plugged,plug,,,,,2023-10-17,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-24458,MAVERS 1,MAVERS,1,WINDGATE OIL,125,Montgomery,JEFFERSON-SYCAMORE,37.114577,-95.722669,,,oil,active,well,,1981-10-15,1981-10-16,1981-11-10,,828,0,Kansas Geological Survey / KCC,0
 KS,15-125-24459,GILMORE 2,GILMORE,2,TUCKER CARL,125,Montgomery,JEFFERSON-SYCAMORE,37.210795,-95.794938,,,oil,plugged,plug,,,1981-10-20,1982-05-20,1985-08-01,950,0,Kansas Geological Survey / KCC,0
@@ -7782,7 +7783,7 @@ KS,15-125-24532,GILLMAN 'P' was GILLMAN 'A' 24 1,GILLMAN 'P' was GILLMAN 'A' 24,
 KS,15-125-24533,GILLMAN 'D' 2 was 23,GILLMAN 'D',2 was 23,MB Holdings LLC,125,Montgomery,,37.075538,-95.723665,,,oil,inactive,well,,1981-11-05,,,,400,0,Kansas Geological Survey / KCC,0
 KS,15-125-24534,GILLMAN 'D' 4 was 24,GILLMAN 'D',4 was 24,MB Holdings LLC,125,Montgomery,,37.073696,-95.723812,,,oil,active,well,,1981-11-05,,,,400,0,Kansas Geological Survey / KCC,0
 KS,15-125-24535,GILLMAN W-1,GILLMAN,W-1,MB Holdings LLC,125,Montgomery,,37.075157,-95.722014,,,injection,active,swd,,1981-11-05,1982-01-20,1982-02-15,,408,0,Kansas Geological Survey / KCC,0
-KS,15-125-24536,A. NORRIS (KF) WSW-1,A. NORRIS (KF),WSW-1,Equinox Oil Company,125,Montgomery,,37.112487,-95.869194,,,oil,plugged,plug,,1981-11-09,,1981-11-28,1958-08-01,2264,0,Kansas Geological Survey / KCC,0
+KS,15-125-24536,KF FKA ABBIE NORRIS 1 WSW,KF FKA ABBIE NORRIS,1 WSW,"Cunningham Crude, a General Partnership",125,Montgomery,,37.112487,-95.869194,,,swd,active,swd,,,,,,2264,0,Kansas Geological Survey / KCC,0
 KS,15-125-24537,J. WILMOTH 1,J. WILMOTH,1,S & T OIL COMPANY,125,Montgomery,,37.023737,-95.804712,,,oil,active,well,,1981-11-06,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-24538,C. WILMOTH 1,C. WILMOTH,1,S & T OIL COMPANY,125,Montgomery,,37.027322,-95.804644,,,oil,active,well,,1981-11-06,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-24539,ALMA LANG 4,ALMA LANG,4,"Thompson Drilling Company, Inc.",125,Montgomery,,37.194429,-95.823059,,,oil,plugged,plug,,,,,1993-03-11,625,0,Kansas Geological Survey / KCC,0
@@ -7887,7 +7888,7 @@ KS,15-125-24638,LINDLEY 11,LINDLEY,11,ROY SPEAKS,125,Montgomery,,37.110945,-95.8
 KS,15-125-24639,LINDLEY 14,LINDLEY,14,ROY SPEAKS,125,Montgomery,,37.112292,-95.844155,,,oil,active,well,,1981-12-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-24640,LINDLEY 15,LINDLEY,15,"Stoudt, Jean Marie",125,Montgomery,,37.111502,-95.844236,,,oil,plugged,plug,,1981-12-21,,,2020-08-13,1200,0,Kansas Geological Survey / KCC,0
 KS,15-125-24641,LINDLEY 23,LINDLEY,23,"Stoudt, Jean Marie",125,Montgomery,,37.111515,-95.84269,,,oil,plugged,plug,,1981-12-21,,,2021-08-27,1200,0,Kansas Geological Survey / KCC,0
-KS,15-125-24642,PLUMMER 28-8,PLUMMER,28-8,"Inlan Oceans, LLC",125,Montgomery,,37.360238,-95.568854,,,oil,active,well,,,,,,760,0,Kansas Geological Survey / KCC,0
+KS,15-125-24642,PLUMMER 28-8,PLUMMER,28-8,"Inlan Oceans, LLC",125,Montgomery,,37.360238,-95.568854,,,oil,inactive,well,,,,,,760,0,Kansas Geological Survey / KCC,0
 KS,15-125-24643,WHEELER 2,WHEELER,2,Yukon Properties LLC,125,Montgomery,JEFFERSON-SYCAMORE,37.090514,-95.783662,,,oil,active,orphan,,1981-12-21,1981-12-08,1982-01-09,,1134,0,Kansas Geological Survey / KCC,0
 KS,15-125-24644,WHEELER 3,WHEELER,3,Yukon Properties LLC,125,Montgomery,JEFFERSON-SYCAMORE,37.092308,-95.786297,,,gas,plugged,plug,,,1981-12-22,1981-02-15,2001-12-05,1050,0,Kansas Geological Survey / KCC,0
 KS,15-125-24645,WHEELER 4,WHEELER,4,Yukon Properties LLC,125,Montgomery,,37.094167,-95.784003,,,oil,active,orphan,,1981-12-21,1981-12-23,1982-01-26,,1135,0,Kansas Geological Survey / KCC,0
@@ -8289,7 +8290,7 @@ KS,15-125-25042,HEINS 4,HEINS,4,VIRGIL SPRICK,125,Montgomery,,37.245669,-95.5892
 KS,15-125-25043,HINTHORNE 2218-2,HINTHORNE,2218-2,BLACK STAR PET,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.129536,-95.557756,,,oil,active,well,,1982-04-13,1982-04-21,1982-05-02,,691,0,Kansas Geological Survey / KCC,0
 KS,15-125-25044,HINTHORNE 2218-3,HINTHORNE,2218-3,BLACK STAR PET,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.128617,-95.556026,,,oil,active,well,,1982-04-13,1982-04-08,1982-05-12,,691,0,Kansas Geological Survey / KCC,0
 KS,15-125-25045,HINTHORNE 2218-4,HINTHORNE,2218-4,BLACK STAR PETROLEUM,125,Montgomery,WC,37.129137,-95.556164,,,oil,plugged,plug,,,,1982-04-23,1984-11-01,690,0,Kansas Geological Survey / KCC,0
-KS,15-125-25046,HINTHORN 5,HINTHORN,5,"Bellmyer, Gene",125,Montgomery,,37.128257,-95.557197,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-25046,HINTHORNE 2218-5 WIW,HINTHORNE,2218-5 WIW,"Bellmyer, Gene",125,Montgomery,,37.128257,-95.557197,,,injection,inactive,swd,,1982-04-13,,1982-05-20,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-25047,GERBER 1,GERBER,1,"ADR Operating, Inc.",125,Montgomery,,37.356557,-95.7296,,,gas,active,orphan,,1982-04-13,,,,1400,0,Kansas Geological Survey / KCC,0
 KS,15-125-25048,JUSTICE 4,JUSTICE,4,"SCZ OIL COMPANY, INC.",125,Montgomery,,37.34896,-95.738135,,,unknown,unknown,oth,,1982-04-13,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-25049,ADEE 1,ADEE,1,TRIPLE A OIL COMPANY,125,Montgomery,,37.304739,-95.647344,,,unknown,unknown,oth,,1982-04-14,,,,,0,Kansas Geological Survey / KCC,0
@@ -8519,7 +8520,7 @@ KS,15-125-25272,DEER 3,DEER,3,T. S. ENERGY,125,Montgomery,,37.362876,-95.665712,
 KS,15-125-25273,HAROLD PITTS 1,HAROLD PITTS,1,Production Maintenance Service,125,Montgomery,JEFFERSON-SYCAMORE,37.126298,-95.683009,,,gas,plugged,plug,,1982-06-29,1982-07-13,1982-11-01,2023-11-08,1187,0,Kansas Geological Survey / KCC,0
 KS,15-125-25274,WOODS 2,WOODS,2,MAR-JON DRILLING,125,Montgomery,,37.288418,-95.547079,,,unknown,unknown,oth,,1982-06-30,,1982-07-02,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-25275,FICHTL 4,FICHTL,4,American Intermountain Development Corp.,125,Montgomery,,37.059556,-95.883122,,,unknown,unknown,oth,,1982-07-01,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-25276,LASALLE 4,LASALLE,4,HON OIL & GAS,125,Montgomery,,37.217933,-95.756912,,,unknown,inactive,well,,1982-07-01,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-25276,LASALLE 4,LASALLE,4,HON OIL & GAS,125,Montgomery,,37.217933,-95.756912,,,unknown,plugged,plug,,1982-07-01,,,2026-11-19,880,0,Kansas Geological Survey / KCC,0
 KS,15-125-25277,SCOTT 1,SCOTT,1,ELLIOT ENTERPRISES,125,Montgomery,,37.18922,-95.664964,,,other,dry,plug,,1982-07-01,,,1993-06-17,650,0,Kansas Geological Survey / KCC,0
 KS,15-125-25278,MANGAN 1,MANGAN,1,BUD DIGGERS,125,Montgomery,,37.06558,-95.60265,,,unknown,unknown,orphan,,1982-07-01,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-25279,MANGAN 2,MANGAN,2,BUD DIGGERS,125,Montgomery,,37.066352,-95.602656,,,unknown,unknown,oth,,1982-07-01,,,,,0,Kansas Geological Survey / KCC,0
@@ -8710,7 +8711,7 @@ KS,15-125-25463,SURFACE 2,SURFACE,2,BOJAX DRILLING,125,Montgomery,,37.203878,-95
 KS,15-125-25464,BREDEHOFT 2,BREDEHOFT,2,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,,37.212365,-95.754325,,,oil,plugged,plug,,,,,2004-08-19,1079,0,Kansas Geological Survey / KCC,0
 KS,15-125-25465,BREDEHOFT 3,BREDEHOFT,3,TONDA OIL COMPANY,125,Montgomery,JEFFERSON-SYCAMORE,37.213806,-95.755013,,,unknown,unknown,oth,,1982-08-30,,1982-09-24,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-25466,BREDEHOFT 4,BREDEHOFT,4,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.213919,-95.754327,,,gas,plugged,plug,,,,,2004-08-18,1106,0,Kansas Geological Survey / KCC,0
-KS,15-125-25467,BREDEHOFT 5,BREDEHOFT,5,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,,37.211532,-95.753257,,,oil,plugged,plug,,,,,2004-08-17,1000,0,Kansas Geological Survey / KCC,0
+KS,15-125-25467,BREDEHOFT 5,BREDEHOFT,5,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,,37.211527,-95.753257,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-25468,BREDEHOFT 6,BREDEHOFT,6,"Donna Lee Oil Company, Inc.",125,Montgomery,JEFFERSON-SYCAMORE,37.212433,-95.753316,,,injection,plugged,plug,,,1982-09-07,1982-10-21,1998-03-27,1118,0,Kansas Geological Survey / KCC,0
 KS,15-125-25469,BREDEHOFT 7,BREDEHOFT,7,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,,37.213446,-95.753241,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-25470,BREDEHOFT 8,BREDEHOFT,8,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,,37.214346,-95.753218,,,injection,plugged,plug,,,,,2004-08-17,1000,0,Kansas Geological Survey / KCC,0
@@ -8861,7 +8862,7 @@ KS,15-125-25614,SHELTON CW-1,SHELTON,CW-1,CITATION ENERGY,125,Montgomery,,37.186
 KS,15-125-25615,GOODE 12,GOODE,12,"Jackson, Joshua and ReaCreisha",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.300426,-95.637687,,,oil,plugged,plug,,1982-10-19,1982-10-31,1982-11-20,2026-07-03,660,0,Kansas Geological Survey / KCC,0
 KS,15-125-25616,BRIGHT 13,BRIGHT,13,"Jackson, Joshua and ReaCreisha",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.29372,-95.630814,,,oil,active,well,,,1982-11-01,1982-11-20,,630,0,Kansas Geological Survey / KCC,0
 KS,15-125-25617,Pitts 2,Pitts,2,Production Maintenance Service,125,Montgomery,,37.126508,-95.682358,,,gas,plugged,plug,,1982-10-20,,1982-12-13,2023-11-07,1113,0,Kansas Geological Survey / KCC,0
-KS,15-125-25618,D. H. MARTIN 'A' 19,D. H. MARTIN 'A',19,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.139417,-95.884102,,,injection,active,swd,,,2026-07-02,2026-07-02,,790,0,Kansas Geological Survey / KCC,1
+KS,15-125-25618,D. H. MARTIN 'A' 19,D. H. MARTIN 'A',19,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.139417,-95.884102,,,injection,active,swd,,,2026-07-02,2026-07-02,,760,0,Kansas Geological Survey / KCC,1
 KS,15-125-25619,D. H. MARTIN 'A' 18,D. H. MARTIN 'A',18,HORTON & MCKEE OIL COMPANY,125,Montgomery,,37.146635,-95.882797,,,unknown,unknown,oth,,1982-10-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-25620,BILL BLAES 4,BILL BLAES,4,"Blaes, Jenny L",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.284482,-95.561594,,,oil,plugged,plug,,1982-10-22,1982-11-03,1982-11-11,1999-03-04,811,0,Kansas Geological Survey / KCC,0
 KS,15-125-25621,ERHART 108,ERHART,108,GENE BARKER,125,Montgomery,,37.189554,-95.810574,,,unknown,unknown,oth,,1982-10-25,,,,,0,Kansas Geological Survey / KCC,0
@@ -8920,7 +8921,7 @@ KS,15-125-25675,SPEIRS-DANIELS D-3,SPEIRS-DANIELS,D-3,Pure Energy Production Co.
 KS,15-125-25676,SPEIRS-DANIELS D-4,SPEIRS-DANIELS,D-4,Pure Energy Production Co.,125,Montgomery,SORGHUM HOLLOW,37.234794,-95.929448,,,oil,inactive,well,,1982-10-17,1983-01-02,1983-05-10,,1047,0,Kansas Geological Survey / KCC,0
 KS,15-125-25677,SPEIRS-DANIELS D-5,SPEIRS-DANIELS,D-5,PURE ENERGY PRODUCTION COMPANY,125,Montgomery,,37.236499,-95.929493,,,unknown,inactive,well,,1982-11-17,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-25678,SPEIRS-DANIELS D-8,SPEIRS-DANIELS,D-8,Pure Energy Production Co.,125,Montgomery,SORGHUM HOLLOW,37.240476,-95.931695,,,oil,inactive,well,,1982-11-17,1983-01-20,1983-05-10,,1090,0,Kansas Geological Survey / KCC,0
-KS,15-125-25679,SPEIRS-DANIELS D-9,SPEIRS-DANIELS,D-9,Sand Hill Oil Co.,125,Montgomery,,37.240471,-95.933717,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-25679,SPEIRS-DANIELS D-9,SPEIRS-DANIELS,D-9,PURE ENERGY PROD,125,Montgomery,SORGHUM HOLLOW,37.240471,-95.933717,,,oil,active,well,,1982-11-17,1983-01-14,1983-02-28,,1091,0,Kansas Geological Survey / KCC,0
 KS,15-125-25680,SPEIRS-DANIELS D-11,SPEIRS-DANIELS,D-11,Pure Energy Production Co.,125,Montgomery,SORGHUM HOLLOW,37.236599,-95.933946,,,oil,inactive,well,,1982-11-17,1983-01-18,1983-03-15,,1090,0,Kansas Geological Survey / KCC,0
 KS,15-125-25681,SPEIRS-DANIELS D-12,SPEIRS-DANIELS,D-12,Pure Energy Production Co.,125,Montgomery,,37.234973,-95.933798,,,oil,inactive,well,,1982-11-17,,1983-03-15,,1100,0,Kansas Geological Survey / KCC,0
 KS,15-125-25682,DOUGHERTY 3,DOUGHERTY,3,Great Eastern Energy & Dev. Corp.,125,Montgomery,,37.371403,-95.768426,,,oil,plugged,plug,,,1982-12-01,1983-04-01,1994-01-01,1035,0,Kansas Geological Survey / KCC,0
@@ -9168,7 +9169,7 @@ KS,15-125-25925,DEER MATUK 5,DEER,MATUK 5,"LOWRY, BOB",125,Montgomery,,37.361094
 KS,15-125-25926,BOYLE 5,BOYLE,5,"Lowmaster Engineering, Inc.",125,Montgomery,JEFFERSON-SYCAMORE,37.176991,-95.772541,,,oil,plugged,plug,,1983-03-14,1983-03-19,1983-05-20,2006-11-09,1245,0,Kansas Geological Survey / KCC,0
 KS,15-125-25927,BOYLE 4,BOYLE,4,"Lowmaster Engineering, Inc.",125,Montgomery,JEFFERSON-SYCAMORE,37.175783,-95.772544,,,oil,plugged,plug,,1983-03-14,1983-03-17,1983-05-01,1958-08-01,1265,0,Kansas Geological Survey / KCC,0
 KS,15-125-25928,WATSON 7,WATSON,7,"G & J Oil Company, Inc.",125,Montgomery,,37.130697,-95.867345,,,oil,active,well,,1983-03-14,,1983-04-11,,750,0,Kansas Geological Survey / KCC,0
-KS,15-125-25929,Melander 80,Melander,80,"Deer Run Oil Lease, LLC",125,Montgomery,WAYSIDE-HAVANA,37.078621,-95.834349,,,oil,active,well,,,,,,690,0,Kansas Geological Survey / KCC,0
+KS,15-125-25929,Melander 80,Melander,80,A & T Oil Co. (LLC),125,Montgomery,WAYSIDE-HAVANA,37.078621,-95.834349,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-25930,A. J. MELANDER 81,A. J. MELANDER,81,"Deer Run Oil Lease, LLC",125,Montgomery,,37.077861,-95.8344,,,oil,active,well,,1983-03-14,,,,690,0,Kansas Geological Survey / KCC,0
 KS,15-125-25931,WATSON 8,WATSON,8,Raygary Oil Co.,125,Montgomery,,37.129514,-95.868471,,,oil,plugged,plug,,1983-03-14,,1983-04-11,2013-09-11,742,0,Kansas Geological Survey / KCC,0
 KS,15-125-25932,LILES 3,LILES,3,J. T. DRILLING,125,Montgomery,,37.317615,-95.547689,,,unknown,unknown,oth,,1983-03-16,,,,,0,Kansas Geological Survey / KCC,0
@@ -9298,7 +9299,7 @@ KS,15-125-26055,ABRAHAM 1-93,ABRAHAM,1-93,MEGA OIL CO.,125,Montgomery,,37.32705,
 KS,15-125-26056,STOLPE-SCHUETTE 'A' 6,STOLPE-SCHUETTE 'A',6,Bomac Energy Corporation,125,Montgomery,,37.001507,-95.769179,,,oil,active,well,,1983-05-10,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26057,STOLPE-SCHUETTE 'A' 7,STOLPE-SCHUETTE 'A',7,Bomac Energy Corporation,125,Montgomery,,37.001538,-95.772005,,,oil,active,well,,1983-05-10,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26058,STOLPE-SCHUETTE 'A' 8,STOLPE-SCHUETTE 'A',8,Bomac Energy Corporation,125,Montgomery,,37.00155,-95.78047,,,oil,active,well,,1983-05-10,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-26059,KROEKER-GOLEY 5,KROEKER-GOLEY,5,Colt Energy Inc,125,Montgomery,,37.212902,-95.800868,,,injection,plugged,plug,,,,1983-06-10,2004-02-25,1207,0,Kansas Geological Survey / KCC,0
+KS,15-125-26059,KROEKER-GOLEY 5,KROEKER-GOLEY,5,BOB WILLIAMS ENTERPRISES,125,Montgomery,,37.212902,-95.800868,,,oil,active,well,,1983-05-10,,1983-06-03,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26060,KNIPMEYER 4,KNIPMEYER,4,ROCO ENERGY,125,Montgomery,,37.200829,-95.548455,,,unknown,unknown,oth,,1983-05-11,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26061,CROSS-TALKINGTON 2,CROSS-TALKINGTON,2,B & C OIL COMPANY,125,Montgomery,,37.071644,-95.589698,,,unknown,unknown,oth,,1983-05-11,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26062,CROSS-TALKINGTON 3,CROSS-TALKINGTON,3,B & C OIL COMPANY,125,Montgomery,,37.071644,-95.589698,,,unknown,unknown,oth,,1983-05-11,,,,,0,Kansas Geological Survey / KCC,0
@@ -9339,7 +9340,7 @@ KS,15-125-26096,GRUVER 7,GRUVER,7,"MJ Energy, LLC",125,Montgomery,JEFFERSON-SYCA
 KS,15-125-26097,GLEUE 2,GLEUE,2,CARROLL OIL CO.,125,Montgomery,,37.290015,-95.715289,,,oil,plugged,plug,,,1983-06-07,1983-06-23,1983-07-01,1150,0,Kansas Geological Survey / KCC,0
 KS,15-125-26098,MERRICK RANCH 'A' 12-2,MERRICK RANCH 'A',12-2,Core Energy LLC,125,Montgomery,,37.357965,-95.94454,,,oil,active,orphan,,1983-06-06,,1983-06-15,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26099,ERNEST HAZEN 14,ERNEST HAZEN,14,UNION CORPORATION,125,Montgomery,,37.362773,-95.647565,,,unknown,unknown,oth,,1983-06-06,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-26100,BARTON 'A' 2-2,BARTON 'A',2-2,"Kanmap, a Kansas Corporation",125,Montgomery,JEFFERSON-SYCAMORE,37.240876,-95.734138,,,gas,active,orphan,,,1991-02-09,1991-02-14,,1208,0,Kansas Geological Survey / KCC,0
+KS,15-125-26100,BARTON 'A' 2-2,BARTON 'A',2-2,"Kanmap, a Kansas Corporation",125,Montgomery,JEFFERSON-SYCAMORE,37.240876,-95.734138,,,gas,active,well,,,1983-06-07,1983-06-11,,1208,0,Kansas Geological Survey / KCC,0
 KS,15-125-26101,CLUBINE 1,CLUBINE,1,Finney Oil Company,125,Montgomery,,37.208179,-95.81902,,,oil,inactive,well,,1983-06-10,,1983-07-11,,1235,0,Kansas Geological Survey / KCC,0
 KS,15-125-26102,FREIDLINE 12,FREIDLINE,12,"ALFA RES., INC.",125,Montgomery,,37.116788,-95.737863,,,unknown,unknown,oth,,1983-06-13,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26103,FREIDLINE 13,FREIDLINE,13,"ALFA RES., INC.",125,Montgomery,,37.058719,-95.773924,,,unknown,unknown,oth,,1983-06-13,,,,,0,Kansas Geological Survey / KCC,0
@@ -9382,7 +9383,7 @@ KS,15-125-26139,WILMER ROMIG 4,WILMER ROMIG,4,DORWIN JACKSON,125,Montgomery,,37.
 KS,15-125-26140,KELLENBERGER 9,KELLENBERGER,9,SUNRISE OIL CORPORATION,125,Montgomery,,37.117765,-95.900957,,,unknown,unknown,oth,,1983-06-29,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26141,KROEKER-GOLEY 84,KROEKER-GOLEY,84,Finney Oil Company,125,Montgomery,JEFFERSON-SYCAMORE,37.213254,-95.797644,,,oil,active,well,,1983-07-01,1983-07-18,1983-07-25,,1212,0,Kansas Geological Survey / KCC,0
 KS,15-125-26142,KROEKER SOUTH 127,KROEKER SOUTH,127,Colt Energy Inc,125,Montgomery,,37.210785,-95.800361,,,injection,plugged,plug,,,,,2023-05-12,1212,0,Kansas Geological Survey / KCC,0
-KS,15-125-26143,CLUBINE 2,CLUBINE,2,CULPEPPER OIL CO,125,Montgomery,,37.20831,-95.817865,,,oil,active,well,,1983-07-01,,1983-07-19,,1235,0,Kansas Geological Survey / KCC,0
+KS,15-125-26143,CLUBINE 2,CLUBINE,2,Finney Oil Company,125,Montgomery,,37.20831,-95.817865,,,injection,active,swd,,,,1990-06-23,,1235,0,Kansas Geological Survey / KCC,0
 KS,15-125-26144,BREDEHOFT 3,BREDEHOFT,3,"WINDGATE OIL, INC.",125,Montgomery,,37.218297,-95.738032,,,unknown,unknown,oth,,1983-07-01,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26145,DARLING 11,DARLING,11,"Housel, Robert E.",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.290567,-95.528886,,,oil,active,orphan,,1983-07-01,,,,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-26146,DARLING 12,DARLING,12,"Housel, Robert E.",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.290554,-95.530431,,,oil,active,orphan,,1983-07-01,,,,900,0,Kansas Geological Survey / KCC,0
@@ -9458,7 +9459,7 @@ KS,15-125-26220,BREDEHOFT 23,BREDEHOFT,23,"Dart Cherokee Basin Operating Co., LL
 KS,15-125-26223,BREDEHOFT 26,BREDEHOFT,26,TONDA OIL CORPORATION,125,Montgomery,,37.218354,-95.756141,,,unknown,unknown,oth,,1983-07-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26224,BREDEHOFT 27,BREDEHOFT,27,TONDA OIL CORPORATION,125,Montgomery,,37.218354,-95.756141,,,unknown,unknown,oth,,1983-07-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26225,REARDON 1,REARDON,1,"Continental American Resources, Inc.",125,Montgomery,,37.155298,-95.620851,,,oil,active,well,,1983-07-21,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-26226,FARLOW 4,FARLOW,4,"Butler, Harold F.",125,Montgomery,,37.13877,-95.843619,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-26226,FARLOW 4,FARLOW,4,"Butler, Harold F.",125,Montgomery,,37.13877,-95.843619,,,injection,inactive,swd,,1983-07-22,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26227,DARLING 13,DARLING,13,"Housel, Robert E.",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.28893,-95.529547,,,oil,active,orphan,,1983-07-22,,,,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-26228,THOMPSON 3,THOMPSON,3,China Black Oil Well Service,125,Montgomery,WAYSIDE-HAVANA,37.116481,-95.934169,,,oil,active,orphan,,1983-07-25,1983-08-12,1983-08-15,,588,0,Kansas Geological Survey / KCC,0
 KS,15-125-26229,CLUBINE-ROLFE 1,CLUBINE-ROLFE,1,ROLFE & ROLFE O&G,125,Montgomery,JEFFERSON-SYCAMORE,37.273521,-95.66503,,,oil,plugged,plug,,,1983-08-10,1984-04-17,1990-10-13,900,0,Kansas Geological Survey / KCC,0
@@ -9485,7 +9486,7 @@ KS,15-125-26249,WINTERS 1,WINTERS,1,EARTH SCIENTISTS LTD.,125,Montgomery,,37.056
 KS,15-125-26250,BRASCHLER 1,BRASCHLER,1,"Oil Lift, Inc.",125,Montgomery,,37.017769,-95.700243,,,gas,active,well,,1983-08-04,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26251,BLECHA 1,BLECHA,1,"Oil Lift, Inc.",125,Montgomery,JEFFERSON-SYCAMORE,37.024897,-95.708748,,,gas,active,well,,1983-08-04,1983-08-31,1983-10-07,,1037,0,Kansas Geological Survey / KCC,0
 KS,15-125-26252,A. J. MELANDER 55,A. J. MELANDER,55,"Deer Run Oil Lease, LLC",125,Montgomery,,37.078509,-95.832235,,,oil,active,well,,1983-08-04,,,,700,0,Kansas Geological Survey / KCC,0
-KS,15-125-26253,WELLER 11,WELLER,11,A & T Oil Co. (LLC),125,Montgomery,,37.082059,-95.825464,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-26253,WELLER 11,WELLER,11,A & T Oil Co. (LLC),125,Montgomery,WAYSIDE,37.082059,-95.825464,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26254,"SANDHA, PAUL 2","SANDHA, PAUL",2,STEPHEN A. OVENS,125,Montgomery,,37.058293,-95.665451,,,unknown,unknown,oth,,1983-08-04,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26255,HANSEN 1,HANSEN,1,LORAINE CLEAVER,125,Montgomery,,37.196559,-95.83594,,,other,dry,plug,,,,,1983-08-01,1288,0,Kansas Geological Survey / KCC,0
 KS,15-125-26256,HIGHLAND 2,HIGHLAND,2,MRF Capital Co.,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.010026,-95.557851,,,gas,active,well,,1983-08-05,1983-07-08,1983-10-04,,975,0,Kansas Geological Survey / KCC,0
@@ -9688,7 +9689,7 @@ KS,15-125-26454,STEINBERGER 9,STEINBERGER,9,Jako Productions,125,Montgomery,,37.
 KS,15-125-26455,STEINBERGER 10,STEINBERGER,10,Jako Productions,125,Montgomery,,37.36646,-95.754546,,,oil,plugged,plug,,1983-10-20,1983-12-13,1983-12-15,2023-07-03,954,0,Kansas Geological Survey / KCC,0
 KS,15-125-26456,STEINBERGER 11,STEINBERGER,11,Jako Productions,125,Montgomery,,37.367308,-95.754545,,,injection,plugged,plug,,,,,2024-02-29,963,0,Kansas Geological Survey / KCC,0
 KS,15-125-26457,STEINBERGER 12,STEINBERGER,12,Jako Productions,125,Montgomery,,37.368258,-95.755696,,,gas,plugged,plug,,1983-10-20,1983-12-16,1983-12-18,2024-02-29,944,0,Kansas Geological Survey / KCC,0
-KS,15-125-26458,SPRINGER 1,SPRINGER,1,PostRock Midcontinent Production LLC,125,Montgomery,SORGHUM HOLLOW,37.240639,-95.90629,,,gas,active,orphan,,,1988-06-01,1988-06-20,,810,0,Kansas Geological Survey / KCC,0
+KS,15-125-26458,SPRINGER 1,SPRINGER,1,SMITH LYLE & PHILLIS,125,Montgomery,SORGHUM HOLLOW,37.240639,-95.90629,,,unknown,plugged,plug,,,1983-10-26,1983-10-28,1983-10-31,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26459,SPRINGER 2,SPRINGER,2,LYLE & PHILLIS SMITH,125,Montgomery,,37.233789,-95.901215,,,unknown,unknown,oth,,1983-10-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26460,HOFFMAN-BLANKENSHIP 1,HOFFMAN-BLANKENSHIP,1,MCE TRUST GROUP,125,Montgomery,,37.215336,-95.547841,,,unknown,unknown,oth,,1983-10-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26461,HOFFMAN-BLANKENSHIP 2,HOFFMAN-BLANKENSHIP,2,MCE TRUST GROUP,125,Montgomery,,37.215336,-95.547841,,,unknown,unknown,oth,,1983-10-21,,,,,0,Kansas Geological Survey / KCC,0
@@ -9763,8 +9764,8 @@ KS,15-125-26530,CITY OF COFFEYVILLE 16,CITY OF COFFEYVILLE,16,MB Holdings LLC,12
 KS,15-125-26531,CITY OF COFFEYVILLE 17,CITY OF COFFEYVILLE,17,AJAX OIL CORPORATION,125,Montgomery,,37.099787,-95.567614,,,unknown,unknown,oth,,1983-11-15,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26532,CITYCOFFEYVI 18,CITYCOFFEYVI,18,MB Holdings LLC,125,Montgomery,,37.103029,-95.562547,,,injection,active,swd,,,,,,692,0,Kansas Geological Survey / KCC,0
 KS,15-125-26533,E. JOE SMITH 3,E. JOE SMITH,3,J & B OIL COMPANY,125,Montgomery,,37.320053,-95.774437,,,unknown,unknown,oth,,1983-11-15,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-26534,BEISSER 2,BEISSER,2,"Murk, James M.",125,Montgomery,,37.214335,-95.947742,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-26535,KENNEDY D 1,KENNEDY,D 1,"Kennedy, Howard",125,Montgomery,,37.228021,-95.639297,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-26534,BEISSER 2,BEISSER,2,"Murk, James M.",125,Montgomery,,37.214335,-95.947742,,,swd,inactive,swd,,1983-11-15,,1984-01-13,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-26535,HOWARD KENNEDY 'D' 1,HOWARD KENNEDY 'D',1,"Kennedy, Howard",125,Montgomery,,37.228021,-95.639297,,,swd,inactive,swd,,1983-11-16,,1983-11-29,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26536,BILL HEAPE 3-C,BILL HEAPE,3-C,"Tyco, Inc.",125,Montgomery,,37.289228,-95.739911,,,oil,active,well,,1983-11-17,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26537,TALLMAN 7,TALLMAN,7,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.299786,-95.750052,,,oil,plugged,plug,,1983-11-18,1983-11-21,1983-11-22,2004-10-05,1060,0,Kansas Geological Survey / KCC,0
 KS,15-125-26538,TORRANCE 1,TORRANCE,1,"TYCO, INC.",125,Montgomery,,37.189387,-95.756121,,,unknown,unknown,oth,,1983-11-18,,,,,0,Kansas Geological Survey / KCC,0
@@ -10026,7 +10027,7 @@ KS,15-125-26804,SOUTH CARNES 3,SOUTH CARNES,3,"Cunningham Crude, a General Partn
 KS,15-125-26805,SOUTH CARNES 4,SOUTH CARNES,4,"Cunningham Crude, a General Partnership",125,Montgomery,,37.02127,-95.753577,,,oil_gas,active,well,,1984-04-12,,,,1200,0,Kansas Geological Survey / KCC,0
 KS,15-125-26806,GORTON 1,GORTON,1,SCZ OIL COMPANY,125,Montgomery,,37.34896,-95.738135,,,unknown,unknown,oth,,1984-04-13,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26807,GORTON 57,GORTON,57,SCZ OIL COMPANY,125,Montgomery,,37.349097,-95.756346,,,unknown,unknown,oth,,1984-04-13,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-26808,GRUVER 16,GRUVER,16,"MJ Energy, LLC",125,Montgomery,,37.210098,-95.80532,,,oil,active,orphan,,,,,,1200,0,Kansas Geological Survey / KCC,0
+KS,15-125-26808,GRUVER 16,GRUVER,16,"Gruver, Incorporated",125,Montgomery,,37.210098,-95.80532,,,oil,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26809,GRUVER 17,GRUVER,17,"MJ Energy, LLC",125,Montgomery,,37.209263,-95.80649,,,oil,active,orphan,,1984-04-13,,1984-02-24,,1209,0,Kansas Geological Survey / KCC,0
 KS,15-125-26810,GRUVER 19,GRUVER,19,"MJ Energy, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.210136,-95.806504,,,oil,active,orphan,,1984-04-13,1984-03-10,1984-03-30,,1204,0,Kansas Geological Survey / KCC,0
 KS,15-125-26811,GRUVER 22,GRUVER,22,GRUVER INC,125,Montgomery,JEFFERSON-SYCAMORE,37.210783,-95.805448,,,oil,active,well,,1984-04-13,1984-11-01,1984-11-15,,1244,0,Kansas Geological Survey / KCC,0
@@ -10034,8 +10035,8 @@ KS,15-125-26812,SWEARINGEN 7,SWEARINGEN,7,Finney Oil Company,125,Montgomery,,37.
 KS,15-125-26813,SWEARINGEN 8,SWEARINGEN,8,Finney Oil Company,125,Montgomery,,37.194785,-95.799673,,,oil,active,well,,1984-04-16,,,,1420,0,Kansas Geological Survey / KCC,0
 KS,15-125-26814,SWEARINGEN 9,SWEARINGEN,9,"Kansas Energy Company, L.L.C.",125,Montgomery,,37.194165,-95.799633,,,injection,plugged,plug,,1984-04-16,,1984-04-23,2016-07-18,1263,0,Kansas Geological Survey / KCC,0
 KS,15-125-26815,SPRINGER-UITTS 3,SPRINGER-UITTS,3,"Springer, Lee A.",125,Montgomery,,37.28546,-95.669731,,,oil,inactive,well,,1984-04-16,,,,910,0,Kansas Geological Survey / KCC,0
-KS,15-125-26816,PLUMMER 1,PLUMMER,1,"Inlan Oceans, LLC",125,Montgomery,,37.357317,-95.565986,,,oil,active,well,,,,,,760,0,Kansas Geological Survey / KCC,0
-KS,15-125-26817,PLUMMER 2,PLUMMER,2,"Inlan Oceans, LLC",125,Montgomery,,37.359491,-95.568859,,,oil,active,well,,,,,,760,0,Kansas Geological Survey / KCC,0
+KS,15-125-26816,PLUMMER 1,PLUMMER,1,"Inlan Oceans, LLC",125,Montgomery,,37.357317,-95.565986,,,oil,inactive,well,,,,,,760,0,Kansas Geological Survey / KCC,0
+KS,15-125-26817,PLUMMER 2,PLUMMER,2,"Inlan Oceans, LLC",125,Montgomery,,37.359491,-95.568859,,,oil,inactive,well,,,,,,760,0,Kansas Geological Survey / KCC,0
 KS,15-125-26818,FELTS (was VAUGHN) 27,FELTS (was VAUGHN),27,"Shallow Sands, LLC",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.056381,-95.586499,,,oil,plugged,plug,,1984-04-16,,,2023-06-30,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-26819,GORTON 34,GORTON,34,SCZ OIL COMPANY,125,Montgomery,,37.349097,-95.756346,,,unknown,unknown,oth,,1984-04-17,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26820,GORTON 35,GORTON,35,HON OIL & GAS,125,Montgomery,,37.349097,-95.756346,,,unknown,unknown,oth,,1984-04-17,,,,,0,Kansas Geological Survey / KCC,0
@@ -10056,8 +10057,8 @@ KS,15-125-26834,MCCORD 6,MCCORD,6,WAYNE BRIGHT,125,Montgomery,,37.212008,-95.761
 KS,15-125-26835,FOBIAN 2,FOBIAN,2,"Spears Caney, Inc.",125,Montgomery,,37.025296,-95.896598,,,gas,active,well,,1984-04-27,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26836,OVERLOOK DEVELOPMENT 2,OVERLOOK DEVELOPMENT,2,Shorts Production LLC,125,Montgomery,,37.066859,-95.858854,,,oil,active,well,,1984-04-27,,,,790,0,Kansas Geological Survey / KCC,0
 KS,15-125-26837,OVERLOOK 3,OVERLOOK,3,Shorts Production LLC,125,Montgomery,,37.067409,-95.858184,,,oil,active,well,,1984-04-27,,,,790,0,Kansas Geological Survey / KCC,0
-KS,15-125-26838,PLUMMER 3,PLUMMER,3,"Inlan Oceans, LLC",125,Montgomery,,37.356014,-95.566018,,,oil,active,well,,,,,,760,0,Kansas Geological Survey / KCC,0
-KS,15-125-26839,PLUMMER 4,PLUMMER,4,"Inlan Oceans, LLC",125,Montgomery,,37.35583,-95.568563,,,oil,active,well,,,,,,760,0,Kansas Geological Survey / KCC,0
+KS,15-125-26838,PLUMMER 3,PLUMMER,3,"Inlan Oceans, LLC",125,Montgomery,,37.356014,-95.566018,,,oil,inactive,well,,,,,,760,0,Kansas Geological Survey / KCC,0
+KS,15-125-26839,PLUMMER 4,PLUMMER,4,"Inlan Oceans, LLC",125,Montgomery,,37.35583,-95.568563,,,oil,inactive,well,,,,,,760,0,Kansas Geological Survey / KCC,0
 KS,15-125-26840,BERND 43,BERND,43,"Gerstenkorn Oil Production, a General Partnership",125,Montgomery,,37.302339,-95.605924,,,oil,active,well,,1984-04-30,,,,894,0,Kansas Geological Survey / KCC,0
 KS,15-125-26841,BERND 44,BERND,44,"Gerstenkorn Oil Production, a General Partnership",125,Montgomery,,37.298452,-95.603812,,,oil,active,well,,1984-04-30,,1984-06-21,,611,0,Kansas Geological Survey / KCC,0
 KS,15-125-26842,BERND 45,BERND,45,"Gerstenkorn Oil Production, a General Partnership",125,Montgomery,,37.298104,-95.604961,,,oil,active,well,,1984-04-30,,1984-06-05,,612,0,Kansas Geological Survey / KCC,0
@@ -10075,8 +10076,8 @@ KS,15-125-26853,HATTAN 11,HATTAN,11,Roadrunner Energy,125,Montgomery,,37.146306,
 KS,15-125-26854,HATTAN 12,HATTAN,12,Roadrunner Energy,125,Montgomery,,37.147016,-95.763251,,,oil,plugged,plug,,1984-05-03,,,2024-01-17,795,0,Kansas Geological Survey / KCC,0
 KS,15-125-26855,WATKINS 2,WATKINS,2,"Bailey, Albian W., Jr.",125,Montgomery,,37.356826,-95.694102,,,other,dry,plug,,,,,1987-04-02,750,0,Kansas Geological Survey / KCC,0
 KS,15-125-26856,PLUMMER 5,PLUMMER,5,"Inlan Oceans, LLC",125,Montgomery,,37.357286,-95.568604,,,oil,inactive,well,,,,,,760,0,Kansas Geological Survey / KCC,0
-KS,15-125-26857,PLUMMER 6,PLUMMER,6,"Inlan Oceans, LLC",125,Montgomery,,37.358403,-95.568685,,,oil,active,well,,,,,,760,0,Kansas Geological Survey / KCC,0
-KS,15-125-26858,PLUMMER 7,PLUMMER,7,"Inlan Oceans, LLC",125,Montgomery,,37.358368,-95.566422,,,oil,active,well,,,,,,760,0,Kansas Geological Survey / KCC,0
+KS,15-125-26857,PLUMMER 6,PLUMMER,6,"Inlan Oceans, LLC",125,Montgomery,,37.358403,-95.568685,,,oil,inactive,well,,,,,,760,0,Kansas Geological Survey / KCC,0
+KS,15-125-26858,PLUMMER 7,PLUMMER,7,"Inlan Oceans, LLC",125,Montgomery,,37.358368,-95.566422,,,oil,inactive,well,,,,,,760,0,Kansas Geological Survey / KCC,0
 KS,15-125-26859,MERRICK RANCH 2,MERRICK RANCH,2,Schulte Oil,125,Montgomery,,37.32454,-95.957952,,,oil,plugged,plug,,,,1984-06-15,1994-09-28,903,0,Kansas Geological Survey / KCC,0
 KS,15-125-26860,COX 3,COX,3,Schulte Oil,125,Montgomery,,37.32292,-95.953076,,,injection,plugged,plug,,,,1984-06-15,1994-10-05,860,0,Kansas Geological Survey / KCC,0
 KS,15-125-26861,SPRINGER 5,SPRINGER,5,BEN SPRINGER,125,Montgomery,,37.347376,-95.547888,,,unknown,unknown,oth,,1984-05-08,,,,,0,Kansas Geological Survey / KCC,0
@@ -10114,7 +10115,7 @@ KS,15-125-26892,BISH 15,BISH,15,BRADEN CORPORATION,125,Montgomery,,37.103498,-95
 KS,15-125-26893,WATSON 1-25,WATSON,1-25,Argas Incorporated,125,Montgomery,WAYSIDE-HAVANA,37.0619,-95.941868,,,other,dry,plug,,1984-05-24,1984-05-29,1990-08-02,1990-08-02,1873,0,Kansas Geological Survey / KCC,0
 KS,15-125-26894,ROBERT SPEIRS S-17,ROBERT SPEIRS,S-17,Pure Energy Production Co.,125,Montgomery,SORGHUM HOLLOW,37.231904,-95.930252,,,oil,inactive,well,,1984-05-25,1984-09-16,1984-10-17,,1001,0,Kansas Geological Survey / KCC,0
 KS,15-125-26895,VAVERKA '2' 1,VAVERKA '2',1,"Jones Oil Exploration, LLC",125,Montgomery,,37.142687,-95.765695,,,gas,inactive,well,,1984-05-29,,1984-07-09,,798,0,Kansas Geological Survey / KCC,0
-KS,15-125-26896,Vaverka 1-F,Vaverka,1-F,Texas State Oil Company,125,Montgomery,,37.143607,-95.765704,,,swd,active,swd,,,2000-10-12,2000-10-12,,1193,0,Kansas Geological Survey / KCC,0
+KS,15-125-26896,VAVERKA '2' 2,VAVERKA '2',2,Foster Oil & Gas,125,Montgomery,,37.142691,-95.766827,,,oil,active,well,,1984-05-29,,1984-07-30,,1193,0,Kansas Geological Survey / KCC,0
 KS,15-125-26897,VAVERKA 2 3,VAVERKA 2,3,Foster Oil & Gas,125,Montgomery,,37.143596,-95.766647,,,oil,active,orphan,,1984-05-29,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26898,HILL 3,HILL,3,AMERICAN INTERMOUNTAIN,125,Montgomery,,37.248382,-95.937036,,,unknown,unknown,oth,,1984-05-29,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-26899,PRUETT 1,PRUETT,1,MCPHERSON DRILLLING COMPANY,125,Montgomery,,37.332213,-95.528993,,,unknown,unknown,oth,,1984-05-30,,,,,0,Kansas Geological Survey / KCC,0
@@ -10655,7 +10656,7 @@ KS,15-125-27440,CORRIGAN 1,CORRIGAN,1,HOWARD KENNEDY,125,Montgomery,,37.218297,-
 KS,15-125-27441,ALLEN 4,ALLEN,4,"Imex International, Inc.",125,Montgomery,,37.310582,-95.950275,,,other,dry,plug,,,,,1986-01-14,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-27442,ALLEN 5,ALLEN,5,TR Crude LLC,125,Montgomery,ELK CITY,37.312912,-95.946876,,,oil,active,well,,1984-11-29,1984-12-08,1984-12-26,,925,0,Kansas Geological Survey / KCC,0
 KS,15-125-27443,ALLEN 6,ALLEN,6,"IMEX INTERNATIONAL, INC.",125,Montgomery,,37.306582,-95.95537,,,unknown,unknown,oth,,1984-11-29,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-27444,MANN A-1,MANN,A-1,"Cunningham Crude, a General Partnership",125,Montgomery,WAYSIDE-HAVANA,37.128615,-95.954324,,,gas,plugged,plug,,,1988-10-20,1988-11-25,2024-08-02,1550,0,Kansas Geological Survey / KCC,0
+KS,15-125-27444,MANN A-1,MANN,A-1,PRODUCTION TEAM,125,Montgomery,WAYSIDE-HAVANA,37.128615,-95.954324,,,gas,active,well,,1984-11-29,1984-12-01,1984-12-12,,1550,0,Kansas Geological Survey / KCC,0
 KS,15-125-27445,CLARKSON 6,CLARKSON,6,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.203448,-95.739301,,,gas,plugged,plug,,1984-11-29,1984-12-01,1985-03-30,2013-09-25,1120,0,Kansas Geological Survey / KCC,0
 KS,15-125-27446,SPRINGER 1,SPRINGER,1,LYLE-PHILLIS SMITH,125,Montgomery,,37.233789,-95.901215,,,unknown,unknown,oth,,1984-11-30,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27447,SPRINGER 4,SPRINGER,4,LYLE-PHILLIS SMITH,125,Montgomery,,37.233789,-95.901215,,,unknown,unknown,oth,,1984-11-30,,,,,0,Kansas Geological Survey / KCC,0
@@ -10732,7 +10733,7 @@ KS,15-125-27518,SANDBORN 2,SANDBORN,2,STATE OF KS,125,Montgomery,,37.309471,-95.
 KS,15-125-27519,RAU 1,RAU,1,"IMEX INTERNATIONAL, INC.",125,Montgomery,,37.306582,-95.95537,,,unknown,unknown,oth,,1984-12-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27520,RAU 2,RAU,2,"IMEX INTERNATIONAL, INC.",125,Montgomery,,37.306582,-95.95537,,,unknown,unknown,oth,,1984-12-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27521,ALLEN 8,ALLEN,8,"IMEX INTERNATIONAL, INC.",125,Montgomery,,37.321016,-95.937192,,,unknown,unknown,oth,,1984-12-21,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-27522,MANN A-B 7,MANN A-B,7,"Cunningham Crude, a General Partnership",125,Montgomery,WAYSIDE-HAVANA,37.122971,-95.952328,,,injection,active,swd,,,,,,562,0,Kansas Geological Survey / KCC,0
+KS,15-125-27522,MANN A-B 7,MANN A-B,7,"Production Team, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.122971,-95.952328,,,oil,active,well,,1984-12-21,,,,562,0,Kansas Geological Survey / KCC,0
 KS,15-125-27523,RAU 4,RAU,4,"Imex International, Inc.",125,Montgomery,,37.300878,-95.963753,,,other,dry,plug,,1984-12-26,,,1986-10-30,950,0,Kansas Geological Survey / KCC,0
 KS,15-125-27524,RAU 3,RAU,3,IMEX INTERNATIONAL,125,Montgomery,,37.306582,-95.95537,,,unknown,unknown,oth,,1984-12-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27525,MILLER 8,MILLER,8,RALPH D. MILLER,125,Montgomery,,37.286448,-95.529464,,,oil,plugged,plug,,,,,1988-11-01,1002,0,Kansas Geological Survey / KCC,0
@@ -10746,7 +10747,7 @@ KS,15-125-27532,BUCKLES 10,BUCKLES,10,Donna Lee Oil Co.,125,Montgomery,,37.30541
 KS,15-125-27533,BUCKLES 4,BUCKLES,4,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,,37.307074,-95.737678,,,gas,plugged,plug,,1984-12-21,,1985-02-04,2004-08-23,1091,0,Kansas Geological Survey / KCC,0
 KS,15-125-27534,BUCKLES 2,BUCKLES,2,Donna Lee Oil Co.,125,Montgomery,,37.305417,-95.738085,,,unknown,unknown,oth,,1984-12-21,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27535,OWEN 3,OWEN,3,IMEX INTERNATIONAL INC.,125,Montgomery,,37.335033,-95.920961,,,other,dry,plug,,,,,1986-01-01,950,0,Kansas Geological Survey / KCC,0
-KS,15-125-27536,WOOD DONALD 3,WOOD DONALD,3,"Wood, Donald E.",125,Montgomery,,37.338909,-95.730143,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-27536,DONALD E. WOOD 3,DONALD E. WOOD,3,"Wood, Donald E.",125,Montgomery,,37.338909,-95.730143,,,swd,inactive,swd,,1984-12-27,,1985-01-18,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27537,BUTCHER 2,BUTCHER,2,Tyrok,125,Montgomery,,37.011063,-95.618547,,,oil,plugged,plug,,1984-12-28,,,2018-10-01,686,0,Kansas Geological Survey / KCC,0
 KS,15-125-27538,POUNDS 2-5,POUNDS,2-5,WILLIAM V. POUNDS,125,Montgomery,,37.305417,-95.738085,,,unknown,unknown,oth,,1984-12-28,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27539,COTTERILL 1,COTTERILL,1,S. M. L. OIL COMPANY,125,Montgomery,,37.290494,-95.607004,,,unknown,unknown,orphan,,1984-12-28,,,,,0,Kansas Geological Survey / KCC,0
@@ -10875,7 +10876,7 @@ KS,15-125-27663,MASSEY 14-M,MASSEY,14-M,BLACK STAR PETROLEUM CO.,125,Montgomery,
 KS,15-125-27664,MASSEY 15-M,MASSEY,15-M,BLACK STAR PETROLEUM CORPORATION,125,Montgomery,,37.188402,-95.61107,,,unknown,unknown,oth,,1985-03-25,1985-04-01,,,805,0,Kansas Geological Survey / KCC,0
 KS,15-125-27665,MASSEY 16-M,MASSEY,16-M,BLACK STAR PETROLEUM CORPORATION,125,Montgomery,,37.188402,-95.61107,,,unknown,unknown,oth,,1985-03-25,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27666,MASSEY 17-M,MASSEY,17-M,STATE OF KANSAS,125,Montgomery,,37.18749,-95.609941,,,other,dry,plug,,,,,1991-03-18,1080,0,Kansas Geological Survey / KCC,0
-KS,15-125-27667,CLARKSON 2,CLARKSON,2,Tompkins Investments LLC,125,Montgomery,JEFFERSON-SYCAMORE,37.140571,-95.764585,,,injection,active,swd,,,,,,800,0,Kansas Geological Survey / KCC,0
+KS,15-125-27667,CLARKSON 2,CLARKSON,2,Tompkins Investments LLC,125,Montgomery,JEFFERSON-SYCAMORE,37.140571,-95.764585,,,injection,active,swd,,,,,,1225,0,Kansas Geological Survey / KCC,0
 KS,15-125-27668,LENTZ SD-2,LENTZ,SD-2,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,,37.343296,-95.709857,,,gas,plugged,plug,,1985-03-27,,,2013-09-25,852,0,Kansas Geological Survey / KCC,0
 KS,15-125-27669,MANN A-B 11,MANN A-B,11,"Production Team, Inc.",125,Montgomery,,37.124832,-95.946966,,,oil,active,well,,1985-03-27,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27670,MANN A-B 12,MANN A-B,12,"Production Team, Inc.",125,Montgomery,,37.12261,-95.947542,,,oil,active,well,,1985-03-27,,,,,0,Kansas Geological Survey / KCC,0
@@ -11050,7 +11051,7 @@ KS,15-125-27843,LUCKYBECK EAST P-112A,LUCKYBECK EAST,P-112A,EQUINOX OIL COMPANY,
 KS,15-125-27844,WILLIAMS 5,WILLIAMS,5,ROBERT J. WILLIAMS,125,Montgomery,,37.203946,-95.774315,,,unknown,unknown,oth,,1985-06-11,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27845,GRUVER 23,GRUVER,23,"Gruver, Incorporated",125,Montgomery,,37.210174,-95.80763,,,oil,active,well,,1985-06-12,,1985-06-12,,1225,0,Kansas Geological Survey / KCC,0
 KS,15-125-27846,GRUVER 24,GRUVER,24,"ACL Production, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.20929,-95.807619,,,oil,active,well,,1985-06-12,1985-07-01,1985-07-15,,1249,0,Kansas Geological Survey / KCC,0
-KS,15-125-27847,GRUVER 25,GRUVER,25,"ACL Production, LLC",125,Montgomery,,37.208425,-95.807608,,,oil,active,well,,,,,,1238,0,Kansas Geological Survey / KCC,0
+KS,15-125-27847,GRUVER 25,GRUVER,25,"Gruver, Incorporated",125,Montgomery,,37.208425,-95.807608,,,oil,active,well,,,1985-07-01,1985-07-01,,1238,0,Kansas Geological Survey / KCC,0
 KS,15-125-27848,DURST 5,DURST,5,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,,37.091611,-95.886247,,,oil,plugged,plug,,1985-06-13,,,2006-08-28,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-27849,DURST 6,DURST,6,PRODUCTION TEAM,125,Montgomery,,37.08871,-95.883027,,,unknown,unknown,oth,,1985-06-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27850,WATSON D-3,WATSON,D-3,New Donna Lee Oil Company,125,Montgomery,,37.109457,-95.872758,,,oil,plugged,plug,,,,,2000-06-09,731,0,Kansas Geological Survey / KCC,0
@@ -11179,11 +11180,11 @@ KS,15-125-27972,ALLEN 8,ALLEN,8,"IMEX INTERNATIONAL, INC.",125,Montgomery,,37.32
 KS,15-125-27973,WILEY D-108,WILEY,D-108,Energy Management Co.,125,Montgomery,,37.136418,-95.841134,,,injection,plugged,plug,,1985-08-20,,,2005-12-22,680,0,Kansas Geological Survey / KCC,0
 KS,15-125-27974,BOSS 2,BOSS,2,"Gerstenkorn Oil Production, a General Partnership",125,Montgomery,,37.295505,-95.609819,,,oil,active,well,,1985-08-20,,1985-10-08,,624,0,Kansas Geological Survey / KCC,0
 KS,15-125-27975,SCHIERLMAN 1,SCHIERLMAN,1,JAMES M. MURK,125,Montgomery,,37.158186,-95.535153,,,other,dry,plug,,,,,1986-01-01,563,0,Kansas Geological Survey / KCC,0
-KS,15-125-27976,HORTON 8,HORTON,8,Finney Oil Company,125,Montgomery,,37.119873,-95.878875,,,injection,active,swd,,,,,,834,0,Kansas Geological Survey / KCC,0
+KS,15-125-27976,HORTON 8,HORTON,8,Magnum Engineering Company,125,Montgomery,WAYSIDE-HAVANA,37.119873,-95.878875,,,oil,active,well,,1985-08-21,1985-08-23,1985-10-01,,834,0,Kansas Geological Survey / KCC,0
 KS,15-125-27977,SULLIVAN 1,SULLIVAN,1,Rick's Well Service,125,Montgomery,,37.215974,-95.829842,,,oil,active,orphan,,1985-08-22,,1985-09-07,,1200,0,Kansas Geological Survey / KCC,0
 KS,15-125-27978,JANZEN 26,JANZEN,26,THE PRODUCTION TEAM,125,Montgomery,,37.204722,-95.901188,,,unknown,unknown,oth,,1985-08-22,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-27979,SCHIERLMAN 6,SCHIERLMAN,6,C. W. BARNES,125,Montgomery,,37.288121,-95.549107,,,oil,inactive,well,,1985-08-23,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-27980,FERGUSON KF-5,FERGUSON,KF-5,Finney Oil Company,125,Montgomery,,37.083801,-95.883858,,,injection,active,swd,,,,,,822,0,Kansas Geological Survey / KCC,0
+KS,15-125-27980,FERGUSON KF-5,FERGUSON,KF-5,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.083801,-95.883858,,,oil,active,well,,1985-08-23,,1985-09-10,,822,0,Kansas Geological Survey / KCC,0
 KS,15-125-27981,FERGUSON KF-6,FERGUSON,KF-6,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.083858,-95.885006,,,oil,inactive,well,,1985-08-23,1985-09-04,1985-09-28,,820,0,Kansas Geological Survey / KCC,0
 KS,15-125-27982,FERGUSON KF-7,FERGUSON,KF-7,Finney Oil Company,125,Montgomery,,37.083984,-95.886211,,,oil,inactive,well,,1985-08-23,,1985-09-10,,809,0,Kansas Geological Survey / KCC,0
 KS,15-125-27983,FERGUSON KF-8,FERGUSON,KF-8,Finney Oil Company,125,Montgomery,,37.083037,-95.886191,,,oil,inactive,well,,1985-08-26,,1985-09-10,,816,0,Kansas Geological Survey / KCC,0
@@ -11247,7 +11248,7 @@ KS,15-125-28045,TORRENS 4,TORRENS,4,Finney Oil Company,125,Montgomery,JEFFERSON-
 KS,15-125-28046,JOHNSON was JANZEN K-3 4,JOHNSON was JANZEN K-3,4,"Bright, Wayne E.",125,Montgomery,COLEMAN,37.212827,-95.886399,,,gas,plugged,plug,,,1985-10-04,1986-04-15,2018-06-11,1465,0,Kansas Geological Survey / KCC,0
 KS,15-125-28047,BERND 46,BERND,46,Advanced Petroleum,125,Montgomery,,37.300269,-95.602616,,,unknown,unknown,oth,,1985-10-02,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-28048,BERND 47,BERND,47,"Gerstenkorn Oil Production, a General Partnership",125,Montgomery,,37.300964,-95.605644,,,oil,active,well,,,,,,620,0,Kansas Geological Survey / KCC,0
-KS,15-125-28049,CLUBINE 18,CLUBINE,18,Colt Energy Inc,125,Montgomery,,37.207711,-95.816187,,,injection,plugged,plug,,,,,1997-07-17,,0,Kansas Geological Survey / KCC,0
+KS,15-125-28049,CLUBINE 18,CLUBINE,18,"Williams, Robert J.",125,Montgomery,,37.207711,-95.816187,,,oil,active,well,,,1985-10-09,1985-11-06,,1240,0,Kansas Geological Survey / KCC,0
 KS,15-125-28051,LONGHORN 1,LONGHORN,1,"Cunningham Crude, a General Partnership",125,Montgomery,,37.015787,-95.773174,,,oil,active,well,,1985-10-04,,,,1250,0,Kansas Geological Survey / KCC,0
 KS,15-125-28052,LONGHORN 2,LONGHORN,2,"Cunningham Crude, a General Partnership",125,Montgomery,TYRO,37.015754,-95.771651,,,oil,active,well,,1985-10-04,1985-10-06,1986-09-06,,1469,0,Kansas Geological Survey / KCC,0
 KS,15-125-28053,HAROLD WALLS 6,HAROLD WALLS,6,"Martindale Enterprises, Inc.",125,Montgomery,TYRO,37.026939,-95.787982,,,oil,active,orphan,,1985-10-04,1985-10-08,1986-02-11,,1440,0,Kansas Geological Survey / KCC,0
@@ -11307,7 +11308,7 @@ KS,15-125-28112,JOHN LINNEBUN 8,JOHN LINNEBUN,8,Yocham Oil Company,125,Montgomer
 KS,15-125-28113,JOHN LINNEBUN 9,JOHN LINNEBUN,9,Yocham Oil Company,125,Montgomery,,37.273243,-95.589505,,,oil,inactive,well,,,,,,896,0,Kansas Geological Survey / KCC,0
 KS,15-125-28114,DARBY 'B' 11,DARBY 'B',11,"Bright, Wayne E.",125,Montgomery,,37.207338,-95.82589,,,oil,active,well,,,1985-11-06,,,1205,0,Kansas Geological Survey / KCC,0
 KS,15-125-28115,DARBY 'B' 12,DARBY 'B',12,"Bright, Wayne E.",125,Montgomery,JEFFERSON-SYCAMORE,37.209289,-95.826928,,,injection,active,swd,,,1985-11-08,1985-12-10,,1225,0,Kansas Geological Survey / KCC,0
-KS,15-125-28116,Allen 1,Allen,1,"Finney, Russell",125,Montgomery,WAYSIDE-HAVANA,37.099939,-95.914779,,,injection,plugged,plug,,,,,1995-08-23,1300,0,Kansas Geological Survey / KCC,0
+KS,15-125-28116,Allen 1,Allen,1,"M & M Contracting Co., Inc.",125,Montgomery,WAYSIDE-HAVANA,37.099939,-95.914779,,,oil,active,well,,1985-11-06,1986-01-22,1986-01-13,,1300,0,Kansas Geological Survey / KCC,0
 KS,15-125-28117,NEWBY (BURT-DUNBAR) W-1,NEWBY (BURT-DUNBAR),W-1,"Cunningham Crude, a General Partnership",125,Montgomery,,37.013015,-95.760981,,,oil,active,well,,1985-11-07,,,,500,0,Kansas Geological Survey / KCC,0
 KS,15-125-28118,BURT-DUNBAR was NEWBY 2-W,BURT-DUNBAR was NEWBY,2-W,"Cunningham Crude, a General Partnership",125,Montgomery,,37.01853,-95.762531,,,oil,active,well,,1985-11-07,,,,1272,0,Kansas Geological Survey / KCC,0
 KS,15-125-28119,BURT-DUNBAR was NEWBY 3-W,BURT-DUNBAR was NEWBY,3-W,"Cunningham Crude, a General Partnership",125,Montgomery,,37.016615,-95.762982,,,oil,active,well,,1985-11-07,,,,1294,0,Kansas Geological Survey / KCC,0
@@ -11360,7 +11361,7 @@ KS,15-125-28169,FERGUSON KF-15,FERGUSON,KF-15,Finney Oil Company,125,Montgomery,
 KS,15-125-28170,FERGUSON KF-16,FERGUSON,KF-16,"Donna Lee Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.08463,-95.886939,,,oil,plugged,plug,,,1986-01-02,1986-01-13,2000-08-28,815,0,Kansas Geological Survey / KCC,0
 KS,15-125-28171,FERGUSON KF-17,FERGUSON,KF-17,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.084661,-95.88821,,,oil,inactive,well,,,1986-01-03,1986-01-15,,1325,0,Kansas Geological Survey / KCC,0
 KS,15-125-28172,FERGUSON KF-18,FERGUSON,KF-18,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.083746,-95.888385,,,oil,inactive,well,,,1986-01-05,1986-01-15,,1340,0,Kansas Geological Survey / KCC,0
-KS,15-125-28173,FERGUSON KF-19,FERGUSON,KF-19,Finney Oil Company,125,Montgomery,,37.082796,-95.888314,,,injection,active,swd,,,1986-01-07,1986-01-15,,1318,0,Kansas Geological Survey / KCC,0
+KS,15-125-28173,FERGUSON KF-19,FERGUSON,KF-19,"Kelt Energy, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.082796,-95.888314,,,oil,active,well,,,1986-01-07,1986-01-13,,820,0,Kansas Geological Survey / KCC,0
 KS,15-125-28174,FERGUSON KF-20,FERGUSON,KF-20,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.081952,-95.888287,,,oil,inactive,well,,,1986-01-09,1986-01-17,,825,0,Kansas Geological Survey / KCC,0
 KS,15-125-28175,ARNOLD BACHMAN W-7,ARNOLD BACHMAN,W-7,"Leonard, Daniel M.",125,Montgomery,TYRO,37.020972,-95.780971,,,swd,active,orphan,,1985-12-20,1985-12-15,1985-12-30,,1597,0,Kansas Geological Survey / KCC,0
 KS,15-125-28176,HORTON 5,HORTON,5,"Horton, Jack",125,Montgomery,JEFFERSON-SYCAMORE,37.151544,-95.808257,,,gas,plugged,plug,,,1985-12-26,1986-01-14,2017-03-06,760,0,Kansas Geological Survey / KCC,0
@@ -11377,7 +11378,7 @@ KS,15-125-28187,LINN M-1,LINN,M-1,"Production Team, Inc.",125,Montgomery,SORGHUM
 KS,15-125-28188,GRUVER 23,GRUVER,23,"Cunningham Crude, a General Partnership",125,Montgomery,,37.164274,-95.899917,,,oil,active,well,,,,,,840,0,Kansas Geological Survey / KCC,0
 KS,15-125-28189,GRUVER 24,GRUVER,24,"Cunningham Crude, a General Partnership",125,Montgomery,,37.164285,-95.901244,,,oil,active,well,,,,,,840,0,Kansas Geological Survey / KCC,0
 KS,15-125-28190,FERGUSON KF-21,FERGUSON,KF-21,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.084636,-95.889323,,,oil,inactive,well,,,1986-01-10,1986-01-20,,1381,0,Kansas Geological Survey / KCC,0
-KS,15-125-28191,Ferguson KF-22,Ferguson,KF-22,Finney Oil Company,125,Montgomery,,37.083733,-95.889321,,,injection,active,swd,,,,,,1375,0,Kansas Geological Survey / KCC,0
+KS,15-125-28191,FERGUSON KF-22,FERGUSON,KF-22,"Donna Lee Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.083733,-95.889321,,,oil,active,well,,,1986-01-12,1986-01-24,,1375,0,Kansas Geological Survey / KCC,0
 KS,15-125-28192,FERGUSON KF-23,FERGUSON,KF-23,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.082971,-95.889474,,,oil,inactive,well,,,1986-01-14,1986-01-24,,1303,0,Kansas Geological Survey / KCC,0
 KS,15-125-28193,FERGUSON KF-24,FERGUSON,KF-24,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.081934,-95.889223,,,oil,inactive,well,,,1986-01-16,1986-01-24,,818,0,Kansas Geological Survey / KCC,0
 KS,15-125-28194,BUERSKENS 'A' 3,BUERSKENS 'A',3,R & R OIL,125,Montgomery,NEODESHA,37.341748,-95.628262,,,gas,active,well,,,1985-12-26,1986-01-06,,460,0,Kansas Geological Survey / KCC,0
@@ -11428,7 +11429,7 @@ KS,15-125-28256,LUCKYBECK WEST N-4,LUCKYBECK WEST,N-4,The Raven Company LLC,125,
 KS,15-125-28257,LUCKYBECK WEST Q-6,LUCKYBECK WEST,Q-6,The Raven Company LLC,125,Montgomery,WAYSIDE-HAVANA,37.125451,-95.842714,,,oil,plugged,plug,,,1986-02-26,1986-04-15,2023-09-12,670,0,Kansas Geological Survey / KCC,0
 KS,15-125-28258,LUCKYBECK WEST Q-8,LUCKYBECK WEST,Q-8,The Raven Company LLC,125,Montgomery,WAYSIDE-HAVANA,37.125453,-95.841161,,,oil,plugged,plug,,,1986-02-20,1986-04-14,2023-09-12,750,0,Kansas Geological Survey / KCC,0
 KS,15-125-28259,BRIGHT D-1,BRIGHT,D-1,"Kansas Energy Company, L.L.C.",125,Montgomery,,37.195319,-95.772517,,,swd,active,swd,,,1986-03-26,1986-08-29,,1692,0,Kansas Geological Survey / KCC,0
-KS,15-125-28269,WILEY G 117,WILEY,G 117,Energy Management Co.,125,Montgomery,,37.133397,-95.834352,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-28269,WILEY G-117,WILEY,G-117,Energy Management Co.,125,Montgomery,,37.133397,-95.834352,,,injection,inactive,swd,,,1986-02-26,,,655,0,Kansas Geological Survey / KCC,0
 KS,15-125-28270,LONGHORN 7,LONGHORN,7,"Cunningham Crude, a General Partnership",125,Montgomery,,37.017568,-95.77155,,,injection,active,swd,,,,,,1490,0,Kansas Geological Survey / KCC,0
 KS,15-125-28271,HART B-1,HART,B-1,"HOUSEL, JOHN R. JR.",125,Montgomery,,37.294811,-95.545672,,,gas,drilling,well,,,1986-02-19,,,900,0,Kansas Geological Survey / KCC,1
 KS,15-125-28272,Allen 2,Allen,2,"M & M Contracting Co., Inc.",125,Montgomery,WAYSIDE-HAVANA,37.100543,-95.91477,,,oil,plugged,plug,,,1986-04-20,1986-04-29,1995-08-23,750,0,Kansas Geological Survey / KCC,0
@@ -11715,8 +11716,8 @@ KS,15-125-28567,BAXTER 10,BAXTER,10,PETRO 85 CORP.,125,Montgomery,,37.30141,-95.
 KS,15-125-28568,BAXTER 9,BAXTER,9,PETRO 85 CORP.,125,Montgomery,,37.302279,-95.638968,,,oil,inactive,well,,,1987-07-27,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-28569,BAXTER 8,BAXTER,8,PETRO 85 CORP.,125,Montgomery,,37.301401,-95.638917,,,oil_gas,inactive,well,,,1987-08-06,,,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-28570,FLANAGAN F-11,FLANAGAN,F-11,"Rockin Bar Nothin Ranch, Inc.",125,Montgomery,,37.106559,-95.851557,,,oil,active,well,,,1987-06-25,,,676,0,Kansas Geological Survey / KCC,0
-KS,15-125-28571,MCCONNELL NORTH N-27,MCCONNELL NORTH,N-27,DWARF Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.086983,-95.795693,,,oil,active,orphan,,,,,,1682,0,Kansas Geological Survey / KCC,0
-KS,15-125-28572,MCCONNELL NORTH N-25,MCCONNELL NORTH,N-25,DWARF Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.087014,-95.800246,,,oil,active,orphan,,,,,,1717,0,Kansas Geological Survey / KCC,0
+KS,15-125-28571,MCCONNELL NORTH N-27,MCCONNELL NORTH,N-27,K C CRUDE,125,Montgomery,WAYSIDE-HAVANA,37.086983,-95.795693,,,gas,active,well,,,1987-06-03,1988-03-14,,1682,0,Kansas Geological Survey / KCC,0
+KS,15-125-28572,MCCONNELL NORTH N-25,MCCONNELL NORTH,N-25,K C CRUDE,125,Montgomery,WAYSIDE-HAVANA,37.087014,-95.800246,,,gas,active,well,,,1987-06-28,1988-03-14,,1717,0,Kansas Geological Survey / KCC,0
 KS,15-125-28573,Allen 11,Allen,11,"M & M Contracting Co., Inc.",125,Montgomery,WAYSIDE-HAVANA,37.103069,-95.914733,,,oil,plugged,plug,,,1987-06-29,,1995-11-01,723,0,Kansas Geological Survey / KCC,0
 KS,15-125-28574,DARBY 1,DARBY,1,"BRIGHT, WAYNE",125,Montgomery,,37.207939,-95.81993,,,water_supply,plugged,plug,,,,,1992-01-01,221,0,Kansas Geological Survey / KCC,0
 KS,15-125-28575,SPEARS 3,SPEARS,3,"Spears Caney, Inc.",125,Montgomery,,37.029145,-95.897394,,,gas,drilling,well,,1987-07-15,1987-07-18,,,,0,Kansas Geological Survey / KCC,1
@@ -11976,7 +11977,7 @@ KS,15-125-28846,GOODWIN KCCO-17,GOODWIN,KCCO-17,KELT ENERGY,125,Montgomery,,37.2
 KS,15-125-28847,ATLAS 'A' 3,ATLAS 'A',3,FAIR SEAS INTERNATIONAL,125,Montgomery,,37.207888,-95.668671,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-28848,ATLAS 'A' 2,ATLAS 'A',2,Harper Oil Co.,125,Montgomery,BREWSTER,37.206505,-95.6824,,,gas,active,well,,,1987-11-07,1988-02-26,,875,0,Kansas Geological Survey / KCC,0
 KS,15-125-28849,ATLAS 'A' 1,ATLAS 'A',1,Harper Oil Co.,125,Montgomery,BREWSTER,37.205521,-95.679537,,,gas,active,well,,,1987-11-05,1987-12-01,,875,0,Kansas Geological Survey / KCC,0
-KS,15-125-28850,HAZLETT BERRY I-1,HAZLETT BERRY,I-1,Finney Oil Company,125,Montgomery,,37.125767,-95.874789,,,injection,active,swd,,,,,,750,0,Kansas Geological Survey / KCC,0
+KS,15-125-28850,HAZLETT-BERRY I-1,HAZLETT-BERRY,I-1,Magnum Engineering Company,125,Montgomery,,37.125767,-95.874789,,,injection,active,swd,,1987-10-19,1987-11-09,,,750,0,Kansas Geological Survey / KCC,0
 KS,15-125-28851,HAZLETT-BERRY I-2,HAZLETT-BERRY,I-2,Magnum Engineering Company,125,Montgomery,,37.125782,-95.876997,,,injection,active,swd,,,1987-11-12,,,733,0,Kansas Geological Survey / KCC,0
 KS,15-125-28852,HAZLETT-BERRY 1-H,HAZLETT-BERRY,1-H,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.12524,-95.874195,,,oil,active,well,,,1987-11-03,1987-12-05,,750,0,Kansas Geological Survey / KCC,0
 KS,15-125-28853,HAZLETT-BERRY 2-H,HAZLETT-BERRY,2-H,Finney Oil Company,125,Montgomery,,37.125387,-95.875875,,,oil,active,well,,,1987-11-01,,,742,0,Kansas Geological Survey / KCC,0
@@ -11986,7 +11987,7 @@ KS,15-125-28856,HAZLETT-BERRY 5-H,HAZLETT-BERRY,5-H,Finney Oil Company,125,Montg
 KS,15-125-28857,HAZLETT-BERRY 6-H,HAZLETT-BERRY,6-H,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.126177,-95.87759,,,oil,active,well,,,1987-11-14,1987-12-07,,845,0,Kansas Geological Survey / KCC,0
 KS,15-125-28858,DEFENBAUGH 10,DEFENBAUGH,10,KIWANDA ENERGY,125,Montgomery,,37.116231,-95.87826,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-28859,SULLIVAN 'B' 3,SULLIVAN 'B',3,"Crude Oil and Gas Co.,Inc",125,Montgomery,JEFFERSON-SYCAMORE,37.224575,-95.829257,,,other,dry,plug,,,1987-10-30,1988-01-01,,900,0,Kansas Geological Survey / KCC,0
-KS,15-125-28860,SULLIVAN 33 B,SULLIVAN,33 B,"Crude Oil and Gas Co.,Inc",125,Montgomery,,37.22255,-95.831321,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-28860,SULLIVAN 33-B,SULLIVAN,33-B,"Crude Oil and Gas Co.,Inc",125,Montgomery,,37.22255,-95.831321,,,swd,inactive,swd,,,1987-11-03,,,1745,0,Kansas Geological Survey / KCC,0
 KS,15-125-28861,GOODWIN KCCO-1,GOODWIN,KCCO-1,KELT ENERGY,125,Montgomery,,37.303183,-95.627593,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-28862,GOODWIN KCCO-2,GOODWIN,KCCO-2,"Kelt Energy, Inc.",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.303178,-95.627043,,,other,dry,plug,,,1987-10-26,1987-10-28,,970,0,Kansas Geological Survey / KCC,0
 KS,15-125-28863,CLUBINE 1 1 KCCX,CLUBINE 1,1 KCCX,KELT ENERGY,125,Montgomery,,37.311337,-95.627593,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -12065,7 +12066,7 @@ KS,15-125-28935,EDDS SOUTH 5,EDDS SOUTH,5,"James, Jeffrey Heath",125,Montgomery,
 KS,15-125-28936,EDDS SOUTH 6,EDDS SOUTH,6,"James, Jeffrey Heath",125,Montgomery,WAYSIDE-HAVANA,37.142331,-95.85894,,,oil,active,well,,,1988-01-21,1988-01-29,,760,0,Kansas Geological Survey / KCC,0
 KS,15-125-28937,WILEY G-119,WILEY,G-119,Equinox Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.133492,-95.832912,,,injection,active,swd,,,1988-05-12,1988-09-29,,645,0,Kansas Geological Survey / KCC,0
 KS,15-125-28938,LUCKYBECK K-10,LUCKYBECK,K-10,EQINOX OIL CO.,125,Montgomery,,37.13018,-95.843578,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-28939,WILEY G-111A,WILEY,G-111A,Energy Management Co.,125,Montgomery,,37.133054,-95.838881,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-28939,WILEY G-111A,WILEY,G-111A,Energy Management Co.,125,Montgomery,,37.133054,-95.838881,,,injection,inactive,swd,,,1988-01-12,1988-01-21,,663,0,Kansas Geological Survey / KCC,0
 KS,15-125-28940,BRADY 14-WINJ,BRADY,14-WINJ,Highpoint Production L.L.C.,125,Montgomery,,37.114016,-95.949312,,,injection,plugged,plug,,1987-12-07,1988-03-01,1988-03-26,2024-07-22,600,0,Kansas Geological Survey / KCC,0
 KS,15-125-28941,BRADY 18-WINJ,BRADY,18-WINJ,Highpoint Production L.L.C.,125,Montgomery,,37.115014,-95.949133,,,injection,plugged,plug,,1987-12-07,1988-01-14,1988-02-04,2024-07-19,576,0,Kansas Geological Survey / KCC,0
 KS,15-125-28942,BRADY 19-WINJ,BRADY,19-WINJ,Highpoint Production L.L.C.,125,Montgomery,,37.115074,-95.947964,,,injection,plugged,plug,,1987-12-07,1988-01-11,1988-02-04,2024-07-19,600,0,Kansas Geological Survey / KCC,0
@@ -12137,11 +12138,11 @@ KS,15-125-29012,BRIDWELL 7,BRIDWELL,7,A. T. Oil,125,Montgomery,,37.144158,-95.79
 KS,15-125-29013,BRIDWELL 8,BRIDWELL,8,A. T. Oil,125,Montgomery,,37.147785,-95.800187,,,oil_gas,active,well,,1988-04-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-29014,NEWBY 3-A,NEWBY,3-A,"Cunningham Crude, a General Partnership",125,Montgomery,,37.01313,-95.75848,,,oil,active,well,,,,,,472,0,Kansas Geological Survey / KCC,0
 KS,15-125-29015,BURT-DUNBAR 'A' was NEWBY 'A' 4,BURT-DUNBAR 'A' was NEWBY 'A',4,"Cunningham Crude, a General Partnership",125,Montgomery,TYRO,37.013715,-95.757966,,,oil,active,well,,1988-04-15,1988-05-23,1988-07-01,,497,0,Kansas Geological Survey / KCC,0
-KS,15-125-29016,COPELAND 1,COPELAND,1,Shrewed Crude,125,Montgomery,,37.138079,-95.8623,,,injection,plugged,plug,,,,1988-12-14,,817,0,Kansas Geological Survey / KCC,0
+KS,15-125-29016,COPELAND 1,COPELAND,1,LH&M Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.138079,-95.8623,,,oil,active,well,,,1988-04-21,1988-05-04,,817,0,Kansas Geological Survey / KCC,0
 KS,15-125-29017,COPELAND 2,COPELAND,2,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.138666,-95.861638,,,oil,active,well,,1988-04-02,1988-04-28,1988-05-11,,763,0,Kansas Geological Survey / KCC,0
 KS,15-125-29018,BERND 'A' 3,BERND 'A',3,"Gerstenkorn Oil Production, a General Partnership",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.293984,-95.615055,,,other,dry,plug,,,1988-06-07,1988-09-12,1988-09-12,600,0,Kansas Geological Survey / KCC,0
 KS,15-125-29019,BROWNLEE 12,BROWNLEE,12,"HORTON, JACK",125,Montgomery,,37.15047,-95.874373,,,unknown,plugged,plug,,,,,1947-09-21,747,0,Kansas Geological Survey / KCC,0
-KS,15-125-29020,WILEY H 118,WILEY,H 118,Energy Management Co.,125,Montgomery,,37.132593,-95.833598,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-29020,WILEY H-118,WILEY,H-118,Energy Management Co.,125,Montgomery,,37.132593,-95.833598,,,injection,inactive,swd,,,,,,633,0,Kansas Geological Survey / KCC,0
 KS,15-125-29021,COPELAND 3,COPELAND,3,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.138737,-95.863047,,,oil,inactive,well,,,1988-05-02,1988-05-25,,768,0,Kansas Geological Survey / KCC,0
 KS,15-125-29022,COPELAND 4,COPELAND,4,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.137499,-95.863042,,,oil,inactive,well,,,1988-05-05,1988-05-25,,765,0,Kansas Geological Survey / KCC,0
 KS,15-125-29023,COPELAND 5,COPELAND,5,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.137464,-95.861639,,,oil,inactive,well,,,1988-05-09,1988-05-25,,770,0,Kansas Geological Survey / KCC,0
@@ -12190,7 +12191,7 @@ KS,15-125-29067,C. MELANDER 2-KHHM,C. MELANDER,2-KHHM,"Kelt Energy, Inc.",125,Mo
 KS,15-125-29068,PENDLETON 1 KHHE,PENDLETON,1 KHHE,New Donna Lee Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.102608,-95.938678,,,gas,active,orphan,,1988-07-15,1988-09-14,1988-09-22,,1540,0,Kansas Geological Survey / KCC,0
 KS,15-125-29069,SMITH 10,SMITH,10,Rick's Well Service,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.297693,-95.539401,,,oil,active,orphan,,,1988-08-19,1988-10-25,,790,0,Kansas Geological Survey / KCC,0
 KS,15-125-29070,SMITH 11,SMITH,11,Rick's Well Service,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.297713,-95.540536,,,oil,active,orphan,,,1988-08-30,1988-10-25,,790,0,Kansas Geological Survey / KCC,0
-KS,15-125-29071,SCOTT 8,SCOTT,8,Finney Oil Company,125,Montgomery,,37.190562,-95.66181,,,injection,active,swd,,,,,,605,0,Kansas Geological Survey / KCC,0
+KS,15-125-29071,SCOTT 8,SCOTT,8,Finney Oil Company,125,Montgomery,,37.190562,-95.66181,,,injection,active,swd,,,,,,609,0,Kansas Geological Survey / KCC,0
 KS,15-125-29072,ROBERT HOUSEL 8,ROBERT HOUSEL,8,Yocham Oil Company,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.271477,-95.580748,,,oil,inactive,well,,,1988-08-23,1988-09-30,,840,0,Kansas Geological Survey / KCC,0
 KS,15-125-29073,ROBERT HOUSEL 9,ROBERT HOUSEL,9,Yocham Oil Company,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.272382,-95.580738,,,oil,inactive,well,,,1988-08-30,1988-10-07,,843,0,Kansas Geological Survey / KCC,0
 KS,15-125-29074,ROBERT HOUSEL 10,ROBERT HOUSEL,10,CLEAVER LORAINE,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.273288,-95.580728,,,other,dry,plug,,,1988-09-05,1988-09-09,1988-09-30,820,0,Kansas Geological Survey / KCC,0
@@ -12341,9 +12342,9 @@ KS,15-125-29223,NEWBY 6-33,NEWBY,6-33,UNIVERSAL EXPLORATION OPERATING CO.,125,Mo
 KS,15-125-29224,EDDS SOUTH 11,EDDS SOUTH,11,"James, Jeffrey Heath",125,Montgomery,WAYSIDE-HAVANA,37.142449,-95.863148,,,oil,inactive,well,,,1989-11-15,1989-11-21,,801,0,Kansas Geological Survey / KCC,0
 KS,15-125-29225,EDDS SOUTH 12,EDDS SOUTH,12,"James, Jeffrey Heath",125,Montgomery,WAYSIDE-HAVANA,37.13965,-95.862809,,,oil,active,well,,,1989-11-13,1989-11-21,,785,0,Kansas Geological Survey / KCC,0
 KS,15-125-29226,WERTZ 17-1,WERTZ,17-1,"Universal Exploration Operating Co., Inc.",125,Montgomery,,37.35397,-95.690722,,,unknown,unknown,oth,,1989-10-24,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-29227,J. MILLER 1,J. MILLER,1,Jones Gas Corporation,125,Montgomery,,37.317946,-95.748692,,,gas,plugged,plug,,,,,2016-11-21,1193,0,Kansas Geological Survey / KCC,0
+KS,15-125-29227,J. MILLER 1,J. MILLER,1,Jones Gas Corporation,125,Montgomery,JEFFERSON-SYCAMORE,37.317952,-95.748692,,,gas,active,well,,,1989-11-11,1990-02-05,,1194,0,Kansas Geological Survey / KCC,0
 KS,15-125-29228,MILLER S 2,MILLER S,2,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.326395,-95.749553,,,gas,active,well,,,2013-07-09,2013-07-09,,1186,0,Kansas Geological Survey / KCC,0
-KS,15-125-29229,DEFENBAUGH 'A' 1,DEFENBAUGH 'A',1,Finney Oil Company,125,Montgomery,,37.111382,-95.879048,,,injection,active,swd,,,,,,770,0,Kansas Geological Survey / KCC,0
+KS,15-125-29229,DEFENBAUGH 'A' 1,DEFENBAUGH 'A',1,Magnum Engineering Company,125,Montgomery,WAYSIDE-HAVANA,37.111382,-95.879048,,,oil,active,well,,,1989-11-20,1989-12-01,,770,0,Kansas Geological Survey / KCC,0
 KS,15-125-29230,RASH 'A' 1-89,RASH 'A',1-89,"Jackson, Joshua and ReaCreisha",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.330734,-95.6146,,,oil,inactive,well,,,1989-12-11,1990-01-15,,925,0,Kansas Geological Survey / KCC,0
 KS,15-125-29231,FITCHL 1,FITCHL,1,Argas Incorporated,125,Montgomery,CANEY,37.040404,-95.903407,,,other,dry,plug,,,1990-01-31,1990-02-02,1990-11-01,1524,0,Kansas Geological Survey / KCC,0
 KS,15-125-29232,FICHTL 2,FICHTL,2,"ARGAS, INC.",125,Montgomery,,37.039821,-95.906968,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -12395,7 +12396,7 @@ KS,15-125-29290,McDANIELS 22,McDANIELS,22,"K. C. Crude, Inc.",125,Montgomery,,37
 KS,15-125-29291,McDANIELS 32,McDANIELS,32,"K. C. Crude, Inc.",125,Montgomery,,37.030979,-95.802692,,,oil_gas,active,well,,1990-04-23,,,,1750,0,Kansas Geological Survey / KCC,0
 KS,15-125-29292,TRUMPOWER 4,TRUMPOWER,4,Rick's Well Service,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.294004,-95.561332,,,oil,active,orphan,,1990-04-24,1990-08-15,1990-08-31,,828,0,Kansas Geological Survey / KCC,0
 KS,15-125-29293,MCDANIELS 22-B,MCDANIELS,22-B,Highpoint Production L.L.C.,125,Montgomery,TYRO,37.032669,-95.805679,,,gas,active,well,,1990-05-01,1990-05-14,1990-05-21,,1315,0,Kansas Geological Survey / KCC,0
-KS,15-125-29294,J. Miller 2,J. Miller,2,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.314301,-95.750495,,,gas,active,well,,,2010-08-17,2010-08-24,,1100,0,Kansas Geological Survey / KCC,0
+KS,15-125-29294,J. MILLER 2,J. MILLER,2,Jones Gas Corporation,125,Montgomery,JEFFERSON-SYCAMORE,37.314301,-95.750495,,,gas,active,well,,1990-05-24,1990-06-12,1990-07-20,,1134,0,Kansas Geological Survey / KCC,0
 KS,15-125-29295,BEAN 1,BEAN,1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.311281,-95.750501,,,gas,inactive,well,,1990-05-24,1990-06-13,1990-07-20,,1149,0,Kansas Geological Survey / KCC,0
 KS,15-125-29296,Miller 5,Miller,5,"Horton, John",125,Montgomery,WAYSIDE-HAVANA,37.13474,-95.88625,,,oil,active,well,,1990-05-29,1990-06-04,1990-06-15,,740,0,Kansas Geological Survey / KCC,0
 KS,15-125-29297,J. MILLER 3,J. MILLER,3,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.318136,-95.740338,,,gas,active,well,,1990-06-01,1990-06-06,1990-07-20,,1154,0,Kansas Geological Survey / KCC,0
@@ -12408,8 +12409,8 @@ KS,15-125-29305,KUDER EMK 3,KUDER EMK,3,G & G Resources Company,125,Montgomery,,
 KS,15-125-29306,KUDER EMK 4,KUDER EMK,4,G & G Resources Company,125,Montgomery,,36.999689,-95.80149,,,oil,plugged,plug,,1990-06-18,,,1991-05-15,1400,0,Kansas Geological Survey / KCC,0
 KS,15-125-29307,KUDER EMK 5,KUDER EMK,5,G & G Resources Company,125,Montgomery,,37.002407,-95.801535,,,oil,active,well,,1990-06-18,,,,1400,0,Kansas Geological Survey / KCC,0
 KS,15-125-29308,NEWBY 6-31,NEWBY,6-31,"Universal Exploration Operating Co., Inc.",125,Montgomery,,37.383116,-95.699849,,,oil_gas,active,well,,1990-06-20,,,,1500,0,Kansas Geological Survey / KCC,0
-KS,15-125-29309,WERTZ 17-11,WERTZ,17-11,"RedBud Oil & Gas Operating, LLC",125,Montgomery,NEODESHA,37.354854,-95.690769,,,gas,inactive,well,,,1990-07-10,1993-08-14,,1070,0,Kansas Geological Survey / KCC,0
-KS,15-125-29310,NEWBY 6-33,NEWBY,6-33,"RedBud Oil & Gas Operating, LLC",125,Montgomery,NEODESHA,37.37665,-95.699808,,,gas,inactive,well,,,,1992-12-20,,1155,0,Kansas Geological Survey / KCC,0
+KS,15-125-29309,WERTZ 17-11,WERTZ,17-11,Great Eastern Energy & Dev. Corp.,125,Montgomery,NEODESHA,37.354854,-95.690769,,,gas,active,well,,1990-06-20,1990-07-10,1990-11-02,,1070,0,Kansas Geological Survey / KCC,0
+KS,15-125-29310,NEWBY 6-33,NEWBY,6-33,"Universal Exploration Operating Co., Inc.",125,Montgomery,NEODESHA,37.37665,-95.699808,,,other,dry,plug,,1990-06-20,1990-07-07,1992-12-20,,1155,0,Kansas Geological Survey / KCC,0
 KS,15-125-29311,WERTZ 8-24,WERTZ,8-24,"Universal Exploration Operating Co., Inc.",125,Montgomery,,37.357545,-95.686161,,,oil_gas,active,well,,1990-06-20,,,,1500,0,Kansas Geological Survey / KCC,0
 KS,15-125-29312,WERTZ 17-31,WERTZ,17-31,"Universal Exploration Operating Co., Inc.",125,Montgomery,,37.353924,-95.681643,,,oil_gas,active,well,,1990-06-20,,,,1500,0,Kansas Geological Survey / KCC,0
 KS,15-125-29313,WERTZ 8-24-A,WERTZ,8-24-A,"Universal Exploration Operating Co., Inc.",125,Montgomery,,37.357613,-95.68602,,,gas,active,well,,1990-06-20,,,,1200,0,Kansas Geological Survey / KCC,0
@@ -12718,7 +12719,7 @@ KS,15-125-29660,HESTER 'AB' 2,HESTER 'AB',2,Hunter Oil Company,125,Montgomery,JE
 KS,15-125-29661,HESTER 'AB' 1,HESTER 'AB',1,Hunter Oil Company,125,Montgomery,JEFFERSON-SYCAMORE,37.077939,-95.756088,,,oil,active,orphan,,1992-06-05,1992-06-20,1992-08-13,,479,0,Kansas Geological Survey / KCC,0
 KS,15-125-29662,SPEIRS-DANIELS EC-11,SPEIRS-DANIELS,EC-11,Elk City Oil Field Service,125,Montgomery,,37.237827,-95.930385,,,oil,active,orphan,,1992-06-12,1992-06-18,,,900,0,Kansas Geological Survey / KCC,0
 KS,15-125-29663,A.J. MELANDER 85,A.J. MELANDER,85,"FAIR SEAS ENTERPRISES, INC.",125,Montgomery,WAYSIDE-HAVANA,37.079765,-95.834541,,,oil,active,well,,1992-06-22,1992-07-03,1992-07-30,,700,0,Kansas Geological Survey / KCC,0
-KS,15-125-29664,A. J. MELANDER 86,A. J. MELANDER,86,"Deer Run Oil Lease, LLC",125,Montgomery,WAYSIDE,37.07934,-95.832119,,,injection,active,swd,,,1992-07-08,,,700,0,Kansas Geological Survey / KCC,0
+KS,15-125-29664,A. J. MELANDER 86,A. J. MELANDER,86,A & T Oil Co. (LLC),125,Montgomery,WAYSIDE-HAVANA,37.07934,-95.832119,,,oil,active,well,,1992-07-01,1992-07-21,1992-07-30,,700,0,Kansas Geological Survey / KCC,0
 KS,15-125-29665,GILLMAN E-1,GILLMAN,E-1,MB Holdings LLC,125,Montgomery,JEFFERSON-SYCAMORE,37.076054,-95.725327,,,oil,active,well,,1992-06-25,1992-07-27,1992-10-02,,482,0,Kansas Geological Survey / KCC,0
 KS,15-125-29666,Allen 21,Allen,21,"Cunningham Crude, a General Partnership",125,Montgomery,WAYSIDE-HAVANA,37.10138,-95.924888,,,oil,active,well,,1992-06-29,1992-06-30,1992-07-02,,740,0,Kansas Geological Survey / KCC,0
 KS,15-125-29667,STICE 1,STICE,1,B & B Drilling Co.,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.312196,-95.562975,,,oil,plugged,plug,,1992-07-14,1992-08-17,1992-09-04,1997-07-24,818,0,Kansas Geological Survey / KCC,0
@@ -12776,7 +12777,7 @@ KS,15-125-29721,AEMISEGGER 27-R,AEMISEGGER,27-R,"Donna Lee Oil Company, Inc.",12
 KS,15-125-29722,SHROCK (MCCONNELL) 10-INJ,SHROCK (MCCONNELL),10-INJ,"Deer Run Oil Lease, LLC",125,Montgomery,WAYSIDE-HAVANA,37.090661,-95.814472,,,injection,active,swd,,1992-11-02,1992-11-25,1992-11-30,,610,0,Kansas Geological Survey / KCC,0
 KS,15-125-29723,SMITH 'A' 4,SMITH 'A',4,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.368278,-95.796988,,,gas,plugged,plug,,1992-11-09,1992-12-01,1992-12-19,2014-05-05,1231,0,Kansas Geological Survey / KCC,0
 KS,15-125-29724,SMITH 'A' 5,SMITH 'A',5,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,,37.376463,-95.799471,,,gas,plugged,plug,,1992-11-09,1992-11-15,1992-11-17,2014-04-17,1190,0,Kansas Geological Survey / KCC,0
-KS,15-125-29725,SPRINGER 9,SPRINGER,9,"Springer, Lee A.",125,Montgomery,,37.329306,-95.769229,,,swd,active,swd,,,,,,1550,0,Kansas Geological Survey / KCC,0
+KS,15-125-29725,SPRINGER 9,SPRINGER,9,"Springer, Lee A.",125,Montgomery,JEFFERSON-SYCAMORE,37.329306,-95.769229,,,swd,active,swd,,1992-11-30,1992-12-29,1993-01-05,,1550,0,Kansas Geological Survey / KCC,0
 KS,15-125-29727,KECK 1,KECK,1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.26356,-95.622156,,,gas,active,well,,,2007-08-08,2007-08-13,,1014,0,Kansas Geological Survey / KCC,0
 KS,15-125-29728,Bennett 2,Bennett,2,Finney Oil Company,125,Montgomery,NEODESHA,37.346048,-95.714185,,,gas,active,well,,,2003-08-13,2003-08-25,,988,0,Kansas Geological Survey / KCC,0
 KS,15-125-29729,Mitchell 14-22,Mitchell,14-22,"Gateway Resources U.S.A., Inc.",125,Montgomery,CHEROKEE BASIN COAL AREA,37.153382,-95.649716,,,gas,active,orphan,,1992-12-21,1992-12-21,1993-04-06,,1056,0,Kansas Geological Survey / KCC,0
@@ -12959,7 +12960,7 @@ KS,15-125-29913,A. D. BERRY 21,A. D. BERRY,21,Finney Oil Company,125,Montgomery,
 KS,15-125-29914,HEARTLAND CEMENT (ATLAS) 8-5,HEARTLAND CEMENT (ATLAS),8-5,Harper Oil Co.,125,Montgomery,BREWSTER,37.204237,-95.675817,,,gas,active,well,,1996-09-30,1997-03-20,1997-04-01,,1050,0,Kansas Geological Survey / KCC,0
 KS,15-125-29915,BARTA 7-17,BARTA,7-17,"Gateway Resources U.S.A., Inc.",125,Montgomery,JEFFERSON-SYCAMORE,37.176176,-95.681195,,,gas,active,orphan,,,1997-03-13,1998-02-26,,1165,0,Kansas Geological Survey / KCC,0
 KS,15-125-29916,BARTA 8-20,BARTA,8-20,"Gateway Resources U.S.A., Inc.",125,Montgomery,JEFFERSON-SYCAMORE,37.162606,-95.675362,,,gas,active,orphan,,1996-09-30,1996-10-21,1997-02-26,,1164,0,Kansas Geological Survey / KCC,0
-KS,15-125-29917,JONES 9-20,JONES,9-20,"Gateway Resources U.S.A., Inc.",125,Montgomery,CHEROKEE BASIN COAL AREA,37.15717,-95.675316,,,gas,active,orphan,,1996-09-30,1997-03-08,1997-04-04,,1115,0,Kansas Geological Survey / KCC,0
+KS,15-125-29917,JONES 9-20,JONES,9-20,"Gateway Resources U.S.A., Inc.",125,Montgomery,CHEROKEE BASIN COAL AREA,37.156769,-95.675275,,,gas,active,orphan,,1996-09-30,1997-03-08,1997-04-04,,1115,0,Kansas Geological Survey / KCC,0
 KS,15-125-29918,BLOCK 11-20,BLOCK,11-20,"Gateway Resources U.S.A., Inc.",125,Montgomery,CHEROKEE BASIN COAL AREA,37.158162,-95.685511,,,gas,active,orphan,,1996-09-30,1996-10-23,1997-02-26,,1195,0,Kansas Geological Survey / KCC,0
 KS,15-125-29919,BLOCK 12-20,BLOCK,12-20,"Gateway Resources U.S.A., Inc.",125,Montgomery,JEFFERSON-SYCAMORE,37.159116,-95.691179,,,gas,active,orphan,,1996-09-30,1996-10-16,1997-02-28,,1195,0,Kansas Geological Survey / KCC,0
 KS,15-125-29920,A. D. Berry 'B' 1,A. D. Berry 'B',1,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.138937,-95.880221,,,oil,active,well,,1996-10-10,1996-11-07,1996-11-19,,825,0,Kansas Geological Survey / KCC,0
@@ -13030,7 +13031,7 @@ KS,15-125-29998,Peterson 29-1,Peterson,29-1,Colt Energy Inc,125,Montgomery,COFFE
 KS,15-125-29999,Peterson 29-2,Peterson,29-2,Colt Energy Inc,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.144243,-95.57064,,,gas,active,well,,2001-01-19,2001-02-03,2001-06-05,,1025,0,Kansas Geological Survey / KCC,0
 KS,15-125-30000,Peterson 29-3,Peterson,29-3,Colt Energy Inc,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.143893,-95.563851,,,gas,active,well,,2001-01-24,2001-04-03,2001-05-06,,980,0,Kansas Geological Survey / KCC,0
 KS,15-125-30001,Peterson 29-4,Peterson,29-4,Colt Energy Inc,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.149766,-95.564523,,,gas,active,well,,2001-01-24,2001-02-08,2001-06-05,,972,0,Kansas Geological Survey / KCC,0
-KS,15-125-30002,"Peterson, L. 20-1","Peterson, L.",20-1,Colt Energy Inc,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.151468,-95.560446,,,swd,active,swd,,,2005-11-23,2006-01-09,,1700,0,Kansas Geological Survey / KCC,0
+KS,15-125-30002,"PETERSON, L. 20-1","PETERSON, L.",20-1,Colt Energy Inc,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.151468,-95.560446,,,swd,active,swd,,2001-03-19,2001-03-04,2001-09-07,,1314,0,Kansas Geological Survey / KCC,0
 KS,15-125-30003,Peterson 2-20,Peterson,2-20,Colt Energy Inc,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.156374,-95.559399,,,gas,active,well,,2001-03-19,2001-04-05,2001-07-02,,1000,0,Kansas Geological Survey / KCC,0
 KS,15-125-30005,Leyda 1,Leyda,1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.307347,-95.758515,,,gas,active,well,,2001-04-11,2001-05-07,2001-05-25,,1179,0,Kansas Geological Survey / KCC,0
 KS,15-125-30006,Mueller 2,Mueller,2,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.250909,-95.630469,,,gas,active,well,,,2007-05-17,2007-05-22,,1105,0,Kansas Geological Survey / KCC,0
@@ -13056,7 +13057,7 @@ KS,15-125-30026,BRUINGTON 1,BRUINGTON,1,"RedBud Oil & Gas Operating, LLC",125,Mo
 KS,15-125-30028,Martin 1,Martin,1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,BREWSTER,37.245381,-95.627952,,,gas,active,well,,2001-06-01,2001-06-06,2001-08-28,,1146,0,Kansas Geological Survey / KCC,0
 KS,15-125-30029,MARTIN 2,MARTIN,2,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.245488,-95.621635,,,gas,active,well,,,2007-04-06,2007-04-10,,1182,0,Kansas Geological Survey / KCC,0
 KS,15-125-30030,Sherwin 1,Sherwin,1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.310724,-95.763668,,,gas,inactive,well,,2001-07-09,2001-07-16,2001-08-21,,1192,0,Kansas Geological Survey / KCC,0
-KS,15-125-30031,BELL 'J' 1,BELL 'J',1,"B & B Oil, LLC",125,Montgomery,WAYSIDE-HAVANA,37.096401,-95.866099,,,swd,active,swd,,2001-07-18,2001-07-28,2001-08-13,,1560,0,Kansas Geological Survey / KCC,0
+KS,15-125-30031,BELL 'J' 1,BELL 'J',1,"B & B Oil, LLC",125,Montgomery,WAYSIDE-HAVANA,37.096401,-95.866099,,,swd,plugged,plug,,2001-07-18,2001-07-28,2001-08-13,2026-12-11,1560,0,Kansas Geological Survey / KCC,0
 KS,15-125-30032,JAMES BELL 6,JAMES BELL,6,"B & B Oil, LLC",125,Montgomery,WAYSIDE-HAVANA,37.097016,-95.865341,,,oil,active,well,,2001-09-04,,,,682,0,Kansas Geological Survey / KCC,0
 KS,15-125-30033,L.Friess 7-1,L.Friess,7-1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.367698,-95.577661,,,gas,inactive,well,,2001-09-10,2001-09-27,2002-02-25,,1142,0,Kansas Geological Survey / KCC,0
 KS,15-125-30034,"Friess, J.D. 3-1","Friess, J.D.",3-1,Colt Energy Inc,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.381711,-95.532241,,,other,dry,plug,,2001-09-10,2001-10-01,2001-10-04,2001-10-12,1062,0,Kansas Geological Survey / KCC,0
@@ -13171,7 +13172,7 @@ KS,15-125-30189,DOUGHERTY 'A' 3-9,DOUGHERTY 'A',3-9,"RedBud Oil & Gas Operating,
 KS,15-125-30190,GAUT 'A' 4-16,GAUT 'A',4-16,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.354533,-95.76771,,,gas,inactive,well,,,2003-06-03,2003-06-06,,1264,0,Kansas Geological Survey / KCC,0
 KS,15-125-30191,NEWBY TRUST 'D' 4-6,NEWBY TRUST 'D',4-6,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,NEODESHA,37.372144,-95.695085,,,gas,active,well,,2002-10-04,2002-10-24,2002-12-20,,1250,0,Kansas Geological Survey / KCC,0
 KS,15-125-30193,MANNING 'A' 4-27,MANNING 'A',4-27,"RedBud Oil & Gas Operating, LLC",125,Montgomery,WAYSIDE-HAVANA,37.151909,-95.857819,,,gas,active,well,,2002-10-04,2002-10-16,2003-01-10,,1572,0,Kansas Geological Survey / KCC,0
-KS,15-125-30194,RAYGARY 'B' 2-34,RAYGARY 'B',2-34,"G & J Oil Company, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.132509,-95.866133,,,oil,active,well,,,2013-03-12,2013-03-12,,1635,0,Kansas Geological Survey / KCC,0
+KS,15-125-30194,RAYGARY 'B' 2-34,RAYGARY 'B',2-34,Raygary Oil Co.,125,Montgomery,WAYSIDE-HAVANA,37.132509,-95.866133,,,gas,active,well,,2002-10-04,2002-10-14,2003-04-01,,1635,0,Kansas Geological Survey / KCC,0
 KS,15-125-30195,BUTLER 'A' 3-35,BUTLER 'A',3-35,"RedBud Oil & Gas Operating, LLC",125,Montgomery,WAYSIDE-HAVANA,37.137212,-95.844161,,,gas,plugged,plug,,2002-10-04,2002-10-31,2003-01-22,2023-01-13,1305,0,Kansas Geological Survey / KCC,0
 KS,15-125-30198,R. GARTNER TRUST 1,R. GARTNER TRUST,1,PostRock Midcontinent Production LLC,125,Montgomery,COLEMAN,37.232755,-95.884275,,,gas,active,orphan,,2002-10-09,,,,1443,0,Kansas Geological Survey / KCC,0
 KS,15-125-30199,Huneycutt 1,Huneycutt,1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.373953,-95.576863,,,gas,inactive,well,,2002-10-16,2002-10-21,2002-11-19,,1205,0,Kansas Geological Survey / KCC,0
@@ -13215,7 +13216,7 @@ KS,15-125-30239,SULLIVAN 7,SULLIVAN,7,Rick's Well Service,125,Montgomery,JEFFERS
 KS,15-125-30240,WILEY C-203,WILEY,C-203,Finney Oil Company,125,Montgomery,,37.119789,-95.816936,,,gas,inactive,well,,2003-02-14,,,,1470,0,Kansas Geological Survey / KCC,0
 KS,15-125-30241,Romans 11-11,Romans,11-11,"RedBud Oil & Gas Operating, LLC",125,Montgomery,BREWSTER,37.274132,-95.633232,,,gas,inactive,well,,2003-02-18,2003-04-18,2003-08-25,,1057,0,Kansas Geological Survey / KCC,0
 KS,15-125-30242,BRUINGTON 8-15,BRUINGTON,8-15,"RedBud Oil & Gas Operating, LLC",125,Montgomery,BREWSTER,37.262833,-95.640106,,,gas,active,well,,,2005-06-18,2005-07-13,,1193,0,Kansas Geological Survey / KCC,0
-KS,15-125-30243,Hinthorn 6-14,Hinthorn,6-14,"Layne Energy Operating, LLC",125,Montgomery,BREWSTER,37.263677,-95.632623,,,gas,active,well,,,2005-01-04,2005-01-04,,1165,0,Kansas Geological Survey / KCC,0
+KS,15-125-30243,HINTHORN 6-14,HINTHORN,6-14,"Layne Energy Operating, LLC",125,Montgomery,BREWSTER,37.263677,-95.632623,,,gas,active,well,,2003-02-18,2003-04-10,2003-06-19,,1165,0,Kansas Geological Survey / KCC,0
 KS,15-125-30244,CARR 18,CARR,18,Alliance Operating Company,125,Montgomery,NEODESHA,37.37635,-95.644759,,,oil_gas,active,well,,2003-02-18,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-30245,J & V Gordon Trusts D4-33,J & V Gordon Trusts,D4-33,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.212937,-95.767472,,,gas,active,well,,2003-02-25,2003-04-12,2003-04-30,,1355,0,Kansas Geological Survey / KCC,0
 KS,15-125-30246,J & V GORDON TRUSTS 'D' 3-11,J & V GORDON TRUSTS 'D',3-11,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.271085,-95.737447,,,gas,active,well,,,2003-09-04,2003-09-05,,1295,0,Kansas Geological Survey / KCC,0
@@ -13225,7 +13226,7 @@ KS,15-125-30250,"Beurskens, B. 13-28","Beurskens, B.",13-28,"Layne Energy Operat
 KS,15-125-30251,Meadows A 1,Meadows A,1,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.119743,-95.820555,,,gas,active,well,,2003-02-27,2003-03-07,2003-12-31,,1470,0,Kansas Geological Survey / KCC,0
 KS,15-125-30252,BROOKS 31-2,BROOKS,31-2,"Gateway Resources U.S.A., Inc.",125,Montgomery,JEFFERSON-SYCAMORE,37.130637,-95.818138,,,gas,active,orphan,,2003-03-05,2003-06-16,2003-07-15,,1465,0,Kansas Geological Survey / KCC,0
 KS,15-125-30253,Shelton B2-12,Shelton,B2-12,"RedBud Oil & Gas Operating, LLC",125,Montgomery,NEOSHO FALLS,37.365139,-95.723962,,,gas,inactive,well,,,2005-08-30,2005-08-31,,1387,0,Kansas Geological Survey / KCC,0
-KS,15-125-30254,"Small, S. 'A' 3-2","Small, S. 'A'",3-2,"RedBud Oil & Gas Operating, LLC",125,Montgomery,SYCAMORE VALLEY,37.382687,-95.734549,,,gas,inactive,well,,2003-03-17,2003-03-24,2003-04-10,,1484,0,Kansas Geological Survey / KCC,0
+KS,15-125-30254,"Small, S. 'A' 3-2","Small, S. 'A'",3-2,"RedBud Oil & Gas Operating, LLC",125,Montgomery,SYCAMORE VALLEY,37.382717,-95.734504,,,gas,active,well,,2003-03-17,2003-03-24,2003-04-10,,1484,0,Kansas Geological Survey / KCC,0
 KS,15-125-30255,"SMALL, S. 'D' 1-1","SMALL, S. 'D'",1-1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,SYCAMORE VALLEY,37.371686,-95.725322,,,gas,inactive,well,,,2005-06-29,2005-07-06,,1395,0,Kansas Geological Survey / KCC,0
 KS,15-125-30256,"BRIGHT, W. 'A' 3-9","BRIGHT, W. 'A'",3-9,"Bright, Wayne E.",125,Montgomery,JEFFERSON-SYCAMORE,37.193992,-95.772717,,,oil,active,well,,2003-03-19,2003-07-03,2003-07-24,,1385,0,Kansas Geological Survey / KCC,0
 KS,15-125-30257,CLARKSON 'B' 2-2,CLARKSON 'B',2-2,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.205507,-95.741333,,,gas,active,well,,,2003-10-21,2003-10-24,,1304,0,Kansas Geological Survey / KCC,0
@@ -13266,7 +13267,7 @@ KS,15-125-30291,WARREN BOURGEOIS 33-1,WARREN BOURGEOIS,33-1,CEP Mid-Continent LL
 KS,15-125-30293,F & E Smith Trust 'A' 2-20,F & E Smith Trust 'A',2-20,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.34008,-95.794877,,,gas,active,well,,,2004-04-30,2004-04-30,,1506,0,Kansas Geological Survey / KCC,0
 KS,15-125-30294,Wint Trust 'C' 2-22,Wint Trust 'C',2-22,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.24564,-95.757568,,,gas,active,well,,2003-04-18,2003-04-24,2003-05-15,,1276,0,Kansas Geological Survey / KCC,0
 KS,15-125-30295,Kalbar 'C' 3-35,Kalbar 'C',3-35,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.303765,-95.735177,,,gas,active,well,,2003-04-18,2003-06-17,2003-07-03,,1266,0,Kansas Geological Survey / KCC,0
-KS,15-125-30296,NEWBY TRUST 'B' 2-6,NEWBY TRUST 'B',2-6,"RedBud Oil & Gas Operating, LLC",125,Montgomery,NEODESHA,37.380254,-95.703333,,,gas,inactive,well,,2003-04-22,2003-05-03,2003-06-07,,1246,0,Kansas Geological Survey / KCC,0
+KS,15-125-30296,NEWBY TRUST 'B' 2-6,NEWBY TRUST 'B',2-6,"RedBud Oil & Gas Operating, LLC",125,Montgomery,NEODESHA,37.380323,-95.702291,,,gas,active,well,,2003-04-22,2003-05-03,2003-06-07,,1246,0,Kansas Geological Survey / KCC,0
 KS,15-125-30297,Wertz 'C' 8-1,Wertz 'C',8-1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,NEODESHA,37.359672,-95.689624,,,gas,inactive,well,,2003-04-22,2003-06-24,2003-07-18,,1200,0,Kansas Geological Survey / KCC,0
 KS,15-125-30298,Lasater 'C' 2-1,Lasater 'C',2-1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.288893,-95.720034,,,gas,active,well,,2003-04-22,2003-06-10,2003-07-03,,1306,0,Kansas Geological Survey / KCC,0
 KS,15-125-30299,Bowen Flour Mills Co. 'C' 4-5,Bowen Flour Mills Co. 'C',4-5,"Dart Cherokee Basin Operating Co., LLC",125,Montgomery,JEFFERSON-SYCAMORE,37.286771,-95.784284,,,gas,plugged,plug,,2003-04-22,2003-06-05,2003-06-20,2012-06-26,1259,0,Kansas Geological Survey / KCC,0
@@ -13552,7 +13553,7 @@ KS,15-125-30634,JONES 2,JONES,2,"Kansas Gas Co., Inc.",125,Montgomery,JEFFERSON-
 KS,15-125-30635,SCHUETZ 04-1,SCHUETZ,04-1,Production Maintenance Service,125,Montgomery,JEFFERSON-SYCAMORE,37.079962,-95.713382,,,oil,plugged,plug,,2004-09-01,2004-09-13,2004-09-30,2015-03-06,460,0,Kansas Geological Survey / KCC,0
 KS,15-125-30636,BARTON 5,BARTON,5,Production Maintenance Service,125,Montgomery,JEFFERSON-SYCAMORE,37.140638,-95.678377,,,gas,plugged,plug,,2004-09-01,2004-09-14,2005-05-19,2022-09-22,1421,0,Kansas Geological Survey / KCC,0
 KS,15-125-30637,BRAKE 26-2,BRAKE,26-2,"Gateway Resources U.S.A., Inc.",125,Montgomery,WAYSIDE-HAVANA,37.065504,-95.84858,,,gas,plugged,plug,,2004-09-02,2004-09-03,2004-09-24,2018-03-24,1657,0,Kansas Geological Survey / KCC,0
-KS,15-125-30638,BRAKE 23-1,BRAKE,23-1,"Bar CT Ranch, LP",125,Montgomery,,37.067277,-95.847893,,,oil,active,well,,,2012-06-06,2012-06-06,,1628,0,Kansas Geological Survey / KCC,0
+KS,15-125-30638,BRAKE 1-23,BRAKE,1-23,"Bar CT Ranch, LP",125,Montgomery,WAYSIDE-HAVANA,37.067277,-95.847893,,,gas,active,well,,2004-09-02,2004-09-14,2004-10-22,,1628,0,Kansas Geological Survey / KCC,0
 KS,15-125-30639,BELL 10-3,BELL,10-3,"Gateway Resources U.S.A., Inc.",125,Montgomery,WAYSIDE-HAVANA,37.097122,-95.872365,,,gas,active,orphan,,2004-09-02,2004-11-05,2004-11-12,,1558,0,Kansas Geological Survey / KCC,0
 KS,15-125-30641,"FLEMING, BETTY M. 5-1","FLEMING, BETTY M.",5-1,PostRock Midcontinent Production LLC,125,Montgomery,CHEROKEE BASIN COAL AREA,37.382549,-95.568852,,,gas,active,orphan,,2004-09-09,2004-09-16,2004-10-05,,1200,0,Kansas Geological Survey / KCC,0
 KS,15-125-30642,SHROCK 'B' 4-25,SHROCK 'B',4-25,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.060531,-95.82315,,,gas,inactive,well,,2004-09-14,2004-10-04,2004-10-28,,1746,0,Kansas Geological Survey / KCC,0
@@ -13868,7 +13869,7 @@ KS,15-125-30992,Gutschenritter 'C' 3-3,Gutschenritter 'C',3-3,"RedBud Oil & Gas 
 KS,15-125-30993,Blair 8-15,Blair,8-15,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.351412,-95.858011,,,gas,inactive,well,,2006-03-03,2006-03-21,2006-04-25,,1482,0,Kansas Geological Survey / KCC,0
 KS,15-125-30995,Moyer 1,Moyer,1,Production Maintenance Service,125,Montgomery,TYRO,37.06733,-95.82747,,,gas,plugged,plug,,2006-03-03,2006-04-28,2006-05-17,2022-08-19,1588,0,Kansas Geological Survey / KCC,0
 KS,15-125-30996,Smothermon 26 RBN,Smothermon,26 RBN,"Rockin Bar Nothin Ranch, Inc.",125,Montgomery,WAYSIDE-HAVANA,37.08242,-95.850677,,,oil,active,well,,2006-03-06,,,,650,0,Kansas Geological Survey / KCC,0
-KS,15-125-30997,GILLMAN W-3,GILLMAN,W-3,MB Holdings LLC,125,Montgomery,,37.074156,-95.7209,,,injection,active,swd,,,,,,423,0,Kansas Geological Survey / KCC,0
+KS,15-125-30997,GILLMAN W-3,GILLMAN,W-3,MB Holdings LLC,125,Montgomery,JEFFERSON-SYCAMORE,37.074156,-95.7209,,,oil,active,well,,2006-03-07,2006-04-12,2006-05-30,,423,0,Kansas Geological Survey / KCC,0
 KS,15-125-30998,Crosslin 5-28,Crosslin,5-28,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.3226,-95.89086,,,gas,inactive,well,,2006-03-10,2006-04-04,2006-04-24,,1481,0,Kansas Geological Survey / KCC,0
 KS,15-125-30999,Chism 7-28,Chism,7-28,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.322531,-95.880734,,,gas,inactive,well,,2006-03-10,2006-03-29,2006-04-11,,1481,0,Kansas Geological Survey / KCC,0
 KS,15-125-31000,Blankinship 'A' 2-19,Blankinship 'A',2-19,"RedBud Oil & Gas Operating, LLC",125,Montgomery,COFFEYVILLE-CHERRYVALE,37.337197,-95.591584,,,gas,active,well,,2006-03-10,2006-03-16,2006-08-28,,1147,0,Kansas Geological Survey / KCC,0
@@ -14125,7 +14126,7 @@ KS,15-125-31273,GAYLEEN 1-9,GAYLEEN,1-9,Zeiders Bros. Oil & Gas Company LLC,125,
 KS,15-125-31274,BACON ET AL. 'A' 4-18,BACON ET AL. 'A',4-18,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.266074,-95.695877,,,gas,active,well,,2006-12-05,2007-01-04,2007-01-25,,1250,0,Kansas Geological Survey / KCC,0
 KS,15-125-31275,ROACH 'B' 1-4 SWD,ROACH 'B',1-4 SWD,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.294584,-95.78283,,,swd,active,swd,,2006-12-20,2007-01-05,2007-01-17,,1814,0,Kansas Geological Survey / KCC,0
 KS,15-125-31276,REITZ D1-35,REITZ,D1-35,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.039319,-95.851667,,,gas,plugged,plug,,,2008-08-13,2008-08-14,2021-10-28,1665,0,Kansas Geological Survey / KCC,0
-KS,15-125-31277,Nitz Trust 'A' 2-36,Nitz Trust 'A',2-36,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.310756,-95.722182,,,gas,inactive,well,,2006-12-21,2007-01-08,2007-03-19,,1300,0,Kansas Geological Survey / KCC,0
+KS,15-125-31277,Nitz Trust 'A' 2-36,Nitz Trust 'A',2-36,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.310674,-95.722137,,,gas,active,well,,2006-12-21,2007-01-08,2007-03-19,,1300,0,Kansas Geological Survey / KCC,0
 KS,15-125-31278,MICK 11-2,MICK,11-2,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.375566,-95.633631,,,gas,active,well,,,2007-07-10,2007-07-12,,1144,0,Kansas Geological Survey / KCC,0
 KS,15-125-31280,Grither Trust B3-33,Grither Trust,B3-33,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.046054,-95.771506,,,gas,inactive,well,,2007-01-03,2007-05-01,2007-05-17,,1530,0,Kansas Geological Survey / KCC,0
 KS,15-125-31281,PARHAM et al. A4-7,PARHAM et al.,A4-7,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.19492,-95.803731,,,gas,inactive,well,,2007-01-03,2007-05-03,2007-05-16,,1480,0,Kansas Geological Survey / KCC,0
@@ -14214,7 +14215,7 @@ KS,15-125-31367,SMOTHERMON 30,SMOTHERMON,30,"Rockin Bar Nothin Ranch, Inc.",125,
 KS,15-125-31368,Racy 12-28,Racy,12-28,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.315779,-95.553104,,,gas,active,well,,2007-05-10,2007-05-23,2007-11-13,,1186,0,Kansas Geological Survey / KCC,0
 KS,15-125-31369,R. and J. Daniels et al. C2-6,R. and J. Daniels et al.,C2-6,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.203097,-95.921802,,,gas,active,well,,2007-05-11,2007-06-06,2007-08-13,,1690,0,Kansas Geological Survey / KCC,0
 KS,15-125-31370,J. and J. Daniels A4-12,J. and J. Daniels,A4-12,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.195849,-95.929949,,,gas,active,well,,2007-05-11,2007-06-04,2007-08-13,,1615,0,Kansas Geological Survey / KCC,0
-KS,15-125-31371,ELIAS 16-32SWD,ELIAS,16-32SWD,"RedBud Oil & Gas Operating, LLC",125,Montgomery,,37.12407,-95.677219,,,swd,active,swd,,,,,,1826,0,Kansas Geological Survey / KCC,0
+KS,15-125-31371,ELIAS 16-32SWD,ELIAS,16-32SWD,"RedBud Oil & Gas Operating, LLC",125,Montgomery,,37.12407,-95.677219,,,swd,active,swd,,2007-05-16,2007-05-31,2007-06-11,,1826,0,Kansas Geological Survey / KCC,0
 KS,15-125-31372,Harriman 'A' 15-30,Harriman 'A',15-30,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.313331,-95.590699,,,gas,inactive,well,,2007-05-17,2007-05-24,2008-05-06,,1144,0,Kansas Geological Survey / KCC,0
 KS,15-125-31373,Benning/Muller 3-33,Benning/Muller,3-33,Colt Energy Inc,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.132999,-95.553456,,,gas,plugged,plug,,2007-05-18,2007-08-03,2008-08-28,2018-03-28,945,0,Kansas Geological Survey / KCC,0
 KS,15-125-31374,Pape/Muller 11-33,Pape/Muller,11-33,Colt Energy Inc,125,Montgomery,COFFEYVILLE-CHERRYVALE,37.125864,-95.553524,,,gas,plugged,plug,,2007-05-18,2007-08-13,2009-01-13,2018-03-28,960,0,Kansas Geological Survey / KCC,0
@@ -14579,7 +14580,7 @@ KS,15-125-31781,Stair 7-33,Stair,7-33,"RedBud Oil & Gas Operating, LLC",125,Mont
 KS,15-125-31782,Ratzlaff 1-6,Ratzlaff,1-6,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.385401,-95.911536,,,gas,inactive,well,,2008-09-04,2008-10-21,2008-11-25,,1487,0,Kansas Geological Survey / KCC,0
 KS,15-125-31783,Tucker 5-6,Tucker,5-6,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.379011,-95.600027,,,gas,active,well,,2008-09-09,2008-10-24,2008-12-08,,1225,0,Kansas Geological Survey / KCC,0
 KS,15-125-31786,Wagner 15-31,Wagner,15-31,Colt Energy Inc,125,Montgomery,CHEROKEE BASIN COAL AREA,37.126103,-95.586976,,,gas,active,well,,2008-09-09,2008-11-04,2009-04-17,,1040,0,Kansas Geological Survey / KCC,0
-KS,15-125-31791,Moreland C-20,Moreland,C-20,Harper Oil Co.,125,Montgomery,CHEROKEE BASIN COAL AREA,37.20623,-95.755182,,,gas,inactive,well,,2008-09-24,2008-09-30,2008-11-04,,1239,0,Kansas Geological Survey / KCC,0
+KS,15-125-31791,Moreland C-20,Moreland,C-20,Harper Oil Co.,125,Montgomery,CHEROKEE BASIN COAL AREA,37.20623,-95.755182,,,gas,plugged,plug,,2008-09-24,2008-09-30,2008-11-04,2026-11-20,1239,0,Kansas Geological Survey / KCC,0
 KS,15-125-31792,M. and G. Wilson Trust C3-12 SWD,M. and G. Wilson Trust,C3-12 SWD,"RedBud Oil & Gas Operating, LLC",125,Montgomery,CHEROKEE BASIN COAL AREA,37.27481,-95.715578,,,swd,active,swd,,2008-09-25,2008-10-01,2008-11-18,,1686,0,Kansas Geological Survey / KCC,0
 KS,15-125-31793,Seifert 2-27,Seifert,2-27,Colt Energy Inc,125,Montgomery,CHEROKEE BASIN COAL AREA,37.321654,-95.525537,,,gas,inactive,well,,2008-09-25,2009-07-10,2009-12-09,,1100,0,Kansas Geological Survey / KCC,0
 KS,15-125-31794,Nunneley Home 08-02,Nunneley Home,08-02,"G & J Oil Company, Inc.",125,Montgomery,,37.084482,-95.823366,,,oil,active,well,,2008-09-25,2008-10-06,2008-10-08,,675,0,Kansas Geological Survey / KCC,0
@@ -14802,7 +14803,7 @@ KS,15-125-32070,Melander RBN 9,Melander,RBN 9,"Rockin Bar Nothin Ranch, Inc.",12
 KS,15-125-32071,Westfall 3E-12,Westfall,3E-12,"RedBud Oil & Gas Operating, LLC",125,Montgomery,,37.370903,-95.941457,,,oil,active,well,,2011-04-27,2011-05-02,2011-08-09,,1513,0,Kansas Geological Survey / KCC,0
 KS,15-125-32073,Westfall 14Q-1,Westfall,14Q-1,"RedBud Oil & Gas Operating, LLC",125,Montgomery,,37.372713,-95.939191,,,oil,active,well,,2011-04-29,2011-05-11,2011-06-16,,1598,0,Kansas Geological Survey / KCC,0
 KS,15-125-32074,WESTFALL 2E-12,WESTFALL,2E-12,"RedBud Oil & Gas Operating, LLC",125,Montgomery,,37.37081,-95.936739,,,oil,inactive,well,,,2020-08-25,2020-08-25,,1703,0,Kansas Geological Survey / KCC,0
-KS,15-125-32075,Moreland 21,Moreland,21,Harper Oil Co.,125,Montgomery,,37.207777,-95.763348,,,oil,inactive,well,,2011-05-02,2011-05-17,2011-07-10,,1095,0,Kansas Geological Survey / KCC,0
+KS,15-125-32075,Moreland 21,Moreland,21,Harper Oil Co.,125,Montgomery,,37.207777,-95.763348,,,oil,plugged,plug,,2011-05-02,2011-05-17,2011-07-10,2026-11-24,1095,0,Kansas Geological Survey / KCC,0
 KS,15-125-32076,Hazlett-Berry 11,Hazlett-Berry,11,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.128271,-95.877473,,,oil,active,well,,2011-05-03,2011-06-03,2011-07-15,,718,0,Kansas Geological Survey / KCC,0
 KS,15-125-32077,Hazlett-Berry 12,Hazlett-Berry,12,Finney Oil Company,125,Montgomery,WAYSIDE-HAVANA,37.127921,-95.876139,,,oil,active,well,,2011-05-03,2011-06-20,2011-07-15,,763,0,Kansas Geological Survey / KCC,0
 KS,15-125-32078,Hazlett-Berry 13,Hazlett-Berry,13,Magnum Engineering Company,125,Montgomery,WAYSIDE-HAVANA,37.12713,-95.875174,,,other,dry,plug,,2011-05-03,2011-06-22,2011-07-12,2011-07-12,753,0,Kansas Geological Survey / KCC,0
@@ -20277,7 +20278,7 @@ KS,15-125-90589,TAYLOR A-110,TAYLOR,A-110,"Chipmunk's Oil & Gas Lease Oper., Inc
 KS,15-125-90590,TAYLOR A-112,TAYLOR,A-112,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.114095,-95.896394,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-90594,TAYLOR Y-115,TAYLOR,Y-115,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.117698,-95.899365,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-90595,TAYLOR Y-119,TAYLOR,Y-119,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.117695,-95.89604,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-90611,CLUBINE P 127,CLUBINE,P 127,Jim's Operating Service,125,Montgomery,,37.108698,-95.890401,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-90611,CLUBINE P-127,CLUBINE,P-127,Jim's Operating Service,125,Montgomery,,37.108698,-95.890401,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-90617,TAYLOR L-112,TAYLOR,L-112,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.111672,-95.896372,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-90619,CLUBINE HO-17,CLUBINE,HO-17,Jim's Operating Service,125,Montgomery,,37.110515,-95.892961,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-90624,TAYLOR H-119,TAYLOR,H-119,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.1159,-95.896367,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -20285,7 +20286,7 @@ KS,15-125-90627,SANDERS 1,SANDERS,1,"Darco Petroleum, Inc.",125,Montgomery,,37.0
 KS,15-125-90635,WILEY 9,WILEY,9,Equinox Oil Company,125,Montgomery,,37.124602,-95.839789,,,swd,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-90640,J. W. BRAGG FO-12,J. W. BRAGG,FO-12,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.114984,-95.895254,,,injection,plugged,plug,,,,,1951-07-01,702,0,Kansas Geological Survey / KCC,0
 KS,15-125-90671,J. W. BRAGG GO-14,J. W. BRAGG,GO-14,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.113161,-95.894091,,,injection,plugged,plug,,,,,1952-03-01,716,0,Kansas Geological Survey / KCC,0
-KS,15-125-90685,VEITH 1,VEITH,1,"Thompson Drilling Company, Inc.",125,Montgomery,,37.141741,-95.868428,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-90685,VEITH 1,VEITH,1,"Thompson Drilling Company, Inc.",125,Montgomery,,37.141741,-95.868428,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-90688,J. W. BRAGG HO-12,J. W. BRAGG,HO-12,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.114963,-95.892958,,,injection,plugged,plug,,,,,1951-07-01,721,0,Kansas Geological Survey / KCC,0
 KS,15-125-90690,J. W. BRAGG FO-13,J. W. BRAGG,FO-13,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.114078,-95.895221,,,injection,plugged,plug,,,,,1951-06-01,717,0,Kansas Geological Survey / KCC,0
 KS,15-125-90692,J. W. BRAGG FO-14,J. W. BRAGG,FO-14,"Chipmunk's Oil & Gas Lease Oper., Inc.",125,Montgomery,,37.113172,-95.895222,,,injection,plugged,plug,,,,,1951-06-01,717,0,Kansas Geological Survey / KCC,0
@@ -20369,7 +20370,7 @@ KS,15-125-91530,JENSEN DW 1,JENSEN,DW 1,"Imperial, Inc.",125,Montgomery,,37.0476
 KS,15-125-91531,JENSEN,JENSEN,,"Imperial, Inc.",125,Montgomery,,37.04271,-95.589743,,,unknown,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-91553,OVERLOOK 4,OVERLOOK,4,Hunter Oil Company,125,Montgomery,,37.064725,-95.858174,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-91557,HIGHT 2-W,HIGHT,2-W,,125,Montgomery,,37.319672,-95.701799,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-125-91561,WILDGRUDE 4 W,WILDGRUDE,4 W,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.319672,-95.701799,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-125-91561,WILDGRUDE 4-W,WILDGRUDE,4-W,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.319672,-95.701799,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-91562,WILDGRUDE 5-W,WILDGRUDE,5-W,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.319672,-95.701799,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-91563,WILDGRUDE 2 W,WILDGRUDE,2 W,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.319672,-95.701799,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-125-91564,WILDGRUDE 3-W,WILDGRUDE,3-W,"Donna Lee Oil Company, Inc.",125,Montgomery,,37.319672,-95.701799,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0

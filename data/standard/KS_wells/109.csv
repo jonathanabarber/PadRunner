@@ -22,7 +22,7 @@ KS,15-109-00020,R. B. Christy 1,R. B. Christy,1,Continental Oil Co.,109,Logan,,3
 KS,15-109-00021,NEWCOMB 1,NEWCOMB,1,GERALD GORDON & WYCOFF,109,Logan,,38.845443,-101.075059,,,other,dry,plug,,,1954-03-06,1954-03-17,,965,0,Kansas Geological Survey / KCC,0
 KS,15-109-00022,BURKHEAD 1,BURKHEAD,1,E K CAREY,109,Logan,,38.915245,-100.983162,,,other,dry,plug,,,1952-11-02,1952-11-20,1952-11-20,4651,0,Kansas Geological Survey / KCC,0
 KS,15-109-00023,JOHN W. BRIGGS 1,JOHN W. BRIGGS,1,ASHLAND OIL & REFINING,109,Logan,,38.830262,-100.956468,,,other,dry,plug,,,1952-09-27,1952-10-24,1952-10-15,4500,0,Kansas Geological Survey / KCC,0
-KS,15-109-00024,JOHNSON 'F' 1,JOHNSON 'F',1,"Murfin Drilling Co., Inc.",109,Logan,OAKLEY,39.111115,-100.85045,,,swd,plugged,plug,,1969-05-12,1969-05-14,1969-08-06,2001-08-28,4915,0,Kansas Geological Survey / KCC,0
+KS,15-109-00024,JOHNSON 'F' 1,JOHNSON 'F',1,"B & R DRILLING, INC.",109,Logan,OAKLEY,39.111115,-100.85045,,,other,dry,plug,,,1952-07-14,1952-08-03,1952-08-03,4800,0,Kansas Geological Survey / KCC,0
 KS,15-109-00025,BRIGGS RANCH 1,BRIGGS RANCH,1,D. R. LAUCK OIL CO.,109,Logan,,38.886188,-100.94625,,,other,dry,plug,,,1952-05-12,1952-05-30,1952-05-31,4688,0,Kansas Geological Survey / KCC,0
 KS,15-109-00026,Deweese 1,Deweese,1,Vickers Petroleum Co.,109,Logan,,38.743384,-100.945887,,,other,dry,plug,,,1952-04-20,1952-05-14,1952-05-14,4692,0,Kansas Geological Survey / KCC,0
 KS,15-109-00027,SHARP 1,SHARP,1,SKILES OIL CORPORATION,109,Logan,,39.091326,-100.850885,,,other,dry,plug,,,1951-11-18,1952-02-07,1952-03-08,4761,0,Kansas Geological Survey / KCC,0
@@ -65,13 +65,13 @@ KS,15-109-20007,SCHMITT 2,SCHMITT,2,"Blake Exploration, LLC",109,Logan,OAKLEY,39
 KS,15-109-20008,Nollette 1,Nollette,1,"Alpine Drilling Co., Inc.",109,Logan,MONUMENT,39.10647,-101.028144,,,other,dry,plug,,1970-11-04,1970-11-05,1970-11-17,1970-11-17,4800,0,Kansas Geological Survey / KCC,0
 KS,15-109-20009,SCHMITT 3,SCHMITT,3,"Murfin Drilling Co., Inc.",109,Logan,OAKLEY,39.107025,-100.846557,,,oil,plugged,plug,,1971-04-13,1971-04-09,1971-06-14,2002-12-10,4662,0,Kansas Geological Survey / KCC,0
 KS,15-109-20010,OAKLEY UNIT 1-1,OAKLEY UNIT,1-1,"Murfin Drilling Co., Inc.",109,Logan,OAKLEY,39.113377,-100.84779,,,injection,plugged,plug,,,,1988-04-25,2014-02-26,4665,0,Kansas Geological Survey / KCC,0
-KS,15-109-20011,Johnson 'H' 1,Johnson 'H',1,"Murfin Drilling Co., Nadel & Gussman, Raymond Oil",109,Logan,OAKLEY,39.103128,-100.847177,,,other,dry,plug,,1971-07-22,1971-07-24,1971-08-03,1971-08-03,4705,0,Kansas Geological Survey / KCC,0
+KS,15-109-20011,Johnson 'H' 1,Johnson 'H',1,"Murfin Drilling Co., Nadel & Gussman, Raymond Oil",109,Logan,,39.103128,-100.847177,,,other,dry,plug,,1971-07-22,1971-07-24,1971-08-03,1971-08-03,4705,0,Kansas Geological Survey / KCC,0
 KS,15-109-20012,Potter 1,Potter,1,"Alpine Drilling Co., Inc.",109,Logan,,39.091985,-101.028328,,,other,dry,plug,,1971-09-24,1971-09-27,1971-10-08,1971-10-08,4750,0,Kansas Geological Survey / KCC,0
 KS,15-109-20013,COLLINS 1,COLLINS,1,U S SIGNAL O&G 1971,109,Logan,,39.061725,-101.421705,,,other,dry,plug,,1971-11-03,1971-11-29,1971-12-18,1971-12-18,5648,0,Kansas Geological Survey / KCC,0
 KS,15-109-20014,OAKLEY UNIT or JOHNSON 'F' 3 3-3,OAKLEY UNIT or JOHNSON 'F' 3,3-3,"Murfin Drilling Co., Inc.",109,Logan,OAKLEY,39.10657,-100.856352,,,oil,plugged,plug,,1972-05-23,1972-05-31,1972-06-14,2002-12-05,4707,0,Kansas Geological Survey / KCC,0
 KS,15-109-20015,SWART 'C' 1,SWART 'C',1,Vess Oil Corporation,109,Logan,CAMPUS WEST,39.110126,-100.819528,,,oil,plugged,plug,,1972-09-15,1972-09-22,1972-11-01,1997-03-18,4700,0,Kansas Geological Survey / KCC,0
 KS,15-109-20016,Harrison 'B' 1,Harrison 'B',1,"Ritchie Exploration, Inc.",109,Logan,CAMPUS SOUTHWEST,39.085275,-100.81497,,,oil,plugged,plug,,1972-09-26,1972-10-06,1972-10-20,1994-06-02,4684,0,Kansas Geological Survey / KCC,0
-KS,15-109-20017,WEBBER 1,WEBBER,1,"Dreiling Oil, Inc.",109,Logan,OAKLEY,39.103167,-100.837874,,,other,dry,plug,,1972-11-06,1972-11-27,1972-12-07,1972-12-07,4687,0,Kansas Geological Survey / KCC,0
+KS,15-109-20017,WEBBER 1,WEBBER,1,"Dreiling Oil, Inc.",109,Logan,,39.103167,-100.837874,,,other,dry,plug,,1972-11-06,1972-11-27,1972-12-07,1972-12-07,4687,0,Kansas Geological Survey / KCC,0
 KS,15-109-20018,SWART 'D' 1,SWART 'D',1,PICKRELL DRILLING COMPANY,109,Logan,CAMPUS WEST,39.114016,-100.827181,,,other,dry,plug,,1972-12-05,1973-01-13,1973-01-26,1973-01-26,4700,0,Kansas Geological Survey / KCC,0
 KS,15-109-20019,DELZEIT 'A' 1,DELZEIT 'A',1,PICKRELL DRILLING CO,109,Logan,,39.096003,-100.819457,,,other,dry,plug,,1972-12-05,1972-12-27,1973-01-12,1973-01-12,4686,0,Kansas Geological Survey / KCC,0
 KS,15-109-20022,Harrison 'B' 2,Harrison 'B',2,Elevate Energy Ltd,109,Logan,CAMPUS SOUTHWEST,39.088378,-100.814896,,,swd,active,swd,,,2013-04-05,2013-04-11,,4274,0,Kansas Geological Survey / KCC,0
@@ -120,7 +120,7 @@ KS,15-109-20064,JOHNSON 'F' 6,JOHNSON 'F',6,MURFIN DRILLING CO.,109,Logan,OAKLEY
 KS,15-109-20065,LINTEL 'C' 1,LINTEL 'C',1,"SLAWSON, DONALD C.",109,Logan,,39.093575,-100.910229,,,other,dry,plug,,1976-03-22,1976-03-21,1976-03-30,1976-03-30,4643,0,Kansas Geological Survey / KCC,0
 KS,15-109-20066,Ostmeyer 'A' 1,Ostmeyer 'A',1,Donald C. Slawson,109,Logan,COOK SOUTHWEST,39.088329,-100.977364,,,other,dry,plug,,1976-03-22,1976-04-01,1976-04-10,1976-04-10,4680,0,Kansas Geological Survey / KCC,0
 KS,15-109-20067,Cook 'H' 2-X,Cook 'H',2-X,BEREXCO LLC,109,Logan,,39.106569,-100.940027,,,water_supply,plugged,plug,,,,1995-12-16,2022-01-13,4333,0,Kansas Geological Survey / KCC,0
-KS,15-109-20068,Ehrlich 'A' 1,Ehrlich 'A',1,Donald C. Slawson,109,Logan,,39.066507,-100.921772,,,other,dry,plug,,1976-09-15,1976-09-17,1976-09-27,1976-09-27,4785,0,Kansas Geological Survey / KCC,0
+KS,15-109-20068,Ehrlich 'A' 1,Ehrlich 'A',1,A. Scott Ritchie,109,Logan,COOK SOUTHEAST,39.06567,-100.923323,,,other,dry,plug,,1981-09-22,1981-09-28,1981-12-02,1983-01-17,4785,0,Kansas Geological Survey / KCC,0
 KS,15-109-20069,SMOKEY VALLEY 'B' 1,SMOKEY VALLEY 'B',1,ABERCROMBIE DRLG ET AL,109,Logan,,38.892528,-100.966038,,,other,dry,plug,,1976-11-16,1976-11-16,1976-11-24,1976-11-24,4220,0,Kansas Geological Survey / KCC,0
 KS,15-109-20070,HUBERT 1,HUBERT,1,"Abercrombie Energy, LLC",109,Logan,HUBERT,39.062912,-100.996278,,,oil,plugged,plug,,,1977-02-01,1977-05-10,2001-02-23,4763,0,Kansas Geological Survey / KCC,0
 KS,15-109-20071,COOPER 1,COOPER,1,ALADDIN PETROLEUM CORP,109,Logan,OAKLEY SOUTH,39.088618,-100.861397,,,other,dry,plug,,1977-02-14,1977-03-03,1977-03-11,1977-03-11,4690,0,Kansas Geological Survey / KCC,0
@@ -391,9 +391,9 @@ KS,15-109-20347,Lois Mai 6-10,Lois Mai,6-10,"Long, Wendell J.",109,Logan,,39.125
 KS,15-109-20348,Bertrand 63-26,Bertrand,63-26,First Energy Corporation,109,Logan,COOK SOUTH,39.071042,-100.948639,,,other,dry,plug,,1984-09-04,1984-09-06,1984-09-16,1984-09-16,4771,0,Kansas Geological Survey / KCC,0
 KS,15-109-20349,D. M. MOORE 1,D. M. MOORE,1,Wilkar Oil Company,109,Logan,,39.042951,-100.993066,,,other,dry,plug,,1984-09-05,1984-11-19,1984-11-28,1984-11-28,4790,0,Kansas Geological Survey / KCC,0
 KS,15-109-20350,Hueftle 3,Hueftle,3,"Hansen, Dane G. - Trust",109,Logan,OWEN WEST,38.985878,-100.993773,,,other,dry,plug,,1984-09-07,1984-09-14,1984-09-26,1984-09-26,4740,0,Kansas Geological Survey / KCC,0
-KS,15-109-20352,Bertrand 65-26,Bertrand,65-26,Gore Oil Company,109,Logan,COOK SOUTH,39.067489,-100.948447,,,injection,active,swd,,,,2001-03-30,,4700,0,Kansas Geological Survey / KCC,0
+KS,15-109-20352,Bertrand 65-26,Bertrand,65-26,Gore Oil Company,109,Logan,COOK SOUTH,39.067498,-100.94849,,,injection,active,swd,,,,2001-03-30,,4700,0,Kansas Geological Survey / KCC,0
 KS,15-109-20353,Brungardt 1,Brungardt,1,"L. D. Drilling, Inc.",109,Logan,CAMPUS WEST,39.096892,-100.82293,,,oil,plugged,plug,,1984-09-28,1984-10-09,1984-11-01,1996-03-22,4640,0,Kansas Geological Survey / KCC,0
-KS,15-109-20354,Betsy Lee 1,Betsy Lee,1,"Solar Petroleum, Inc.",109,Logan,OAKLEY,39.099523,-100.842617,,,other,dry,plug,,1984-10-15,1984-10-27,1985-01-19,1985-06-24,4750,0,Kansas Geological Survey / KCC,0
+KS,15-109-20354,Betsy Lee 1,Betsy Lee,1,"Solar Petroleum, Inc.",109,Logan,Oakley Southeast,39.099523,-100.842617,,,other,dry,plug,,1984-10-15,1984-10-27,1985-01-19,1985-06-24,4750,0,Kansas Geological Survey / KCC,0
 KS,15-109-20355,Bertrand 2,Bertrand,2,"Abercrombie, A. L., Inc",109,Logan,OWEN WEST,38.989608,-101.000631,,,oil,plugged,plug,,1984-10-19,1984-10-29,1985-03-15,1987-10-27,4760,0,Kansas Geological Survey / KCC,0
 KS,15-109-20356,Krebs 1,Krebs,1,Foxfire Expl.,109,Logan,BNT WEST,38.727056,-100.820916,,,oil,plugged,plug,,1984-10-19,1984-10-23,1984-11-15,1985-07-18,4610,0,Kansas Geological Survey / KCC,0
 KS,15-109-20357,PINKSTON 1,PINKSTON,1,"White & Ellis Drilling, Inc.",109,Logan,,39.103751,-100.978386,,,other,dry,plug,,1984-10-22,1984-10-29,1984-11-09,1984-11-09,4748,0,Kansas Geological Survey / KCC,0
@@ -550,7 +550,7 @@ KS,15-109-20512,Nollette 3-4,Nollette,3-4,Vess Oil Corporation,109,Logan,COOK NO
 KS,15-109-20513,ZERR 2,ZERR,2,"Novy Oil & Gas, Inc.",109,Logan,COOK,39.092651,-100.920701,,,oil,plugged,plug,,1991-07-08,1991-07-15,1991-08-28,2001-07-20,4690,0,Kansas Geological Survey / KCC,0
 KS,15-109-20514,Schwartz 'E' 2,Schwartz 'E',2,Pickrell Drilling Company Inc,109,Logan,COOK SOUTHWEST,39.085598,-100.946078,,,other,dry,plug,,1991-07-26,1991-08-01,1991-08-16,1991-08-16,4705,0,Kansas Geological Survey / KCC,0
 KS,15-109-20515,ZERR 3,ZERR,3,"Petex, Inc.",109,Logan,COOK,39.090843,-100.918391,,,other,dry,plug,,1991-08-12,1991-08-17,1991-08-23,1991-08-24,4620,0,Kansas Geological Survey / KCC,0
-KS,15-109-20516,NOLLETTE 2-A,NOLLETTE,2-A,Vess Oil Corporation,109,Logan,COOK NORTHWEST,39.122037,-100.990044,,,oil,plugged,plug,,,,,2017-12-12,4670,0,Kansas Geological Survey / KCC,0
+KS,15-109-20516,Nollette 'A' 2,Nollette 'A',2,Vess Oil Corporation,109,Logan,COOK NORTHWEST,39.122037,-100.989688,,,swd,active,swd,,,2004-10-11,1991-11-26,,4670,0,Kansas Geological Survey / KCC,0
 KS,15-109-20517,Kuhlman 1,Kuhlman,1,"Raymond Oil Company, Inc.",109,Logan,COOK SOUTHEAST,39.08367,-100.936814,,,other,dry,plug,,1991-09-18,1991-09-27,1991-10-03,1991-10-03,4662,0,Kansas Geological Survey / KCC,0
 KS,15-109-20518,Soucie 'B' 1-22,Soucie 'B',1-22,"Brito Oil Company, Inc.",109,Logan,HUBERT,39.076545,-100.971714,,,other,dry,plug,,1991-09-19,1991-10-07,1991-10-15,1991-10-15,4720,0,Kansas Geological Survey / KCC,0
 KS,15-109-20520,NISWONGER 1-32,NISWONGER,1-32,H & C Oil Operating Inc.,109,Logan,,38.701994,-101.463206,,,other,dry,plug,,1991-09-26,1991-10-21,1991-10-31,1991-10-31,5125,0,Kansas Geological Survey / KCC,0
@@ -586,7 +586,7 @@ KS,15-109-20551,KOCH 'B' 1,KOCH 'B',1,"Abercrombie Drilling, Inc.",109,Logan,,39
 KS,15-109-20553,DALE 1,DALE,1,"Petex, Inc.",109,Logan,,39.103767,-100.889277,,,other,dry,plug,,1993-04-28,1993-05-13,1993-05-19,1993-05-19,4684,0,Kansas Geological Survey / KCC,0
 KS,15-109-20554,Beckman 1,Beckman,1,"Hansen, Dane G. - Trust",109,Logan,,38.990063,-101.02575,,,other,dry,plug,,1993-05-06,1993-05-15,1993-05-26,1993-05-26,4850,0,Kansas Geological Survey / KCC,0
 KS,15-109-20555,PETERS 2,PETERS,2,Overland Exploration Company,109,Logan,BEAVER BUTTE,38.797575,-100.940778,,,other,dry,plug,,1993-08-27,1993-09-03,1993-09-12,1993-09-12,4520,0,Kansas Geological Survey / KCC,0
-KS,15-109-20556,Ruby Dirks 1,Ruby Dirks,1,"Farmer, John O., Inc.",109,Logan,LOGANSPORT,38.946366,-101.021508,,,oil,active,well,,,2000-09-28,2000-09-28,,4657,0,Kansas Geological Survey / KCC,0
+KS,15-109-20556,Ruby Dirks 1,Ruby Dirks,1,"Farmer, John O., Inc.",109,Logan,LOGANSPORT NORTHWEST,38.946366,-101.021508,,,oil,active,well,,1993-09-08,1993-09-11,1993-10-11,,4657,0,Kansas Geological Survey / KCC,0
 KS,15-109-20557,Ladenburger 1,Ladenburger,1,"Raymond Oil Company, Inc.",109,Logan,LOGANSPORT NORTHWEST,38.944555,-101.021888,,,oil,plugged,plug,,1993-10-13,1993-10-22,1993-11-09,1998-08-27,4615,0,Kansas Geological Survey / KCC,0
 KS,15-109-20558,GARVEY INC. 1,GARVEY INC.,1,Black Petroleum Company,109,Logan,LOGANSPORT,38.938753,-100.986189,,,other,dry,plug,,1993-10-14,1993-10-23,1993-10-29,1993-10-29,4664,0,Kansas Geological Survey / KCC,0
 KS,15-109-20559,STAATS 1-5,STAATS,1-5,"Red Oak Energy, Inc.",109,Logan,,38.780843,-101.00568,,,other,dry,plug,,1993-10-22,1993-11-08,1993-11-15,1993-11-15,4500,0,Kansas Geological Survey / KCC,0
@@ -601,7 +601,7 @@ KS,15-109-20568,CONNER 1,CONNER,1,"Viking Resources, Inc",109,Logan,JANICE NORTH
 KS,15-109-20569,Jack D. Lee 2,Jack D. Lee,2,"Castelli Exploration, Inc.",109,Logan,LOGANSPORT NORTHWEST,38.948858,-101.01484,,,oil,plugged,plug,,1994-08-29,1994-09-12,1994-10-04,2015-10-20,4650,0,Kansas Geological Survey / KCC,0
 KS,15-109-20570,Ruby Dirks 3,Ruby Dirks,3,"Farmer, John O., Inc.",109,Logan,LOGANSPORT NORTHWEST,38.948187,-101.023648,,,oil,active,well,,1994-08-31,1994-09-21,1994-10-14,,4625,0,Kansas Geological Survey / KCC,0
 KS,15-109-20571,THORN 1,THORN,1,"Abercrombie Energy, LLC",109,Logan,,39.005919,-100.981758,,,injection,active,swd,,,2022-06-16,2022-06-17,,4735,0,Kansas Geological Survey / KCC,0
-KS,15-109-20572,"Mathers, Richard 1","Mathers, Richard",1,Wabash Energy Corporation,109,Logan,,39.046271,-100.83652,,,other,dry,plug,,1996-07-02,1996-07-12,1996-07-15,1996-07-15,4840,0,Kansas Geological Survey / KCC,0
+KS,15-109-20572,"Mathers, Richard 1","Mathers, Richard",1,Wabash Energy Corporation,109,Logan,,39.046271,-100.83652,,,other,dry,plug,,1994-09-27,1994-10-13,1994-10-19,1994-10-20,4840,0,Kansas Geological Survey / KCC,0
 KS,15-109-20573,Moore 1,Moore,1,"Farmer, John O., Inc.",109,Logan,OWEN NORTHEAST,39.015803,-100.970074,,,other,dry,plug,,1994-10-14,1994-10-21,1994-10-27,1994-10-28,4740,0,Kansas Geological Survey / KCC,0
 KS,15-109-20574,SMOTHERMON 1,SMOTHERMON,1,Wanker Oil,109,Logan,LOGANSPORT NORTHWEST,38.928312,-101.035534,,,other,dry,plug,,1994-11-14,1994-11-16,1994-11-26,1994-11-26,4650,0,Kansas Geological Survey / KCC,0
 KS,15-109-20575,SCHIPPERS 1,SCHIPPERS,1,BEREXCO LLC,109,Logan,OAKLEY WEST,39.116407,-100.890296,,,oil,active,well,,1994-11-16,1994-11-18,1995-01-05,,4690,0,Kansas Geological Survey / KCC,0
@@ -722,7 +722,7 @@ KS,15-109-20694,McGuire 1,McGuire,1,"Ritchie Exploration, Inc.",109,Logan,,38.80
 KS,15-109-20695,Hemmert 1,Hemmert,1,"Ritchie Exploration, Inc.",109,Logan,,38.983151,-101.08082,,,other,dry,plug,,2002-11-18,2002-11-29,2002-12-08,2002-12-08,4750,0,Kansas Geological Survey / KCC,0
 KS,15-109-20696,Stoecker 1-13,Stoecker,1-13,"Murfin Drilling Co., Inc.",109,Logan,,39.003821,-100.939936,,,other,dry,plug,,2002-12-03,2002-12-11,2002-12-20,2002-12-19,4740,0,Kansas Geological Survey / KCC,0
 KS,15-109-20697,Regan 'A' 1-19,Regan 'A',1-19,"Ritchie Exploration, Inc.",109,Logan,,39.08837,-101.024884,,,other,dry,plug,,2002-12-31,2003-01-06,2003-01-14,2003-01-14,4730,0,Kansas Geological Survey / KCC,0
-KS,15-109-20698,SEELE A 1-2,SEELE A,1-2,McCoy Petroleum Corporation,109,Logan,,39.124609,-101.0555,,,oil,active,well,,,2024-08-02,2024-08-06,,4785,0,Kansas Geological Survey / KCC,1
+KS,15-109-20698,Seele 'A' 1-2,Seele 'A',1-2,McCoy Petroleum Corporation,109,Logan,MONUMENT NORTHWEST,39.124609,-101.0555,,,oil,active,well,,2003-01-09,2003-01-14,2003-02-19,,4785,0,Kansas Geological Survey / KCC,0
 KS,15-109-20699,Thrasher 'B' 1-2,Thrasher 'B',1-2,McCoy Petroleum Corporation,109,Logan,MONUMENT NORTHWEST,39.127348,-101.058969,,,oil,active,well,,2003-01-09,2003-01-30,2003-03-14,,4776,0,Kansas Geological Survey / KCC,0
 KS,15-109-20700,Anderson 1,Anderson,1,"Petex, Inc.",109,Logan,MONUMENT NORTH,39.127388,-101.045134,,,other,dry,plug,,2003-01-23,2003-02-07,2003-02-17,2003-02-17,4700,0,Kansas Geological Survey / KCC,0
 KS,15-109-20701,Thrasher 'B' 2-2,Thrasher 'B',2-2,McCoy Petroleum Corporation,109,Logan,MONUMENT NORTHWEST,39.127338,-101.055469,,,oil,active,well,,2003-02-14,2003-04-09,2003-05-13,,4810,0,Kansas Geological Survey / KCC,0
@@ -730,18 +730,18 @@ KS,15-109-20702,Seele 'A' 2-2,Seele 'A',2-2,McCoy Petroleum Corporation,109,Loga
 KS,15-109-20703,Seele 'A' 3-2,Seele 'A',3-2,McCoy Petroleum Corporation,109,Logan,MONUMENT NORTH,39.120987,-101.055528,,,injection,active,swd,,,,,,4780,0,Kansas Geological Survey / KCC,0
 KS,15-109-20704,Anderson 'C' 1-12,Anderson 'C',1-12,McCoy Petroleum Corporation,109,Logan,MONUMENT NORTHWEST,39.117411,-101.040475,,,oil,inactive,well,,2003-02-14,2003-03-28,2003-05-19,,4800,0,Kansas Geological Survey / KCC,0
 KS,15-109-20705,Smith 'A' 1-14,Smith 'A',1-14,McCoy Petroleum Corporation,109,Logan,,39.091202,-101.066467,,,other,dry,plug,,2003-04-07,2003-04-21,2003-04-30,2003-04-30,4800,0,Kansas Geological Survey / KCC,0
-KS,15-109-20706,Becker 'D' 1-35,Becker 'D',1-35,"Ritchie Exploration, Inc.",109,Logan,Fantasia,38.963229,-101.170119,,,oil,plugged,plug,,,2003-09-19,2003-09-23,2004-11-09,4648,0,Kansas Geological Survey / KCC,0
+KS,15-109-20706,Becker '35D' 1,Becker '35D',1,"Ritchie Exploration, Inc.",109,Logan,,38.963229,-101.170119,,,oil,active,well,,2003-04-28,2003-05-05,2003-06-13,,4648,0,Kansas Geological Survey / KCC,0
 KS,15-109-20707,Seele Acct. 'I' 1,Seele Acct. 'I',1,"Shakespeare Oil Co., Inc.",109,Logan,MONUMENT NORTH,39.125518,-101.063718,,,oil,plugged,plug,,,2004-06-09,2004-06-09,2019-10-16,4800,0,Kansas Geological Survey / KCC,0
 KS,15-109-20708,Thrasher 'F' 1-2,Thrasher 'F',1-2,McCoy Petroleum Corporation,109,Logan,MONUMENT NORTHWEST,39.1268,-101.063759,,,other,dry,plug,,2003-07-11,2003-08-05,2003-08-15,2003-08-15,4800,0,Kansas Geological Survey / KCC,0
 KS,15-109-20709,Anderson 'C' 2-12,Anderson 'C',2-12,McCoy Petroleum Corporation,109,Logan,MONUMENT NORTHWEST,39.113776,-101.035861,,,other,dry,plug,,2003-07-11,2003-08-15,2003-08-24,2003-08-24,4800,0,Kansas Geological Survey / KCC,0
 KS,15-109-20710,Seele 'A' 4-2,Seele 'A',4-2,McCoy Petroleum Corporation,109,Logan,MONUMENT NORTH,39.121917,-101.059009,,,water_supply,active,ws,,2008-03-11,2008-03-29,2008-04-17,,1965,0,Kansas Geological Survey / KCC,0
-KS,15-109-20712,BEAGLEY 1-22,BEAGLEY,1-22,"Murfin Drilling Co., Inc.",109,Logan,,38.998904,-100.963577,,,oil,active,well,,,2005-11-08,2005-11-08,,4780,0,Kansas Geological Survey / KCC,0
+KS,15-109-20712,OWEN EAST UNIT 1-22,OWEN EAST UNIT,1-22,"Murfin Drilling Co., Inc.",109,Logan,,38.998938,-100.96359,,,injection,active,swd,,,2025-01-30,2025-01-30,,4780,0,Kansas Geological Survey / KCC,1
 KS,15-109-20713,ANDERSON 'CT' 1-12,ANDERSON 'CT',1-12,McCoy Petroleum Corporation,109,Logan,MONUMENT NORTHWEST,39.111021,-101.042867,,,other,dry,plug,,2003-10-15,2003-10-30,2003-11-07,2003-11-07,4800,0,Kansas Geological Survey / KCC,0
 KS,15-109-20714,Teeter 2,Teeter,2,"Shakespeare Oil Co., Inc.",109,Logan,Stratford,38.943947,-100.853057,,,oil,plugged,plug,,,2008-01-26,2008-02-01,2020-03-11,4732,0,Kansas Geological Survey / KCC,0
 KS,15-109-20715,Thrasher 'V' 1,Thrasher 'V',1,Vess Oil Corporation,109,Logan,MONUMENT NORTH,39.124348,-101.0424,,,oil,plugged,plug,,2003-11-07,2003-12-13,2004-01-09,2018-02-23,4800,0,Kansas Geological Survey / KCC,0
-KS,15-109-20716,KUHLMAN 1-23,KUHLMAN,1-23,"Murfin Drilling Co., Inc.",109,Logan,,38.997576,-100.960958,,,oil,active,well,,,2005-08-10,2005-08-10,,4710,0,Kansas Geological Survey / KCC,0
+KS,15-109-20716,Kuhlman 1-23,Kuhlman,1-23,"Murfin Drilling Co., Inc.",109,Logan,OWEN EAST,38.997576,-100.960958,,,oil,active,well,,2003-11-13,2003-12-11,2004-01-14,,4710,0,Kansas Geological Survey / KCC,0
 KS,15-109-20718,Bouziden 2-18,Bouziden,2-18,"Abercrombie Energy, LLC",109,Logan,JANICE SOUTH,39.006907,-101.023458,,,oil,plugged,plug,,2003-12-05,2004-01-06,2004-02-05,2016-11-07,4760,0,Kansas Geological Survey / KCC,0
-KS,15-109-20719,ANDERSON C 3-12,ANDERSON C,3-12,McCoy Petroleum Corporation,109,Logan,,39.118157,-101.038098,,,injection,active,swd,,,,,,4750,0,Kansas Geological Survey / KCC,0
+KS,15-109-20719,ANDERSON C 3-12,ANDERSON C,3-12,McCoy Petroleum Corporation,109,Logan,,39.118138,-101.038088,,,injection,active,swd,,,,,,4750,0,Kansas Geological Survey / KCC,0
 KS,15-109-20720,Moore-Teeter 1-10,Moore-Teeter,1-10,"Shakespeare Oil Co., Inc.",109,Logan,Stratford,38.938412,-100.859458,,,other,dry,plug,,2004-01-13,2004-01-29,2004-02-08,2004-02-08,4689,0,Kansas Geological Survey / KCC,0
 KS,15-109-20721,"Lee, Jack 5","Lee, Jack",5,"HT Oil, LLC.",109,Logan,LOGANSPORT,38.948797,-101.012488,,,other,dry,plug,,2004-03-24,2004-04-07,2004-04-16,2004-04-16,4650,0,Kansas Geological Survey / KCC,0
 KS,15-109-20722,NGL MP 153.17-A,NGL,MP 153.17-A,BP America Production Company,109,Logan,,39.104438,-101.053353,,,cathodic,active,orphan,,2004-03-31,2004-04-21,2004-04-28,,100,0,Kansas Geological Survey / KCC,0
@@ -778,7 +778,7 @@ KS,15-109-20753,CHANCE FARMS 1,CHANCE FARMS,1,"Thunder Oil & Gas, LLC",109,Logan
 KS,15-109-20754,Seele Acct. 'I' 2,Seele Acct. 'I',2,"Shakespeare Oil Co., Inc.",109,Logan,,39.123418,-101.064849,,,oil,plugged,plug,,2005-08-18,2005-09-14,2005-09-21,2019-10-14,4794,0,Kansas Geological Survey / KCC,0
 KS,15-109-20755,Beagley 'B' 1-22,Beagley 'B',1-22,"Murfin Drilling Co., Inc.",109,Logan,OWEN EAST,38.989497,-100.969201,,,oil,active,well,,2005-09-15,2005-09-27,2005-11-17,,4733,0,Kansas Geological Survey / KCC,0
 KS,15-109-20756,Gunn 2-11,Gunn,2-11,"Shakespeare Oil Co., Inc.",109,Logan,Stratford,38.941129,-100.843623,,,other,dry,plug,,2005-10-26,2005-11-26,2005-12-05,2005-12-05,4742,0,Kansas Geological Survey / KCC,0
-KS,15-109-20757,Frey 1-15,Frey,1-15,"Shakespeare Oil Co., Inc.",109,Logan,Stratford Southwest,38.925548,-100.861377,,,oil,plugged,plug,,2005-10-28,2005-12-09,2006-01-11,2026-09-01,4672,0,Kansas Geological Survey / KCC,0
+KS,15-109-20757,Frey 1-15,Frey,1-15,"Shakespeare Oil Co., Inc.",109,Logan,Stratford Southwest,38.925569,-100.861477,,,oil,plugged,plug,,2005-10-28,2005-12-09,2006-01-11,2026-09-01,4392,0,Kansas Geological Survey / KCC,0
 KS,15-109-20758,SMITH 1,SMITH,1,Gore Oil Company,109,Logan,OWEN EAST,38.987624,-100.96864,,,oil,active,well,,2005-12-06,2005-12-20,2006-01-19,,4670,0,Kansas Geological Survey / KCC,0
 KS,15-109-20760,Kuhlman 'C' 1-23,Kuhlman 'C',1-23,"Murfin Drilling Co., Inc.",109,Logan,,38.997572,-100.950862,,,oil,active,well,,2006-01-31,2006-02-22,2006-04-27,,4723,0,Kansas Geological Survey / KCC,0
 KS,15-109-20761,Messerli 1,Messerli,1,"Blake Exploration, LLC",109,Logan,OWEN EAST,38.98691,-100.974027,,,other,dry,plug,,2006-02-14,2006-03-07,2006-03-17,2006-03-17,4690,0,Kansas Geological Survey / KCC,0
@@ -1283,7 +1283,7 @@ KS,15-109-21293,Campbell 4-17,Campbell,4-17,"Shakespeare Oil Co., Inc.",109,Loga
 KS,15-109-21294,Baker 31CD Unit 1,Baker 31CD Unit,1,"Ritchie Exploration, Inc.",109,Logan,,38.701699,-101.141819,,,oil,active,well,,2014-05-13,2014-05-22,2014-06-06,,4780,0,Kansas Geological Survey / KCC,0
 KS,15-109-21295,KGB 1-21,KGB,1-21,"MW Oil, Inc",109,Logan,,38.816359,-101.10733,,,oil,inactive,well,,2014-05-13,2014-06-13,2014-07-07,,4800,0,Kansas Geological Survey / KCC,0
 KS,15-109-21296,Krebs N 4,Krebs N,4,Trans Pacific Oil Corporation,109,Logan,,38.806738,-100.867289,,,oil,active,well,,2014-05-15,2014-05-29,2014-06-04,,4412,0,Kansas Geological Survey / KCC,0
-KS,15-109-21297,KREBS N 5,KREBS N,5,Trans Pacific Oil Corporation,109,Logan,,38.80509,-100.868929,,,injection,active,swd,,,2024-02-19,2024-02-19,,4409,0,Kansas Geological Survey / KCC,1
+KS,15-109-21297,Krebs N 5,Krebs N,5,Trans Pacific Oil Corporation,109,Logan,,38.80523,-100.868955,,,oil,active,well,,2014-05-20,2014-06-05,2014-06-12,,4409,0,Kansas Geological Survey / KCC,0
 KS,15-109-21298,Krebs N 6,Krebs N,6,Trans Pacific Oil Corporation,109,Logan,,38.802799,-100.86908,,,oil,active,well,,2014-05-20,2014-06-11,2014-06-18,,4418,0,Kansas Geological Survey / KCC,0
 KS,15-109-21300,Corinne 5-33,Corinne,5-33,Lario Oil & Gas Company,109,Logan,Corinne,38.790165,-100.881637,,,oil,active,well,,2014-06-04,2014-06-11,2014-08-06,,4500,0,Kansas Geological Survey / KCC,0
 KS,15-109-21302,Krebs 'G' 3,Krebs 'G',3,Trans Pacific Oil Corporation,109,Logan,,38.806835,-100.875435,,,oil,active,well,,2014-06-04,2014-06-20,2014-06-26,,4375,0,Kansas Geological Survey / KCC,0
@@ -1351,8 +1351,8 @@ KS,15-109-21380,Rose Trust 'B' 3,Rose Trust 'B',3,"Black Tea Oil, LLC",109,Logan
 KS,15-109-21381,McGuire C 1,McGuire C,1,"Black Tea Oil, LLC",109,Logan,,38.8083,-100.932327,,,oil,plugged,plug,,2014-12-12,2014-12-14,2014-12-18,2015-03-31,4520,0,Kansas Geological Survey / KCC,0
 KS,15-109-21383,Harold Michaelis Family Trust 1,Harold Michaelis Family Trust,1,"Ritchie Exploration, Inc.",109,Logan,Dirks West,38.728787,-101.255937,,,oil,active,well,,2014-12-19,2015-01-15,2015-02-16,,4923,0,Kansas Geological Survey / KCC,0
 KS,15-109-21384,Wood 'A' 1,Wood 'A',1,"American Warrior, Inc.",109,Logan,Antelope Springs,38.841558,-101.214836,,,oil,active,well,,2014-12-22,2014-12-22,2014-12-28,,4903,0,Kansas Geological Survey / KCC,0
-KS,15-109-21385,MATHERS 1-2,MATHERS,1-2,"Red Oak Energy, Inc.",109,Logan,Sky Chief West,39.041557,-100.836436,,,swd,active,swd,,,,,,4834,0,Kansas Geological Survey / KCC,0
-KS,15-109-21386,Fairleigh A 2,Fairleigh A,2,"American Warrior, Inc.",109,Logan,,38.767338,-100.934169,,,oil,inactive,well,,2015-01-26,2015-01-26,2015-01-30,,4419,0,Kansas Geological Survey / KCC,0
+KS,15-109-21385,MATHERS 1-2,MATHERS,1-2,"Red Oak Energy, Inc.",109,Logan,Sky Chief West,39.041557,-100.836397,,,swd,active,swd,,,,,,4834,0,Kansas Geological Survey / KCC,0
+KS,15-109-21386,Fairleigh A 2,Fairleigh A,2,"American Warrior, Inc.",109,Logan,,38.767338,-100.934169,,,oil,plugged,plug,,2015-01-26,2015-01-26,2015-01-30,2026-11-24,4419,0,Kansas Geological Survey / KCC,0
 KS,15-109-21387,Gerber 2-9,Gerber,2-9,"Landmark Resources, Inc.",109,Logan,,38.76393,-100.993816,,,oil,plugged,plug,,2015-01-30,2015-02-10,2015-02-20,2015-02-19,4673,0,Kansas Geological Survey / KCC,0
 KS,15-109-21388,LDS 1,LDS,1,"HG Oil Holdings, LLC",109,Logan,,38.908719,-100.919707,,,swd,active,swd,,,2022-10-10,2022-10-17,,4798,0,Kansas Geological Survey / KCC,0
 KS,15-109-21389,Younkin 'B' 1,Younkin 'B',1,"Darrah Oil Company, LLC",109,Logan,Lone Butte Southeast,38.80008,-101.067456,,,oil,plugged,plug,,2015-02-03,2015-02-08,2015-02-22,2021-06-03,4680,0,Kansas Geological Survey / KCC,0
@@ -1371,8 +1371,8 @@ KS,15-109-21401,Fairleigh 'E' 1,Fairleigh 'E',1,"American Warrior, Inc.",109,Log
 KS,15-109-21402,Fairleigh 'F' 1,Fairleigh 'F',1,"American Warrior, Inc.",109,Logan,Butte Creek Southwest,38.74781,-100.911988,,,oil,plugged,plug,,2015-04-03,2015-04-10,2015-04-16,2024-10-31,4627,0,Kansas Geological Survey / KCC,0
 KS,15-109-21403,Fairleigh 'H' 1,Fairleigh 'H',1,"American Warrior, Inc.",109,Logan,Little Pyramids Southeast,38.738668,-100.915599,,,oil,plugged,plug,,2015-04-17,2015-04-21,2015-05-15,2024-11-04,4543,0,Kansas Geological Survey / KCC,0
 KS,15-109-21404,Sneed-Lamb 1-24,Sneed-Lamb,1-24,"American Warrior, Inc.",109,Logan,Orion,38.916288,-101.273394,,,oil,inactive,well,,2015-04-17,2015-04-22,2015-05-28,,4598,0,Kansas Geological Survey / KCC,0
-KS,15-109-21406,Fairleigh 'J' 1,Fairleigh 'J',1,"American Warrior, Inc.",109,Logan,,38.730875,-100.915849,,,oil,plugged,plug,,2015-04-17,2015-04-21,2015-04-28,2026-03-27,2812,0,Kansas Geological Survey / KCC,0
-KS,15-109-21408,Fairleigh K 1,Fairleigh K,1,"American Warrior, Inc.",109,Logan,Butte Creek,38.76413,-100.907009,,,oil,inactive,well,,2015-04-29,2015-05-15,2015-05-21,,4459,0,Kansas Geological Survey / KCC,0
+KS,15-109-21406,Fairleigh 'J' 1,Fairleigh 'J',1,"American Warrior, Inc.",109,Logan,,38.7309,-100.915789,,,oil,plugged,plug,,2015-04-17,2015-04-21,2015-04-28,2026-03-27,4550,0,Kansas Geological Survey / KCC,0
+KS,15-109-21408,Fairleigh K 1,Fairleigh K,1,"American Warrior, Inc.",109,Logan,Butte Creek,38.76413,-100.907009,,,oil,plugged,plug,,2015-04-29,2015-05-15,2015-05-21,2026-12-01,4459,0,Kansas Geological Survey / KCC,0
 KS,15-109-21409,CROUCH 1-20,CROUCH,1-20,"Samuel Gary Jr. & Associates, Inc.",109,Logan,,38.736584,-101.228158,,,other,dry,plug,,2015-05-04,2015-05-18,2015-06-03,2015-06-03,4820,0,Kansas Geological Survey / KCC,0
 KS,15-109-21410,Haverfield 1-25,Haverfield,1-25,"American Warrior, Inc.",109,Logan,,38.890073,-101.265853,,,other,dry,plug,,2015-05-05,2015-05-13,2015-05-21,2015-05-21,4710,0,Kansas Geological Survey / KCC,0
 KS,15-109-21412,Golden Bear 2-33,Golden Bear,2-33,"Culbreath Oil & Gas Company, Inc.",109,Logan,Hockersmith South,39.049051,-100.870491,,,oil,plugged,plug,,2015-05-22,2015-05-26,2015-06-03,2015-06-03,4821,0,Kansas Geological Survey / KCC,0
@@ -1382,7 +1382,7 @@ KS,15-109-21415,WING TRUST-D. SCHUMACHER 1,WING TRUST-D. SCHUMACHER,1,"Ritchie E
 KS,15-109-21416,Fairleigh L 2,Fairleigh L,2,"Black Tea Oil, LLC",109,Logan,,38.777685,-100.914312,,,other,dry,plug,,2015-06-12,2015-06-17,2015-06-23,2015-06-23,4512,0,Kansas Geological Survey / KCC,0
 KS,15-109-21417,Ward 1-19,Ward,1-19,"American Warrior, Inc.",109,Logan,,38.909507,-101.250579,,,oil,plugged,plug,,2015-06-15,2015-07-22,2015-08-19,2024-04-05,4600,0,Kansas Geological Survey / KCC,0
 KS,15-109-21418,Harold Michaelis Family Trust 2,Harold Michaelis Family Trust,2,"Palomino Petroleum, Inc.",109,Logan,,38.738598,-101.257086,,,other,dry,plug,,2015-06-22,2015-06-29,2015-07-08,2015-07-08,4950,0,Kansas Geological Survey / KCC,0
-KS,15-109-21419,Fairleigh O 1,Fairleigh O,1,"American Warrior, Inc.",109,Logan,,38.773344,-100.94494,,,oil,inactive,well,,2015-06-25,2015-06-29,2015-07-13,,4512,0,Kansas Geological Survey / KCC,0
+KS,15-109-21419,Fairleigh O 1,Fairleigh O,1,"American Warrior, Inc.",109,Logan,,38.773229,-100.944978,,,oil,plugged,plug,,2015-06-25,2015-06-29,2015-07-13,2026-11-25,4512,0,Kansas Geological Survey / KCC,0
 KS,15-109-21420,Fairleigh P 1,Fairleigh P,1,"American Warrior, Inc.",109,Logan,,38.759338,-100.93726,,,oil,inactive,well,,2015-06-25,2015-06-29,2015-07-20,,4446,0,Kansas Geological Survey / KCC,0
 KS,15-109-21423,Edwards 17B 1,Edwards 17B,1,"Ritchie Exploration, Inc.",109,Logan,,38.756989,-101.237974,,,oil,plugged,plug,,2015-06-30,2015-07-17,2015-07-31,2024-09-30,4910,0,Kansas Geological Survey / KCC,0
 KS,15-109-21424,Boyd 2-3,Boyd,2-3,SMG Resources LLC,109,Logan,Hockersmith South,39.040682,-100.863512,,,oil,active,well,,2015-07-01,2015-07-13,2015-08-04,,4756,0,Kansas Geological Survey / KCC,0
@@ -1408,8 +1408,8 @@ KS,15-109-21447,Nelson 1,Nelson,1,Fossil Resources LLC,109,Logan,,38.96927,-101.
 KS,15-109-21448,Kroneberger 4,Kroneberger,4,"Blake Exploration, LLC",109,Logan,,38.855021,-100.900964,,,other,dry,plug,,2015-11-25,2016-05-06,2016-05-11,2016-05-11,4200,0,Kansas Geological Survey / KCC,0
 KS,15-109-21449,John William 1-29,John William,1-29,"Gulf Exploration, LLC",109,Logan,,38.801687,-100.893545,,,other,dry,plug,,2015-12-01,2015-12-17,2015-12-30,2015-12-30,4525,0,Kansas Geological Survey / KCC,0
 KS,15-109-21450,McElree-Orr A 30-1,McElree-Orr A,30-1,"Russell Oil, Inc.",109,Logan,,38.72476,-101.359632,,,other,dry,plug,,2015-12-03,2016-01-06,2016-01-24,2016-01-24,4935,0,Kansas Geological Survey / KCC,0
-KS,15-109-21451,MOORE 22-1,MOORE,22-1,"Richland Oil Investments, LLC",109,Logan,,38.994789,-100.972618,,,injection,active,swd,,,,,,4800,0,Kansas Geological Survey / KCC,0
-KS,15-109-21452,WING TRUST 23A 1,WING TRUST 23A,1,"Ritchie Exploration, Inc.",109,Logan,,38.739182,-101.288599,,,oil,active,well,,,2021-07-19,2021-07-22,,4900,0,Kansas Geological Survey / KCC,0
+KS,15-109-21451,MOORE 22-1,MOORE,22-1,"Richland Oil Investments, LLC",109,Logan,,38.994827,-100.97266,,,injection,active,swd,,,,,,4800,0,Kansas Geological Survey / KCC,0
+KS,15-109-21452,Wing Trust 23A 1,Wing Trust 23A,1,"Ritchie Exploration, Inc.",109,Logan,Wing,38.739182,-101.288599,,,oil,active,well,,2015-12-21,2016-01-04,2016-01-13,,4900,0,Kansas Geological Survey / KCC,0
 KS,15-109-21453,Ahrens 1,Ahrens,1,Bickle Energies LLC,109,Logan,,38.99492,-101.011465,,,other,dry,plug,,2015-12-29,2016-01-15,2016-01-22,2016-01-21,4826,0,Kansas Geological Survey / KCC,0
 KS,15-109-21454,BINNS 'A' 1-32,BINNS 'A',1-32,Cobalt Energy LLC,109,Logan,,38.702728,-101.017885,,,oil,inactive,well,,,2019-08-10,2019-08-14,,4794,0,Kansas Geological Survey / KCC,0
 KS,15-109-21455,Wing Trust 23D 1,Wing Trust 23D,1,"Ritchie Exploration, Inc.",109,Logan,Wing,38.735211,-101.288363,,,swd,active,swd,,2016-02-04,2016-02-20,2016-04-08,,5260,0,Kansas Geological Survey / KCC,0
@@ -1558,9 +1558,9 @@ KS,15-109-21607,SCHERTZ TRUST UNIT 1-25,SCHERTZ TRUST UNIT,1-25,"CMX, Inc.",109,
 KS,15-109-21608,MCDANIEL TRUST 1-18,MCDANIEL TRUST,1-18,Cobalt Energy LLC,109,Logan,Touchstone West,38.754228,-101.027188,,,oil,active,well,,2020-11-24,2020-12-15,2021-02-04,,4603,0,Kansas Geological Survey / KCC,0
 KS,15-109-21609,SCHEMM 1-17,SCHEMM,1-17,Downing-Nelson Oil Co Inc,109,Logan,,38.834563,-101.123562,,,other,dry,plug,,2021-01-06,2021-01-22,2021-01-29,2021-01-29,4790,0,Kansas Geological Survey / KCC,0
 KS,15-109-21610,MONUMENT SOUTH 7-1,MONUMENT SOUTH,7-1,"StrataKan Exploration, LLC",109,Logan,JANICE NORTHWEST,39.019932,-101.020686,,,other,dry,plug,,2021-01-29,2021-02-01,2021-02-11,2021-02-11,4770,0,Kansas Geological Survey / KCC,0
-KS,15-109-21611,BEN WIELAND 14-1,BEN WIELAND,14-1,"Russell Oil, Inc.",109,Logan,,39.091649,-100.848236,,,oil,plugged,plug,,2021-02-05,2021-06-09,2021-07-30,2023-05-03,4718,0,Kansas Geological Survey / KCC,0
+KS,15-109-21611,BEN WIELAND 14-1,BEN WIELAND,14-1,"Russell Oil, Inc.",109,Logan,Oakley Southeast,39.091649,-100.848236,,,oil,plugged,plug,,2021-02-05,2021-06-09,2021-07-30,2023-05-03,4718,0,Kansas Geological Survey / KCC,0
 KS,15-109-21612,HOCKERSMITH C 15-1,HOCKERSMITH C,15-1,"Russell Oil, Inc.",109,Logan,,39.10014,-100.864048,,,other,dry,plug,,2021-02-05,2021-03-02,2021-03-10,2021-03-10,4696,0,Kansas Geological Survey / KCC,0
-KS,15-109-21613,SMITH 2,SMITH,2,Fossil Resources LLC,109,Logan,,38.971286,-101.33711,,,oil,active,well,,2021-03-04,2021-05-28,2021-07-17,,4800,0,Kansas Geological Survey / KCC,0
+KS,15-109-21613,SMITH 2 SWD,SMITH,2 SWD,Fossil Resources LLC,109,Logan,,38.971279,-101.337137,,,swd,active,swd,,,2026-09-08,2026-09-22,,4800,0,Kansas Geological Survey / KCC,1
 KS,15-109-21614,OTTLEY 2-9,OTTLEY,2-9,"Shakespeare Oil Co., Inc.",109,Logan,,38.853086,-100.876759,,,other,dry,plug,,2021-04-06,2021-04-19,2021-04-29,2021-04-29,4510,0,Kansas Geological Survey / KCC,0
 KS,15-109-21615,TUBBS UNIT 1,TUBBS UNIT,1,"Ritchie Exploration, Inc.",109,Logan,,39.09166,-101.239499,,,other,dry,plug,,2021-04-06,2021-04-21,2021-05-01,2021-05-01,4950,0,Kansas Geological Survey / KCC,0
 KS,15-109-21616,ELKADOR NORTH #1 WELL #1,ELKADOR NORTH #1,WELL #1,"Tallgrass Interstate Gas Transmission, LLC",109,Logan,,38.785974,-100.944269,,,cathodic,inactive,oth,,2021-04-08,2021-11-18,2021-11-22,,300,0,Kansas Geological Survey / KCC,0
@@ -1598,7 +1598,7 @@ KS,15-109-21649,WARD UNIT 1-10,WARD UNIT,1-10,"American Warrior, Inc.",109,Logan
 KS,15-109-21650,FORD 7A 1,FORD 7A,1,"Ritchie Exploration, Inc.",109,Logan,,38.770764,-101.361312,,,other,dry,plug,,2022-07-07,2023-03-15,2023-03-24,2023-03-24,4883,0,Kansas Geological Survey / KCC,0
 KS,15-109-21651,THE BETSY 1,THE BETSY,1,"CHIZUM OIL, LLC",109,Logan,OAKLEY,39.105858,-100.858829,,,oil,active,well,,2022-07-07,2022-08-12,2022-09-22,,4650,0,Kansas Geological Survey / KCC,0
 KS,15-109-21652,HARMS 1-4,HARMS,1-4,"Darrah Oil Company, LLC",109,Logan,,38.85989,-100.82394,,,other,dry,plug,,2022-07-14,2022-07-22,2022-08-17,2023-01-04,4675,0,Kansas Geological Survey / KCC,0
-KS,15-109-21653,JOHNSON 14-1,JOHNSON,14-1,"Russell Oil, Inc.",109,Logan,,39.101098,-100.841545,,,oil,active,well,,2022-07-18,2022-08-06,2022-08-16,,4720,0,Kansas Geological Survey / KCC,0
+KS,15-109-21653,JOHNSON 14-1,JOHNSON,14-1,"Russell Oil, Inc.",109,Logan,Oakley Southeast,39.101098,-100.841545,,,oil,active,well,,2022-07-18,2022-08-06,2022-08-16,,4720,0,Kansas Geological Survey / KCC,0
 KS,15-109-21654,KNOPP 11-13,KNOPP,11-13,"Darrah Oil Company, LLC",109,Logan,,38.843265,-100.829357,,,other,dry,plug,,2022-07-19,2022-07-28,2022-08-06,2022-08-06,4616,0,Kansas Geological Survey / KCC,0
 KS,15-109-21655,YOUNKIN 3-10,YOUNKIN,3-10,"Darrah Oil Company, LLC",109,Logan,,38.845749,-101.090909,,,oil,active,well,,2022-07-27,2022-08-22,2022-10-04,,4750,0,Kansas Geological Survey / KCC,0
 KS,15-109-21656,WEBER 1-12,WEBER,1-12,"Quail Oil & Gas, LC",109,Logan,,38.932816,-100.825576,,,other,dry,plug,,2022-08-10,2022-10-31,2022-11-08,2022-11-08,4753,0,Kansas Geological Survey / KCC,0
@@ -1649,9 +1649,10 @@ KS,15-109-21701,NELSON 5,NELSON,5,Fossil Resources LLC,109,Logan,Noslen,38.97372
 KS,15-109-21702,SCHIPPERS 3,SCHIPPERS,3,BEREXCO LLC,109,Logan,COOK,39.114253,-100.889975,,,other,dry,plug,,2026-07-28,2026-08-20,2026-08-31,2026-08-31,4720,0,Kansas Geological Survey / KCC,1
 KS,15-109-21703,COOK UNIT 15X,COOK UNIT,15X,BEREXCO LLC,109,Logan,COOK,39.091341,-100.96704,,,oil,active,well,,2026-07-28,2026-08-07,2026-09-17,,4726,0,Kansas Geological Survey / KCC,1
 KS,15-109-21704,PETERS F4,PETERS,F4,Northwestern Well Service LLC,109,Logan,,39.053728,-100.925366,,,unknown,permit,well,,2026-09-04,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-109-21705,ROSE C 2-11,ROSE C,2-11,MAD Operators LLC,109,Logan,,38.849527,-100.838152,,,oil,drilling,well,,2026-09-04,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-109-21705,ROSE C 2-11,ROSE C,2-11,MAD Operators LLC,109,Logan,,38.849527,-100.838152,,,other,dry,plug,,2026-09-04,2026-09-18,2026-09-29,2026-09-29,4700,0,Kansas Geological Survey / KCC,1
 KS,15-109-21706,PETERS F4,PETERS,F4,Northwestern Well Service LLC,109,Logan,,38.793218,-100.929284,,,unknown,permit,well,,2026-09-11,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-109-21707,SCHIPPERS 4,SCHIPPERS,4,BEREXCO LLC,109,Logan,,39.11398,-100.889872,,,oil,drilling,well,,2026-09-18,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-109-21708,ROSE TRUST UNIT 1-30,ROSE TRUST UNIT,1-30,Trans Pacific Oil Corporation,109,Logan,,38.8099,-100.909807,,,oil,drilling,well,,2026-10-07,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-109-21708,ROSE TRUST UNIT 1-30,ROSE TRUST UNIT,1-30,Trans Pacific Oil Corporation,109,Logan,,38.8099,-100.909807,,,oil,active,well,,2026-10-07,2026-10-13,2026-10-30,,4400,0,Kansas Geological Survey / KCC,1
+KS,15-109-21709,SCHAHRENS UNIT 1,SCHAHRENS UNIT,1,BEREXCO LLC,109,Logan,,39.104341,-100.970524,,,unknown,permit,well,,2026-12-14,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-109-30051,KELLER 1,KELLER,1,D. R. LAUCK OIL CO. INC.,109,Logan,,38.985815,-101.283766,,,other,dry,plug,,1965-10-05,1965-10-02,1965-10-14,1965-10-14,4799,0,Kansas Geological Survey / KCC,0
 KS,15-109-30052,VAN EATON 1,VAN EATON,1,ARVEL C. SMITH,109,Logan,,38.99482,-101.070671,,,other,dry,plug,,1962-03-06,1962-03-08,1962-04-04,1962-04-04,4883,0,Kansas Geological Survey / KCC,0

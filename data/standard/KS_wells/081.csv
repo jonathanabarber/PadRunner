@@ -9,7 +9,7 @@ KS,15-081-00009,C. MOORE 1,C. MOORE,1,Trees Oil Co.,081,Haskell,SATANTA,37.42956
 KS,15-081-00010,BILL BARBEE 1,BILL BARBEE,1,CHAMPLIN OIL AND REFINING,081,Haskell,HUGOTON GAS AREA,37.694953,-100.841275,,,other,dry,plug,,,1957-01-06,1957-01-09,1957-01-31,5495,0,Kansas Geological Survey / KCC,0
 KS,15-081-00011,HERRON 1,HERRON,1,NYE & SNELL,081,Haskell,HUGOTON GAS AREA,37.415624,-101.058156,,,other,dry,plug,,1957-04-08,1957-04-07,1957-05-03,1957-05-04,5450,0,Kansas Geological Survey / KCC,0
 KS,15-081-00013,COLLINGWOOD 1,COLLINGWOOD,1,COPPINGER W J,081,Haskell,EUBANK,37.545704,-101.060634,,,oil,plugged,plug,,,1958-08-06,1958-10-29,1963-03-26,5650,0,Kansas Geological Survey / KCC,0
-KS,15-081-00014,FLETCHER A 3,FLETCHER A,3,"Eiger Operating Company, LLC",081,Haskell,,37.643801,-101.042751,,,oil,inactive,well,,,2023-05-05,2023-05-30,,5668,0,Kansas Geological Survey / KCC,0
+KS,15-081-00014,FLETCHER A 3,FLETCHER A,3,"Eiger Operating Company, LLC",081,Haskell,,37.643801,-101.042751,,,oil,plugged,plug,,,2023-05-05,2023-05-30,2026-11-20,5668,0,Kansas Geological Survey / KCC,0
 KS,15-081-00016,SPRUNGER 'B' 1,SPRUNGER 'B',1,Belco Energy Corp.,081,Haskell,EUBANK,37.592892,-101.047469,,,oil,plugged,plug,,,1958-06-06,1958-09-17,2001-07-11,5575,0,Kansas Geological Survey / KCC,0
 KS,15-081-00017,SPRUNGER 'C' 1,SPRUNGER 'C',1,NORTHERN NATURAL GAS PRODUCTION,081,Haskell,EUBANK,37.592877,-101.065084,,,gas,plugged,plug,,,1958-09-30,1959-01-14,1969-02-12,5448,0,Kansas Geological Survey / KCC,0
 KS,15-081-00018,KOENIG 1,KOENIG,1,Andalusian Operating Company LLC,081,Haskell,KOENIG,37.545848,-100.992278,,,oil_gas,active,well,,,1958-11-24,1959-01-28,,5100,0,Kansas Geological Survey / KCC,0
@@ -48,7 +48,7 @@ KS,15-081-00063,KELLS 'B' 1,KELLS 'B',1,CITIES SERVICE CO,081,Haskell,EUBANK NOR
 KS,15-081-00064,UNRUH 1,UNRUH,1,MCCLELLAN GEORGE B,081,Haskell,KOENIG EAST,37.520463,-100.969036,,,other,dry,plug,,,1962-06-10,1962-06-30,1962-06-30,5680,0,Kansas Geological Survey / KCC,0
 KS,15-081-00065,MOSSBARGER 1,MOSSBARGER,1,RINE R W DRLG,081,Haskell,HORACE S,37.509434,-101.005618,,,other,dry,plug,,,1961-12-19,1962-01-07,1962-01-08,5675,0,Kansas Geological Survey / KCC,0
 KS,15-081-00066,Watkins 'E' 1,Watkins 'E',1,Pan American Petroleum Corp.,081,Haskell,,37.425888,-100.841345,,,other,dry,plug,,,1962-01-09,1962-01-23,1962-01-31,6300,0,Kansas Geological Survey / KCC,0
-KS,15-081-00067,ROONEY 1-5,ROONEY,1-5,MALLONEE-COPPINGER OPER. INC.,081,Haskell,,37.469502,-101.064544,,,oil,plugged,plug,,,1965-09-18,1965-11-24,1985-01-01,5850,0,Kansas Geological Survey / KCC,0
+KS,15-081-00067,ROONEY 1,ROONEY,1,"MCCLELLAN, GEORGE B.",081,Haskell,W C,37.469502,-101.064544,,,other,dry,plug,,,1962-06-30,1962-08-14,1962-07-01,5550,0,Kansas Geological Survey / KCC,0
 KS,15-081-00068,Victory Lansing Unit 'A' (Blair C-2) 102,Victory Lansing Unit 'A' (Blair C-2),102,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.407759,-100.959895,,,oil,inactive,well,,,1962-07-19,1962-11-06,,4810,0,Kansas Geological Survey / KCC,0
 KS,15-081-00069,HOFFMAN 'B' 1,HOFFMAN 'B',1,Casillas Petroleum Corp,081,Haskell,VICTORY,37.465905,-100.969266,,,oil,active,well,,,1961-12-22,1962-04-03,,5682,0,Kansas Geological Survey / KCC,0
 KS,15-081-00070,PLEASANT PRAIRIE was J. W. JONES 16 59,PLEASANT PRAIRIE was J. W. JONES 16,59,Casillas Petroleum Corp,081,Haskell,PLEASANT PRAIRIE,37.730014,-101.04815,,,oil,plugged,plug,,,1954-03-19,1954-05-12,2017-11-13,5100,0,Kansas Geological Survey / KCC,0
@@ -449,13 +449,13 @@ KS,15-081-00500,GHEEN 1,GHEEN,1,"Eiger Operating Company, LLC",081,Haskell,HUGOT
 KS,15-081-00501,LOWER 1,LOWER,1,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.452743,-100.898017,,,gas,active,well,,,1949-09-09,1949-09-24,,2754,0,Kansas Geological Survey / KCC,0
 KS,15-081-00502,MCCOY 1,MCCOY,1,Mayhew Properties,081,Haskell,HUGOTON GAS AREA,37.45265,-100.879431,,,gas,active,well,,,1953-02-21,1953-03-11,,2747,0,Kansas Geological Survey / KCC,0
 KS,15-081-00503,LEONARD 1,LEONARD,1,Scout Energy Management LLC,081,Haskell,HUGOTON GAS AREA,37.438451,-100.88058,,,gas,plugged,plug,,,1950-06-16,1950-07-14,2024-02-28,2740,0,Kansas Geological Survey / KCC,0
-KS,15-081-00504,PECHIN 1,PECHIN,1,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.43776,-100.899497,,,gas,inactive,well,,,1950-03-27,1950-10-01,,2730,0,Kansas Geological Survey / KCC,0
+KS,15-081-00504,PECHIN 1,PECHIN,1,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.43776,-100.899497,,,gas,inactive,well,,,1950-03-27,1950-10-01,,2787,0,Kansas Geological Survey / KCC,0
 KS,15-081-00505,HOBBLE 1,HOBBLE,1,Medicine Bow Operating Company,081,Haskell,HUGOTON GAS AREA,37.438871,-100.915942,,,gas,plugged,plug,,,1952-11-14,1952-11-14,2000-08-02,2773,0,Kansas Geological Survey / KCC,0
 KS,15-081-00506,HAGUE 1,HAGUE,1,"Riviera Operating, LLC",081,Haskell,HUGOTON GAS AREA,37.43914,-100.934219,,,gas,plugged,plug,,,1953-02-05,1953-03-06,2019-04-17,2780,0,Kansas Geological Survey / KCC,0
 KS,15-081-00507,BLACK Gas Unit 1,BLACK Gas Unit,1,BP America Production Company,081,Haskell,HUGOTON GAS AREA,37.43907,-100.95239,,,gas,plugged,plug,,,1952-08-04,1952-08-22,1987-07-30,2783,0,Kansas Geological Survey / KCC,0
 KS,15-081-00508,ANTON 'A' 1,ANTON 'A',1,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.441639,-100.971798,,,gas,active,well,,,1951-07-12,1951-07-29,,2783,0,Kansas Geological Survey / KCC,0
 KS,15-081-00509,Wilson 'D' 1,Wilson 'D',1,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.424519,-100.971698,,,gas,active,well,,,1950-04-10,1950-05-04,,2770,0,Kansas Geological Survey / KCC,0
-KS,15-081-00510,SUMMERS Gas Unit 1,SUMMERS Gas Unit,1,BP America Production Company,081,Haskell,HUGOTON GAS AREA,37.423689,-100.953521,,,gas,plugged,plug,,,1952-08-12,1952-09-03,1989-06-04,2784,0,Kansas Geological Survey / KCC,0
+KS,15-081-00510,SUMMERS Gas Unit 'A' 1,SUMMERS Gas Unit 'A',1,BP America Production Company,081,Haskell,HUGOTON GAS AREA,37.423689,-100.953521,,,gas,plugged,plug,,,1952-08-12,1952-09-03,1989-06-04,2784,0,Kansas Geological Survey / KCC,0
 KS,15-081-00511,U. V. ANTON 1,U. V. ANTON,1,"Merit Energy Company, LLC",081,Haskell,HUGOTON GAS AREA,37.423687,-100.935159,,,gas,plugged,plug,,,1951-07-05,1951-08-01,2022-10-13,2800,0,Kansas Geological Survey / KCC,0
 KS,15-081-00512,Shaffer 'C' 1,Shaffer 'C',1,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.42441,-100.91596,,,gas,active,well,,,1953-04-12,1953-04-12,,2765,0,Kansas Geological Survey / KCC,0
 KS,15-081-00513,Watkins 'C' 1,Watkins 'C',1,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.424585,-100.897822,,,gas,active,well,,,1953-04-17,1953-04-25,,2765,0,Kansas Geological Survey / KCC,0
@@ -529,9 +529,9 @@ KS,15-081-01002,CLAIR CURRY 2-2,CLAIR CURRY,2-2,"Helmerich & Payne, Inc.",081,Ha
 KS,15-081-01003,Thompson 'B' 4,Thompson 'B',4,OXY USA Inc.,081,Haskell,,37.396931,-100.973273,,,oil,plugged,plug,,1992-03-13,1962-02-21,1962-06-05,1993-01-30,4772,0,Kansas Geological Survey / KCC,0
 KS,15-081-01128,ANTON GAS UNIT 2-1,ANTON GAS UNIT,2-1,AMOCO PRODCUTION CO.,081,Haskell,,37.438639,-100.971225,,,gas,plugged,plug,,,,,1985-03-01,5600,0,Kansas Geological Survey / KCC,0
 KS,15-081-10000,Lemon 'B' 1,Lemon 'B',1,Admiral Oil Co.,081,Haskell,KOENIG EAST,37.54209,-100.93235,,,other,dry,plug,,,1962-03-05,1962-10-16,1964-01-17,5718,0,Kansas Geological Survey / KCC,0
-KS,15-081-10001,Lemon 'K' 1,Lemon 'K',1,Admiral Oil Co.,081,Haskell,KOENIG EAST,37.534867,-100.941578,,,oil,plugged,plug,,,1961-06-18,1961-08-14,1967-05-23,5755,0,Kansas Geological Survey / KCC,0
+KS,15-081-10001,Lemon 'K' 1,Lemon 'K',1,"Petroleum, Inc.",081,Haskell,KOENIG EAST,37.534854,-100.941372,,,other,dry,plug,,,1960-06-27,1960-07-16,1960-07-16,5755,0,Kansas Geological Survey / KCC,0
 KS,15-081-10002,ROONEY 1,ROONEY,1,"American Warrior, Inc.",081,Haskell,VICTORY,37.433259,-100.996115,,,oil,plugged,plug,,,1965-04-05,1965-05-06,1991-01-03,4220,0,Kansas Geological Survey / KCC,0
-KS,15-081-10003,E M GREGG 4,E M GREGG,4,Anadarko Petroleum Corporation,081,Haskell,EUBANK,37.563835,-101.065829,,,gas,plugged,plug,,,1995-11-13,1995-11-13,2002-12-30,5502,0,Kansas Geological Survey / KCC,0
+KS,15-081-10003,E. M. GREGG 4,E. M. GREGG,4,Mesa Petroleum Co.,081,Haskell,EUBANK,37.563835,-101.065829,,,gas,active,well,,,1968-08-01,1968-08-01,,5502,0,Kansas Geological Survey / KCC,0
 KS,15-081-10004,DUDLEY TOWNSHIP UNIT 1-12,DUDLEY TOWNSHIP UNIT,1-12,Mesa Petroleum Co.,081,Haskell,VICTORY,37.454984,-100.987055,,,oil,plugged,plug,,,1963-07-09,1953-07-24,1980-09-25,4849,0,Kansas Geological Survey / KCC,0
 KS,15-081-10005,DUDLEY TOWNSHIP 2-12,DUDLEY TOWNSHIP,2-12,"Pioneer Natural Resources USA, Inc.",081,Haskell,VICTORY,37.45861,-100.987051,,,gas,active,well,,,1963-08-09,1963-09-12,,4855,0,Kansas Geological Survey / KCC,0
 KS,15-081-10006,M. FROMONG UNIT 2,M. FROMONG UNIT,2,ASHLAND OIL,081,Haskell,VICTORY,37.451325,-100.987057,,,other,dry,plug,,,1963-10-19,1963-10-31,1963-10-31,5459,0,Kansas Geological Survey / KCC,0
@@ -572,7 +572,7 @@ KS,15-081-10045,Thompson 'E' 1,Thompson 'E',1,Cities Service Co.,081,Haskell,VIC
 KS,15-081-10046,Thompson 'E' 2,Thompson 'E',2,OXY USA Inc.,081,Haskell,VICTORY,37.40056,-100.977828,,,oil,active,well,,,1962-08-10,1962-11-06,,4950,0,Kansas Geological Survey / KCC,0
 KS,15-081-10047,Doerksen 1,Doerksen,1,W. J. Coppinger,081,Haskell,HUGOTON GAS AREA,37.589238,-101.024219,,,other,dry,plug,,,1963-06-18,1963-07-06,1963-07-06,5635,0,Kansas Geological Survey / KCC,0
 KS,15-081-10048,Doerksen 2,Doerksen,2,W. J. Coppinger,081,Haskell,EUBANK,37.5892,-101.033328,,,oil,plugged,plug,,,1964-01-08,1964-01-27,1964-09-22,5665,0,Kansas Geological Survey / KCC,0
-KS,15-081-10049,DUBOIS 1,DUBOIS,1,COPPINGER W J,081,Haskell,EUBANK NORTH,37.629182,-101.064959,,,oil,plugged,plug,,,1965-06-01,1965-06-29,1988-10-20,5763,0,Kansas Geological Survey / KCC,0
+KS,15-081-10049,DUBOIS 1,DUBOIS,1,COPPINGER W J,081,Haskell,EUBANK NORTH,37.629182,-101.064959,,,oil,active,well,,,1964-10-14,1964-12-15,,5763,0,Kansas Geological Survey / KCC,0
 KS,15-081-10050,EUBANK 1,EUBANK,1,"PETROLEUM, INC.",081,Haskell,,37.621934,-101.074047,,,other,dry,plug,,,1958-12-31,1959-01-30,1959-01-30,5760,0,Kansas Geological Survey / KCC,0
 KS,15-081-10051,SCHNELLBACHER 'A' or HOPKINS 'A' 1 2,SCHNELLBACHER 'A' or HOPKINS 'A' 1,2,CITIES SERVICE CO,081,Haskell,VICTORY,37.404141,-100.982465,,,gas,plugged,plug,,,1963-01-03,1963-01-20,1970-06-05,4920,0,Kansas Geological Survey / KCC,0
 KS,15-081-10052,HUGHES 1-22,HUGHES,1-22,Edison Operating Company LLC,081,Haskell,EUBANK,37.593481,-101.019709,,,oil,plugged,plug,,,1961-11-25,1962-12-13,2019-12-19,4211,0,Kansas Geological Survey / KCC,0
@@ -601,9 +601,9 @@ KS,15-081-10076,Eubank 'D' 3,Eubank 'D',3,Casillas Petroleum Corp,081,Haskell,EU
 KS,15-081-10077,Eubank 'D' 4,Eubank 'D',4,Casillas Petroleum Corp,081,Haskell,EUBANK,37.574745,-101.042698,,,oil,active,well,,,1961-07-01,1961-08-21,,5639,0,Kansas Geological Survey / KCC,0
 KS,15-081-10078,EUBANK 'E' 1,EUBANK 'E',1,Casillas Petroleum Corp,081,Haskell,EUBANK,37.60021,-101.01055,,,oil,active,well,,,1959-09-09,1960-02-10,,5646,0,Kansas Geological Survey / KCC,0
 KS,15-081-10079,Eubank 'D' 2,Eubank 'D',2,Casillas Petroleum Corp,081,Haskell,EUBANK,37.571135,-101.038028,,,oil,active,well,,,1990-01-08,1990-01-31,,5585,0,Kansas Geological Survey / KCC,0
-KS,15-081-10080,EUBANK 4,EUBANK,4,"Helmerich & Payne, Inc.",081,Haskell,,37.58211,-101.042481,,,swd,plugged,plug,,,1966-03-12,1966-03-21,1990-05-14,5502,0,Kansas Geological Survey / KCC,0
+KS,15-081-10080,EUBANK 'G' 1,EUBANK 'G',1,HELMERICH & PAYNE,081,Haskell,EUBANK,37.581945,-101.042688,,,oil,plugged,plug,,,1959-11-13,1959-12-08,1990-05-14,5614,0,Kansas Geological Survey / KCC,0
 KS,15-081-10081,GREGG 1,GREGG,1,Casillas Petroleum Corp,081,Haskell,,37.567449,-101.033361,,,oil,active,well,,,1962-09-17,1962-09-23,,5598,0,Kansas Geological Survey / KCC,0
-KS,15-081-10082,HOFFMAN B 2,HOFFMAN B,2,"Helmerich & Payne, Inc.",081,Haskell,,37.462279,-100.964014,,,swd,plugged,plug,,,,,1985-04-17,,0,Kansas Geological Survey / KCC,0
+KS,15-081-10082,HOFFMAN 'B' 2,HOFFMAN 'B',2,HELMERICH & PAYNE,081,Haskell,VICTORY,37.462279,-100.96401,,,other,dry,plug,,,1962-02-05,1962-03-13,1985-04-01,4651,0,Kansas Geological Survey / KCC,0
 KS,15-081-10084,JONES 0-20,JONES,0-20,Casillas Petroleum Corp,081,Haskell,PLEASANT PRAIRIE,37.713793,-101.054881,,,oil,active,well,,,1955-08-07,1956-08-24,,5122,0,Kansas Geological Survey / KCC,0
 KS,15-081-10085,JONES 0-21,JONES,0-21,Casillas Petroleum Corp,081,Haskell,PLEASANT PRAIRIE,37.717289,-101.059315,,,oil,active,well,,,1955-09-16,1955-10-19,,5163,0,Kansas Geological Survey / KCC,0
 KS,15-081-10087,PLEASANT PRAIRIE UNIT 61,PLEASANT PRAIRIE UNIT,61,Casillas Petroleum Corp,081,Haskell,PLEASANT PRAIRIE,37.728133,-101.05467,,,injection,active,swd,,,,1967-03-15,,5176,0,Kansas Geological Survey / KCC,0
@@ -660,7 +660,7 @@ KS,15-081-10141,JAMES OPERATING UNIT 'A' 1,JAMES OPERATING UNIT 'A',1,PAN AMERIC
 KS,15-081-10142,James Operating Unit 'A' 3,James Operating Unit 'A',3,Pan American Petroleum Corp.,081,Haskell,VICTORY,37.433189,-100.932402,,,other,dry,plug,,1962-12-21,1962-12-18,1963-01-04,1963-01-04,5400,0,Kansas Geological Survey / KCC,0
 KS,15-081-10143,JAMES OPERATING UNIT 'A' 4,JAMES OPERATING UNIT 'A',4,PAN AMERICAN PETROLEUM CORP,081,Haskell,VICTORY,37.433189,-100.941494,,,oil,plugged,plug,,1962-10-03,1962-09-29,1962-10-26,1979-04-12,4800,0,Kansas Geological Survey / KCC,0
 KS,15-081-10144,JAMES Gas Unit 'B' 1,JAMES Gas Unit 'B',1,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.718558,-100.793204,,,gas,active,well,,,1963-09-28,1963-10-29,,2750,0,Kansas Geological Survey / KCC,0
-KS,15-081-10145,KELLY Gas Unit 'C' 1,KELLY Gas Unit 'C',1,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.682121,-100.793359,,,gas,inactive,well,,,1964-02-21,1964-03-24,,2780,0,Kansas Geological Survey / KCC,0
+KS,15-081-10145,KELLY Gas Unit 'C' 1,KELLY Gas Unit 'C',1,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.682121,-100.793359,,,gas,inactive,well,,,1964-02-21,1964-03-24,,2800,0,Kansas Geological Survey / KCC,0
 KS,15-081-10146,Kelman Gas Unit 1,Kelman Gas Unit,1,Pan American Petroleum Corp.,081,Haskell,,37.513113,-100.841507,,,other,dry,plug,,,1961-12-06,1961-12-31,1962-01-01,6200,0,Kansas Geological Survey / KCC,0
 KS,15-081-10147,LEMON 1 NorthWest,LEMON,1 NorthWest,BP America Production Company,081,Haskell,VICTORY,37.438627,-100.944949,,,swd,plugged,plug,,1963-05-13,1963-05-13,1963-05-16,1985-03-25,1504,0,Kansas Geological Survey / KCC,0
 KS,15-081-10148,Leonard Gas Unit 1,Leonard Gas Unit,1,Scout Energy Management LLC,081,Haskell,HUGOTON GAS AREA,37.538509,-100.823399,,,gas,plugged,plug,,,1962-10-14,1962-11-13,2022-10-03,2760,0,Kansas Geological Survey / KCC,0
@@ -690,7 +690,7 @@ KS,15-081-10172,L. T. WILLIAMS 1,L. T. WILLIAMS,1,PAN AMERICAN PETROLEUM CORP,08
 KS,15-081-10173,L. T. WILLIAMS 2,L. T. WILLIAMS,2,Quinque Operating Company,081,Haskell,VICTORY,37.429563,-100.946049,,,oil_gas,plugged,plug,,1964-01-30,1964-01-30,1964-03-17,2002-03-04,5500,0,Kansas Geological Survey / KCC,0
 KS,15-081-10174,L. T. WILLIAMS 3,L. T. WILLIAMS,3,BP America Production Company,081,Haskell,VICTORY,37.425924,-100.959657,,,oil,plugged,plug,,1965-03-19,1965-04-20,1965-04-29,1983-07-28,5500,0,Kansas Geological Survey / KCC,0
 KS,15-081-10175,M. H. WILLIAMS 2,M. H. WILLIAMS,2,PAN AMERICAN PETROLEUM CORP,081,Haskell,VICTORY,37.45129,-100.97814,,,other,dry,plug,,,1963-05-24,1963-06-14,1963-11-06,4850,0,Kansas Geological Survey / KCC,0
-KS,15-081-10176,W. M. Wilson 1,W. M. Wilson,1,BP America Production Company,081,Haskell,VICTORY,37.411386,-100.97334,,,oil,plugged,plug,,,1983-04-14,1983-04-14,1989-05-24,4800,0,Kansas Geological Survey / KCC,0
+KS,15-081-10176,W. M. Wilson 1,W. M. Wilson,1,BP America Production Company,081,Haskell,VICTORY,37.411386,-100.97334,,,oil,active,well,,,1962-08-02,1962-09-06,,4800,0,Kansas Geological Survey / KCC,0
 KS,15-081-10177,W. M. Wilson 2,W. M. Wilson,2,Pan American Petroleum Corp.,081,Haskell,VICTORY,37.415012,-100.977903,,,gas,plugged,plug,,,1962-08-31,1962-10-12,1969-12-12,4800,0,Kansas Geological Survey / KCC,0
 KS,15-081-10178,W. M. Wilson 'B' 3,W. M. Wilson 'B',3,BP America Production Company,081,Haskell,VICTORY,37.425941,-100.97803,,,oil,plugged,plug,,,1964-06-18,1964-07-10,1984-08-08,4908,0,Kansas Geological Survey / KCC,0
 KS,15-081-10179,W. M. Wilson 'B' 2,W. M. Wilson 'B',2,BP America Production Company,081,Haskell,VICTORY,37.429563,-100.973531,,,oil,plugged,plug,,,1964-09-14,1964-09-26,1985-01-06,5550,0,Kansas Geological Survey / KCC,0
@@ -699,7 +699,7 @@ KS,15-081-10181,Jones 1-16,Jones,1-16,PANHANDLE DEVELOPMENT CO. INC.,081,Haskell
 KS,15-081-10182,Lemon 'H' 1,Lemon 'H',1,Continental Energy,081,Haskell,EUBANK,37.585777,-100.992259,,,oil,plugged,plug,,,1960-09-28,1960-09-30,1994-06-24,5669,0,Kansas Geological Survey / KCC,0
 KS,15-081-10183,LIGHTCAP 1,LIGHTCAP,1,PETROLEUM INC,081,Haskell,EUBANK,37.578326,-101.056141,,,oil,plugged,plug,,,1959-10-03,1959-10-29,1964-12-08,5622,0,Kansas Geological Survey / KCC,0
 KS,15-081-10184,LIGHTCAP 2,LIGHTCAP,2,PETROLEUM INC,081,Haskell,EUBANK,37.581951,-101.056099,,,other,dry,plug,,,1960-07-20,1960-08-14,1960-08-14,5620,0,Kansas Geological Survey / KCC,0
-KS,15-081-10185,Bell 'B' 1,Bell 'B',1,R.W. Rine Drilling Co.,081,Haskell,EUBANK NORTH,37.647443,-101.037818,,,other,dry,plug,,,1965-03-01,1965-04-22,,5587,0,Kansas Geological Survey / KCC,0
+KS,15-081-10185,Bell 'B' 1,Bell 'B',1,R.W. Rine Drilling Co.,081,Haskell,EUBANK NORTH,37.647443,-101.037818,,,other,dry,plug,,,1961-03-09,1961-03-31,1961-03-31,5580,0,Kansas Geological Survey / KCC,0
 KS,15-081-10186,Fletcher 'E' 1,Fletcher 'E',1,OXY USA Inc.,081,Haskell,EUBANK NORTH,37.640161,-101.047165,,,oil,plugged,plug,,,1964-05-10,1964-05-30,1985-09-04,5430,0,Kansas Geological Survey / KCC,0
 KS,15-081-10189,MOORE 2,MOORE,2,Trees Oil Co.,081,Haskell,SATANTA,37.425967,-101.046218,,,other,dry,plug,,1957-01-30,1957-01-30,1957-03-05,1957-03-05,6067,0,Kansas Geological Survey / KCC,0
 KS,15-081-10190,Hall 1-28,Hall,1-28,"Borderline, Inc.",081,Haskell,EUBANK,37.491424,-101.046757,,,oil,plugged,plug,,,1964-01-26,1964-04-21,2004-06-29,5478,0,Kansas Geological Survey / KCC,0
@@ -711,7 +711,7 @@ KS,15-081-10195,JENNIE E. FENN 1,JENNIE E. FENN,1,UNITED PRODUCING,081,Haskell,E
 KS,15-081-10196,JOHN FLEET UNIT 1,JOHN FLEET UNIT,1,UNITED PROD,081,Haskell,EUBANK,37.571074,-101.047087,,,oil,plugged,plug,,,1959-10-01,1959-10-23,1978-07-25,5660,0,Kansas Geological Survey / KCC,0
 KS,15-081-10197,JOHN J FLEET 2,JOHN J FLEET,2,UNITED PRODUCING,081,Haskell,EUBANK,37.574702,-101.051619,,,other,dry,plug,,,1960-01-26,1960-02-18,1962-12-21,5725,0,Kansas Geological Survey / KCC,0
 KS,15-081-10200,E. M. Gregg 3,E. M. Gregg,3,Lario Oil & Gas Company,081,Haskell,EUBANK,37.560321,-101.051798,,,swd,active,swd,,,2000-04-22,2000-06-29,,5555,0,Kansas Geological Survey / KCC,0
-KS,15-081-10201,GREGG 5,GREGG,5,Mesa Petroleum Co.,081,Haskell,,37.56748,-101.06988,,,swd,plugged,plug,,,1961-08-26,1961-08-26,1983-09-20,5496,0,Kansas Geological Survey / KCC,0
+KS,15-081-10201,E. M. GREGG 5,E. M. GREGG,5,UNITED PRODUCING,081,Haskell,EUBANK,37.56748,-101.06988,,,other,dry,plug,,,1960-11-11,1960-12-27,1983-09-01,5492,0,Kansas Geological Survey / KCC,0
 KS,15-081-10202,MOODY 1,MOODY,1,ROCK ISLAND OIL & REFINING,081,Haskell,PLEASANT PRAIRIE,37.698244,-101.023655,,,oil,plugged,plug,,,1960-09-09,1960-11-18,1975-02-01,5205,0,Kansas Geological Survey / KCC,0
 KS,15-081-10203,E. M. Gregg 6,E. M. Gregg,6,Lario Oil & Gas Company,081,Haskell,EUBANK,37.556644,-101.037935,,,oil_gas,inactive,well,,,2011-07-20,2011-08-17,,5439,0,Kansas Geological Survey / KCC,0
 KS,15-081-10204,HICKMAN UNIT 1,HICKMAN UNIT,1,UNITED PRODUCING,081,Haskell,EUBANK,37.520168,-101.046376,,,gas,plugged,plug,,,1961-06-03,1961-08-28,1973-09-17,5521,0,Kansas Geological Survey / KCC,0
@@ -762,7 +762,7 @@ KS,15-081-20002,Wratil 2,Wratil,2,W. J. Coppinger,081,Haskell,EUBANK,37.585681,-
 KS,15-081-20003,ANTON UNIT 'C' 1,ANTON UNIT 'C',1,BP America Production Company,081,Haskell,VICTORY,37.440466,-100.978131,,,oil,plugged,plug,,1967-09-15,1967-09-22,1967-11-03,1985-01-14,4250,0,Kansas Geological Survey / KCC,0
 KS,15-081-20004,Watkins Gas Unit 'C' 2,Watkins Gas Unit 'C',2,BP America Production Company,081,Haskell,HUGOTON GAS AREA,37.431252,-100.898185,,,swd,plugged,plug,,,1967-11-21,1968-01-04,1985-08-21,1505,0,Kansas Geological Survey / KCC,0
 KS,15-081-20005,ROY 'A' 5,ROY 'A',5,ASHLAND OIL,081,Haskell,HUGOTON GAS AREA,37.638606,-100.930102,,,other,dry,plug,,,1968-02-02,1968-07-03,1969-01-31,2859,0,Kansas Geological Survey / KCC,0
-KS,15-081-20006,COX 'C' 1,COX 'C',1,Casillas Petroleum Corp,081,Haskell,EUBANK NORTHEAST,37.596739,-100.978609,,,injection,active,swd,,,,,,5664,0,Kansas Geological Survey / KCC,0
+KS,15-081-20006,COX 'C' 1,COX 'C',1,Helmerich and Payne Inc.,081,Haskell,EUBANK NORTHEAST,37.596729,-100.978078,,,oil,active,well,,,1968-02-06,1968-03-26,,5660,0,Kansas Geological Survey / KCC,0
 KS,15-081-20007,REIMER 'B' 1,REIMER 'B',1,Cimarex Energy Co.,081,Haskell,EUBANK,37.563945,-101.010648,,,oil,plugged,plug,,,1968-02-19,1968-04-09,2013-12-20,4746,0,Kansas Geological Survey / KCC,0
 KS,15-081-20008,WINGER 1,WINGER,1,HELMERICH & PAYNE,081,Haskell,HUGOTON GAS AREA,37.665571,-100.686251,,,other,dry,plug,,,1968-02-20,1968-03-05,1968-03-05,5421,0,Kansas Geological Survey / KCC,0
 KS,15-081-20009,EUBANK 'H' 1,EUBANK 'H',1,Casillas Petroleum Corp,081,Haskell,EUBANK,37.600155,-100.983137,,,oil,active,well,,,1968-06-01,1968-07-19,,5665,0,Kansas Geological Survey / KCC,0
@@ -945,7 +945,7 @@ KS,15-081-20190,YUNCKER 2-14,YUNCKER,2-14,BCE-Mach LLC,081,Haskell,KOENIG,37.529
 KS,15-081-20191,WALDRON 1,WALDRON,1,TEXAS O & G,081,Haskell,Dunham Northwest,37.491103,-100.673137,,,other,dry,plug,,,1980-03-08,1980-03-31,1980-03-31,5800,0,Kansas Geological Survey / KCC,0
 KS,15-081-20192,KOEHN 'A' 1,KOEHN 'A',1,"Koehn, John W.",081,Haskell,HUGOTON GAS AREA,37.703949,-100.789667,,,gas,active,well,,,1980-03-08,1980-10-20,,2744,0,Kansas Geological Survey / KCC,0
 KS,15-081-20194,WATSON JOY Gas Unit 1,WATSON JOY Gas Unit,1,Amoco Production Co.,081,Haskell,HUGOTON GAS AREA,37.645793,-100.811666,,,other,dry,plug,,,1980-03-05,1980-03-09,1980-10-27,2970,0,Kansas Geological Survey / KCC,0
-KS,15-081-20195,HOFFMAN 'A' 2-2,HOFFMAN 'A',2-2,Casillas Petroleum Corp,081,Haskell,HUGOTON GAS AREA,37.469505,-100.959956,,,gas,active,well,,1990-12-06,1991-01-22,1991-02-18,,5600,0,Kansas Geological Survey / KCC,0
+KS,15-081-20195,HOFFMAN 'C' 1,HOFFMAN 'C',1,"Helmerich & Payne, Inc.",081,Haskell,VICTORY,37.46955,-100.960015,,,oil,active,well,,1980-03-07,1980-03-13,1980-06-03,,5628,0,Kansas Geological Survey / KCC,0
 KS,15-081-20196,TATON Gas Unit 2,TATON Gas Unit,2,"Eiger Operating Company, LLC",081,Haskell,PANOMA GAS AREA,37.641592,-101.085878,,,gas,active,well,,,1980-05-06,1980-07-14,,3111,0,Kansas Geological Survey / KCC,0
 KS,15-081-20197,Fletcher 'G' 1,Fletcher 'G',1,OXY USA Inc.,081,Haskell,PANOMA GAS AREA,37.63834,-101.049502,,,gas,plugged,plug,,,1980-04-11,1980-04-16,1989-02-14,3080,0,Kansas Geological Survey / KCC,0
 KS,15-081-20198,H. P. ROONEY 2-5,H. P. ROONEY,2-5,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.473595,-101.059726,,,gas,active,well,,,1988-07-21,1989-01-24,,5600,0,Kansas Geological Survey / KCC,0
@@ -954,7 +954,7 @@ KS,15-081-20200,Dudley Township 3-12,Dudley Township,3-12,Chaco Energy Company,0
 KS,15-081-20201,KOEHN 'A' 1,KOEHN 'A',1,TEXAS OIL & GAS CORPORATION,081,Haskell,HUGOTON GAS AREA,37.623575,-100.775521,,,other,dry,plug,,1980-04-17,1980-11-25,1981-01-20,1985-06-28,3400,0,Kansas Geological Survey / KCC,0
 KS,15-081-20202,U. V. ANTON 'B' 3,U. V. ANTON 'B',3,Amoco Production Co.,081,Haskell,VICTORY,37.426227,-100.937294,,,other,dry,plug,,,1980-05-24,1980-12-20,1981-02-01,5115,0,Kansas Geological Survey / KCC,0
 KS,15-081-20203,OMO 'A' 1,OMO 'A',1,TEXAS O & G,081,Haskell,Dunham Northwest,37.486582,-100.676573,,,other,dry,plug,,,1980-06-25,1980-07-08,1980-07-31,5800,0,Kansas Geological Survey / KCC,0
-KS,15-081-20204,Gregg 8-4,Gregg,8-4,Anadarko Petroleum Corporation,081,Haskell,EUBANK,37.55659,-101.048374,,,oil_gas,plugged,plug,,,2000-07-18,2000-08-03,2002-09-12,5490,0,Kansas Geological Survey / KCC,0
+KS,15-081-20204,Gregg 8-4,Gregg,8-4,Anadarko Petroleum Corporation,081,Haskell,EUBANK,37.556589,-101.047709,,,gas,active,well,,,1980-07-01,1980-09-12,,5490,0,Kansas Geological Survey / KCC,0
 KS,15-081-20205,MOESCHL 1,MOESCHL,1,MID-CONTINENT ENERGY,081,Haskell,,37.480137,-100.736834,,,other,dry,plug,,,1981-01-26,1981-02-17,1981-02-28,5590,0,Kansas Geological Survey / KCC,0
 KS,15-081-20206,WALDRON 3,WALDRON,3,"First National Oil, Inc.",081,Haskell,Dunham Northwest,37.490264,-100.671936,,,oil,plugged,plug,,,1980-07-08,1980-08-27,2011-11-02,5450,0,Kansas Geological Survey / KCC,0
 KS,15-081-20207,YUNCKER OWWO 3-14,YUNCKER OWWO,3-14,BCE-Mach LLC,081,Haskell,KOENIG,37.52772,-101.005807,,,oil,active,well,,2024-02-09,2024-03-14,2024-04-30,,5479,0,Kansas Geological Survey / KCC,1
@@ -1031,7 +1031,7 @@ KS,15-081-20291,LIGHT 'E' 1,LIGHT 'E',1,OXY USA Inc.,081,Haskell,KOENIG,37.54944
 KS,15-081-20292,GREGG 3,GREGG,3,Lario Oil & Gas Company,081,Haskell,EUBANK,37.563897,-101.033296,,,oil,active,well,,,1983-11-05,1984-01-16,,5500,0,Kansas Geological Survey / KCC,0
 KS,15-081-20293,Hall 'K' 8,Hall 'K',8,OXY USA Inc.,081,Haskell,EUBANK,37.552974,-101.06071,,,oil,plugged,plug,,,1983-11-21,1984-02-08,1997-10-22,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-20295,SWLVLU 15,SWLVLU,15,"Merit Energy Company, LLC",081,Haskell,VICTORY,37.410529,-100.97232,,,oil,plugged,plug,,,2009-06-29,2009-07-02,2019-07-30,6227,0,Kansas Geological Survey / KCC,0
-KS,15-081-20296,Clifford Stapleton 1,Clifford Stapleton,1,Presco Western LLC,081,Haskell,,37.415026,-100.87834,,,other,dry,plug,,2003-02-14,2003-02-19,2003-03-10,2003-03-10,5800,0,Kansas Geological Survey / KCC,0
+KS,15-081-20296,Clifford Stapleton 1,Clifford Stapleton,1,Amoco Production Co.,081,Haskell,,37.415054,-100.877932,,,other,dry,plug,,,1983-11-25,1983-12-19,1983-12-31,5800,0,Kansas Geological Survey / KCC,0
 KS,15-081-20298,HENRY 'A' 1-16,HENRY 'A',1-16,L&DWG LLC,081,Haskell,HUGOTON GAS AREA,37.61662,-100.720888,,,gas,active,well,,,1983-12-09,1984-02-25,,5520,0,Kansas Geological Survey / KCC,0
 KS,15-081-20299,LUCAS 3-22,LUCAS,3-22,Edison Operating Company LLC,081,Haskell,EUBANK,37.59389,-101.03015,,,oil,plugged,plug,,,2008-05-31,2008-06-11,2019-05-03,5559,0,Kansas Geological Survey / KCC,0
 KS,15-081-20300,Ellsaesser 1,Ellsaesser,1,"Eiger Operating Company, LLC",081,Haskell,LEMON NORTHEAST,37.505859,-100.900661,,,gas,active,well,,,1984-01-24,1985-04-22,,5513,0,Kansas Geological Survey / KCC,0
@@ -1116,7 +1116,7 @@ KS,15-081-20386,GRANGER 1-29,GRANGER,1-29,BOGERT OIL,081,Haskell,,37.665705,-100
 KS,15-081-20387,Daniels 1-25,Daniels,1-25,BEREXCO LLC,081,Haskell,LEMON NORTHEAST,37.503179,-100.888108,,,oil_gas,active,well,,,1985-09-21,1985-10-12,,5750,0,Kansas Geological Survey / KCC,0
 KS,15-081-20388,ONION MORROW UNIT (OMU) 401W,ONION MORROW UNIT (OMU),401W,"Eiger Operating Company, LLC",081,Haskell,,37.549399,-101.023731,,,injection,inactive,swd,,,,,,5570,0,Kansas Geological Survey / KCC,0
 KS,15-081-20389,Murphy 1-34,Murphy,1-34,Edison Operating Company LLC,081,Haskell,EUBANK,37.487818,-101.032675,,,water_supply,plugged,plug,,,1994-09-07,1994-09-15,2021-06-10,5591,0,Kansas Geological Survey / KCC,0
-KS,15-081-20391,Daniels 2-25,Daniels,2-25,"Oil Producers, Inc. of Kansas",081,Haskell,LEMON NORTHEAST,37.49593,-100.883543,,,oil_gas,plugged,plug,,,1986-03-10,1993-02-23,2013-11-15,5800,0,Kansas Geological Survey / KCC,0
+KS,15-081-20391,Daniels 2-25,Daniels,2-25,R.J. Patrick Operating Company,081,Haskell,LEMON NORTHEAST,37.495913,-100.883485,,,oil,active,well,,,1985-10-23,1985-11-02,,5808,0,Kansas Geological Survey / KCC,0
 KS,15-081-20392,NELSON UNIT 1-A 2,NELSON UNIT 1-A,2,EXXONMOBIL Oil Corp,081,Haskell,HUGOTON GAS AREA,37.646062,-100.966373,,,gas,plugged,plug,,,1985-11-19,1986-02-05,1992-07-02,2908,0,Kansas Geological Survey / KCC,0
 KS,15-081-20393,HOLLOWAY 2,HOLLOWAY,2,"American Warrior, Inc.",081,Haskell,CHIEF,37.556769,-100.8063,,,oil,active,well,,,1985-12-14,1986-02-05,,5600,0,Kansas Geological Survey / KCC,0
 KS,15-081-20394,FLICK 2,FLICK,2,BP America Production Company,081,Haskell,PANOMA GAS AREA,37.60185,-101.085817,,,gas,plugged,plug,,,1985-12-12,1986-02-11,1994-06-02,3133,0,Kansas Geological Survey / KCC,0
@@ -1155,7 +1155,7 @@ KS,15-081-20429,ANNA E. EBAUGH 1,ANNA E. EBAUGH,1,"Veenker Resources, Inc.",081,
 KS,15-081-20430,Wright Trust 2-13,Wright Trust,2-13,BEREXCO LLC,081,Haskell,U. S. 83,37.524041,-100.877625,,,gas,inactive,well,,,1987-01-23,1987-05-20,,5800,0,Kansas Geological Survey / KCC,0
 KS,15-081-20431,FLETCHER UNIT 2,FLETCHER UNIT,2,"Eiger Operating Company, LLC",081,Haskell,PANOMA GAS AREA,37.607414,-101.047249,,,gas,active,well,,,1987-06-13,1987-06-18,,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-20432,Laverne 1-18,Laverne,1-18,BEREXCO LLC,081,Haskell,U. S. 83,37.524349,-100.864669,,,oil,plugged,plug,,,1987-02-21,1988-02-20,2025-06-23,5800,0,Kansas Geological Survey / KCC,0
-KS,15-081-20433,HOFFMAN 'D' 1,HOFFMAN 'D',1,Casillas Petroleum Corp,081,Haskell,VICTORY,37.469509,-100.946151,,,gas,plugged,plug,,,1989-11-15,1989-11-15,2017-04-25,5700,0,Kansas Geological Survey / KCC,0
+KS,15-081-20433,HOFFMAN 'D' 1,HOFFMAN 'D',1,"Helmerich & Payne, Inc.",081,Haskell,VICTORY,37.469539,-100.946165,,,gas,active,well,,1987-02-20,1987-05-14,1987-06-18,,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-20434,CAIN 2,CAIN,2,Anadarko E & P Onshore LLC,081,Haskell,HUGOTON GAS AREA,37.559495,-100.820302,,,gas,plugged,plug,,,1989-07-07,1989-10-23,2009-12-01,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-20435,GILES 1,GILES,1,"Yost, Ashley",081,Haskell,HUGOTON GAS AREA,37.667735,-100.794,,,gas,inactive,well,,,1987-03-15,1987-03-20,,2745,0,Kansas Geological Survey / KCC,0
 KS,15-081-20436,ANNA E. EBAUGH 2,ANNA E. EBAUGH,2,"Veenker Resources, Inc.",081,Haskell,EUBANK,37.614751,-101.042468,,,oil,active,well,,,1987-03-05,1987-04-06,,5700,0,Kansas Geological Survey / KCC,0
@@ -1178,7 +1178,7 @@ KS,15-081-20452,New Era 1,New Era,1,BEREXCO LLC,081,Haskell,VICTORY,37.487699,-1
 KS,15-081-20453,LEMON 1-24,LEMON,1-24,GLOBAL NATURAL RES,081,Haskell,EUBANK,37.596604,-100.996794,,,oil_gas,plugged,plug,,,1987-07-03,1987-10-11,1991-04-16,5572,0,Kansas Geological Survey / KCC,0
 KS,15-081-20454,Fair 1-36,Fair,1-36,Medicine Bow Operating Company,081,Haskell,VICTORY,37.396054,-100.994956,,,gas,plugged,plug,,,1987-08-19,1987-10-30,1993-08-04,5860,0,Kansas Geological Survey / KCC,0
 KS,15-081-20455,Daniels 5-25,Daniels,5-25,BEREXCO LLC,081,Haskell,LEMON NORTHEAST,37.499546,-100.885726,,,oil_gas,active,well,,,1987-07-28,1987-08-23,,4675,0,Kansas Geological Survey / KCC,0
-KS,15-081-20456,POWELL 22 LEASE 2-22,POWELL 22 LEASE,2-22,BEREXCO LLC,081,Haskell,,37.509408,-100.91415,,,swd,active,swd,,,,,,5750,0,Kansas Geological Survey / KCC,0
+KS,15-081-20456,Powell 2-22,Powell,2-22,BEREXCO LLC,081,Haskell,LEMON NORTHEAST,37.509381,-100.914167,,,gas,active,well,,,1998-06-29,1998-10-23,,5750,0,Kansas Geological Survey / KCC,0
 KS,15-081-20457,ILLINOIS BANKERS 1 UNIT 2,ILLINOIS BANKERS 1 UNIT,2,MOBIL OIL,081,Haskell,PANOMA GAS AREA,37.62773,-100.9946,,,gas,plugged,plug,,,1987-07-23,1987-08-16,1989-12-12,3300,0,Kansas Geological Survey / KCC,0
 KS,15-081-20458,STOPPEL 3,STOPPEL,3,BEREXCO LLC,081,Haskell,HUGOTON,37.538551,-100.8825,,,swd,active,swd,,,,,,5800,0,Kansas Geological Survey / KCC,0
 KS,15-081-20459,Hall 'K' 9,Hall 'K',9,"Merit Energy Company, LLC",081,Haskell,EUBANK,37.557039,-101.060754,,,gas,plugged,plug,,,2001-09-11,2001-09-24,2017-08-23,5649,0,Kansas Geological Survey / KCC,0
@@ -1213,12 +1213,12 @@ KS,15-081-20487,UNGLES 'A' 4,UNGLES 'A',4,"Eiger Operating Company, LLC",081,Has
 KS,15-081-20488,BRENNAN 'B' 3,BRENNAN 'B',3,BP America Production Company,081,Haskell,LEMON NORTHEAST,37.516796,-100.872588,,,oil_gas,plugged,plug,,,1988-03-28,1988-04-09,1993-03-20,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-20489,Black 'A' 3HI,Black 'A',3HI,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.444065,-100.950648,,,gas,active,well,,1988-03-16,1988-04-09,1988-07-13,,5500,0,Kansas Geological Survey / KCC,0
 KS,15-081-20490,NORTH EUBANK MORROW UNIT 401W,NORTH EUBANK MORROW UNIT,401W,"Eiger Operating Company, LLC",081,Haskell,,37.653741,-101.032629,,,oil,inactive,well,,,2015-05-26,2015-06-10,,5650,0,Kansas Geological Survey / KCC,0
-KS,15-081-20491,JACQUART 1-1,JACQUART,1-1,BEREXCO LLC,081,Haskell,U. S. 83,37.555839,-100.88152,,,gas,active,well,,,1990-10-24,1990-10-28,,5750,0,Kansas Geological Survey / KCC,0
+KS,15-081-20491,JACQUART 1-1,JACQUART,1-1,Global Natural Resources Corporation,081,Haskell,U. S. 83,37.555835,-100.881248,,,gas,active,well,,,1988-05-21,1988-07-15,,5750,0,Kansas Geological Survey / KCC,0
 KS,15-081-20492,Laverne 4-18,Laverne,4-18,BEREXCO LLC,081,Haskell,U S 83,37.520469,-100.86428,,,injection,plugged,plug,,,,,2025-06-20,5800,0,Kansas Geological Survey / KCC,0
 KS,15-081-20493,OMU 402,OMU,402,"Eiger Operating Company, LLC",081,Haskell,,37.552691,-101.019223,,,oil,active,well,,,2015-08-19,2015-11-20,,4800,0,Kansas Geological Survey / KCC,0
 KS,15-081-20494,Wright Trust 5-13,Wright Trust,5-13,Manuel Corporation,081,Haskell,U. S. 83,37.520416,-100.877641,,,oil,plugged,plug,,,1988-06-06,1988-07-27,2009-09-17,5800,0,Kansas Geological Survey / KCC,0
 KS,15-081-20495,Powell 4-22,Powell,4-22,BEREXCO LLC,081,Haskell,LEMON NORTHEAST,37.506144,-100.918714,,,oil,inactive,well,,,1989-03-10,1989-03-17,,5700,0,Kansas Geological Survey / KCC,0
-KS,15-081-20496,WINN 1-5,WINN,1-5,Manuel Corporation,081,Haskell,U. S. 83 NORTHEAST,37.556759,-100.846151,,,oil,plugged,plug,,,1990-10-05,1990-10-08,1995-04-13,5700,0,Kansas Geological Survey / KCC,0
+KS,15-081-20496,WINN 1-5,WINN,1-5,Global Natural Resources Corporation,081,Haskell,U. S. 83 NORTHEAST,37.556759,-100.846151,,,oil,active,well,,,1988-07-15,1988-08-15,,5701,0,Kansas Geological Survey / KCC,0
 KS,15-081-20497,COX TRUST 1-19,COX TRUST,1-19,McCoy Petroleum Corporation,081,Haskell,EUBANK NORTHEAST,37.597717,-100.965541,,,oil,active,well,,,1988-06-28,1988-07-22,,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-20499,Eisele 2-17,Eisele,2-17,BEREXCO LLC,081,Haskell,SANTA FE NORTHEAST,37.611309,-100.841391,,,gas,active,well,,,1995-01-30,1995-01-31,,5750,0,Kansas Geological Survey / KCC,0
 KS,15-081-20500,RAHENKAMP 'A' 3,RAHENKAMP 'A',3,"Eiger Operating Company, LLC",081,Haskell,PANOMA,37.553317,-101.03222,,,gas,inactive,well,,,2001-12-14,2001-12-21,,5650,0,Kansas Geological Survey / KCC,0
@@ -1265,7 +1265,7 @@ KS,15-081-20543,H. L. THRELKELD 3-6,H. L. THRELKELD,3-6,"Eiger Operating Company
 KS,15-081-20544,COLLINGWOOD 7-8,COLLINGWOOD,7-8,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.544099,-101.058098,,,gas,active,well,,,1989-07-26,1989-08-17,,2929,0,Kansas Geological Survey / KCC,0
 KS,15-081-20545,Daniels 1-2,Daniels,1-2,Edison Operating Company LLC,081,Haskell,HUGOTON GAS AREA,37.490935,-100.873294,,,gas,active,well,,,1993-08-26,1993-09-14,,3095,0,Kansas Geological Survey / KCC,0
 KS,15-081-20546,ALEXANDER 1,ALEXANDER,1,Hugoton Energy Corporation,081,Haskell,EUBANK NORTH,37.629204,-101.038254,,,other,dry,plug,,,1989-07-28,1989-08-10,1989-08-31,5527,0,Kansas Geological Survey / KCC,0
-KS,15-081-20547,Green Court Farms 'A' 1,Green Court Farms 'A',1,Anadarko Petroleum Corporation,081,Haskell,SANTA FE TRAIL,37.587946,-100.846504,,,oil,plugged,plug,,,2000-04-18,2000-05-03,2004-07-16,5757,0,Kansas Geological Survey / KCC,0
+KS,15-081-20547,GREEN COURT FARMS 'A' 1,GREEN COURT FARMS 'A',1,Anadarko Petroleum Corporation,081,Haskell,SANTA FE EAST,37.587855,-100.846118,,,oil,active,well,,,1989-07-26,1989-10-22,,5757,0,Kansas Geological Survey / KCC,0
 KS,15-081-20548,DANIELS B 1,DANIELS B,1,BEREXCO LLC,081,Haskell,,37.496099,-100.8858,,,swd,active,swd,,,1989-08-23,2020-09-29,,4673,0,Kansas Geological Survey / KCC,0
 KS,15-081-20549,Bear 2-18,Bear,2-18,Manuel Corporation,081,Haskell,SANTA FE NORTHEAST,37.609403,-100.859295,,,oil,plugged,plug,,,1989-08-29,1989-09-10,1989-09-10,5636,0,Kansas Geological Survey / KCC,0
 KS,15-081-20550,SEVER Gas Unit 3HI,SEVER Gas Unit,3HI,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.681617,-101.076151,,,gas,active,well,,,1989-09-18,1990-05-25,,2836,0,Kansas Geological Survey / KCC,0
@@ -1363,7 +1363,7 @@ KS,15-081-20643,L. C. LEONARD A1-2,L. C. LEONARD,A1-2,Edison Operating Company L
 KS,15-081-20644,L. C. Leonard 2-2,L. C. Leonard,2-2,"Kansas Natural Gas, Inc.",081,Haskell,HUGOTON GAS AREA,37.515053,-100.830348,,,gas,plugged,plug,,1990-12-14,1990-08-28,1990-09-17,1990-11-14,2780,0,Kansas Geological Survey / KCC,0
 KS,15-081-20645,Hazel McCoy 1-2,Hazel McCoy,1-2,"Kansas Natural Gas Operating, LC",081,Haskell,HUGOTON GAS AREA,37.478545,-100.885306,,,gas,plugged,plug,,1990-07-26,1990-08-13,1990-09-03,2006-07-20,2760,0,Kansas Geological Survey / KCC,0
 KS,15-081-20646,Wright 'A' 1-2 HI,Wright 'A',1-2 HI,Edison Operating Company LLC,081,Haskell,HUGOTON GAS AREA,37.529601,-100.88467,,,gas,active,well,,1990-07-26,1990-08-18,1990-09-07,,2755,0,Kansas Geological Survey / KCC,0
-KS,15-081-20647,MOORE 1-2,MOORE,1-2,Casillas Petroleum Corp,081,Haskell,HUGOTON GAS AREA,37.462275,-100.970163,,,gas,active,well,,1990-12-06,1990-12-10,1991-02-18,,5750,0,Kansas Geological Survey / KCC,0
+KS,15-081-20647,HOFFMAN 'B' 3,HOFFMAN 'B',3,"Helmerich & Payne, Inc.",081,Haskell,VICTORY,37.462269,-100.97192,,,oil,active,well,,1990-08-01,1990-08-11,1990-08-27,,5750,0,Kansas Geological Survey / KCC,0
 KS,15-081-20648,LEONA UNIT 7-1,LEONA UNIT,7-1,BEREXCO LLC,081,Haskell,KISNER SOUTH,37.723918,-100.876691,,,injection,active,swd,,,,,,5400,0,Kansas Geological Survey / KCC,0
 KS,15-081-20649,LEONA UNIT 10-1,LEONA UNIT,10-1,BEREXCO LLC,081,Haskell,KISNER SOUTH,37.728048,-100.885197,,,injection,active,swd,,,,,,5530,0,Kansas Geological Survey / KCC,0
 KS,15-081-20650,STALKER 'A' 1-H,STALKER 'A',1-H,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.442488,-101.085126,,,gas,active,well,,1990-08-09,1990-08-10,1990-10-27,,2881,0,Kansas Geological Survey / KCC,0
@@ -1428,14 +1428,14 @@ KS,15-081-20712,Dewell 'A' 1,Dewell 'A',1,Casillas Petroleum Corp,081,Haskell,VI
 KS,15-081-20713,Brennan 'C' 1-24,Brennan 'C',1-24,"Arcadian Resources, LLC",081,Haskell,LEMON NORTHEAST,37.51324,-100.887048,,,oil_gas,inactive,well,,,2000-12-26,2000-12-29,,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-20714,Feight 'A' 1-27,Feight 'A',1-27,"Eiger Operating Company, LLC",081,Haskell,LEMON NORTHEAST,37.502239,-100.923276,,,oil,active,well,,,1997-04-22,1997-04-22,,5740,0,Kansas Geological Survey / KCC,0
 KS,15-081-20715,MCBRIDE 'A' 1-13,MCBRIDE 'A',1-13,McCoy Petroleum Corporation,081,Haskell,,37.693792,-100.990451,,,other,dry,plug,,1992-02-04,1992-02-15,1992-02-28,1992-02-29,5450,0,Kansas Geological Survey / KCC,0
-KS,15-081-20716,COLLINGWOOD TRUST 2-22,COLLINGWOOD TRUST,2-22,BEREXCO LLC,081,Haskell,,37.43051,-100.90857,,,swd,active,swd,,,,,,5750,0,Kansas Geological Survey / KCC,0
+KS,15-081-20716,COLLINGWOOD TRUST 2-22,COLLINGWOOD TRUST,2-22,BEREXCO LLC,081,Haskell,VICTORY,37.43051,-100.90857,,,swd,active,swd,,2016-08-17,2016-09-21,2016-11-02,,1670,0,Kansas Geological Survey / KCC,0
 KS,15-081-20717,STANLEY 'A' 3,STANLEY 'A',3,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.660214,-101.057887,,,gas,active,well,,1992-02-27,1992-03-02,1992-05-01,,3000,0,Kansas Geological Survey / KCC,0
 KS,15-081-20718,Longwood Farms 1-3,Longwood Farms,1-3,BEREXCO LLC,081,Haskell,U. S. 83 Northwest,37.556665,-100.91076,,,oil,active,well,,1992-03-02,1992-03-02,1992-04-18,,5750,0,Kansas Geological Survey / KCC,0
 KS,15-081-20719,Powell 'A' 2,Powell 'A',2,Casillas Petroleum Corp,081,Haskell,LEMON NORTHEAST,37.51296,-100.923272,,,oil,active,well,,1992-03-09,1992-04-05,1992-07-16,,7504,0,Kansas Geological Survey / KCC,0
 KS,15-081-20720,Feight 'A' 2,Feight 'A',2,Casillas Petroleum Corp,081,Haskell,LEMON NORTH,37.498489,-100.9187,,,swd,active,swd,,2002-07-16,,,,5720,0,Kansas Geological Survey / KCC,0
 KS,15-081-20722,KIRKPATRICK Gas Unit 2HI,KIRKPATRICK Gas Unit,2HI,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.487688,-100.896049,,,gas,active,well,,1992-11-17,1992-05-16,1993-06-30,,5705,0,Kansas Geological Survey / KCC,0
 KS,15-081-20723,NELSON A GAS UT 1-6,NELSON A GAS,UT 1-6,"HJ, Inc.",081,Haskell,HUGOTON GAS AREA,37.645906,-100.975997,,,gas,plugged,plug,,1992-05-20,1992-05-23,1992-07-22,2007-11-05,2949,0,Kansas Geological Survey / KCC,0
-KS,15-081-20724,HUITT 1-14,HUITT,1-14,Hugoton Energy Corporation,081,Haskell,LEMON NORTHEAST,37.520293,-100.891446,,,oil,plugged,plug,,,1994-08-09,1994-08-12,1998-01-09,5576,0,Kansas Geological Survey / KCC,0
+KS,15-081-20724,HUITT 1-14,HUITT,1-14,Hugoton Energy Corporation,081,Haskell,LEMON NORTHEAST,37.520293,-100.891446,,,oil,active,well,,1992-05-29,1992-06-06,1992-07-23,,5576,0,Kansas Geological Survey / KCC,0
 KS,15-081-20725,Feight 'A' 3,Feight 'A',3,"Helmerich & Payne, Inc.",081,Haskell,VICTORY,37.494988,-100.923345,,,other,dry,plug,,1992-06-05,1992-07-14,1992-07-29,1992-07-29,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-20726,Powell 1-26,Powell,1-26,Harris Oil & Gas Company,081,Haskell,LEMON NORTHEAST,37.502187,-100.900527,,,oil,plugged,plug,,1992-06-12,1992-06-26,1992-09-19,2000-02-16,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-20727,Dennis 1-2,Dennis,1-2,BEREXCO LLC,081,Haskell,U. S. 83 Northwest,37.555747,-100.906182,,,oil,active,well,,1992-06-23,1992-06-27,1992-08-22,,5780,0,Kansas Geological Survey / KCC,0
@@ -1796,7 +1796,7 @@ KS,15-081-21094,MOORE 'A' 1-1,MOORE 'A',1-1,Casillas Petroleum Corp,081,Haskell,
 KS,15-081-21095,JONES 11-2,JONES,11-2,Casillas Petroleum Corp,081,Haskell,HUGOTON GAS AREA,37.709038,-101.06293,,,gas,active,well,,1997-01-08,1997-04-14,1997-04-16,,2840,0,Kansas Geological Survey / KCC,0
 KS,15-081-21096,Schmidt 'A' 1-29,Schmidt 'A',1-29,McCoy Petroleum Corporation,081,Haskell,LETTE SOUTHEAST,37.40394,-100.742399,,,oil_gas,active,well,,1997-01-09,1997-03-10,1997-04-03,,4671,0,Kansas Geological Survey / KCC,0
 KS,15-081-21097,FINCHAM 'A' 3-30,FINCHAM 'A',3-30,McCoy Petroleum Corporation,081,Haskell,LETTE SOUTHEAST,37.406661,-100.744671,,,oil_gas,active,well,,1997-01-09,1997-01-30,1997-03-27,,4662,0,Kansas Geological Survey / KCC,0
-KS,15-081-21098,CASSILL A 3-31,CASSILL A,3-31,McCoy Petroleum Corporation,081,Haskell,,37.397601,-100.744662,,,injection,active,swd,,,2024-05-01,2024-05-02,,4662,0,Kansas Geological Survey / KCC,1
+KS,15-081-21098,Cassill 'A' 3-31,Cassill 'A',3-31,McCoy Petroleum Corporation,081,Haskell,LETTE SOUTHEAST,37.397601,-100.744662,,,oil,active,well,,1997-01-09,1997-04-10,1997-04-18,,4662,0,Kansas Geological Survey / KCC,0
 KS,15-081-21099,E. H. ELLIOTT 1-2,E. H. ELLIOTT,1-2,Casillas Petroleum Corp,081,Haskell,HUGOTON GAS AREA,37.500605,-100.963206,,,gas,active,well,,1997-01-14,1997-01-20,1997-06-02,,2985,0,Kansas Geological Survey / KCC,0
 KS,15-081-21100,Simpson 5-35,Simpson,5-35,"Oil Producers, Inc. of Kansas",081,Haskell,VICTORY,37.389635,-100.904522,,,oil,plugged,plug,,1997-01-17,1997-02-01,1997-03-11,2005-11-08,5619,0,Kansas Geological Survey / KCC,0
 KS,15-081-21101,MLP BLACK 'A' 1-3,MLP BLACK 'A',1-3,Edison Operating Company LLC,081,Haskell,EUBANK SOUTHEAST,37.46683,-101.022649,,,gas,plugged,plug,,1997-01-17,1997-01-21,1997-02-24,2019-09-05,5697,0,Kansas Geological Survey / KCC,0
@@ -1826,7 +1826,7 @@ KS,15-081-21124,Victory Lansing Unit 'A' 404W,Victory Lansing Unit 'A',404W,"Eig
 KS,15-081-21125,VICTORY LANSING A UT 803,VICTORY LANSING A,UT 803,"Eiger Operating Company, LLC",081,Haskell,,37.393279,-100.955111,,,oil,inactive,well,,,2020-07-23,2020-11-06,,5750,0,Kansas Geological Survey / KCC,0
 KS,15-081-21126,Schmidt 'C' 1-29,Schmidt 'C',1-29,McCoy Petroleum Corporation,081,Haskell,LETTE SOUTHEAST,37.410249,-100.74234,,,oil,active,well,,1997-06-03,1997-06-21,1997-07-24,,4670,0,Kansas Geological Survey / KCC,0
 KS,15-081-21127,FINCHAM 'A' 4-30,FINCHAM 'A',4-30,McCoy Petroleum Corporation,081,Haskell,LETTE SOUTHEAST,37.406651,-100.749219,,,oil_gas,active,well,,1997-06-03,1997-06-09,1997-07-10,,4663,0,Kansas Geological Survey / KCC,0
-KS,15-081-21128,FITZGERALD A 2-30,FITZGERALD A,2-30,McCoy Petroleum Corporation,081,Haskell,,37.41032,-100.749182,,,injection,active,swd,,,2024-04-30,2024-05-01,,4682,0,Kansas Geological Survey / KCC,1
+KS,15-081-21128,Fitzgerald 'A' 2-30,Fitzgerald 'A',2-30,McCoy Petroleum Corporation,081,Haskell,LETTE SOUTHEAST,37.41029,-100.749185,,,oil_gas,active,well,,1997-06-03,1997-06-30,1997-08-08,,4682,0,Kansas Geological Survey / KCC,0
 KS,15-081-21129,Cassill 'A' 5-31,Cassill 'A',5-31,McCoy Petroleum Corporation,081,Haskell,LETTE SOUTHEAST,37.401241,-100.749172,,,oil,active,well,,1997-06-03,1997-07-07,1997-08-19,,4775,0,Kansas Geological Survey / KCC,0
 KS,15-081-21131,Fincham 'B' 2-32,Fincham 'B',2-32,McCoy Petroleum Corporation,081,Haskell,LETTE SOUTHEAST,37.39754,-100.742331,,,oil_gas,active,well,,1997-06-03,1997-06-18,1997-07-24,,4658,0,Kansas Geological Survey / KCC,0
 KS,15-081-21132,OWENS 'A' 7,OWENS 'A',7,Lario Oil & Gas Company,081,Haskell,EUBANK,37.523543,-101.052449,,,oil_gas,inactive,well,,,1999-06-29,1999-07-12,,5745,0,Kansas Geological Survey / KCC,0
@@ -1847,7 +1847,7 @@ KS,15-081-21146,MLP Lucero 1-6,MLP Lucero,1-6,Hugoton Energy Corporation,081,Has
 KS,15-081-21148,Wallace 1-25,Wallace,1-25,Harris Oil & Gas Company,081,Haskell,,37.407744,-100.882348,,,other,dry,plug,,1997-09-05,1997-10-13,1997-11-05,1997-11-05,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-21149,MLP Pauline Murphy Trust 1-34,MLP Pauline Murphy Trust,1-34,"Chesapeake Operating, LLC",081,Haskell,EUBANK,37.480881,-101.023721,,,gas,plugged,plug,,1997-10-01,1997-10-02,1997-11-26,2004-11-10,5575,0,Kansas Geological Survey / KCC,0
 KS,15-081-21150,LIGHT 'A' 2,LIGHT 'A',2,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.520191,-100.927707,,,gas,active,well,,1998-01-06,1998-01-06,1998-01-06,,5700,0,Kansas Geological Survey / KCC,0
-KS,15-081-21151,MLP SCHNELLBACHER TRUST 1-4,MLP SCHNELLBACHER TRUST,1-4,Edison Operating Company LLC,081,Haskell,EUBANK SOUTH,37.466737,-101.041039,,,oil,inactive,well,,1997-10-09,1997-10-21,1997-11-26,,5610,0,Kansas Geological Survey / KCC,0
+KS,15-081-21151,MLP SCHNELLBACHER TRUST 1-4,MLP SCHNELLBACHER TRUST,1-4,Edison Operating Company LLC,081,Haskell,EUBANK SOUTH,37.466737,-101.041039,,,oil,inactive,well,,1997-10-09,1997-10-21,1997-11-26,,5390,0,Kansas Geological Survey / KCC,0
 KS,15-081-21152,Floyd FRANK 1,Floyd FRANK,1,Carbon Energy Corporation (USA),081,Haskell,BEDELL,37.713695,-100.710454,,,other,dry,plug,,1997-10-10,1997-10-24,1997-11-07,1997-11-08,5240,0,Kansas Geological Survey / KCC,0
 KS,15-081-21153,MLP WINSTED 'A' 5,MLP WINSTED 'A',5,OXY USA Inc.,081,Haskell,EUBANK EAST,37.506948,-101.019734,,,oil,active,well,,1997-10-27,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-081-21154,Jacqueline 33,Jacqueline,33,Edison Operating Company LLC,081,Haskell,CUTTER,37.40115,-101.03794,,,oil_gas,active,well,,1997-10-31,1997-11-11,1997-12-16,,5771,0,Kansas Geological Survey / KCC,0
@@ -1893,7 +1893,7 @@ KS,15-081-21195,Katie 1-28,Katie,1-28,Manuel Corporation,081,Haskell,,37.410627,
 KS,15-081-21198,MLP WINSTED 'A' 6,MLP WINSTED 'A',6,OXY USA Inc.,081,Haskell,,37.514799,-101.020432,,,oil,active,well,,1998-04-10,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-081-21199,Bossy 33,Bossy,33,Edison Operating Company LLC,081,Haskell,CUTTER,37.394149,-101.037858,,,oil,inactive,well,,1998-04-13,1998-04-14,1998-05-15,,5785,0,Kansas Geological Survey / KCC,0
 KS,15-081-21200,MLP Schnellbacher 3-4,MLP Schnellbacher,3-4,Edison Operating Company LLC,081,Haskell,EUBANK,37.473966,-101.0373,,,oil,active,well,,1998-04-14,1998-05-04,1998-06-04,,5500,0,Kansas Geological Survey / KCC,0
-KS,15-081-21201,ANTON 1-1218,ANTON,1-1218,"Oil Producers, Inc. of Kansas",081,Haskell,VICTORY,37.436865,-100.978426,,,oil,plugged,plug,,,2001-07-22,2001-07-22,2004-07-02,6600,0,Kansas Geological Survey / KCC,0
+KS,15-081-21201,Anton 1-1218,Anton,1-1218,Harris Oil & Gas Company,081,Haskell,VICTORY,37.43684,-100.97796,,,oil_gas,active,well,,1998-04-27,1998-05-13,1998-06-25,,6600,0,Kansas Geological Survey / KCC,0
 KS,15-081-21202,MASONER 1-524,MASONER,1-524,Harris Oil & Gas Company,081,Haskell,KISNER SOUTH,37.686753,-100.887819,,,other,dry,plug,,1998-04-27,1998-05-01,1998-05-10,1998-05-11,5475,0,Kansas Geological Survey / KCC,0
 KS,15-081-21203,Schnellbacher Trust 1-323,Schnellbacher Trust,1-323,"Oil Producers, Inc. of Kansas",081,Haskell,VICTORY,37.429755,-101.010146,,,gas,plugged,plug,,1998-05-01,1998-06-01,1998-07-01,2009-04-09,5600,0,Kansas Geological Survey / KCC,0
 KS,15-081-21204,MLP CLAWSON TRUST 1-35,MLP CLAWSON TRUST,1-35,Edison Operating Company LLC,081,Haskell,EUBANK,37.480509,-101.014358,,,oil,plugged,plug,,1998-05-07,1998-06-16,1998-07-25,2024-10-01,5506,0,Kansas Geological Survey / KCC,0
@@ -1925,7 +1925,7 @@ KS,15-081-21229,Sealy 1-2,Sealy,1-2,Casillas Petroleum Corp,081,Haskell,HUGOTON,
 KS,15-081-21230,MLP Leslie 1-26,MLP Leslie,1-26,Edison Operating Company LLC,081,Haskell,EUBANK,37.49286,-100.999853,,,gas,plugged,plug,,,1999-07-07,1999-07-20,2023-03-23,5576,0,Kansas Geological Survey / KCC,0
 KS,15-081-21231,Patterson 1-28,Patterson,1-28,"Farmer, John O., Inc.",081,Haskell,,37.408521,-100.717369,,,gas,plugged,plug,,1998-12-04,1998-12-13,1999-02-12,2023-04-17,5575,0,Kansas Geological Survey / KCC,0
 KS,15-081-21232,MLP WINSTED 'A' 6,MLP WINSTED 'A',6,Lario Oil & Gas Company,081,Haskell,,37.50516,-101.01817,,,oil_gas,active,well,,1998-12-14,1998-12-16,1999-01-27,,5620,0,Kansas Geological Survey / KCC,0
-KS,15-081-21234,SCHNELLBACHER PC 3-523,SCHNELLBACHER PC,3-523,Harris Oil & Gas Company,081,Haskell,VICTORY,37.426945,-101.013324,,,gas,active,well,,,1999-07-16,1999-07-21,,5590,0,Kansas Geological Survey / KCC,0
+KS,15-081-21234,SCHNELLBACHER PC 3-523,SCHNELLBACHER PC,3-523,Harris Oil & Gas Company,081,Haskell,VICTORY,37.426945,-101.013324,,,gas,active,well,,1999-02-18,1999-03-26,1999-04-28,,5590,0,Kansas Geological Survey / KCC,0
 KS,15-081-21235,Berger 'A' 1,Berger 'A',1,OXY USA Inc.,081,Haskell,Pleasant Prairie,37.680161,-101.026358,,,oil,active,well,,1999-02-22,1999-03-01,1999-03-28,,5350,0,Kansas Geological Survey / KCC,0
 KS,15-081-21236,MLP BLACK 1-2,MLP BLACK,1-2,Edison Operating Company LLC,081,Haskell,EUBANK,37.473288,-101.014154,,,gas,inactive,well,,,1999-04-08,2000-05-05,,5495,0,Kansas Geological Survey / KCC,0
 KS,15-081-21237,PLEASANT PRAIRIE CHESTER UNIT (BERGER A) 402 (2),PLEASANT PRAIRIE CHESTER UNIT (BERGER A),402 (2),"Eiger Operating Company, LLC",081,Haskell,Pleasant Prairie,37.683757,-101.025842,,,oil,inactive,well,,1999-04-02,1999-04-23,1999-06-01,,5345,0,Kansas Geological Survey / KCC,0
@@ -1941,7 +1941,7 @@ KS,15-081-21246,Brinkman 'C' 1,Brinkman 'C',1,"Merit Energy Company, LLC",081,Ha
 KS,15-081-21247,Patterson 1-33,Patterson,1-33,"Farmer, John O., Inc.",081,Haskell,RADIO TOWER,37.396663,-100.709411,,,gas,active,well,,1999-08-13,1999-08-30,1999-09-23,,5597,0,Kansas Geological Survey / KCC,0
 KS,15-081-21248,FEIERTAG 1-32R,FEIERTAG,1-32R,"Eiger Operating Company, LLC",081,Haskell,,37.482329,-101.067097,,,gas,active,well,,,2021-08-18,2021-08-18,,3100,0,Kansas Geological Survey / KCC,0
 KS,15-081-21249,H. ELLIOTT 'A' 1,H. ELLIOTT 'A',1,Casillas Petroleum Corp,081,Haskell,HUGOTON,37.546785,-100.897875,,,gas,active,well,,1999-08-17,1999-09-26,1999-12-06,,2875,0,Kansas Geological Survey / KCC,0
-KS,15-081-21250,FREY 'D' 3,FREY 'D',3,"Eiger Operating Company, LLC",081,Haskell,,37.703825,-100.982026,,,gas,active,well,,,2008-02-18,2008-02-22,,5370,0,Kansas Geological Survey / KCC,0
+KS,15-081-21250,FREY 'F' 1,FREY 'F',1,OXY USA Inc.,081,Haskell,PLEASANT PRAIRIE SOUTHEAST,37.703825,-100.982026,,,oil,active,well,,1999-08-24,1999-08-28,1999-09-10,,5370,0,Kansas Geological Survey / KCC,0
 KS,15-081-21251,Cook 'G' 1,Cook 'G',1,OXY USA Inc.,081,Haskell,,37.672323,-101.00034,,,oil,plugged,plug,,1999-09-08,1999-09-12,1999-09-20,1999-09-20,5350,0,Kansas Geological Survey / KCC,0
 KS,15-081-21253,KEARNY COUNTY FEEDLOT 2,KEARNY COUNTY FEEDLOT,2,Casillas Petroleum Corp,081,Haskell,Pleasant Prairie,37.705397,-101.028059,,,oil,inactive,well,,1999-10-01,1999-10-08,1999-12-02,,5308,0,Kansas Geological Survey / KCC,0
 KS,15-081-21254,PLEASANT PRAIRIE CHESTER UNIT (MOODY D) 101 (1),PLEASANT PRAIRIE CHESTER UNIT (MOODY D),101 (1),"Merit Energy Company, LLC",081,Haskell,Pleasant Prairie,37.698233,-101.026533,,,oil,active,well,,1999-10-01,1999-10-12,1999-12-13,,5356,0,Kansas Geological Survey / KCC,0
@@ -1982,7 +1982,7 @@ KS,15-081-21290,Gregg 'F' 11,Gregg 'F',11,Lario Oil & Gas Company,081,Haskell,EU
 KS,15-081-21291,Gregg 'F' 12,Gregg 'F',12,Pantera Energy Company,081,Haskell,EUBANK,37.556629,-101.051659,,,oil,plugged,plug,,,2000-06-06,2000-07-02,2021-10-20,5500,0,Kansas Geological Survey / KCC,0
 KS,15-081-21292,FREY 'F' 7,FREY 'F',7,"Eiger Operating Company, LLC",081,Haskell,PLEASANT PRAIRIE,37.706586,-100.985245,,,oil,active,well,,2000-03-09,2000-03-10,2000-05-17,,5350,0,Kansas Geological Survey / KCC,0
 KS,15-081-21293,WARD D 1,WARD D,1,"Eiger Operating Company, LLC",081,Haskell,,37.691783,-100.986861,,,oil,active,well,,,2020-01-29,2020-02-13,,5301,0,Kansas Geological Survey / KCC,0
-KS,15-081-21294,BROOKLYN 2-17,BROOKLYN,2-17,L&DWG LLC,081,Haskell,HUGOTON,37.611317,-100.72767,,,gas,inactive,well,,2000-03-17,2000-04-08,2000-04-21,,2805,0,Kansas Geological Survey / KCC,0
+KS,15-081-21294,BROOKLYN 2-17,BROOKLYN,2-17,L&DWG LLC,081,Haskell,HUGOTON,37.611317,-100.72767,,,gas,active,well,,2000-03-17,2000-04-08,2000-04-21,,2805,0,Kansas Geological Survey / KCC,0
 KS,15-081-21295,PLEASANT PRAIRIE CHESTER UNIT (GARRISON B) 301 (1),PLEASANT PRAIRIE CHESTER UNIT (GARRISON B),301 (1),"Eiger Operating Company, LLC",081,Haskell,PLEASANT PRAIRIE,37.690921,-101.026308,,,oil,active,well,,2000-03-23,2000-03-30,2000-04-20,,5361,0,Kansas Geological Survey / KCC,0
 KS,15-081-21296,PLEASANT PRAIRIE UNIT 302W,PLEASANT PRAIRIE UNIT,302W,"Eiger Operating Company, LLC",081,Haskell,Pleasant Prairie,37.687384,-101.026539,,,injection,active,swd,,,2016-10-17,2017-02-06,,5350,0,Kansas Geological Survey / KCC,0
 KS,15-081-21298,CLAIR CURRY 'A' 2,CLAIR CURRY 'A',2,Casillas Petroleum Corp,081,Haskell,HUGOTON,37.729349,-101.085331,,,gas,active,well,,2000-04-03,2000-07-13,2000-09-08,,2935,0,Kansas Geological Survey / KCC,0
@@ -2059,7 +2059,7 @@ KS,15-081-21376,Bergner Gas Unit 3,Bergner Gas Unit,3,BP America Production Comp
 KS,15-081-21378,Taton 'A' 1,Taton 'A',1,OXY USA Inc.,081,Haskell,,37.656844,-101.055905,,,oil,plugged,plug,,2001-01-30,2001-02-11,2001-03-07,2001-05-11,5715,0,Kansas Geological Survey / KCC,0
 KS,15-081-21379,FEDERAL 3,FEDERAL,3,Casillas Petroleum Corp,081,Haskell,PLEASANT PRAIRIE,37.723292,-101.026541,,,oil,active,well,,2001-01-31,2001-03-07,2001-05-09,,5370,0,Kansas Geological Survey / KCC,0
 KS,15-081-21380,KELLS 'D' 2,KELLS 'D',2,"Eiger Operating Company, LLC",081,Haskell,,37.670193,-101.019519,,,oil,inactive,well,,2001-01-31,2001-06-11,2001-07-18,,5400,0,Kansas Geological Survey / KCC,0
-KS,15-081-21381,Frey 'C' 5,Frey 'C',5,OXY USA Inc.,081,Haskell,PANOMA,37.691985,-100.964776,,,gas,plugged,plug,,,2001-05-10,2001-05-12,2003-03-26,5480,0,Kansas Geological Survey / KCC,0
+KS,15-081-21381,Frey 'G' 1,Frey 'G',1,OXY USA Inc.,081,Haskell,,37.691781,-100.964012,,,oil,active,well,,2001-01-31,2001-02-23,2001-03-30,,5480,0,Kansas Geological Survey / KCC,0
 KS,15-081-21382,Ward 'F' 1,Ward 'F',1,OXY USA Inc.,081,Haskell,,37.672937,-100.97889,,,oil,active,well,,2001-01-31,2001-03-17,2001-03-25,,5500,0,Kansas Geological Survey / KCC,0
 KS,15-081-21383,YUNCKER 'C' 1,YUNCKER 'C',1,Lario Oil & Gas Company,081,Haskell,EUBANK,37.527522,-101.025727,,,oil,active,well,,2001-02-01,2001-03-11,2001-04-24,,5588,0,Kansas Geological Survey / KCC,0
 KS,15-081-21385,ALEXANDER 'F' 4,ALEXANDER 'F',4,"Eiger Operating Company, LLC",081,Haskell,PANOMA GAS AREA,37.669832,-101.051688,,,gas,active,well,,,2002-05-31,2002-06-11,,5725,0,Kansas Geological Survey / KCC,0
@@ -2192,7 +2192,7 @@ KS,15-081-21523,LAIRD 'B' 3,LAIRD 'B',3,"Eiger Operating Company, LLC",081,Haske
 KS,15-081-21524,Elliott 1,Elliott,1,"Strata Exploration, Inc.",081,Haskell,LOCKPORT,37.4921,-100.801701,,,oil,active,well,,2004-03-26,2004-04-02,2004-04-24,,5654,0,Kansas Geological Survey / KCC,0
 KS,15-081-21525,SWLVLU 10,SWLVLU,10,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.409222,-100.964071,,,oil,inactive,well,,2004-04-02,2004-04-27,2004-05-13,,4250,0,Kansas Geological Survey / KCC,0
 KS,15-081-21526,HESKAMP 1,HESKAMP,1,"Strata Exploration, Inc.",081,Haskell,LOCKPORT,37.51734,-100.790367,,,oil,active,well,,2004-04-05,2004-04-19,2004-05-16,,5640,0,Kansas Geological Survey / KCC,0
-KS,15-081-21527,GREESON 2,GREESON,2,Quinque Operating Company,081,Haskell,,37.403211,-100.91222,,,oil_gas,plugged,plug,,,2019-01-19,2019-10-23,2019-10-25,5700,0,Kansas Geological Survey / KCC,0
+KS,15-081-21527,Greeson 2,Greeson,2,Quinque Operating Company,081,Haskell,VICTORY,37.403211,-100.91222,,,oil_gas,active,well,,2004-04-23,2004-05-06,2004-06-16,,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-21528,O. V. Ray 6-21R,O. V. Ray,6-21R,"Eiger Operating Company, LLC",081,Haskell,PANOMA,37.512189,-101.036258,,,gas,active,well,,2004-04-29,2004-06-02,2004-07-21,,3018,0,Kansas Geological Survey / KCC,0
 KS,15-081-21529,Unruh 'B' 4,Unruh 'B',4,"Eiger Operating Company, LLC",081,Haskell,PANOMA,37.536608,-100.97646,,,gas,inactive,well,,2004-05-10,2004-07-15,2004-08-27,,3104,0,Kansas Geological Survey / KCC,0
 KS,15-081-21530,FREY 'B' 4,FREY 'B',4,"Eiger Operating Company, LLC",081,Haskell,PANOMA GAS AREA,37.696379,-100.975878,,,gas,active,well,,,2008-02-19,2008-03-03,,3100,0,Kansas Geological Survey / KCC,0
@@ -2393,7 +2393,7 @@ KS,15-081-21753,Redd 'B' 4,Redd 'B',4,"Eiger Operating Company, LLC",081,Haskell
 KS,15-081-21754,MURPHY TRUST 3,MURPHY TRUST,3,"Eiger Operating Company, LLC",081,Haskell,,37.483296,-100.833581,,,oil,inactive,well,,,2019-08-22,2019-08-23,,5565,0,Kansas Geological Survey / KCC,0
 KS,15-081-21755,DEMERRITT 1-18,DEMERRITT,1-18,Mayhew Properties,081,Haskell,HUGOTON GAS AREA,37.522077,-100.74819,,,gas,active,well,,2007-09-12,2007-10-03,2008-01-05,,2733,0,Kansas Geological Survey / KCC,0
 KS,15-081-21756,McCoy 'C' 1,McCoy 'C',1,"Eiger Operating Company, LLC",081,Haskell,Lockport Township,37.42826,-100.778672,,,gas,inactive,well,,2007-09-13,2007-09-26,2007-10-17,,5800,0,Kansas Geological Survey / KCC,0
-KS,15-081-21757,SWLVLU 49,SWLVLU,49,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.426021,-100.981627,,,oil,inactive,well,,,2008-04-04,2008-04-14,,4905,0,Kansas Geological Survey / KCC,0
+KS,15-081-21757,SWLVLU 49,SWLVLU,49,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.426021,-100.981627,,,oil,plugged,plug,,,2008-04-04,2008-04-14,2026-11-25,4905,0,Kansas Geological Survey / KCC,0
 KS,15-081-21758,Bedell A-4,Bedell,A-4,Becker Oil Corporation,081,Haskell,BEDELL,37.716601,-100.713376,,,other,dry,plug,,2007-10-01,2007-10-03,2007-10-15,2007-10-16,5035,0,Kansas Geological Survey / KCC,0
 KS,15-081-21759,ROBINSON 2-14,ROBINSON,2-14,Mayhew Properties,081,Haskell,HUGOTON,37.613829,-100.793769,,,gas,active,well,,2007-10-01,2007-10-05,2008-01-30,,2750,0,Kansas Geological Survey / KCC,0
 KS,15-081-21760,Dewell 'A' 3,Dewell 'A',3,"Eiger Operating Company, LLC",081,Haskell,HUGOTON GAS AREA,37.522294,-100.957901,,,gas,active,well,,,2008-07-25,2008-08-01,,3201,0,Kansas Geological Survey / KCC,0
@@ -2432,7 +2432,7 @@ KS,15-081-21796,SWLVLU 33,SWLVLU,33,"Eiger Operating Company, LLC",081,Haskell,V
 KS,15-081-21797,SWLVLU 41,SWLVLU,41,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.422969,-100.970349,,,injection,active,swd,,,,2008-11-14,,4440,0,Kansas Geological Survey / KCC,0
 KS,15-081-21798,SWLVLU 44,SWLVLU,44,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.422809,-100.979389,,,injection,active,swd,,2008-03-07,2008-03-24,2008-04-06,,4406,0,Kansas Geological Survey / KCC,0
 KS,15-081-21799,SWLVLU 48,SWLVLU,48,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.426055,-100.984016,,,injection,active,swd,,,2008-08-26,2008-08-26,,4400,0,Kansas Geological Survey / KCC,0
-KS,15-081-21800,SWLVLU 29,SWLVLU,29,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.417791,-100.981451,,,oil,inactive,well,,2008-03-07,2008-04-29,2008-05-23,,4400,0,Kansas Geological Survey / KCC,0
+KS,15-081-21800,SWLVLU 29,SWLVLU,29,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.417791,-100.981451,,,oil,plugged,plug,,2008-03-07,2008-04-29,2008-05-23,2026-12-07,4400,0,Kansas Geological Survey / KCC,0
 KS,15-081-21801,Cattle Empire 14-2,Cattle Empire,14-2,Max Papay LLC,081,Haskell,EUBANK NORTH,37.607609,-101.005858,,,swd,active,swd,,,2009-02-13,2009-03-29,,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-21802,SWLVLU 40,SWLVLU,40,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.421223,-100.968133,,,oil,active,well,,,2009-09-28,2009-09-29,,4406,0,Kansas Geological Survey / KCC,0
 KS,15-081-21803,SWLVLU 42,SWLVLU,42,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.424747,-100.972675,,,oil,inactive,well,,,2009-09-09,2009-09-09,,4417,0,Kansas Geological Survey / KCC,0
@@ -2513,7 +2513,7 @@ KS,15-081-21883,Koelling 3-30,Koelling,3-30,"Koehn, Max R.",081,Haskell,HUGOTON,
 KS,15-081-21884,SWLVLU 54,SWLVLU,54,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.417718,-100.977379,,,injection,active,swd,,2009-11-23,2009-12-19,2010-01-14,,4265,0,Kansas Geological Survey / KCC,0
 KS,15-081-21885,SWLVLU 53,SWLVLU,53,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.411612,-100.966543,,,oil,active,well,,2009-11-25,2009-12-26,2010-01-15,,4265,0,Kansas Geological Survey / KCC,0
 KS,15-081-21886,King 1 1-13,King 1,1-13,Mayhew Properties,081,Haskell,HUGOTON GAS AREA,37.527293,-100.775465,,,gas,active,well,,2009-12-21,,2009-12-30,,2750,0,Kansas Geological Survey / KCC,0
-KS,15-081-21887,Jacobs-Wood 1,Jacobs-Wood,1,"White Exploration, Inc.",081,Haskell,Dunham,37.47311,-100.65494,,,oil,inactive,well,,2010-01-05,2010-01-19,2010-02-05,,5700,0,Kansas Geological Survey / KCC,0
+KS,15-081-21887,Jacobs-Wood 1,Jacobs-Wood,1,"White Exploration, Inc.",081,Haskell,Dunham,37.47311,-100.65494,,,oil,plugged,plug,,2010-01-05,2010-01-19,2010-02-05,2026-11-13,5700,0,Kansas Geological Survey / KCC,0
 KS,15-081-21888,Black 'B' 1,Black 'B',1,"Eiger Operating Company, LLC",081,Haskell,VICTORY,37.440453,-100.955269,,,oil,active,well,,2010-01-20,2010-02-10,2010-03-26,,4950,0,Kansas Geological Survey / KCC,0
 KS,15-081-21889,HINES FARMS 10-B21-30-33,HINES FARMS,10-B21-30-33,"Eiger Operating Company, LLC",081,Haskell,,37.429999,-100.933569,,,oil,active,well,,,2018-09-11,2018-09-14,,5665,0,Kansas Geological Survey / KCC,0
 KS,15-081-21890,STEVENS C 3,STEVENS C,3,"Merit Energy Company, LLC",081,Haskell,,37.44307,-100.777652,,,oil_gas,plugged,plug,,,2022-01-31,2022-02-04,2025-05-05,5755,0,Kansas Geological Survey / KCC,0
@@ -2670,7 +2670,7 @@ KS,15-081-22050,HALL 10,HALL,10,"Eiger Operating Company, LLC",081,Haskell,,37.4
 KS,15-081-22051,Enterprises 'A' 5,Enterprises 'A',5,"Eiger Operating Company, LLC",081,Haskell,,37.429479,-100.832027,,,oil,active,well,,2014-01-21,2014-03-17,2014-04-30,,5260,0,Kansas Geological Survey / KCC,0
 KS,15-081-22052,Batman 'B' 3,Batman 'B',3,OXY USA Inc.,081,Haskell,Santa Fe North,37.633972,-100.91521,,,other,dry,plug,,2014-01-22,2014-02-17,2014-02-23,2014-02-23,5808,0,Kansas Geological Survey / KCC,0
 KS,15-081-22053,Leonard 2-21,Leonard,2-21,"Strata Exploration, Inc.",081,Haskell,HUGOTON,37.504886,-100.818861,,,gas,active,well,,2014-02-05,2014-02-13,2014-03-24,,5640,0,Kansas Geological Survey / KCC,0
-KS,15-081-22054,E.M. Watkins 'A' 1,E.M. Watkins 'A',1,OXY USA Inc.,081,Haskell,,37.556195,-100.86731,,,other,dry,plug,,2014-02-11,2014-04-07,2014-04-11,2014-04-11,5740,0,Kansas Geological Survey / KCC,0
+KS,15-081-22054,E. M. Watkins 'A' 1,E. M. Watkins 'A',1,OXY USA Inc.,081,Haskell,,37.556195,-100.86731,,,other,dry,plug,,2014-02-11,2014-04-07,2014-04-11,2014-04-11,5740,0,Kansas Geological Survey / KCC,0
 KS,15-081-22055,GCCU 403,GCCU,403,"Eiger Operating Company, LLC",081,Haskell,,37.631793,-100.893027,,,oil,active,well,,,2024-04-29,2024-05-24,,5652,0,Kansas Geological Survey / KCC,1
 KS,15-081-22056,GCCU 402,GCCU,402,"Eiger Operating Company, LLC",081,Haskell,,37.633875,-100.894373,,,oil,inactive,well,,,2019-03-27,2019-03-29,,5606,0,Kansas Geological Survey / KCC,0
 KS,15-081-22057,Empire 1-25,Empire,1-25,"Raydon Exploration, Inc.",081,Haskell,,37.592108,-100.989396,,,other,dry,plug,,2014-03-05,2014-03-22,2014-04-18,2014-04-18,6000,0,Kansas Geological Survey / KCC,0
@@ -2710,12 +2710,12 @@ KS,15-081-22096,REMY JANE 2-1,REMY JANE,2-1,"Merit Energy Company, LLC",081,Hask
 KS,15-081-22097,Jones 2-16,Jones,2-16,Casillas Petroleum Corp,081,Haskell,PLEASANT PRAIRIE,37.701676,-101.042118,,,oil,active,well,,2014-12-19,2015-01-26,2015-05-10,,5253,0,Kansas Geological Survey / KCC,0
 KS,15-081-22098,STONESTREET 2,STONESTREET,2,"Eiger Operating Company, LLC",081,Haskell,EUBANK,37.622398,-101.0382,,,oil,active,well,,2015-01-05,2015-01-17,2015-03-18,,5808,0,Kansas Geological Survey / KCC,0
 KS,15-081-22099,NEMU 502,NEMU,502,"Eiger Operating Company, LLC",081,Haskell,EUBANK NORTH,37.650141,-101.027698,,,oil,active,well,,2015-01-06,2015-01-25,2015-04-01,,5783,0,Kansas Geological Survey / KCC,0
-KS,15-081-22100,PPCU 503,PPCU,503,"Eiger Operating Company, LLC",081,Haskell,PLEASANT PRAIRIE,37.672476,-101.026847,,,oil,inactive,well,,2015-01-22,2015-02-02,2015-04-06,,5720,0,Kansas Geological Survey / KCC,0
+KS,15-081-22100,PPCU 503,PPCU,503,"Eiger Operating Company, LLC",081,Haskell,PLEASANT PRAIRIE,37.672503,-101.027079,,,oil,active,well,,2015-01-22,2015-02-02,2015-04-06,,5720,0,Kansas Geological Survey / KCC,0
 KS,15-081-22101,Gilbert Nickel 1-25 (NW),Gilbert Nickel,1-25 (NW),"Falcon Exploration, Inc.",081,Haskell,Dody North,37.584359,-100.662478,,,oil,plugged,plug,,2015-01-22,2015-02-05,2015-04-03,2018-01-24,5534,0,Kansas Geological Survey / KCC,0
 KS,15-081-22102,OMU 502S,OMU,502S,"Eiger Operating Company, LLC",081,Haskell,KOENIG,37.549827,-101.015227,,,water_supply,active,ws,,2015-01-27,2015-02-16,2015-03-31,,6450,0,Kansas Geological Survey / KCC,0
 KS,15-081-22103,ENTERPRISES A 7,ENTERPRISES A,7,"Eiger Operating Company, LLC",081,Haskell,,37.430131,-100.827608,,,injection,active,swd,,,2016-07-05,2016-07-07,,5530,0,Kansas Geological Survey / KCC,0
 KS,15-081-22104,ALEXANDER O 2-33,ALEXANDER O,2-33,BEREXCO LLC,081,Haskell,,37.650903,-101.04115,,,injection,active,swd,,,2025-05-12,2025-05-14,,5510,0,Kansas Geological Survey / KCC,1
-KS,15-081-22105,A.I. WATKINS 20-1,A.I. WATKINS,20-1,"Eiger Operating Company, LLC",081,Haskell,,37.43042,-100.851156,,,oil,inactive,well,,,2018-01-02,2018-03-20,,5570,0,Kansas Geological Survey / KCC,0
+KS,15-081-22105,A. I. Watkins 20-1,A. I. Watkins,20-1,"Merit Energy Company, LLC",081,Haskell,,37.430464,-100.851208,,,oil,active,well,,2015-04-16,2015-04-24,2015-06-03,,5570,0,Kansas Geological Survey / KCC,0
 KS,15-081-22106,Wright 35-2,Wright,35-2,"Merit Energy Company, LLC",081,Haskell,,37.657823,-100.891102,,,other,dry,plug,,2015-04-21,2015-04-30,2015-05-05,2015-05-05,5698,0,Kansas Geological Survey / KCC,0
 KS,15-081-22107,EAST EUBANK NORTH (EENU) 102,EAST EUBANK NORTH (EENU),102,"Eiger Operating Company, LLC",081,Haskell,,37.642881,-101.027912,,,oil,active,well,,,2017-02-03,2017-02-15,,5571,0,Kansas Geological Survey / KCC,0
 KS,15-081-22108,STONESTREET 3,STONESTREET,3,"Eiger Operating Company, LLC",081,Haskell,,37.624488,-101.040696,,,oil,active,well,,,2021-01-11,2021-01-18,,5800,0,Kansas Geological Survey / KCC,0
@@ -2734,7 +2734,7 @@ KS,15-081-22126,KGS-33 Replacement 1,KGS-33 Replacement,1,"ONEOK NGL Pipeline, L
 KS,15-081-22127,KGS-84 1,KGS-84,1,"ONEOK NGL Pipeline, LLC",081,Haskell,,37.460282,-101.023746,,,cathodic,inactive,oth,,2015-11-02,2015-12-09,2015-12-11,,280,0,Kansas Geological Survey / KCC,0
 KS,15-081-22128,K&G 2-29,K&G,2-29,"Raydon Exploration, Inc.",081,Haskell,,37.664963,-100.840231,,,other,dry,plug,,2015-11-06,2015-11-13,2015-11-29,2015-11-28,5611,0,Kansas Geological Survey / KCC,0
 KS,15-081-22129,EAST EUBANK NORTH UNIT (EENU) 302W(5),EAST EUBANK NORTH UNIT (EENU),302W(5),"Eiger Operating Company, LLC",081,Haskell,,37.641203,-101.030908,,,injection,active,swd,,,2021-02-01,2021-02-04,,5620,0,Kansas Geological Survey / KCC,0
-KS,15-081-22130,A.I. WATKINS 20-2,A.I. WATKINS,20-2,"Eiger Operating Company, LLC",081,Haskell,,37.428962,-100.847859,,,injection,active,swd,,,2024-03-28,2024-04-02,,5645,0,Kansas Geological Survey / KCC,1
+KS,15-081-22130,A. I. Watkins 20-2,A. I. Watkins,20-2,"Merit Energy Company, LLC",081,Haskell,,37.428989,-100.847859,,,gas,active,well,,2015-12-23,2016-02-09,2016-05-02,,5645,0,Kansas Geological Survey / KCC,0
 KS,15-081-22132,Griffin Cox Central Unit 202W,Griffin Cox Central Unit,202W,"Eiger Operating Company, LLC",081,Haskell,SANTA FE NORTHEAST,37.628591,-100.90426,,,injection,active,swd,,2016-03-07,2016-03-28,2016-05-10,,5602,0,Kansas Geological Survey / KCC,0
 KS,15-081-22133,GRIFFIN COX CHESTER UNIT 702W,GRIFFIN COX CHESTER UNIT,702W,"Eiger Operating Company, LLC",081,Haskell,SANTA FE NORTHEAST,37.622339,-100.90244,,,injection,active,swd,,2016-03-07,2016-03-21,2016-04-07,,5600,0,Kansas Geological Survey / KCC,0
 KS,15-081-22134,Griffin Cox Central Unit 405W,Griffin Cox Central Unit,405W,"Eiger Operating Company, LLC",081,Haskell,SANTA FE NORTHEAST,37.633029,-100.890081,,,injection,active,swd,,2016-03-07,2016-03-15,2016-03-30,,5600,0,Kansas Geological Survey / KCC,0
@@ -2890,8 +2890,10 @@ KS,15-081-22301,ADSIT 'A' 1-18,ADSIT 'A',1-18,McCoy Petroleum Corporation,081,Ha
 KS,15-081-22302,ULYSESS 1.0B 1,ULYSESS 1.0B,1,Energy Transfer Company,081,Haskell,,37.416099,-101.052426,,,unknown,permit,well,,2026-06-11,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-081-22303,BRENNAM 'A' 3-20,BRENNAM 'A',3-20,McCoy Petroleum Corporation,081,Haskell,EUBANK NORTH,37.592303,-100.961031,,,unknown,permit,well,,2026-09-22,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-081-22304,BRENNAM 'A' 4-20,BRENNAM 'A',4-20,McCoy Petroleum Corporation,081,Haskell,EUBANK NORTH,37.592311,-100.956475,,,unknown,permit,well,,2026-09-22,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-081-22305,DUNHAM 2-36,DUNHAM,2-36,"Abercrombie Energy, LLC",081,Haskell,DUNHAM,37.480021,-100.667442,,,unknown,permit,well,,2026-10-19,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-081-22306,KELLS I-6,KELLS,I-6,"Eiger Operating Company, LLC",081,Haskell,,37.656455,-100.952465,,,unknown,permit,well,,2026-11-03,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-081-22305,DUNHAM 2-36,DUNHAM,2-36,"Abercrombie Energy, LLC",081,Haskell,DUNHAM,37.480021,-100.667442,,,oil,drilling,well,,2026-10-19,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-081-22306,KELLS I-6,KELLS,I-6,"Eiger Operating Company, LLC",081,Haskell,,37.656455,-100.952465,,,other,dry,plug,,2026-11-03,2026-11-12,2026-11-17,2026-11-18,5650,0,Kansas Geological Survey / KCC,1
+KS,15-081-22307,FOSTER TRUST 'H' 3-19,FOSTER TRUST 'H',3-19,McCoy Petroleum Corporation,081,Haskell,EUBANK NORTHEAST,37.599589,-100.975188,,,unknown,permit,well,,2026-11-18,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-081-22308,KELLS 1885 2,KELLS 1885,2,"Indian Oil Co., Inc.",081,Haskell,,37.668382,-100.962823,,,unknown,permit,well,,2026-11-20,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-081-25003,K. H. RIEMER 'B' 1,K. H. RIEMER 'B',1,Amoco Production Co.,081,Haskell,,37.571151,-101.028796,,,oil,plugged,plug,,,,,1987-06-01,5603,0,Kansas Geological Survey / KCC,0
 KS,15-081-29118,J. MITCHELL 1,J. MITCHELL,1,"Oxy USA, Inc.",081,Haskell,,37.585581,-101.078908,,,unknown,drilling,well,,,1978-03-08,,,3120,0,Kansas Geological Survey / KCC,1
 KS,15-081-30000,J. MITCHELL 1-A,J. MITCHELL,1-A,"American Warrior, Inc.",081,Haskell,,37.4332,-100.968951,,,oil,inactive,well,,,1982-09-25,1982-09-25,,5494,0,Kansas Geological Survey / KCC,0

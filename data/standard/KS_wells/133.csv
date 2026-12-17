@@ -2,7 +2,7 @@ state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh
 KS,15-133-00001,W. H. TAYLOR 1,W. H. TAYLOR,1,KEYES JOHN C,133,Neosho,,37.615495,-95.369901,,,other,dry,plug,,,1925-01-08,1925-02-04,,1263,0,Kansas Geological Survey / KCC,0
 KS,15-133-00011,NELSON 1,NELSON,1,HUMMER EARL,133,Neosho,,37.69012,-95.492416,,,other,dry,plug,,,1928-01-01,1928-07-13,,1170,0,Kansas Geological Survey / KCC,0
 KS,15-133-00031,UNION CENTRAL LIFE 1,UNION CENTRAL LIFE,1,VEEDER SUPPLY,133,Neosho,,37.41108,-95.496202,,,other,dry,plug,,,1937-01-01,1937-12-21,,1788,0,Kansas Geological Survey / KCC,0
-KS,15-133-00032,STICH 2,STICH,2,STICH OIL,133,Neosho,URBANA,37.571836,-95.402585,,,oil,active,well,,,1990-02-05,1990-05-01,,725,0,Kansas Geological Survey / KCC,0
+KS,15-133-00032,GREVE 2,GREVE,2,STANDARD METAL,133,Neosho,URBANA,37.571836,-95.402585,,,oil,plugged,plug,,,1964-09-08,1964-09-09,1968-05-01,731,0,Kansas Geological Survey / KCC,0
 KS,15-133-00033,HAMILTON 3,HAMILTON,3,Morgan Brothers,133,Neosho,THAYER SOUTH,37.449687,-95.487219,,,unknown,unknown,oth,,,1985-08-01,2001-05-15,,935,0,Kansas Geological Survey / KCC,0
 KS,15-133-00281,BUTLER BUT 45,BUTLER,BUT 45,KCC Fee Fund Plug,133,Neosho,,37.584287,-95.143101,,,oil_gas,plugged,plug,,,,,2018-05-15,450,0,Kansas Geological Survey / KCC,0
 KS,15-133-01000,LAR 14,LAR,14,,133,Neosho,,37.606345,-95.276596,,,oil,plugged,plug,,,,,2005-06-08,575,0,Kansas Geological Survey / KCC,0
@@ -830,7 +830,7 @@ KS,15-133-01908,HALL 2-INJ,HALL,2-INJ,,133,Neosho,,37.575178,-95.326,,,injection
 KS,15-133-01909,HALL 1-INJ,HALL,1-INJ,"M & C Oil, Inc.",133,Neosho,,37.578899,-95.333054,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-01910,CECIL WATTS SWI-1,CECIL WATTS,SWI-1,"Major Acquisition Expl. & Mgt., Inc (Maxam)",133,Neosho,,37.672155,-95.354187,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-01911,WATTS M SWI 15,WATTS M,SWI 15,"Major Acquisition Expl. & Mgt., Inc (Maxam)",133,Neosho,,37.670769,-95.355027,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-01912,SMITH 8,SMITH,8,J.J. Holding,133,Neosho,,37.678695,-95.321163,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-01912,SMITH 8,SMITH,8,J.J. Holding,133,Neosho,,37.678695,-95.321163,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-01913,SMITH 11,SMITH,11,J.J. Holding,133,Neosho,,37.678729,-95.320438,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-01914,"KEPLEY, M.G. MKP-0W1","KEPLEY, M.G.",MKP-0W1,,133,Neosho,,37.578507,-95.309117,,,oil,plugged,plug,,,,,2011-01-04,800,0,Kansas Geological Survey / KCC,0
 KS,15-133-01915,"EASTMAN, TOM EAS 01","EASTMAN, TOM",EAS 01,,133,Neosho,,37.687957,-95.352206,,,gas,plugged,plug,,,,,2010-07-15,800,0,Kansas Geological Survey / KCC,0
@@ -1247,7 +1247,7 @@ KS,15-133-02334,STIMPSON W 1,STIMPSON,W 1,Elk Oil Company,133,Neosho,,37.602158,
 KS,15-133-02335,STIMPSON W 2,STIMPSON,W 2,Elk Oil Company,133,Neosho,,37.603707,-95.211621,,,injection,plugged,plug,,1963-11-21,,,2023-06-02,475,0,Kansas Geological Survey / KCC,0
 KS,15-133-02336,STIMPSON W 3,STIMPSON,W 3,Elk Oil Company,133,Neosho,,37.603695,-95.212826,,,injection,plugged,plug,,1963-11-21,,,2023-06-02,475,0,Kansas Geological Survey / KCC,0
 KS,15-133-02337,TAYLOR 1 W,TAYLOR,1 W,"Lancer Oil, Inc.",133,Neosho,,37.580788,-95.413842,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-02338,COX W 5,COX,W 5,Atrium Oil & Gas Co.,133,Neosho,,37.428475,-95.47914,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-02338,COX W 5,COX,W 5,Atrium Oil & Gas Co.,133,Neosho,,37.428475,-95.47914,,,swd,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-02339,BUSSMAN 9,BUSSMAN,9,Luebbering Oil,133,Neosho,,37.645848,-95.422344,,,injection,plugged,plug,,,,1958-10-22,1999-01-11,800,0,Kansas Geological Survey / KCC,0
 KS,15-133-02340,BRAZIL I 1,BRAZIL,I 1,,133,Neosho,,37.582339,-95.423701,,,injection,plugged,plug,,,,,1999-01-03,750,0,Kansas Geological Survey / KCC,0
 KS,15-133-02341,HEILMAN HI 5,HEILMAN,HI 5,"Design Tech of KS, Inc.",133,Neosho,,37.559336,-95.389863,,,injection,plugged,plug,,,,,2023-05-08,750,0,Kansas Geological Survey / KCC,0
@@ -1943,7 +1943,7 @@ KS,15-133-03060,COLVIN OW-2,COLVIN,OW-2,Not Confirmed,133,Neosho,,37.693218,-95.
 KS,15-133-03061,BLUME 3,BLUME,3,JERRY L. PHILLIPS,133,Neosho,,37.692711,-95.384525,,,oil,inactive,well,,,,1977-07-15,,733,0,Kansas Geological Survey / KCC,0
 KS,15-133-03062,COLVIN OW-3,COLVIN,OW-3,Not Confirmed,133,Neosho,,37.689346,-95.385661,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-03063,WHITE OW1,WHITE,OW1,Not Confirmed,133,Neosho,,37.648522,-95.370921,,,oil,plugged,plug,,,,,2025-09-22,,0,Kansas Geological Survey / KCC,0
-KS,15-133-03064,HOLT OW1,HOLT,OW1,Not Confirmed,133,Neosho,,37.515015,-95.497387,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-03064,HOLT OW1,HOLT,OW1,Not Confirmed,133,Neosho,,37.515015,-95.497387,,,oil,plugged,plug,,,,,2026-11-18,670,0,Kansas Geological Survey / KCC,0
 KS,15-133-03065,CARTER OW1,CARTER,OW1,Not Confirmed,133,Neosho,,37.420264,-95.144654,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-03066,CARTER OW2,CARTER,OW2,Not Confirmed,133,Neosho,,37.419357,-95.144949,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-03067,CARTER OW3,CARTER,OW3,Not Confirmed,133,Neosho,,37.419339,-95.143362,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -1958,7 +1958,7 @@ KS,15-133-03075,CARTER OW11,CARTER,OW11,Not Confirmed,133,Neosho,,37.417143,-95.
 KS,15-133-03076,CARTER OW12,CARTER,OW12,Not Confirmed,133,Neosho,,37.417333,-95.144902,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-03077,CARTER OW13,CARTER,OW13,Not Confirmed,133,Neosho,,37.417157,-95.144883,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-03078,CONVERSE OW-10,CONVERSE,OW-10,Not Confirmed,133,Neosho,,37.591901,-95.462814,,,gas,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-03079,BEALE OW-2,BEALE,OW-2,"J-V Oil, LLC",133,Neosho,,37.661396,-95.346359,,,oil,inactive,well,,,,,,670,0,Kansas Geological Survey / KCC,0
+KS,15-133-03079,BEALE OW-2,BEALE,OW-2,"J-V Oil, LLC",133,Neosho,,37.661396,-95.346359,,,oil,plugged,plug,,,,,2026-11-12,695,0,Kansas Geological Survey / KCC,0
 KS,15-133-12345,BRUNGARDT DAIRY 35-29-19 OW 1,BRUNGARDT DAIRY 35-29-19,OW 1,"Quest Cherokee, LLC",133,Neosho,,37.483976,-95.29925,,,gas,plugged,plug,,,,,2008-07-16,739,0,Kansas Geological Survey / KCC,0
 KS,15-133-13052,LUEBBERING LUE-09,LUEBBERING,LUE-09,N & B ENTERPRISES INC,133,Neosho,,37.647839,-95.423432,,,oil,plugged,plug,,,,,1999-03-26,800,0,Kansas Geological Survey / KCC,0
 KS,15-133-13590,PHYLLIS J. HASTY 2,PHYLLIS J. HASTY,2,MO-TE DRILLING INC.,133,Neosho,,37.703944,-95.361013,,,oil,plugged,plug,,,,,1985-08-01,857,0,Kansas Geological Survey / KCC,0
@@ -2295,10 +2295,10 @@ KS,15-133-19347,VILLAGE CREEK II AME-19,VILLAGE CREEK II,AME-19,,133,Neosho,,37.
 KS,15-133-19348,VILLAGE CREEK II AME-28,VILLAGE CREEK II,AME-28,,133,Neosho,,37.709611,-95.436894,,,injection,plugged,plug,,,,,2001-04-25,750,0,Kansas Geological Survey / KCC,0
 KS,15-133-19349,VILLAGE CREEK II AME-29,VILLAGE CREEK II,AME-29,,133,Neosho,,37.710273,-95.43687,,,injection,plugged,plug,,,,,2001-04-25,750,0,Kansas Geological Survey / KCC,0
 KS,15-133-19350,HUMMER 209,HUMMER,209,"Stich Oil Company, a General Partnership",133,Neosho,,37.572722,-95.402791,,,oil,active,well,,,,1959-11-10,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-19351,KEPLEY 2,KEPLEY,2,"Kepley, L.F.",133,Neosho,,37.632542,-95.513493,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-19352,KEPLEY 3,KEPLEY,3,"Kepley, L.F.",133,Neosho,,37.636333,-95.510479,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-19353,KEPLEY 5,KEPLEY,5,"Kepley, L.F.",133,Neosho,,37.633887,-95.513465,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-19354,KEPLEY 10,KEPLEY,10,"Kepley, L.F.",133,Neosho,,37.632099,-95.51635,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-19351,KEPLEY 2,KEPLEY,2,"Kepley, L.F.",133,Neosho,,37.632542,-95.513493,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-19352,Kepley 3,Kepley,3,"Kepley, L.F.",133,Neosho,,37.636333,-95.510479,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-19353,KEPLEY 5,KEPLEY,5,"Kepley, L.F.",133,Neosho,,37.633887,-95.513465,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-19354,KEPLEY 10,KEPLEY,10,"Kepley, L.F.",133,Neosho,,37.632099,-95.51635,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-19355,KEPLEY 12,KEPLEY,12,"Kepley, L.F.",133,Neosho,,37.63323,-95.508352,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-19356,SHAW SHW 9,SHAW SHW,9,,133,Neosho,,37.588417,-95.315748,,,injection,plugged,plug,,,,,2001-05-02,600,0,Kansas Geological Survey / KCC,0
 KS,15-133-19357,SHAW SHW 10,SHAW SHW,10,,133,Neosho,,37.589119,-95.315972,,,oil,plugged,plug,,,,,2001-05-15,600,0,Kansas Geological Survey / KCC,0
@@ -3261,7 +3261,7 @@ KS,15-133-20472,LEATHERMAN 7-B,LEATHERMAN,7-B,GRAYBOL OIL,133,Neosho,ERIE,37.616
 KS,15-133-20473,MCCAN 'C' 5-B,MCCAN 'C',5-B,GRAYBOL OIL CORP,133,Neosho,ERIE,37.616748,-95.306185,,,oil,active,well,,,1974-09-30,1974-10-08,,650,0,Kansas Geological Survey / KCC,0
 KS,15-133-20474,KEPLEY 2,KEPLEY,2,"Lewis, Regina",133,Neosho,HUMBOLDT-CHANUTE,37.632724,-95.513223,,,oil,plugged,plug,,,1974-12-30,1975-06-27,2005-05-12,850,0,Kansas Geological Survey / KCC,0
 KS,15-133-20475,L. F. KEPLEY 3,L. F. KEPLEY,3,"Lewis, Regina",133,Neosho,,37.632756,-95.514755,,,oil,plugged,plug,,,1975-01-13,1975-06-27,2005-05-12,850,0,Kansas Geological Survey / KCC,0
-KS,15-133-20476,RICHARD 21,RICHARD,21,Winder Oil Company,133,Neosho,,37.599659,-95.255089,,,injection,active,swd,,,,,,560,0,Kansas Geological Survey / KCC,0
+KS,15-133-20476,RICHARD 21,RICHARD,21,WINDER & WINDER,133,Neosho,ERIE,37.599659,-95.255089,,,oil,active,well,,,1974-10-04,1975-01-20,,551,0,Kansas Geological Survey / KCC,0
 KS,15-133-20477,RICHARD 20,RICHARD,20,Winder Oil Company,133,Neosho,,37.600278,-95.256417,,,injection,active,swd,,,,,,560,0,Kansas Geological Survey / KCC,0
 KS,15-133-20478,KRUEGER-SCHAAL G1-I,KRUEGER-SCHAAL,G1-I,"Midwestern Oil Co., Inc.",133,Neosho,,37.685478,-95.364796,,,oil,plugged,plug,,,,,2019-06-10,600,0,Kansas Geological Survey / KCC,0
 KS,15-133-20479,KRUEGER-SCHAAL G-4,KRUEGER-SCHAAL,G-4,"Midwestern Oil Co., Inc.",133,Neosho,HUMBOLDT-CHANUTE,37.684802,-95.362821,,,oil,plugged,plug,,,1974-10-10,1974-10-15,2019-06-25,500,0,Kansas Geological Survey / KCC,0
@@ -3461,7 +3461,7 @@ KS,15-133-20676,LEON CORBITT 1,LEON CORBITT,1,DRENIK&BISHOP,133,Neosho,HUMBOLDT-
 KS,15-133-20677,CARSON 3,CARSON,3,Winder Oil Company,133,Neosho,,37.69488,-95.270668,,,oil,active,well,,1977-01-07,,,,760,0,Kansas Geological Survey / KCC,0
 KS,15-133-20678,CLEO CARSON 4,CLEO CARSON,4,Winder Oil Company,133,Neosho,,37.69437,-95.271676,,,injection,active,swd,,,,,,746,0,Kansas Geological Survey / KCC,0
 KS,15-133-20679,WINDER 6,WINDER,6,WINDER & WINDER,133,Neosho,,37.686971,-95.276995,,,other,dry,plug,,,,,1977-10-01,814,0,Kansas Geological Survey / KCC,0
-KS,15-133-20680,MRS ED OBRYAN 1,MRS ED OBRYAN,1,OBRYAN MRS ED,133,Neosho,,37.529837,-95.173145,,,gas,active,well,,,1977-01-08,1977-01-26,,277,0,Kansas Geological Survey / KCC,0
+KS,15-133-20680,MRS ED OBRYAN 1,MRS ED OBRYAN,1,MRS ED OBRYAN,133,Neosho,,37.529837,-95.173145,,,gas,active,well,,,1977-01-08,1977-01-26,,277,0,Kansas Geological Survey / KCC,0
 KS,15-133-20681,HEADY 10,HEADY,10,WINDER & WINDER,133,Neosho,,37.596052,-95.263487,,,other,dry,plug,,,,,1977-02-01,563,0,Kansas Geological Survey / KCC,0
 KS,15-133-20682,E. J. STITT J-3,E. J. STITT,J-3,Ace Energy LLC,133,Neosho,,37.489168,-95.50786,,,injection,active,orphan,,,,,,860,0,Kansas Geological Survey / KCC,0
 KS,15-133-20683,HASTY 9,HASTY,9,"Kansas Energy Partners, LLC",133,Neosho,,37.685915,-95.356636,,,oil,active,orphan,,1977-02-17,,,,760,0,Kansas Geological Survey / KCC,0
@@ -3626,7 +3626,7 @@ KS,15-133-20841,DENNIS Z-4,DENNIS,Z-4,P & W JOINT VENTURES,133,Neosho,,37.602127
 KS,15-133-20842,DENNIS Z-3,DENNIS,Z-3,Bancroft Oil LLC,133,Neosho,,37.601978,-95.458907,,,oil,active,well,,1978-02-08,1978-02-06,1978-02-06,,819,0,Kansas Geological Survey / KCC,0
 KS,15-133-20843,J. B. VAN LEEUWEN 1,J. B. VAN LEEUWEN,1,J. B. VAN LEEUWEN,133,Neosho,,37.580101,-95.17025,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-20844,SANDERS 1,SANDERS,1,E. E. WEATHERBIE,133,Neosho,,37.579792,-95.225144,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-20845,RENSING 5,RENSING,5,MSG Resources Inc.,133,Neosho,,37.643727,-95.321828,,,injection,plugged,plug,,,,,2008-04-28,721,0,Kansas Geological Survey / KCC,0
+KS,15-133-20845,RENSING 5,RENSING,5,GRAYBOL-PATTON CO,133,Neosho,HUMBOLDT-CHANUTE,37.643609,-95.321763,,,oil,active,well,,1978-02-23,1978-02-09,1978-02-24,,735,0,Kansas Geological Survey / KCC,0
 KS,15-133-20846,SANDERS 2,SANDERS,2,E. E. WEATHERBIE,133,Neosho,,37.579792,-95.225144,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-20847,SANDERS 3,SANDERS,3,E. E. WEATHERBIE,133,Neosho,,37.579792,-95.225144,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-20848,HUMMER V-3,HUMMER,V-3,"Stich Oil Company, a General Partnership",133,Neosho,,37.575099,-95.406297,,,oil,inactive,well,,,1978-02-01,,,773,0,Kansas Geological Survey / KCC,0
@@ -4459,7 +4459,7 @@ KS,15-133-21683,CORBETT J-1-D,CORBETT,J-1-D,GRASSROOTS PETROLEUM,133,Neosho,,37.
 KS,15-133-21684,SEEFELDT 11-SWI,SEEFELDT,11-SWI,WELLS-BATTELSTEIN,133,Neosho,,37.725588,-95.424941,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-21685,WELLS-BATTELSTEIN 1,WELLS-BATTELSTEIN,1,A & G Oil Company,133,Neosho,,37.651649,-95.364466,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-21686,WELLS-BATTELSTEIN 2,WELLS-BATTELSTEIN,2,A & G Oil Company,133,Neosho,,37.649917,-95.365672,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-21687,WELLS-BATTELSTEIN 3,WELLS-BATTELSTEIN,3,A & G Oil Company,133,Neosho,,37.649622,-95.366585,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-21687,WELLS-BATTELSTEIN 3,WELLS-BATTELSTEIN,3,A & G Oil Company,133,Neosho,,37.649622,-95.366585,,,oil,plugged,plug,,,,,2026-12-14,,0,Kansas Geological Survey / KCC,0
 KS,15-133-21688,STRANGE 1,STRANGE,1,GLENN STRANGE,133,Neosho,,37.521552,-95.260998,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-21689,STRANGE 3,STRANGE,3,GLENN STRANGE,133,Neosho,,37.580592,-95.2626,,,other,dry,plug,,,,1981-07-08,1981-07-08,546,0,Kansas Geological Survey / KCC,0
 KS,15-133-21690,STRANGE 4,STRANGE,4,GLENN STRANGE,133,Neosho,,37.57969,-95.261476,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -4488,7 +4488,7 @@ KS,15-133-21712,TIPPING 2,TIPPING,2,FALCON SERVICE COMPANY,133,Neosho,,37.5735,-
 KS,15-133-21713,SMITH 4,SMITH,4,PAUL DIX DRILLING,133,Neosho,,37.725206,-95.097344,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-21714,KEPLEY 4,KEPLEY,4,KEPLEY OIL COMPANY,133,Neosho,,37.606812,-95.472788,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-21715,STANLEY STITT L-2,STANLEY STITT,L-2,Ace Energy LLC,133,Neosho,,37.501708,-95.500376,,,gas,active,orphan,,,,,,700,0,Kansas Geological Survey / KCC,0
-KS,15-133-21716,HARDING X 12,HARDING,X 12,"Design Tech of KS, Inc.",133,Neosho,,37.597809,-95.37795,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-21716,HARDING X-12,HARDING,X-12,"Design Tech of KS, Inc.",133,Neosho,HUMBOLDT-CHANUTE,37.597809,-95.37795,,,injection,inactive,swd,,,1980-06-17,1980-07-01,,742,0,Kansas Geological Survey / KCC,0
 KS,15-133-21717,HARDING X-11,HARDING,X-11,"Design Tech of KS, Inc.",133,Neosho,HUMBOLDT-CHANUTE,37.594185,-95.37795,,,injection,inactive,swd,,,1980-06-18,1980-07-01,,725,0,Kansas Geological Survey / KCC,0
 KS,15-133-21718,KEPLEY 6,KEPLEY,6,KEPLEY OIL COMPANY,133,Neosho,,37.607185,-95.478757,,,oil,plugged,plug,,,,,1982-12-01,800,0,Kansas Geological Survey / KCC,0
 KS,15-133-21719,TAYLOR BROTHERS 25,TAYLOR BROTHERS,25,TAYLOR BROTHERS,133,Neosho,,37.578115,-95.413661,,,other,dry,plug,,,,,1980-08-01,750,0,Kansas Geological Survey / KCC,0
@@ -4586,7 +4586,7 @@ KS,15-133-21810,WATLEY 2,WATLEY,2,"PONDERAY INTERNATIONAL, INC.",133,Neosho,,37.
 KS,15-133-21811,WHITWORTH 1,WHITWORTH,1,"PONDERAY INTERNATIONAL, INC.",133,Neosho,,37.536092,-95.461386,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-21812,GOINS 3,GOINS,3,"PONDERAY INTERNATIONAL, INC.",133,Neosho,,37.449465,-95.516623,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-21813,WOOLERY 1,WOOLERY,1,"PONDERAY INTERNATIONAL, INC.",133,Neosho,,37.496436,-95.44806,,,other,dry,plug,,,,,1981-04-01,1124,0,Kansas Geological Survey / KCC,0
-KS,15-133-21814,HUDSON 3,HUDSON,3,"Hudson, Melva I.",133,Neosho,,37.58755,-95.217101,,,oil,plugged,plug,,,,,2007-08-24,475,0,Kansas Geological Survey / KCC,0
+KS,15-133-21814,HUDSON 3,HUDSON,3,"Hudson, Melva I.",133,Neosho,,37.58755,-95.217101,,,injection,active,swd,,,,,,522,0,Kansas Geological Survey / KCC,0
 KS,15-133-21815,KRUEGER A-39,KRUEGER,A-39,BURROUGHS PETROLEUM,133,Neosho,,37.683816,-95.367038,,,oil,plugged,plug,,,,,2019-05-17,700,0,Kansas Geological Survey / KCC,0
 KS,15-133-21816,COATS A-37,COATS,A-37,BURROUGHS PETROLEUM,133,Neosho,,37.681695,-95.37052,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-21817,WHITWORTH 1,WHITWORTH,1,PHOENIX EXPLORATION,133,Neosho,,37.68591,-95.429568,,,other,dry,plug,,,,,1948-02-01,803,0,Kansas Geological Survey / KCC,0
@@ -4796,7 +4796,7 @@ KS,15-133-22021,L. CASEY 1,L. CASEY,1,H-B DRILLLING & SERVICE,133,Neosho,,37.492
 KS,15-133-22022,L. CASEY 2,L. CASEY,2,H-B DRILLLING & SERVICE,133,Neosho,,37.492865,-95.115362,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22023,WING 1,WING,1,DRILL ENERGY,133,Neosho,,37.609506,-95.516765,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22024,SHERMAN A-48,SHERMAN,A-48,KANALTA RESOURCES,133,Neosho,,37.638286,-95.425151,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-22025,SHERMAN 8-I(B14),SHERMAN,8-I(B14),STATE OF KANSAS FEE FUND,133,Neosho,,37.643156,-95.422194,,,swd,plugged,plug,,,,,1997-05-17,810,0,Kansas Geological Survey / KCC,0
+KS,15-133-22025,SHERMAN B-14,SHERMAN,B-14,BURROUGHS PET,133,Neosho,HUMBOLDT-CHANUTE,37.643359,-95.422211,,,oil,plugged,plug,,,1980-10-13,1980-12-30,1997-05-17,950,0,Kansas Geological Survey / KCC,0
 KS,15-133-22026,RENSING Y-3,RENSING,Y-3,BILL G. YUNG,133,Neosho,,37.667116,-95.370375,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22027,RENSING Y-2,RENSING,Y-2,BILL G. YUNG,133,Neosho,,37.667116,-95.370375,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22028,WILLIS C-4,WILLIS,C-4,BURROUGHS PETROLEUM,133,Neosho,,37.623799,-95.498512,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -4952,7 +4952,7 @@ KS,15-133-22180,PERRY J-23,PERRY,J-23,"JACKSON OIL COMPANY, INC.",133,Neosho,,37
 KS,15-133-22181,PERRY J-24,PERRY,J-24,"JACKSON OIL COMPANY, INC.",133,Neosho,,37.594417,-95.188672,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22182,PERRY J-25,PERRY,J-25,"JACKSON OIL COMPANY, INC.",133,Neosho,,37.594417,-95.188672,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22183,PERRY J-26,PERRY,J-26,"JACKSON OIL COMPANY, INC.",133,Neosho,,37.594417,-95.188672,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-22184,MOORE B 1,MOORE B,1,"DB Energy, LLC",133,Neosho,HUMBOLDT-CHANUTE,37.667105,-95.43005,,,injection,active,swd,,,,,,809,0,Kansas Geological Survey / KCC,0
+KS,15-133-22184,MOORE B 1,MOORE B,1,"DB Energy, LLC",133,Neosho,HUMBOLDT-CHANUTE,37.667164,-95.430253,,,injection,active,swd,,,,,,809,0,Kansas Geological Survey / KCC,0
 KS,15-133-22185,MOORE B 2,MOORE B,2,"DB Energy, LLC",133,Neosho,,37.667114,-95.431189,,,oil,active,well,,,,,,675,0,Kansas Geological Survey / KCC,0
 KS,15-133-22186,E. MOORE 3,E. MOORE,3,"DB Energy, LLC",133,Neosho,,37.667122,-95.432329,,,oil,active,well,,,,,,675,0,Kansas Geological Survey / KCC,0
 KS,15-133-22187,E. MOORE 4,E. MOORE,4,"DB Energy, LLC",133,Neosho,,37.667131,-95.433469,,,oil,inactive,well,,,,,,690,0,Kansas Geological Survey / KCC,0
@@ -5017,7 +5017,7 @@ KS,15-133-22247,ESSLINGER 7,ESSLINGER,7,MAINLINE USA,133,Neosho,HUMBOLDT-CHANUTE
 KS,15-133-22248,ESSLINGER 8,ESSLINGER,8,MAINLINE USA,133,Neosho,,37.711009,-95.388373,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22249,L. F. KEPLEY 10,L. F. KEPLEY,10,L. F. KEPLEY,133,Neosho,,37.634769,-95.512332,,,unknown,unknown,oth,,,1980-12-26,1980-01-07,,827,0,Kansas Geological Survey / KCC,0
 KS,15-133-22250,L. F. KEPLEY 12,L. F. KEPLEY,12,L. F. KEPLEY,133,Neosho,,37.6384,-95.516837,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-22251,MCCOY M-2,MCCOY,M-2,"Design Tech of KS, Inc.",133,Neosho,,37.600529,-95.377795,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-22251,MCCOY M-2,MCCOY,M-2,"Design Tech of KS, Inc.",133,Neosho,,37.600529,-95.377795,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22252,MCCOY M-3,MCCOY,M-3,"Design Tech of KS, Inc.",133,Neosho,,37.597586,-95.374427,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22253,MCCOY M-4,MCCOY,M-4,"Design Tech of KS, Inc.",133,Neosho,,37.598715,-95.37795,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22254,MCCOY M-5,MCCOY,M-5,"Design Tech of KS, Inc.",133,Neosho,,37.596404,-95.374324,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -5033,9 +5033,9 @@ KS,15-133-22263,RENSING 13,RENSING,13,Donna Lee Oil Co.,133,Neosho,,37.681695,-9
 KS,15-133-22264,RENSING 14,RENSING,14,Donna Lee Oil Co.,133,Neosho,,37.681695,-95.37052,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22265,RENSING 15,RENSING,15,Donna Lee Oil Co.,133,Neosho,,37.681695,-95.37052,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22266,MOORE B 6,MOORE B,6,"DB Energy, LLC",133,Neosho,,37.666216,-95.432335,,,oil,active,well,,,,,,690,0,Kansas Geological Survey / KCC,0
-KS,15-133-22267,MOORE B 7,MOORE B,7,"DB Energy, LLC",133,Neosho,,37.666208,-95.431195,,,injection,active,swd,,,,,,810,0,Kansas Geological Survey / KCC,0
+KS,15-133-22267,MOORE B 7,MOORE B,7,"DB Energy, LLC",133,Neosho,,37.666168,-95.431454,,,injection,active,swd,,,,,,810,0,Kansas Geological Survey / KCC,0
 KS,15-133-22268,MOORE B 8,MOORE B,8,"DB Energy, LLC",133,Neosho,,37.666199,-95.430055,,,oil,inactive,well,,,,,,690,0,Kansas Geological Survey / KCC,0
-KS,15-133-22269,MOORE B 9,MOORE B,9,"DB Energy, LLC",133,Neosho,,37.665293,-95.430061,,,injection,active,swd,,,,,,675,0,Kansas Geological Survey / KCC,0
+KS,15-133-22269,MOORE B 9,MOORE B,9,"DB Energy, LLC",133,Neosho,,37.665248,-95.430307,,,injection,active,swd,,,,,,675,0,Kansas Geological Survey / KCC,0
 KS,15-133-22270,MOORE B 10,MOORE B,10,"DB Energy, LLC",133,Neosho,,37.665302,-95.431201,,,oil,active,well,,,1981-01-20,1981-01-21,,810,0,Kansas Geological Survey / KCC,0
 KS,15-133-22271,MOORE B 11,MOORE B,11,"DB Energy, LLC",133,Neosho,HUMBOLDT-CHANUTE,37.665291,-95.432651,,,injection,active,swd,,,,,,690,0,Kansas Geological Survey / KCC,0
 KS,15-133-22272,MOORE B 12,MOORE B,12,"DB Energy, LLC",133,Neosho,,37.665285,-95.433736,,,oil,inactive,well,,,,,,675,0,Kansas Geological Survey / KCC,0
@@ -5112,7 +5112,7 @@ KS,15-133-22342,OLSON 6,OLSON,6,Winder Oil Company,133,Neosho,,37.70686,-95.2500
 KS,15-133-22343,HOLE 1 1,HOLE 1,1,"SHAW ENTERPRISES, INC.",133,Neosho,,37.602313,-95.374366,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22344,HOLE 1 2,HOLE 1,2,"SHAW ENTERPRISES, INC.",133,Neosho,,37.609093,-95.370371,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22345,"Gildart, C.F. 13","Gildart, C.F.",13,WRIGHT & ERBE OIL ASSOCIATION,133,Neosho,,37.454458,-95.512013,,,other,dry,plug,,,,,1981-05-01,970,0,Kansas Geological Survey / KCC,0
-KS,15-133-22346,HARDING M 6,HARDING,M 6,"Design Tech of KS, Inc.",133,Neosho,,37.595997,-95.37795,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-22346,MCCOY M-6,MCCOY,M-6,"Design Tech of KS, Inc.",133,Neosho,,37.595997,-95.37795,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22347,MCCOY M-7,MCCOY,M-7,"Design Tech of KS, Inc.",133,Neosho,,37.595091,-95.37795,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22348,MCCOY M-8,MCCOY,M-8,VERA CRUZ PETROLEUM,133,Neosho,,37.594563,-95.370345,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22349,MCCOY M-9,MCCOY,M-9,VERA CRUZ PETROLEUM,133,Neosho,,37.594563,-95.370345,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -5232,7 +5232,7 @@ KS,15-133-22467,THORNTON C-64,THORNTON,C-64,Ace Energy LLC,133,Neosho,,37.495918
 KS,15-133-22468,THORNTON L 9 (C65),THORNTON,L 9 (C65),Ace Energy LLC,133,Neosho,,37.495838,-95.503436,,,injection,active,orphan,,,,,,988,0,Kansas Geological Survey / KCC,0
 KS,15-133-22469,THORNTON C-66,THORNTON,C-66,Ace Energy LLC,133,Neosho,,37.495892,-95.50173,,,oil,plugged,plug,,,,,1981-04-01,996,0,Kansas Geological Survey / KCC,0
 KS,15-133-22470,THORNTON K-9 (C-67),THORNTON,K-9 (C-67),Ace Energy LLC,133,Neosho,,37.495907,-95.505097,,,injection,active,orphan,,,,,,962,0,Kansas Geological Survey / KCC,0
-KS,15-133-22471,THORNTON L-10 (C-79),THORNTON,L-10 (C-79),Ace Energy LLC,133,Neosho,,37.494804,-95.503145,,,injection,plugged,plug,,,,,2017-08-12,953,0,Kansas Geological Survey / KCC,0
+KS,15-133-22471,THORNTON C-79,THORNTON,C-79,Verde Oil Company,133,Neosho,,37.494804,-95.503145,,,oil,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22472,THORNTON C-80,THORNTON,C-80,Ace Energy LLC,133,Neosho,,37.494707,-95.50167,,,oil,active,orphan,,,,,,973,0,Kansas Geological Survey / KCC,0
 KS,15-133-22473,THORNTON C-96,THORNTON,C-96,Ace Energy LLC,133,Neosho,,37.493565,-95.501627,,,oil,active,orphan,,,,,,985,0,Kansas Geological Survey / KCC,0
 KS,15-133-22474,THORNTON M-9 (C-110),THORNTON,M-9 (C-110),Ace Energy LLC,133,Neosho,,37.495394,-95.502355,,,injection,active,orphan,,,,,,994,0,Kansas Geological Survey / KCC,0
@@ -5329,7 +5329,7 @@ KS,15-133-22564,SMITH BROTHERS 2,SMITH BROTHERS,2,"Leadstrom, Leonard",133,Neosh
 KS,15-133-22565,SMITH BROTHERS 3,SMITH BROTHERS,3,BLUE SKY OIL COMPANY,133,Neosho,,37.682838,-95.152014,,,unknown,unknown,oth,,,,1981-03-05,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22566,MOORE B 13,MOORE B,13,"DB Energy, LLC",133,Neosho,,37.664429,-95.431367,,,oil,active,well,,,,,,675,0,Kansas Geological Survey / KCC,0
 KS,15-133-22567,MOORE B 14,MOORE B,14,"DB Energy, LLC",133,Neosho,,37.6642,-95.431467,,,injection,active,swd,,,,,,690,0,Kansas Geological Survey / KCC,0
-KS,15-133-22568,MOORE B 15,MOORE B,15,"DB Energy, LLC",133,Neosho,,37.663481,-95.430072,,,injection,active,swd,,,,,,690,0,Kansas Geological Survey / KCC,0
+KS,15-133-22568,E. MOORE 15,E. MOORE,15,MAINLINE USA,133,Neosho,HUMBOLDT-CHANUTE,37.663211,-95.430343,,,oil,active,well,,,1981-03-01,1981-03-25,,788,0,Kansas Geological Survey / KCC,0
 KS,15-133-22569,MOORE B 16,MOORE B,16,Loveland Energy LLC,133,Neosho,HUMBOLDT-CHANUTE,37.66349,-95.431212,,,oil,inactive,well,,,1981-02-14,1981-03-31,,786,0,Kansas Geological Survey / KCC,0
 KS,15-133-22570,MOORE B 17,MOORE B,17,Loveland Energy LLC,133,Neosho,HUMBOLDT-CHANUTE,37.662584,-95.431218,,,oil,inactive,well,,,1981-02-12,1981-03-13,,792,0,Kansas Geological Survey / KCC,0
 KS,15-133-22571,MOORE B 18,MOORE B,18,"Tontol, LLC",133,Neosho,HUMBOLDT-CHANUTE,37.662584,-95.431218,,,injection,plugged,plug,,,,,2012-02-02,784,0,Kansas Geological Survey / KCC,0
@@ -5366,7 +5366,7 @@ KS,15-133-22601,DICK 3,DICK,3,TECHPERLCO,133,Neosho,,37.66744,-95.516586,,,unkno
 KS,15-133-22602,ANTHONY J. BOLLIG 1,ANTHONY J. BOLLIG,1,BARTLESVILLE EXPLORATION,133,Neosho,,37.559461,-95.454273,,,other,dry,plug,,,,,1982-09-01,1037,0,Kansas Geological Survey / KCC,0
 KS,15-133-22603,C. BINNION 3,C. BINNION,3,H & W OIL,133,Neosho,,37.725062,-95.278989,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22604,ALFORD 11,ALFORD,11,H. E. BEEMAN,133,Neosho,,37.725386,-95.334055,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-22605,ALFORD 12,ALFORD,12,T.C. Productions,133,Neosho,,37.725617,-95.328425,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-22605,ALFORD 12,ALFORD,12,T.C. Productions,133,Neosho,,37.725617,-95.328425,,,injection,inactive,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22606,ALFORD 13,ALFORD,13,H. E. BEEMAN,133,Neosho,,37.72734,-95.325246,,,unknown,unknown,oth,,,,1981-05-19,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22607,BILL STICH 4,BILL STICH,4,B. B. & T. DRILLING,133,Neosho,,37.580122,-95.352179,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22608,BILL STICH 5,BILL STICH,5,B. B. & T. DRILLING,133,Neosho,,37.580122,-95.352179,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -5441,7 +5441,7 @@ KS,15-133-22676,MOORE B 22,MOORE B,22,"DB Energy, LLC",133,Neosho,HUMBOLDT,37.66
 KS,15-133-22677,BURROUGHS 2,BURROUGHS,2,WELLS-BATTELSTEIN,133,Neosho,,37.637907,-95.333856,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22678,BURROUGHS 3,BURROUGHS,3,WELLS-BATTELSTEIN,133,Neosho,,37.637907,-95.333856,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22679,BURROUGHS 4,BURROUGHS,4,WELLS-BATTELSTEIN,133,Neosho,,37.637907,-95.333856,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-22680,BURROUGHS SWI-5,BURROUGHS,SWI-5,,133,Neosho,,37.635279,-95.332205,,,injection,plugged,plug,,,,,2014-02-03,625,0,Kansas Geological Survey / KCC,0
+KS,15-133-22680,BURROUGHS 5,BURROUGHS,5,WELLS-BATTELSTEIN,133,Neosho,,37.635209,-95.332926,,,oil,active,well,,1981-03-26,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22681,BURROUGHS 6,BURROUGHS,6,WELLS-BATTELSTEIN,133,Neosho,,37.637907,-95.333856,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22682,BURROUGHS 7,BURROUGHS,7,WELLS-BATTELSTEIN,133,Neosho,,37.637907,-95.333856,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-22683,BURROUGHS 8,BURROUGHS,8,WELLS-BATTELSTEIN,133,Neosho,,37.637907,-95.333856,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -6226,7 +6226,7 @@ KS,15-133-23473,Harry M. Lindberg 6,Harry M. Lindberg,6,Winder Oil Company,133,N
 KS,15-133-23474,Harry M. Lindberg 8,Harry M. Lindberg,8,Winder Oil Company,133,Neosho,HUMBOLDT-CHANUTE,37.713567,-95.242184,,,oil,active,well,,1982-02-03,1982-02-10,1982-02-15,,821,0,Kansas Geological Survey / KCC,0
 KS,15-133-23475,Harry M. Lindberg 9,Harry M. Lindberg,9,Winder Oil Company,133,Neosho,HUMBOLDT-CHANUTE,37.71175,-95.236478,,,oil,active,well,,1982-02-03,1982-02-16,1982-03-30,,875,0,Kansas Geological Survey / KCC,0
 KS,15-133-23476,BOB OEHLERT 1,BOB OEHLERT,1,ALERT CONST.CO.(B.J. DRLG.),133,Neosho,,37.672555,-95.289349,,,oil,plugged,plug,,,,,1986-02-01,936,0,Kansas Geological Survey / KCC,0
-KS,15-133-23477,D J OIL CO 103 D,D J OIL CO,103 D,Oilfield Truck Service,133,Neosho,,37.654848,-95.423568,,,swd,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-23477,DALTON 103-D,DALTON,103-D,Oilfield Truck Service,133,Neosho,,37.654848,-95.423568,,,swd,inactive,swd,,1982-02-05,,,,1150,0,Kansas Geological Survey / KCC,0
 KS,15-133-23478,INDUSTRIAL PARK 2 EAST,INDUSTRIAL PARK,2 EAST,City of Chanute,133,Neosho,,37.631168,-95.457325,,,oil,plugged,plug,,,,1995-01-25,1995-01-25,800,0,Kansas Geological Survey / KCC,0
 KS,15-133-23479,INDUSTRIAL PARK 3,INDUSTRIAL PARK,3,City of Chanute,133,Neosho,HUMBOLDT-CHANUTE,37.631173,-95.458637,,,oil,plugged,plug,,,1982-02-24,1995-01-25,1995-01-25,800,0,Kansas Geological Survey / KCC,0
 KS,15-133-23480,WARSTLER 2,WARSTLER,2,R. L. KING,133,Neosho,,37.608562,-95.315932,,,unknown,unknown,oth,,1982-02-05,,,,,0,Kansas Geological Survey / KCC,0
@@ -6402,7 +6402,7 @@ KS,15-133-23649,WARSTLER 4,WARSTLER,4,"JACKSON OIL COMPANY, INC.",133,Neosho,,37
 KS,15-133-23650,WARSTLER 5,WARSTLER,5,"JACKSON OIL COMPANY, INC.",133,Neosho,,37.608562,-95.315932,,,unknown,unknown,oth,,1982-05-13,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-23651,GERICKE 1,GERICKE,1,4C Oil Co.,133,Neosho,,37.698893,-95.184836,,,other,dry,plug,,,,,1982-08-01,865,0,Kansas Geological Survey / KCC,0
 KS,15-133-23652,MARTIN 2,MARTIN,2,Leedy Oil Producers,133,Neosho,,37.702063,-95.322267,,,oil,plugged,plug,,1982-05-24,1982-10-06,1982-10-14,2010-10-24,790,0,Kansas Geological Survey / KCC,0
-KS,15-133-23653,MARTIN 3,MARTIN,3,Leedy Oil Producers,133,Neosho,,37.702594,-95.321209,,,swd,plugged,plug,,,,1984-08-23,1998-07-02,803,0,Kansas Geological Survey / KCC,0
+KS,15-133-23653,MARTIN 3,MARTIN,3,Leedy-Beaman Oil Production,133,Neosho,HUMBOLDT-CHANUTE,37.702594,-95.321209,,,oil,active,well,,1982-05-24,1982-09-23,1982-10-05,,773,0,Kansas Geological Survey / KCC,0
 KS,15-133-23654,LINDBERG 1,LINDBERG,1,WILLIS ENERGY,133,Neosho,,37.725195,-95.297338,,,unknown,unknown,oth,,1982-05-24,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-23655,LINDBERG 2,LINDBERG,2,WILLIS ENERGY,133,Neosho,,37.725352,-95.352312,,,unknown,unknown,oth,,1982-05-24,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-23656,MARTIN 4,MARTIN,4,Leedy Oil Producers,133,Neosho,,37.701148,-95.321119,,,oil,plugged,plug,,1982-05-24,1982-10-20,1982-10-22,2010-10-23,745,0,Kansas Geological Survey / KCC,0
@@ -6555,7 +6555,7 @@ KS,15-133-23808,R. W. HUDSON 1,R. W. HUDSON,1,ALAN THARP,133,Neosho,,37.608406,-
 KS,15-133-23809,JOHN MCMILLAN 12,JOHN MCMILLAN,12,"Wolfe, Herb",133,Neosho,,37.612869,-95.412676,,,oil,plugged,plug,,1982-10-14,1982-10-14,1982-10-15,2023-09-20,850,0,Kansas Geological Survey / KCC,0
 KS,15-133-23810,CHENEY K-4,CHENEY,K-4,G. D. VAUGHN,133,Neosho,,37.59456,-95.388568,,,unknown,unknown,oth,,1982-10-14,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-23811,DILLOW 16-WINJ,DILLOW,16-WINJ,Petrik Oil,133,Neosho,,37.689825,-95.319373,,,injection,active,orphan,,1982-10-14,1982-11-19,1982-11-22,,824,0,Kansas Geological Survey / KCC,0
-KS,15-133-23812,DILLOW 17-W,DILLOW,17-W,Petrik Oil,133,Neosho,,37.689808,-95.318219,,,injection,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-23812,DILLOW 17-WI,DILLOW,17-WI,CITATION ENERGY CORPORATION,133,Neosho,,37.689808,-95.318219,,,oil,active,well,,1982-10-14,,,,800,0,Kansas Geological Survey / KCC,0
 KS,15-133-23813,ROSE 2,ROSE,2,"Vera Cruz Petroleum Co., Inc.",133,Neosho,,37.463941,-95.498228,,,unknown,unknown,oth,,1982-10-15,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-23814,R. W. HUDSON 3,R. W. HUDSON,3,MSG Resources Inc.,133,Neosho,,37.611693,-95.293561,,,oil,active,well,,1982-10-15,,1982-10-20,,632,0,Kansas Geological Survey / KCC,0
 KS,15-133-23815,BLAIR 2,BLAIR,2,"KEPHART DRILLING, INC.",133,Neosho,,37.522152,-95.33439,,,unknown,unknown,oth,,1982-10-19,,,,,0,Kansas Geological Survey / KCC,0
@@ -6931,7 +6931,7 @@ KS,15-133-24184,GREEVE 1,GREEVE,1,LORAINE CLEAVER,133,Neosho,,37.720051,-95.3399
 KS,15-133-24185,KITE 4-INJ,KITE,4-INJ,Brecheisen Oil Co.,133,Neosho,,37.384178,-95.352109,,,injection,plugged,plug,,1983-09-29,,,1995-11-09,687,0,Kansas Geological Survey / KCC,0
 KS,15-133-24186,KITE 26-INJ,KITE,26-INJ,Brecheisen Oil Co.,133,Neosho,,37.389921,-95.348464,,,injection,plugged,plug,,1983-09-29,,,1995-11-10,690,0,Kansas Geological Survey / KCC,0
 KS,15-133-24187,KITE 29-INJ,KITE,29-INJ,Brecheisen Oil Co.,133,Neosho,,37.391236,-95.347272,,,injection,plugged,plug,,1983-09-29,,,1995-11-13,698,0,Kansas Geological Survey / KCC,0
-KS,15-133-24188,KITE 30 I 83,KITE,30 I 83,Brecheisen Oil Co.,133,Neosho,,37.390416,-95.348468,,,oil,plugged,plug,,,,,,689,0,Kansas Geological Survey / KCC,0
+KS,15-133-24188,KITE 30-INJ,KITE,30-INJ,Brecheisen Oil Co.,133,Neosho,,37.390416,-95.348468,,,injection,plugged,plug,,1983-09-29,,,1995-11-10,689,0,Kansas Geological Survey / KCC,0
 KS,15-133-24189,WILLIAM GLEN NEELY or NORTH NEELY 6,WILLIAM GLEN NEELY or NORTH NEELY,6,"Multiplex Resources, Inc.",133,Neosho,,37.57816,-95.376519,,,oil,plugged,plug,,1983-09-30,,,2016-03-26,700,0,Kansas Geological Survey / KCC,0
 KS,15-133-24190,KEPLEY B-1,KEPLEY,B-1,R & B PETROLEUM INC.,133,Neosho,,37.602217,-95.474683,,,other,dry,plug,,,,,1983-10-01,850,0,Kansas Geological Survey / KCC,0
 KS,15-133-24191,NEELY NORTH 7,NEELY NORTH,7,"DB Energy, LLC",133,Neosho,URBANA,37.576678,-95.375557,,,injection,plugged,plug,,,,,2018-11-28,710,0,Kansas Geological Survey / KCC,0
@@ -7095,7 +7095,7 @@ KS,15-133-24348,WILLIAM GLEN NEELY 9,WILLIAM GLEN NEELY,9,"T-C PRODUCTION, INC."
 KS,15-133-24349,BARKER 1,BARKER,1,Barker Oil,133,Neosho,HUMBOLDT-CHANUTE,37.723068,-95.451574,,,oil,plugged,plug,,1984-04-03,1984-04-18,1984-09-01,2014-11-13,805,0,Kansas Geological Survey / KCC,0
 KS,15-133-24350,BARKER 2,BARKER,2,Barker Oil,133,Neosho,HERTHA,37.721983,-95.451586,,,oil,plugged,plug,,1984-04-03,1984-04-30,1984-05-10,2024-09-30,806,0,Kansas Geological Survey / KCC,0
 KS,15-133-24351,BARKER 3,BARKER,3,Barker Oil,133,Neosho,HUMBOLDT,37.720839,-95.452517,,,injection,plugged,plug,,,2001-01-22,2000-01-22,2024-09-30,806,0,Kansas Geological Survey / KCC,0
-KS,15-133-24352,BALFAY 5,BALFAY,5,"Kelt Energy, Inc.",133,Neosho,,37.513734,-95.089541,,,oil,plugged,plug,,,1984-04-12,1984-11-26,1991-07-30,189,0,Kansas Geological Survey / KCC,0
+KS,15-133-24352,BALFAY 5,BALFAY,5,Cooper Petroleum Co.,133,Neosho,St. Paul-Walnut,37.513734,-95.089541,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-24353,BALFAY 6,BALFAY,6,"Combs, Troy L.",133,Neosho,,37.513732,-95.090679,,,oil,active,orphan,,1984-04-03,,,,190,0,Kansas Geological Survey / KCC,0
 KS,15-133-24354,BALFAY 7,BALFAY,7,"Combs, Troy L.",133,Neosho,St. Paul-Walnut,37.513818,-95.09183,,,injection,plugged,plug,,,,,2022-09-06,207,0,Kansas Geological Survey / KCC,0
 KS,15-133-24355,BALFAY 8,BALFAY,8,"Combs, Troy L.",133,Neosho,,37.513282,-95.088973,,,oil,active,orphan,,1984-04-03,,,,190,0,Kansas Geological Survey / KCC,0
@@ -7643,7 +7643,7 @@ KS,15-133-24898,KEPLEY FARMS 9,KEPLEY FARMS,9,,133,Neosho,,37.59959,-95.46805,,,
 KS,15-133-24899,HAMILTON 1,HAMILTON,1,Quest Energy Service Inc.,133,Neosho,,37.450731,-95.488654,,,oil,inactive,well,,1985-06-27,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-24900,KITE 2,KITE,2,MERLE KITE,133,Neosho,,37.44007,-95.308746,,,other,dry,plug,,,,,1985-07-01,1192,0,Kansas Geological Survey / KCC,0
 KS,15-133-24901,RICHARDS 4,RICHARDS,4,MORGAN BROTHERS,133,Neosho,,37.594356,-95.224916,,,unknown,unknown,oth,,1985-07-05,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-133-24902,SMITH 9,SMITH,9,"McCoy, Jon",133,Neosho,,37.590277,-95.234632,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-24902,SMITH 9,SMITH,9,MORGAN BROTHERS,133,Neosho,,37.590277,-95.234632,,,oil,active,well,,1985-07-05,,,,580,0,Kansas Geological Survey / KCC,0
 KS,15-133-24903,DANTIC 1,DANTIC,1,N & B ENTERPRISES,133,Neosho,,37.449346,-95.480059,,,unknown,unknown,oth,,1985-07-09,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-24904,GOINS 12,GOINS,12,N & B ENTERPRISES,133,Neosho,THAYER SOUTH,37.453751,-95.489798,,,oil,plugged,plug,,,1985-07-27,1985-07-31,1989-03-27,952,0,Kansas Geological Survey / KCC,0
 KS,15-133-24905,NEELY 10,NEELY,10,T.C. PRODUCTION,133,Neosho,,37.582228,-95.37261,,,other,dry,plug,,,,,1987-06-01,736,0,Kansas Geological Survey / KCC,0
@@ -7798,7 +7798,7 @@ KS,15-133-25063,WALT DICK 1,WALT DICK,1,KEPHART DRLG,133,Neosho,MOREHEAD NORTHEA
 KS,15-133-25064,E. J. STITT 6-86-2,E. J. STITT,6-86-2,"PRODUCTION MANAGEMENT, INC.",133,Neosho,,37.486406,-95.509854,,,unknown,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-25065,VOGEL 1,VOGEL,1,PostRock Midcontinent Production LLC,133,Neosho,LADORE NORTHEAST,37.420828,-95.301763,,,gas,plugged,plug,,,1986-06-02,1986-09-30,2014-11-20,1146,0,Kansas Geological Survey / KCC,0
 KS,15-133-25066,CARSON 16,CARSON,16,RICHARD WINDER,133,Neosho,,37.69312,-95.270935,,,other,dry,plug,,,1986-06-14,,1986-06-30,760,0,Kansas Geological Survey / KCC,0
-KS,15-133-25067,Umbarger 2,Umbarger,2,Bonanza Energy Corporation,133,Neosho,THAYER,37.467273,-95.515783,,,oil,inactive,well,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-133-25067,Umbarger 2,Umbarger,2,Bonanza Energy Corporation,133,Neosho,THAYER,37.463522,-95.520565,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-133-25068,SMEDLEY S-3,SMEDLEY,S-3,PostRock Midcontinent Production LLC,133,Neosho,THAYER,37.466826,-95.490107,,,gas,active,orphan,,1986-06-24,1986-07-05,1987-05-08,,740,0,Kansas Geological Survey / KCC,0
 KS,15-133-25069,HEADY 14,HEADY,14,MO-TE DRLG,133,Neosho,ERIE,37.593479,-95.271968,,,other,dry,plug,,,1986-09-25,1986-10-20,1986-10-31,575,0,Kansas Geological Survey / KCC,0
 KS,15-133-25070,HEADY 15,HEADY,15,MO-TE DRLG,133,Neosho,ERIE,37.59264,-95.273033,,,other,dry,plug,,,1986-10-21,1986-11-13,1986-11-30,566,0,Kansas Geological Survey / KCC,0
@@ -8284,7 +8284,7 @@ KS,15-133-25591,TASCHE 2,TASCHE,2,"Toshic Dynamics, LLC",133,Neosho,HUMBOLDT-CHA
 KS,15-133-25592,SOUTH 1,SOUTH,1,Brecheisen Oil Co.,133,Neosho,,37.43967,-95.303015,,,oil_gas,active,well,,1997-02-03,,,,950,0,Kansas Geological Survey / KCC,0
 KS,15-133-25593,SOUTH 2,SOUTH,2,Brecheisen Oil Co.,133,Neosho,,37.43577,-95.302983,,,other,dry,plug,,1997-02-03,1997-04-23,1997-04-29,1997-08-02,950,0,Kansas Geological Survey / KCC,0
 KS,15-133-25594,NOLAND 1,NOLAND,1,Mugs Well Service,133,Neosho,HUMBOLDT-CHANUTE,37.658618,-95.450816,,,gas,active,well,,1997-02-20,1997-03-10,1997-08-05,,900,0,Kansas Geological Survey / KCC,0
-KS,15-133-25595,BEALE 25-G,BEALE,25-G,"J-V Oil, LLC",133,Neosho,,37.661009,-95.349156,,,oil,active,well,,1997-03-28,1997-04-01,,,800,0,Kansas Geological Survey / KCC,0
+KS,15-133-25595,BEALE 25-G,BEALE,25-G,"J-V Oil, LLC",133,Neosho,HUMBOLDT-CHANUTE,37.661009,-95.349156,,,injection,active,swd,,1997-03-28,1997-04-01,,,711,0,Kansas Geological Survey / KCC,0
 KS,15-133-25596,BEALE 26-G,BEALE,26-G,"J-V Oil, LLC",133,Neosho,,37.661064,-95.350473,,,oil,active,well,,1997-03-28,1997-03-29,,,800,0,Kansas Geological Survey / KCC,0
 KS,15-133-25597,TASCHE 6,TASCHE,6,"Toshic Dynamics, LLC",133,Neosho,,37.689549,-95.364196,,,oil,plugged,plug,,1997-05-22,1997-06-02,,2023-05-03,850,0,Kansas Geological Survey / KCC,0
 KS,15-133-25598,TASCHE 7,TASCHE,7,"Toshic Dynamics, LLC",133,Neosho,,37.693089,-95.366814,,,oil,plugged,plug,,1997-06-17,1997-06-19,,2023-05-01,820,0,Kansas Geological Survey / KCC,0
@@ -8374,7 +8374,7 @@ KS,15-133-25698,"Triplett, Shirley 1-22","Triplett, Shirley",1-22,"River Rock Op
 KS,15-133-25699,"Heilman, Vern L. 31-1","Heilman, Vern L.",31-1,"River Rock Operating, LLC",133,Neosho,URBANA,37.570918,-95.377323,,,gas,active,well,,2001-07-24,2001-10-13,2001-10-18,,1018,0,Kansas Geological Survey / KCC,0
 KS,15-133-25700,"Brandt, Jerry 5-1","Brandt, Jerry",5-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.54581,-95.464004,,,gas,active,well,,2001-07-27,2001-10-11,2001-10-18,,1155,0,Kansas Geological Survey / KCC,0
 KS,15-133-25701,"Woolery, Larry 1-21","Woolery, Larry",1-21,"River Rock Operating, LLC",133,Neosho,,37.501995,-95.438591,,,gas,plugged,plug,,2001-07-27,2001-09-13,2001-09-25,2018-06-14,1179,0,Kansas Geological Survey / KCC,0
-KS,15-133-25702,CD TRIPLETT 7-1,CD TRIPLETT,7-1,"River Rock Operating, LLC",133,Neosho,,37.538339,-95.364488,,,gas,active,well,,,2016-03-18,2016-03-18,,1008,0,Kansas Geological Survey / KCC,0
+KS,15-133-25702,C. D. TRIPLETT 7-1,C. D. TRIPLETT,7-1,PostRock Midcontinent Production LLC,133,Neosho,URBANA,37.538339,-95.364488,,,gas,active,well,,2001-07-27,2001-09-28,2001-10-03,,1008,0,Kansas Geological Survey / KCC,0
 KS,15-133-25703,"Bogner, Leo 26-1","Bogner, Leo",26-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.410819,-95.40391,,,gas,active,well,,2001-07-27,2001-09-11,2001-09-20,,1016,0,Kansas Geological Survey / KCC,0
 KS,15-133-25704,FRED LECK 20-1,FRED LECK,20-1,"River Rock Operating, LLC",133,Neosho,MOREHEAD,37.425952,-95.463725,,,gas,active,well,,2001-07-27,2001-08-28,2001-09-05,,1122,0,Kansas Geological Survey / KCC,0
 KS,15-133-25705,"Woolery, Delmer 3-1","Woolery, Delmer",3-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.469863,-95.42249,,,gas,active,well,,2001-07-30,2001-10-22,2001-10-30,,1114,0,Kansas Geological Survey / KCC,0
@@ -8549,7 +8549,7 @@ KS,15-133-25948,Goins 32-2,Goins,32-2,"River Rock Operating, LLC",133,Neosho,THA
 KS,15-133-25949,K. Baker 32-1,K. Baker,32-1,"River Rock Operating, LLC",133,Neosho,NEODESHA,37.481159,-95.462744,,,gas,active,well,,2003-03-07,2003-03-31,2003-04-16,,1183,0,Kansas Geological Survey / KCC,0
 KS,15-133-25950,K. Baker 6-1,K. Baker,6-1,"River Rock Operating, LLC",133,Neosho,THAYER,37.460313,-95.476551,,,gas,active,well,,2003-03-07,2003-03-27,2003-04-08,,1183,0,Kansas Geological Survey / KCC,0
 KS,15-133-25951,GOINS 6-1,GOINS,6-1,"River Rock Operating, LLC",133,Neosho,THAYER,37.466946,-95.472162,,,gas,active,well,,2003-03-07,2003-04-08,2003-04-10,,1189,0,Kansas Geological Survey / KCC,0
-KS,15-133-25955,KATZER 1,KATZER,1,"RedBud Oil & Gas Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.429528,-95.492798,,,gas,active,well,,,2005-12-13,2005-12-13,,706,0,Kansas Geological Survey / KCC,0
+KS,15-133-25955,KATZER 1,KATZER,1,"Petrol Oil & Gas, Inc.",133,Neosho,THAYER GAS SOUTH,37.429528,-95.492798,,,gas,active,well,,2003-03-25,2003-04-28,2003-05-09,,706,0,Kansas Geological Survey / KCC,0
 KS,15-133-25956,KING 17-2,KING,17-2,"RedBud Oil & Gas Operating, LLC",133,Neosho,MOREHEAD,37.428549,-95.454903,,,gas,active,well,,2003-03-25,2003-05-01,2003-05-29,,703,0,Kansas Geological Survey / KCC,0
 KS,15-133-25957,NORTH GILDART 1,NORTH GILDART,1,"RedBud Oil & Gas Operating, LLC",133,Neosho,NEODESHA EAST,37.454829,-95.518818,,,cathodic,plugged,plug,,2003-04-18,2003-05-16,2003-05-29,2022-04-21,803,0,Kansas Geological Survey / KCC,0
 KS,15-133-25958,STAFFORD LLC 2,STAFFORD LLC,2,"Southwind Exploration, LLC",133,Neosho,MOREHEAD,37.416556,-95.491645,,,gas,active,well,,2003-04-21,,,,,0,Kansas Geological Survey / KCC,0
@@ -8727,7 +8727,7 @@ KS,15-133-26149,"Good, Ivan L. 34-1","Good, Ivan L.",34-1,"River Rock Operating,
 KS,15-133-26150,"Good, John L. 34-1","Good, John L.",34-1,PostRock Midcontinent Production LLC,133,Neosho,CHEROKEE BASIN COAL AREA,37.396658,-95.427599,,,gas,active,orphan,,2004-08-26,2004-08-31,2004-09-13,,1035,0,Kansas Geological Survey / KCC,0
 KS,15-133-26151,"Good, John L. 33-1","Good, John L.",33-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.396691,-95.436679,,,gas,active,well,,2004-08-26,2004-08-30,2004-09-21,,1023,0,Kansas Geological Survey / KCC,0
 KS,15-133-26154,"Novotny, Robert M. 32-1","Novotny, Robert M.",32-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.389805,-95.464137,,,gas,active,well,,2004-08-27,2004-09-02,2004-09-11,,1097,0,Kansas Geological Survey / KCC,0
-KS,15-133-26155,MIH MARIAM L 34-1,MIH MARIAM L,34-1,"River Rock Operating, LLC",133,Neosho,,37.650706,-95.308756,,,gas,active,well,,,2012-04-02,2012-04-02,,989,0,Kansas Geological Survey / KCC,0
+KS,15-133-26155,"Mih, Mariam L. 1-34","Mih, Mariam L.",1-34,PostRock Midcontinent Production LLC,133,Neosho,CHEROKEE BASIN COAL AREA,37.650706,-95.308756,,,gas,active,well,,2004-09-01,2004-09-07,2004-09-14,,988,0,Kansas Geological Survey / KCC,0
 KS,15-133-26156,Biller Trust SWD 33-1,Biller Trust SWD,33-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.388717,-95.436508,,,swd,active,swd,,2004-09-01,2004-09-06,2004-09-16,,1405,0,Kansas Geological Survey / KCC,0
 KS,15-133-26157,"Daniels, Ricky D. 11-1","Daniels, Ricky D.",11-1,PostRock Midcontinent Production LLC,133,Neosho,CHEROKEE BASIN COAL AREA,37.627537,-95.290434,,,gas,active,orphan,,2004-09-02,2004-09-08,2004-09-15,,888,0,Kansas Geological Survey / KCC,0
 KS,15-133-26158,"Marshall, Lawrence W. 27-1","Marshall, Lawrence W.",27-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.498211,-95.418378,,,gas,active,well,,2004-09-02,2004-09-07,2004-09-13,,1132,0,Kansas Geological Survey / KCC,0
@@ -8752,7 +8752,7 @@ KS,15-133-26177,"Holtzman, James L. 30-1","Holtzman, James L.",30-1,"River Rock 
 KS,15-133-26178,Erbe Revocable Trust 30-1,Erbe Revocable Trust,30-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.498225,-95.476985,,,gas,active,well,,2004-09-27,2004-10-06,2004-10-27,,1143,0,Kansas Geological Survey / KCC,0
 KS,15-133-26179,"Zeigenbein, Tim D. 12-1","Zeigenbein, Tim D.",12-1,PostRock Midcontinent Production LLC,133,Neosho,CHEROKEE BASIN COAL AREA,37.628785,-95.272702,,,gas,plugged,plug,,2004-09-29,2004-10-02,2004-10-13,2014-11-18,913,0,Kansas Geological Survey / KCC,0
 KS,15-133-26180,"Jiminez, Anthony 1-10","Jiminez, Anthony",1-10,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.715048,-95.318194,,,gas,active,well,,2004-09-29,2004-10-03,2004-10-14,,963,0,Kansas Geological Survey / KCC,0
-KS,15-133-26181,KESTERSON EDITH ANN 31-2,KESTERSON EDITH ANN,31-2,PostRock Midcontinent Production LLC,133,Neosho,,37.396692,-95.482555,,,gas,active,well,,,2011-04-08,2011-04-13,,1094,0,Kansas Geological Survey / KCC,0
+KS,15-133-26181,"Kesterson, Edith Ann 31-2","Kesterson, Edith Ann",31-2,PostRock Midcontinent Production LLC,133,Neosho,CHEROKEE BASIN COAL AREA,37.396692,-95.482555,,,gas,active,well,,2004-10-05,2004-10-12,2004-11-01,,1094,0,Kansas Geological Survey / KCC,0
 KS,15-133-26182,"Kesterson, Edith Ann 31-3","Kesterson, Edith Ann",31-3,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.396988,-95.472921,,,gas,active,well,,2004-10-05,2004-10-13,2004-10-28,,1110,0,Kansas Geological Survey / KCC,0
 KS,15-133-26183,Kepley Farms 18-1,Kepley Farms,18-1,PostRock Midcontinent Production LLC,133,Neosho,CHEROKEE BASIN COAL AREA,37.527083,-95.482148,,,gas,active,orphan,,2004-10-07,2004-10-15,2004-11-02,,1172,0,Kansas Geological Survey / KCC,0
 KS,15-133-26184,"Henry, Jarold W. 19-1","Henry, Jarold W.",19-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.505332,-95.472447,,,gas,active,well,,2004-10-07,2005-01-21,2005-02-08,,1143,0,Kansas Geological Survey / KCC,0
@@ -9062,7 +9062,7 @@ KS,15-133-26539,"Dorris, Albert P. 28-1","Dorris, Albert P.",28-1,"River Rock Op
 KS,15-133-26540,"O'Daniel, Mark A. 27-1","O'Daniel, Mark A.",27-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.498708,-95.317963,,,gas,active,well,,2006-02-07,2006-03-06,2006-03-20,,980,0,Kansas Geological Survey / KCC,0
 KS,15-133-26541,"Houghton, Richard C. 27-1","Houghton, Richard C.",27-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.498621,-95.308685,,,gas,active,well,,2006-02-07,2006-03-06,2006-03-23,,930,0,Kansas Geological Survey / KCC,0
 KS,15-133-26542,ROBERT A. KEPLEY 1-18 SWD,ROBERT A. KEPLEY,1-18 SWD,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.604019,-95.480179,,,swd,active,swd,,2006-02-08,2006-02-22,2006-03-03,,1423,0,Kansas Geological Survey / KCC,0
-KS,15-133-26543,"Taylor, Wayne L. 1-22 SWD","Taylor, Wayne L.",1-22 SWD,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.598885,-95.416437,,,swd,active,swd,,2006-02-09,2006-02-24,2006-03-03,,1375,0,Kansas Geological Survey / KCC,0
+KS,15-133-26543,"Taylor, Wayne L. 1-22 SWD","Taylor, Wayne L.",1-22 SWD,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.599481,-95.416443,,,swd,active,swd,,2006-02-09,2006-02-24,2006-03-03,,1375,0,Kansas Geological Survey / KCC,0
 KS,15-133-26544,Offenbacker 6-6,Offenbacker,6-6,"TexxStar, Inc",133,Neosho,HUMBOLDT-CHANUTE,37.727454,-95.482625,,,gas,active,orphan,,2006-02-10,2006-03-06,2006-03-09,,1162,0,Kansas Geological Survey / KCC,0
 KS,15-133-26545,"Trout, Earl R. 16-1","Trout, Earl R.",16-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.433234,-95.336634,,,gas,plugged,plug,,2006-02-13,2006-03-16,2006-03-27,2021-06-10,976,0,Kansas Geological Survey / KCC,0
 KS,15-133-26546,"Trout, Earl R. 16-2","Trout, Earl R.",16-2,PostRock Midcontinent Production LLC,133,Neosho,CHEROKEE BASIN COAL AREA,37.440248,-95.326959,,,gas,active,well,,2006-02-13,2006-03-15,2006-03-24,,1030,0,Kansas Geological Survey / KCC,0
@@ -9314,7 +9314,7 @@ KS,15-133-26829,"Diediker, J. Irwin 2-35","Diediker, J. Irwin",2-35,PostRock Mid
 KS,15-133-26830,"Diediker, J. Irwin 1-35","Diediker, J. Irwin",1-35,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.396774,-95.291091,,,gas,plugged,plug,,2007-02-13,2007-03-20,2007-03-24,2018-04-13,897,0,Kansas Geological Survey / KCC,0
 KS,15-133-26831,"BEACHNER BROTHERS, INC. 1","BEACHNER BROTHERS, INC.",1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.389408,-95.290485,,,gas,active,well,,2007-02-13,2007-03-20,2007-04-05,,881,0,Kansas Geological Survey / KCC,0
 KS,15-133-26832,"Weese, Leroy K. 9-1","Weese, Leroy K.",9-1,PostRock Midcontinent Production LLC,133,Neosho,CHEROKEE BASIN COAL AREA,37.705222,-95.340832,,,gas,plugged,plug,,2007-02-22,2007-06-03,2007-06-05,2013-07-17,1083,0,Kansas Geological Survey / KCC,0
-KS,15-133-26833,"Watkins, Beulabel R. 9-1","Watkins, Beulabel R.",9-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.712834,-95.331584,,,gas,active,well,,2007-02-23,2007-07-14,2007-07-17,,1036,0,Kansas Geological Survey / KCC,0
+KS,15-133-26833,Beulabel R. Watkins 9-1,Beulabel R. Watkins,9-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.712834,-95.331584,,,gas,active,well,,2007-02-23,2007-07-14,2007-07-17,,1036,0,Kansas Geological Survey / KCC,0
 KS,15-133-26834,"YARNELL, LELAND L. 2-1","YARNELL, LELAND L.",2-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.549311,-95.299969,,,gas,active,well,,2007-02-23,2007-03-06,2007-03-09,,1009,0,Kansas Geological Survey / KCC,0
 KS,15-133-26835,"Pool, W. Eugene 1-1","Pool, W. Eugene",1-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.723083,-95.272016,,,gas,active,well,,2007-02-23,2007-04-23,2007-05-05,,1021,0,Kansas Geological Survey / KCC,0
 KS,15-133-26836,L. D. Nordstedt Living Trust 1-1,L. D. Nordstedt Living Trust,1-1,PostRock Midcontinent Production LLC,133,Neosho,CHEROKEE BASIN COAL AREA,37.730816,-95.286088,,,gas,active,orphan,,2007-02-23,2007-05-22,2007-05-29,,953,0,Kansas Geological Survey / KCC,0
@@ -9531,7 +9531,7 @@ KS,15-133-27061,"MIH, A.D. 3-1","MIH, A.D.",3-1,"River Rock Operating, LLC",133,
 KS,15-133-27062,"MIH, A.D. 3-3","MIH, A.D.",3-3,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.724287,-95.313385,,,gas,plugged,plug,,2007-07-24,2007-09-06,2007-09-18,2021-06-15,1049,0,Kansas Geological Survey / KCC,0
 KS,15-133-27063,Peck Brothers Cattle Co. 36-2,Peck Brothers Cattle Co.,36-2,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.650318,-95.281472,,,gas,active,well,,2007-07-24,2007-08-06,2007-08-14,,1011,0,Kansas Geological Survey / KCC,0
 KS,15-133-27064,"Swiler, Robert G. 14-1","Swiler, Robert G.",14-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.610177,-95.304612,,,gas,active,well,,2007-07-24,2007-08-29,2007-09-01,,952,0,Kansas Geological Survey / KCC,0
-KS,15-133-27065,"Peters, Gary R. 15-1","Peters, Gary R.",15-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.602996,-95.313707,,,gas,active,well,,2007-07-24,2007-09-07,2007-09-11,,981,0,Kansas Geological Survey / KCC,0
+KS,15-133-27065,"Peters, Gary R. 15-1","Peters, Gary R.",15-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.602996,-95.313707,,,gas,inactive,well,,2007-07-24,2007-09-07,2007-09-11,,981,0,Kansas Geological Survey / KCC,0
 KS,15-133-27066,"Swiler, Robert G. 15-1","Swiler, Robert G.",15-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.613881,-95.309019,,,gas,active,well,,2007-07-24,2007-08-29,2007-09-04,,994,0,Kansas Geological Survey / KCC,0
 KS,15-133-27067,"George, Shyrel A. 12-1","George, Shyrel A.",12-1,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.6176,-95.28604,,,gas,active,well,,2007-07-24,2007-08-30,2007-09-05,,963,0,Kansas Geological Survey / KCC,0
 KS,15-133-27068,"George, Shyrel A. 13-2","George, Shyrel A.",13-2,"River Rock Operating, LLC",133,Neosho,CHEROKEE BASIN COAL AREA,37.602958,-95.286133,,,gas,active,well,,2007-07-24,2007-09-04,2007-09-08,,963,0,Kansas Geological Survey / KCC,0
@@ -11016,10 +11016,10 @@ KS,15-133-71180,BRADEN 2,BRADEN,2,LYNDE WALTER & DARBY,133,Neosho,,37.724696,-95
 KS,15-133-71181,ALONZO BRADEN 8,ALONZO BRADEN,8,DAMSON OIL CORP.,133,Neosho,,37.722976,-95.383141,,,oil,plugged,plug,,,,,1987-08-01,750,0,Kansas Geological Survey / KCC,0
 KS,15-133-71188,BRINKMEYER 1501,BRINKMEYER,1501,CHANUTE PROPERTY MANAGEMENT,133,Neosho,,37.727491,-95.395047,,,injection,plugged,plug,,,,,1955-05-01,798,0,Kansas Geological Survey / KCC,0
 KS,15-133-71190,BRINKMEYER 1504,BRINKMEYER,1504,CHANUTE PROPERTY MANAGEMENT,133,Neosho,,37.727491,-95.395047,,,injection,plugged,plug,,,,,1956-05-01,823,0,Kansas Geological Survey / KCC,0
-KS,15-133-71192,DAVIS,DAVIS,,J. DONELAN,133,Neosho,,37.727428,-95.38349,,,gas,plugged,plug,,,,,1947-10-01,800,0,Kansas Geological Survey / KCC,0
+KS,15-133-71192,DAVIS 3,DAVIS,3,MFA OIL COMPANY,133,Neosho,,37.727245,-95.384141,,,gas,plugged,plug,,,,,1947-10-01,800,0,Kansas Geological Survey / KCC,0
 KS,15-133-71193,FRANCIS,FRANCIS,,J. DONELAN,133,Neosho,,37.727428,-95.38349,,,oil,plugged,plug,,,,,1947-10-01,800,0,Kansas Geological Survey / KCC,0
 KS,15-133-71194,YOUNT & FRANCIS 6,YOUNT & FRANCIS,6,MFA OIL CO.,133,Neosho,,37.7311,-95.385729,,,injection,plugged,plug,,,,,1948-08-01,815,0,Kansas Geological Survey / KCC,0
-KS,15-133-71196,J. M. DAVIS 2,J. M. DAVIS,2,MFA OIL CO.,133,Neosho,,37.727434,-95.384645,,,oil,plugged,plug,,,,,1955-09-01,818,0,Kansas Geological Survey / KCC,0
+KS,15-133-71196,DAVIS 2,DAVIS,2,MFA OIL CO.,133,Neosho,,37.727434,-95.384645,,,oil,plugged,plug,,,,,1955-09-01,818,0,Kansas Geological Survey / KCC,0
 KS,15-133-71198,J. W. BRINKMEYER 1502,J. W. BRINKMEYER,1502,SKILES OIL CORP.,133,Neosho,,37.726576,-95.393908,,,injection,plugged,plug,,,,,1952-08-01,807,0,Kansas Geological Survey / KCC,0
 KS,15-133-71201,J. W. BRINKMEYER 1506,J. W. BRINKMEYER,1506,TEXACO INC.,133,Neosho,,37.731122,-95.394981,,,injection,plugged,plug,,,,,1975-08-01,832,0,Kansas Geological Survey / KCC,0
 KS,15-133-71205,MCCUNE 9,MCCUNE,9,KEAS DRILLING CO. INC.,133,Neosho,,37.726547,-95.389286,,,other,dry,plug,,,,,1959-07-01,1013,0,Kansas Geological Survey / KCC,0

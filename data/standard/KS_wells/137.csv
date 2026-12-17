@@ -1,7 +1,7 @@
 state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
 KS,15-137-00001,WILLIAMS 1,WILLIAMS,1,D & D DRLG CO,137,Norton,West Union,39.597959,-99.69582,,,oil,plugged,plug,,1961-12-27,1962-01-13,1962-01-20,1963-08-23,3679,0,Kansas Geological Survey / KCC,0
 KS,15-137-00002,T. R. MCKINLEY 1,T. R. MCKINLEY,1,ANTRY & WARREN,137,Norton,,39.58246,-99.767327,,,other,dry,plug,,1962-04-17,1962-04-20,1962-04-28,1962-04-30,3780,0,Kansas Geological Survey / KCC,0
-KS,15-137-00003,Riemann OWWO 1,Riemann OWWO,1,"Castle Resources, Inc.",137,Norton,,39.604827,-99.753158,,,other,dry,plug,,2014-07-23,2014-08-20,2014-08-25,2014-10-23,3765,0,Kansas Geological Survey / KCC,0
+KS,15-137-00003,Riemann OWWO 1,Riemann OWWO,1,"Castle Resources, Inc.",137,Norton,Densmore South,39.604827,-99.753158,,,other,dry,plug,,2014-07-23,2014-08-20,2014-08-25,2014-10-23,3765,0,Kansas Geological Survey / KCC,0
 KS,15-137-00004,FOSS 1,FOSS,1,COLORADO OIL & GAS,137,Norton,,39.6675,-99.8304,,,other,dry,plug,,,1961-12-20,1962-01-05,1962-01-05,3731,0,Kansas Geological Survey / KCC,0
 KS,15-137-00005,ANKENMAN 'A' 1,ANKENMAN 'A',1,C & G DRLG & R W SHIELD,137,Norton,,39.76164,-100.040762,,,other,dry,plug,,1962-04-30,1962-04-30,1962-05-09,1962-05-09,3730,0,Kansas Geological Survey / KCC,0
 KS,15-137-00006,W. L. DAVIS 1,W. L. DAVIS,1,HARMS DRLG & E H RIGGS,137,Norton,,39.777833,-100.060799,,,other,dry,plug,,1962-03-26,1962-03-25,1962-04-01,1962-04-01,3678,0,Kansas Geological Survey / KCC,0
@@ -241,7 +241,7 @@ KS,15-137-00241,SCHILLING 1,SCHILLING,1,EMPIRE DRLG,137,Norton,,39.884815,-99.83
 KS,15-137-00242,Young 'C' 1,Young 'C',1,Cities Service Oil Co.,137,Norton,,39.835834,-100.103891,,,other,dry,plug,,1957-04-30,1957-04-29,1957-05-13,1957-05-13,3810,0,Kansas Geological Survey / KCC,0
 KS,15-137-00243,STRAYER 1,STRAYER,1,KAISER-FRANCIS OIL,137,Norton,,39.886664,-100.086767,,,other,dry,plug,,1956-12-18,1956-12-19,1957-01-01,1957-01-31,3769,0,Kansas Geological Survey / KCC,0
 KS,15-137-00244,VOSS 1,VOSS,1,POWELL DRLG,137,Norton,,39.568249,-99.7391,,,other,dry,plug,,1957-10-11,1957-10-11,1957-10-20,1957-10-20,3965,0,Kansas Geological Survey / KCC,0
-KS,15-137-00245,ARCHER 1,ARCHER,1,Gore Oil Company,137,Norton,DENSMORE,39.625703,-99.755702,,,oil,active,well,,,1960-01-01,1960-10-11,,3587,0,Kansas Geological Survey / KCC,0
+KS,15-137-00245,ARCHER 1,ARCHER,1,CITIES SERVICE OIL CO.,137,Norton,DENSMORE,39.625703,-99.755702,,,oil,active,well,,1957-01-09,1957-01-24,1957-02-22,,3585,0,Kansas Geological Survey / KCC,0
 KS,15-137-00246,DUENSING 1,DUENSING,1,Dane G. Hansen Trust,137,Norton,,39.863123,-100.040773,,,other,dry,plug,,1956-11-14,1956-11-13,1956-11-20,1956-11-21,3775,0,Kansas Geological Survey / KCC,0
 KS,15-137-00247,HORESKY 1,HORESKY,1,HALL BROOKS OIL,137,Norton,HORESKY,39.80459,-99.897943,,,other,dry,plug,,1956-08-21,1956-08-20,1956-08-28,1956-08-28,3682,0,Kansas Geological Survey / KCC,0
 KS,15-137-00248,Delp 1,Delp,1,Lenten Drilling Co.,137,Norton,,39.616655,-99.879256,,,other,dry,plug,,1956-07-24,1956-07-25,1956-08-03,1956-08-03,3760,0,Kansas Geological Survey / KCC,0
@@ -577,8 +577,8 @@ KS,15-137-20024,HARTING 1 SWD,HARTING,1 SWD,"Condor Energy, Inc.",137,Norton,HAR
 KS,15-137-20025,VAN COZAD 1,VAN COZAD,1,HELBERG OIL CO,137,Norton,,39.977915,-100.171957,,,other,dry,plug,,1969-05-15,1969-05-22,1969-06-02,1969-06-03,3618,0,Kansas Geological Survey / KCC,0
 KS,15-137-20026,MAPES 1,MAPES,1,Manuel Corporation,137,Norton,HARTING,39.727243,-99.890784,,,oil,plugged,plug,,1969-05-22,1969-05-28,1969-06-06,1995-11-08,3697,0,Kansas Geological Survey / KCC,0
 KS,15-137-20027,SUMNER 1,SUMNER,1,FITZGERALD NORMAN D,137,Norton,,39.956015,-100.167314,,,other,dry,plug,,1969-06-12,1969-06-12,1969-06-18,1969-06-18,3647,0,Kansas Geological Survey / KCC,0
-KS,15-137-20028,COURTAIN 1,COURTAIN,1,DREILING&HIKO BELL M&O,137,Norton,,39.985298,-99.74042,,,other,dry,plug,,1969-06-27,1969-06-27,1969-07-01,1969-07-01,3833,0,Kansas Geological Survey / KCC,0
-KS,15-137-20029,HEATON 1,HEATON,1,DREILING&HIKO BELL M&O,137,Norton,,39.774789,-99.877712,,,other,dry,plug,,1969-06-27,1969-07-02,1969-07-08,1969-07-08,3792,0,Kansas Geological Survey / KCC,0
+KS,15-137-20028,COURTAIN 1,COURTAIN,1,DREILING & HIKO BELL M & O,137,Norton,,39.985298,-99.74042,,,other,dry,plug,,1969-06-27,1969-06-27,1969-07-01,1969-07-01,3833,0,Kansas Geological Survey / KCC,0
+KS,15-137-20029,HEATON 1,HEATON,1,DREILING & HIKO BELL M & O,137,Norton,,39.774789,-99.877712,,,other,dry,plug,,1969-06-27,1969-07-02,1969-07-08,1969-07-08,3792,0,Kansas Geological Survey / KCC,0
 KS,15-137-20030,BROWNE 1,BROWNE,1,AINSWORTH A,137,Norton,HARTING,39.730858,-99.884103,,,other,dry,plug,,1969-07-10,1969-07-30,1969-08-07,1969-08-07,3744,0,Kansas Geological Survey / KCC,0
 KS,15-137-20031,VOSS 1,VOSS,1,OKMAR OIL CO,137,Norton,VOSS,39.629396,-99.799672,,,oil,plugged,plug,,1969-07-22,1969-07-25,1969-08-03,1971-10-01,3566,0,Kansas Geological Survey / KCC,0
 KS,15-137-20032,RHOADES 1,RHOADES,1,TILCO ET AL,137,Norton,,39.92098,-99.988353,,,other,dry,plug,,1969-07-31,1969-07-13,1969-08-07,1969-08-07,3631,0,Kansas Geological Survey / KCC,0
@@ -606,7 +606,7 @@ KS,15-137-20053,HARTING 5,HARTING,5,AINSWORTH A,137,Norton,HARTING,39.732694,-99
 KS,15-137-20054,BILLIPS 1,BILLIPS,1,AINSWORTH A,137,Norton,,39.616858,-99.804366,,,other,dry,plug,,1970-04-21,1970-04-23,1970-04-25,1970-04-25,2035,0,Kansas Geological Survey / KCC,0
 KS,15-137-20055,VOSS 1,VOSS,1,LEBEN ET AL,137,Norton,,39.583462,-99.72345,,,other,dry,plug,,1970-05-04,1970-05-03,1970-05-10,1970-05-10,3725,0,Kansas Geological Survey / KCC,0
 KS,15-137-20056,NOONE 1,NOONE,1,LEBEN ET AL,137,Norton,SPIESS,39.568781,-100.122231,,,other,dry,plug,,1970-05-11,1970-05-11,1970-05-17,1970-05-17,3790,0,Kansas Geological Survey / KCC,0
-KS,15-137-20057,STENGER 1,STENGER,1,FOUR-WAY OPERATING,137,Norton,DENSMORE,39.627467,-99.760399,,,other,dry,plug,,1970-06-11,1970-06-14,1970-06-23,1970-06-23,3592,0,Kansas Geological Survey / KCC,0
+KS,15-137-20057,STENGER 'A' 4,STENGER 'A',4,"R. P. Nixon Operations, Inc",137,Norton,DENSMORE,39.627467,-99.760399,,,oil,plugged,plug,,1982-06-29,1982-08-10,1982-08-29,1995-05-03,3467,0,Kansas Geological Survey / KCC,0
 KS,15-137-20058,RYAN 1,RYAN,1,OKMAR OIL CO,137,Norton,VOSS,39.622284,-99.799622,,,other,dry,plug,,1970-06-16,1970-07-04,1970-07-05,1970-07-05,1715,0,Kansas Geological Survey / KCC,0
 KS,15-137-20059,HEATON B-1,HEATON,B-1,DREILING & HIKO BELL,137,Norton,,39.774743,-99.887109,,,other,dry,plug,,1970-07-07,1970-07-07,1970-07-12,1970-07-12,3755,0,Kansas Geological Survey / KCC,0
 KS,15-137-20060,WYATT 1,WYATT,1,ASH WILL P,137,Norton,,39.944509,-99.915522,,,oil,plugged,plug,,1970-07-13,1970-07-13,1970-07-20,1970-11-23,3644,0,Kansas Geological Survey / KCC,0
@@ -641,7 +641,7 @@ KS,15-137-20088,MC CLUNG 1,MC CLUNG,1,C & G DRILLING,137,Norton,,39.689217,-99.8
 KS,15-137-20089,RAHJES 1,RAHJES,1,F & M OIL,137,Norton,,39.589585,-99.874624,,,other,dry,plug,,1973-12-28,1974-01-06,1974-01-15,1974-01-15,3797,0,Kansas Geological Survey / KCC,0
 KS,15-137-20090,HILDEBRAND 1,HILDEBRAND,1,ABERCROMBIE DRLG,137,Norton,MOD,39.611058,-99.905198,,,other,dry,plug,,1974-01-14,1974-01-20,1974-01-26,1974-01-26,3600,0,Kansas Geological Survey / KCC,0
 KS,15-137-20091,STENGER 2,STENGER,2,"R. P. Nixon Operations, Inc",137,Norton,DENSMORE,39.632908,-99.765115,,,oil,plugged,plug,,1974-02-26,1974-02-05,1974-02-27,1995-05-03,3500,0,Kansas Geological Survey / KCC,0
-KS,15-137-20092,MCKINLEY 1,MCKINLEY,1,R.P. NIXON OPERATIONS,137,Norton,,39.602468,-99.74652,,,other,dry,plug,,1974-03-01,1974-06-10,1974-06-18,1974-06-18,3615,0,Kansas Geological Survey / KCC,0
+KS,15-137-20092,MCKINLEY 1,MCKINLEY,1,R.P. NIXON OPERATIONS,137,Norton,Densmore South,39.602468,-99.74652,,,other,dry,plug,,1974-03-01,1974-06-10,1974-06-18,1974-06-18,3615,0,Kansas Geological Survey / KCC,0
 KS,15-137-20093,STENGER 3,STENGER,3,"Abercrombie, A. L., Inc",137,Norton,DENSMORE,39.627472,-99.767431,,,swd,plugged,plug,,1974-03-06,1974-03-06,1974-03-12,1997-08-15,3559,0,Kansas Geological Survey / KCC,0
 KS,15-137-20094,"VAN LOENEN, et al. 1","VAN LOENEN, et al.",1,BELL BROS,137,Norton,,39.722224,-99.673594,,,other,dry,plug,,1974-05-13,1974-06-24,1974-07-01,1974-07-01,3770,0,Kansas Geological Survey / KCC,0
 KS,15-137-20095,SCHABEN 3,SCHABEN,3,F&M OIL CO INC,137,Norton,MOD,39.605739,-99.900528,,,other,dry,plug,,1974-05-14,1974-05-27,1974-06-04,1974-06-05,3590,0,Kansas Geological Survey / KCC,0
@@ -793,7 +793,7 @@ KS,15-137-20244,SCHOEN 1,SCHOEN,1,"RL Investment, LLC",137,Norton,NORTON NORTH,3
 KS,15-137-20245,WATKINS 5,WATKINS,5,Dane G. Hansen Trust,137,Norton,Ray West,39.581087,-99.666648,,,oil,plugged,plug,,1981-09-09,1981-09-09,1981-09-18,1990-07-12,3705,0,Kansas Geological Survey / KCC,0
 KS,15-137-20246,NOONE 8,NOONE,8,Gore Oil Company,137,Norton,DENSMORE,39.629529,-99.737958,,,oil,active,well,,1981-09-29,1981-09-28,1981-10-05,,3470,0,Kansas Geological Survey / KCC,0
 KS,15-137-20248,WILTROUT 6,WILTROUT,6,"Hrbek, R.L.",137,Norton,Ray West,39.586074,-99.679922,,,oil,active,well,,1981-10-07,1981-12-12,1982-01-26,,3730,0,Kansas Geological Survey / KCC,0
-KS,15-137-20249,SCHOEN SWD 2-24,SCHOEN SWD,2-24,"RL Investment, LLC",137,Norton,,39.777808,-99.982165,,,swd,active,swd,,,2013-03-07,2013-03-07,,2024,0,Kansas Geological Survey / KCC,0
+KS,15-137-20249,SCHOEN SWD 2,SCHOEN SWD,2,"RL Investment, LLC",137,Norton,,39.777808,-99.982165,,,swd,active,swd,,1981-10-19,1981-10-25,1981-11-16,,2024,0,Kansas Geological Survey / KCC,0
 KS,15-137-20251,MECHSNER 1,MECHSNER,1,TXO PRODUCTION CORP,137,Norton,NORTON TOWNSITE,39.855708,-99.882873,,,other,dry,plug,,1981-12-31,1982-01-02,1982-01-10,1982-01-10,3712,0,Kansas Geological Survey / KCC,0
 KS,15-137-20252,FISHER 1-724,FISHER,1-724,GEMINI CORP,137,Norton,,39.865633,-99.858314,,,other,dry,plug,,1982-03-08,1982-03-15,1982-03-22,1982-03-22,3715,0,Kansas Geological Survey / KCC,0
 KS,15-137-20254,PERSINGER 1,PERSINGER,1,HUMMON CORP,137,Norton,,39.782298,-99.99053,,,other,dry,plug,,1982-05-11,1982-06-07,1982-06-13,1982-06-13,3730,0,Kansas Geological Survey / KCC,0
@@ -815,7 +815,7 @@ KS,15-137-20269,THIELE 1-10,THIELE,1-10,"Swenco-Western, Inc.",137,Norton,,39.89
 KS,15-137-20270,PILLMORE 1,PILLMORE,1,"Sunburst Exploration Company, Inc.",137,Norton,,39.632886,-99.872278,,,other,dry,plug,,1982-12-06,1983-01-10,1983-01-16,1983-01-16,3875,0,Kansas Geological Survey / KCC,0
 KS,15-137-20271,SPROUL 'D' 1,SPROUL 'D',1,"Sunburst Exploration Company, Inc.",137,Norton,,39.645674,-99.829461,,,other,dry,plug,,1982-12-08,1983-01-02,1983-01-09,1983-01-09,3734,0,Kansas Geological Survey / KCC,0
 KS,15-137-20272,HAWKS 'B' 1,HAWKS 'B',1,"F & M Oil Co., Inc.",137,Norton,,39.982635,-99.707113,,,oil,active,well,,1982-12-14,,,,3800,0,Kansas Geological Survey / KCC,0
-KS,15-137-20273,MC KINLEY 'E' 1,MC KINLEY 'E',1,"Sunburst Exploration Company, Inc.",137,Norton,,39.596979,-99.753388,,,other,dry,plug,,1982-12-14,1983-01-18,1983-01-26,1983-01-26,3790,0,Kansas Geological Survey / KCC,0
+KS,15-137-20273,MCKINLEY 'E' 1,MCKINLEY 'E',1,"Sunburst Exploration Company, Inc.",137,Norton,Densmore South,39.596979,-99.753388,,,other,dry,plug,,1982-12-14,1983-01-18,1983-01-26,1983-01-26,3790,0,Kansas Geological Survey / KCC,0
 KS,15-137-20274,Wyrill 'N' 1,Wyrill 'N',1,"RL Investment, LLC",137,Norton,WYRILL,39.63851,-100.042896,,,oil,plugged,plug,,1982-12-20,1983-10-08,1984-01-31,2011-07-27,3910,0,Kansas Geological Survey / KCC,0
 KS,15-137-20275,SPROUL 'A' 1,SPROUL 'A',1,"F & M Oil Co., Inc.",137,Norton,,39.678312,-99.858448,,,other,dry,plug,,1982-12-20,1983-03-14,1983-03-21,1983-03-21,3780,0,Kansas Geological Survey / KCC,0
 KS,15-137-20276,ZIERLEIN 'A' 1,ZIERLEIN 'A',1,"F & M Oil Co., Inc.",137,Norton,,39.625726,-100.059535,,,other,dry,plug,,1982-12-20,1983-03-21,1983-03-29,1983-03-29,3930,0,Kansas Geological Survey / KCC,0
@@ -860,7 +860,7 @@ KS,15-137-20314,Boys 'A' 6,Boys 'A',6,Hyland Oil Company,137,Norton,DENSMORE,39.
 KS,15-137-20315,DERKS 2,DERKS,2,"Baird Oil Co, Inc",137,Norton,HEN,39.817312,-99.913848,,,oil,plugged,plug,,1983-10-04,1983-10-07,1984-02-11,1987-07-22,3556,0,Kansas Geological Survey / KCC,0
 KS,15-137-20316,GLENN 3 SWD,GLENN,3 SWD,"R. P. Nixon Operations, Inc",137,Norton,DENSMORE,39.630444,-99.734811,,,swd,plugged,plug,,1983-10-05,1983-10-17,1983-10-25,1991-12-04,1350,0,Kansas Geological Survey / KCC,0
 KS,15-137-20317,GRIFFIN 'A' 1,GRIFFIN 'A',1,FourWinds Oil Corporation,137,Norton,HANSEN ESTATE NORTH,39.676398,-99.778797,,,oil,active,well,,1983-10-07,1983-10-09,1983-10-16,,3663,0,Kansas Geological Survey / KCC,0
-KS,15-137-20318,HENDERSON 1 SWD,HENDERSON,1 SWD,"Fossil Energy, LLC",137,Norton,,39.815908,-99.914608,,,swd,active,swd,,,,,,1838,0,Kansas Geological Survey / KCC,0
+KS,15-137-20318,HENDERSON 1 SWD,HENDERSON,1 SWD,"Fossil Energy, LLC",137,Norton,,39.81575,-99.914669,,,swd,active,swd,,,,,,1838,0,Kansas Geological Survey / KCC,0
 KS,15-137-20319,MCKINLEY 'L' 1,MCKINLEY 'L',1,"Sunburst Exploration Company, Inc.",137,Norton,,39.993554,-99.980375,,,other,dry,plug,,1983-10-19,1983-11-01,1983-11-09,1983-11-09,3505,0,Kansas Geological Survey / KCC,0
 KS,15-137-20320,SPRIGG 1,SPRIGG,1,Eastern American Energy Corp.,137,Norton,,39.919169,-99.974264,,,other,dry,plug,,1983-10-28,1983-12-05,1983-12-14,1983-12-14,3703,0,Kansas Geological Survey / KCC,0
 KS,15-137-20321,Pakkebier 'A' 1,Pakkebier 'A',1,Frontier Oil Company,137,Norton,FIELD UNKNOWN,39.691353,-99.697097,,,other,dry,plug,,1983-11-01,1984-01-11,1984-01-21,1984-01-21,3673,0,Kansas Geological Survey / KCC,0
@@ -1106,7 +1106,7 @@ KS,15-137-20577,States Ag 2-36,States Ag,2-36,FourWinds Oil Corporation,137,Nort
 KS,15-137-20578,"ESSLINGER RANCH, INC 5-35","ESSLINGER RANCH, INC",5-35,Baird Oil Company LLC,137,Norton,Red Fox,39.755221,-99.766205,,,injection,active,swd,,,,,,3812,0,Kansas Geological Survey / KCC,0
 KS,15-137-20579,Esslinger Ranch Inc 6-35,Esslinger Ranch Inc,6-35,Baird Oil Company LLC,137,Norton,Red Fox,39.750357,-99.766929,,,other,dry,plug,,2011-08-12,2011-08-20,2011-08-26,2011-08-26,3841,0,Kansas Geological Survey / KCC,0
 KS,15-137-20580,Esslinger Ranch Inc 7-35,Esslinger Ranch Inc,7-35,Baird Oil Company LLC,137,Norton,Red Fox,39.752524,-99.760661,,,oil,active,well,,2011-08-12,2011-08-27,2011-09-15,,3831,0,Kansas Geological Survey / KCC,0
-KS,15-137-20581,NINEMIRE 31AD 1,NINEMIRE 31AD,1,"Ritchie Exploration, Inc.",137,Norton,,39.571569,-100.060693,,,oil,active,well,,,2021-12-16,2022-01-02,,3825,0,Kansas Geological Survey / KCC,0
+KS,15-137-20581,Ninemire 'AD' 31-1,Ninemire 'AD',31-1,"Ritchie Exploration, Inc.",137,Norton,Slipke West,39.571569,-100.060693,,,oil,active,well,,2011-08-23,2011-08-29,2011-09-06,,3825,0,Kansas Geological Survey / KCC,0
 KS,15-137-20582,Arndt 2-34,Arndt,2-34,"Apollo Energies, Inc.",137,Norton,,39.746059,-99.907443,,,oil,inactive,well,,2011-08-25,2011-09-03,2011-09-23,,3816,0,Kansas Geological Survey / KCC,0
 KS,15-137-20583,Tien 1-10,Tien,1-10,"Trek AEC, LLC",137,Norton,,39.715921,-99.89079,,,other,dry,plug,,2011-08-29,2011-09-09,2011-09-15,2011-09-14,3738,0,Kansas Geological Survey / KCC,0
 KS,15-137-20584,Brooks 34-11-3-25,Brooks,34-11-3-25,Bach Oil Production,137,Norton,Clayton Northeast,39.744888,-100.128064,,,oil,active,well,,2011-09-15,2012-01-04,2012-01-12,,3975,0,Kansas Geological Survey / KCC,0
@@ -1196,7 +1196,7 @@ KS,15-137-20674,Rule 1-31,Rule,1-31,"Shakespeare Oil Co., Inc.",137,Norton,,39.8
 KS,15-137-20675,Schuck 'B' 1,Schuck 'B',1,"Anderson Drilling, a General Partnership",137,Norton,,39.61828,-99.858878,,,other,dry,plug,,2013-11-05,2013-11-14,2013-11-23,2013-11-23,3806,0,Kansas Geological Survey / KCC,0
 KS,15-137-20676,Hager Trust et al. 1-11,Hager Trust et al.,1-11,Lario Oil & Gas Company,137,Norton,,39.627839,-99.876257,,,swd,active,swd,,2013-11-06,2013-11-11,2013-11-18,,3830,0,Kansas Geological Survey / KCC,0
 KS,15-137-20677,Hardy 1-14,Hardy,1-14,Lario Oil & Gas Company,137,Norton,,39.619905,-99.875397,,,oil,active,well,,2013-11-15,2013-11-19,2013-11-25,,3805,0,Kansas Geological Survey / KCC,0
-KS,15-137-20678,Juenemann 1,Juenemann,1,"Castle Resources, Inc.",137,Norton,,39.756331,-100.043423,,,oil,inactive,well,,2013-11-21,2013-11-26,2013-12-06,,3724,0,Kansas Geological Survey / KCC,0
+KS,15-137-20678,Juenemann 1,Juenemann,1,"Adeco, Inc.",137,Norton,,39.756331,-100.043423,,,oil,inactive,well,,2013-11-21,2013-11-26,2013-12-06,,3724,0,Kansas Geological Survey / KCC,0
 KS,15-137-20679,Lawson 'D' 1,Lawson 'D',1,"Farmer, John O., Inc.",137,Norton,Norton,39.745649,-99.971119,,,oil,plugged,plug,,2013-11-26,2013-12-02,2014-01-14,2016-10-05,3820,0,Kansas Geological Survey / KCC,0
 KS,15-137-20680,Horning 'A' 3,Horning 'A',3,"Farmer, John O., Inc.",137,Norton,Norton,39.765524,-99.950343,,,oil,active,well,,2014-01-14,2014-01-27,2014-02-21,,3820,0,Kansas Geological Survey / KCC,0
 KS,15-137-20681,Voss 1-10,Voss,1-10,"Great Plains Energy, Inc.",137,Norton,,39.632977,-99.781548,,,other,dry,plug,,2014-01-16,2014-01-21,2014-01-27,2014-01-27,3570,0,Kansas Geological Survey / KCC,0
@@ -1281,7 +1281,7 @@ KS,15-137-20767,DAVID TRUST 35 1,DAVID TRUST 35,1,"Ritchie Exploration, Inc.",13
 KS,15-137-20768,GLENNEMEIER A 4,GLENNEMEIER A,4,FourWinds Oil Corporation,137,Norton,WEST UNION,39.596978,-99.686448,,,oil,active,well,,2023-09-13,2023-09-26,2023-10-12,,3676,0,Kansas Geological Survey / KCC,0
 KS,15-137-20769,HARTING 1-11,HARTING,1-11,Double G Petro LLC,137,Norton,,39.719841,-99.87763,,,other,dry,plug,,2023-09-22,2023-10-04,2023-10-09,2023-10-09,3688,0,Kansas Geological Survey / KCC,0
 KS,15-137-20770,MINKS-GRIFFEY UNIT 1,MINKS-GRIFFEY UNIT,1,"Ritchie Exploration, Inc.",137,Norton,,39.576869,-99.804941,,,oil,active,well,,2024-03-18,2024-04-15,2024-04-23,,3894,0,Kansas Geological Survey / KCC,1
-KS,15-137-20771,JUENEMANN A 1,JUENEMANN A,1,"Castle Resources, Inc.",137,Norton,,39.758917,-100.041951,,,oil,inactive,well,,2024-04-29,2024-05-09,2024-05-15,,3715,0,Kansas Geological Survey / KCC,1
+KS,15-137-20771,JUENEMANN A 1,JUENEMANN A,1,"Adeco, Inc.",137,Norton,,39.758917,-100.041951,,,oil,inactive,well,,2024-04-29,2024-05-09,2024-05-15,,3715,0,Kansas Geological Survey / KCC,1
 KS,15-137-20772,PRAIRIE VIEW 12-2,PRAIRIE VIEW,12-2,"Arcadian Resources, LLC",137,Norton,,39.802856,-99.630792,,,other,dry,plug,,2024-04-30,2024-05-17,2024-05-23,2024-05-23,4096,0,Kansas Geological Survey / KCC,1
 KS,15-137-20773,ELLIS 1,ELLIS,1,Brungardt Oil and Leasing Inc.,137,Norton,,39.755742,-99.853427,,,other,dry,plug,,2024-11-08,2024-11-15,2024-11-21,2024-11-21,3808,0,Kansas Geological Survey / KCC,1
 KS,15-137-20774,MILLER 2,MILLER,2,Ainsworth Operating Co.,137,Norton,,39.738397,-99.904247,,,other,dry,plug,,2024-11-14,2024-12-02,2024-12-08,2024-12-08,3815,0,Kansas Geological Survey / KCC,1
@@ -1289,7 +1289,7 @@ KS,15-137-20775,KS BRAND 7,KS BRAND,7,FourWinds Oil Corporation,137,Norton,RAY W
 KS,15-137-20776,SCHUCK 3-32,SCHUCK,3-32,"Pfeifer Oil Company, LLC",137,Norton,,39.574735,-99.830411,,,other,dry,plug,,2025-10-24,2025-11-13,2025-11-20,2025-11-20,3827,0,Kansas Geological Survey / KCC,1
 KS,15-137-20777,SIX B 3B 1,SIX B 3B,1,"Ritchie Exploration, Inc.",137,Norton,Wyrill NE,39.652018,-100.020025,,,oil,active,well,,2026-03-31,2026-04-16,2026-05-18,,3944,0,Kansas Geological Survey / KCC,1
 KS,15-137-20778,LANG-MARX UNIT 1,LANG-MARX UNIT,1,"Ritchie Exploration, Inc.",137,Norton,MOD,39.594554,-99.89088,,,oil,active,well,,2026-04-16,2026-05-01,2026-05-19,,3882,0,Kansas Geological Survey / KCC,1
-KS,15-137-20779,GOOD HOPE 21C 1,GOOD HOPE 21C,1,"Ritchie Exploration, Inc.",137,Norton,,39.685594,-100.035495,,,oil,active,well,,2026-06-12,2026-07-14,2026-08-04,,3989,0,Kansas Geological Survey / KCC,1
+KS,15-137-20779,GOOD HOPE 21C 1,GOOD HOPE 21C,1,"Ritchie Exploration, Inc.",137,Norton,Good Hope,39.685594,-100.035495,,,oil,active,well,,2026-06-12,2026-07-14,2026-08-04,,3989,0,Kansas Geological Survey / KCC,1
 KS,15-137-30000,SHELTON 1,SHELTON,1,AYLWARD DRLG & MARCH,137,Norton,HEN,39.81828,-99.919699,,,other,dry,plug,,1965-01-04,1964-12-29,1965-01-06,1965-01-06,3625,0,Kansas Geological Survey / KCC,0
 KS,15-137-30001,RADLOFF 1,RADLOFF,1,ROBINOWITZ OIL,137,Norton,,39.727042,-100.00088,,,other,dry,plug,,1965-02-15,1965-02-19,1965-02-25,1965-02-26,3865,0,Kansas Geological Survey / KCC,0
 KS,15-137-30002,GACKSTATTER 1,GACKSTATTER,1,ROBINOWITZ OIL,137,Norton,,39.58801,-99.701606,,,other,dry,plug,,1965-02-15,1965-02-27,1965-03-06,1965-03-06,3786,0,Kansas Geological Survey / KCC,0

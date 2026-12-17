@@ -1,5 +1,5 @@
 state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
-KS,15-129-00001,STOOPS 1-5,STOOPS,1-5,Coastal Oil & Gas Corporation,129,Morton,,37.297237,-101.91753,,,gas,plugged,plug,,,,1958-05-28,1996-03-13,5269,0,Kansas Geological Survey / KCC,0
+KS,15-129-00001,STOOPS 1,STOOPS,1,COLORADO INTERSTATE GAS,129,Morton,GREENWOOD GAS AREA,37.297237,-101.91753,,,gas,active,well,,,1952-09-25,1953-01-13,,5269,0,Kansas Geological Survey / KCC,0
 KS,15-129-00002,Interstate 'A' 1,Interstate 'A',1,Cities Service Oil Co.,129,Morton,INTERSTATE,37.076708,-102.036179,,,gas,active,well,,,1953-03-25,1953-04-15,,4715,0,Kansas Geological Survey / KCC,0
 KS,15-129-00003,DREYER 'B' 1,DREYER 'B',1,Coastal Oil & Gas Corporation,129,Morton,GREENWOOD GAS AREA,37.293411,-102.019376,,,gas,plugged,plug,,,1953-10-01,1954-01-15,1990-10-13,3555,0,Kansas Geological Survey / KCC,0
 KS,15-129-00004,SKINNER 1,SKINNER,1,COLORADO OIL & GAS,129,Morton,GREENWOOD GAS AREA,37.312748,-101.968301,,,gas,plugged,plug,,,1954-09-11,1955-01-28,1974-10-12,3400,0,Kansas Geological Survey / KCC,0
@@ -64,7 +64,7 @@ KS,15-129-00069,Dudgeon 1-5,Dudgeon,1-5,"Eiger Operating Company, LLC",129,Morto
 KS,15-129-00071,Hoopingarner 1-12,Hoopingarner,1-12,Graham-Michaelis Drilling Co.,129,Morton,TALOGA,37.014374,-101.840621,,,gas,active,well,,1960-04-05,1960-04-04,1960-04-17,,4905,0,Kansas Geological Survey / KCC,0
 KS,15-129-00072,FRENCH 'A' 2,FRENCH 'A',2,CITIES SERVICE CO,129,Morton,KINSLER,37.281393,-101.621639,,,gas,plugged,plug,,,1960-06-16,1960-09-09,1970-03-21,6176,0,Kansas Geological Survey / KCC,0
 KS,15-129-00073,WRATIL Gas Unit 'B' 1,WRATIL Gas Unit 'B',1,PAN AMERICAN PETROLEUM CORP,129,Morton,HUGOTON GAS AREA,37.339554,-101.653586,,,gas,plugged,plug,,,1960-08-07,1960-09-12,1969-11-22,6085,0,Kansas Geological Survey / KCC,0
-KS,15-129-00074,"Heintz, J.C. 1-7","Heintz, J.C.",1-7,Chautauqua Oil and Gas LLC,129,Morton,GREENWOOD GAS AREA,37.021639,-101.921616,,,gas,active,orphan,,1959-11-30,1959-11-27,1959-12-19,,4742,0,Kansas Geological Survey / KCC,0
+KS,15-129-00074,J. C. Heintz 1-7,J. C. Heintz,1-7,Chautauqua Oil and Gas LLC,129,Morton,GREENWOOD GAS AREA,37.021639,-101.921616,,,gas,active,orphan,,1959-11-30,1959-11-27,1959-12-19,,4742,0,Kansas Geological Survey / KCC,0
 KS,15-129-00075,BONHAM Gas Unit 'B' 1,BONHAM Gas Unit 'B',1,BP America Production Company,129,Morton,KINSLER,37.252434,-101.6171,,,gas,plugged,plug,,,1960-12-04,1961-01-12,1986-09-05,6000,0,Kansas Geological Survey / KCC,0
 KS,15-129-00076,E. C. DEAN 1-2,E. C. DEAN,1-2,HAMILTON BROTHERS,129,Morton,RICHFIELD WEST,37.290454,-101.850454,,,gas,plugged,plug,,,1961-09-08,1961-11-07,1972-09-30,5368,0,Kansas Geological Survey / KCC,0
 KS,15-129-00077,U. S. GOVERNMENT 1,U. S. GOVERNMENT,1,Panhandle Eastern Pipeline Co.,129,Morton,BERRYMAN,37.159888,-101.805019,,,other,dry,plug,,,1961-06-19,1961-06-29,1961-08-11,3514,0,Kansas Geological Survey / KCC,0
@@ -81,7 +81,7 @@ KS,15-129-00087,KENDALL 2 (1-33),KENDALL,2 (1-33),"Eiger Operating Company, LLC"
 KS,15-129-00088,PRICE B 1,PRICE B,1,PAN AMERICAN,129,Morton,,37.254182,-101.570062,,,other,dry,plug,,,1961-08-30,,,6150,0,Kansas Geological Survey / KCC,0
 KS,15-129-00089,PRICE 'B' 1,PRICE 'B',1,CITIES SERVICE CO,129,Morton,HUGOTON GAS AREA,37.049121,-101.707114,,,other,dry,plug,,,1961-02-14,1961-03-06,1961-03-12,6477,0,Kansas Geological Survey / KCC,0
 KS,15-129-00091,REED 1,REED,1,LEWIS DRILLING CO,129,Morton,GREENWOOD GAS AREA,37.327256,-101.923371,,,other,dry,plug,,1957-07-23,1957-08-06,1957-08-30,1957-08-30,5123,0,Kansas Geological Survey / KCC,0
-KS,15-129-00092,HANKE OWWO 1,HANKE OWWO,1,Dyco Petroleum Corporation,129,Morton,,37.34908,-101.968332,,,other,dry,plug,,,1979-11-15,1979-11-15,1979-12-08,5344,0,Kansas Geological Survey / KCC,0
+KS,15-129-00092,Hanke 1-14,Hanke,1-14,COLORADO OIL & GAS,129,Morton,GREENWOOD GAS AREA,37.349079,-101.968095,,,other,dry,plug,,,1955-07-13,1955-08-15,1955-08-15,5350,0,Kansas Geological Survey / KCC,0
 KS,15-129-00093,C. S. MCCLUNG 1-13,C. S. MCCLUNG,1-13,HAMILTON BROS INC,129,Morton,GREENWOOD GAS AREA,37.354492,-101.943119,,,other,dry,plug,,,1962-09-16,1962-10-07,1962-10-07,5420,0,Kansas Geological Survey / KCC,0
 KS,15-129-00095,LOW 1-16,LOW,1-16,MUSGROVE PET,129,Morton,GREENWOOD,37.179769,-101.675803,,,other,dry,plug,,,1955-03-18,1955-04-11,1955-04-16,5800,0,Kansas Geological Survey / KCC,0
 KS,15-129-00096,BOEHM 6,BOEHM,6,Colorado Interstate Gas Company,129,Morton,BOEHM,37.193547,-101.874427,,,gas,active,well,,,1985-02-20,1985-04-29,,5085,0,Kansas Geological Survey / KCC,0
@@ -110,7 +110,7 @@ KS,15-129-00124,Lemon 1,Lemon,1,J. M. HUBER CORPORATION,129,Morton,HUGOTON GAS A
 KS,15-129-00125,BREEDING 1,BREEDING,1,J. M. Huber Corp.,129,Morton,HUGOTON GAS AREA,37.354978,-101.716479,,,other,dry,plug,,,1953-08-10,1953-10-08,1953-10-08,5553,0,Kansas Geological Survey / KCC,0
 KS,15-129-00126,Alice Bear 1,Alice Bear,1,STANOLIND OIL & GAS CO,129,Morton,RICHFIELD,37.264218,-101.690697,,,gas,plugged,plug,,,1948-01-15,1948-04-21,1965-03-12,6561,0,Kansas Geological Survey / KCC,0
 KS,15-129-00127,CRAVER 1-A,CRAVER,1-A,STANOLIND,129,Morton,,37.244388,-101.715592,,,other,dry,plug,,,1945-05-08,,,2590,0,Kansas Geological Survey / KCC,0
-KS,15-129-00128,CRAVER 'A' 1,CRAVER 'A',1,J.M. Huber Corp.,129,Morton,,37.040509,-101.909372,,,other,dry,plug,,,1948-12-22,1949-03-02,,4752,0,Kansas Geological Survey / KCC,0
+KS,15-129-00128,CRAVER 1,CRAVER,1,EASON OIL CO. and GRISSO ROYALTY CO.,129,Morton,,37.040508,-101.909543,,,other,dry,plug,,,1943-06-01,1943-08-15,1943-08-16,3770,0,Kansas Geological Survey / KCC,0
 KS,15-129-00135,MOORE 'C' 1-2,MOORE 'C',1-2,ELM III Operating Company LLC,129,Morton,RICHFIELD,37.210785,-101.750513,,,gas,plugged,plug,,,1998-08-03,1998-08-18,2012-08-01,5326,0,Kansas Geological Survey / KCC,0
 KS,15-129-00136,CHURCH 1,CHURCH,1,J. M. Huber Corp.,129,Morton,RICHFIELD,37.266532,-101.70901,,,oil,plugged,plug,,,1953-05-22,1953-07-21,1955-04-19,5825,0,Kansas Geological Survey / KCC,0
 KS,15-129-00138,Roll 'B' 1,Roll 'B',1,CITIES SERVICE OIL COMPANY,129,Morton,ELKHART,37.053072,-101.98868,,,other,dry,plug,,,1953-06-10,1953-07-14,1953-08-26,3115,0,Kansas Geological Survey / KCC,0
@@ -140,7 +140,7 @@ KS,15-129-00168,Horton 'C' 4,Horton 'C',4,Cities Service Oil Co.,129,Morton,TALO
 KS,15-129-00169,Helen Krey 2,Helen Krey,2,Humble Oil and Refining Co.,129,Morton,TALOGA,36.995783,-101.833556,,,gas,plugged,plug,,1962-07-05,1962-07-03,1962-07-13,1989-08-02,4926,0,Kansas Geological Survey / KCC,0
 KS,15-129-00170,Helen Krey 4,Helen Krey,4,"H2Ox Operating, LLC",129,Morton,TALOGA,36.995262,-101.827905,,,oil,active,well,,1963-02-20,1963-03-02,1963-04-02,,4622,0,Kansas Geological Survey / KCC,0
 KS,15-129-00171,Landrum 1,Landrum,1,Anadarko Petroleum Corporation,129,Morton,ELKHART WEST,37.005836,-102.018159,,,gas,plugged,plug,,,1960-01-05,1960-01-29,1987-04-14,4705,0,Kansas Geological Survey / KCC,0
-KS,15-129-00172,Carthage 1,Carthage,1,"Texaco, Inc.",129,Morton,ELKHART,36.994764,-101.958253,,,injection,plugged,plug,,,,1970-12-04,1988-03-07,4480,0,Kansas Geological Survey / KCC,0
+KS,15-129-00172,Pritchett 'A' 1,Pritchett 'A',1,"Texaco, Inc.",129,Morton,ELKHART,36.994764,-101.958253,,,oil,active,well,,1963-08-13,1963-07-31,1963-09-10,,4480,0,Kansas Geological Survey / KCC,0
 KS,15-129-00173,Pritchett 'B' 1,Pritchett 'B',1,"Texaco, Inc.",129,Morton,ELKHART,37.006971,-101.962702,,,oil,plugged,plug,,1963-09-27,1963-09-29,1963-10-23,1988-03-09,4439,0,Kansas Geological Survey / KCC,0
 KS,15-129-00174,MATHEWS 1,MATHEWS,1,HORIZON OIL & GAS CO,129,Morton,ELKHART,37.043266,-101.940039,,,other,dry,plug,,,1961-08-05,1961-08-11,1961-08-31,4800,0,Kansas Geological Survey / KCC,0
 KS,15-129-00176,SMITH Gas Unit 'A' 1,SMITH Gas Unit 'A',1,BP America Production Company,129,Morton,HUGOTON GAS AREA,37.366246,-101.655704,,,gas,plugged,plug,,,1947-03-29,1947-04-30,2007-03-13,2516,0,Kansas Geological Survey / KCC,0
@@ -240,7 +240,7 @@ KS,15-129-00282,SANTA FE TRAIL UNIT 3-2,SANTA FE TRAIL UNIT,3-2,"Bear Petroleum,
 KS,15-129-00284,LOW 1,LOW,1,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.192025,-101.691221,,,gas,active,well,,,1951-05-31,1951-08-15,,2411,0,Kansas Geological Survey / KCC,0
 KS,15-129-00285,LOW 1-9,LOW,1-9,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.19582,-101.677396,,,gas,active,well,,,1951-05-22,1951-07-02,,2390,0,Kansas Geological Survey / KCC,0
 KS,15-129-00286,HAYWARD 1-10,HAYWARD,1-10,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.196085,-101.65419,,,gas,active,well,,,1955-05-01,1955-06-08,,2500,0,Kansas Geological Survey / KCC,0
-KS,15-129-00287,BURTON 1,BURTON,1,MOBIL,129,Morton,,37.188953,-101.632669,,,other,dry,plug,,,,1971-06-01,1971-07-01,2620,0,Kansas Geological Survey / KCC,0
+KS,15-129-00287,Burton 1,Burton,1,Argus Production,129,Morton,HUGOTON GAS AREA,37.188953,-101.632669,,,gas,plugged,plug,,,1930-06-26,1930-07-30,1953-09-23,2620,0,Kansas Geological Survey / KCC,0
 KS,15-129-00288,MCCAMMON 1,MCCAMMON,1,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.192025,-101.619569,,,gas,active,well,,,1952-02-11,1952-03-03,,2605,0,Kansas Geological Survey / KCC,0
 KS,15-129-00289,MC CANNON 1,MC CANNON,1,Scout Energy Management LLC,129,Morton,HUGOTON GAS AREA,37.181636,-101.623518,,,gas,plugged,plug,,,1963-01-09,1953-10-01,2025-10-13,2605,0,Kansas Geological Survey / KCC,0
 KS,15-129-00290,HAYWARD 1,HAYWARD,1,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.178785,-101.614478,,,gas,active,well,,,1950-07-15,1950-10-01,,2595,0,Kansas Geological Survey / KCC,0
@@ -422,7 +422,7 @@ KS,15-129-00481,Ingraham 'A' 1,Ingraham 'A',1,"Eiger Operating Company, LLC",129
 KS,15-129-00482,Hayward 'C' 1,Hayward 'C',1,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.003237,-101.781118,,,gas,inactive,well,,,1952-02-26,1952-03-03,,2450,0,Kansas Geological Survey / KCC,0
 KS,15-129-00483,Hayward 'D' 1,Hayward 'D',1,OXY USA Inc.,129,Morton,HUGOTON GAS AREA,37.003208,-101.799337,,,gas,plugged,plug,,,1952-03-04,1952-04-07,2012-01-25,2370,0,Kansas Geological Survey / KCC,0
 KS,15-129-00484,Barnes 'A' 1,Barnes 'A',1,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.00158,-101.820018,,,gas,active,well,,,2000-10-06,2000-11-02,,5407,0,Kansas Geological Survey / KCC,0
-KS,15-129-00485,DANIELS C 1,DANIELS C,1,"COX, EDWIN C. (CITIES SERVICE)",129,Morton,,36.997991,-101.815446,,,oil,active,well,,1966-05-13,1966-05-13,1966-06-17,,4914,0,Kansas Geological Survey / KCC,0
+KS,15-129-00485,Northwest Flats Unit 4-C-1,Northwest Flats Unit,4-C-1,"Graham Royalty, Ltd.",129,Morton,TALOGA,36.997991,-101.815446,,,injection,plugged,plug,,,,1986-05-27,1992-09-11,4914,0,Kansas Geological Survey / KCC,0
 KS,15-129-00489,Burns 'B' 2,Burns 'B',2,OXY USA Inc.,129,Morton,GREENWOOD GAS AREA,37.035951,-101.867683,,,gas,plugged,plug,,1956-07-09,1956-07-11,1956-08-29,1989-02-28,3946,0,Kansas Geological Survey / KCC,0
 KS,15-129-00490,Central Life 1,Central Life,1,Chaco Energy Company,129,Morton,GREENWOOD GAS AREA,37.007187,-101.876714,,,gas,plugged,plug,,1966-03-21,1966-03-31,1966-04-06,2014-10-08,3165,0,Kansas Geological Survey / KCC,0
 KS,15-129-00491,Leewe 1-3,Leewe,1-3,Panhandle Eastern Pipeline Co.,129,Morton,GREENWOOD GAS AREA,37.028575,-101.976116,,,gas,plugged,plug,,1958-01-02,1957-12-26,1958-01-21,1964-10-17,3090,0,Kansas Geological Survey / KCC,0
@@ -496,11 +496,11 @@ KS,15-129-00568,SLINKER GAS UNIT A 1,SLINKER GAS UNIT A,1,"Eiger Operating Compa
 KS,15-129-00569,EAGLEY 1-35,EAGLEY,1-35,PANHANDLE EAST PIPELINE,129,Morton,,37.133396,-101.744672,,,other,dry,plug,,,1956-05-25,1956-07-27,1957-05-22,2345,0,Kansas Geological Survey / KCC,0
 KS,15-129-01001,WILLIAMS GAS UNIT 1,WILLIAMS GAS UNIT,1,PAN AMERICAN PETROLEUM CORP.,129,Morton,BEAUCHAMP SOUTHWEST,37.363349,-101.778179,,,other,dry,plug,,1957-09-03,1957-08-31,1957-09-21,1957-09-21,5522,0,Kansas Geological Survey / KCC,0
 KS,15-129-01002,SIMMONS 1,SIMMONS,1,"THOMAS, INC.",129,Morton,RICHFIELD,37.292465,-101.826043,,,other,dry,plug,,,1963-08-24,1963-09-05,1963-09-05,5391,0,Kansas Geological Survey / KCC,0
-KS,15-129-01003,LANDRUM SWD,LANDRUM,SWD,OXY USA Inc.,129,Morton,,36.994388,-102.017855,,,swd,plugged,plug,,1994-04-15,1994-05-02,1994-05-09,2011-06-14,4705,0,Kansas Geological Survey / KCC,0
+KS,15-129-01003,LANDRUM SWD,LANDRUM,SWD,Anadarko Petroleum Corporation,129,Morton,,37.005836,-102.018159,,,gas,plugged,plug,,1959-12-15,1960-01-05,1960-01-29,1987-04-14,4705,0,Kansas Geological Survey / KCC,0
 KS,15-129-01004,CRAWLEY 'A' (GORE 'D' 2) 2,CRAWLEY 'A' (GORE 'D' 2),2,"Eiger Operating Company, LLC",129,Morton,WILBURTON,37.027052,-101.783965,,,gas,inactive,well,,1994-10-06,,1994-11-23,,5258,0,Kansas Geological Survey / KCC,0
-KS,15-129-01005,KREY 1-36,KREY,1-36,"Sharon Resources, Inc.",129,Morton,,37.305525,-101.950164,,,other,dry,plug,,1995-02-24,1995-03-25,1995-09-13,1995-09-13,3628,0,Kansas Geological Survey / KCC,0
+KS,15-129-01005,KREY 1-36,KREY,1-36,SUPERIOR OIL,129,Morton,GREENWOOD GAS AREA,37.305525,-101.950164,,,gas,active,well,,1995-02-24,1955-12-09,1956-02-15,,3651,0,Kansas Geological Survey / KCC,0
 KS,15-129-01006,MURPHY 'A' 2-H,MURPHY 'A',2-H,Anadarko Petroleum Corp.,129,Morton,HUGOTON GAS AREA,37.268815,-101.759959,,,unknown,unknown,oth,,1997-02-27,1997-02-10,1997-03-06,,5270,0,Kansas Geological Survey / KCC,0
-KS,15-129-01007,GODDARD C 4D,GODDARD C,4D,"Eiger Operating Company, LLC",129,Morton,,37.00166,-101.706827,,,swd,active,swd,,1997-04-23,1997-05-19,1997-08-30,,6533,0,Kansas Geological Survey / KCC,0
+KS,15-129-01007,J. E. Goddard 1-18,J. E. Goddard,1-18,Hamilton Brothers Oil Co.,129,Morton,,37.001687,-101.706827,,,other,dry,plug,,1960-09-30,1960-10-01,1960-10-22,1960-10-22,6533,0,Kansas Geological Survey / KCC,0
 KS,15-129-10000,BROWN E 1,BROWN E,1,"Eiger Operating Company, LLC",129,Morton,,37.22142,-101.958728,,,gas,active,well,,,2016-04-27,2016-04-28,,3290,0,Kansas Geological Survey / KCC,0
 KS,15-129-10001,ALAMO-DEAN 1,ALAMO-DEAN,1,ALAMO CORPORATION,129,Morton,RICHFIELD,37.281614,-101.762313,,,gas,plugged,plug,,,1960-12-11,1961-04-08,1975-12-03,5536,0,Kansas Geological Survey / KCC,0
 KS,15-129-10002,CLARIDGE 1,CLARIDGE,1,ALAMO,129,Morton,RICHFIELD,37.290669,-101.778395,,,gas,plugged,plug,,,1962-01-24,1962-02-10,1969-06-11,5381,0,Kansas Geological Survey / KCC,0
@@ -523,7 +523,7 @@ KS,15-129-10018,Hall 'S' 1,Hall 'S',1,"Eiger Operating Company, LLC",129,Morton,
 KS,15-129-10019,KNOEBER 'A' 1,KNOEBER 'A',1,OXY USA Inc.,129,Morton,GREENWOOD GAS AREA,37.225526,-101.895759,,,gas,plugged,plug,,,1955-11-26,1955-12-19,2004-01-07,3210,0,Kansas Geological Survey / KCC,0
 KS,15-129-10020,Smith 'S' 1,Smith 'S',1,"Eiger Operating Company, LLC",129,Morton,GREENWOOD GAS AREA,37.298222,-101.936171,,,gas,inactive,well,,,1955-12-05,1956-01-18,,3250,0,Kansas Geological Survey / KCC,0
 KS,15-129-10021,ADDINGTON 'A' 1,ADDINGTON 'A',1,SH Oil Operations LLC,129,Morton,GREENWOOD GAS AREA,37.222449,-102.033619,,,gas,plugged,plug,,,1956-12-26,1957-01-30,1957-01-31,3150,0,Kansas Geological Survey / KCC,0
-KS,15-129-10022,CRAYTON 'A' 2,CRAYTON 'A',2,OXY USA Inc.,129,Morton,KINSLER,37.26324,-101.603471,,,gas,plugged,plug,,,2000-11-08,2000-11-29,2005-07-25,6040,0,Kansas Geological Survey / KCC,0
+KS,15-129-10022,CRAYTON 'A' 2,CRAYTON 'A',2,OXY USA Inc.,129,Morton,KINSLER,37.26324,-101.603471,,,gas,active,well,,,1961-07-23,1961-09-18,,6040,0,Kansas Geological Survey / KCC,0
 KS,15-129-10023,INTERSTATE 'A' 1,INTERSTATE 'A',1,PICKRELL DRILLING CO,129,Morton,,37.102954,-101.920387,,,other,dry,plug,,,1968-06-03,1968-06-03,1968-06-03,4775,0,Kansas Geological Survey / KCC,0
 KS,15-129-10024,DREW 'A' 2,DREW 'A',2,CITIES SERVICE CO,129,Morton,KINSLER,37.29226,-101.617117,,,gas,plugged,plug,,,1962-03-22,1962-04-15,1969-10-30,6040,0,Kansas Geological Survey / KCC,0
 KS,15-129-10025,MATZEN 'A' 1,MATZEN 'A',1,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.246956,-101.923238,,,gas,inactive,well,,,2001-06-04,2001-07-26,,3280,0,Kansas Geological Survey / KCC,0
@@ -605,7 +605,7 @@ KS,15-129-10101,BREEDING Gas Unit 'C' 1,BREEDING Gas Unit 'C',1,"Eiger Operating
 KS,15-129-10102,KINSLER 1,KINSLER,1,Edison Operating Company LLC,129,Morton,Kinsler,37.319639,-101.623757,,,swd,active,swd,,,,1984-08-03,,5823,0,Kansas Geological Survey / KCC,0
 KS,15-129-10103,Breeding Gas Unit 'E' 1,Breeding Gas Unit 'E',1,Pan American Petroleum Corp.,129,Morton,Kinsler,37.306849,-101.689901,,,other,dry,plug,,,1962-03-14,1962-04-25,1962-07-01,5700,0,Kansas Geological Survey / KCC,0
 KS,15-129-10104,Brown Gas Unit 'I' 1,Brown Gas Unit 'I',1,Pan American Petroleum Corp.,129,Morton,Kinsler,37.335951,-101.690009,,,gas,plugged,plug,,,1962-05-14,1962-07-17,1962-09-01,5700,0,Kansas Geological Survey / KCC,0
-KS,15-129-10105,COWAN Gas Unit 'B' 1,COWAN Gas Unit 'B',1,PAN AMERICAN PETROLEUM CORP.,129,Morton,KINSLER,37.310457,-101.651015,,,gas,plugged,plug,,,1970-01-01,1970-09-30,1971-05-07,6050,0,Kansas Geological Survey / KCC,0
+KS,15-129-10105,COWAN Gas Unit 'B' 1,COWAN Gas Unit 'B',1,PAN AMERICAN PETROLEUM CORP,129,Morton,KINSLER,37.310456,-101.650774,,,gas,active,well,,1960-11-08,1960-11-07,1960-11-27,,6050,0,Kansas Geological Survey / KCC,0
 KS,15-129-10106,Daniel 1-23,Daniel,1-23,BEREXCO LLC,129,Morton,RICHFIELD,37.247079,-101.750747,,,gas,plugged,plug,,,1997-08-21,1997-08-21,2022-02-09,5300,0,Kansas Geological Survey / KCC,0
 KS,15-129-10107,DREW Gas Unit 'D' 1,DREW Gas Unit 'D',1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.252299,-101.585817,,,gas,active,well,,,1974-05-21,1974-05-21,,6050,0,Kansas Geological Survey / KCC,0
 KS,15-129-10108,DUNN Gas Unit 'B' 1,DUNN Gas Unit 'B',1,PAN AMERICAN PETROLEUM CORP,129,Morton,KINSLER,37.305046,-101.723818,,,other,dry,plug,,1962-11-21,1962-11-24,1962-12-20,1962-12-20,5605,0,Kansas Geological Survey / KCC,0
@@ -644,7 +644,7 @@ KS,15-129-10142,GOING 1-26,GOING,1-26,"HG Oil Holdings, LLC",129,Morton,RICHFIEL
 KS,15-129-10143,Going 1-35,Going,1-35,"HG Oil Holdings, LLC",129,Morton,RICHFIELD,37.225079,-101.741468,,,gas,inactive,well,,,1957-10-05,1956-10-10,,5300,0,Kansas Geological Survey / KCC,0
 KS,15-129-10144,GOING 2-26,GOING,2-26,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.232728,-101.746209,,,gas,active,well,,,1957-11-15,1958-03-12,,5060,0,Kansas Geological Survey / KCC,0
 KS,15-129-10145,Going 2-35,Going,2-35,"Eiger Operating Company, LLC",129,Morton,RICHFIELD,37.22551,-101.742897,,,gas,active,well,,,1957-10-11,1958-02-27,,6450,0,Kansas Geological Survey / KCC,0
-KS,15-129-10146,MURPHY 1-31,MURPHY,1-31,Anadarko E & P Onshore LLC,129,Morton,GREENWOOD,37.21809,-101.919027,,,gas,plugged,plug,,,1999-05-22,1999-06-01,2013-12-10,3350,0,Kansas Geological Survey / KCC,0
+KS,15-129-10146,MURPHY 1-31,MURPHY,1-31,PANHANDLE EASTERN PIPELINE CO.,129,Morton,GREENWOOD GAS AREA,37.218073,-101.919099,,,gas,active,well,,,1955-01-30,1955-02-09,,3350,0,Kansas Geological Survey / KCC,0
 KS,15-129-10147,Murphy 1-33,Murphy,1-33,"Eiger Operating Company, LLC",129,Morton,,37.21809,-101.896652,,,gas,active,well,,,1999-04-27,1999-05-05,,3346,0,Kansas Geological Survey / KCC,0
 KS,15-129-10148,Smith 1-35,Smith,1-35,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.217968,-101.967939,,,gas,active,well,,,2001-03-08,2001-03-19,,3370,0,Kansas Geological Survey / KCC,0
 KS,15-129-10149,TOWNSLEY 1-34,TOWNSLEY,1-34,"Eiger Operating Company, LLC",129,Morton,,37.225448,-101.877268,,,gas,active,well,,,1992-12-15,1992-12-21,,3325,0,Kansas Geological Survey / KCC,0
@@ -688,7 +688,7 @@ KS,15-129-10187,Bennett 'B' 4,Bennett 'B',4,"Eiger Operating Company, LLC",129,M
 KS,15-129-10188,BERRYMAN 'B' 2,BERRYMAN 'B',2,Anadarko Production Company,129,Morton,BERRYMAN,37.168874,-101.789204,,,other,dry,plug,,,1963-03-06,1963-04-16,1963-06-20,5080,0,Kansas Geological Survey / KCC,0
 KS,15-129-10189,Brown 'D' 1,Brown 'D',1,Anadarko Production Co.,129,Morton,ELKHART WEST,37.01225,-102.028178,,,oil,plugged,plug,,1963-07-08,1963-07-10,1963-08-02,1980-09-10,4422,0,Kansas Geological Survey / KCC,0
 KS,15-129-10190,Brown 'D' 2,Brown 'D',2,Anadarko Production Co.,129,Morton,ELKHART WEST,37.015895,-102.032704,,,other,dry,plug,,1964-08-11,1964-08-12,1964-09-21,1964-12-23,4377,0,Kansas Geological Survey / KCC,0
-KS,15-129-10191,Chance 'A' 2,Chance 'A',2,Anadarko Petroleum Corporation,129,Morton,ELKHART WEST,37.019454,-102.028193,,,swd,plugged,plug,,,1964-02-06,1964-02-18,2002-05-16,4390,0,Kansas Geological Survey / KCC,0
+KS,15-129-10191,Chance 'A' 2,Chance 'A',2,Anadarko Production Co.,129,Morton,ELKHART WEST,37.019454,-102.028193,,,other,dry,plug,,1963-10-08,1963-10-10,1963-11-03,1963-11-03,4390,0,Kansas Geological Survey / KCC,0
 KS,15-129-10193,HEINTZ 'C' 1,HEINTZ 'C',1,Anadarko Production Company,129,Morton,BERRYMAN,37.154425,-101.752772,,,other,dry,plug,,,1964-02-01,1964-02-23,1964-02-23,5728,0,Kansas Geological Survey / KCC,0
 KS,15-129-10194,HUMBLE A 5,HUMBLE A,5,Anadarko Petroleum Corporation,129,Morton,INTERSTATE,37.088833,-102.014773,,,gas,plugged,plug,,,1963-12-19,1964-01-14,1993-02-26,1298,0,Kansas Geological Survey / KCC,0
 KS,15-129-10195,Interstate 'F' 1,Interstate 'F',1,Anadarko Production Co.,129,Morton,INTERSTATE,37.078111,-102.019217,,,gas,plugged,plug,,,1962-06-07,1962-09-04,1966-01-24,2100,0,Kansas Geological Survey / KCC,0
@@ -717,7 +717,7 @@ KS,15-129-10220,SWITZER 'A' 2,SWITZER 'A',2,Anadarko Petroleum Corporation,129,M
 KS,15-129-10221,Webster 'C' 2,Webster 'C',2,Anadarko Petroleum Corporation,129,Morton,INTERSTATE,37.037716,-102.023685,,,oil,plugged,plug,,1962-09-18,1962-10-20,1962-11-09,1971-12-16,4565,0,Kansas Geological Survey / KCC,0
 KS,15-129-10222,WILLIAMS E 1,WILLIAMS E,1,Anadarko Petroleum Corp.,129,Morton,,37.148939,-101.818353,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-129-10224,Williams 'E' 1,Williams 'E',1,Anadarko Petroleum Corporation,129,Morton,GREENWOOD GAS AREA,37.117553,-102.032885,,,other,dry,plug,,,1962-04-02,1962-05-09,1962-05-09,4978,0,Kansas Geological Survey / KCC,0
-KS,15-129-10225,Hayward-National Unit 1,Hayward-National Unit,1,Kerr-McGee Oil & Gas Onshore LP,129,Morton,GREENWOOD,37.028788,-101.886212,,,gas,plugged,plug,,,1998-12-01,1998-12-19,2005-05-06,4815,0,Kansas Geological Survey / KCC,0
+KS,15-129-10225,Hayward-National Unit 1,Hayward-National Unit,1,"Westport Oil & Gas Co., Inc.",129,Morton,GREENWOOD GAS AREA,37.028744,-101.885743,,,gas,active,well,,,1955-11-10,1955-12-07,,4815,0,Kansas Geological Survey / KCC,0
 KS,15-129-10226,"Cyr, Archie E. 1","Cyr, Archie E.",1,Williford Energy Company,129,Morton,TALOGA,37.03782,-101.842844,,,oil,active,well,,1957-07-08,1957-07-03,1957-07-20,,4670,0,Kansas Geological Survey / KCC,0
 KS,15-129-10227,"Cyr, Archie E. 2","Cyr, Archie E.",2,Carter Oil Co.,129,Morton,TALOGA,37.034185,-101.842837,,,gas,plugged,plug,,1957-09-04,1957-09-04,1957-10-02,1973-03-22,5131,0,Kansas Geological Survey / KCC,0
 KS,15-129-10228,Cyr Trust 2,Cyr Trust,2,Anadarko Petroleum Corporation,129,Morton,TALOGA,37.037785,-101.851914,,,oil,plugged,plug,,1956-12-06,1956-12-05,1956-12-26,1991-10-02,4654,0,Kansas Geological Survey / KCC,0
@@ -769,10 +769,10 @@ KS,15-129-10277,Heyen 'B' 1,Heyen 'B',1,Cities Service Co.,129,Morton,BERRYMAN,3
 KS,15-129-10278,HOOPINGARNER 'B' 1,HOOPINGARNER 'B',1,"Eiger Operating Company, LLC",129,Morton,GREENWOOD GAS AREA,37.034248,-101.797619,,,gas,active,well,,1960-04-27,1960-04-22,1960-07-06,,5381,0,Kansas Geological Survey / KCC,0
 KS,15-129-10279,HOOPINGARNER 'C' 1,HOOPINGARNER 'C',1,"Eiger Operating Company, LLC",129,Morton,WILBURTON,37.034275,-101.793065,,,oil,active,well,,1962-03-20,1962-03-18,1962-08-21,,5175,0,Kansas Geological Survey / KCC,0
 KS,15-129-10280,Hoopingarner 'D' 1,Hoopingarner 'D',1,Cities Service Oil Co.,129,Morton,WILBURTON,37.027019,-101.793068,,,oil,plugged,plug,,1963-09-25,1963-09-24,1963-10-15,1985-11-23,5130,0,Kansas Geological Survey / KCC,0
-KS,15-129-10281,WMSU 2007,WMSU,2007,OXY USA Inc.,129,Morton,WILBURTON,37.0379,-101.797586,,,oil,plugged,plug,,,1985-01-25,1985-01-25,2013-03-07,5085,0,Kansas Geological Survey / KCC,0
+KS,15-129-10281,Hoopingarner 'E' 1,Hoopingarner 'E',1,CITIES SERVICE OIL,129,Morton,WILBURTON,37.037872,-101.797634,,,oil,active,well,,1963-11-26,1963-11-26,1964-01-28,,5085,0,Kansas Geological Survey / KCC,0
 KS,15-129-10282,Hoopingarner 'F' 1,Hoopingarner 'F',1,OXY USA Inc.,129,Morton,WILBURTON,37.030624,-101.797603,,,oil,plugged,plug,,1963-12-16,1963-12-15,1964-04-28,1984-08-21,5115,0,Kansas Geological Survey / KCC,0
 KS,15-129-10283,Horton 'C' 1,Horton 'C',1,Cities Service Oil Co.,129,Morton,TALOGA,37.012334,-101.84714,,,oil,active,well,,1961-08-15,1961-08-09,1961-08-20,,4770,0,Kansas Geological Survey / KCC,0
-KS,15-129-10284,TALOGA 202W,TALOGA,202W,OXY USA Inc.,129,Morton,,37.023206,-101.856281,,,injection,plugged,plug,,,,1989-04-20,1992-09-01,4700,0,Kansas Geological Survey / KCC,0
+KS,15-129-10284,Horton 'B' 2,Horton 'B',2,OXY USA Inc.,129,Morton,TALOGA,37.023206,-101.856281,,,oil,plugged,plug,,1960-05-18,1960-05-20,1960-06-03,1992-09-01,4700,0,Kansas Geological Survey / KCC,0
 KS,15-129-10285,Horton 'C' 2,Horton 'C',2,Cities Service Oil Co.,129,Morton,TALOGA,37.015958,-101.851693,,,oil,active,well,,1962-02-08,1962-02-08,1962-03-23,,4740,0,Kansas Geological Survey / KCC,0
 KS,15-129-10286,Horton 'C' 3,Horton 'C',3,Cities Service Oil Co.,129,Morton,TALOGA,37.019582,-101.847209,,,oil,plugged,plug,,1962-08-06,1962-08-06,1962-08-20,1987-03-05,4727,0,Kansas Geological Survey / KCC,0
 KS,15-129-10287,HUMBLE A 1,HUMBLE A,1,"Eiger Operating Company, LLC",129,Morton,,37.208749,-102.001657,,,gas,active,well,,,2012-01-03,2012-01-16,,3320,0,Kansas Geological Survey / KCC,0
@@ -785,7 +785,7 @@ KS,15-129-10293,Q. MILLER 1,Q. MILLER,1,"Eiger Operating Company, LLC",129,Morto
 KS,15-129-10294,Miller 'R' 1,Miller 'R',1,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.191632,-101.908025,,,gas,active,well,,,2000-04-11,2000-05-05,,3265,0,Kansas Geological Survey / KCC,0
 KS,15-129-10295,MILLER 'S' 1,MILLER 'S',1,OXY USA Inc.,129,Morton,GREENWOOD GAS AREA,37.149689,-101.945725,,,gas,active,well,,,1953-07-08,1953-09-02,,3248,0,Kansas Geological Survey / KCC,0
 KS,15-129-10296,"BERRYMAN RICHFIELD UNIT, was D. MILLS 1 18-1","BERRYMAN RICHFIELD UNIT, was D. MILLS 1",18-1,Scout Energy Management LLC,129,Morton,BERRYMAN,37.194503,-101.784698,,,oil,plugged,plug,,,1963-07-15,1963-05-07,2014-02-26,5147,0,Kansas Geological Survey / KCC,0
-KS,15-129-10297,BERRYMAN RICHFIELD UNIT 18-2W,BERRYMAN RICHFIELD UNIT,18-2W,"MERRICO RESOURCES, INC.",129,Morton,,37.197987,-101.780371,,,injection,plugged,plug,,,,,1992-05-19,5416,0,Kansas Geological Survey / KCC,0
+KS,15-129-10297,D. MILLS 2,D. MILLS,2,CITIES SERVICE OIL CO.,129,Morton,BERRYMAN,37.197987,-101.780371,,,oil,active,well,,,1963-05-12,1963-08-27,,5416,0,Kansas Geological Survey / KCC,0
 KS,15-129-10298,YODER 1-24,YODER,1-24,"Tradewater Well Services, LLC",129,Morton,GREENWOOD,37.168951,-101.838827,,,gas,plugged,plug,,1998-12-29,1998-12-30,1999-01-14,2026-07-23,3206,0,Kansas Geological Survey / KCC,0
 KS,15-129-10299,MINOR 'B' 1,MINOR 'B',1,CITIES SERVICE CO,129,Morton,BORTH WEST,37.179839,-101.834271,,,oil,plugged,plug,,,1966-10-25,1967-02-16,1969-12-17,5762,0,Kansas Geological Survey / KCC,0
 KS,15-129-10300,BOEHM 5,BOEHM,5,"Colorado Interstate Gas Co., LLC",129,Morton,BOEHM,37.160055,-101.855136,,,injection,active,swd,,,1974-04-30,1974-12-03,,5053,0,Kansas Geological Survey / KCC,0
@@ -802,7 +802,7 @@ KS,15-129-10310,Wilburton Morrow Sand Unit 'W' 1601,Wilburton Morrow Sand Unit '
 KS,15-129-10311,WILBURTON MORROW SAND UNIT 1801-W,WILBURTON MORROW SAND UNIT,1801-W,OXY USA Inc.,129,Morton,,37.045314,-101.779932,,,injection,plugged,plug,,,,1987-07-01,2006-04-06,5320,0,Kansas Geological Survey / KCC,0
 KS,15-129-10312,RILEY 'C' 1,RILEY 'C',1,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.07689,-101.871029,,,gas,active,well,,,2001-01-14,2001-02-05,,3150,0,Kansas Geological Survey / KCC,0
 KS,15-129-10313,Roll 'C' 1-33,Roll 'C',1-33,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.040332,-101.990957,,,gas,active,well,,,2001-04-26,2001-05-07,,3220,0,Kansas Geological Survey / KCC,0
-KS,15-129-10314,INTERSTATE 53,INTERSTATE,53,Anadarko Petroleum Corporation,129,Morton,,37.066554,-102.005692,,,injection,plugged,plug,,,,,1994-07-05,4195,0,Kansas Geological Survey / KCC,0
+KS,15-129-10314,ROLL 'D' 1,ROLL 'D',1,Anadarko Petroleum Corporation,129,Morton,INTERSTATE,37.066554,-102.005692,,,oil,active,well,,,1957-11-01,1957-01-16,,4195,0,Kansas Geological Survey / KCC,0
 KS,15-129-10316,ROLL 'D' 2,ROLL 'D',2,Anadarko Petroleum Corporation,129,Morton,INTERSTATE,37.063836,-102.005713,,,oil,active,well,,,1957-02-09,1957-04-10,,4240,0,Kansas Geological Survey / KCC,0
 KS,15-129-10317,ROLL 'D' (INTERSTATE UNIT 52) 3,ROLL 'D' (INTERSTATE UNIT 52),3,Anadarko Petroleum Corporation,129,Morton,INTERSTATE,37.067436,-102.002295,,,injection,plugged,plug,,,1957-05-25,1957-07-11,1991-02-18,4200,0,Kansas Geological Survey / KCC,0
 KS,15-129-10319,RYMAN 'A' 1,RYMAN 'A',1,CITIES SER-BRADLEY PROD,129,Morton,GREENWOOD GAS AREA,37.178759,-101.998149,,,other,dry,plug,,,1953-11-17,1954-01-27,1954-02-13,3300,0,Kansas Geological Survey / KCC,0
@@ -863,7 +863,7 @@ KS,15-129-10375,TUCKER 1,TUCKER,1,OXY USA Inc.,129,Morton,GREENWOOD GAS AREA,37.
 KS,15-129-10376,TALOGA MOR G 701,TALOGA MOR G,701,Anadarko Petroleum Corporation,129,Morton,,37.03777,-101.856434,,,injection,plugged,plug,,,,,1991-09-30,4590,0,Kansas Geological Survey / KCC,0
 KS,15-129-10377,INTERSTATE UNIT (was SWEITZER 1) 46,INTERSTATE UNIT (was SWEITZER 1),46,Anadarko Petroleum Corporation,129,Morton,INTERSTATE,37.070236,-102.019249,,,injection,plugged,plug,,,1955-12-27,1956-01-18,1990-01-23,4195,0,Kansas Geological Survey / KCC,0
 KS,15-129-10378,Cyr 1-2,Cyr,1-2,Graham-Michaelis Drilling Co.,129,Morton,GREENWOOD GAS AREA,37.037801,-101.847395,,,other,dry,plug,,1962-11-02,1962-11-02,1962-11-13,1962-11-13,4836,0,Kansas Geological Survey / KCC,0
-KS,15-129-10379,Hoopingarner 2-12,Hoopingarner,2-12,OXY USA Inc.,129,Morton,TALOGA,37.012353,-101.842639,,,oil_gas,plugged,plug,,1960-09-07,1960-09-07,1960-11-20,1992-09-01,4752,0,Kansas Geological Survey / KCC,0
+KS,15-129-10379,TSMU 702-W,TSMU,702-W,OXY USA Inc.,129,Morton,TALOGA,37.012353,-101.842639,,,injection,plugged,plug,,,1982-10-15,1982-10-25,1992-09-02,4752,0,Kansas Geological Survey / KCC,0
 KS,15-129-10380,Hoopingarner 3-12,Hoopingarner,3-12,Graham-Michaelis Drilling Co.,129,Morton,TALOGA,37.012391,-101.83812,,,oil,plugged,plug,,1961-01-31,1961-01-28,1961-02-09,1992-09-01,4770,0,Kansas Geological Survey / KCC,0
 KS,15-129-10381,Hoopingarner 4-12,Hoopingarner,4-12,Graham-Michaelis Drilling Co.,129,Morton,TALOGA,37.016015,-101.838143,,,other,dry,plug,,1961-02-13,1961-02-20,1961-03-08,1961-02-21,4800,0,Kansas Geological Survey / KCC,0
 KS,15-129-10382,Hoopingarner 5-12,Hoopingarner,5-12,BEREXCO LLC,129,Morton,GREENWOOD GAS AREA,37.014049,-101.831027,,,gas,active,well,,1962-01-02,1961-12-29,1962-01-05,,3325,0,Kansas Geological Survey / KCC,0
@@ -913,7 +913,7 @@ KS,15-129-10426,Helen Krey 3,Helen Krey,3,Humble Oil and Refining Co.,129,Morton
 KS,15-129-10428,Lewis Heirs 1,Lewis Heirs,1,OXY USA Inc.,129,Morton,TALOGA,37.0196,-101.842685,,,oil,plugged,plug,,1963-09-10,1963-09-07,1963-10-03,1992-08-01,4825,0,Kansas Geological Survey / KCC,0
 KS,15-129-10429,Miller-Sharp 1,Miller-Sharp,1,Humble Oil and Refining Co.,129,Morton,TALOGA,37.008711,-101.847109,,,oil,active,well,,1962-04-17,1962-04-17,1962-05-01,,4819,0,Kansas Geological Survey / KCC,0
 KS,15-129-10430,Miller-Sharp 2,Miller-Sharp,2,Exxon Mobil Corporation,129,Morton,TALOGA,36.997838,-101.84703,,,gas,plugged,plug,,,1963-04-18,1963-05-23,1986-12-06,4910,0,Kansas Geological Survey / KCC,0
-KS,15-129-10431,TSMU 803,TSMU,803,OXY USA Inc.,129,Morton,TALOGA,37.005087,-101.847083,,,injection,plugged,plug,,1968-08-16,1968-08-22,1968-09-25,1992-09-08,4829,0,Kansas Geological Survey / KCC,0
+KS,15-129-10431,Miller-Sharp 3,Miller-Sharp,3,Humble Oil and Refining Co.,129,Morton,TALOGA,37.005086,-101.847083,,,other,dry,plug,,1963-07-16,1963-07-18,1963-07-27,1963-07-27,4830,0,Kansas Geological Survey / KCC,0
 KS,15-129-10432,LOUISE SANDERS 1,LOUISE SANDERS,1,HUMBLE OIL & REFINING,129,Morton,BERRYMAN,37.201752,-101.784907,,,other,dry,plug,,,1963-11-16,1963-11-29,1963-11-29,5337,0,Kansas Geological Survey / KCC,0
 KS,15-129-10433,"Zdanovich, Joe 1","Zdanovich, Joe",1,Humble Oil and Refining Co.,129,Morton,TONI-MIKE NORTHEAST,37.005176,-101.833578,,,oil_gas,active,well,,1962-06-15,1962-06-14,1962-07-19,,4815,0,Kansas Geological Survey / KCC,0
 KS,15-129-10434,SCHOOL LEASE (BUTTS) 1,SCHOOL LEASE (BUTTS),1,HYDRAULIC OIL,129,Morton,INTERSTATE,37.072751,-101.977296,,,other,dry,plug,,,1930-04-02,1931-09-03,,3460,0,Kansas Geological Survey / KCC,0
@@ -1004,7 +1004,7 @@ KS,15-129-10522,KANSAS 1-17,KANSAS,1-17,"Eiger Operating Company, LLC",129,Morto
 KS,15-129-10523,KANSAS 1-21,KANSAS,1-21,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.07955,-101.890175,,,gas,active,well,,,1998-09-04,1998-09-18,,3077,0,Kansas Geological Survey / KCC,0
 KS,15-129-10524,KANSAS 1-22,KANSAS,1-22,"Eiger Operating Company, LLC",129,Morton,GREENWOOD GAS AREA,37.073142,-101.977137,,,gas,active,well,,,1998-08-14,1998-08-23,,3000,0,Kansas Geological Survey / KCC,0
 KS,15-129-10525,Kansas 1-23,Kansas,1-23,"Eiger Operating Company, LLC",129,Morton,GREENWOOD GAS AREA,37.073722,-101.961816,,,gas,active,well,,,1955-06-29,1955-09-28,,3025,0,Kansas Geological Survey / KCC,0
-KS,15-129-10526,Kansas 1-24,Kansas,1-24,Anadarko Petroleum Corporation,129,Morton,GREENWOOD GAS AREA,37.078494,-101.949173,,,gas,plugged,plug,,,1998-08-10,1998-08-19,2000-06-23,3010,0,Kansas Geological Survey / KCC,0
+KS,15-129-10526,Kansas 1-24,Kansas,1-24,Anadarko Petroleum Corporation,129,Morton,GREENWOOD GAS AREA,37.079288,-101.949211,,,gas,active,well,,,1957-10-21,1958-01-15,,3010,0,Kansas Geological Survey / KCC,0
 KS,15-129-10527,Kansas 1-26,Kansas,1-26,PANHANDLE EASTERN PIPELINE CO.,129,Morton,GREENWOOD GAS AREA,37.061841,-101.961578,,,other,dry,plug,,,1955-07-24,1955-09-21,1955-09-24,3065,0,Kansas Geological Survey / KCC,0
 KS,15-129-10528,KU ENDOWMENT ASSOCIATION 1-6,KU ENDOWMENT ASSOCIATION,1-6,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.207603,-101.922767,,,gas,active,well,,,2001-03-29,2001-04-08,,3330,0,Kansas Geological Survey / KCC,0
 KS,15-129-10529,LAND BANK 2-34,LAND BANK,2-34,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.050453,-101.875964,,,gas,active,well,,,2001-04-19,2001-04-30,,3698,0,Kansas Geological Survey / KCC,0
@@ -1053,7 +1053,7 @@ KS,15-129-10578,WALSH 1,WALSH,1,SEARS H F,129,Morton,GREENWOOD GAS AREA,37.14707
 KS,15-129-10579,DAVIS UNIT 1,DAVIS UNIT,1,CNG Producing Company,129,Morton,GREENWOOD GAS AREA,37.181737,-101.976399,,,gas,plugged,plug,,,1954-08-27,1954-10-20,1986-04-27,3299,0,Kansas Geological Survey / KCC,0
 KS,15-129-10580,OBERLY 'B' 1,OBERLY 'B',1,MAPCO PRODUCTION CO.,129,Morton,GREENWOOD GAS AREA,37.173939,-102.0221,,,gas,plugged,plug,,,1954-09-30,1954-12-01,1981-12-07,3290,0,Kansas Geological Survey / KCC,0
 KS,15-129-10581,KANSAS CITY LIFE 2,KANSAS CITY LIFE,2,"Hartman Oil Co., Inc.",129,Morton,INTERSTATE,37.059734,-102.028951,,,oil,plugged,plug,,,1955-05-24,1955-08-24,2003-09-22,4540,0,Kansas Geological Survey / KCC,0
-KS,15-129-10582,INTERSTATE UNIT 55,INTERSTATE UNIT,55,Anadarko Petroleum Corporation,129,Morton,,37.063047,-102.02826,,,injection,plugged,plug,,,1965-10-12,1968-10-26,1971-12-10,4600,0,Kansas Geological Survey / KCC,0
+KS,15-129-10582,FRANK H. SCOTT 1,FRANK H. SCOTT,1,STANOLIND OIL & GAS,129,Morton,INTERSTATE,37.063047,-102.02826,,,other,dry,plug,,,1955-12-31,1956-01-18,1956-01-18,4600,0,Kansas Geological Survey / KCC,0
 KS,15-129-10583,USA Gas Unit 'D' 1,USA Gas Unit 'D',1,Dover Atwood Corp,129,Morton,GREENWOOD GAS AREA,37.057532,-102.012404,,,gas,active,orphan,,,1954-08-13,1954-09-05,,3152,0,Kansas Geological Survey / KCC,0
 KS,15-129-10584,TURNER 1-19,TURNER,1-19,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.077794,-101.820393,,,gas,active,well,,,2000-12-02,2000-12-29,,5180,0,Kansas Geological Survey / KCC,0
 KS,15-129-10585,DAVIS 1,DAVIS,1,"Davis, Sonia S",129,Morton,HUGOTON GAS AREA,37.18867,-101.768468,,,gas,active,well,,,1962-02-24,1962-04-24,,5457,0,Kansas Geological Survey / KCC,0
@@ -1108,14 +1108,14 @@ KS,15-129-20004,WILBURTON MORROW C SAND UNIT 1103,WILBURTON MORROW C SAND UNIT,1
 KS,15-129-20005,ROLL 'A' 2,ROLL 'A',2,CITIES SERVICE CO,129,Morton,INTERSTATE,37.062899,-102.001199,,,other,dry,plug,,,1967-03-23,1967-04-27,1967-07-26,1232,0,Kansas Geological Survey / KCC,0
 KS,15-129-20006,GOVERNMENT 2-20,GOVERNMENT,2-20,TEXAS OIL & GAS,129,Morton,GREENWOOD GAS AREA,37.168971,-101.798226,,,other,dry,plug,,,,1967-05-24,1967-05-24,5100,0,Kansas Geological Survey / KCC,0
 KS,15-129-20007,Welch 'C' 1,Welch 'C',1,Anadarko Petroleum Corporation,129,Morton,GREENWOOD GAS AREA,37.095988,-101.829775,,,other,dry,plug,,,1967-04-14,1967-04-28,1967-04-28,5395,0,Kansas Geological Survey / KCC,0
-KS,15-129-20008,WILLIAMS 1-34,WILLIAMS,1-34,Nadel and Gussman LLC,129,Morton,GREENWOOD,37.313317,-101.879282,,,gas,plugged,plug,,,2002-02-05,2002-03-08,2007-04-20,5150,0,Kansas Geological Survey / KCC,0
+KS,15-129-20008,WILLIAMS UNIT 1,WILLIAMS UNIT,1,Nadel and Gussman LLC,129,Morton,GREENWOOD GAS AREA,37.313382,-101.879027,,,other,dry,plug,,1967-05-26,1967-05-25,1967-06-09,1967-06-30,5150,0,Kansas Geological Survey / KCC,0
 KS,15-129-20009,SIDES 'A' 2,SIDES 'A',2,"Eiger Operating Company, LLC",129,Morton,,37.019859,-101.765717,,,gas,active,well,,1967-05-29,1967-06-24,1967-08-31,,5860,0,Kansas Geological Survey / KCC,0
 KS,15-129-20010,GOVERNMENT 1-9,GOVERNMENT,1-9,Coastal Oil & Gas Corporation,129,Morton,TALOGA NORTH,37.107498,-101.896368,,,gas,plugged,plug,,,1967-07-15,1967-08-02,1986-11-01,4990,0,Kansas Geological Survey / KCC,0
 KS,15-129-20011,Miller 'Z' 1,Miller 'Z',1,Cities Service Oil Co.,129,Morton,WILBURTON,37.01618,-101.747652,,,other,dry,plug,,1967-09-26,1967-10-17,1967-11-05,1967-11-05,6430,0,Kansas Geological Survey / KCC,0
 KS,15-129-20012,GOVERNMENT 1-A,GOVERNMENT,1-A,Scout Energy Management LLC,129,Morton,BERRYMAN,37.190728,-101.78145,,,oil,plugged,plug,,,1967-11-18,1968-06-06,2013-01-10,5100,0,Kansas Geological Survey / KCC,0
 KS,15-129-20013,WMSU 205-W,WMSU,205-W,Cities Service Oil Co.,129,Morton,WILBURTON,37.037954,-101.793115,,,injection,active,swd,,1967-10-31,1967-11-01,1968-01-25,,5164,0,Kansas Geological Survey / KCC,0
 KS,15-129-20014,WMSU 206-W,WMSU,206-W,OXY USA Inc.,129,Morton,WILBURTON,37.030815,-101.79127,,,injection,plugged,plug,,1967-10-31,1967-11-16,1968-01-31,2002-08-21,5128,0,Kansas Geological Survey / KCC,0
-KS,15-129-20015,PRITCHETT 1,PRITCHETT,1,"Powell, C.A., Jr.",129,Morton,,36.99766,-101.973444,,,injection,plugged,plug,,,,1988-01-01,1989-11-03,4731,0,Kansas Geological Survey / KCC,0
+KS,15-129-20015,"Pritchett, W. B. 1","Pritchett, W. B.",1,D. J. Stone Oil and Gas,129,Morton,ELKHART WEST,36.99766,-101.973444,,,oil,plugged,plug,,1967-11-02,1967-11-15,1967-12-22,1989-11-01,5128,0,Kansas Geological Survey / KCC,0
 KS,15-129-20016,"Wacker, E. 1","Wacker, E.",1,D. J. Stone Oil and Gas,129,Morton,ELKHART WEST,37.008539,-102.028168,,,oil,plugged,plug,,1967-11-02,1967-11-18,1967-11-28,1970-11-12,4710,0,Kansas Geological Survey / KCC,0
 KS,15-129-20017,M. Mangels Unit 2,M. Mangels Unit,2,"Eiger Operating Company, LLC",129,Morton,PANOMA,37.114319,-101.594038,,,swd,active,swd,,,2008-10-30,2008-11-07,,6579,0,Kansas Geological Survey / KCC,0
 KS,15-129-20018,ARMSTRONG 'B' 1,ARMSTRONG 'B',1,CITIES SERVICE CO,129,Morton,,37.219777,-101.816655,,,other,dry,plug,,,1967-11-25,1967-12-12,1967-12-15,5855,0,Kansas Geological Survey / KCC,0
@@ -1128,7 +1128,7 @@ KS,15-129-20024,Ralstin 1-24,Ralstin,1-24,Davis Drilling Co.,129,Morton,,37.0720
 KS,15-129-20025,JOHNS 1-3,JOHNS,1-3,Extreme Energy Co,129,Morton,RICHFIELD,37.290748,-101.760188,,,gas,active,well,,,1968-06-04,1968-06-16,,5315,0,Kansas Geological Survey / KCC,0
 KS,15-129-20026,BAUGHMAN 1,BAUGHMAN,1,THOMAS PETROLEUM,129,Morton,BORTH,37.19071,-101.820954,,,other,dry,plug,,,1968-08-20,1968-09-03,1968-09-04,5450,0,Kansas Geological Survey / KCC,0
 KS,15-129-20027,MILLEMON 2-27 SWD,MILLEMON,2-27 SWD,APX Corporation,129,Morton,HUGOTON GAS AREA,37.058247,-101.650067,,,swd,plugged,plug,,,1968-08-28,1968-09-17,1987-09-22,1390,0,Kansas Geological Survey / KCC,0
-KS,15-129-20028,BARKER 2-27,BARKER,2-27,"Eiger Operating Company, LLC",129,Morton,,37.145451,-101.772718,,,swd,active,swd,,,2021-08-16,2021-08-17,,1256,0,Kansas Geological Survey / KCC,0
+KS,15-129-20028,BARKER 2-27,BARKER,2-27,"Eiger Operating Company, LLC",129,Morton,,37.14544,-101.772728,,,swd,active,swd,,,2021-08-16,2021-08-17,,1256,0,Kansas Geological Survey / KCC,0
 KS,15-129-20029,"Pritchett, W. B. 2","Pritchett, W. B.",2,D J STONE OIL & GAS OPERATINS,129,Morton,ELKHART WEST,37.00128,-101.97358,,,oil,plugged,plug,,1968-09-09,1968-09-08,1968-09-17,1989-10-30,4420,0,Kansas Geological Survey / KCC,0
 KS,15-129-20030,ARMSTRONG UNIT 1-2,ARMSTRONG UNIT,1-2,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.09408,-101.57173,,,gas,inactive,well,,,1968-10-05,1968-10-29,,2800,0,Kansas Geological Survey / KCC,0
 KS,15-129-20031,Federal Land Bank 1,Federal Land Bank,1,"Powell, C.A., Jr.",129,Morton,ELKHART WEST,37.004796,-101.97823,,,gas,plugged,plug,,1968-11-06,1968-11-13,1969-03-25,1989-11-17,4450,0,Kansas Geological Survey / KCC,0
@@ -1276,7 +1276,7 @@ KS,15-129-20175,Sleeper 'A' 1,Sleeper 'A',1,Cities Service Oil Co.,129,Morton,,3
 KS,15-129-20176,HAYWARD 'F' 1,HAYWARD 'F',1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.152821,-101.632428,,,gas,active,well,,,1975-01-09,1975-02-24,,2860,0,Kansas Geological Survey / KCC,0
 KS,15-129-20177,FITHIAN 'A' 1,FITHIAN 'A',1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.167156,-101.632489,,,gas,inactive,well,,,1975-01-17,1975-02-25,,2830,0,Kansas Geological Survey / KCC,0
 KS,15-129-20178,E. HAYWARD 1,E. HAYWARD,1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.181655,-101.614298,,,gas,inactive,well,,,1975-01-23,1975-05-30,,2840,0,Kansas Geological Survey / KCC,0
-KS,15-129-20179,G. LOW 1 (SWD),G. LOW,1 (SWD),"Merit Energy Company, LLC",129,Morton,,37.209078,-101.711976,,,swd,plugged,plug,,,,,2012-05-16,5450,0,Kansas Geological Survey / KCC,0
+KS,15-129-20179,G. LOW 1,G. LOW,1,Anadarko Petroleum Corporation,129,Morton,SANTA FE TRAIL,37.20896,-101.712262,,,other,dry,plug,,,1975-02-01,1975-02-18,,5450,0,Kansas Geological Survey / KCC,0
 KS,15-129-20180,Pritchett 'C' 1,Pritchett 'C',1,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.001398,-101.978646,,,gas,active,well,,,2000-08-18,2000-08-31,,4355,0,Kansas Geological Survey / KCC,0
 KS,15-129-20181,F. TUCKER 1,F. TUCKER,1,"Bear Petroleum, LLC",129,Morton,SANTA FE TRAIL,37.201712,-101.712133,,,gas,active,well,,,1975-06-25,1975-07-25,,5435,0,Kansas Geological Survey / KCC,0
 KS,15-129-20182,NORDLING UNIT 1,NORDLING UNIT,1,"Lowry Exploration, Inc.",129,Morton,WILBURTON,37.058092,-101.768244,,,gas,plugged,plug,,,1975-02-18,1975-02-26,1996-07-17,3255,0,Kansas Geological Survey / KCC,0
@@ -1286,7 +1286,7 @@ KS,15-129-20185,Boehm 23,Boehm,23,"Colorado Interstate Gas Co., LLC",129,Morton,
 KS,15-129-20186,BOEHM 22,BOEHM,22,"Colorado Interstate Gas Co., LLC",129,Morton,BOEHM,37.190105,-101.864617,,,injection,active,swd,,,1994-06-22,1994-06-24,,4953,0,Kansas Geological Survey / KCC,0
 KS,15-129-20187,BOEHM 29,BOEHM,29,"Colorado Interstate Gas Co., LLC",129,Morton,BOEHM,37.179039,-101.881443,,,injection,plugged,plug,,,1975-04-03,1975-06-06,2005-12-27,5000,0,Kansas Geological Survey / KCC,0
 KS,15-129-20188,A. KREY 1,A. KREY,1,"Merit Energy Company, LLC",129,Morton,PANOMA GAS AREA,37.20896,-101.703201,,,gas,plugged,plug,,,1975-04-04,1975-07-01,2015-10-30,5433,0,Kansas Geological Survey / KCC,0
-KS,15-129-20189,BOEHM 24,BOEHM,24,"Colorado Interstate Gas Co., LLC",129,Morton,,37.186117,-101.860935,,,unknown,inactive,well,,,2020-06-17,2020-07-01,,4797,0,Kansas Geological Survey / KCC,0
+KS,15-129-20189,BOEHM 24,BOEHM,24,"Colorado Interstate Gas Co., LLC",129,Morton,BOEHM,37.186117,-101.860935,,,injection,active,swd,,,1989-09-18,1989-09-22,,4965,0,Kansas Geological Survey / KCC,0
 KS,15-129-20190,BOEHM 25,BOEHM,25,"Colorado Interstate Gas Co., LLC",129,Morton,BOEHM,37.199064,-101.874372,,,test,inactive,well,,,2005-11-07,2005-11-08,,5010,0,Kansas Geological Survey / KCC,0
 KS,15-129-20191,BOEHM 26,BOEHM,26,"Colorado Interstate Gas Co., LLC",129,Morton,BOEHM,37.184476,-101.86449,,,unknown,unknown,oth,,,1975-08-05,1975-09-17,,4951,0,Kansas Geological Survey / KCC,0
 KS,15-129-20192,BOEHM 27,BOEHM,27,"Colorado Interstate Gas Co., LLC",129,Morton,,37.174189,-101.864177,,,injection,active,swd,,,1975-08-28,1975-09-27,,5010,0,Kansas Geological Survey / KCC,0
@@ -1304,7 +1304,7 @@ KS,15-129-20203,WERHAHN Gas Unit 2,WERHAHN Gas Unit,2,"Eiger Operating Company, 
 KS,15-129-20204,LUTZ Gas Unit 'A' 2,LUTZ Gas Unit 'A',2,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.337409,-101.632869,,,gas,inactive,well,,,1975-06-08,1975-07-22,,2818,0,Kansas Geological Survey / KCC,0
 KS,15-129-20205,Holcomb 'B' 1,Holcomb 'B',1,"Eiger Operating Company, LLC",129,Morton,PANOMA,37.159711,-101.668799,,,gas,active,well,,,2006-06-06,2006-06-16,,2765,0,Kansas Geological Survey / KCC,0
 KS,15-129-20206,HONOUR 'A' 1,HONOUR 'A',1,Anadarko Production Company,129,Morton,CIMARRON VALLEY,37.150705,-101.725311,,,other,dry,plug,,,1975-06-18,1976-06-09,1976-06-09,5812,0,Kansas Geological Survey / KCC,0
-KS,15-129-20207,BLOUT 1,BLOUT,1,Canaday Oil Corporation,129,Morton,GREENWOOD GAS AREA,37.130469,-101.994617,,,gas,inactive,well,,,1975-06-25,1975-08-27,,3500,0,Kansas Geological Survey / KCC,0
+KS,15-129-20207,BLOUT 1,BLOUT,1,MAG Exploration LLC,129,Morton,GREENWOOD GAS AREA,37.130469,-101.994617,,,gas,inactive,well,,,1975-06-25,1975-08-27,,3500,0,Kansas Geological Survey / KCC,0
 KS,15-129-20208,Myers Gas Unit 2,Myers Gas Unit,2,AMOCO PRODUCTION CO.,129,Morton,PANOMA GAS AREA,37.236459,-101.687269,,,other,dry,plug,,,1975-06-25,1975-06-27,1975-07-18,671,0,Kansas Geological Survey / KCC,0
 KS,15-129-20209,DOLLIE THOMPSON UNT 1,DOLLIE THOMPSON UNT,1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.094446,-101.587607,,,gas,active,well,,,1975-07-12,1975-08-25,,3050,0,Kansas Geological Survey / KCC,0
 KS,15-129-20210,Myers Gas Unit 'A' 2,Myers Gas Unit 'A',2,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.240139,-101.691913,,,gas,active,well,,,1975-06-27,1975-08-05,,3000,0,Kansas Geological Survey / KCC,0
@@ -1366,7 +1366,7 @@ KS,15-129-20267,USA LOW 'E' 5,USA LOW 'E',5,Anadarko Petroleum Corporation,129,M
 KS,15-129-20268,EAGLEY 'B' 1,EAGLEY 'B',1,Anadarko Production Company,129,Morton,Wildecat,37.165274,-101.74382,,,gas,plugged,plug,,,1976-08-14,1976-10-27,1978-06-28,5682,0,Kansas Geological Survey / KCC,0
 KS,15-129-20269,G. L. HAYWARD 'B' 2,G. L. HAYWARD 'B',2,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.308164,-101.632951,,,gas,active,well,,,1976-08-25,1976-11-03,,2894,0,Kansas Geological Survey / KCC,0
 KS,15-129-20270,NORTHCUTT Gas Unit 'B' 2,NORTHCUTT Gas Unit 'B',2,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.351682,-101.633234,,,gas,active,well,,,1976-08-19,1976-10-25,,2931,0,Kansas Geological Survey / KCC,0
-KS,15-129-20271,THUROW 'A' 1-H,THUROW 'A',1-H,Anadarko Petroleum Corporation,129,Morton,HUGOTON GAS AREA,37.203439,-101.743879,,,gas,plugged,plug,,1996-05-07,1996-05-07,1996-07-18,2000-05-09,3078,0,Kansas Geological Survey / KCC,0
+KS,15-129-20271,THUROW 'A' 1,THUROW 'A',1,Anadarko Petroleum Corporation,129,Morton,RICHFIELD,37.203439,-101.743879,,,gas,active,well,,,1976-09-03,1976-10-20,,3078,0,Kansas Geological Survey / KCC,0
 KS,15-129-20272,JONES 'C' 1,JONES 'C',1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.203625,-101.688371,,,gas,inactive,well,,,1976-09-12,1976-12-28,,2716,0,Kansas Geological Survey / KCC,0
 KS,15-129-20273,ARMSTRONG 2-16,ARMSTRONG,2-16,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.094177,-101.559978,,,gas,active,well,,,1976-09-19,1976-10-15,,3090,0,Kansas Geological Survey / KCC,0
 KS,15-129-20275,ATKINSON Gas Unit 'B' 2,ATKINSON Gas Unit 'B',2,BP America Production Company,129,Morton,PANOMA GAS AREA,37.3558,-101.651458,,,gas,plugged,plug,,,1976-09-20,1976-11-09,2011-04-11,2868,0,Kansas Geological Survey / KCC,0
@@ -1504,7 +1504,7 @@ KS,15-129-20411,E. D. THOMPSON UNIT 1,E. D. THOMPSON UNIT,1,MOBIL OIL,129,Morton
 KS,15-129-20412,M. E. ELY 1,M. E. ELY,1,KRM PETROLEUM CORPORATION,129,Morton,GREENWOOD GAS AREA,37.281536,-101.826064,,,gas,plugged,plug,,,1979-10-22,1979-10-28,1980-08-18,3423,0,Kansas Geological Survey / KCC,0
 KS,15-129-20413,W. J. LIGHT 1-18,W. J. LIGHT,1-18,TIDEWAY OIL PROGRAMS,129,Morton,HUGOTON GAS AREA,37.34863,-101.715226,,,other,dry,plug,,,1979-11-01,1979-11-06,1980-07-11,2650,0,Kansas Geological Survey / KCC,0
 KS,15-129-20414,"Barnhardt, Martha J. 1-24","Barnhardt, Martha J.",1-24,"Tideway Oil Programs, Inc.",129,Morton,HUGOTON GAS AREA,37.341446,-101.723882,,,other,dry,plug,,1979-10-18,1979-11-09,1979-11-13,1980-12-23,2650,0,Kansas Geological Survey / KCC,0
-KS,15-129-20415,ROSSON 1-19,ROSSON,1-19,Midwestern Exploration Company,129,Morton,SPARKS,37.344248,-101.817765,,,gas,plugged,plug,,,1991-10-05,1991-10-10,1998-02-24,5290,0,Kansas Geological Survey / KCC,0
+KS,15-129-20415,ROSSON 1-19,ROSSON,1-19,Midwestern Exploration Company,129,Morton,SPARKS,37.344248,-101.817765,,,gas,active,well,,1979-10-22,1980-02-26,1980-03-11,,5290,0,Kansas Geological Survey / KCC,0
 KS,15-129-20416,Moore 'C' 2,Moore 'C',2,Anadarko Production Co.,129,Morton,INTERSTATE,37.028611,-102.003294,,,other,dry,plug,,1979-10-23,1979-11-02,1981-06-19,1981-06-19,4850,0,Kansas Geological Survey / KCC,0
 KS,15-129-20417,HARRISON 'A' 1,HARRISON 'A',1,"BONANZA PETROLEUM, INC.",129,Morton,RICHFIELD WEST,37.277928,-101.830102,,,injection,plugged,plug,,,1980-02-14,1980-03-05,1980-03-05,5340,0,Kansas Geological Survey / KCC,0
 KS,15-129-20418,Interstate 'D' 4,Interstate 'D',4,Anadarko Production Co.,129,Morton,INTERSTATE,37.110298,-102.005756,,,other,dry,plug,,,1979-12-03,1979-12-19,1979-12-19,5150,0,Kansas Geological Survey / KCC,0
@@ -1531,7 +1531,7 @@ KS,15-129-20442,RENFREW 'B' 2,RENFREW 'B',2,"Eiger Operating Company, LLC",129,M
 KS,15-129-20443,SIPES 1-5,SIPES,1-5,BEREN CORP,129,Morton,SPARKS WEST,37.387361,-102.013628,,,other,dry,plug,,,1980-05-25,1980-06-10,1980-06-30,5580,0,Kansas Geological Survey / KCC,0
 KS,15-129-20444,MORGAN 'E' 1,MORGAN 'E',1,Anadarko Petroleum Corporation,129,Morton,KINSLER SOUTH,37.195234,-101.587249,,,gas,active,well,,,,1980-11-17,,6380,0,Kansas Geological Survey / KCC,0
 KS,15-129-20445,KNELLER 'C' 1,KNELLER 'C',1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.152815,-101.695981,,,gas,active,well,,,1980-07-08,1980-09-12,,2720,0,Kansas Geological Survey / KCC,0
-KS,15-129-20446,JACKSON 1,JACKSON,1,OXY USA Inc.,129,Morton,INTERSTATE NORTH,37.130438,-102.037735,,,gas,plugged,plug,,,1988-04-12,1988-05-24,1992-09-15,4700,0,Kansas Geological Survey / KCC,0
+KS,15-129-20446,JACKSON 1,JACKSON,1,FERGUSON O&G,129,Morton,INTERSTATE NORTH,37.130438,-102.037735,,,other,dry,plug,,,1980-07-09,1980-07-19,1980-07-19,5030,0,Kansas Geological Survey / KCC,0
 KS,15-129-20447,SIMMONS 'E' 1,SIMMONS 'E',1,Anadarko Production Company,129,Morton,PANOMA GAS AREA,37.163173,-101.705113,,,gas,plugged,plug,,,1980-07-13,1980-09-10,1983-09-12,2655,0,Kansas Geological Survey / KCC,0
 KS,15-129-20448,Gregg 'D' 1,Gregg 'D',1,"HG Oil Holdings, LLC",129,Morton,TALOGA NORTHEAST,37.102379,-101.821993,,,gas,active,well,,,1980-07-20,1981-03-01,,5317,0,Kansas Geological Survey / KCC,0
 KS,15-129-20449,HARMON 'B' 1,HARMON 'B',1,"Merit Energy Company, LLC",129,Morton,WINTER NORTH,37.174824,-101.944149,,,oil,plugged,plug,,,1980-07-21,1980-08-10,2022-06-27,5025,0,Kansas Geological Survey / KCC,0
@@ -1564,7 +1564,7 @@ KS,15-129-20477,US GOVERNMENT 'C' 1,US GOVERNMENT 'C',1,"Eiger Operating Company
 KS,15-129-20478,Hoeme 'A' 1,Hoeme 'A',1,Anadarko Petroleum Corporation,129,Morton,PANOMA GAS AREA,37.039063,-101.559849,,,other,dry,plug,,1980-09-18,1980-11-05,1980-11-07,1980-11-07,1732,0,Kansas Geological Survey / KCC,0
 KS,15-129-20479,Harmon 'A' 4,Harmon 'A',4,"Eiger Operating Company, LLC",129,Morton,WINTER NORTH,37.172441,-101.942565,,,gas,active,well,,,2011-04-06,2011-05-17,,5030,0,Kansas Geological Survey / KCC,0
 KS,15-129-20480,LENDCUT 1,LENDCUT,1,"Reserve Pipeline, Inc.",129,Morton,INTERSTATE,37.067194,-102.005193,,,gas,plugged,plug,,,1980-09-25,1980-10-12,1999-10-21,1191,0,Kansas Geological Survey / KCC,0
-KS,15-129-20481,HARMON 'A' 3,HARMON 'A',3,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.172432,-101.94694,,,gas,inactive,well,,,2000-10-17,2000-10-31,,5000,0,Kansas Geological Survey / KCC,0
+KS,15-129-20481,HARMON 'A' 3,HARMON 'A',3,"Eiger Operating Company, LLC",129,Morton,GREENWOOD,37.17235,-101.947058,,,gas,active,well,,,2000-10-17,2000-10-31,,5000,0,Kansas Geological Survey / KCC,0
 KS,15-129-20482,KNELLER Gas Unit 'E' 1,KNELLER Gas Unit 'E',1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.13793,-101.711135,,,gas,active,well,,,1980-09-30,1980-11-05,,2785,0,Kansas Geological Survey / KCC,0
 KS,15-129-20483,KNELLER 'F' 1,KNELLER 'F',1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.138146,-101.69192,,,gas,active,well,,,1980-10-25,1980-12-17,,2780,0,Kansas Geological Survey / KCC,0
 KS,15-129-20484,Haar 'E' 1,Haar 'E',1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.014137,-101.564188,,,gas,active,well,,1980-10-15,1980-11-09,1980-12-04,,3100,0,Kansas Geological Survey / KCC,0
@@ -1674,7 +1674,7 @@ KS,15-129-20594,HAYWARD 'I' 2,HAYWARD 'I',2,Anadarko Petroleum Corporation,129,M
 KS,15-129-20595,HARMON 'B' 3,HARMON 'B',3,"Eiger Operating Company, LLC",129,Morton,WINTER NORTH,37.172005,-101.938102,,,oil,active,well,,,1981-12-18,1982-03-29,,4750,0,Kansas Geological Survey / KCC,0
 KS,15-129-20596,SANTA FE 'C' 2,SANTA FE 'C',2,"Eiger Operating Company, LLC",129,Morton,TALOGA NORTH,37.09579,-101.896506,,,swd,active,swd,,,,1984-08-21,,4755,0,Kansas Geological Survey / KCC,0
 KS,15-129-20597,Turner 1,Turner,1,Kimbark Oil and Gas Co.,129,Morton,ELKHART,37.015071,-101.922899,,,other,dry,plug,,1981-11-30,1982-01-31,1982-02-06,1982-02-06,3210,0,Kansas Geological Survey / KCC,0
-KS,15-129-20598,CHEROKEE 'D' 1,CHEROKEE 'D',1,Anadarko Petroleum Corp.,129,Morton,,37.12157,-101.789098,,,unknown,unknown,oth,,,2002-10-01,2002-10-10,,5162,0,Kansas Geological Survey / KCC,0
+KS,15-129-20598,CHEROKEE 'D' 1,CHEROKEE 'D',1,Anadarko Petroleum Corporation,129,Morton,WILBURTON NORTHWEST,37.121682,-101.788859,,,oil,active,well,,,1982-01-03,1982-03-25,,5162,0,Kansas Geological Survey / KCC,0
 KS,15-129-20599,FITZGERALD A 1,FITZGERALD A,1,"Eiger Operating Company, LLC",129,Morton,,37.007158,-101.582416,,,gas,active,well,,,2017-10-12,2017-11-08,,3080,0,Kansas Geological Survey / KCC,0
 KS,15-129-20600,GODDARD 'B' 2,GODDARD 'B',2,Anadarko Production Co.,129,Morton,TALOGA NORTHEAST,37.114018,-101.825567,,,other,dry,plug,,,1981-12-18,1982-01-01,1982-01-01,5160,0,Kansas Geological Survey / KCC,0
 KS,15-129-20601,Haar 'G' 1,Haar 'G',1,"Eiger Operating Company, LLC",129,Morton,PANOMA GAS AREA,37.013977,-101.587288,,,gas,active,well,,1981-12-01,1981-12-21,1982-03-10,,3070,0,Kansas Geological Survey / KCC,0
@@ -1773,7 +1773,7 @@ KS,15-129-20697,HANKE 1,HANKE,1,Amoco Production Co.,129,Morton,KINSLER,37.33965
 KS,15-129-20698,TEXACO 2,TEXACO,2,BP America Production Company,129,Morton,KINSLER,37.328663,-101.676311,,,other,dry,plug,,,1984-04-27,1984-06-25,1984-06-30,5600,0,Kansas Geological Survey / KCC,0
 KS,15-129-20699,BERRYMAN RICHFIELD UNIT 4-3,BERRYMAN RICHFIELD UNIT,4-3,Scout Energy Management LLC,129,Morton,RICHFIELD,37.2225,-101.770017,,,oil,plugged,plug,,,1984-06-06,1984-07-13,2015-01-15,5104,0,Kansas Geological Survey / KCC,0
 KS,15-129-20700,BERRYMAN RICHFIELD UNIT 10-2,BERRYMAN RICHFIELD UNIT,10-2,Impetro NonOp LLC,129,Morton,RICHFIELD,37.216163,-101.766714,,,oil,active,well,,,1984-06-19,1984-08-31,,5100,0,Kansas Geological Survey / KCC,0
-KS,15-129-20701,BERRYMAN RICHFIELD UNIT 11-2,BERRYMAN RICHFIELD UNIT,11-2,Scout Energy Management LLC,129,Morton,RICHFIELD,37.209,-101.766259,,,oil,plugged,plug,,,,,2017-04-13,5125,0,Kansas Geological Survey / KCC,0
+KS,15-129-20701,BERRYMAN RICHFIELD UNIT 11-2,BERRYMAN RICHFIELD UNIT,11-2,Scout Energy Management LLC,129,Morton,BERRYMAN-RITCHFIELD,37.209,-101.766259,,,injection,active,swd,,,1984-06-30,1984-11-01,,5125,0,Kansas Geological Survey / KCC,0
 KS,15-129-20702,JOHNS or JOHN-SPARKS EAST 1 1-4,JOHNS or JOHN-SPARKS EAST 1,1-4,"Norstar Petroleum, Inc.",129,Morton,BEAUCHAMP SOUTHWEST,37.386999,-101.789622,,,gas,plugged,plug,,1984-04-16,1984-06-27,1984-08-07,2014-12-18,5579,0,Kansas Geological Survey / KCC,0
 KS,15-129-20703,WITCHER 'C' 1,WITCHER 'C',1,OXY USA Inc.,129,Morton,WINTER,37.154209,-101.93402,,,oil,plugged,plug,,,1984-04-23,1984-06-09,1989-12-06,5050,0,Kansas Geological Survey / KCC,0
 KS,15-129-20704,SIPES LAND AND CATTLE CO HUME 1-A,SIPES LAND AND CATTLE CO HUME,1-A,Mustang Oil and Gas Corp.,129,Morton,,37.38737,-101.975029,,,other,dry,plug,,,1984-05-11,1984-05-23,1984-05-31,5600,0,Kansas Geological Survey / KCC,0
@@ -1844,7 +1844,7 @@ KS,15-129-20771,HART 'A' 2,HART 'A',2,CITIES SERVICE CO,129,Morton,WIDCAT,37.165
 KS,15-129-20772,KMU 10-1,KMU,10-1,"Enterra Resources, LLC",129,Morton,,37.332009,-101.721677,,,injection,active,swd,,,2026-06-18,2026-06-29,,5575,0,Kansas Geological Survey / KCC,1
 KS,15-129-20774,KMU 8-3,KMU,8-3,"Enterra Resources, LLC",129,Morton,,37.33245,-101.716977,,,injection,active,swd,,,2024-10-14,2024-10-14,,5650,0,Kansas Geological Survey / KCC,1
 KS,15-129-20775,MCCLAIN 'A' 1,MCCLAIN 'A',1,"Hawkins Oil and Gas, Inc.",129,Morton,TALOGA NORTH,37.13143,-101.896466,,,gas,active,well,,,1985-10-19,1985-12-24,,5000,0,Kansas Geological Survey / KCC,0
-KS,15-129-20776,JOHNS 25-1,JOHNS,25-1,"Huber, J.M. Corporation",129,Morton,Kinsler,37.329221,-101.726116,,,oil_gas,active,well,,1985-10-18,1985-10-28,1985-12-24,,5700,0,Kansas Geological Survey / KCC,0
+KS,15-129-20776,KMU 15-1,KMU,15-1,"Enterra Resources, LLC",129,Morton,,37.329221,-101.726116,,,oil_gas,active,well,,,1997-05-08,1997-05-08,,5700,0,Kansas Geological Survey / KCC,0
 KS,15-129-20777,MANGELS 'B' 1,MANGELS 'B',1,Anadarko Petroleum Corporation,129,Morton,SANDY LOAM PROSPE,37.154415,-101.662235,,,other,dry,plug,,,1985-11-05,1985-11-17,1985-11-17,6210,0,Kansas Geological Survey / KCC,0
 KS,15-129-20780,BOYD 1-33,BOYD,1-33,"Oil Producers, Inc. of Kansas",129,Morton,SPARKS SOUTHWEST,37.312651,-101.896118,,,gas,plugged,plug,,1985-11-01,1985-11-13,1986-01-20,2009-02-25,5400,0,Kansas Geological Survey / KCC,0
 KS,15-129-20781,Randall McComb 24-1,Randall McComb,24-1,"Huber, J.M. Corporation",129,Morton,PATSY,37.344232,-101.736561,,,oil,active,well,,1985-11-07,1985-11-12,1986-01-15,,5550,0,Kansas Geological Survey / KCC,0
@@ -1889,7 +1889,7 @@ KS,15-129-20821,GOVERNMENT 2-9,GOVERNMENT,2-9,"Eiger Operating Company, LLC",129
 KS,15-129-20822,WEBB 1-27,WEBB,1-27,Barnes Hugton Corporation,129,Morton,WILBURTON,37.056272,-101.770522,,,other,dry,plug,,,1986-07-22,1986-08-06,1986-08-06,5650,0,Kansas Geological Survey / KCC,0
 KS,15-129-20823,CENTRAL LIFE A-1,CENTRAL LIFE,A-1,Anadarko Petroleum Corp.,129,Morton,TALOGA,37.041425,-101.874519,,,other,dry,plug,,,1986-08-29,1986-09-09,1986-09-10,4900,0,Kansas Geological Survey / KCC,0
 KS,15-129-20824,SNEAD 'A' 1,SNEAD 'A',1,OXY USA Inc.,129,Morton,TALOGA,37.059581,-101.839589,,,other,dry,plug,,,1986-09-03,1986-09-13,1986-09-13,5090,0,Kansas Geological Survey / KCC,0
-KS,15-129-20825,JOHNS 25-2,JOHNS,25-2,"Enterra Resources, LLC",129,Morton,Kinsler,37.32155,-101.730777,,,gas,active,well,,1986-09-12,1986-09-24,1986-11-07,,5700,0,Kansas Geological Survey / KCC,0
+KS,15-129-20825,JOHNS 25-2,JOHNS,25-2,"Enterra Resources, LLC",129,Morton,Kinsler,37.32155,-101.730777,,,oil_gas,active,well,,1986-09-12,1986-09-24,1986-11-07,,5700,0,Kansas Geological Survey / KCC,0
 KS,15-129-20826,PEARL 1-17,PEARL,1-17,"Hawkins Oil and Gas, Inc.",129,Morton,,37.260923,-101.903755,,,other,dry,plug,,,1986-10-16,1986-10-26,1986-10-26,5469,0,Kansas Geological Survey / KCC,0
 KS,15-129-20827,A. H. H. 23-1,A. H. H.,23-1,J. M. Huber Corp.,129,Morton,PATSY,37.332495,-101.738731,,,other,dry,plug,,1986-09-29,1986-10-07,1986-10-15,1986-10-15,5500,0,Kansas Geological Survey / KCC,0
 KS,15-129-20828,SCOTT A 2-20,SCOTT A,2-20,"Weinkauf Petroleum, Inc.",129,Morton,REYER,37.252427,-102.009918,,,injection,active,swd,,,2005-04-22,2018-09-25,,4866,0,Kansas Geological Survey / KCC,0
@@ -1921,7 +1921,7 @@ KS,15-129-20856,MORGAN 'B' 3,MORGAN 'B',3,"Eiger Operating Company, LLC",129,Mor
 KS,15-129-20858,WIKER 'A' 2,WIKER 'A',2,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.072849,-101.677039,,,gas,active,well,,,1987-05-10,1988-03-15,,2817,0,Kansas Geological Survey / KCC,0
 KS,15-129-20859,Hall 'P' 2,Hall 'P',2,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.036549,-101.704509,,,gas,active,well,,,1987-07-16,1987-10-15,,2800,0,Kansas Geological Survey / KCC,0
 KS,15-129-20862,Rowland 'A' 2,Rowland 'A',2,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.036412,-101.722536,,,gas,active,well,,,1987-07-12,1987-10-15,,2730,0,Kansas Geological Survey / KCC,0
-KS,15-129-20863,MOORE 1-35,MOORE,1-35,Midwestern Exploration Company,129,Morton,KINSLER WEST,37.314442,-101.748865,,,gas,active,well,,,1993-09-03,1993-09-03,,5600,0,Kansas Geological Survey / KCC,0
+KS,15-129-20863,MOORE 1-35,MOORE,1-35,Midwestern Exploration Company,129,Morton,KINSLER,37.314442,-101.748865,,,gas,active,well,,1987-04-06,1987-05-13,1987-06-23,,5600,0,Kansas Geological Survey / KCC,0
 KS,15-129-20864,NEILL 'C' 2,NEILL 'C',2,OXY USA Inc.,129,Morton,TURMORROW,37.19052,-102.033366,,,other,dry,plug,,,1987-04-20,1987-04-30,1987-04-30,5100,0,Kansas Geological Survey / KCC,0
 KS,15-129-20865,Haar 'E' 2-H,Haar 'E',2-H,Anadarko Petroleum Corporation,129,Morton,HUGOTON GAS AREA,37.013762,-101.569207,,,gas,active,well,,1987-04-21,1987-04-23,1987-05-09,,6840,0,Kansas Geological Survey / KCC,0
 KS,15-129-20866,J. F. Schroeder Gas Unit 2,J. F. Schroeder Gas Unit,2,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.007054,-101.668521,,,gas,inactive,well,,1987-05-04,1987-06-23,1987-07-17,,2750,0,Kansas Geological Survey / KCC,0
@@ -1968,7 +1968,7 @@ KS,15-129-20908,Daniels Gas Unit 'A' 3-HI,Daniels Gas Unit 'A',3-HI,"Eiger Opera
 KS,15-129-20909,ST JOAN OF ARC 35-11,ST JOAN OF ARC,35-11,"Brown, Tom, Inc.",129,Morton,INTERSTATE,37.05059,-101.967306,,,other,dry,plug,,,1988-07-16,1988-12-28,1988-12-28,4680,0,Kansas Geological Survey / KCC,0
 KS,15-129-20910,THOMPSON 'G' 2,THOMPSON 'G',2,OXY USA Inc.,129,Morton,TALOGA,37.056846,-101.842946,,,other,dry,plug,,,1988-04-21,1988-04-29,1988-04-29,5081,0,Kansas Geological Survey / KCC,0
 KS,15-129-20911,ISRAEL 'A' 3,ISRAEL 'A',3,"Eiger Operating Company, LLC",129,Morton,KINSLER EAST,37.292058,-101.569875,,,oil,active,well,,,1988-06-07,1988-12-23,,6278,0,Kansas Geological Survey / KCC,0
-KS,15-129-20912,Mitchell 'D' 1,Mitchell 'D',1,"Enterra Resources, LLC",129,Morton,Kinsler,37.315189,-101.729495,,,gas,active,well,,,1994-02-22,1994-03-01,,5400,0,Kansas Geological Survey / KCC,0
+KS,15-129-20912,Mitchell 'D' 1,Mitchell 'D',1,"Enterra Resources, LLC",129,Morton,Kinsler,37.315189,-101.729495,,,oil_gas,active,well,,,1994-02-22,1994-03-01,,5400,0,Kansas Geological Survey / KCC,0
 KS,15-129-20913,RENSHAW Gas Unit 'A' 3,RENSHAW Gas Unit 'A',3,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.246482,-101.560237,,,gas,active,well,,,1988-06-25,1989-02-16,,2788,0,Kansas Geological Survey / KCC,0
 KS,15-129-20914,Light 'Q' 1-H,Light 'Q',1-H,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.217705,-101.565318,,,gas,active,well,,,1988-06-21,1988-10-30,,2810,0,Kansas Geological Survey / KCC,0
 KS,15-129-20915,BREEDING 1-22,BREEDING,1-22,Marlin Oil Corporation,129,Morton,WINTER NORTHEAST,37.179738,-101.911378,,,gas,plugged,plug,,,1988-07-05,1988-07-27,2017-09-01,5402,0,Kansas Geological Survey / KCC,0
@@ -2006,7 +2006,7 @@ KS,15-129-20946,WILLIAMS 4-2,WILLIAMS,4-2,"Enterra Resources, LLC",129,Morton,WI
 KS,15-129-20947,MCCALIP 'A' 1-H,MCCALIP 'A',1-H,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.091247,-101.556758,,,gas,active,well,,1990-05-11,1990-05-30,1990-06-15,,7000,0,Kansas Geological Survey / KCC,0
 KS,15-129-20948,BENNETT 'D' 1-H,BENNETT 'D',1-H,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.072657,-101.586988,,,gas,active,well,,,1989-06-01,1989-12-29,,6955,0,Kansas Geological Survey / KCC,0
 KS,15-129-20949,Seru 12-1,Seru,12-1,"HG Oil Holdings, LLC",129,Morton,STIRRUP,37.20442,-101.641399,,,injection,active,swd,,,2003-04-28,2003-05-06,,5900,0,Kansas Geological Survey / KCC,0
-KS,15-129-20950,MILLEMON B 1,MILLEMON B,1,Anadarko Petroleum Corporation,129,Morton,,37.02704,-101.59638,,,gas,plugged,plug,,,1990-09-18,1990-09-24,1990-09-24,6850,0,Kansas Geological Survey / KCC,0
+KS,15-129-20950,Millemon 'B' 1,Millemon 'B',1,Anadarko Petroleum Corporation,129,Morton,HUGOTON GAS AREA,37.02704,-101.59638,,,gas,active,well,,1988-11-28,1988-12-27,1989-01-05,,6850,0,Kansas Geological Survey / KCC,0
 KS,15-129-20951,Steckel Farms 1-32,Steckel Farms,1-32,BEREXCO LLC,129,Morton,Kinsler,37.314039,-101.689826,,,gas,plugged,plug,,,1988-12-05,1989-02-25,2021-02-03,3374,0,Kansas Geological Survey / KCC,0
 KS,15-129-20952,ISRAEL 'A' 9,ISRAEL 'A',9,"Eiger Operating Company, LLC",129,Morton,KINSLER EAST,37.295685,-101.571017,,,oil,active,well,,,1988-12-03,1989-01-06,,5975,0,Kansas Geological Survey / KCC,0
 KS,15-129-20953,YEAGER 'B' 8,YEAGER 'B',8,OXY USA Inc.,129,Morton,KINSLER EAST,37.29203,-101.576638,,,oil,active,well,,,1989-01-01,1989-04-14,,6000,0,Kansas Geological Survey / KCC,0
@@ -2056,9 +2056,9 @@ KS,15-129-20998,USA J 1-H,USA J,1-H,"Eiger Operating Company, LLC",129,Morton,HU
 KS,15-129-20999,USA 'P' 1-H,USA 'P',1-H,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.209911,-101.632419,,,gas,active,well,,1993-11-24,1993-11-16,1994-03-07,,6300,0,Kansas Geological Survey / KCC,0
 KS,15-129-21000,USA 'L' 1,USA 'L',1,"HG Oil Holdings, LLC",129,Morton,CIMARRON VALLEY,37.211686,-101.670134,,,oil,active,well,,,1989-08-18,1989-10-06,,5695,0,Kansas Geological Survey / KCC,0
 KS,15-129-21001,Warner 'F' 1,Warner 'F',1,OXY USA Inc.,129,Morton,TALOGA,37.008863,-101.824574,,,other,dry,plug,,1989-07-19,1989-07-26,1989-08-05,1989-08-05,5537,0,Kansas Geological Survey / KCC,0
-KS,15-129-21002,RUSSELL 2-1RE,RUSSELL,2-1RE,"DCP Operating Company, LP",129,Morton,RICHFIELD WEST,37.290797,-101.832899,,,injection,plugged,plug,,1992-02-10,1992-03-04,1992-07-27,2004-06-09,5359,0,Kansas Geological Survey / KCC,0
+KS,15-129-21002,RUSSELL 2-1,RUSSELL,2-1,Coastal Oil & Gas Corporation,129,Morton,,37.290675,-101.832373,,,other,dry,plug,,,1989-09-24,1989-10-10,1989-10-10,5350,0,Kansas Geological Survey / KCC,0
 KS,15-129-21003,STOUT 'E' 1-H,STOUT 'E',1-H,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.116256,-101.637659,,,gas,active,well,,,1989-07-31,1990-01-04,,2913,0,Kansas Geological Survey / KCC,0
-KS,15-129-21004,GRACIA MITCHELL 1-34,GRACIA MITCHELL,1-34,Midwestern Exploration Company,129,Morton,HUGOTON GAS AREA,37.312316,-101.760216,,,gas,plugged,plug,,,1995-08-20,1995-08-21,1998-02-27,5540,0,Kansas Geological Survey / KCC,0
+KS,15-129-21004,GRACIA MITCHELL 1-34,GRACIA MITCHELL,1-34,Midwestern Exploration Company,129,Morton,KINSLER WEST,37.312316,-101.760216,,,gas,active,well,,1989-07-26,1989-08-11,1989-10-06,,5540,0,Kansas Geological Survey / KCC,0
 KS,15-129-21005,FORWARD 'A' 2HI,FORWARD 'A',2HI,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.206879,-101.650597,,,gas,active,well,,,1989-08-04,1990-01-13,,2653,0,Kansas Geological Survey / KCC,0
 KS,15-129-21006,Armstrong 'C' 1-H,Armstrong 'C',1-H,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.115687,-101.557948,,,gas,active,well,,,1989-09-08,1989-10-31,,2974,0,Kansas Geological Survey / KCC,0
 KS,15-129-21007,USA 'Q' 1-H,USA 'Q',1-H,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.065596,-101.647199,,,gas,active,well,,,1989-09-27,1989-09-30,,2855,0,Kansas Geological Survey / KCC,0
@@ -2096,7 +2096,7 @@ KS,15-129-21038,RATZLAFF 'D' 1-H,RATZLAFF 'D',1-H,"Eiger Operating Company, LLC"
 KS,15-129-21039,LIPPOLDT 1-28,LIPPOLDT,1-28,"Enterra Resources, LLC",129,Morton,KINSLER,37.31778,-101.668077,,,gas,active,well,,1990-02-07,1990-02-13,1990-04-01,,5555,0,Kansas Geological Survey / KCC,0
 KS,15-129-21040,DUNIGAN 'A' 3,DUNIGAN 'A',3,OXY USA Inc.,129,Morton,KINSLER EAST,37.298423,-101.559659,,,gas,plugged,plug,,1990-03-09,1990-03-14,1990-05-29,2008-09-23,6000,0,Kansas Geological Survey / KCC,0
 KS,15-129-21041,Montgomery 1-29,Montgomery,1-29,"L. B. Industries, Inc.",129,Morton,RICHFIELD,37.241694,-101.690968,,,gas,active,well,,1990-03-29,1990-04-26,1990-05-09,,5800,0,Kansas Geological Survey / KCC,0
-KS,15-129-21042,SLINKER 3-21,SLINKER,3-21,"Enterra Resources, LLC",129,Morton,KINSLER,37.335499,-101.680248,,,gas,active,well,,1990-04-12,1990-04-17,1990-06-09,,5350,0,Kansas Geological Survey / KCC,0
+KS,15-129-21042,SLINKER 3-21,SLINKER,3-21,"Enterra Resources, LLC",129,Morton,KINSLER,37.335499,-101.680248,,,oil_gas,active,well,,1990-04-12,1990-04-17,1990-06-09,,5350,0,Kansas Geological Survey / KCC,0
 KS,15-129-21043,JOHNS 5-4,JOHNS,5-4,BEREXCO LLC,129,Morton,BEAUCHAMP SOUTHWEST,37.387036,-101.785094,,,oil_gas,inactive,well,,1990-05-03,1990-05-15,1990-06-21,,5580,0,Kansas Geological Survey / KCC,0
 KS,15-129-21044,STOUT 'B' 3,STOUT 'B',3,Anadarko Petroleum Corporation,129,Morton,BARRACUDA PROSPEC,37.154339,-101.614159,,,gas,plugged,plug,,1990-05-14,1990-05-16,1990-05-29,1990-05-30,6450,0,Kansas Geological Survey / KCC,0
 KS,15-129-21045,OXY 'A' 1-H,OXY 'A',1-H,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.16734,-101.669327,,,gas,active,well,,1990-06-01,1990-07-01,1990-10-08,,2670,0,Kansas Geological Survey / KCC,0
@@ -2424,7 +2424,7 @@ KS,15-129-21392,W. C. LIGHT Gas Unit 'A' 3 HI,W. C. LIGHT Gas Unit 'A',3 HI,"Eig
 KS,15-129-21393,Lemon Gas Unit 'C' 2HI,Lemon Gas Unit 'C',2HI,BP America Production Company,129,Morton,HUGOTON GAS AREA,37.254365,-101.741303,,,other,dry,plug,,1995-07-12,1995-07-19,1995-07-20,1995-07-20,558,0,Kansas Geological Survey / KCC,0
 KS,15-129-21394,Lemon Gas Unit 'C' 3 HI,Lemon Gas Unit 'C',3 HI,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.254365,-101.741337,,,gas,active,well,,1995-07-21,1995-07-22,1995-09-05,,2478,0,Kansas Geological Survey / KCC,0
 KS,15-129-21395,D. E. STOUT Gas Unit 3-3 TBM,D. E. STOUT Gas Unit,3-3 TBM,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.12335,-101.650567,,,gas,active,well,,1995-07-31,1995-10-20,1995-11-07,,2900,0,Kansas Geological Survey / KCC,0
-KS,15-129-21396,MATTIE VAN SANT Gas Unit 4-3 TBM,MATTIE VAN SANT Gas Unit,4-3 TBM,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.123573,-101.668761,,,gas,active,well,,1995-07-31,1995-10-16,1995-11-17,,2900,0,Kansas Geological Survey / KCC,0
+KS,15-129-21396,MATTIE VAN SANT Gas Unit 4-3 TBM,MATTIE VAN SANT Gas Unit,4-3 TBM,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.123573,-101.668761,,,gas,inactive,well,,1995-07-31,1995-10-16,1995-11-17,,2900,0,Kansas Geological Survey / KCC,0
 KS,15-129-21397,J. F. Schroeder Gas Unit 3-16,J. F. Schroeder Gas Unit,3-16,"Eiger Operating Company, LLC",129,Morton,HUGOTON GAS AREA,37.007054,-101.677558,,,gas,inactive,well,,1995-07-31,1995-10-13,1995-11-09,,2900,0,Kansas Geological Survey / KCC,0
 KS,15-129-21398,DAVISON 'A' 3,DAVISON 'A',3,Anadarko Petroleum Corporation,129,Morton,CIMARRON VALLEY,37.163465,-101.696298,,,gas,plugged,plug,,1995-07-31,1995-08-30,1995-10-06,2002-10-11,5900,0,Kansas Geological Survey / KCC,0
 KS,15-129-21399,GREEN 2-31,GREEN,2-31,Coastal Oil & Gas Corporation,129,Morton,GREENWOOD GAS AREA,37.043232,-101.92203,,,gas,plugged,plug,,1995-09-01,1995-09-02,1995-09-08,1999-04-16,3328,0,Kansas Geological Survey / KCC,0
@@ -2693,7 +2693,7 @@ KS,15-129-21692,Blout 7-5,Blout,7-5,"Eiger Operating Company, LLC",129,Morton,MU
 KS,15-129-21693,Seru 5-2,Seru,5-2,"Merit Energy Company, LLC",129,Morton,STIRRUP,37.193511,-101.644106,,,water_supply,plugged,plug,,2003-03-21,2003-07-23,2003-08-12,2019-05-02,1585,0,Kansas Geological Survey / KCC,0
 KS,15-129-21694,SERU 5-3,SERU,5-3,"HG Oil Holdings, LLC",129,Morton,STIRRUP,37.193651,-101.642026,,,injection,active,swd,,2003-03-21,2003-08-08,2003-08-28,,5550,0,Kansas Geological Survey / KCC,0
 KS,15-129-21695,Seru 9-1,Seru,9-1,"HG Oil Holdings, LLC",129,Morton,STIRRUP,37.213831,-101.658135,,,injection,active,swd,,2003-04-07,2003-05-23,2003-06-10,,5345,0,Kansas Geological Survey / KCC,0
-KS,15-129-21696,SERU 9-3,SERU,9-3,"HG Oil Holdings, LLC",129,Morton,STIRRUP,37.21053,-101.657596,,,injection,active,swd,,2003-04-07,2003-06-03,2003-06-21,,5335,0,Kansas Geological Survey / KCC,0
+KS,15-129-21696,SERU 9-3,SERU,9-3,"HG Oil Holdings, LLC",129,Morton,STIRRUP,37.210531,-101.657658,,,injection,active,swd,,2003-04-07,2003-06-03,2003-06-21,,5335,0,Kansas Geological Survey / KCC,0
 KS,15-129-21697,SERU 11-2,SERU,11-2,"HG Oil Holdings, LLC",129,Morton,STIRRUP,37.204839,-101.646349,,,injection,active,swd,,2003-04-07,2003-07-30,2003-08-22,,5360,0,Kansas Geological Survey / KCC,0
 KS,15-129-21698,SERU 14-4,SERU,14-4,"HG Oil Holdings, LLC",129,Morton,CIMARRON VALLEY,37.20861,-101.670718,,,water_supply,active,ws,,2003-04-07,2003-05-20,2003-09-23,,1557,0,Kansas Geological Survey / KCC,0
 KS,15-129-21699,SERU 13-1,SERU,13-1,"HG Oil Holdings, LLC",129,Morton,STIRRUP,37.213821,-101.675268,,,injection,active,swd,,2003-04-07,2003-07-12,2003-07-28,,5420,0,Kansas Geological Survey / KCC,0
@@ -2953,7 +2953,7 @@ KS,15-129-22003,CPS 2385 2,CPS 2385,2,"Colorado Interstate Gas Co., LLC",129,Mor
 KS,15-129-22006,2432 FULLERTON 1,2432 FULLERTON,1,Energy Transfer Company,129,Morton,,37.071007,-101.899976,,,cathodic,inactive,oth,,2022-05-11,2022-09-01,2022-09-03,,250,0,Kansas Geological Survey / KCC,0
 KS,15-129-22007,CPS 2405 2,CPS 2405,2,"Colorado Interstate Gas Co., LLC",129,Morton,,37.191465,-101.86584,,,cathodic,inactive,oth,,2022-06-14,2022-08-24,2022-08-24,,200,0,Kansas Geological Survey / KCC,0
 KS,15-129-22008,CPS 2405-1 1,CPS 2405-1,1,"Colorado Interstate Gas Co., LLC",129,Morton,,37.191602,-101.865842,,,cathodic,inactive,oth,,2022-06-14,2022-08-23,2022-08-23,,200,0,Kansas Geological Survey / KCC,0
-KS,15-129-22009,WMU (WILL-BROS MORROW UNIT) 31-1,WMU (WILL-BROS MORROW UNIT),31-1,"Enterra Resources, LLC",129,Morton,WILL-BROS,37.3747,-101.662293,,,oil,active,well,,2022-11-01,2023-01-05,2023-01-23,,5255,0,Kansas Geological Survey / KCC,0
+KS,15-129-22009,WMU (WILL-BROS MORROW UNIT) 31-1,WMU (WILL-BROS MORROW UNIT),31-1,"Enterra Resources, LLC",129,Morton,WILL-BROS,37.3747,-101.662293,,,oil_gas,active,well,,2022-11-01,2023-01-05,2023-01-23,,5255,0,Kansas Geological Survey / KCC,0
 KS,15-129-22010,ROXIE 1-27,ROXIE,1-27,BEREXCO LLC,129,Morton,,37.327123,-101.877967,,,gas,active,well,,2023-01-10,2023-01-25,2023-02-22,,5200,0,Kansas Geological Survey / KCC,0
 KS,15-129-22013,WMU (WILL-BROS MORROW UNIT) 42-3,WMU (WILL-BROS MORROW UNIT),42-3,"Enterra Resources, LLC",129,Morton,WILL-BROS,37.377637,-101.681555,,,injection,active,swd,,2023-05-04,2023-06-08,2023-06-21,,5230,0,Kansas Geological Survey / KCC,0
 KS,15-129-22014,WMU (WILL-BROS MORROW UNIT) 42-4,WMU (WILL-BROS MORROW UNIT),42-4,"Enterra Resources, LLC",129,Morton,WILL-BROS,37.379635,-101.678546,,,injection,active,swd,,2023-05-04,2023-06-15,2023-06-30,,5268,0,Kansas Geological Survey / KCC,0
@@ -3054,7 +3054,7 @@ KS,15-129-70447,INTERSTATE UNIT 75,INTERSTATE UNIT,75,Anadarko Production Co.,12
 KS,15-129-70448,INTERSTATE UNIT 72,INTERSTATE UNIT,72,Anadarko Petroleum Corp.,129,Morton,,37.052185,-102.019162,,,oil,plugged,plug,,,,,1987-05-01,4585,0,Kansas Geological Survey / KCC,0
 KS,15-129-70449,INTERSTATE UNIT 74,INTERSTATE UNIT,74,Anadarko Petroleum Corp.,129,Morton,,37.049487,-102.02255,,,oil,plugged,plug,,,,,1987-05-01,4573,0,Kansas Geological Survey / KCC,0
 KS,15-129-70478,Daniels 'A' 1,Daniels 'A',1,American Gas Production Co.,129,Morton,,37.001615,-101.815477,,,other,dry,plug,,,1952-06-18,1952-10-01,1952-10-01,2478,0,Kansas Geological Survey / KCC,0
-KS,15-129-70479,Daniels 'D' 1,Daniels 'D',1,Cities Service Oil Co.,129,Morton,,36.997988,-101.810933,,,other,dry,plug,,,1966-08-04,1966-08-14,1966-08-31,4900,0,Kansas Geological Survey / KCC,0
+KS,15-129-70479,Northwest Flats Unit 'D' 4-1,Northwest Flats Unit 'D',4-1,"Phoenix PetroCorp, Inc.",129,Morton,HUGOTON GAS AREA,36.997991,-101.810928,,,swd,plugged,plug,,,1981-01-16,1981-02-25,1992-09-01,4900,0,Kansas Geological Survey / KCC,0
 KS,15-129-90000,,,,,129,Morton,,37.079276,-101.949087,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-129-90001,,,,,129,Morton,,37.043238,-101.885813,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-129-90003,,,,,129,Morton,,37.210572,-102.013042,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0

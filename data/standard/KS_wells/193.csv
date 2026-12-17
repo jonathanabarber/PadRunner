@@ -1,6 +1,6 @@
 state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
 KS,15-193-00001,RYAN 1,RYAN,1,THOMAS COUNTY OIL CO.,193,Thomas,,39.327158,-100.871318,,,other,dry,plug,,,1940-11-02,1942-04-12,1942-06-10,4652,0,Kansas Geological Survey / KCC,0
-KS,15-193-00002,Briney 1,Briney,1,"Thunderbird Drilling, Inc.",193,Thomas,BRINEY,39.563969,-101.387306,,,oil,plugged,plug,,1978-04-13,1978-06-07,1978-06-07,1990-07-09,4860,0,Kansas Geological Survey / KCC,0
+KS,15-193-00002,Briney 1,Briney,1,"Jackson, Shear, and Parker",193,Thomas,BRINEY,39.563969,-101.387306,,,other,dry,plug,,1958-06-11,1958-07-01,1958-07-02,1958-07-02,5303,0,Kansas Geological Survey / KCC,0
 KS,15-193-00003,C. J. BREMENKAMP 1,C. J. BREMENKAMP,1,General Crude Oil Co.,193,Thomas,,39.31257,-100.844894,,,other,dry,plug,,1958-08-26,1958-09-05,1958-09-24,1958-09-24,5305,0,Kansas Geological Survey / KCC,0
 KS,15-193-00004,RENNERS 1,RENNERS,1,Roland L. Pelt & Co.,193,Thomas,,39.451718,-100.740715,,,other,dry,plug,,1958-05-23,1958-05-19,1958-05-31,1958-05-31,4725,0,Kansas Geological Survey / KCC,0
 KS,15-193-00005,Broeckelman 1,Broeckelman,1,Johnie S. Carter,193,Thomas,,39.17594,-100.741099,,,other,dry,plug,,1958-01-06,1958-01-06,1958-03-17,1958-03-18,4876,0,Kansas Geological Survey / KCC,0
@@ -115,7 +115,7 @@ KS,15-193-20057,MEEK 'A' 3,MEEK 'A',3,"SLAWSON, DONALD C.",193,Thomas,U-PAC,39.1
 KS,15-193-20058,MEEK 'A' 4,MEEK 'A',4,"Pintail Petroleum, Ltd.",193,Thomas,U-PAC,39.142255,-100.923847,,,oil,plugged,plug,,1974-12-16,1975-04-11,1975-04-25,2001-06-08,4638,0,Kansas Geological Survey / KCC,0
 KS,15-193-20059,GOELLERT 1,GOELLERT,1,ABERCROMBIE DRLG,193,Thomas,,39.23644,-101.062784,,,other,dry,plug,,1974-12-23,1975-04-09,1975-04-21,1975-04-21,4825,0,Kansas Geological Survey / KCC,0
 KS,15-193-20060,Miller Estate 1,Miller Estate,1,"Abercrombie Drilling, Inc.",193,Thomas,,39.142446,-100.784132,,,other,dry,plug,,1975-02-18,1975-09-13,1975-09-22,1975-09-22,4640,0,Kansas Geological Survey / KCC,0
-KS,15-193-20061,FULTON 'B' 1,FULTON 'B',1,"Raymond Oil Company, Inc.",193,Thomas,U-PAC,39.139567,-100.914509,,,other,dry,plug,,1988-11-29,1988-12-05,1989-01-24,1989-01-24,4330,0,Kansas Geological Survey / KCC,0
+KS,15-193-20061,FULTON 'B' 1,FULTON 'B',1,DONALD C SLAWSON,193,Thomas,U-PAC,39.139567,-100.914509,,,other,dry,plug,,1975-05-14,1975-06-11,1975-06-23,1975-06-23,4625,0,Kansas Geological Survey / KCC,0
 KS,15-193-20062,HECKER 1,HECKER,1,"DGH Oil, LLC",193,Thomas,U-PAC,39.138602,-100.928705,,,oil,active,well,,1975-06-11,1975-06-16,1975-06-30,,4574,0,Kansas Geological Survey / KCC,0
 KS,15-193-20063,HECKER 1,HECKER,1,"ABERCROMBIE DRILLING, INC.",193,Thomas,U-PAC,39.142227,-100.928656,,,other,dry,plug,,1975-06-27,1975-07-02,1975-07-11,1975-07-11,4562,0,Kansas Geological Survey / KCC,0
 KS,15-193-20064,MEEK 'A' 5,MEEK 'A',5,"Norstar Petroleum, Inc.",193,Thomas,U-PAC,39.138631,-100.923805,,,oil,active,well,,1975-07-11,1975-07-19,1975-08-03,,4665,0,Kansas Geological Survey / KCC,0
@@ -155,7 +155,7 @@ KS,15-193-20101,Kriss 'E' 1,Kriss 'E',1,"Petroleum, Inc.",193,Thomas,,39.211412,
 KS,15-193-20102,E. L. McCORMICK 2-24,E. L. McCORMICK,2-24,Gore Oil Company,193,Thomas,REXFORD,39.432704,-100.731867,,,oil,active,well,,1976-11-12,1976-12-30,1977-01-09,,4335,0,Kansas Geological Survey / KCC,0
 KS,15-193-20103,NOLLETTE UNIT was GAEDDERT 2 11-15,NOLLETTE UNIT was GAEDDERT 2,11-15,BEREXCO LLC,193,Thomas,NOLLETTE,39.182548,-100.994508,,,oil,active,well,,1976-11-22,1977-01-08,1977-01-21,,4692,0,Kansas Geological Survey / KCC,0
 KS,15-193-20104,E. L. McCORMICK 3-13,E. L. McCORMICK,3-13,Gulf Energy and Minerals Co.,193,Thomas,REXFORD,39.443348,-100.727657,,,other,dry,plug,,1976-12-16,1976-12-16,1976-12-29,1976-12-29,4300,0,Kansas Geological Survey / KCC,0
-KS,15-193-20105,PRATT-MCCORMICK 2,PRATT-MCCORMICK,2,Gore Oil Company,193,Thomas,REXFORD,39.432889,-100.727797,,,injection,active,swd,,,,2005-03-04,,4309,0,Kansas Geological Survey / KCC,0
+KS,15-193-20105,PRATT-MCCORMICK 2,PRATT-MCCORMICK,2,Gore Oil Company,193,Thomas,REXFORD,39.432849,-100.727836,,,injection,active,swd,,,,2005-03-04,,4309,0,Kansas Geological Survey / KCC,0
 KS,15-193-20106,PRATT-MCCORMICK 3,PRATT-MCCORMICK,3,Gore Oil Company,193,Thomas,REXFORD,39.433326,-100.724163,,,injection,plugged,plug,,,,,2004-03-10,4253,0,Kansas Geological Survey / KCC,0
 KS,15-193-20107,HANSON 1,HANSON,1,BASS ENTERPRISES PROD,193,Thomas,,39.332437,-101.328294,,,other,dry,plug,,1977-01-07,1977-03-30,1977-04-09,1977-04-09,4510,0,Kansas Geological Survey / KCC,0
 KS,15-193-20108,STUDER 1,STUDER,1,BASS ENTERPRISES PROD,193,Thomas,,39.310742,-101.36098,,,other,dry,plug,,1977-01-07,1977-03-14,1977-03-25,1977-03-29,4600,0,Kansas Geological Survey / KCC,0
@@ -196,7 +196,7 @@ KS,15-193-20143,DELL 1,DELL,1,"CHIEF DRILLING CO., INC. & BILL J. PORTER",193,Th
 KS,15-193-20144,BERARDO 'A' 5,BERARDO 'A',5,"Brito Oil Company, Inc.",193,Thomas,BERARDO,39.218686,-100.995491,,,oil,plugged,plug,,1977-06-27,1977-06-29,1977-07-09,1996-10-14,4780,0,Kansas Geological Survey / KCC,0
 KS,15-193-20145,VAN VLIET 'A' 1,VAN VLIET 'A',1,Buffalo Operating Corporation,193,Thomas,BERARDO,39.215498,-100.992014,,,oil,plugged,plug,,1977-07-13,1977-07-25,1977-08-25,1995-09-08,4780,0,Kansas Geological Survey / KCC,0
 KS,15-193-20146,GAEDDERT 3,GAEDDERT,3,BEREN CORP,193,Thomas,NOLLETTE,39.179253,-100.996847,,,other,dry,plug,,1977-08-04,1977-09-23,1977-10-07,1977-10-07,4715,0,Kansas Geological Survey / KCC,0
-KS,15-193-20147,KNUDSON 'A' 2,KNUDSON 'A',2,CITIES SERVICE OIL COMPANY,193,Thomas,KNUDSON,39.449681,-100.90101,,,other,dry,plug,,1977-08-26,1977-08-20,1977-12-22,1977-12-22,1627,0,Kansas Geological Survey / KCC,0
+KS,15-193-20147,KNUDSON 'A' 2,KNUDSON 'A',2,CITIES SERVICE CO,193,Thomas,KNUDSON,39.449681,-100.90101,,,other,dry,plug,,1977-08-09,1977-08-13,1977-08-20,1977-08-20,4380,0,Kansas Geological Survey / KCC,0
 KS,15-193-20148,HECKER 4,HECKER,4,"DGH Oil, LLC",193,Thomas,U-PAC,39.139109,-100.933419,,,swd,active,swd,,1990-06-04,1990-06-06,1990-07-11,,4828,0,Kansas Geological Survey / KCC,0
 KS,15-193-20149,TODD 1,TODD,1,PRATT DON E,193,Thomas,,39.414635,-100.760383,,,other,dry,plug,,1977-09-06,1977-09-14,1977-09-22,1977-09-22,4332,0,Kansas Geological Survey / KCC,0
 KS,15-193-20150,WILLIAMS 3,WILLIAMS,3,PRATT DON E,193,Thomas,REXFORD,39.436553,-100.746561,,,other,dry,plug,,1977-09-06,1977-09-23,1977-09-30,1977-09-30,4275,0,Kansas Geological Survey / KCC,0
@@ -232,7 +232,7 @@ KS,15-193-20180,JOHN P BREMENKAMP 1,JOHN P BREMENKAMP,1,BREMENKAMP JOHN P,193,Th
 KS,15-193-20181,Miller 'V' 2,Miller 'V',2,"Thunderbird Drilling, Inc.",193,Thomas,W W M,39.527838,-101.284907,,,other,dry,plug,,1979-02-23,1979-04-11,1979-04-23,1979-04-23,4812,0,Kansas Geological Survey / KCC,0
 KS,15-193-20182,SALTZMAN 'A' 1,SALTZMAN 'A',1,"SLAWSON, DONALD C.",193,Thomas,,39.196538,-100.900428,,,other,dry,plug,,1979-03-15,1979-03-15,1979-03-25,1979-03-25,4760,0,Kansas Geological Survey / KCC,0
 KS,15-193-20183,ZIEGELMEIER 3,ZIEGELMEIER,3,ENERGY OIL,193,Thomas,,39.53761,-100.838281,,,gas,plugged,plug,,1979-03-29,1979-04-27,1979-04-27,1987-08-03,1250,0,Kansas Geological Survey / KCC,0
-KS,15-193-20184,Miller 'B' 1,Miller 'B',1,"Darrah, John Jay, Jr.",193,Thomas,W W M,39.538734,-101.289311,,,injection,plugged,plug,,,,1985-02-07,1993-01-19,4840,0,Kansas Geological Survey / KCC,0
+KS,15-193-20184,Miller 'V' 3,Miller 'V',3,"Darrah, John Jay, Jr.",193,Thomas,W W M,39.538724,-101.289548,,,other,dry,plug,,1979-04-24,1979-04-23,1979-05-06,1979-05-06,4845,0,Kansas Geological Survey / KCC,0
 KS,15-193-20185,DAVIS 1,DAVIS,1,ABERCROMBIE DRLG,193,Thomas,,39.430129,-101.322626,,,other,dry,plug,,1979-04-24,1979-04-25,1979-04-28,1979-04-28,2166,0,Kansas Geological Survey / KCC,0
 KS,15-193-20186,VACIN FARMS 'A' 1,VACIN FARMS 'A',1,Anadarko Production Co.,193,Thomas,,39.332665,-100.957402,,,other,dry,plug,,1979-04-27,1979-05-12,1979-05-24,1979-05-24,4800,0,Kansas Geological Survey / KCC,0
 KS,15-193-20187,DAVIS 'TWIN' 1,DAVIS 'TWIN',1,"Abercrombie, A. L., Inc",193,Thomas,GUISE,39.430184,-101.322626,,,oil,plugged,plug,,1979-05-22,1979-04-30,1979-05-21,1986-07-23,5060,0,Kansas Geological Survey / KCC,0
@@ -346,7 +346,7 @@ KS,15-193-20302,LYNDALL BERTRAND ET AL. 21(40)-26,LYNDALL BERTRAND ET AL.,21(40)
 KS,15-193-20303,LESLIE J. KELLER 72-35,LESLIE J. KELLER,72-35,First Energy Corporation,193,Thomas,,39.231973,-100.855622,,,other,dry,plug,,1984-03-06,1984-03-06,1984-03-15,1984-03-15,4872,0,Kansas Geological Survey / KCC,0
 KS,15-193-20304,VAWTER 1-10,VAWTER,1-10,Murfin Drilling Co.,193,Thomas,MINGO,39.196672,-100.877068,,,other,dry,plug,,1984-04-09,1984-04-09,1984-04-17,1984-04-17,4705,0,Kansas Geological Survey / KCC,0
 KS,15-193-20305,CARPENTER 1,CARPENTER,1,"Abercrombie, A. L., Inc",193,Thomas,GUISE,39.432843,-101.314438,,,other,dry,plug,,1984-04-18,1984-04-26,1984-05-08,1984-05-08,4940,0,Kansas Geological Survey / KCC,0
-KS,15-193-20306,Flipse 3,Flipse,3,Swift Energy Company,193,Thomas,TRIANGLE,39.165119,-100.728749,,,injection,plugged,plug,,,,,1997-11-24,4595,0,Kansas Geological Survey / KCC,0
+KS,15-193-20306,Enex-Flipse 3,Enex-Flipse,3,Swift Energy Company,193,Thomas,TRIANGLE,39.165119,-100.728749,,,oil,active,well,,1984-04-20,1984-05-05,1984-06-10,,4596,0,Kansas Geological Survey / KCC,0
 KS,15-193-20307,NOLLETTE 1-8,NOLLETTE,1-8,Prather Oil Corporation,193,Thomas,NOLLETTE NORTHWEST,39.192814,-101.021061,,,other,dry,plug,,1984-04-30,1984-05-16,1984-05-23,1984-05-24,4790,0,Kansas Geological Survey / KCC,0
 KS,15-193-20308,LEHMAN 28-26-1,LEHMAN,28-26-1,First Energy Corporation,193,Thomas,GUISE SOUTHEAST,39.411181,-101.30748,,,other,dry,plug,,1984-05-01,1984-05-11,1984-05-23,1984-05-23,4950,0,Kansas Geological Survey / KCC,0
 KS,15-193-20309,KERN 1,KERN,1,"Jolley, J. Kent",193,Thomas,,39.39339,-100.936755,,,other,dry,plug,,1984-05-03,1984-05-08,1984-05-15,1984-05-15,4847,0,Kansas Geological Survey / KCC,0
@@ -373,7 +373,7 @@ KS,15-193-20332,Francis 1-9,Francis,1-9,"Gear Petroleum Company, Inc.",193,Thoma
 KS,15-193-20333,HUELSMAN 1-3,HUELSMAN,1-3,"Gear Petroleum Company, Inc.",193,Thomas,,39.211237,-100.765977,,,other,dry,plug,,1984-11-16,1984-11-28,1984-12-05,1984-12-05,4671,0,Kansas Geological Survey / KCC,0
 KS,15-193-20334,CLOSE 1,CLOSE,1,Vess Oil Corporation,193,Thomas,U-PAC,39.150366,-100.929711,,,oil,plugged,plug,,1984-12-04,1984-12-04,1985-01-23,2005-05-26,4655,0,Kansas Geological Survey / KCC,0
 KS,15-193-20335,J. R. 1,J. R.,1,"Energy Exploration, Inc.",193,Thomas,,39.143466,-100.759615,,,other,dry,plug,,1984-12-04,1984-12-06,1984-12-15,1984-12-15,4600,0,Kansas Geological Survey / KCC,0
-KS,15-193-20338,FATHER GESENHUES TRUST FUND 36-23,FATHER GESENHUES TRUST FUND,36-23,Gore Oil Company,193,Thomas,Ohl,39.253699,-100.864756,,,injection,active,swd,,,1990-09-02,1990-09-07,,4720,0,Kansas Geological Survey / KCC,0
+KS,15-193-20338,FATHER GESENHUES TRUST FUND 36-23,FATHER GESENHUES TRUST FUND,36-23,Gore Oil Company,193,Thomas,Ohl,39.253688,-100.864745,,,injection,active,swd,,,1990-09-02,1990-09-07,,4720,0,Kansas Geological Survey / KCC,0
 KS,15-193-20339,"Herbel, Sam 1","Herbel, Sam",1,"Energy Exploration, Inc.",193,Thomas,HERBEL,39.242833,-101.010482,,,other,dry,plug,,1984-12-27,1985-05-25,1985-06-03,1985-06-03,4780,0,Kansas Geological Survey / KCC,0
 KS,15-193-20340,FATHER GESENHUES TRUST FUND 18-23,FATHER GESENHUES TRUST FUND,18-23,Gore Oil Company,193,Thomas,OHL,39.25005,-100.869401,,,oil,active,well,,1984-12-28,1985-01-02,1985-01-26,,4710,0,Kansas Geological Survey / KCC,0
 KS,15-193-20341,BERTRAND 11-26(40),BERTRAND,11-26(40),Gore Oil Company,193,Thomas,OHL,39.247446,-100.868216,,,oil,active,well,,1984-12-28,1985-03-06,1985-04-14,,4660,0,Kansas Geological Survey / KCC,0
@@ -391,7 +391,7 @@ KS,15-193-20354,Moorhous 3-85,Moorhous,3-85,"Mid-Continent Resources, Inc.",193,
 KS,15-193-20355,"Lunsway, Vonna 48-32","Lunsway, Vonna",48-32,First Energy Corporation,193,Thomas,TRIANGLE,39.220968,-101.029148,,,other,dry,plug,,1985-05-22,1985-05-24,1985-06-01,1985-06-01,4760,0,Kansas Geological Survey / KCC,0
 KS,15-193-20356,GEORGE 'A' 1-85,GEORGE 'A',1-85,"Mid-Continent Resources, Inc.",193,Thomas,CAMPUS NORTH,39.141447,-100.834262,,,other,dry,plug,,1985-05-30,1985-06-14,1985-06-21,1985-06-21,4699,0,Kansas Geological Survey / KCC,0
 KS,15-193-20357,Maddock 1,Maddock,1,G-D Oil Operations,193,Thomas,,39.137964,-100.722472,,,other,dry,plug,,1985-06-03,1985-08-07,1985-08-16,1985-08-16,4600,0,Kansas Geological Survey / KCC,0
-KS,15-193-20358,MOORHOUS 4,MOORHOUS,4,"Mid-Continent Resources, Inc.",193,Thomas,,39.139738,-100.829666,,,swd,active,swd,,,,,,4667,0,Kansas Geological Survey / KCC,0
+KS,15-193-20358,Moorhous 4,Moorhous,4,"Mid-Continent Resources, Inc.",193,Thomas,Campus North,39.139757,-100.829627,,,swd,active,swd,,,,,,4667,0,Kansas Geological Survey / KCC,0
 KS,15-193-20360,Jean 1-27,Jean,1-27,"Gear Petroleum Company, Inc.",193,Thomas,Herbel,39.243729,-100.997586,,,other,dry,plug,,1985-06-20,1985-06-22,1985-07-02,1985-07-02,4740,0,Kansas Geological Survey / KCC,0
 KS,15-193-20361,Nichols 1,Nichols,1,"Thunderbird Drilling, Inc.",193,Thomas,Campus Northwest,39.136002,-100.838905,,,oil,plugged,plug,,1985-07-09,1985-07-17,1985-08-12,1994-09-28,4700,0,Kansas Geological Survey / KCC,0
 KS,15-193-20362,ALICE J. HOWARD ESTATE 45-26-1,ALICE J. HOWARD ESTATE,45-26-1,First Energy Corporation,193,Thomas,OHL SOUTHWEST,39.241076,-100.862748,,,other,dry,plug,,1985-07-23,1985-07-25,1985-08-02,1985-08-02,4695,0,Kansas Geological Survey / KCC,0
@@ -518,7 +518,7 @@ KS,15-193-20486,Boeger Twin 1,Boeger Twin,1,"Black Diamond Oil, Inc.",193,Thomas
 KS,15-193-20487,RENNER 2-21,RENNER,2-21,Murfin Drilling Co.,193,Thomas,OHL NORTHWEST,39.261095,-100.8925,,,other,dry,plug,,1989-10-04,1989-11-04,1989-11-12,1989-11-12,4750,0,Kansas Geological Survey / KCC,0
 KS,15-193-20488,Broeckelman 1,Broeckelman,1,"Abercrombie Energy, LLC",193,Thomas,BROECKELMAN,39.155887,-100.915357,,,oil,plugged,plug,,1989-10-12,1989-10-19,1990-01-02,2015-02-16,4690,0,Kansas Geological Survey / KCC,0
 KS,15-193-20489,ALBERS 'A' 1,ALBERS 'A',1,"Raymond Oil Company, Inc.",193,Thomas,,39.219414,-100.802626,,,other,dry,plug,,1989-11-06,1989-11-14,1989-11-23,1989-11-23,4670,0,Kansas Geological Survey / KCC,0
-KS,15-193-20490,HOWARD TRUST 1-26,HOWARD TRUST,1-26,"RL Investment, LLC",193,Thomas,OHL SOUTHWEST,39.240999,-100.854316,,,oil,plugged,plug,,1990-08-21,1990-09-02,1990-10-31,2007-12-06,4501,0,Kansas Geological Survey / KCC,0
+KS,15-193-20490,HOWARD TRUST 1,HOWARD TRUST,1,"Raymond Oil Company, Inc.",193,Thomas,OHL,39.241024,-100.854817,,,other,dry,plug,,1989-11-17,1989-11-24,1989-12-02,1989-12-02,4700,0,Kansas Geological Survey / KCC,0
 KS,15-193-20491,MILLER TRUST 'D' 1,MILLER TRUST 'D',1,Pickrell Drilling Company Inc,193,Thomas,,39.134284,-100.798679,,,other,dry,plug,,1989-11-17,1989-11-21,1989-12-06,1989-12-06,4680,0,Kansas Geological Survey / KCC,0
 KS,15-193-20492,HECKER 7,HECKER,7,"DGH Oil, LLC",193,Thomas,U-PAC,39.13679,-100.92873,,,oil,active,well,,1989-11-20,1989-11-29,1990-02-15,,4348,0,Kansas Geological Survey / KCC,0
 KS,15-193-20493,FULTON 1-32,FULTON,1-32,"White & Ellis Drilling, Inc.",193,Thomas,U-PAC,39.135041,-100.913293,,,other,dry,plug,,1989-11-20,1989-12-01,1989-12-08,1989-12-09,4650,0,Kansas Geological Survey / KCC,0
@@ -584,7 +584,7 @@ KS,15-193-20555,AHRENS 1,AHRENS,1,"Viking Resources, Inc",193,Thomas,SUMMERS,39.
 KS,15-193-20556,Swart 1,Swart,1,"Ritchie Exploration, Inc.",193,Thomas,,39.192216,-100.816045,,,other,dry,plug,,1991-04-26,1991-05-02,1991-05-10,1991-05-10,4710,0,Kansas Geological Survey / KCC,0
 KS,15-193-20557,RYAN 2 TWIN,RYAN,2 TWIN,"Anderson Energy, Inc.",193,Thomas,BASTIN,39.325307,-100.874306,,,other,dry,plug,,1991-05-15,1991-05-21,1991-06-01,1991-06-01,4655,0,Kansas Geological Survey / KCC,0
 KS,15-193-20558,Weyand 5,Weyand,5,"Hansen, Dane G. - Trust",193,Thomas,North Randall Township,39.326273,-100.904418,,,other,dry,plug,,1991-05-20,1991-05-31,1991-06-10,1991-06-10,4610,0,Kansas Geological Survey / KCC,0
-KS,15-193-20559,ALBERS 'A' 2,ALBERS 'A',2,Grand Mesa Operating Company,193,Thomas,ALBERS,39.217726,-100.838846,,,oil,plugged,plug,,1991-05-24,1991-06-03,1991-06-28,2026-02-19,4731,0,Kansas Geological Survey / KCC,0
+KS,15-193-20559,ALBERS 'A' 2,ALBERS 'A',2,Grand Mesa Operating Company,193,Thomas,ALBERS,39.217789,-100.838617,,,oil,plugged,plug,,1991-05-24,1991-06-03,1991-06-28,2026-02-19,4731,0,Kansas Geological Survey / KCC,0
 KS,15-193-20560,Kelly 1-15,Kelly,1-15,Dunne Oil Co.,193,Thomas,,39.267579,-101.097483,,,other,dry,plug,,1991-05-29,1991-08-26,1991-09-05,1991-09-05,4890,0,Kansas Geological Survey / KCC,0
 KS,15-193-20561,SWART 1-15,SWART,1-15,"Brito Oil Company, Inc.",193,Thomas,NORTH SALINE RIVER,39.187695,-100.769137,,,other,dry,plug,,1991-06-04,1991-06-13,1991-06-22,1991-06-22,4700,0,Kansas Geological Survey / KCC,0
 KS,15-193-20562,HOWARD TRUST 2-26,HOWARD TRUST,2-26,"Clothier, David W.",193,Thomas,OHL,39.241049,-100.858087,,,other,dry,plug,,1991-06-18,1991-06-26,1991-07-03,1991-07-03,4685,0,Kansas Geological Survey / KCC,0
@@ -660,7 +660,7 @@ KS,15-193-20635,Bremenkamp Trust 'D' 2,Bremenkamp Trust 'D',2,"ARP Operating, LL
 KS,15-193-20636,Close 4-30,Close,4-30,Vess Oil Corporation,193,Thomas,RIVERFORD,39.157599,-100.931929,,,oil,plugged,plug,,1995-07-28,1995-08-16,1995-08-25,2019-02-13,4700,0,Kansas Geological Survey / KCC,0
 KS,15-193-20637,Smith 1-22,Smith,1-22,"Brito Oil Company, Inc.",193,Thomas,North Randall Township,39.337152,-100.887908,,,other,dry,plug,,1995-09-19,1995-09-27,1995-10-05,1995-10-05,4717,0,Kansas Geological Survey / KCC,0
 KS,15-193-20638,McCartney 1-30,McCartney,1-30,Dunne Oil Co.,193,Thomas,KINDIG,39.326267,-100.930212,,,other,dry,plug,,1995-10-04,1995-10-11,1995-10-22,1995-10-22,4695,0,Kansas Geological Survey / KCC,0
-KS,15-193-20639,WILGERS 1,WILGERS,1,Wabash Energy Corporation,193,Thomas,SUMMERS,39.141251,-101.018233,,,oil,plugged,plug,,,2004-04-05,2004-04-06,2004-06-09,4780,0,Kansas Geological Survey / KCC,0
+KS,15-193-20639,WILGERS 1,WILGERS,1,Wabash Energy Corporation,193,Thomas,SUMMERS,39.141441,-101.017864,,,oil,active,well,,2002-06-04,2002-06-11,2002-06-13,,4780,0,Kansas Geological Survey / KCC,0
 KS,15-193-20640,E. SHUGHART 1,E. SHUGHART,1,"Ritchie Exploration, Inc.",193,Thomas,ALBEAR,39.551106,-100.971569,,,oil,active,well,,,1996-07-22,1996-07-24,,4654,0,Kansas Geological Survey / KCC,0
 KS,15-193-20641,GEORGE 1,GEORGE,1,"Coral Coast Petroleum, L.C.",193,Thomas,CAMPUS NORTHWEST,39.141969,-100.850551,,,other,dry,plug,,1995-11-14,1995-12-05,1995-12-13,1995-12-13,2620,0,Kansas Geological Survey / KCC,0
 KS,15-193-20642,Vacin Farms 1,Vacin Farms,1,"Tri United, Inc",193,Thomas,ALTAIR,39.347756,-100.977228,,,oil,plugged,plug,,1995-11-15,1995-12-04,1996-01-10,2003-11-20,4772,0,Kansas Geological Survey / KCC,0
@@ -892,7 +892,7 @@ KS,15-193-20874,Allen Farms 1-21,Allen Farms,1-21,Forestar Petroleum Corporation
 KS,15-193-20875,Rosie 1-27,Rosie,1-27,Forestar Petroleum Corporation,193,Thomas,Stover-Weed,39.155445,-101.206559,,,other,dry,plug,,2012-11-20,2012-12-01,2012-12-11,2012-12-11,4950,0,Kansas Geological Survey / KCC,0
 KS,15-193-20876,Urban 2,Urban,2,"A & A Discovery, LLC",193,Thomas,Towns South,39.151557,-101.116939,,,oil,plugged,plug,,2012-11-21,2012-11-27,2013-01-25,2017-10-30,4710,0,Kansas Geological Survey / KCC,0
 KS,15-193-20877,JAMES BE 2,JAMES BE,2,Elevate Energy Ltd,193,Thomas,,39.163638,-101.089678,,,injection,active,swd,,,2019-10-29,2019-11-13,,4775,0,Kansas Geological Survey / KCC,0
-KS,15-193-20878,JAMES 2-26,JAMES,2-26,Elevate Energy Ltd,193,Thomas,,39.156249,-101.081377,,,water_supply,active,ws,,,2020-06-12,2020-07-09,,4765,0,Kansas Geological Survey / KCC,0
+KS,15-193-20878,JAMES 2-26,JAMES,2-26,Elevate Energy Ltd,193,Thomas,,39.156249,-101.081377,,,water_supply,inactive,ws,,,2020-06-12,2020-07-09,,4765,0,Kansas Geological Survey / KCC,0
 KS,15-193-20879,Urban 3,Urban,3,A & A Production,193,Thomas,Towns South,39.151782,-101.113305,,,other,dry,plug,,2012-12-14,2012-12-28,2013-01-13,2013-01-13,4715,0,Kansas Geological Survey / KCC,0
 KS,15-193-20880,HD Koons 1,HD Koons,1,"Norstar Petroleum, Inc.",193,Thomas,,39.146372,-101.173123,,,other,dry,plug,,2013-01-17,2013-01-24,2013-02-02,2013-02-02,4880,0,Kansas Geological Survey / KCC,0
 KS,15-193-20881,Medford Farms 1-15,Medford Farms,1-15,Forestar Petroleum Corporation,193,Thomas,MEDFORD,39.186435,-101.222649,,,other,dry,plug,,2013-01-18,2013-02-11,2013-02-22,2013-02-22,4940,0,Kansas Geological Survey / KCC,0
@@ -931,7 +931,7 @@ KS,15-193-20915,Dumler 1-25,Dumler,1-25,"Russell Oil, Inc.",193,Thomas,Nollette 
 KS,15-193-20916,Hockersmith 1-24,Hockersmith,1-24,"Brito Oil Company, Inc.",193,Thomas,,39.165536,-100.849722,,,other,dry,plug,,2014-03-28,2014-04-26,2014-05-05,2014-05-05,4709,0,Kansas Geological Survey / KCC,0
 KS,15-193-20918,Maurath 1,Maurath,1,"Prater Oil & Gas Operations, Inc.",193,Thomas,TRIANGLE NORTHWEST,39.183191,-100.760945,,,other,dry,plug,,2014-04-03,2014-04-11,2014-04-21,2014-04-22,4660,0,Kansas Geological Survey / KCC,0
 KS,15-193-20919,Beach Bros. 1-12,Beach Bros.,1-12,"Val Energy, Inc.",193,Thomas,,39.369574,-101.288286,,,other,dry,plug,,2014-04-08,2014-05-08,2014-05-18,2014-05-18,4850,0,Kansas Geological Survey / KCC,0
-KS,15-193-20920,JOHN 1-20,JOHN,1-20,"Val Energy, Inc.",193,Thomas,,39.345858,-101.256478,,,swd,active,swd,,,,,,4860,0,Kansas Geological Survey / KCC,0
+KS,15-193-20920,JOHN 1-20,JOHN,1-20,"Val Energy, Inc.",193,Thomas,,39.345918,-101.256457,,,swd,active,swd,,,,,,4860,0,Kansas Geological Survey / KCC,0
 KS,15-193-20921,Solo-hoff 1-34,Solo-hoff,1-34,"Norstar Petroleum, Inc.",193,Thomas,,39.23165,-101.223055,,,oil,plugged,plug,,2014-04-22,2014-05-08,2014-09-11,2018-04-30,4959,0,Kansas Geological Survey / KCC,0
 KS,15-193-20922,Geerdes 19 1,Geerdes 19,1,"LB Exploration, Inc.",193,Thomas,MINGO,39.253838,-100.939087,,,oil,plugged,plug,,2014-06-05,2014-06-11,2014-07-02,2021-02-24,4829,0,Kansas Geological Survey / KCC,0
 KS,15-193-20923,GSK Unit 1,GSK Unit,1,"Castle Resources, Inc.",193,Thomas,,39.277859,-101.063618,,,other,dry,plug,,2014-06-11,2014-06-20,2014-06-26,2014-06-26,4760,0,Kansas Geological Survey / KCC,0
@@ -941,7 +941,7 @@ KS,15-193-20926,Colby Catholic 14-1,Colby Catholic,14-1,"Midwest Energy, Inc.",1
 KS,15-193-20927,Eberle-Baalman 1-24,Eberle-Baalman,1-24,"Brito Oil Company, Inc.",193,Thomas,,39.169262,-100.838324,,,other,dry,plug,,2014-07-07,2014-08-04,2014-08-12,2014-08-12,255,0,Kansas Geological Survey / KCC,0
 KS,15-193-20928,STA LLC 1-1,STA LLC,1-1,"Val Energy, Inc.",193,Thomas,Schroeder Northwest,39.385617,-101.292632,,,oil,active,well,,2014-07-17,2014-09-27,2014-11-14,,4850,0,Kansas Geological Survey / KCC,0
 KS,15-193-20929,INLOES TRUST 1-14,INLOES TRUST,1-14,"Val Energy, Inc.",193,Thomas,,39.360542,-101.316248,,,other,dry,plug,,2014-07-18,2014-09-16,2014-09-26,2014-09-27,4890,0,Kansas Geological Survey / KCC,0
-KS,15-193-20930,DEPE 1-12,DEPE,1-12,"Carmen Schmitt, Inc.",193,Thomas,,39.463458,-100.844937,,,oil,active,well,,,2018-08-28,2018-08-30,,4610,0,Kansas Geological Survey / KCC,0
+KS,15-193-20930,Depe 1-12,Depe,1-12,"Carmen Schmitt, Inc.",193,Thomas,,39.463458,-100.844937,,,oil,active,well,,2014-07-29,2014-08-13,2014-09-15,,4610,0,Kansas Geological Survey / KCC,0
 KS,15-193-20931,Baird Rev Trust 1,Baird Rev Trust,1,"Raymond Oil Company, Inc.",193,Thomas,,39.502719,-101.285079,,,oil,active,well,,,2015-11-23,2015-12-03,,4876,0,Kansas Geological Survey / KCC,0
 KS,15-193-20932,Victor Schwarz 1,Victor Schwarz,1,"Palomino Petroleum, Inc.",193,Thomas,,39.273972,-100.736103,,,other,dry,plug,,2014-08-19,2014-10-07,2014-10-14,2014-10-14,4680,0,Kansas Geological Survey / KCC,0
 KS,15-193-20933,Dawes 1-36,Dawes,1-36,"Red Oak Energy, Inc.",193,Thomas,,39.321928,-101.177466,,,other,dry,plug,,2014-08-27,2014-10-03,2014-10-09,2014-10-11,4849,0,Kansas Geological Survey / KCC,0
@@ -959,7 +959,7 @@ KS,15-193-20945,James 'B' 1-23,James 'B',1-23,Elevate Energy Ltd,193,Thomas,Jimm
 KS,15-193-20946,Studer 1-9,Studer,1-9,"Carmen Schmitt, Inc.",193,Thomas,,39.549329,-101.227509,,,oil,plugged,plug,,2014-12-23,2015-01-09,2015-02-20,2022-12-13,4844,0,Kansas Geological Survey / KCC,0
 KS,15-193-20947,James 'AY' 4,James 'AY',4,Elevate Energy Ltd,193,Thomas,,39.175148,-101.082114,,,oil,active,well,,2015-01-21,2015-03-20,2015-05-01,,4808,0,Kansas Geological Survey / KCC,0
 KS,15-193-20948,Dumler 1-25,Dumler,1-25,Elevate Energy Ltd,193,Thomas,,39.160987,-101.071504,,,oil,plugged,plug,,2015-01-22,2015-04-08,2015-05-15,2025-10-07,4760,0,Kansas Geological Survey / KCC,0
-KS,15-193-20949,Downing Trust 1-1,Downing Trust,1-1,"Carmen Schmitt, Inc.",193,Thomas,,39.557088,-101.294988,,,oil,inactive,well,,2015-03-30,2015-04-02,2015-07-01,,4889,0,Kansas Geological Survey / KCC,0
+KS,15-193-20949,Downing Trust 1-1,Downing Trust,1-1,"Carmen Schmitt, Inc.",193,Thomas,,39.557088,-101.294988,,,oil,plugged,plug,,2015-03-30,2015-04-02,2015-07-01,2026-11-12,4889,0,Kansas Geological Survey / KCC,0
 KS,15-193-20950,Biggs 1-2,Biggs,1-2,"Val Energy, Inc.",193,Thomas,,39.389526,-101.305203,,,oil,active,well,,2015-04-03,2015-04-09,2015-05-18,,4860,0,Kansas Geological Survey / KCC,0
 KS,15-193-20951,Goetsch 1-3,Goetsch,1-3,"Gulf Exploration, LLC",193,Thomas,,39.474162,-101.317095,,,other,dry,plug,,2015-05-14,2015-05-27,2015-06-09,2015-06-09,5570,0,Kansas Geological Survey / KCC,0
 KS,15-193-20952,Ladenburger 1,Ladenburger,1,Becker Oil Corporation,193,Thomas,Campus Siding North,39.139508,-100.737047,,,oil,active,well,,2015-06-04,2015-06-13,2015-07-09,,4575,0,Kansas Geological Survey / KCC,0
@@ -971,7 +971,7 @@ KS,15-193-20957,C57175 02A,C57175,02A,"Southern Star Central Gas Pipeline, Inc."
 KS,15-193-20958,JOHN A 2-20,JOHN A,2-20,"Val Energy, Inc.",193,Thomas,,39.34998,-101.242727,,,oil,active,well,,2015-08-25,2015-09-14,2015-10-08,,4870,0,Kansas Geological Survey / KCC,0
 KS,15-193-20959,OTTLEY 1,OTTLEY,1,Becker Oil Corporation,193,Thomas,,39.144609,-100.738686,,,swd,active,swd,,2024-02-06,2024-05-17,2024-05-17,,4625,0,Kansas Geological Survey / KCC,1
 KS,15-193-20960,Ziegelmeier 1-2,Ziegelmeier,1-2,"Carmen Schmitt, Inc.",193,Thomas,,39.470171,-100.862566,,,oil,plugged,plug,,2015-10-23,2015-11-04,2015-11-12,2015-11-12,4576,0,Kansas Geological Survey / KCC,0
-KS,15-193-20961,Downing Trust 2-1,Downing Trust,2-1,"Carmen Schmitt, Inc.",193,Thomas,,39.559089,-101.288057,,,swd,inactive,swd,,2015-10-29,2015-11-14,2016-01-28,,4890,0,Kansas Geological Survey / KCC,0
+KS,15-193-20961,Downing Trust 2-1,Downing Trust,2-1,"Carmen Schmitt, Inc.",193,Thomas,,39.559089,-101.288057,,,swd,plugged,plug,,2015-10-29,2015-11-14,2016-01-28,2026-11-16,4890,0,Kansas Geological Survey / KCC,0
 KS,15-193-20962,ROBERT 1-17,ROBERT,1-17,"Val Energy, Inc.",193,Thomas,Schroeder,39.355309,-101.252169,,,oil,plugged,plug,,2015-11-24,2015-12-19,2016-01-30,2022-03-28,4870,0,Kansas Geological Survey / KCC,0
 KS,15-193-20963,Baird 1-30,Baird,1-30,MAD Operators LLC,193,Thomas,LD,39.501565,-101.267458,,,oil,active,well,,2016-04-28,2016-05-13,2016-06-15,,4850,0,Kansas Geological Survey / KCC,0
 KS,15-193-20964,Leiker Unit 1,Leiker Unit,1,"Farmer, John O., Inc.",193,Thomas,,39.54653,-100.958943,,,other,dry,plug,,2016-05-25,2016-07-15,2016-07-25,2016-07-25,4610,0,Kansas Geological Survey / KCC,0
@@ -987,7 +987,7 @@ KS,15-193-20973,WIELAND TRUST 1-16,WIELAND TRUST,1-16,"Funk Petroleum, LLC",193,
 KS,15-193-20974,OTTLEY 2,OTTLEY,2,Becker Oil Corporation,193,Thomas,Campus Siding North,39.143069,-100.736754,,,oil,active,well,,2016-09-26,2016-10-12,2016-12-01,,4600,0,Kansas Geological Survey / KCC,0
 KS,15-193-20975,CALLIHAM TRUST 1-18,CALLIHAM TRUST,1-18,"Funk Petroleum, LLC",193,Thomas,,39.273729,-101.272206,,,oil,plugged,plug,,2016-10-03,2016-10-08,2016-11-10,2022-06-21,4900,0,Kansas Geological Survey / KCC,0
 KS,15-193-20976,KISTLER 2-14,KISTLER,2-14,"Carmen Schmitt, Inc.",193,Thomas,,39.277919,-101.080707,,,oil,active,well,,2016-10-04,2016-10-10,2016-11-08,,4800,0,Kansas Geological Survey / KCC,0
-KS,15-193-20977,HORINEK 1-2,HORINEK,1-2,"Val Energy, Inc.",193,Thomas,,39.390465,-101.308099,,,oil,active,well,,,2016-10-31,2017-04-25,,4850,0,Kansas Geological Survey / KCC,0
+KS,15-193-20977,HORINEK 1-2,HORINEK,1-2,"Val Energy, Inc.",193,Thomas,,39.390465,-101.308099,,,oil,active,well,,2016-10-11,2016-10-31,2016-12-29,,4850,0,Kansas Geological Survey / KCC,0
 KS,15-193-20978,JERRY 1-29,JERRY,1-29,MAD Operators LLC,193,Thomas,LD East,39.499578,-101.242861,,,oil,active,well,,2016-10-24,2016-11-03,2016-12-01,,4900,0,Kansas Geological Survey / KCC,0
 KS,15-193-20979,J. BAIRD TRUST 1,J. BAIRD TRUST,1,"Raymond Oil Company, Inc.",193,Thomas,,39.50009,-101.254309,,,other,dry,plug,,2016-10-25,2016-11-14,2016-11-24,2016-11-24,4876,0,Kansas Geological Survey / KCC,0
 KS,15-193-20980,LADENBURGER 1,LADENBURGER,1,"Eternity Exploration, LLC",193,Thomas,Ladenburger,39.264478,-100.834819,,,oil,plugged,plug,,2016-11-15,2016-12-01,2016-12-31,2021-07-09,4466,0,Kansas Geological Survey / KCC,0
@@ -1127,7 +1127,7 @@ KS,15-193-21117,PREWO 1,PREWO,1,"ARP Operating, LLC",193,Thomas,,39.143338,-100.
 KS,15-193-21118,HOWARD FARM A 1-26,HOWARD FARM A,1-26,Trans Pacific Oil Corporation,193,Thomas,OHL SOUTHWEST,39.238203,-100.861576,,,other,dry,plug,,2023-06-27,2023-07-27,2023-08-05,2023-08-05,4700,0,Kansas Geological Survey / KCC,0
 KS,15-193-21119,KECK 1,KECK,1,Ainsworth Operating Co.,193,Thomas,,39.20012,-101.270147,,,other,dry,plug,,2023-08-09,2023-08-15,2023-08-23,2023-08-22,4900,0,Kansas Geological Survey / KCC,0
 KS,15-193-21120,WILLIAMS 1-10,WILLIAMS,1-10,"American Warrior, Inc.",193,Thomas,Cap,39.5408,-100.768231,,,oil,active,well,,2023-09-22,2023-10-09,2023-11-03,,4620,0,Kansas Geological Survey / KCC,0
-KS,15-193-21121,DAVID 1,DAVID,1,BEREXCO LLC,193,Thomas,NOLLETTE,39.189939,-101.001379,,,oil,active,well,,2023-12-18,2024-01-22,2024-04-29,,4820,0,Kansas Geological Survey / KCC,1
+KS,15-193-21121,DAVID 1,DAVID,1,BEREXCO LLC,193,Thomas,NOLLETTE,39.189939,-101.001379,,,oil,inactive,well,,2023-12-18,2024-01-22,2024-04-29,,4820,0,Kansas Geological Survey / KCC,1
 KS,15-193-21122,FOCKE 1-9,FOCKE,1-9,"American Warrior, Inc.",193,Thomas,Focke,39.549117,-100.786356,,,oil,active,well,,2024-01-05,2024-01-19,2024-02-14,,4590,0,Kansas Geological Survey / KCC,1
 KS,15-193-21123,PATRICIA 1-16,PATRICIA,1-16,"American Warrior, Inc.",193,Thomas,Patricia,39.530226,-100.791795,,,oil,active,well,,2024-01-29,2024-01-30,2024-03-01,,4635,0,Kansas Geological Survey / KCC,1
 KS,15-193-21124,BORN FREE 1,BORN FREE,1,"Palomino Petroleum, Inc.",193,Thomas,Born Free,39.164858,-100.989991,,,oil,active,well,,2024-03-06,2024-04-02,2024-04-23,,4840,0,Kansas Geological Survey / KCC,1
@@ -1137,7 +1137,7 @@ KS,15-193-21127,MANN 1-28,MANN,1-28,"American Warrior, Inc.",193,Thomas,,39.5017
 KS,15-193-21128,DIBLE 1-28,DIBLE,1-28,"American Warrior, Inc.",193,Thomas,Dible,39.499658,-100.777689,,,oil,active,well,,2024-05-01,2024-05-20,2024-06-10,,4583,0,Kansas Geological Survey / KCC,1
 KS,15-193-21129,BREMENKAMP 1-9,BREMENKAMP,1-9,Cobalt Energy LLC,193,Thomas,,39.548168,-100.890219,,,other,dry,plug,,2024-06-18,2024-07-02,2024-07-14,2024-07-14,4514,0,Kansas Geological Survey / KCC,1
 KS,15-193-21130,WARK 1-21,WARK,1-21,"American Warrior, Inc.",193,Thomas,Wark,39.514167,-100.777487,,,oil,active,well,,2024-07-23,2024-08-20,2024-09-18,,4563,0,Kansas Geological Survey / KCC,1
-KS,15-193-21131,OTTLEY 1,OTTLEY,1,Ainsworth Operating Co.,193,Thomas,,39.173551,-100.781141,,,oil,active,well,,2026-05-21,2026-08-03,2026-08-17,,4620,0,Kansas Geological Survey / KCC,1
+KS,15-193-21131,OTTLEY 1,OTTLEY,1,Ainsworth Operating Co.,193,Thomas,OTTLEY,39.173551,-100.781141,,,oil,active,well,,2026-05-21,2026-08-03,2026-08-17,,4620,0,Kansas Geological Survey / KCC,1
 KS,15-193-21132,WARK 2-21,WARK,2-21,"American Warrior, Inc.",193,Thomas,Wark,39.515379,-100.784026,,,oil,active,well,,2024-09-17,2024-09-30,2024-10-29,,4465,0,Kansas Geological Survey / KCC,1
 KS,15-193-21133,JOHNSTON 1-22,JOHNSTON,1-22,"American Warrior, Inc.",193,Thomas,Wark Northeast,39.519347,-100.772656,,,oil,active,well,,2024-09-17,2024-10-23,2024-12-03,,4465,0,Kansas Geological Survey / KCC,1
 KS,15-193-21134,DIBLE 2-28,DIBLE,2-28,"American Warrior, Inc.",193,Thomas,Wark,39.507769,-100.778687,,,oil,active,well,,2024-09-19,2024-10-10,2024-11-07,,4455,0,Kansas Geological Survey / KCC,1
@@ -1156,7 +1156,7 @@ KS,15-193-21146,WEISHAAR 1-19,WEISHAAR,1-19,"Mull Drilling Company, Inc.",193,Th
 KS,15-193-21147,KISTLER TRUST 1-30,KISTLER TRUST,1-30,"Mull Drilling Company, Inc.",193,Thomas,,39.327088,-101.154741,,,other,dry,plug,,2025-03-25,2025-04-18,2025-04-26,2025-04-26,4955,0,Kansas Geological Survey / KCC,1
 KS,15-193-21149,DAWES 1,DAWES,1,Meridian Energy Inc.,193,Thomas,,39.314483,-101.212372,,,other,dry,plug,,2025-04-24,2025-05-20,2025-05-28,2025-05-28,4815,0,Kansas Geological Survey / KCC,1
 KS,15-193-21150,RUBY ANN 1-10,RUBY ANN,1-10,"Carmen Schmitt, Inc.",193,Thomas,,39.28981,-101.101071,,,other,dry,plug,,2025-05-02,2025-05-14,2025-05-24,2025-05-24,4900,0,Kansas Geological Survey / KCC,1
-KS,15-193-21151,BRADSHAW 9D 1,BRADSHAW 9D,1,"Ritchie Exploration, Inc.",193,Thomas,Goldy,39.371996,-101.117664,,,oil,active,well,,,2026-04-14,2026-04-27,,4750,0,Kansas Geological Survey / KCC,1
+KS,15-193-21151,BRADSHAW 9D 1,BRADSHAW 9D,1,"Ritchie Exploration, Inc.",193,Thomas,Goldy,39.371996,-101.117664,,,oil,active,well,,2025-08-20,2025-09-10,2025-10-01,,4750,0,Kansas Geological Survey / KCC,1
 KS,15-193-21152,JOSEPH 1-8,JOSEPH,1-8,"Carmen Schmitt, Inc.",193,Thomas,,39.28961,-101.145138,,,other,dry,plug,,2025-09-10,2025-09-29,2025-10-07,2025-10-07,4900,0,Kansas Geological Survey / KCC,1
 KS,15-193-21153,MILLER D 14-1,MILLER D,14-1,"Russell Oil, Inc.",193,Thomas,,39.533598,-100.741703,,,other,dry,plug,,2025-09-17,2025-11-06,2025-11-13,2025-11-13,3552,0,Kansas Geological Survey / KCC,1
 KS,15-193-21154,DOUBLE U 1,DOUBLE U,1,Meridian Energy Inc.,193,Thomas,,39.328542,-101.228831,,,other,dry,plug,,2025-11-04,2025-11-14,2025-11-21,2025-11-21,4840,0,Kansas Geological Survey / KCC,1
@@ -1170,14 +1170,16 @@ KS,15-193-21161,BRADFORD 1-10,BRADFORD,1-10,JP&4 LLC,193,Thomas,Oasis,39.376058,
 KS,15-193-21162,MARY 1-34,MARY,1-34,"American Warrior, Inc.",193,Thomas,,39.495406,-100.775348,,,unknown,permit,well,,2026-06-18,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-193-21163,JWB #1-35,JWB,#1-35,"American Warrior, Inc.",193,Thomas,Johnston,39.489371,-100.748596,,,oil,active,well,,2026-06-26,2026-07-20,2026-08-13,,4534,0,Kansas Geological Survey / KCC,1
 KS,15-193-21164,MARY 2-34,MARY,2-34,"American Warrior, Inc.",193,Thomas,,39.495686,-100.775322,,,oil,active,well,,2026-07-02,2026-07-07,2026-07-29,,4545,0,Kansas Geological Survey / KCC,1
-KS,15-193-21165,WILSON-HANSEN UNIT 1,WILSON-HANSEN UNIT,1,"Ritchie Exploration, Inc.",193,Thomas,,39.200911,-100.870815,,,oil,drilling,well,,2026-07-09,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-193-21166,MEADOW LAKE 9AB 1,MEADOW LAKE 9AB,1,"Ritchie Exploration, Inc.",193,Thomas,,39.374177,-101.118412,,,oil,drilling,well,,2026-08-04,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-193-21165,WILSON-HANSEN UNIT 1,WILSON-HANSEN UNIT,1,"Ritchie Exploration, Inc.",193,Thomas,,39.200911,-100.870815,,,oil,active,well,,2026-07-09,2026-08-08,2026-08-28,,4700,0,Kansas Geological Survey / KCC,1
+KS,15-193-21166,MEADOW LAKE 9AB 1,MEADOW LAKE 9AB,1,"Ritchie Exploration, Inc.",193,Thomas,,39.374177,-101.118412,,,oil,plugged,plug,,2026-08-04,,,2026-10-24,,0,Kansas Geological Survey / KCC,1
 KS,15-193-21167,BRENT 1,BRENT,1,BEREXCO LLC,193,Thomas,HICK,39.329868,-100.862079,,,other,dry,plug,,2026-09-10,2026-09-30,2026-10-11,2026-10-11,4720,0,Kansas Geological Survey / KCC,1
 KS,15-193-21168,WILSON 1,WILSON,1,"Ritchie Exploration, Inc.",193,Thomas,,39.202152,-100.87955,,,oil,drilling,well,,2026-09-28,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-193-21169,MUNKRES 1-35,MUNKRES,1-35,"American Warrior, Inc.",193,Thomas,,39.482877,-100.754068,,,oil,drilling,well,,2026-10-13,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-193-21170,GILBERT UNIT 1-34,GILBERT UNIT,1-34,"American Warrior, Inc.",193,Thomas,,39.48262,-100.767223,,,oil,drilling,well,,2026-10-13,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-193-21171,OSTMEYER 2-11,OSTMEYER,2-11,"Carmen Schmitt, Inc.",193,Thomas,,39.194937,-100.855075,,,unknown,permit,well,,2026-10-22,,,,,0,Kansas Geological Survey / KCC,1
-KS,15-193-21172,FRAHM 1-27,FRAHM,1-27,"Knighton Oil Company, Inc.",193,Thomas,,39.32976,-101.104969,,,unknown,permit,well,,2026-11-10,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-193-21169,MUNKRES 1-35,MUNKRES,1-35,"American Warrior, Inc.",193,Thomas,,39.482877,-100.754068,,,oil,active,well,,2026-10-13,2026-10-28,2026-11-24,,4647,0,Kansas Geological Survey / KCC,1
+KS,15-193-21170,GILBERT UNIT 1-34,GILBERT UNIT,1-34,"American Warrior, Inc.",193,Thomas,,39.48262,-100.767223,,,oil,plugged,plug,,2026-10-13,2026-11-09,2026-11-17,2026-11-17,4532,0,Kansas Geological Survey / KCC,1
+KS,15-193-21171,OSTMEYER 2-11,OSTMEYER,2-11,"Carmen Schmitt, Inc.",193,Thomas,,39.194937,-100.855075,,,oil,drilling,well,,2026-10-22,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-193-21172,FRAHM 1-27,FRAHM,1-27,"Knighton Oil Company, Inc.",193,Thomas,,39.32976,-101.104969,,,oil,drilling,well,,2026-11-10,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-193-21173,NO MORE MR. NICE GUY 1,NO MORE MR. NICE GUY,1,"Palomino Petroleum, Inc.",193,Thomas,,39.208345,-100.891646,,,unknown,permit,well,,2026-12-14,,,,,0,Kansas Geological Survey / KCC,1
+KS,15-193-21174,WON'T GET FOOLED AGAIN 1,WON'T GET FOOLED AGAIN,1,"Palomino Petroleum, Inc.",193,Thomas,,39.21739,-100.924983,,,unknown,permit,well,,2026-12-14,,,,,0,Kansas Geological Survey / KCC,1
 KS,15-193-30000,PRESTON 1,PRESTON,1,TARGET DRLG,193,Thomas,,39.483421,-100.769009,,,other,dry,plug,,1961-03-30,1961-04-01,1961-04-14,1961-04-14,4647,0,Kansas Geological Survey / KCC,0
 KS,15-193-30002,AKERS 1,AKERS,1,TARGET DRLG,193,Thomas,,39.511332,-100.851544,,,other,dry,plug,,1961-02-28,1961-03-01,1961-03-04,1961-03-05,4704,0,Kansas Geological Survey / KCC,0
 KS,15-193-30003,FOSTER 1,FOSTER,1,TARGET DRLG,193,Thomas,,39.490519,-100.871746,,,other,dry,plug,,1961-03-07,1961-03-10,1961-03-15,1961-03-15,4675,0,Kansas Geological Survey / KCC,0

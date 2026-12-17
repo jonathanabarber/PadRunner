@@ -56,7 +56,7 @@ KS,15-045-19034,FINNERTY 2,FINNERTY,2,,045,Douglas,,38.74309,-95.151107,,,oil,ac
 KS,15-045-19035,FINNERTY B CW-3,FINNERTY B,CW-3,LAYTON OIL CO.,045,Douglas,,38.750585,-95.151251,,,oil,active,well,,,1960-12-07,1960-12-16,,902,0,Kansas Geological Survey / KCC,0
 KS,15-045-19036,NORTH FINNERTY 114-G,NORTH FINNERTY,114-G,Colt Energy Inc,045,Douglas,,38.748089,-95.153318,,,injection,plugged,plug,,,1963-09-30,,1992-08-01,848,0,Kansas Geological Survey / KCC,0
 KS,15-045-19037,NORTH FINNERTY 116-D,NORTH FINNERTY,116-D,Colt Energy Inc,045,Douglas,,38.750586,-95.151882,,,injection,plugged,plug,,,1963-10-24,,1992-08-01,892,0,Kansas Geological Survey / KCC,0
-KS,15-045-19038,NORTH FINNERTY 116-G,NORTH FINNERTY,116-G,Colt Energy Inc,045,Douglas,,38.74817,-95.151844,,,injection,plugged,plug,,,,1983-10-12,,,0,Kansas Geological Survey / KCC,0
+KS,15-045-19038,NORTH FINNERTY 116-G,NORTH FINNERTY,116-G,LAYTON OIL CO.,045,Douglas,,38.74817,-95.151844,,,injection,active,swd,,,1963-10-03,1963-10-23,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-19039,PEARSON 116 J,PEARSON,116 J,"R.T. Enterprises of Kansas, Inc.",045,Douglas,,38.758323,-95.151532,,,injection,plugged,plug,,,,,2016-09-28,894,0,Kansas Geological Survey / KCC,0
 KS,15-045-19040,FINNERTY 1,FINNERTY,1,CAYWOOD DRILLING CO.,045,Douglas,,38.742967,-95.152125,,,oil,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-19041,FINNERTY 1,FINNERTY,1,RICHART & FROST,045,Douglas,,38.738615,-95.151308,,,oil,active,well,,,,1954-05-01,,,0,Kansas Geological Survey / KCC,0
@@ -65,7 +65,7 @@ KS,15-045-19043,EARLY 5,EARLY,5,"Altavista Energy, Inc.",045,Douglas,,38.764212,
 KS,15-045-19044,ART MADL 1-77,ART MADL,1-77,"Altavista Energy, Inc.",045,Douglas,BALDWIN,38.745332,-95.148266,,,oil,plugged,plug,,,,,2016-07-29,840,0,Kansas Geological Survey / KCC,0
 KS,15-045-19045,PEARSON 16-I,PEARSON,16-I,"R.T. Enterprises of Kansas, Inc.",045,Douglas,,38.759159,-95.151329,,,oil,plugged,plug,,,,,2014-05-02,850,0,Kansas Geological Survey / KCC,0
 KS,15-045-19046,SCHULTZ 1-P,SCHULTZ,1-P,HB Energy LLC,045,Douglas,,38.832835,-95.139012,,,oil,active,well,,,,,,593,0,Kansas Geological Survey / KCC,0
-KS,15-045-19047,L. HEY 1,L. HEY,1,"Tauy Oil, Inc",045,Douglas,,38.759875,-95.199069,,,unknown,unknown,oth,,,,1982-10-02,,844,0,Kansas Geological Survey / KCC,0
+KS,15-045-19047,L. HEY 1,L. HEY,1,"Tauy Oil, Inc",045,Douglas,,38.759875,-95.199069,,,injection,active,swd,,,,,,844,0,Kansas Geological Survey / KCC,0
 KS,15-045-19048,LESTER KALB 3,LESTER KALB,3,SAG Oil Company LLC,045,Douglas,,38.77246,-95.139267,,,oil,active,well,,,,,,900,0,Kansas Geological Survey / KCC,0
 KS,15-045-19049,LESTER KALB 5,LESTER KALB,5,SAG Oil Company LLC,045,Douglas,,38.771556,-95.139263,,,oil,active,well,,,,1962-01-24,,900,0,Kansas Geological Survey / KCC,0
 KS,15-045-19050,LESTER KALB 6,LESTER KALB,6,SAG Oil Company LLC,045,Douglas,,38.771544,-95.138091,,,oil,active,well,,,,1962-05-10,,900,0,Kansas Geological Survey / KCC,0
@@ -82,14 +82,14 @@ KS,15-045-19060,BELL EAST DW 12,BELL EAST,DW 12,"Altavista Energy, Inc.",045,Dou
 KS,15-045-19061,BELL EAST RW-1,BELL EAST,RW-1,Town Oil Company Inc.,045,Douglas,,38.76963,-95.149431,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-19062,BELL EAST RW-4,BELL EAST,RW-4,"Altavista Energy, Inc.",045,Douglas,,38.770598,-95.147162,,,oil,plugged,plug,,,,,2013-05-14,905,0,Kansas Geological Survey / KCC,0
 KS,15-045-19063,BELL EAST RW-5,BELL EAST,RW-5,"Altavista Energy, Inc.",045,Douglas,,38.768724,-95.149433,,,oil,plugged,plug,,,,,2013-05-22,900,0,Kansas Geological Survey / KCC,0
-KS,15-045-19064,BELL EAST WO 11,BELL EAST,WO 11,"Altavista Energy, Inc.",045,Douglas,,38.771448,-95.146031,,,oil,plugged,plug,,,,,2013-05-15,907,0,Kansas Geological Survey / KCC,0
+KS,15-045-19064,BELL EAST WO 11,BELL EAST,WO 11,Town Oil Company Inc.,045,Douglas,,38.771448,-95.146031,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-19065,BELL EAST WO 9,BELL EAST,WO 9,Town Oil Company Inc.,045,Douglas,,38.771582,-95.147115,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-19066,BELL MARY WO 3,BELL MARY,WO 3,Town Oil Company Inc.,045,Douglas,,38.774178,-95.162021,,,oil,plugged,plug,,,,,2012-07-16,850,0,Kansas Geological Survey / KCC,0
 KS,15-045-19067,ARDEN JOHNSON WO 3,ARDEN JOHNSON,WO 3,Town Oil Company Inc.,045,Douglas,,38.775566,-95.142906,,,injection,plugged,plug,,,1960-10-01,1960-10-01,1974-02-07,868,0,Kansas Geological Survey / KCC,0
 KS,15-045-19068,ARDEN JOHNSON WO 4,ARDEN JOHNSON,WO 4,Town Oil Company Inc.,045,Douglas,,38.777898,-95.161804,,,injection,plugged,plug,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-19069,ARDEN JOHNSON WO-2,ARDEN JOHNSON,WO-2,Town Oil Company Inc.,045,Douglas,BALDWIN,38.77588,-95.145593,,,injection,plugged,plug,,,,,1974-01-01,902,0,Kansas Geological Survey / KCC,0
 KS,15-045-19070,BELL EAST RW-2,BELL EAST,RW-2,Town Oil Company Inc.,045,Douglas,,38.773473,-95.146154,,,oil,plugged,plug,,,,,2013-05-14,700,0,Kansas Geological Survey / KCC,0
-KS,15-045-19071,BELL EAST RW-3,BELL EAST,RW-3,Town Oil Company Inc.,045,Douglas,,38.772615,-95.145037,,,oil,plugged,plug,,,,,2000-04-25,,0,Kansas Geological Survey / KCC,0
+KS,15-045-19071,BELL EAST RW-3,BELL EAST,RW-3,Town Oil Company Inc.,045,Douglas,,38.772615,-95.145037,,,oil,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-19073,WOODHEAD 24,WOODHEAD,24,Colt Energy Inc,045,Douglas,VINLAND,38.834705,-95.167139,,,oil,plugged,plug,,,,,2015-03-30,726,0,Kansas Geological Survey / KCC,0
 KS,15-045-19074,WOODHEAD 2-W,WOODHEAD,2-W,Colt Energy Inc,045,Douglas,VINLAND,38.838123,-95.167414,,,water_supply,plugged,plug,,,,,2015-04-06,75,0,Kansas Geological Survey / KCC,0
 KS,15-045-19075,Pearson OW-1,Pearson,OW-1,"R.T. Enterprises of Kansas, Inc.",045,Douglas,,38.758109,-95.152532,,,other,dry,plug,,,,,2014-06-03,980,0,Kansas Geological Survey / KCC,0
@@ -126,15 +126,15 @@ KS,15-045-19111,JOHN GAGE OW 2,JOHN GAGE,OW 2,CW Farms LLC,045,Douglas,,38.92753
 KS,15-045-19112,EISELE 2,EISELE,2,KCC Fee Fund Plug,045,Douglas,,38.946424,-95.072748,,,gas,plugged,plug,,,,,2021-02-26,640,0,Kansas Geological Survey / KCC,0
 KS,15-045-19113,LESTER KALB OW-1,LESTER KALB,OW-1,"Honey Well, LLC",045,Douglas,,38.77447,-95.139236,,,oil,inactive,well,,,,,,860,0,Kansas Geological Survey / KCC,0
 KS,15-045-19114,LESTER KALB 7,LESTER KALB,7,SAG Oil Company LLC,045,Douglas,BALDWIN,38.770631,-95.13694,,,test,plugged,plug,,2024-04-19,2024-04-03,2024-04-09,2024-04-09,850,0,Kansas Geological Survey / KCC,1
-KS,15-045-19115,LOTTHOLTZ O-5P,LOTTHOLTZ,O-5P,KCC Fee Fund Plug,045,Douglas,,38.95616,-95.074553,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-045-19115,LOTTHOLTZ O-5P,LOTTHOLTZ,O-5P,"Oil Gas Management, Inc.",045,Douglas,,38.95616,-95.074553,,,oil,plugged,plug,,,,,2021-01-18,630,0,Kansas Geological Survey / KCC,0
 KS,15-045-19116,ROHE 1,ROHE,1,KCC Fee Fund Plug,045,Douglas,,38.79513,-95.123227,,,unknown,plugged,plug,,,,,2022-05-17,600,0,Kansas Geological Survey / KCC,0
 KS,15-045-19117,BELL 1,BELL,1,"TOWN, LESTER",045,Douglas,,38.755836,-95.145401,,,oil,plugged,plug,,,,,1968-06-28,850,0,Kansas Geological Survey / KCC,0
 KS,15-045-19118,BELL 2,BELL,2,"TOWN, LESTER",045,Douglas,,38.759441,-95.147706,,,oil,plugged,plug,,,,,1968-07-03,850,0,Kansas Geological Survey / KCC,0
 KS,15-045-19119,BELL 4,BELL,4,"Petrodome Operating, LLC",045,Douglas,,38.760011,-95.148466,,,oil,plugged,plug,,,,,2023-08-08,900,0,Kansas Geological Survey / KCC,0
 KS,15-045-19120,LESTER KALB 2,LESTER KALB,2,SAG Oil Company LLC,045,Douglas,,38.773566,-95.139249,,,oil,active,well,,1985-08-12,,,,900,0,Kansas Geological Survey / KCC,0
 KS,15-045-19121,LESTER KALB 4,LESTER KALB,4,SAG Oil Company LLC,045,Douglas,,38.772527,-95.13811,,,oil,inactive,well,,1961-12-06,,,,900,0,Kansas Geological Survey / KCC,0
-KS,15-045-19122,GEORGE ROCKHOLD 2,GEORGE ROCKHOLD,2,Not Confirmed,045,Douglas,,38.812351,-95.178256,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-045-19123,ROCKHOLD 1 OWWO,ROCKHOLD,1 OWWO,Not Confirmed,045,Douglas,,38.813216,-95.178219,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
+KS,15-045-19122,GEORGE ROCKHOLD 2,GEORGE ROCKHOLD,2,Not Confirmed,045,Douglas,,38.812351,-95.178256,,,oil,plugged,plug,,,,,2026-11-13,740,0,Kansas Geological Survey / KCC,0
+KS,15-045-19123,ROCKHOLD 1 OWWO,ROCKHOLD,1 OWWO,Not Confirmed,045,Douglas,,38.813216,-95.178219,,,oil,plugged,plug,,,,,2026-11-13,740,0,Kansas Geological Survey / KCC,0
 KS,15-045-19124,JAYHAWK 01,JAYHAWK,01,Not Confirmed,045,Douglas,,38.861099,-95.095194,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-19125,JAYHAWK 02,JAYHAWK,02,Not Confirmed,045,Douglas,,38.860725,-95.095779,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-19126,JAYHAWK 03,JAYHAWK,03,Not Confirmed,045,Douglas,,38.868025,-95.098367,,,oil,active,orphan,,,,,,,0,Kansas Geological Survey / KCC,0
@@ -207,7 +207,7 @@ KS,15-045-20065,G. ROCKHOLD 5,G. ROCKHOLD,5,Kramer Oil Field Service Inc,045,Dou
 KS,15-045-20066,G. ROCKHOLD 6,G. ROCKHOLD,6,DON LANGDON,045,Douglas,,38.804206,-95.139912,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-20067,JOHN BELL 2,JOHN BELL,2,SAG Oil Company LLC,045,Douglas,,38.783178,-95.136103,,,oil,plugged,plug,,,,,1961-05-01,850,0,Kansas Geological Survey / KCC,0
 KS,15-045-20068,JOHN BELL 3,JOHN BELL,3,SAG Oil Company LLC,045,Douglas,,38.783261,-95.137299,,,oil,active,well,,,,,,850,0,Kansas Geological Survey / KCC,0
-KS,15-045-20069,John Bell 4-N,John Bell,4-N,SAG Oil Company LLC,045,Douglas,BALDWIN,38.78409,-95.137195,,,injection,active,swd,,,,,,825,0,Kansas Geological Survey / KCC,0
+KS,15-045-20069,JOHN BELL 4,JOHN BELL,4,"Oil Seven, a General Partnership",045,Douglas,,38.78409,-95.137195,,,oil,active,well,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-20070,JOHN BELL 5,JOHN BELL,5,DON LANGDON,045,Douglas,,38.80427,-95.232726,,,unknown,unknown,oth,,,,1981-09-05,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-20071,A. SPARKS 3,A. SPARKS,3,DON LANGDON,045,Douglas,,38.804206,-95.139912,,,unknown,unknown,oth,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-20072,CAVENDER 1,CAVENDER,1,"Midwest Oil, LLC",045,Douglas,,38.763591,-95.140458,,,oil,plugged,plug,,,,,2021-12-16,850,0,Kansas Geological Survey / KCC,0
@@ -232,7 +232,7 @@ KS,15-045-20090,LESTER KALB 12,LESTER KALB,12,SAG Oil Company LLC,045,Douglas,,3
 KS,15-045-20091,SMITH FARM 7,SMITH FARM,7,"Tauy Oil, Inc",045,Douglas,,38.757599,-95.201676,,,oil,active,well,,,,,,840,0,Kansas Geological Survey / KCC,0
 KS,15-045-20092,JOHNSON J-1,JOHNSON,J-1,P & W OIL,045,Douglas,,38.775035,-95.144499,,,unknown,unknown,oth,,1979-08-13,1979-08-11,1979-08-14,,928,0,Kansas Geological Survey / KCC,0
 KS,15-045-20093,JOHNSON J-2,JOHNSON,J-2,"Altavista Energy, Inc.",045,Douglas,,38.775084,-95.143216,,,oil,plugged,plug,,1979-08-13,1979-08-12,1979-08-15,2021-12-10,928,0,Kansas Geological Survey / KCC,0
-KS,15-045-20094,MADL 1-79,MADL,1-79,"Altavista Energy, Inc.",045,Douglas,,38.745314,-95.147098,,,oil,plugged,plug,,,,,2016-07-29,870,0,Kansas Geological Survey / KCC,0
+KS,15-045-20094,MADL 2-K,MADL,2-K,Colt Energy Inc,045,Douglas,,38.745314,-95.147098,,,injection,active,swd,,,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-20095,MADL 2-79,MADL,2-79,"Altavista Energy, Inc.",045,Douglas,BALDWIN,38.743148,-95.148712,,,oil,plugged,plug,,,1979-08-05,1979-12-10,2016-07-28,870,0,Kansas Geological Survey / KCC,0
 KS,15-045-20096,MADL 3-79,MADL,3-79,"Altavista Energy, Inc.",045,Douglas,BALDWIN,38.741899,-95.148683,,,oil,plugged,plug,,,1979-08-07,1979-12-15,2016-07-28,863,0,Kansas Geological Survey / KCC,0
 KS,15-045-20097,MADL 4-79,MADL,4-79,"Altavista Energy, Inc.",045,Douglas,BALDWIN,38.740883,-95.148713,,,oil,plugged,plug,,,1979-08-09,1979-12-20,2016-07-28,863,0,Kansas Geological Survey / KCC,0
@@ -517,7 +517,7 @@ KS,15-045-20378,WACKER-REEVES 1,WACKER-REEVES,1,"KANSAS OIL PROPERTIES, INC.",04
 KS,15-045-20379,BELL 'C' 4-INJ,BELL 'C',4-INJ,Town Oil Company Inc.,045,Douglas,,38.774314,-95.140449,,,oil,plugged,plug,,1983-08-15,,,2012-07-16,850,0,Kansas Geological Survey / KCC,0
 KS,15-045-20380,BELL EAST 'C' 5-INJ,BELL EAST 'C',5-INJ,Town Oil Company Inc.,045,Douglas,,38.773242,-95.145542,,,injection,plugged,plug,,,,1983-10-27,2001-12-27,860,0,Kansas Geological Survey / KCC,0
 KS,15-045-20381,W. Finnerty O-14,W. Finnerty,O-14,Colt Energy Inc,045,Douglas,BALDWIN,38.754,-95.153893,,,oil,plugged,plug,,,1983-08-23,1983-09-30,2000-02-10,884,0,Kansas Geological Survey / KCC,0
-KS,15-045-20382,SOUTH FINNERTY 14-K,SOUTH FINNERTY,14-K,"NEW LONDON OIL, INC.",045,Douglas,BALDWIN,38.744575,-95.154067,,,gas,plugged,plug,,,1988-04-27,1988-05-17,1997-08-13,1228,0,Kansas Geological Survey / KCC,0
+KS,15-045-20382,SOUTH FINNERTY 14-K,SOUTH FINNERTY,14-K,"New London Oil, Inc.",045,Douglas,BALDWIN,38.744575,-95.154067,,,oil,active,well,,1983-08-15,1983-08-24,1983-09-27,,1228,0,Kansas Geological Survey / KCC,0
 KS,15-045-20383,SOUTH FINNERTY 17-H,SOUTH FINNERTY,17-H,"GREENWOOD RESOURCES, LTD.",045,Douglas,BALDWIN,38.742183,-95.150068,,,oil,active,well,,1983-08-15,1983-08-25,1983-09-27,,1077,0,Kansas Geological Survey / KCC,0
 KS,15-045-20384,Pearson K-14,Pearson,K-14,"R.T. Enterprises of Kansas, Inc.",045,Douglas,BALDWIN,38.757695,-95.153702,,,oil,plugged,plug,,1983-08-15,1983-08-23,1983-10-04,2013-02-05,950,0,Kansas Geological Survey / KCC,0
 KS,15-045-20385,Pearson 17-I,Pearson,17-I,"R.T. Enterprises of Kansas, Inc.",045,Douglas,BALDWIN,38.759183,-95.150235,,,oil,plugged,plug,,1983-08-15,1983-08-03,1983-09-28,2013-02-04,922,0,Kansas Geological Survey / KCC,0
@@ -563,7 +563,7 @@ KS,15-045-20424,HALEY 3,HALEY,3,STRATA TECH OIL COMPANY (05008),045,Douglas,,38.
 KS,15-045-20425,Wiseman 2,Wiseman,2,CW Farms LLC,045,Douglas,VINLAND,38.841913,-95.168236,,,oil,inactive,well,,,1983-12-09,1984-01-20,,745,0,Kansas Geological Survey / KCC,0
 KS,15-045-20426,WISEMAN 3,WISEMAN,3,CW Farms LLC,045,Douglas,,38.842819,-95.168234,,,oil,inactive,well,,,1983-12-12,1984-01-20,,906,0,Kansas Geological Survey / KCC,0
 KS,15-045-20427,STRONG 1,STRONG,1,DAHL DRILLING COMPANY (08619),045,Douglas,,38.899225,-95.11764,,,oil,active,orphan,,1983-12-09,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-045-20428,Wiseman 4,Wiseman,4,CW Farms LLC,045,Douglas,VINLAND,38.843731,-95.16822,,,oil,inactive,well,,,1983-12-14,1984-01-20,,746,0,Kansas Geological Survey / KCC,0
+KS,15-045-20428,Wiseman 4,Wiseman,4,CW Farms LLC,045,Douglas,VINLAND,38.843731,-95.16822,,,oil,inactive,well,,,1983-12-14,1984-01-20,,745,0,Kansas Geological Survey / KCC,0
 KS,15-045-20429,WISEMAN 5,WISEMAN,5,CW Farms LLC,045,Douglas,,38.841929,-95.169412,,,injection,inactive,swd,,,,,,732,0,Kansas Geological Survey / KCC,0
 KS,15-045-20430,LAWSON 1,LAWSON,1,"RH Capital-Beets, LLC",045,Douglas,VINLAND,38.84008,-95.169421,,,oil,active,well,,1983-12-21,1983-12-29,1984-02-24,,862,0,Kansas Geological Survey / KCC,0
 KS,15-045-20431,PETERSON 1,PETERSON,1,DAHL DRILLING COMPANY (08619),045,Douglas,,38.899239,-95.128075,,,oil,active,orphan,,1983-12-21,,,,,0,Kansas Geological Survey / KCC,0
@@ -618,7 +618,7 @@ KS,15-045-20479,WISEMAN 8,WISEMAN,8,CW Farms LLC,045,Douglas,,38.841015,-95.1694
 KS,15-045-20480,MADL A-1,MADL,A-1,DAHL DRILLING,045,Douglas,,38.745846,-95.176942,,,unknown,unknown,oth,,1984-03-15,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-20481,MADL B-1,MADL,B-1,DAHL DRILLING,045,Douglas,,38.745846,-95.176942,,,unknown,unknown,oth,,1984-03-15,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-20482,MADL C-1,MADL,C-1,DAHL DRILLING,045,Douglas,,38.760399,-95.176858,,,unknown,unknown,oth,,1984-03-15,,,,,0,Kansas Geological Survey / KCC,0
-KS,15-045-20483,HOSKINSON 2,HOSKINSON,2,"ALTERNATIVE ENERGY SYS., INC.",045,Douglas,,38.846403,-95.177712,,,oil,active,orphan,,1984-03-16,1984-04-09,1984-05-29,,745,0,Kansas Geological Survey / KCC,0
+KS,15-045-20483,HOSKINSON 2,HOSKINSON,2,"ALTERNATIVE ENERGY SYS., INC.",045,Douglas,,38.846403,-95.177712,,,oil,plugged,plug,,1984-03-16,1984-04-09,1984-05-29,2026-11-13,740,0,Kansas Geological Survey / KCC,0
 KS,15-045-20484,MILLER 3,MILLER,3,Noxxe,045,Douglas,,38.901417,-95.112567,,,oil,active,orphan,,1984-03-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-20485,MILLER 4,MILLER,4,Noxxe,045,Douglas,,38.900944,-95.121634,,,oil,active,well,,1984-03-20,,,,,0,Kansas Geological Survey / KCC,0
 KS,15-045-20486,HAGERMAN 4,HAGERMAN,4,KANSAS OIL PUMPERS INC.,045,Douglas,VINLAND,38.856543,-95.181006,,,oil,plugged,plug,,,1984-04-20,1984-06-26,1988-09-01,750,0,Kansas Geological Survey / KCC,0
@@ -631,8 +631,8 @@ KS,15-045-20492,ECKMAN 1,ECKMAN,1,KINDERHOOK OIL & GAS INC.,045,Douglas,,38.8692
 KS,15-045-20493,HODGES 1,HODGES,1,KINDERHOOK O & G,045,Douglas,JAYHAWK SOUTHWEST,38.869227,-95.175389,,,oil,active,well,,1984-03-29,1984-04-14,1984-05-18,,1010,0,Kansas Geological Survey / KCC,0
 KS,15-045-20494,CLARRIDGE 1,CLARRIDGE,1,GAULT ENERGY CORP.,045,Douglas,,38.797918,-95.228218,,,other,dry,plug,,1984-04-02,1984-04-07,1984-04-10,1984-04-30,1060,0,Kansas Geological Survey / KCC,0
 KS,15-045-20495,Pringle 1,Pringle,1,Gault Energy Corp.,045,Douglas,TAUY CREEK,38.76096,-95.260878,,,oil,inactive,well,,1984-04-04,1984-05-24,1984-06-10,,1052,0,Kansas Geological Survey / KCC,0
-KS,15-045-20496,WISEMAN 9,WISEMAN,9,CW Farms LLC,045,Douglas,VINLAND,38.84371,-95.170527,,,oil,inactive,well,,1984-04-06,1984-04-16,1984-05-10,,726,0,Kansas Geological Survey / KCC,0
-KS,15-045-20497,WISEMAN 10,WISEMAN,10,CW Farms LLC,045,Douglas,VINLAND,38.842872,-95.170533,,,oil,inactive,well,,1984-09-06,1984-04-17,1984-05-10,,718,0,Kansas Geological Survey / KCC,0
+KS,15-045-20496,WISEMAN 9,WISEMAN,9,CW Farms LLC,045,Douglas,VINLAND,38.84371,-95.170527,,,oil,inactive,well,,1984-04-06,1984-04-16,1984-05-10,,745,0,Kansas Geological Survey / KCC,0
+KS,15-045-20497,WISEMAN 10,WISEMAN,10,CW Farms LLC,045,Douglas,VINLAND,38.842872,-95.170533,,,oil,inactive,well,,1984-09-06,1984-04-17,1984-05-10,,745,0,Kansas Geological Survey / KCC,0
 KS,15-045-20498,WOODHEAD 1,WOODHEAD,1,Colt Energy Inc,045,Douglas,VINLAND,38.840101,-95.167343,,,oil,plugged,plug,,1984-04-09,1984-04-13,1984-05-10,2015-03-27,745,0,Kansas Geological Survey / KCC,0
 KS,15-045-20499,WOODHEAD 2,WOODHEAD,2,"Bleakley Energy, Inc.",045,Douglas,VINLAND,38.840093,-95.165943,,,oil,active,well,,1984-04-09,1984-04-19,1984-05-10,,745,0,Kansas Geological Survey / KCC,0
 KS,15-045-20500,WOODHEAD 3,WOODHEAD,3,Colt Energy Inc,045,Douglas,,38.840195,-95.164793,,,oil,plugged,plug,,1984-04-09,1984-04-20,1984-05-10,2015-03-26,745,0,Kansas Geological Survey / KCC,0
@@ -704,7 +704,7 @@ KS,15-045-20565,LEONARD 2,LEONARD,2,KANSAS OIL PUMPERS INC.,045,Douglas,,38.8556
 KS,15-045-20566,TOM DEAN 2,TOM DEAN,2,ELEX,045,Douglas,,38.88379,-95.156603,,,oil,plugged,plug,,1984-05-18,1984-05-25,1984-06-26,1988-01-01,685,0,Kansas Geological Survey / KCC,0
 KS,15-045-20567,TOM DEAN 3,TOM DEAN,3,ELEX,045,Douglas,,38.882884,-95.156608,,,oil,plugged,plug,,1984-05-18,1984-06-04,1984-06-04,1988-01-01,690,0,Kansas Geological Survey / KCC,0
 KS,15-045-20568,THOMAS S DEAN 4,THOMAS S DEAN,4,ELEX,045,Douglas,,38.882889,-95.157767,,,oil,plugged,plug,,1984-05-18,1984-06-29,1984-07-19,1988-01-01,691,0,Kansas Geological Survey / KCC,0
-KS,15-045-20569,HASKINSON 1,HASKINSON,1,ALTERNATIVE ENERGY SYSTEM,045,Douglas,,38.847321,-95.177747,,,oil,active,orphan,,1984-05-18,1984-06-01,1984-06-25,,745,0,Kansas Geological Survey / KCC,0
+KS,15-045-20569,HASKINSON 1,HASKINSON,1,ALTERNATIVE ENERGY SYSTEM,045,Douglas,,38.847321,-95.177747,,,oil,plugged,plug,,1984-05-18,1984-06-01,1984-06-25,2026-11-13,740,0,Kansas Geological Survey / KCC,0
 KS,15-045-20570,HOSKINSON 3,HOSKINSON,3,"Alternative Energy Systems, Inc.",045,Douglas,,38.846552,-95.178808,,,oil,active,well,,,1984-06-04,1984-06-25,,745,0,Kansas Geological Survey / KCC,0
 KS,15-045-20571,HOSKINSON 4,HOSKINSON,4,ALTERNATIVE ENERGY SYSTEM,045,Douglas,,38.846098,-95.179397,,,oil,active,well,,1984-05-18,1984-06-05,1984-06-25,,745,0,Kansas Geological Survey / KCC,0
 KS,15-045-20572,LEONARD 3,LEONARD,3,DE WEES OIL COMPANY,045,Douglas,,38.862474,-95.158414,,,unknown,unknown,oth,,1984-05-29,,,,,0,Kansas Geological Survey / KCC,0
@@ -1341,7 +1341,7 @@ KS,15-045-21322,THOREN 31,THOREN,31,Justin Energy Corporation,045,Douglas,Little
 KS,15-045-21324,THOREN 33,THOREN,33,Justin Energy Corporation,045,Douglas,,38.866752,-95.113157,,,injection,inactive,swd,,,,,,726,0,Kansas Geological Survey / KCC,0
 KS,15-045-21325,THOREN 34,THOREN,34,Paradigm Energy LLC,045,Douglas,Little Wakarusa,38.86196,-95.118189,,,oil,plugged,plug,,2007-06-13,2007-07-29,2007-08-01,2023-04-11,740,0,Kansas Geological Survey / KCC,0
 KS,15-045-21326,THOREN 35,THOREN,35,Paradigm Energy LLC,045,Douglas,Little Wakarusa,38.861161,-95.117979,,,oil,plugged,plug,,2007-06-13,2007-07-24,2007-07-25,2023-04-07,730,0,Kansas Geological Survey / KCC,0
-KS,15-045-21327,THOREN 36,THOREN,36,Paradigm Energy LLC,045,Douglas,,38.861555,-95.11744,,,injection,plugged,plug,,,,,2023-04-07,741,0,Kansas Geological Survey / KCC,0
+KS,15-045-21327,THOREN 36,THOREN,36,Butler Petroleum LLC,045,Douglas,Little Wakarusa,38.861555,-95.11744,,,injection,plugged,plug,,2007-06-13,2007-07-16,2007-07-19,2023-04-07,741,0,Kansas Geological Survey / KCC,0
 KS,15-045-21328,THOREN 37,THOREN,37,Justin Energy Corporation,045,Douglas,Little Wakarusa,38.867256,-95.112566,,,oil,active,well,,2007-06-13,2007-07-06,2007-08-01,,726,0,Kansas Geological Survey / KCC,0
 KS,15-045-21329,THOREN 38,THOREN,38,Justin Energy Corporation,045,Douglas,LITTLE WAKARUSA,38.86722,-95.113717,,,oil,active,well,,2007-06-13,2007-07-19,2007-08-19,,733,0,Kansas Geological Survey / KCC,0
 KS,15-045-21333,THOREN 44,THOREN,44,Paradigm Energy LLC,045,Douglas,,38.861087,-95.11913,,,injection,plugged,plug,,,,,2023-04-11,740,0,Kansas Geological Survey / KCC,0
