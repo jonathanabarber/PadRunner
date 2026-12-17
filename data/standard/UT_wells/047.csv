@@ -470,7 +470,7 @@ UT,43-047-15405,Ashley Valley 9,Ashley Valley,9,"TriBar Resources, LLC",047,Uint
 UT,43-047-15406,Ashley Valley 10,Ashley Valley,10,"TriBar Resources, LLC",047,Uintah,Ashley Valley,40.367437,-109.419699,,,oil,plugged,plug,,,,1962-10-09,1962-10-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-15407,Ashley Valley Fee 11-5,Ashley Valley Fee,11-5,"TriBar Resources, LLC",047,Uintah,Ashley Valley,40.366974,-109.420145,,,oil,plugged,plug,,,,1965-04-01,1965-04-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-15416,Bend Unit 2,Bend Unit,2,"Homeland Gas & Oil, Inc",047,Uintah,Horseshoe Bend,40.230367,-109.459034,,,gas,shut_in,well,,,,1959-05-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-15417,Brennan 1,Brennan,1,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.209236,-109.610118,,,oil,shut_in,well,,,,1953-10-09,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-15417,Brennan 1,Brennan,1,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.209236,-109.610118,,,oil,active,well,,,,1953-10-09,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-15418,Brennan Bottom 2,Brennan Bottom,2,Gulf Oil Corporation,047,Uintah,Brennan Bottom,40.205743,-109.591765,,,oil,plugged,plug,,,,1956-07-01,1979-06-27,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-15419,Brennan 3,Brennan,3,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.209543,-109.572439,,,oil,shut_in,well,,,,1957-06-13,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-15420,Brennan 5,Brennan,5,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.213181,-109.601106,,,oil,shut_in,well,,,,1957-10-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -975,7 +975,7 @@ UT,43-047-30105,RWU 217 (31-29A),RWU 217,(31-29A),Shenandoah Energy Inc,047,Uint
 UT,43-047-30106,RWU 218 (12-34A),RWU 218,(12-34A),Shenandoah Energy Inc,047,Uintah,Red Wash,40.169867,-109.433099,,,oil,plugged,plug,,,,1971-08-28,1971-08-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30107,Globe-Monada Govt 4,Globe-Monada Govt,4,Pennzoil Explor & Prod Co,047,Uintah,Moffat Canal,40.323339,-109.764537,,,other,dry,plug,,,,1971-07-26,1998-06-15,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30108,NBU 8,NBU,8,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.993138,-109.442007,,,gas,plugged,plug,,,,1971-09-11,1971-09-11,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-30109,Brennan 6,Brennan,6,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.201693,-109.60549,,,oil,shut_in,well,,,,1971-09-21,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-30109,Brennan 6,Brennan,6,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.201693,-109.60549,,,oil,active,well,,,,1971-09-21,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30110,Dimension 1,Dimension,1,Dimension Oil & Gas Inc,047,Uintah,,40.41086,-109.401465,,,other,dry,plug,,,,1971-10-04,1971-10-04,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30111,Federal 22-1,Federal,22-1,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.015731,-109.6601,,,gas,plugged,plug,,,,1972-08-16,2022-03-16,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30113,OSC 4,OSC,4,Dominion Expl & Prod Inc,047,Uintah,Natural Buttes,40.01134,-109.706572,,,other,dry,plug,,,,2002-11-20,2002-11-20,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1231,7 +1231,7 @@ UT,43-047-30406,RBU 7-25B,RBU,7-25B,XTO Energy Inc,047,Uintah,West Willow Creek,
 UT,43-047-30408,RBU 11-10E,RBU,11-10E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.959868,-109.771034,,,gas,active,well,,,,1979-06-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30409,RBU 5-11D,RBU,5-11D,"High River Resources Operating, LLC",047,Uintah,Uteland Butte,39.960026,-109.867996,,,oil,active,well,,,,1980-01-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30410,RBU 11-14E,RBU,11-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.945723,-109.752547,,,gas,active,well,,,,1979-11-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-30411,RBU 11-23E,RBU,11-23E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930433,-109.751572,,,gas,shut_in,well,,,,1979-07-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-30411,RBU 11-23E,RBU,11-23E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930433,-109.751572,,,gas,active,well,,,,1979-07-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30412,RBU 11-16F,RBU,11-16F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.946727,-109.672568,,,gas,active,well,,,,1979-11-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30414,RBU 11-21E,RBU,11-21E,Dominion Expl & Prod Inc,047,Uintah,Natural Buttes,39.931914,-109.7902,,,oil,plugged,plug,,,,1979-11-15,1979-11-15,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30415,Walker Hollow 39,Walker Hollow,39,"KODA Uinta, LLC",047,Uintah,Walker Hollow,40.222206,-109.305683,,,oil,plugged,plug,,,,1979-08-14,2025-07-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1508,7 +1508,7 @@ UT,43-047-30750,Ignacio 2 25,Ignacio 2,25,Conoco Inc,047,Uintah,Natural Buttes,4
 UT,43-047-30751,1-23B1,1-23B1,,Barrett Resources Corp,047,Uintah,Bluebell,40.297945,-109.966999,,,oil,plugged,plug,,,,1981-05-11,1981-05-11,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30753,DM Ice Friday 34 22,DM Ice Friday 34,22,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.075295,-109.64574,,,gas,plugged,plug,,,,1981-04-27,2005-12-19,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30754,State 32-21,State,32-21,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.077215,-109.573037,,,gas,active,well,,,,1981-03-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-30759,RBU 11-24E,RBU,11-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.93042,-109.732942,,,gas,active,well,,,,1982-07-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-30759,RBU 11-24E,RBU,11-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.93042,-109.732942,,,gas,shut_in,well,,,,1982-07-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30760,RBU 11-2F,RBU,11-2F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.974841,-109.636495,,,oil,active,well,,,,1981-06-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30761,RBU 7-10F,RBU,7-10F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.962961,-109.649048,,,gas,active,well,,,,1981-05-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30762,RBU 6-20F,RBU,6-20F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.933674,-109.690972,,,gas,active,well,,,,1982-06-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1662,7 +1662,7 @@ UT,43-047-30967,Natural Duck 2-22,Natural Duck,2-22,"KODA GNB, LLC",047,Uintah,N
 UT,43-047-30968,Federal 24-1,Federal,24-1,Commodore Resources Corp,047,Uintah,,40.557615,-109.939856,,,other,dry,plug,,,,1981-05-26,1981-05-26,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30969,Ute 1-18B1E,Ute,1-18B1E,"Crescent Energy Operating, LLC",047,Uintah,Bluebell,40.311969,-109.928985,,,oil,plugged,plug,,,,1982-01-13,2016-11-08,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30970,RBU 1-23E,RBU,1-23E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938444,-109.744217,,,gas,active,well,,,,1982-08-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-30971,RBU 4-19F,RBU,4-19F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938211,-109.719596,,,gas,shut_in,well,,,,1982-08-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-30971,RBU 4-19F,RBU,4-19F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938211,-109.719596,,,gas,active,well,,,,1982-08-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30973,RBU 13-11F,RBU,13-11F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.955337,-109.641191,,,swd,inactive,swd,,,,1982-09-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30974,Sweetwater Cyn U 31-15,Sweetwater Cyn U,31-15,PG&E Resources Company,047,Uintah,,39.604711,-109.214717,,,other,dry,plug,,,,1988-10-26,1988-10-26,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-30975,Trapp Springs 1-25-14-23,Trapp Springs,1-25-14-23,"Leif Exploration, LLC",047,Uintah,Main Canyon,39.564908,-109.286664,,,gas,active,well,,,,1981-08-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -2417,7 +2417,7 @@ UT,43-047-32037,RBU 11-3E,RBU,11-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39
 UT,43-047-32038,RBU 6-18F,RBU,6-18F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.949632,-109.711224,,,gas,active,well,,,,1991-10-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32039,OSC II 1-34,OSC II,1-34,"Greylock Production, LLC",047,Uintah,Natural Buttes,39.906202,-109.7697,,,gas,plugged,plug,,,,1991-10-06,2010-05-21,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32040,RBU 15-24E,RBU,15-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.927738,-109.729059,,,gas,active,well,,,,1991-10-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-32041,RBU 5-14E,RBU,5-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.948591,-109.75617,,,gas,active,well,,,,1991-08-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-32041,RBU 5-14E,RBU,5-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.948591,-109.75617,,,gas,shut_in,well,,,,1991-08-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32042,RBU 9-16E,RBU,9-16E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.94503,-109.778849,,,oil,active,well,,,,1991-09-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32043,CIGE 129,CIGE,129,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.040775,-109.599022,,,gas,plugged,plug,,,,1993-01-11,2011-06-14,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32044,NBU 144,NBU,144,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.025683,-109.525549,,,gas,active,well,,,,1992-08-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -2490,10 +2490,10 @@ UT,43-047-32129,RBU 9-17E,RBU,9-17E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39
 UT,43-047-32130,NBU 304-18E,NBU,304-18E,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.030864,-109.591513,,,gas,plugged,plug,,,,1992-04-29,2026-08-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32131,NBU 301-24E,NBU,301-24E,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.016176,-109.49946,,,gas,active,well,,,,1992-04-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32132,Federal 3-1,Federal,3-1,Warren American Oil Co,047,Uintah,,39.893899,-109.783793,,,other,dry,plug,,,,1991-12-07,1991-12-07,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-32133,RBU 13-14F,RBU,13-14F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.942506,-109.63949,,,gas,shut_in,well,,,,1992-08-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-32133,RBU 13-14F,RBU,13-14F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.942506,-109.63949,,,gas,active,well,,,,1992-08-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32134,RBU 9-11F,RBU,9-11F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.959791,-109.625414,,,gas,shut_in,well,,,,1992-02-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32135,NBU 305-7E,NBU,305-7E,"Robert L Bayless Producer, LLC",047,Uintah,Natural Buttes,40.055971,-109.598828,,,oil,active,well,,,,2021-08-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-32136,RBU 8-2F,RBU,8-2F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.97778,-109.626682,,,gas,active,well,,,,1992-03-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-32136,RBU 8-2F,RBU,8-2F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.97778,-109.626682,,,gas,shut_in,well,,,,1992-03-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32137,RBU 5-16E,RBU,5-16E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.947416,-109.794118,,,oil,active,well,,,,2021-05-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32138,RBU 5-21F,RBU,5-21F,XTO Energy Inc,047,Uintah,Natural Buttes,39.934848,-109.67611,,,gas,plugged,plug,,,,1992-07-23,2010-07-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32142,CIGE 167,CIGE,167,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.96795,-109.5877,,,gas,plugged,plug,,,,1992-09-30,2011-08-23,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -2555,7 +2555,7 @@ UT,43-047-32213,RBU 5-19F,RBU,5-19F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39
 UT,43-047-32216,RBU 3-19F,RBU,3-19F,Dominion Expl & Prod Inc,047,Uintah,Natural Buttes,39.938307,-109.710394,,,gas,plugged,plug,,,,1992-05-12,1992-05-12,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32217,RBU 9-17F,RBU,9-17F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.944192,-109.680951,,,gas,plugged,plug,,,,1992-07-12,2022-11-15,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32218,RBU 7-17F,RBU,7-17F,Dominion Expl & Prod Inc,047,Uintah,Natural Buttes,39.947335,-109.685573,,,gas,plugged,plug,,,,1992-07-15,2006-08-02,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-32219,RBU 15-14E,RBU,15-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.941503,-109.748808,,,gas,shut_in,well,,,,1992-12-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-32219,RBU 15-14E,RBU,15-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.941503,-109.748808,,,gas,active,well,,,,1992-12-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32220,RBU 5-3E,RBU,5-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.977299,-109.776858,,,gas,active,well,,,,1993-05-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32221,State 2-32B,State,2-32B,"High River Resources Operating, LLC",047,Uintah,Pariette Bench,39.992307,-109.80161,,,gas,shut_in,well,,,,1992-07-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32222,RBU 15-35B,RBU,15-35B,XTO Energy Inc,047,Uintah,Natural Buttes,39.985788,-109.748316,,,gas,plugged,plug,,,,1992-06-30,2007-06-20,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -2597,7 +2597,7 @@ UT,43-047-32266,RBU 9-21F,RBU,9-21F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39
 UT,43-047-32267,RBU 5-10F,RBU,5-10F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.963993,-109.657271,,,gas,active,well,,,,1992-12-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32268,RBU 9-10F,RBU,9-10F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.959508,-109.642712,,,gas,active,well,,,,1993-02-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32269,RBU 4-15F,RBU,4-15F,Dominion Expl & Prod Inc,047,Uintah,Natural Buttes,39.951727,-109.65922,,,gas,plugged,plug,,,,1992-08-20,1992-08-20,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-32270,RBU 14-22F,RBU,14-22F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.927076,-109.655254,,,gas,active,well,,,,1993-01-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-32270,RBU 14-22F,RBU,14-22F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.927076,-109.655254,,,gas,shut_in,well,,,,1993-01-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32271,NBU 314-3E,NBU,314-3E,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.060799,-109.53824,,,gas,shut_in,well,,,,1992-11-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32274,RBU 9-34B,RBU,9-34B,Dominion Expl & Prod Inc,047,Uintah,Natural Buttes,39.989556,-109.76276,,,gas,plugged,plug,,,,1992-09-27,2006-07-05,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32276,RBU 5-21E,RBU,5-21E,XTO Energy Inc,047,Uintah,Natural Buttes,39.934298,-109.794102,,,gas,plugged,plug,,,,1992-08-21,2019-04-22,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -2664,7 +2664,7 @@ UT,43-047-32348,CIGE 171,CIGE,171,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.0
 UT,43-047-32349,NBU 126,NBU,126,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.02441,-109.558271,,,gas,active,well,,,,1992-12-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32350,NBU 125,NBU,125,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.030363,-109.569057,,,gas,active,well,,,,1993-01-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32351,Ballard 2-15B1,Ballard,2-15B1,SM Energy Company,047,Uintah,Bluebell,40.31164,-109.975181,,,swd,plugged,plug,,,,1993-06-27,2025-12-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-32352,RBU 3-16F,RBU,3-16F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.952487,-109.672047,,,gas,active,well,,,,1993-05-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-32352,RBU 3-16F,RBU,3-16F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.952487,-109.672047,,,gas,shut_in,well,,,,1993-05-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32353,CIGE 164,CIGE,164,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.997869,-109.429377,,,gas,shut_in,well,,,,1993-01-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32355,NBU 195,NBU,195,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.055912,-109.516632,,,gas,plugged,plug,,,,1993-01-13,2008-08-26,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32357,NBU 198,NBU,198,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.019883,-109.53568,,,gas,plugged,plug,,,,1993-01-02,2016-09-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -2780,7 +2780,7 @@ UT,43-047-32506,Pariette Fed 34-24,Pariette Fed,34-24,"Scout Energy Management, 
 UT,43-047-32509,NBU 222,NBU,222,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.966151,-109.40719,,,gas,active,well,,,,1997-05-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32510,CWU 403-3N,CWU,403-3N,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.058029,-109.421877,,,gas,active,well,,,,1994-08-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32511,CWU 404-10N,CWU,404-10N,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.047954,-109.419014,,,gas,plugged,plug,,,,1994-08-18,2026-09-03,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-32512,RBU 8-11F,RBU,8-11F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.964552,-109.62505,,,gas,shut_in,well,,,,1994-12-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-32512,RBU 8-11F,RBU,8-11F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.964552,-109.62505,,,gas,active,well,,,,1994-12-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32513,COG 6-18-9-21 GR,COG 6-18-9-21 GR,,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.039498,-109.598462,,,oil,active,well,,,,1994-09-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32515,WHB 1-25E,WHB,1-25E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.923393,-109.72316,,,oil,shut_in,well,,,,1994-11-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32516,NBU 224,NBU,224,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.005366,-109.521241,,,gas,plugged,plug,,,,1994-08-13,2010-06-10,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -3170,7 +3170,7 @@ UT,43-047-32975,CIGE 207,CIGE,207,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.9
 UT,43-047-32976,NBU 285,NBU,285,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.983308,-109.433224,,,gas,plugged,plug,,,,1998-06-01,2008-06-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32977,NBU 247,NBU,247,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.969185,-109.433477,,,gas,shut_in,well,,,,1998-03-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32978,NBU 249,NBU,249,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.956825,-109.428912,,,gas,plugged,plug,,,,1998-05-04,2011-07-29,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-32979,State 2-36E,State,2-36E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.909547,-109.729875,,,gas,active,well,,,,1998-09-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-32979,State 2-36E,State,2-36E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.909547,-109.729875,,,gas,shut_in,well,,,,1998-09-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32980,RW 43-17B,RW,43-17B,"KODA Uinta, LLC",047,Uintah,Red Wash,40.207452,-109.345119,,,injection,plugged,plug,,,,1998-03-24,2023-07-27,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32981,RW 32-17B,RW,32-17B,"KODA Uinta, LLC",047,Uintah,Red Wash,40.212353,-109.348913,,,oil,active,well,,,,1997-11-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-32982,RW 43-18B,RW,43-18B,"KODA Uinta, LLC",047,Uintah,Red Wash,40.207374,-109.363017,,,injection,plugged,plug,,,,1998-04-17,2022-09-27,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -3223,7 +3223,7 @@ UT,43-047-33031,Rock House U 25,Rock House U,25,Anschutz Exploration Corporation
 UT,43-047-33032,Rock House U 26,Rock House U,26,Anschutz Exploration Corporation,047,Uintah,Rock House,39.873492,-109.349972,,,gas,plugged,plug,,,,1998-09-24,2024-08-23,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33033,RBU 7-23E,RBU,7-23E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938238,-109.74188,,,gas,active,well,,,,1998-12-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33034,RBU 9-18F,RBU,9-18F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.945164,-109.703243,,,gas,active,well,,,,1998-09-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-33035,RBU 14-19F,RBU,14-19F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.927244,-109.712931,,,gas,shut_in,well,,,,1998-08-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-33035,RBU 14-19F,RBU,14-19F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.927244,-109.712931,,,gas,active,well,,,,1998-08-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33037,GB 8A-36-8-21,GB,8A-36-8-21,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.081575,-109.496066,,,gas,active,well,,,,1998-04-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33038,GB 6-36-8-21,GB,6-36-8-21,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.081339,-109.504269,,,gas,plugged,plug,,,,1998-04-16,2021-06-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33040,NBU 297,NBU,297,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.053947,-109.526475,,,gas,active,well,,,,2001-02-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -3271,7 +3271,7 @@ UT,43-047-33086,WV 81 WG,WV 81 WG,,"KODA Uinta, LLC",047,Uintah,Wonsits Valley,4
 UT,43-047-33087,RBU 6-23F,RBU,6-23F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.936234,-109.635612,,,gas,active,well,,,,1999-07-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33088,RBU 1-10F,RBU,1-10F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.967423,-109.644687,,,gas,shut_in,well,,,,1998-08-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33089,RBU 8-22F,RBU,8-22F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.932976,-109.643576,,,gas,plugged,plug,,,,1998-09-21,2022-09-23,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-33090,RBU 11-22F,RBU,11-22F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.932387,-109.655665,,,gas,active,well,,,,1998-10-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-33090,RBU 11-22F,RBU,11-22F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.932387,-109.655665,,,gas,shut_in,well,,,,1998-10-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33091,RBU 16-22F,RBU,16-22F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.926933,-109.642981,,,gas,active,well,,,,1998-11-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33092,Morgan State 14-36,Morgan State,14-36,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.987298,-109.506885,,,gas,active,well,,,,2000-10-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33093,Morgan State 16-36,Morgan State,16-36,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.986658,-109.49774,,,gas,active,well,,,,1998-08-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -3793,7 +3793,7 @@ UT,43-047-33709,NBU 347,NBU,347,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.960
 UT,43-047-33710,Ute Tribal 1-6E3,Ute Tribal,1-6E3,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.080508,-109.691659,,,other,dry,plug,,,,2002-04-15,2002-04-15,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33711,Ute 2-6E3,Ute,2-6E3,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.072962,-109.692026,,,other,dry,plug,,,,2002-04-13,2002-04-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33712,Federal 14-17-10-18,Federal,14-17-10-18,"KODA Uinta, LLC",047,Uintah,Uteland Butte,39.938229,-109.919654,,,oil,active,well,,,,2003-09-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-33713,HCU 3-30F,HCU,3-30F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.924179,-109.714334,,,gas,active,well,,,,2001-08-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-33713,HCU 3-30F,HCU,3-30F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.924179,-109.714334,,,gas,shut_in,well,,,,2001-08-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33714,RBU 4-23E,RBU,4-23E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938409,-109.756823,,,gas,active,well,,,,2001-04-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33715,RBU 6-13E,RBU,6-13E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.949577,-109.733173,,,gas,plugged,plug,,,,2001-04-09,2021-07-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33716,RBU 10-14E,RBU,10-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.94494,-109.748382,,,gas,active,well,,,,2001-03-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -3890,7 +3890,7 @@ UT,43-047-33833,Horseshoe Bend Fed 11-1,Horseshoe Bend Fed,11-1,"Uinta Wax Opera
 UT,43-047-33835,HCU 5-30F,HCU,5-30F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.920401,-109.719026,,,gas,active,well,,,,2001-07-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33836,HCU 6-30F,HCU,6-30F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.920037,-109.709754,,,gas,active,well,,,,2001-09-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33837,State 7-36E,State,7-36E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.906331,-109.726577,,,gas,active,well,,,,2001-08-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-33838,RBU 8-10E,RBU,8-10E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.963297,-109.761407,,,gas,shut_in,well,,,,2001-04-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-33838,RBU 8-10E,RBU,8-10E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.963297,-109.761407,,,gas,active,well,,,,2001-04-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33839,RBU 12-23E,RBU,12-23E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.931325,-109.756612,,,gas,active,well,,,,2001-05-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33840,RBU 12-24E,RBU,12-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.931058,-109.738594,,,gas,shut_in,well,,,,2001-07-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-33841,RBU 14-23E,RBU,14-23E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.927011,-109.752606,,,gas,active,well,,,,2001-06-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4058,7 +4058,7 @@ UT,43-047-34039,OU GB 11W-20-8-22,OU GB,11W-20-8-22,"KODA Uinta, LLC",047,Uintah
 UT,43-047-34042,WRU EIH 4W-35-8-22,WRU EIH,4W-35-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.08508,-109.414391,,,gas,active,well,,,,2002-09-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34043,OU GB 4W-20-8-22,OU GB,4W-20-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.114936,-109.469927,,,gas,active,well,,,,2002-07-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34044,WRU EIH 3W-35-8-22,WRU EIH,3W-35-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.084691,-109.410295,,,gas,active,well,,,,2002-11-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34045,HCU 5-28F,HCU,5-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.920356,-109.678097,,,gas,active,well,,,,2001-12-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34045,HCU 5-28F,HCU,5-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.920356,-109.678097,,,gas,shut_in,well,,,,2001-12-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34046,HCU 7-29F,HCU,7-29F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.919498,-109.685825,,,gas,active,well,,,,2001-12-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34051,SCU 64-7,SCU,64-7,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.052005,-109.480726,,,gas,active,well,,,,2002-02-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34052,SCU 65-8F,SCU,65-8F,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.043632,-109.459965,,,gas,active,well,,,,2002-01-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4214,7 +4214,7 @@ UT,43-047-34279,WV 12W-14-8-21,WV,12W-14-8-21,"KODA Uinta, LLC",047,Uintah,Wonsi
 UT,43-047-34280,WV 14M-11-8-21,WV,14M-11-8-21,"KODA Uinta, LLC",047,Uintah,Wonsits Valley,40.132701,-109.524024,,,gas,active,well,,,,2005-03-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34281,WV 14W-14-8-21,WV,14W-14-8-21,"KODA Uinta, LLC",047,Uintah,Wonsits Valley,40.118223,-109.523985,,,gas,plugged,plug,,,,2002-04-08,2018-07-10,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34283,WV 16G-14-8-21,WV,16G-14-8-21,"KODA Uinta, LLC",047,Uintah,Wonsits Valley,40.11816,-109.514118,,,oil,plugged,plug,,,,2002-05-03,2026-08-12,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34284,State 13-36E,State,13-36E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.89823,-109.737991,,,gas,shut_in,well,,,,2004-07-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34284,State 13-36E,State,13-36E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.89823,-109.737991,,,gas,active,well,,,,2004-07-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34285,State 6-36E,State,6-36E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.906841,-109.733727,,,gas,active,well,,,,2003-06-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34286,Petes Wash 23-12 1,Petes Wash 23-12,1,"High River Resources Operating, LLC",047,Uintah,Uteland Butte,39.957333,-109.958363,,,gas,active,well,,,,2002-06-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34287,Sundance Fed 14-31-8-18,Sundance Fed,14-31-8-18,"Scout Energy Management, LLC",047,Uintah,8 Mile Flat North,40.072662,-109.938384,,,injection,active,swd,,,,2008-06-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4227,9 +4227,9 @@ UT,43-047-34294,WV 6W-15-8-21,WV,6W-15-8-21,"KODA Uinta, LLC",047,Uintah,Wonsits
 UT,43-047-34295,WV 10W-15-8-21,WV,10W-15-8-21,"KODA Uinta, LLC",047,Uintah,Wonsits Valley,40.122081,-109.537632,,,gas,active,well,,,,2002-01-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34296,WV 12W-15-8-21,WV,12W-15-8-21,Shenandoah Energy Inc,047,Uintah,Wonsits Valley,40.121518,-109.548723,,,other,dry,plug,,,,2002-02-07,2002-02-07,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34298,HCU 3-31F,HCU,3-31F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.907905,-109.714088,,,gas,plugged,plug,,,,2002-09-01,2021-07-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34299,HCU 5-31F,HCU,5-31F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.905223,-109.719216,,,gas,active,well,,,,2003-07-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34299,HCU 5-31F,HCU,5-31F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.905223,-109.719216,,,gas,shut_in,well,,,,2003-07-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34300,HCU 7-31F,HCU,7-31F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.905449,-109.708741,,,gas,active,well,,,,2003-01-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34302,RBU 1-23F,RBU,1-23F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.939533,-109.625059,,,gas,shut_in,well,,,,2002-09-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34302,RBU 1-23F,RBU,1-23F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.939533,-109.625059,,,gas,active,well,,,,2002-09-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34304,N Chapita 6-33-8-22,N Chapita,6-33-8-22,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.081321,-109.447446,,,gas,active,well,,,,2002-02-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34305,NDC 13-28-8-21,NDC,13-28-8-21,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.088529,-109.566291,,,gas,active,well,,,,2002-02-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34309,GBU 10-26-8-17,GBU,10-26-8-17,"Scout Energy Management, LLC",047,Uintah,Monument Butte,40.087048,-109.972059,,,oil,shut_in,well,,,,2006-06-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4264,7 +4264,7 @@ UT,43-047-34348,OU GB 13W-20-8-22,OU GB,13W-20-8-22,"KODA Uinta, LLC",047,Uintah
 UT,43-047-34349,OU GB 14W-20-8-22,OU GB,14W-20-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.103562,-109.46624,,,gas,active,well,,,,2002-07-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34350,OU GB 11W-29-8-22,OU GB,11W-29-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.091759,-109.466141,,,gas,active,well,,,,2002-08-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34351,HCU 8-27F,HCU,8-27F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.920205,-109.643922,,,gas,active,well,,,,2003-02-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34352,HCU 11-31F,HCU,11-31F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.901825,-109.712588,,,gas,active,well,,,,2003-03-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34352,HCU 11-31F,HCU,11-31F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.901825,-109.712588,,,gas,shut_in,well,,,,2003-03-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34353,HCU 13-31F,HCU,13-31F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.898292,-109.718994,,,gas,active,well,,,,2004-05-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34364,NBU 378,NBU,378,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.997893,-109.591746,,,gas,plugged,plug,,,,2002-03-24,2010-09-27,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34366,NBU 398,NBU,398,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.953393,-109.597517,,,gas,active,well,,,,2003-09-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4484,14 +4484,14 @@ UT,43-047-34658,OU GB 6W-16-8-22,OU GB,6W-16-8-22,"KODA Uinta, LLC",047,Uintah,K
 UT,43-047-34659,OU GB 7W-16-8-22,OU GB,7W-16-8-22,"KODA Uinta, LLC",047,Uintah,Kennedy Wash,40.125511,-109.442815,,,gas,active,well,,,,2003-04-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34660,OU GB 8W-16-8-22,OU GB,8W-16-8-22,"KODA Uinta, LLC",047,Uintah,Kennedy Wash,40.124875,-109.43709,,,gas,plugged,plug,,,,2003-05-21,2015-09-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34661,RBU 16-15E,RBU,16-15E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.942323,-109.760603,,,gas,active,well,,,,2003-01-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34662,RBU 10-14F,RBU,10-14F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.946764,-109.628555,,,gas,shut_in,well,,,,2002-11-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34662,RBU 10-14F,RBU,10-14F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.946764,-109.628555,,,gas,active,well,,,,2002-11-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34663,RBU 6-14E,RBU,6-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.947748,-109.751456,,,gas,shut_in,well,,,,2002-11-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34664,OU WIH 14W-21-8-22,OU WIH,14W-21-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.103282,-109.447228,,,gas,active,well,,,,2003-03-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34665,Ute Tribal 26-32,Ute Tribal,26-32,"KODA GNB, LLC",047,Uintah,,40.111228,-109.730378,,,other,dry,plug,,,,2002-11-30,2005-04-27,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34666,CIGE 257,CIGE,257,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.03819,-109.602087,,,gas,active,well,,,,2005-02-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34667,CIGE 258,CIGE,258,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.019713,-109.592469,,,gas,active,well,,,,2003-11-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34668,OU GB 12WX-29-8-22,OU GB,12WX-29-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.091506,-109.470839,,,gas,active,well,,,,2002-09-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34669,Evans Fed 4-25E,Evans Fed,4-25E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.922826,-109.742958,,,gas,shut_in,well,,,,2002-10-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34669,Evans Fed 4-25E,Evans Fed,4-25E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.922826,-109.742958,,,gas,active,well,,,,2002-10-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34670,RBU 8-23E,RBU,8-23E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938932,-109.741059,,,gas,active,well,,,,2003-08-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34671,RBU 4-24E,RBU,4-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.939004,-109.741058,,,gas,shut_in,well,,,,2004-02-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34672,NBU 370,NBU,370,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.033895,-109.582215,,,gas,active,well,,,,2003-05-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4668,7 +4668,7 @@ UT,43-047-34885,Humpback Fed 8-24-8-17,Humpback Fed,8-24-8-17,"Scout Energy Mana
 UT,43-047-34886,Humpback Fed 7-24-8-17,Humpback Fed,7-24-8-17,"Scout Energy Management, LLC",047,Uintah,Monument Butte,40.105598,-109.951881,,,injection,inactive,swd,,,,2004-07-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34887,Evans Fed 2-26E,Evans Fed,2-26E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.923687,-109.747658,,,gas,active,well,,,,2003-07-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34888,RBU 4-21E,RBU,4-21E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.937302,-109.794494,,,gas,active,well,,,,2004-06-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34889,RBU 16-24E,RBU,16-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.926856,-109.724254,,,gas,shut_in,well,,,,2004-09-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34889,RBU 16-24E,RBU,16-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.926856,-109.724254,,,gas,active,well,,,,2004-09-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34890,RBU 12-18F2,RBU,12-18F2,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.946698,-109.714744,,,gas,active,well,,,,2004-09-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34891,RBU 10-23E,RBU,10-23E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930049,-109.751064,,,gas,active,well,,,,2003-10-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34892,RBU 8-22E,RBU,8-22E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.934317,-109.760911,,,gas,active,well,,,,2004-03-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4684,7 +4684,7 @@ UT,43-047-34906,RBU 6-22E,RBU,6-22E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39
 UT,43-047-34907,RBU 2-24E,RBU,2-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.936791,-109.728938,,,gas,active,well,,,,2004-07-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34908,Evans Fed 15-25E,Evans Fed,15-25E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.916286,-109.729048,,,gas,active,well,,,,2004-04-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34909,WH Fed 11-26E,WH Fed,11-26E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.917534,-109.751865,,,gas,active,well,,,,2005-12-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34910,RBU 4-16F,RBU,4-16F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.953019,-109.676825,,,gas,active,well,,,,2004-09-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34910,RBU 4-16F,RBU,4-16F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.953019,-109.676825,,,gas,shut_in,well,,,,2004-09-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34911,RBU 12-19F,RBU,12-19F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930891,-109.713541,,,gas,active,well,,,,2005-09-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34912,RBU 14-20F,RBU,14-20F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.926971,-109.691778,,,gas,active,well,,,,2004-10-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34913,HCU 1-27F,HCU,1-27F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.922969,-109.645271,,,gas,active,well,,,,2005-02-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4731,7 +4731,7 @@ UT,43-047-34956,GB 9D-27-8-21,GB,9D-27-8-21,"KODA Uinta, LLC",047,Uintah,Natural
 UT,43-047-34957,GB 1D-27-8-21,GB,1D-27-8-21,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.099354,-109.532195,,,gas,shut_in,well,,,,2006-09-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34960,Black 6-155,Black,6-155,"Robert L Bayless Producer, LLC",047,Uintah,Natural Buttes,40.070717,-109.588265,,,oil,active,well,,,,2021-07-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34962,RBU 12-17F,RBU,12-17F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.945299,-109.696779,,,gas,active,well,,,,2004-12-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34963,RBU 2-17F,RBU,2-17F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.952045,-109.687005,,,gas,active,well,,,,2004-04-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34963,RBU 2-17F,RBU,2-17F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.952045,-109.687005,,,gas,shut_in,well,,,,2004-04-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34965,RBU 10-17F,RBU,10-17F,Dominion Expl & Prod Inc,047,Uintah,Natural Buttes,39.944539,-109.685287,,,other,dry,plug,,,,2004-12-15,2004-12-15,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34966,RBU 14-18F,RBU,14-18F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.941857,-109.708853,,,gas,active,well,,,,2004-08-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34967,RBU 10-18F,RBU,10-18F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.944569,-109.707245,,,gas,active,well,,,,2005-07-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4741,7 +4741,7 @@ UT,43-047-34970,RBU 12-3E,RBU,12-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39
 UT,43-047-34971,RBU 15-3E,RBU,15-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.970061,-109.768029,,,gas,active,well,,,,2004-08-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34974,RBU 12-10E,RBU,12-10E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.960458,-109.774899,,,gas,active,well,,,,2004-03-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34975,RBU 14-10E,RBU,14-10E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.953811,-109.773331,,,gas,active,well,,,,2004-07-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34976,RBU 16-13E,RBU,16-13E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.941717,-109.724634,,,gas,active,well,,,,2005-09-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34976,RBU 16-13E,RBU,16-13E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.941717,-109.724634,,,gas,shut_in,well,,,,2005-09-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34977,RBU 8-14E,RBU,8-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.947714,-109.742502,,,gas,active,well,,,,2004-09-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34978,RBU 6-15E,RBU,6-15E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.948446,-109.772104,,,gas,plugged,plug,,,,2004-01-22,2021-08-03,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34979,RBU 12-15E,RBU,12-15E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.944814,-109.774581,,,gas,active,well,,,,2004-10-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4750,7 +4750,7 @@ UT,43-047-34981,RBU 16-17E,RBU,16-17E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,
 UT,43-047-34982,RBU 8-21E,RBU,8-21E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.934022,-109.780648,,,gas,active,well,,,,2003-12-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34983,RBU 4-22E,RBU,4-22E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.93749,-109.775484,,,gas,active,well,,,,2004-09-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34984,WHB 4-26E,WHB,4-26E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.923592,-109.756354,,,gas,active,well,,,,2005-12-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-34985,WHB 6-26E,WHB,6-26E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.920574,-109.751377,,,gas,shut_in,well,,,,2005-12-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-34985,WHB 6-26E,WHB,6-26E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.920574,-109.751377,,,gas,active,well,,,,2005-12-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34986,RBU 2-20F,RBU,2-20F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938677,-109.686406,,,gas,active,well,,,,2004-09-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34987,RBU 9-20E,RBU,9-20E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.934276,-109.794653,,,gas,active,well,,,,2004-06-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-34988,Stagecoach U 78-8,Stagecoach U,78-8,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.052952,-109.461724,,,gas,active,well,,,,2004-02-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4798,7 +4798,7 @@ UT,43-047-35029,CWU 650-3,CWU,650-3,"Greylock Production, LLC",047,Uintah,Natura
 UT,43-047-35030,S Chapita 1-3,S Chapita,1-3,"Greylock Production, LLC",047,Uintah,Natural Buttes,39.972441,-109.320545,,,gas,active,well,,,,2004-02-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35031,S Chapita 3-3,S Chapita,3-3,"Greylock Production, LLC",047,Uintah,Natural Buttes,39.97679,-109.306726,,,gas,plugged,plug,,,,2004-01-12,2026-08-24,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35032,S Chapita 4-3,S Chapita,4-3,"Greylock Production, LLC",047,Uintah,Natural Buttes,39.976051,-109.315375,,,gas,active,well,,,,2004-01-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-35033,RBU 2-16E,RBU,2-16E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.952667,-109.784508,,,gas,shut_in,well,,,,2004-08-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-35033,RBU 2-16E,RBU,2-16E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.952667,-109.784508,,,gas,active,well,,,,2004-08-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35034,Evans Fed 8-26E,Evans Fed,8-26E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.920886,-109.742712,,,gas,active,well,,,,2004-07-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35035,WHB 12-26E,WHB,12-26E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.916637,-109.756444,,,gas,active,well,,,,2006-01-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35036,Evans Fed 11-25E,Evans Fed,11-25E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.916542,-109.733502,,,gas,active,well,,,,2004-05-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4821,7 +4821,7 @@ UT,43-047-35054,NHC 4-13-15-20,NHC,4-13-15-20,Uintah Investors LLC,047,Uintah,Fl
 UT,43-047-35055,Gorge Spring 1,Gorge Spring,1,Retamco Operating Inc,047,Uintah,,39.516682,-109.192312,,,other,dry,plug,,,,2008-10-11,2008-10-11,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35058,RBU 7-23F,RBU,7-23F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.936867,-109.628097,,,gas,active,well,,,,2006-01-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35059,RBU 12-13E,RBU,12-13E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.944634,-109.737607,,,gas,active,well,,,,2004-09-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-35060,RBU 14-13E,RBU,14-13E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.941882,-109.733163,,,gas,shut_in,well,,,,2004-09-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-35060,RBU 14-13E,RBU,14-13E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.941882,-109.733163,,,gas,active,well,,,,2004-09-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35061,RBU 2-22E,RBU,2-22E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.937267,-109.766335,,,gas,active,well,,,,2004-09-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35062,RBU 6-24E,RBU,6-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.934094,-109.734454,,,gas,active,well,,,,2005-03-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35063,Evans Fed 8-25E,Evans Fed,8-25E,XTO Energy Inc,047,Uintah,Natural Buttes,39.919809,-109.72332,,,gas,plugged,plug,,,,2004-04-18,2014-12-08,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4846,7 +4846,7 @@ UT,43-047-35083,Hanging Rock Fed 7-14,Hanging Rock Fed,7-14,McElvain Oil & Gas P
 UT,43-047-35084,Hanging Rock Fed 7-2,Hanging Rock Fed,7-2,Anschutz Exploration Corporation,047,Uintah,Oil Springs,39.794298,-109.270731,,,gas,plugged,plug,,,,2004-01-05,2024-08-23,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35085,Hanging Rock Fed 12-15,Hanging Rock Fed,12-15,McElvain Oil & Gas Properties Inc,047,Uintah,Oil Springs,39.783499,-109.289148,,,other,dry,plug,,,,2004-08-02,2004-08-02,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35086,RBU 16-14E,RBU,16-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.939067,-109.741045,,,gas,active,well,,,,2006-08-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-35087,RBU 2-3E,RBU,2-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.982342,-109.766438,,,gas,shut_in,well,,,,2005-10-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-35087,RBU 2-3E,RBU,2-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.982342,-109.766438,,,gas,active,well,,,,2005-10-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35088,RBU 6-3E,RBU,6-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.978155,-109.770894,,,gas,active,well,,,,2005-10-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35089,WHB 8-36E,WHB,8-36E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.906049,-109.723108,,,gas,active,well,,,,2004-04-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35090,Federal 10-1-9-17,Federal,10-1-9-17,"Scout Energy Management, LLC",047,Uintah,8 Mile Flat North,40.056833,-109.952254,,,oil,active,well,,,,2005-01-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4869,7 +4869,7 @@ UT,43-047-35107,NBU 922-36I,NBU,922-36I,"KODA GNB, LLC",047,Uintah,Natural Butte
 UT,43-047-35108,NBU 921-22L,NBU,921-22L,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.018631,-109.544988,,,gas,active,well,,,,2005-05-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35110,NBU 1021-2O,NBU,1021-2O,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.970907,-109.514338,,,gas,active,well,,,,2004-02-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35111,NBU 1021-16G,NBU,1021-16G,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.948127,-109.556749,,,gas,plugged,plug,,,,2003-12-14,2014-11-07,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-35112,RBU 14-24E,RBU,14-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.926943,-109.732233,,,gas,shut_in,well,,,,2005-03-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-35112,RBU 14-24E,RBU,14-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.926943,-109.732233,,,gas,active,well,,,,2005-03-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35114,OU SG 14W-11-8-22,OU SG,14W-11-8-22,"KODA Uinta, LLC",047,Uintah,Kennedy Wash,40.132401,-109.410815,,,other,dry,plug,,,,2013-12-22,2013-12-22,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35115,SG 5MU-23-8-22,SG,5MU-23-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.109903,-109.413286,,,gas,active,well,,,,2004-12-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35116,SG 6MU-23-8-22,SG,6MU-23-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.11117,-109.409115,,,gas,plugged,plug,,,,2004-08-06,2025-06-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -4892,7 +4892,7 @@ UT,43-047-35134,HCU 1-31F,HCU,1-31F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39
 UT,43-047-35135,HCU 12-31F,HCU,12-31F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.901435,-109.718853,,,gas,active,well,,,,2004-05-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35136,HCU 5-32F,HCU,5-32F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.906371,-109.695376,,,gas,active,well,,,,2004-07-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35137,HCU 2-33F,HCU,2-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.909038,-109.662205,,,gas,active,well,,,,2004-08-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-35139,HCU 5-34F,HCU,5-34F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.909484,-109.654019,,,gas,active,well,,,,2004-08-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-35139,HCU 5-34F,HCU,5-34F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.909484,-109.654019,,,gas,shut_in,well,,,,2004-08-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35140,N Hill Creek 1-6-15-20,N Hill Creek,1-6-15-20,Uintah Investors LLC,047,Uintah,Flat Rock,39.547708,-109.710627,,,gas,active,well,,,,2004-01-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35142,NBU 1022-23F,NBU,1022-23F,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.935631,-109.412029,,,gas,active,well,,,,2004-10-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35143,NBU 1022-23K,NBU,1022-23K,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.932705,-109.40889,,,gas,active,well,,,,2004-10-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -5307,7 +5307,7 @@ UT,43-047-35638,Bitter Creek 1122-6I,Bitter Creek,1122-6I,"KODA GNB, LLC",047,Ui
 UT,43-047-35639,LCU 5-35F,LCU,5-35F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.905891,-109.638729,,,gas,active,well,,,,2005-12-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35640,RBU 2-21E,RBU,2-21E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938422,-109.784468,,,gas,active,well,,,,2005-03-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35642,Bitter Creek 1122-4D,Bitter Creek,1122-4D,"KODA GNB, LLC",047,Uintah,Bitter Creek,39.895434,-109.467136,,,gas,shut_in,well,,,,2007-01-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-35643,LCU 10-2H,LCU,10-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.888407,-109.643601,,,gas,shut_in,well,,,,2005-04-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-35643,LCU 10-2H,LCU,10-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.888407,-109.643601,,,gas,active,well,,,,2005-04-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35644,RBU 10-17E,RBU,10-17E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.945239,-109.804925,,,gas,active,well,,,,2006-03-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35645,RBU 12-21E,RBU,12-21E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930349,-109.793856,,,gas,active,well,,,,2005-02-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35646,LCU 10-35F,LCU,10-35F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.902279,-109.629571,,,gas,active,well,,,,2005-04-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -5388,7 +5388,7 @@ UT,43-047-35725,HCU 9-27F,HCU,9-27F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39
 UT,43-047-35726,HCU 15-27F,HCU,15-27F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.912164,-109.648117,,,gas,active,well,,,,2005-02-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35727,HCU 9-34F,HCU,9-34F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.901916,-109.643955,,,gas,active,well,,,,2005-08-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35728,HCU 7-34F,HCU,7-34F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.90567,-109.649051,,,gas,active,well,,,,2005-08-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-35729,LCU 14-1H,LCU,14-1H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.883385,-109.630286,,,gas,active,well,,,,2005-09-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-35729,LCU 14-1H,LCU,14-1H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.883385,-109.630286,,,gas,shut_in,well,,,,2005-09-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35730,LCU 12-1H,LCU,12-1H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.886223,-109.634066,,,gas,active,well,,,,2005-04-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35731,LCU 2-12H,LCU,2-12H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.88,-109.625138,,,gas,active,well,,,,2005-09-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35732,Lamb Trust 24-22-9-19,Lamb Trust,24-22-9-19,"High River Resources Operating, LLC",047,Uintah,Pariette Bench,40.010518,-109.768415,,,gas,active,well,,,,2006-01-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -5510,7 +5510,7 @@ UT,43-047-35866,NBU 1022-8K,NBU,1022-8K,"KODA GNB, LLC",047,Uintah,Natural Butte
 UT,43-047-35867,NBU 1022-8A,NBU,1022-8A,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.968584,-109.455152,,,gas,active,well,,,,2005-12-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35868,NBU 1022-30H,NBU,1022-30H,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.919835,-109.477661,,,gas,shut_in,well,,,,2005-07-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35869,NBU 1022-30A,NBU,1022-30A,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.925589,-109.475415,,,gas,active,well,,,,2005-08-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-35872,HCU 14-32F,HCU,14-32F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.898276,-109.690195,,,gas,active,well,,,,2005-06-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-35872,HCU 14-32F,HCU,14-32F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.898276,-109.690195,,,gas,shut_in,well,,,,2005-06-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35873,HCU 3-32F,HCU,3-32F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.90905,-109.689218,,,gas,active,well,,,,2007-09-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35874,HCU 11-32F,HCU,11-32F,XTO Energy Inc,047,Uintah,Natural Buttes,39.904292,-109.689145,,,other,dry,plug,,,,2005-06-28,2005-06-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-35875,HCU 14-34F,HCU,14-34F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.898975,-109.648972,,,gas,plugged,plug,,,,2006-01-04,2022-11-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -5832,11 +5832,11 @@ UT,43-047-36314,Stumpjumper Fed 11-23-23-33,Stumpjumper Fed,11-23-23-33,Weststar
 UT,43-047-36315,Hardtail Fed 11-23-12-34,Hardtail Fed,11-23-12-34,Weststar Exploration Co,047,Uintah,Rock House,39.818259,-109.336958,,,gas,plugged,plug,,,,2006-10-27,2016-08-02,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36316,Lizzard Creek 11-1,Lizzard Creek,11-1,Anschutz Exploration Corporation,047,Uintah,Bitter Creek,39.879897,-109.427126,,,gas,active,well,,,,2006-05-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36318,RBU 14-22E,RBU,14-22E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.928371,-109.770252,,,gas,active,well,,,,2006-02-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36319,HCU 10-28F,HCU,10-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.916811,-109.667448,,,gas,active,well,,,,2006-10-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36320,HCU 13-28F,HCU,13-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.911334,-109.676949,,,gas,active,well,,,,2006-10-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36319,HCU 10-28F,HCU,10-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.916811,-109.667448,,,gas,shut_in,well,,,,2006-10-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36320,HCU 13-28F,HCU,13-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.911334,-109.676949,,,gas,shut_in,well,,,,2006-10-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36321,HCU 14-28F,HCU,14-28F,XTO Energy Inc,047,Uintah,Natural Buttes,39.912967,-109.673197,,,oil,plugged,plug,,,,2006-10-13,2019-01-02,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36322,HCU 16-32F,HCU,16-32F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.898616,-109.681205,,,gas,active,well,,,,2006-08-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36323,HCU 9-32F,HCU,9-32F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.901591,-109.682213,,,gas,active,well,,,,2006-08-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36322,HCU 16-32F,HCU,16-32F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.898616,-109.681205,,,gas,shut_in,well,,,,2006-08-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36323,HCU 9-32F,HCU,9-32F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.901591,-109.682213,,,gas,shut_in,well,,,,2006-08-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36324,HCU 8-32F,HCU,8-32F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.905818,-109.679968,,,gas,plugged,plug,,,,2006-08-31,2023-09-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36331,Love 1121-7N,Love,1121-7N,"KODA GNB, LLC",047,Uintah,Love,39.869005,-109.612017,,,gas,shut_in,well,,,,2006-06-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36332,Love 1121-7H,Love,1121-7H,"KODA GNB, LLC",047,Uintah,Love,39.876898,-109.603041,,,gas,plugged,plug,,,,2006-05-18,2017-07-14,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -5906,7 +5906,7 @@ UT,43-047-36422,Southman Cyn 9-25-22-32,Southman Cyn,9-25-22-32,"Enduring Resour
 UT,43-047-36423,Big Pack 12-21-22-2,Big Pack,12-21-22-2,Weststar Exploration Co,047,Uintah,Buck Canyon,39.804561,-109.53665,,,gas,plugged,plug,,,,2006-02-28,2016-09-25,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36424,Agency Draw 12-21-31-36,Agency Draw,12-21-31-36,Weststar Exploration Co,047,Uintah,,39.735327,-109.512909,,,gas,plugged,plug,,,,2006-05-10,2015-01-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36425,Lamb Trust 12-23-9-19,Lamb Trust,12-23-9-19,Gasco Production Company,047,Uintah,Pariette Bench,40.018981,-109.755233,,,other,dry,plug,,,,2014-04-23,2014-04-23,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36426,RBU 7-9E,RBU,7-9E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.959754,-109.784184,,,gas,shut_in,well,,,,2008-10-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36426,RBU 7-9E,RBU,7-9E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.959754,-109.784184,,,gas,active,well,,,,2008-10-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36427,RBU 9-15E,RBU,9-15E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.944921,-109.76175,,,gas,active,well,,,,2007-08-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36428,RBU 2-17E,RBU,2-17E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.951515,-109.803692,,,gas,active,well,,,,2006-06-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36429,RBU 1-17E,RBU,1-17E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.951997,-109.799727,,,gas,active,well,,,,2007-06-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -5919,7 +5919,7 @@ UT,43-047-36437,HCU 5-27F,HCU,5-27F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39
 UT,43-047-36438,HCU 4-27F,HCU,4-27F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.921797,-109.659219,,,gas,active,well,,,,2007-08-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36439,HCU 11-28F,HCU,11-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.915667,-109.671413,,,gas,active,well,,,,2007-03-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36440,HCU 5-30F2,HCU,5-30F2,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.920245,-109.715484,,,gas,active,well,,,,2007-06-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36441,HCU 1-32F2,HCU,1-32F2,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.908447,-109.682152,,,gas,active,well,,,,2006-10-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36441,HCU 1-32F2,HCU,1-32F2,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.908447,-109.682152,,,gas,shut_in,well,,,,2006-10-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36442,Federal 23-31-9-19,Federal,23-31-9-19,"High River Resources Operating, LLC",047,Uintah,Pariette Bench,39.98518,-109.825323,,,gas,active,well,,,,2006-12-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36444,EIHX 4MU-36-8-22,EIHX,4MU-36-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.08426,-109.396066,,,gas,active,well,,,,2005-09-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36445,EIHX 3MU-36-8-22,EIHX,3MU-36-8-22,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.084176,-109.389969,,,gas,active,well,,,,2005-09-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6002,15 +6002,15 @@ UT,43-047-36598,Ute Tribal 1-33-1319,Ute Tribal,1-33-1319,Discovery Natural Reso
 UT,43-047-36599,Roosevelt U 4-19,Roosevelt U,4-19,"Finley Resources, Inc",047,Uintah,Bluebell,40.380968,-109.921048,,,oil,active,well,,,,2008-02-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36600,Sheep Wash Fed 43-25-9-18,Sheep Wash Fed,43-25-9-18,"High River Resources Operating, LLC",047,Uintah,8 Mile Flat North,40.000014,-109.834698,,,gas,active,well,,,,2006-02-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36601,HCU 5-33F,HCU,5-33F,XTO Energy Inc,047,Uintah,Natural Buttes,39.905175,-109.676517,,,gas,plugged,plug,,,,2006-12-04,2019-04-06,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36602,HCU 12-33F,HCU,12-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.901835,-109.678278,,,gas,active,well,,,,2007-03-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36602,HCU 12-33F,HCU,12-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.901835,-109.678278,,,gas,shut_in,well,,,,2007-03-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36603,HCU 6-28F,HCU,6-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.918688,-109.672466,,,gas,plugged,plug,,,,2007-05-05,2020-10-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36604,HCU 12-28F,HCU,12-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.9165,-109.676451,,,gas,active,well,,,,2007-05-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36605,RBU 16-14F,RBU,16-14F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.941898,-109.626908,,,gas,active,well,,,,2006-09-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36605,RBU 16-14F,RBU,16-14F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.941898,-109.626908,,,gas,shut_in,well,,,,2006-09-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36606,RBU 14-11F,RBU,14-11F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.956102,-109.635767,,,gas,active,well,,,,2008-11-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36607,LCU 11-10H,LCU,11-10H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.873469,-109.666907,,,gas,shut_in,well,,,,2006-06-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36607,LCU 11-10H,LCU,11-10H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.873469,-109.666907,,,gas,active,well,,,,2006-06-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36608,RBU 4-3E,RBU,4-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.983356,-109.77538,,,gas,active,well,,,,2006-10-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36609,RBU 8-3E,RBU,8-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.979479,-109.761501,,,gas,active,well,,,,2006-04-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36610,RBU 14-3E,RBU,14-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.970846,-109.77147,,,gas,shut_in,well,,,,2006-05-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36610,RBU 14-3E,RBU,14-3E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.970846,-109.77147,,,gas,active,well,,,,2006-05-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36611,LCU 13-2H,LCU,13-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.884128,-109.65372,,,gas,plugged,plug,,,,2006-11-13,2024-04-25,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36614,NBE 2ML-17-9-23,NBE,2ML-17-9-23,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.041906,-109.349071,,,gas,active,well,,,,2006-02-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36615,NBE 4ML-17-9-23,NBE,4ML-17-9-23,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.041976,-109.357134,,,gas,active,well,,,,2006-03-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6114,8 +6114,8 @@ UT,43-047-36774,LCU 2-10H,LCU,2-10H,XTO Energy Inc,047,Uintah,Hill Creek,39.8803
 UT,43-047-36775,LCU 7-3H,LCU,7-3H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.891046,-109.662964,,,gas,plugged,plug,,,,2007-01-12,2023-05-02,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36776,LCU 11-3H,LCU,11-3H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.887982,-109.667562,,,gas,plugged,plug,,,,2007-12-27,2023-04-24,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36778,Flat Rock 13-29-14-20,Flat Rock,13-29-14-20,Cobra Oil & Gas Corporation,047,Uintah,Flat Rock,39.56614,-109.709552,,,gas,shut_in,well,,,,2006-03-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36779,LCU 5-2H,LCU,5-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.889215,-109.651129,,,gas,shut_in,well,,,,2008-04-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36780,LCU 11-2H,LCU,11-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.889178,-109.651059,,,gas,active,well,,,,2008-04-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36779,LCU 5-2H,LCU,5-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.889215,-109.651129,,,gas,active,well,,,,2008-04-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36780,LCU 11-2H,LCU,11-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.889178,-109.651059,,,gas,shut_in,well,,,,2008-04-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36781,WF 1P-1-15-19,WF,1P-1-15-19,Qep Energy Company,047,Uintah,Flat Rock,39.546282,-109.729239,,,gas,plugged,plug,,,,2006-01-03,2019-08-30,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36782,Ute Tribal 5-27-1319,Ute Tribal,5-27-1319,Discovery Natural Resources LLC,047,Uintah,Naval Reserve,39.659597,-109.78355,,,water_supply,plugged,plug,,,,2007-02-24,2016-07-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36783,LCU 14-36F,LCU,14-36F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.898136,-109.616073,,,gas,active,well,,,,2006-10-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6195,7 +6195,7 @@ UT,43-047-36884,S Chapita 15-3,S Chapita,15-3,"Greylock Production, LLC",047,Uin
 UT,43-047-36887,RW 01-36BG,RW,01-36BG,"KODA Uinta, LLC",047,Uintah,Red Wash,40.169796,-109.280248,,,oil,active,well,,,,2006-01-13,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36889,CWU 948-30,CWU,948-30,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.00425,-109.372108,,,gas,active,well,,,,2006-08-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36890,LCU 2-6G,LCU,2-6G,Dominion Expl & Prod Inc,047,Uintah,Love,39.894865,-109.607741,,,other,dry,plug,,,,2006-12-29,2006-12-29,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-36891,LCU 9-3H,LCU,9-3H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.888174,-109.658482,,,gas,active,well,,,,2007-12-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-36891,LCU 9-3H,LCU,9-3H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.888174,-109.658482,,,gas,shut_in,well,,,,2007-12-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36892,LCU 5-9H,LCU,5-9H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.876833,-109.691761,,,gas,active,well,,,,2008-07-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36896,LCU 11-9H,LCU,11-9H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.873761,-109.686219,,,gas,active,well,,,,2008-09-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-36897,Archy Bench Fed 12-2,Archy Bench Fed,12-2,McElvain Oil & Gas Properties Inc,047,Uintah,,39.880983,-109.40176,,,other,dry,plug,,,,2007-11-19,2007-11-19,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6323,7 +6323,7 @@ UT,43-047-37054,CWU 1098-29,CWU,1098-29,"Greylock Production, LLC",047,Uintah,Na
 UT,43-047-37055,CWU 968-34,CWU,968-34,"Greylock Production, LLC",047,Uintah,Natural Buttes,39.986991,-109.306287,,,gas,active,well,,,,2007-07-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37057,RBU 11-17E,RBU,11-17E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.944543,-109.80468,,,gas,active,well,,,,2008-05-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37058,RBU 3-17E,RBU,3-17E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.95287,-109.805799,,,gas,active,well,,,,2006-06-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-37060,HCU 4-33F,HCU,4-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.908393,-109.677368,,,gas,active,well,,,,2006-09-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-37060,HCU 4-33F,HCU,4-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.908393,-109.677368,,,gas,shut_in,well,,,,2006-09-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37077,Mulligan 822-24H,Mulligan,822-24H,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.110397,-109.381923,,,gas,active,well,,,,2006-09-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37078,Mulligan 822-24G,Mulligan,822-24G,"KODA Uinta, LLC",047,Uintah,Natural Buttes,40.110647,-109.386306,,,gas,active,well,,,,2006-04-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37079,Federal 920-25I,Federal,920-25I,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.004766,-109.607385,,,gas,active,well,,,,2006-08-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6371,8 +6371,8 @@ UT,43-047-37179,NBU 1022-35N,NBU,1022-35N,"KODA GNB, LLC",047,Uintah,Natural But
 UT,43-047-37180,NBU 1022-35J,NBU,1022-35J,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.903558,-109.404195,,,gas,active,well,,,,2007-06-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37198,LCU 6-11H,LCU,6-11H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.87686,-109.64853,,,gas,active,well,,,,2006-06-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37199,LCU 12-11H,LCU,12-11H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.873283,-109.653137,,,gas,active,well,,,,2006-07-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-37200,LCU 14-11H,LCU,14-11H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.869506,-109.6483,,,gas,active,well,,,,2006-07-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-37201,RBU 3-23F,RBU,3-23F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.939155,-109.636467,,,oil,shut_in,well,,,,2007-04-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-37200,LCU 14-11H,LCU,14-11H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.869506,-109.6483,,,gas,shut_in,well,,,,2006-07-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-37201,RBU 3-23F,RBU,3-23F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.939155,-109.636467,,,oil,active,well,,,,2007-04-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37202,HCU 6-33F,HCU,6-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.904598,-109.6733,,,gas,active,well,,,,2006-12-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37203,HCU 3-33F,HCU,3-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.910056,-109.669228,,,oil,active,well,,,,2007-04-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37204,HCU 15-28F,HCU,15-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.910001,-109.669136,,,oil,active,well,,,,2007-04-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6527,7 +6527,7 @@ UT,43-047-37444,HCU 15-33F,HCU,15-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,
 UT,43-047-37445,HCU 8-34F,HCU,8-34F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.905205,-109.643223,,,oil,active,well,,,,2007-05-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37446,HCU 2-34F,HCU,2-34F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.909131,-109.65075,,,oil,active,well,,,,2007-08-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37447,HCU 7-33F,HCU,7-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.90538,-109.662967,,,oil,active,well,,,,2007-06-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-37449,LCU 9-11H,LCU,9-11H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.873196,-109.638779,,,oil,active,well,,,,2006-07-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-37449,LCU 9-11H,LCU,9-11H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.873196,-109.638779,,,oil,shut_in,well,,,,2006-07-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37450,RBU 14-17E,RBU,14-17E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.939774,-109.80701,,,gas,active,well,,,,2007-04-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37451,WHB 13-26E,WHB,13-26E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.912231,-109.757203,,,gas,active,well,,,,2007-06-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37452,CWU 1156-1,CWU,1156-1,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.060026,-109.395438,,,gas,active,well,,,,2008-06-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6668,7 +6668,7 @@ UT,43-047-37744,NBU 1022-22H-S,NBU,1022-22H-S,"KODA GNB, LLC",047,Uintah,Natural
 UT,43-047-37746,RW 24-16BG,RW,24-16BG,"KODA Uinta, LLC",047,Uintah,Red Wash,40.203961,-109.3347,,,oil,active,well,,,,2006-12-28,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37747,RBU 15-9E,RBU,15-9E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.953025,-109.784268,,,gas,active,well,,,,2007-07-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37749,HCU 4-28F,HCU,4-28F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.923362,-109.674587,,,gas,active,well,,,,2007-12-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-37750,HCU 14-33F,HCU,14-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.898626,-109.669496,,,gas,active,well,,,,2007-06-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-37750,HCU 14-33F,HCU,14-33F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.898626,-109.669496,,,gas,shut_in,well,,,,2007-06-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37753,NBU 920-14M,NBU,920-14M,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.029478,-109.641467,,,gas,active,well,,,,2008-08-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37754,NBU 920-14N,NBU,920-14N,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.030023,-109.637202,,,gas,active,well,,,,2008-09-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37755,NBU 920-20I,NBU,920-20I,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.018928,-109.683591,,,gas,active,well,,,,2008-08-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6804,12 +6804,12 @@ UT,43-047-37985,CWU 1220-02,CWU,1220-02,"Greylock Production, LLC",047,Uintah,Na
 UT,43-047-37986,LCU 3-36F,LCU,3-36F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.910007,-109.616536,,,gas,active,well,,,,2007-09-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37987,LCU 10-36F,LCU,10-36F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.901916,-109.611236,,,gas,active,well,,,,2007-05-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37988,LCU 8-36F,LCU,8-36F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.906388,-109.607004,,,gas,active,well,,,,2007-04-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-37989,LCU 13-36F,LCU,13-36F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.897936,-109.619715,,,gas,active,well,,,,2007-04-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-37989,LCU 13-36F,LCU,13-36F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.897936,-109.619715,,,gas,shut_in,well,,,,2007-04-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37990,SSU 2G-9-8-21,SSU,2G-9-8-21,"KODA Uinta, LLC",047,Uintah,Wonsits Valley,40.143788,-109.558098,,,oil,plugged,plug,,,,2007-05-30,2007-05-30,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37991,SSU 11G-9-8-21,SSU,11G-9-8-21,"KODA Uinta, LLC",047,Uintah,Wonsits Valley,40.137743,-109.560245,,,oil,active,well,,,,2007-04-11,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37992,GH 8G-17-8-21,GH,8G-17-8-21,"KODA Uinta, LLC",047,Uintah,Gypsum Hills,40.125991,-109.571536,,,injection,inactive,swd,,,,2007-01-23,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37993,GH 16G-17-8-21,GH,16G-17-8-21,"KODA Uinta, LLC",047,Uintah,Gypsum Hills,40.118485,-109.571459,,,oil,active,well,,,,2007-05-02,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-37998,RBU 13-23F,RBU,13-23F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.927538,-109.637692,,,gas,active,well,,,,2007-04-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-37998,RBU 13-23F,RBU,13-23F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.927538,-109.637692,,,gas,shut_in,well,,,,2007-04-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-37999,LCU 6-36F,LCU,6-36F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.906424,-109.615263,,,gas,active,well,,,,2007-06-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38000,E Chapita 30-16,E Chapita,30-16,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.037625,-109.333867,,,gas,plugged,plug,,,,2008-08-12,2022-03-02,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38001,S Chapita 14-03X (Rig Skid),S Chapita 14-03X (Rig Skid),,"Greylock Production, LLC",047,Uintah,Natural Buttes,39.972847,-109.315617,,,gas,active,well,,,,2006-07-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6932,7 +6932,7 @@ UT,43-047-38252,UTCO Fee 23C-25-12-25,UTCO Fee,23C-25-12-25,"Foundation Energy M
 UT,43-047-38256,LCU 8-2H,LCU,8-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.889752,-109.639271,,,gas,plugged,plug,,,,2008-04-07,2008-04-07,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38257,LCU 12-2H,LCU,12-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.88731,-109.653845,,,gas,plugged,plug,,,,2006-12-21,2023-05-08,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38258,LCU 7-2H,LCU,7-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.891034,-109.644111,,,gas,plugged,plug,,,,2006-10-18,2020-10-06,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-38259,LCU 9-2H,LCU,9-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.889726,-109.639353,,,gas,active,well,,,,2008-04-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-38259,LCU 9-2H,LCU,9-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.889726,-109.639353,,,gas,shut_in,well,,,,2008-04-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38260,LCU 15-36F,LCU,15-36F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.897926,-109.611293,,,gas,active,well,,,,2007-03-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38261,Kings Cyn 2-32E,Kings Cyn,2-32E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.909027,-109.802033,,,gas,active,well,,,,2008-03-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38267,GH 7D-19-8-21,GH,7D-19-8-21,"KODA Uinta, LLC",047,Uintah,Gypsum Hills,40.110152,-109.594325,,,gas,active,well,,,,2008-09-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6971,7 +6971,7 @@ UT,43-047-38331,NBU 764-32E,NBU,764-32E,"Robert L Bayless Producer, LLC",047,Uin
 UT,43-047-38332,NBU 763-19E,NBU,763-19E,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.929338,-109.590121,,,gas,plugged,plug,,,,2009-07-09,2011-05-23,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38336,Federal 14-19-9-19,Federal,14-19-9-19,"High River Resources Operating, LLC",047,Uintah,Pariette Bench,40.010652,-109.830018,,,gas,active,well,,,,2008-07-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38337,Federal 34-19-9-19,Federal,34-19-9-19,"High River Resources Operating, LLC",047,Uintah,Pariette Bench,40.010682,-109.820562,,,gas,active,well,,,,2007-11-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-38343,LCU 14-2H,LCU,14-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.882888,-109.648551,,,gas,active,well,,,,2008-04-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-38343,LCU 14-2H,LCU,14-2H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.882888,-109.648551,,,gas,shut_in,well,,,,2008-04-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38344,CWU 1219-02,CWU,1219-02,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.064491,-109.414763,,,gas,active,well,,,,2007-07-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38345,CWU 1217-02,CWU,1217-02,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.069959,-109.412818,,,gas,active,well,,,,2007-07-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38346,CWU 1243-02,CWU,1243-02,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.06678,-109.405036,,,gas,shut_in,well,,,,2007-04-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -6989,9 +6989,9 @@ UT,43-047-38374,NBU 572-17E,NBU,572-17E,"KODA GNB, LLC",047,Uintah,Natural Butte
 UT,43-047-38375,NBU 566-17E,NBU,566-17E,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.953546,-109.578971,,,gas,active,well,,,,2008-04-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38376,NBU 435-17E,NBU,435-17E,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.94995,-109.583341,,,gas,active,well,,,,2008-05-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38377,NBU 571-17E,NBU,571-17E,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.945903,-109.572867,,,gas,shut_in,well,,,,2008-07-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-38380,LCU 6-3H,LCU,6-3H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.891955,-109.666011,,,gas,shut_in,well,,,,2007-09-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-38380,LCU 6-3H,LCU,6-3H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.891955,-109.666011,,,gas,active,well,,,,2007-09-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38381,LCU 10-3H,LCU,10-3H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.887978,-109.663328,,,gas,plugged,plug,,,,2008-04-04,2023-04-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-38382,LCU 16-3H,LCU,16-3H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.884126,-109.658234,,,gas,active,well,,,,2008-05-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-38382,LCU 16-3H,LCU,16-3H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.884126,-109.658234,,,gas,shut_in,well,,,,2008-05-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38389,Hoss 68-29,Hoss,68-29,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.089285,-109.345956,,,gas,active,well,,,,2008-03-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38393,Federal 2A-25-9-17 (Rig Skid),Federal 2A-25-9-17 (Rig Skid),,"Scout Energy Management, LLC",047,Uintah,8 Mile Flat North,40.007329,-109.952648,,,other,dry,plug,,,,2007-07-19,2007-07-19,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38400,Huber Fed 26-24,Huber Fed,26-24,"Uinta Wax Operating, LLC",047,Uintah,Moffat Canal,40.354549,-109.750602,,,oil,active,well,,,,2007-09-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -7030,7 +7030,7 @@ UT,43-047-38499,Knight 16-30,Knight,16-30,"Uinta Wax Operating, LLC",047,Uintah,
 UT,43-047-38500,Eliason 6-30,Eliason,6-30,"Uinta Wax Operating, LLC",047,Uintah,Randlett,40.194995,-109.814379,,,oil,plugged,plug,,,,2008-02-21,2022-06-16,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38501,Knight 14-30,Knight,14-30,"Uinta Wax Operating, LLC",047,Uintah,Randlett,40.187673,-109.813743,,,oil,plugged,plug,,,,2007-05-12,2022-06-22,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38503,LCU 4-12H,LCU,4-12H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.879422,-109.631944,,,gas,active,well,,,,2008-07-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-38504,LCU 5-12H,LCU,5-12H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.87944,-109.631862,,,gas,active,well,,,,2008-07-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-38504,LCU 5-12H,LCU,5-12H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.87944,-109.631862,,,gas,shut_in,well,,,,2008-07-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38505,LCU 6-12H,LCU,6-12H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.879447,-109.631768,,,gas,active,well,,,,2008-07-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38506,Ute Tribal 6-16-14-20,Ute Tribal,6-16-14-20,Cobra Oil & Gas Corporation,047,Uintah,Flat Rock,39.601501,-109.685159,,,gas,plugged,plug,,,,2008-04-11,2024-01-25,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38509,CWU 1221-2,CWU,1221-2,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.059029,-109.409332,,,gas,active,well,,,,2008-10-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -7067,7 +7067,7 @@ UT,43-047-38544,RBU 18-24E,RBU,18-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,
 UT,43-047-38545,RBU 19-24E,RBU,19-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.940558,-109.728272,,,gas,active,well,,,,2008-11-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38546,RBU 25-13E,RBU,25-13E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.946755,-109.728953,,,gas,active,well,,,,2009-02-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38547,RBU 31-13E,RBU,31-13E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.946801,-109.728999,,,gas,active,well,,,,2009-02-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-38548,RBU 32-13E,RBU,32-13E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.944594,-109.724966,,,gas,shut_in,well,,,,2008-05-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-38548,RBU 32-13E,RBU,32-13E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.944594,-109.724966,,,gas,active,well,,,,2008-05-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38549,RBU 17-24E,RBU,17-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938193,-109.719678,,,gas,active,well,,,,2008-12-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38550,RBU 18-19F,RBU,18-19F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938235,-109.710408,,,gas,active,well,,,,2009-01-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38551,RBU 19-19F,RBU,19-19F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.938121,-109.719644,,,gas,active,well,,,,2008-12-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -7102,7 +7102,7 @@ UT,43-047-38588,RBU 22-10E,RBU,22-10E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,
 UT,43-047-38589,RBU 21-14E,RBU,21-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.946289,-109.75826,,,gas,active,well,,,,2009-01-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38590,RBU 27-14E,RBU,27-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.946262,-109.758261,,,gas,active,well,,,,2009-01-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38591,RBU 25-14E,RBU,25-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.943882,-109.74304,,,gas,active,well,,,,2009-04-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-38592,RBU 24-14E,RBU,24-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.951253,-109.742297,,,gas,shut_in,well,,,,2009-04-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-38592,RBU 24-14E,RBU,24-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.951253,-109.742297,,,gas,active,well,,,,2009-04-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38593,RBU 23-14E,RBU,23-14E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.94819,-109.750687,,,gas,active,well,,,,2008-09-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38594,RBU 30-10E,RBU,30-10E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.954273,-109.77275,,,gas,active,well,,,,2009-06-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38595,RBU 31-10E,RBU,31-10E,XTO Energy Inc,047,Uintah,Natural Buttes,39.953839,-109.764094,,,other,dry,plug,,,,2007-09-14,2007-09-14,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -7148,7 +7148,7 @@ UT,43-047-38672,CWU 1227-6H,CWU,1227-6H,"Greylock Production, LLC",047,Uintah,Na
 UT,43-047-38673,Lamb Trust 34-22A-9-19,Lamb Trust,34-22A-9-19,"High River Resources Operating, LLC",047,Uintah,Pariette Bench,40.010722,-109.762213,,,gas,active,well,,,,2007-03-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38674,Hoss 13-31,Hoss,13-31,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.081281,-109.36339,,,gas,shut_in,well,,,,2008-04-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38680,LCU 10-16H,LCU,10-16H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.85921,-109.682977,,,gas,plugged,plug,,,,2009-06-01,2022-07-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-38681,LCU 14-16H,LCU,14-16H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.854772,-109.686464,,,gas,active,well,,,,2009-05-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-38681,LCU 14-16H,LCU,14-16H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.854772,-109.686464,,,gas,shut_in,well,,,,2009-05-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38689,RBU 15-8E,RBU,15-8E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.952041,-109.799644,,,gas,active,well,,,,2009-02-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38690,Kings Cyn 11-36D,Kings Cyn,11-36D,XTO Energy Inc,047,Uintah,Natural Buttes,39.899256,-109.844244,,,other,dry,plug,,,,2008-03-26,2008-03-26,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-38692,Hoss 16-31,Hoss,16-31,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.084022,-109.375769,,,gas,active,well,,,,2007-05-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -7312,7 +7312,7 @@ UT,43-047-39060,E Chapita 48-16,E Chapita,48-16,"Greylock Production, LLC",047,U
 UT,43-047-39061,E Chapita 47-16,E Chapita,47-16,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.037276,-109.329609,,,gas,active,well,,,,2008-09-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-39062,CWU 1212-12,CWU,1212-12,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.04396,-109.379698,,,gas,active,well,,,,2008-12-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-39063,HCU 10-32F,HCU,10-32F,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.904534,-109.689012,,,gas,active,well,,,,2009-03-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-39064,Ute Tribal 2-11H,Ute Tribal,2-11H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.880463,-109.649219,,,gas,active,well,,,,2007-10-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-39064,Ute Tribal 2-11H,Ute Tribal,2-11H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.880463,-109.649219,,,gas,shut_in,well,,,,2007-10-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-39065,Ute Tribal 3-11H,Ute Tribal,3-11H,XTO Energy Inc,047,Uintah,Hill Creek,39.880481,-109.649242,,,gas,plugged,plug,,,,2007-10-17,2019-09-03,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-39066,Ute Tribal 7-11H,Ute Tribal,7-11H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.877087,-109.644058,,,gas,plugged,plug,,,,2007-06-14,2023-09-21,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-39067,Ute Tribal 8-11H,Ute Tribal,8-11H,Utah Gas Op Ltd,047,Uintah,Hill Creek,39.876276,-109.640157,,,gas,shut_in,well,,,,2007-09-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -7742,7 +7742,7 @@ UT,43-047-39885,CWU 1373-29,CWU,1373-29,"Greylock Production, LLC",047,Uintah,Na
 UT,43-047-39886,CWU 1370-30,CWU,1370-30,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.00346,-109.368531,,,gas,active,well,,,,2009-01-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-39890,KC 6-36D,KC,6-36D,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.902803,-109.846641,,,gas,active,well,,,,2009-01-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-39891,KC 7-36D,KC,7-36D,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.900693,-109.83747,,,gas,active,well,,,,2009-03-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-39892,KC 8-36D,KC,8-36D,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.900701,-109.837388,,,gas,active,well,,,,2009-03-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-39892,KC 8-36D,KC,8-36D,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.900701,-109.837388,,,gas,shut_in,well,,,,2009-03-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-39894,CWU 723-28,CWU,723-28,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.008818,-109.3354,,,gas,active,well,,,,2009-06-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-39895,CWU 1046-30,CWU,1046-30,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.011122,-109.363064,,,gas,active,well,,,,2008-11-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-39896,CWU 727-29,CWU,727-29,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.012982,-109.352545,,,gas,shut_in,well,,,,2009-05-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -8042,9 +8042,9 @@ UT,43-047-40514,E Chapita 85-03,E Chapita,85-03,"Greylock Production, LLC",047,U
 UT,43-047-40515,E Chapita 84-03,E Chapita,84-03,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.069199,-109.310021,,,gas,shut_in,well,,,,2010-07-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-40516,E Chapita 82-03,E Chapita,82-03,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.070757,-109.320525,,,gas,active,well,,,,2010-08-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-40517,E Chapita 83-03,E Chapita,83-03,"Greylock Production, LLC",047,Uintah,Natural Buttes,40.070267,-109.317195,,,gas,active,well,,,,2010-08-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-40525,RBU 28-24E,RBU,28-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930417,-109.732661,,,gas,shut_in,well,,,,2012-12-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-40525,RBU 28-24E,RBU,28-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930417,-109.732661,,,gas,active,well,,,,2012-12-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-40526,RBU 46-24E,RBU,46-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930301,-109.732827,,,gas,active,well,,,,2012-12-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-40527,RBU 27-24E,RBU,27-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930452,-109.732613,,,gas,shut_in,well,,,,2012-12-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-40527,RBU 27-24E,RBU,27-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930452,-109.732613,,,gas,active,well,,,,2012-12-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-40528,RBU 26-24E,RBU,26-24E,Utah Gas Op Ltd,047,Uintah,Natural Buttes,39.930372,-109.73272,,,gas,active,well,,,,2012-12-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-40534,Castle Draw St N-2-9-17,Castle Draw St,N-2-9-17,"Scout Energy Management, LLC",047,Uintah,Monument Butte,40.061805,-109.976261,,,oil,active,well,,,,2010-06-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-40535,NBU 920-15PT,NBU,920-15PT,"KODA GNB, LLC",047,Uintah,Natural Buttes,40.029605,-109.64614,,,gas,active,well,,,,2011-01-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -8833,7 +8833,7 @@ UT,43-047-51281,Federal 34-19G-9-19,Federal,34-19G-9-19,"High River Resources Op
 UT,43-047-51282,Greater Mon Butte 3A-12-9-18H (Rig Skid),Greater Mon Butte 3A-12-9-18H (Rig Skid),,"Scout Energy Management, LLC",047,Uintah,8 Mile Flat North,40.050789,-109.844373,,,gas,shut_in,well,,,,2012-06-15,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-51283,HB Yulia 3-2,HB Yulia,3-2,Quinex Energy Corp,047,Uintah,Horseshoe Bend,40.238773,-109.529682,,,oil,plugged,plug,,,,2011-08-20,2021-09-04,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-51284,HB Mikhail 4-2,HB Mikhail,4-2,Quinex Energy Corp,047,Uintah,Horseshoe Bend,40.239571,-109.52515,,,oil,plugged,plug,,,,2011-08-20,2021-09-12,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-51285,Four Star 7-32-7-20,Four Star,7-32-7-20,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.22451,-109.713269,,,oil,active,well,,,,2011-02-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-51285,Four Star 7-32-7-20,Four Star,7-32-7-20,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.22451,-109.713269,,,oil,shut_in,well,,,,2011-02-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-51288,Ute Tribal 5-2-4-1E,Ute Tribal,5-2-4-1E,"FourPoint Resources, LLC",047,Uintah,Leland Bench,40.165982,-109.857077,,,oil,shut_in,well,,,,2011-04-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-51289,Ute Tribal 9-3-4-1E,Ute Tribal,9-3-4-1E,"FourPoint Resources, LLC",047,Uintah,Leland Bench,40.161939,-109.861842,,,oil,shut_in,well,,,,2011-04-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-51290,Ute Tribal 3-10-4-1E,Ute Tribal,3-10-4-1E,"FourPoint Resources, LLC",047,Uintah,Leland Bench,40.155361,-109.871862,,,oil,shut_in,well,,,,2011-05-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -9817,14 +9817,14 @@ UT,43-047-52613,NBU 921-22O1CS,NBU,921-22O1CS,"KODA GNB, LLC",047,Uintah,Natural
 UT,43-047-52632,Aurora Federal 2-19D-7-20,Aurora Federal,2-19D-7-20,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.202535,-109.711487,,,oil,active,well,,,,2013-03-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52633,Aurora Federal 4-21D-7-20,Aurora Federal,4-21D-7-20,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.202793,-109.683178,,,oil,active,well,,,,2013-08-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52636,Aurora 8-17D-7-20,Aurora,8-17D-7-20,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.21128,-109.684847,,,oil,active,well,,,,2013-03-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-52637,Ute 13-2A-4-1,Ute,13-2A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.141144,-109.82736,,,oil,active,well,,,,2013-04-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-52637,Ute 13-2A-4-1,Ute,13-2A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.141144,-109.82736,,,oil,shut_in,well,,,,2013-04-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52638,Ute 13-3A-4-1,Ute,13-3A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.141138,-109.83215,,,oil,shut_in,well,,,,2013-10-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52639,Ute 13-4A-4-1,Ute,13-4A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.140933,-109.836872,,,oil,active,well,,,,2013-10-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52640,Ute 13-5A-4-1,Ute,13-5A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.137871,-109.838767,,,oil,shut_in,well,,,,2013-10-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52641,Ute 13-6A-4-1,Ute,13-6A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.137877,-109.832158,,,oil,shut_in,well,,,,2013-01-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52642,Four Star Fed 6-27-7-20E,Four Star Fed,6-27-7-20E,"Uinta Wax Operating, LLC",047,Uintah,Three Rivers,40.182083,-109.654437,,,oil,active,well,,,,2015-11-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52643,Ute 13-7A-4-1,Ute,13-7A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.137882,-109.827357,,,oil,shut_in,well,,,,2013-10-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-52644,Ute 13-8A-4-1,Ute,13-8A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.137959,-109.823365,,,oil,shut_in,well,,,,2013-01-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-52644,Ute 13-8A-4-1,Ute,13-8A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.137959,-109.823365,,,oil,active,well,,,,2013-01-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52645,Ute 13-9A-4-1,Ute,13-9A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.134217,-109.823124,,,oil,shut_in,well,,,,2013-04-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52646,Ute 13-11A-4-1,Ute,13-11A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.134228,-109.832174,,,oil,active,well,,,,2013-01-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52647,Ute 13-10A-4-1,Ute,13-10A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.134225,-109.827373,,,oil,active,well,,,,2013-11-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -9841,13 +9841,13 @@ UT,43-047-52657,Ute 16-3A-4-1,Ute,16-3A-4-1,"Finley Resources, Inc",047,Uintah,L
 UT,43-047-52658,Ute 16-4A-4-1,Ute,16-4A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.141022,-109.893699,,,oil,active,well,,,,2014-01-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52659,Ute 16-6A-4-1,Ute,16-6A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.137756,-109.891345,,,oil,active,well,,,,2013-12-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52660,Ute 16-9A-4-1,Ute,16-9A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.132268,-109.880049,,,oil,active,well,,,,2013-04-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-52661,Ute 13-16A-4-1,Ute,13-16A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.12967,-109.823355,,,oil,active,well,,,,2013-04-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-52662,Ute 16-1A-4-1,Ute,16-1A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.139575,-109.880011,,,oil,active,well,,,,2013-03-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-52661,Ute 13-16A-4-1,Ute,13-16A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.12967,-109.823355,,,oil,shut_in,well,,,,2013-04-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-52662,Ute 16-1A-4-1,Ute,16-1A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.139575,-109.880011,,,oil,shut_in,well,,,,2013-03-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52663,Ute 16-2A-4-1,Ute,16-2A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.141021,-109.884249,,,oil,active,well,,,,2013-12-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52664,Ute 16-5A-4-1,Ute,16-5A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.13776,-109.895595,,,oil,active,well,,,,2014-04-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52665,Ute 16-7A-4-1,Ute,16-7A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.13776,-109.884267,,,oil,active,well,,,,2013-03-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52666,Ute 16-11A-4-1,Ute,16-11A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.131801,-109.891348,,,oil,active,well,,,,2013-03-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-52667,Ute 16-8A-4-1,Ute,16-8A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.135944,-109.880024,,,oil,active,well,,,,2013-03-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-52667,Ute 16-8A-4-1,Ute,16-8A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.135944,-109.880024,,,oil,shut_in,well,,,,2013-03-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52668,Ute 16-10A-4-1,Ute,16-10A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.132264,-109.884298,,,oil,shut_in,well,,,,2013-03-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52669,Ute 16-15A-4-1,Ute,16-15A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.129003,-109.884316,,,oil,active,well,,,,2013-02-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-52670,Ute 16-14A-4-1,Ute,16-14A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.129218,-109.888843,,,oil,active,well,,,,2013-05-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -10149,7 +10149,7 @@ UT,43-047-53268,Bonanza 1023-7P1BS,Bonanza,1023-7P1BS,"KODA GNB, LLC",047,Uintah
 UT,43-047-53269,Bonanza 1023-7P1CS,Bonanza,1023-7P1CS,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.956348,-109.367638,,,gas,shut_in,well,,,,2015-04-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53270,Bonanza 1023-7P4BS,Bonanza,1023-7P4BS,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.95633,-109.367673,,,gas,active,well,,,,2015-05-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53273,Three Rivers 2-33-820,Three Rivers,2-33-820,"Vaquero Uinta, LLC",047,Uintah,Three Rivers,40.152165,-109.63373,,,oil,active,well,,,,2013-05-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-53275,FD 2-15-3-2,FD,2-15-3-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.228073,-109.751577,,,oil,shut_in,well,,,,2013-07-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-53275,FD 2-15-3-2,FD,2-15-3-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.228073,-109.751577,,,oil,active,well,,,,2013-07-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53278,Three Rivers 27-34-720,Three Rivers,27-34-720,"Vaquero Uinta, LLC",047,Uintah,Three Rivers,40.173296,-109.652543,,,oil,active,well,,,,2014-05-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53281,Three Rivers 34-31T-720,Three Rivers,34-31T-720,"Vaquero Uinta, LLC",047,Uintah,Three Rivers,40.173187,-109.65251,,,oil,active,well,,,,2014-05-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53282,Three Rivers Fed 34-35-720,Three Rivers Fed,34-35-720,"Vaquero Uinta, LLC",047,Uintah,Three Rivers,40.159601,-109.658673,,,oil,active,well,,,,2014-03-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -10281,7 +10281,7 @@ UT,43-047-53529,RU 29-13D,RU,29-13D,"Finley Resources, Inc",047,Uintah,Bluebell,
 UT,43-047-53530,NBU 1022-5A1BS,NBU,1022-5A1BS,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.982997,-109.454336,,,gas,active,well,,,,2014-05-20,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53532,NBU 1022-5A1CS,NBU,1022-5A1CS,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.983006,-109.45437,,,gas,active,well,,,,2014-05-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53534,Ute 27-3A-4-1,Ute,27-3A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.112004,-109.870549,,,oil,active,well,,,,2014-08-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-53535,Ute 27-2A-4-1,Ute,27-2A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.112032,-109.867861,,,oil,active,well,,,,2014-08-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-53535,Ute 27-2A-4-1,Ute,27-2A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.112032,-109.867861,,,oil,shut_in,well,,,,2014-08-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53536,Ute 27-1A-4-1,Ute,27-1A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.111991,-109.862793,,,oil,shut_in,well,,,,2014-09-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53538,Ute 26-5A-4-1,Ute,26-5A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.107692,-109.85803,,,oil,active,well,,,,2014-12-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53539,Ute 25-3A-4-1,Ute,25-3A-4-1,"Finley Resources, Inc",047,Uintah,Leland Bench,40.112286,-109.832678,,,oil,active,well,,,,2014-10-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -10366,7 +10366,7 @@ UT,43-047-53715,FD Federal 3-25-6-19,FD Federal,3-25-6-19,"Finley Resources, Inc
 UT,43-047-53716,FD Federal 3-26-6-19,FD Federal,3-26-6-19,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.274517,-109.752594,,,oil,active,well,,,,2014-07-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53717,FD Federal 12-15-6-19,FD Federal,12-15-6-19,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.296675,-109.775812,,,oil,active,well,,,,2014-09-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53718,FD Federal 6-22-6-19,FD Federal,6-22-6-19,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.286074,-109.770145,,,oil,active,well,,,,2014-10-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-53719,FD Federal 16-22-6-19,FD Federal,16-22-6-19,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.278552,-109.762577,,,oil,shut_in,well,,,,2014-09-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-53719,FD Federal 16-22-6-19,FD Federal,16-22-6-19,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.278552,-109.762577,,,oil,active,well,,,,2014-09-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53721,FD Federal 9-23-6-19,FD Federal,9-23-6-19,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.281273,-109.743341,,,oil,active,well,,,,2018-05-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53723,Three Rivers Federal 33-13-720,Three Rivers Federal,33-13-720,"Vaquero Uinta, LLC",047,Uintah,Three Rivers,40.169713,-109.67939,,,oil,active,well,,,,2014-01-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53724,Three Rivers Federal 33-12-720,Three Rivers Federal,33-12-720,"Vaquero Uinta, LLC",047,Uintah,Three Rivers,40.169604,-109.67931,,,oil,active,well,,,,2013-12-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -10439,7 +10439,7 @@ UT,43-047-53868,NBU 1022-4O1CS,NBU,1022-4O1CS,"KODA GNB, LLC",047,Uintah,Natural
 UT,43-047-53869,NBU 1022-4O4BS,NBU,1022-4O4BS,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.970606,-109.442683,,,gas,shut_in,well,,,,2015-02-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53870,NBU 1022-4O4CS,NBU,1022-4O4CS,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.970597,-109.442648,,,gas,active,well,,,,2015-03-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53871,NBU 1022-4P4CS,NBU,1022-4P4CS,"KODA GNB, LLC",047,Uintah,Natural Buttes,39.970578,-109.442625,,,gas,active,well,,,,2015-03-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-53872,FD 5-17D-2-2,FD,5-17D-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.310413,-109.800712,,,oil,shut_in,well,,,,2014-10-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-53872,FD 5-17D-2-2,FD,5-17D-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.310413,-109.800712,,,oil,active,well,,,,2014-10-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53873,FD 9-33-2-2,FD,9-33-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.262394,-109.766376,,,oil,active,well,,,,2014-07-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53874,FD 1-32-2-2,FD,1-32-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.26937,-109.786254,,,oil,active,well,,,,2014-05-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53875,FD 1-18D-2-2,FD,1-18D-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.315138,-109.805489,,,oil,active,well,,,,2014-10-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -10447,7 +10447,7 @@ UT,43-047-53877,FD 11-29D-2-2,FD,11-29D-2-2,"Finley Resources, Inc",047,Uintah,M
 UT,43-047-53878,FD 1-31-2-2,FD,1-31-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.270655,-109.80579,,,oil,active,well,,,,2014-03-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53879,FD 11-33-2-2,FD,11-33-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.263541,-109.775904,,,oil,active,well,,,,2014-06-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53880,FD 11-32-2-2,FD,11-32-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.263422,-109.797227,,,oil,shut_in,well,,,,2014-04-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-53883,Aurora Federal 15-23D-7-20,Aurora Federal,15-23D-7-20,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.189545,-109.635353,,,oil,active,well,,,,2014-08-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-53883,Aurora Federal 15-23D-7-20,Aurora Federal,15-23D-7-20,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.189545,-109.635353,,,oil,shut_in,well,,,,2014-08-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53884,FD 7-10-3-2,FD,7-10-3-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.238638,-109.752982,,,swd,active,swd,,,,2014-10-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53890,Ute Tribal 5-28-4-2E,Ute Tribal,5-28-4-2E,"Uinta Wax Operating, LLC",047,Uintah,Leland Bench,40.109314,-109.775153,,,oil,active,well,,,,2015-01-21,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-53892,Ute Tribal 6-28-4-2E,Ute Tribal,6-28-4-2E,"Uinta Wax Operating, LLC",047,Uintah,Leland Bench,40.109349,-109.775094,,,oil,active,well,,,,2015-01-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -10597,7 +10597,7 @@ UT,43-047-54289,Three Rivers 16-36T-820,Three Rivers,16-36T-820,"Vaquero Uinta, 
 UT,43-047-54290,Three Rivers 16-32T-820,Three Rivers,16-32T-820,"Vaquero Uinta, LLC",047,Uintah,Three Rivers,40.128154,-109.670758,,,oil,active,well,,,,2014-05-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-54292,Three Rivers 16-42T-820,Three Rivers,16-42T-820,"Vaquero Uinta, LLC",047,Uintah,Three Rivers,40.128136,-109.666041,,,oil,active,well,,,,2014-05-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-54294,FD 10-17-2-2,FD,10-17-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.308455,-109.792568,,,oil,active,well,,,,2014-11-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-54296,FD 5-30-2-2,FD,5-30-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.28233,-109.818866,,,oil,shut_in,well,,,,2014-11-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-54296,FD 5-30-2-2,FD,5-30-2-2,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.28233,-109.818866,,,oil,active,well,,,,2014-11-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-54301,Deep Creek 35-3A-4-2,Deep Creek,35-3A-4-2,"Finley Resources, Inc",047,Uintah,Leland Bench,40.098473,-109.737995,,,oil,active,well,,,,2018-04-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-54303,Aurora Federal 1-1D-7-19,Aurora Federal,1-1D-7-19,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.245787,-109.727726,,,oil,active,well,,,,2014-12-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-54304,Aurora Federal 3-1-7-19,Aurora Federal,3-1-7-19,"Finley Resources, Inc",047,Uintah,Moffat Canal,40.245569,-109.734185,,,oil,active,well,,,,2014-12-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -10831,7 +10831,7 @@ UT,43-047-55222,USA 9-9A-8-20,USA,9-9A-8-20,"Finley Resources, Inc",047,Uintah,T
 UT,43-047-55223,USA 9-10B-8-20,USA,9-10B-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.13524,-109.671196,,,oil,active,well,,,,2017-08-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55224,USA 9-10A-8-20,USA,9-10A-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.135356,-109.671064,,,oil,active,well,,,,2017-08-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55225,USA 9-9B-8-20,USA,9-9B-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.135276,-109.671148,,,oil,active,well,,,,2017-08-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-55226,USA 9-11A-8-20,USA,9-11A-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.135567,-109.676084,,,oil,active,well,,,,2017-07-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-55226,USA 9-11A-8-20,USA,9-11A-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.135567,-109.676084,,,oil,shut_in,well,,,,2017-07-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55227,USA 9-11B-8-20,USA,9-11B-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.135549,-109.676155,,,oil,active,well,,,,2017-07-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55228,USA 9-12A-8-20,USA,9-12A-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.136132,-109.678268,,,oil,active,well,,,,2017-06-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55229,USA 9-12B-8-20,USA,9-12B-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.136104,-109.67821,,,oil,active,well,,,,2017-06-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -10842,8 +10842,8 @@ UT,43-047-55233,USA 9-16A-8-20,USA,9-16A-8-20,"Finley Resources, Inc",047,Uintah
 UT,43-047-55234,USA 9-16B-8-20,USA,9-16B-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.132281,-109.671594,,,oil,active,well,,,,2017-09-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55235,USA 9-15A-8-20,USA,9-15A-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.132182,-109.671619,,,oil,active,well,,,,2017-09-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55236,USA 9-14B-8-20,USA,9-14B-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.132982,-109.676146,,,oil,shut_in,well,,,,2017-06-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-55237,USA 9-14A-8-20,USA,9-14A-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.132936,-109.6761,,,oil,active,well,,,,2017-07-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-55238,Finley Federal 31-2B-7-20,Finley Federal,31-2B-7-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.170104,-109.707638,,,oil,active,well,,,,2017-03-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-55237,USA 9-14A-8-20,USA,9-14A-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.132936,-109.6761,,,oil,shut_in,well,,,,2017-07-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-55238,Finley Federal 31-2B-7-20,Finley Federal,31-2B-7-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.170104,-109.707638,,,oil,shut_in,well,,,,2017-03-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55239,Three Rivers Fed 5-24-820,Three Rivers Fed,5-24-820,"Vaquero Uinta, LLC",047,Uintah,Three Rivers,40.149481,-109.694704,,,other,dry,plug,,,,,2023-11-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55258,Finley Federal 31-8B-7-20,Finley Federal,31-8B-7-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.167448,-109.706209,,,oil,active,well,,,,2017-03-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55259,Finley Federal 31-1B-7-20,Finley Federal,31-1B-7-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.171124,-109.702193,,,oil,active,well,,,,2017-03-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -10894,7 +10894,7 @@ UT,43-047-55422,Winn 2-21-3-1E-H1,Winn,2-21-3-1E-H1,"Uinta Wax Operating, LLC",0
 UT,43-047-55447,McMullin 4-36A1,McMullin,4-36A1,"Crescent Energy Operating, LLC",047,Uintah,Bluebell,40.357694,-109.953993,,,oil,active,well,,,,2016-10-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55449,Pelican 15-8A-7-20,Pelican,15-8A-7-20,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.213057,-109.649794,,,oil,active,well,,,,2017-10-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55451,Finley Federal 4-6A-8-20,Finley Federal,4-6A-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.155957,-109.677132,,,oil,active,well,,,,2017-05-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-55452,Finley Federal 4-5B-8-20,Finley Federal,4-5B-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.155995,-109.677272,,,oil,shut_in,well,,,,2017-05-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-55452,Finley Federal 4-5B-8-20,Finley Federal,4-5B-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.155995,-109.677272,,,oil,active,well,,,,2017-05-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55453,Finley Federal 4-5A-8-20,Finley Federal,4-5A-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.155976,-109.677202,,,oil,shut_in,well,,,,2017-05-11,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55454,Fin Federal 4-6B-8-20X 1,Fin Federal 4-6B-8-20X,1,"Finley Resources, Inc",047,Uintah,Three Rivers,40.155939,-109.677062,,,other,dry,plug,,,,2017-02-09,2017-02-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55477,Murray 3-27A1E,Murray,3-27A1E,"Crescent Energy Operating, LLC",047,Uintah,Bluebell,40.372737,-109.87146,,,oil,active,well,,,,2016-07-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -10925,7 +10925,7 @@ UT,43-047-55660,RW 09C-16A,RW,09C-16A,"KODA Uinta, LLC",047,Uintah,Red Wash,40.2
 UT,43-047-55662,RW 08B-21A,RW,08B-21A,"KODA Uinta, LLC",047,Uintah,Red Wash,40.204297,-109.43965,,,gas,active,well,,,,2021-02-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55664,RW 16B-16A,RW,16B-16A,"KODA Uinta, LLC",047,Uintah,Red Wash,40.204217,-109.439746,,,gas,active,well,,,,2021-02-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55666,Young 2-2B1,Young,2-2B1,SM Energy Company,047,Uintah,Bluebell,40.343268,-109.957725,,,oil,active,well,,,,2017-06-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-55676,Finley Federal 4-6B-8-20,Finley Federal,4-6B-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.155929,-109.677027,,,oil,shut_in,well,,,,2017-05-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-55676,Finley Federal 4-6B-8-20,Finley Federal,4-6B-8-20,"Finley Resources, Inc",047,Uintah,Three Rivers,40.155929,-109.677027,,,oil,active,well,,,,2017-05-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55677,Butcher Butte 31-34H-21E,Butcher Butte,31-34H-21E,"Uinta Wax Operating, LLC",047,Uintah,Bluebell,40.256833,-109.933782,,,oil,active,well,,,,2019-09-26,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55721,Pelican 15-14A-7-20,Pelican,15-14A-7-20,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.203141,-109.660906,,,oil,active,well,,,,2018-03-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-55722,Pelican 15-13A-7-20,Pelican,15-13A-7-20,"Finley Resources, Inc",047,Uintah,Brennan Bottom,40.203196,-109.660975,,,oil,active,well,,,,2018-03-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -11436,12 +11436,12 @@ UT,43-047-56687,Ute Tribal 34-16-4-2E,Ute Tribal,34-16-4-2E,"Uinta Wax Operating
 UT,43-047-56688,Ute Tribal 02-09-5-2E,Ute Tribal,02-09-5-2E,"Finley Resources, Inc",047,Uintah,Leland Bench,40.080032,-109.72412,,,oil,active,well,,,,2022-01-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-56689,Ute Tribal 02-08-5-2E,Ute Tribal,02-08-5-2E,"Finley Resources, Inc",047,Uintah,Leland Bench,40.079945,-109.724368,,,oil,active,well,,,,2021-07-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-56690,Black Bear Tribal 01-12-5-2E,Black Bear Tribal,01-12-5-2E,"Uinta Wax Operating, LLC",047,Uintah,,40.079941,-109.724091,,,oil,permit,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
-UT,43-047-56691,Ute Tribal 33-13-4-2E,Ute Tribal,33-13-4-2E,"Finley Resources, Inc",047,Uintah,Leland Bench,40.086571,-109.784981,,,oil,shut_in,well,,,,2022-01-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-56691,Ute Tribal 33-13-4-2E,Ute Tribal,33-13-4-2E,"Finley Resources, Inc",047,Uintah,Leland Bench,40.086571,-109.784981,,,oil,active,well,,,,2022-01-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-56692,Ute Tribal 32-16-4-2E,Ute Tribal,32-16-4-2E,"Finley Resources, Inc",047,Uintah,Leland Bench,40.086578,-109.785049,,,oil,active,well,,,,2022-01-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-56693,Ute Tribal 05-08-5-2E,Ute Tribal,05-08-5-2E,"Uinta Wax Operating, LLC",047,Uintah,,40.082821,-109.784088,,,oil,permit,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
 UT,43-047-56694,Ute Tribal 05-02-5-2E,Ute Tribal,05-02-5-2E,"Uinta Wax Operating, LLC",047,Uintah,,40.082874,-109.784073,,,oil,permit,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
 UT,43-047-56695,Ute Tribal 05-01-5-2E,Ute Tribal,05-01-5-2E,"Finley Resources, Inc",047,Uintah,Leland Bench,40.086597,-109.785118,,,oil,active,well,,,,2022-01-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-047-56699,Ute Tribal 04-04-5-2E,Ute Tribal,04-04-5-2E,"Finley Resources, Inc",047,Uintah,Leland Bench,40.086551,-109.78491,,,oil,shut_in,well,,,,2022-01-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-047-56699,Ute Tribal 04-04-5-2E,Ute Tribal,04-04-5-2E,"Finley Resources, Inc",047,Uintah,Leland Bench,40.086551,-109.78491,,,oil,active,well,,,,2022-01-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-56700,Ute Tribal 19-16-4-3E,Ute Tribal,19-16-4-3E,"Finley Resources, Inc",047,Uintah,Three Rivers,40.115257,-109.68689,,,oil,active,well,,,,2021-11-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-56701,Ute Tribal 20-12-4S-3E,Ute Tribal,20-12-4S-3E,"Uinta Wax Operating, LLC",047,Uintah,Three Rivers,40.115356,-109.686928,,,oil,permit,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
 UT,43-047-56702,Ute Tribal 20-13-4-3E,Ute Tribal,20-13-4-3E,"Finley Resources, Inc",047,Uintah,Three Rivers,40.115204,-109.686867,,,oil,active,well,,,,2021-11-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -12328,7 +12328,7 @@ UT,43-047-57748,COOK 11A1-5-723,COOK,11A1-5-723,"KODA Uinta, LLC",047,Uintah,Wal
 UT,43-047-57749,COOK 11A4-5-723,COOK,11A4-5-723,"KODA Uinta, LLC",047,Uintah,Walker Hollow,40.237736,-109.353668,,,gas,permit,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
 UT,43-047-57750,COOK 14A1-8-723,COOK,14A1-8-723,"KODA Uinta, LLC",047,Uintah,Walker Hollow,40.23653,-109.353729,,,gas,active,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
 UT,43-047-57751,COOK 8D4-5-723,COOK,8D4-5-723,"KODA Uinta, LLC",047,Uintah,Walker Hollow,40.236691,-109.353722,,,gas,active,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
-UT,43-047-57752,COOK 8D1-5-723,COOK,8D1-5-723,"KODA Uinta, LLC",047,Uintah,Walker Hollow,40.23661,-109.353729,,,gas,active,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
+UT,43-047-57752,COOK 8D1-5-723,COOK,8D1-5-723,"KODA Uinta, LLC",047,Uintah,Walker Hollow,40.23661,-109.353729,,,gas,active,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-047-57753,COOK 8A1-5-723,COOK,8A1-5-723,"KODA Uinta, LLC",047,Uintah,Walker Hollow,40.237782,-109.353668,,,gas,permit,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
 UT,43-047-57754,COOK 6D4-5-723,COOK,6D4-5-723,"KODA Uinta, LLC",047,Uintah,Walker Hollow,40.237656,-109.353668,,,gas,permit,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
 UT,43-047-57755,COOK 6D1-5-723,COOK,6D1-5-723,"KODA Uinta, LLC",047,Uintah,Walker Hollow,40.237617,-109.353683,,,gas,permit,well,,,,,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",1
