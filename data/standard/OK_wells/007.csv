@@ -12,7 +12,7 @@ OK,35-007-00010,LIGHT B #1,LIGHT B,1,TWAIN ENERGY LLC,007,Beaver,,36.980593,-100
 OK,35-007-00011,SID SHARP #1,SID SHARP,1,BLUE DOLPHIN PRODUCTION LLC,007,Beaver,,36.991629,-100.7359,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-00012,O C BARBY C #1,O C BARBY C,1,MUSTANG FUEL CORPORATION,007,Beaver,,36.84271,-100.242483,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-00013,HENNIGH #1-A,HENNIGH,1-A,OXY USA INC,007,Beaver,,36.958897,-100.049419,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-007-00014,Charles #1,Charles,1,TRUEBLOOD RESOURCES INC,007,Beaver,,36.90041,-100.86793,,,oil_gas,drilling,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
+OK,35-007-00014,Charles #1,Charles,1,TRUEBLOOD RESOURCES INC,007,Beaver,,36.90041,-100.86793,,,oil_gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-00015,Millie Stewart #1,Millie Stewart,1,TRUEBLOOD RESOURCES INC,007,Beaver,,36.96295,-100.35503,,,oil_gas,drilling,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
 OK,35-007-00016,SCHOOL LAND #1,SCHOOL LAND,1,OTC/OCC NOT ASSIGNED,007,Beaver,,36.847329,-100.531982,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-00017,Long #1,Long,1,TRUEBLOOD RESOURCES INC,007,Beaver,,36.51385,-100.70126,,,oil_gas,drilling,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
@@ -20,8 +20,8 @@ OK,35-007-00018,WOODBURY #A-1,WOODBURY,A-1,OXY USA INC,007,Beaver,,36.667921,-10
 OK,35-007-00019,ADAMS #A-1,ADAMS,A-1,EXCO RESOURCES INC,007,Beaver,,36.999325,-100.40619,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-00020,TRETBAR #1,TRETBAR,1,ENCINO OPERATING LLC,007,Beaver,,36.926324,-100.753924,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-00021,F W TRETBAR #1,F W TRETBAR,1,OTC/OCC NOT ASSIGNED,007,Beaver,,36.919172,-100.717794,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-007-00022,Lucile #1,Lucile,1,TRUEBLOOD RESOURCES INC,007,Beaver,,36.87878,-100.5681,,,oil_gas,permit,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
-OK,35-007-00023,Smoak #1,Smoak,1,TRUEBLOOD RESOURCES INC,007,Beaver,,36.92058,-100.59322,,,oil_gas,permit,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
+OK,35-007-00022,#1,,1,TRUEBLOOD RESOURCES INC,007,Beaver,,36.87878,-100.5681,,,oil_gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-007-00023,Smoak #1,Smoak,1,TRUEBLOOD RESOURCES INC,007,Beaver,,36.92058,-100.59322,,,oil_gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-00025,E E EVANS #1,E E EVANS,1,"LATIGO OIL & GAS, INC.",007,Beaver,,36.912313,-100.3791,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-00026,KISER #1,KISER,1,OTC/OCC NOT ASSIGNED,007,Beaver,,36.977304,-100.659089,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-00027,L J BARBY #A-1,L J BARBY,A-1,TWAIN ENERGY LLC,007,Beaver,,36.846437,-100.3416,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1334,7 +1334,7 @@ OK,35-007-21099,KAMP #1,KAMP,1,OTC/OCC NOT ASSIGNED,007,Beaver,,36.588922,-100.0
 OK,35-007-21100,FOSTER #1,FOSTER,1,MACDONALD EXPLORATIONS INC,007,Beaver,,36.836485,-100.893576,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-21101,J O CATES #1,J O CATES,1,OTC/OCC NOT ASSIGNED,007,Beaver,,36.608098,-100.457617,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-21102,CAMRICK UNIT #3252,CAMRICK UNIT,3252,CAPTUREPOINT LLC,007,Beaver,,36.505228,-100.934074,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-007-21103,RUPERT R EVANS #1,RUPERT R EVANS,1,SPESS OIL COMPANY INC,007,Beaver,,36.869926,-100.9413,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-007-21103,RUPERT EVANS #1,RUPERT EVANS,1,SPESS OIL COMPANY INC,007,Beaver,,36.869926,-100.9413,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-21104,BSU TR.8(E.L.WOOD#10) #10,BSU TR.8(E.L.WOOD#10),10,STEPHENS & JOHNSON OPERATING CO,007,Beaver,,36.565653,-100.6902,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-21105,EAGAN #1-20,EAGAN,1-20,CONSOLIDATED GAS COMPANY,007,Beaver,,36.973473,-100.484658,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-21106,NEUFELD #BP 61,NEUFELD,BP 61,BRIDGER PETROLEUM CORPORATION,007,Beaver,,36.634038,-100.717817,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2162,7 +2162,7 @@ OK,35-007-21964,PARKER #1,PARKER,1,REPUBLIC GAS GATHERING SYSTEMS,007,Beaver,,36
 OK,35-007-21965,"TRETBAR ""A"" #1","TRETBAR ""A""",1,BCE-MACH LLC,007,Beaver,,36.912729,-100.7551,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-21966,BARBY #1-7,BARBY,1-7,GREENLEE OIL AND GAS LLC,007,Beaver,,36.744469,-100.0758,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-21967,OAKLEY #1-16,OAKLEY,1-16,TOMLINSON ENERGY INC,007,Beaver,,36.547072,-100.150094,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-007-21968,JOSEY #1,JOSEY,1,SPESS OIL COMPANY INC,007,Beaver,,36.617963,-100.5849,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-007-21968,JOSEY (JOSEY 1) #1-21,JOSEY (JOSEY 1),1-21,SPESS OIL COMPANY INC,007,Beaver,,36.617963,-100.5849,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-21969,HILDERBRAND #1,HILDERBRAND,1,EOG RESOURCES INC,007,Beaver,,36.706546,-100.13208,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-21971,RATZLAFF #2-8,RATZLAFF,2-8,RAYDON EXPLORATION INC,007,Beaver,,36.733424,-100.828226,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-21972,LOEPP #1,LOEPP,1,CANVAS ENERGY LLC,007,Beaver,,36.881436,-100.543918,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2834,7 +2834,7 @@ OK,35-007-22688,COMMISSIONERS #1,COMMISSIONERS,1,"EIGER OPERATING COMPANY, LLC",
 OK,35-007-22689,MORRIS #1-20,MORRIS,1-20,NATURAL GAS ANADARKO COMPANY,007,Beaver,,36.708571,-100.602936,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-22691,JEHLICKA A (ELMWOOD UNT) #1,JEHLICKA A (ELMWOOD UNT),1,WILLIFORD ENERGY COMPANY,007,Beaver,,36.504594,-100.52144,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-22692,"PENNER ""C"" #1","PENNER ""C""",1,PANENERGY SERVICES INC,007,Beaver,,36.850025,-100.8036,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-007-22693,CS #1-8 SWD,CS,1-8 SWD,"LATIGO OIL & GAS, INC.",007,Beaver,,36.74148,-100.70879,,,swd,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-007-22693,CS #1-8 SWD,CS,1-8 SWD,REDLINE ENERGY LLC,007,Beaver,,36.74148,-100.70879,,,swd,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-22694,DAY NELLIE #1,DAY NELLIE,1,FALCON PETROLEUM COMPANY,007,Beaver,,36.530998,-100.544359,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-22696,FLOYD #1-26,FLOYD,1-26,OTC/OCC NOT ASSIGNED,007,Beaver,,36.786161,-100.762899,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-22697,LAW FARMS #1,LAW FARMS,1,BCE-MACH LLC,007,Beaver,,36.713839,-100.6998,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -5459,7 +5459,7 @@ OK,35-007-25497,OVERTON TRUST #1-20H,OVERTON TRUST,1-20H,"LATIGO OIL & GAS, INC.
 OK,35-007-25498,MCKINNEY #1-29H,MCKINNEY,1-29H,RESOURCE OIL AND GAS LLC,007,Beaver,,36.690379,-100.609214,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-25499,CLO #1-24H,CLO,1-24H,"CHISHOLM TRAIL ENERGY OPS, LLC",007,Beaver,,36.704128,-100.743236,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-25500,REDDICK #1-24H,REDDICK,1-24H,RESOURCE OIL AND GAS LLC,007,Beaver,,36.704719,-100.635185,,,oil,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
-OK,35-007-25501,DEPEW #1-14H,DEPEW,1-14H,"LATIGO OIL & GAS, INC.",007,Beaver,,36.731787,-100.759981,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
+OK,35-007-25501,DEPEW #1-14H,DEPEW,1-14H,REDLINE ENERGY LLC,007,Beaver,,36.731787,-100.759981,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-25502,GALLUP #1-27H,GALLUP,1-27H,"LATIGO OIL & GAS, INC.",007,Beaver,,36.515376,-100.787811,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-25503,REEVES #1-15H,REEVES,1-15H,EXCELSIOR EXPLORATION CORPORATION,007,Beaver,,36.54426,-100.45937,,,oil,inactive,orphan,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-007-25505,CAMRICK UNIT #3562,CAMRICK UNIT,3562,CAPTUREPOINT LLC,007,Beaver,,36.50588,-100.87825,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0

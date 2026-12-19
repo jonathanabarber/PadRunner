@@ -47,7 +47,7 @@ OK,35-129-00047,Wild West Show #3-7HD,Wild West Show,3-7HD,CHARTER OAK PRODUCTIO
 OK,35-129-00048,Chad Allen 25-13 PA #1H,Chad Allen 25-13 PA,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.82595,-99.805402,,,oil,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-00049,Lora Opal 36-12 AP Fee Com #1H,Lora Opal 36-12 AP Fee Com,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.82606,-99.805401,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-00050,Beaty #1-2-11-14CHX,Beaty,1-2-11-14CHX,CRAWLEY PETROLEUM CORPORATION,129,Roger Mills,,35.625052,-99.612756,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-00051,Beaty #1-2-35CHX,Beaty,1-2-35CHX,CRAWLEY PETROLEUM CORPORATION,129,Roger Mills,,35.625051,-99.612689,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-00051,Beaty #1-2-35CHX,Beaty,1-2-35CHX,CRAWLEY PETROLEUM CORPORATION,129,Roger Mills,,35.625051,-99.612689,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-00052,Amelia 9-21 LM Fee Com #2H,Amelia 9-21 LM Fee Com,2H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.878381,-99.760238,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-00053,Jess 1523 #2-6H31H,Jess 1523,2-6H31H,SANDRIDGE EXPLORATION & PRODUCTION LLC,129,Roger Mills,,35.798704,-99.679908,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-00054,Trout #2-27-34CHX,Trout,2-27-34CHX,CRAWLEY PETROLEUM CORPORATION,129,Roger Mills,,35.666029,-99.413371,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
@@ -66,7 +66,7 @@ OK,35-129-00066,GSOE #2-2H,GSOE,2-2H,CHARTER OAK PRODUCTION CO LLC,129,Roger Mil
 OK,35-129-00067,GSOE #3-11H,GSOE,3-11H,CHARTER OAK PRODUCTION CO LLC,129,Roger Mills,,35.53705,-99.815546,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-00068,Give It Away 18-7 #1H,Give It Away 18-7,1H,UPLAND OPERATING LLC,129,Roger Mills,,35.766674,-99.796948,,,unknown,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-00069,Kanesha Ann #2H-17-8,Kanesha Ann,2H-17-8,CITIZEN ENERGY VENTURES LLC,129,Roger Mills,,35.681531,-99.669161,,,oil_gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-00070,Joyce 20-29 DM #2H,Joyce 20-29 DM,2H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.855106,-99.779133,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-129-00070,Joyce 20-29 DM #2H,Joyce 20-29 DM,2H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.855106,-99.779133,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-00071,Crawford 17-8 MD Fee Com #2H,Crawford 17-8 MD Fee Com,2H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.854996,-99.779133,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-00072,Miller 20-29 DM Fee Com #1H,Miller 20-29 DM Fee Com,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.681075,-99.569383,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-00073,Rocky 23-35 JO Fee Com #1H,Rocky 23-35 JO Fee Com,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.935081,-99.833676,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
@@ -160,7 +160,7 @@ OK,35-129-00161,HAMMERSTONE 4-9 AP #1H,HAMMERSTONE 4-9 AP,1H,MEWBOURNE OIL COMPA
 OK,35-129-00162,Me Chunk 1525 15-22 #1CHX,Me Chunk 1525 15-22,1CHX,WARWICK-JUPITER LLC,129,Roger Mills,,35.757521,-99.845797,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-00163,Me Chunk 1525 15-22 #2CHX,Me Chunk 1525 15-22,2CHX,WARWICK-JUPITER LLC,129,Roger Mills,,35.75752,-99.84573,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-00164,Beaverdam 13-36 OO Fee Com #1H,Beaverdam 13-36 OO Fee Com,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.598445,-99.594283,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
-OK,35-129-00165,Chalmer 26-14 PA #1H,Chalmer 26-14 PA,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.654114,-99.610799,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-129-00165,Chalmer 26-14 PA #1H,Chalmer 26-14 PA,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.654114,-99.610799,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-00166,IO 26-23 PA #2HT,IO 26-23 PA,2HT,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.654114,-99.610933,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-00167,Sergeant Major 18-7 MD Fee Com #1H,Sergeant Major 18-7 MD Fee Com,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.594912,-99.690573,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-00168,Boggs 19-30 DM #1H,Boggs 19-30 DM,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.594911,-99.690439,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
@@ -178,6 +178,7 @@ OK,35-129-00180,Clear Spring 16-21 AP #1H,Clear Spring 16-21 AP,1H,MEWBOURNE OIL
 OK,35-129-00181,Doc 9-4 PA Fee Com #1H,Doc 9-4 PA Fee Com,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.869458,-99.853107,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-00182,Twin Hills 10-3 MD #2H,Twin Hills 10-3 MD,2H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.869513,-99.853107,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-00183,Kathy 15-22 DM #2H,Kathy 15-22 DM,2H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.869568,-99.853107,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-129-00184,ZIVELONGHI 5-33 PA #1H,ZIVELONGHI 5-33 PA,1H,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.538558,-99.545378,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-129-20001,SIDES #1,SIDES,1,OTC/OCC NOT ASSIGNED,129,Roger Mills,,35.821704,-99.932965,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20002,PYEATT #1,PYEATT,1,BROOKWOOD OIL COMPANY,129,Roger Mills,,35.836346,-99.564295,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20004,PANKEY #1,PANKEY,1,AMERADA HESS CORPORATION,129,Roger Mills,,35.807416,-99.675348,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -859,7 +860,7 @@ OK,35-129-20733,BROADBENT #28-1,BROADBENT,28-1,OTC/OCC NOT ASSIGNED,129,Roger Mi
 OK,35-129-20734,SHALLER TRUST #1-8,SHALLER TRUST,1-8,TULSA ENERGY PARTNERS LLC,129,Roger Mills,,35.707595,-99.779233,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20735,BAKER #1-1,BAKER,1-1,TOTAL MINATOME CORPORATION,129,Roger Mills,,35.461507,-99.898744,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20736,THORNTON #1-13,THORNTON,1-13,OTC/OCC NOT ASSIGNED,129,Roger Mills,,35.519527,-99.47415,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-20737,DYKES #1-6,DYKES,1-6,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.714735,-99.47766,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-20737,DYKES #1-6,DYKES,1-6,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.715176,-99.477833,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20738,ILENE #1-4,ILENE,1-4,INEXCO OIL COMPANY,129,Roger Mills,,35.722103,-99.539842,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20740,DEAN #1,DEAN,1,ADPARO LLC,129,Roger Mills,,35.75927,-99.54096,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20741,BEULAH STILES #1-24,BEULAH STILES,1-24,MIDGARD ENERGY COMPANY,129,Roger Mills,,35.76439,-99.387718,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -960,7 +961,7 @@ OK,35-129-20843,HARDEN #14-1,HARDEN,14-1,OTC/OCC NOT ASSIGNED,129,Roger Mills,,3
 OK,35-129-20844,K C CATTLE CO #2-16,K C CATTLE CO,2-16,WILDHORSE OPERATING COMPANY,129,Roger Mills,,35.510809,-99.43216,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20847,"MERRICK ""C"" #1","MERRICK ""C""",1,ADPARO LLC,129,Roger Mills,,35.718959,-99.566218,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20848,ADERHOLT #1,ADERHOLT,1,"KB OIL & GAS, LLC",129,Roger Mills,,35.794418,-99.645795,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-20849,GWARTNEY #1-30,GWARTNEY,1-30,LATIGO PETROLEUM LLC,129,Roger Mills,,35.655969,-99.58315,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-20849,GWARTNEY #1-30,GWARTNEY,1-30,LATIGO PETROLEUM LLC,129,Roger Mills,,35.656615,-99.584095,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20850,ALLEN #1-2,ALLEN,1-2,ANADARKO LAND & EXPLORATION CO,129,Roger Mills,,35.627773,-99.504301,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20851,RAY #1,RAY,1,SAMSON RESOURCES COMPANY,129,Roger Mills,,35.593106,-99.999578,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-20852,L L ROARK UNIT #2,L L ROARK UNIT,2,BURK ROYALTY CO LTD,129,Roger Mills,,35.60571,-99.75582,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1110,7 +1111,7 @@ OK,35-129-21028,BULLARD #1,BULLARD,1,OTC/OCC NOT ASSIGNED,129,Roger Mills,,35.96
 OK,35-129-21029,SCHOU #1-36,SCHOU,1-36,KAISER-FRANCIS OIL COMPANY,129,Roger Mills,,35.562616,-99.593136,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-21030,WILSON #1-13,WILSON,1-13,BURLINGTON RESOURCES OIL & GAS COMPANY LP,129,Roger Mills,,35.692559,-99.48709,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-21031,DAVIS #1-7,DAVIS,1-7,SAMSON RESOURCES COMPANY,129,Roger Mills,,35.527952,-99.987206,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-21032,TRENT #1-25,TRENT,1-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.661284,-99.49431,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-21032,TRENT #1-25,TRENT,1-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.662279,-99.494223,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-21033,LOVELACE #1-31,LOVELACE,1-31,MACKELLAR INC,129,Roger Mills,,35.642215,-99.468767,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-21034,GREEN #1-9,GREEN,1-9,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.532847,-99.64169,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-21035,FARRELL #1,FARRELL,1,EXXON MOBIL CORPORATION,129,Roger Mills,,35.51862,-99.90651,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1946,7 +1947,7 @@ OK,35-129-21930,PENNINGTON #3-17,PENNINGTON,3-17,MUSTANG FUEL CORPORATION,129,Ro
 OK,35-129-21931,KELLEY #2-20,KELLEY,2-20,EXPRESS OIL & GAS LLC,129,Roger Mills,,35.937416,-99.885118,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-21932,LEDDY RANCH #1-33,LEDDY RANCH,1-33,MARTIN'S RESOURCES LLC,129,Roger Mills,,35.823295,-99.643341,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-21933,USA #4-31,USA,4-31,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.738596,-99.573918,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-21934,HARDEN #3-25,HARDEN,3-25,AVALANCHE OIL & GAS LLC,129,Roger Mills,,35.66355,-99.48709,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-21934,HARDEN #3-25,HARDEN,3-25,AVALANCHE OIL & GAS LLC,129,Roger Mills,,35.663702,-99.487585,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-21935,BLAIR-PAIN #2-8,BLAIR-PAIN,2-8,MUSTANG FUEL CORPORATION,129,Roger Mills,,35.619168,-99.558218,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-21936,CHRISTI #4-35,CHRISTI,4-35,MARATHON OIL COMPANY LLC,129,Roger Mills,,35.731116,-99.502084,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-21937,ORPHA DEAN #3-16,ORPHA DEAN,3-16,UNBRIDLED RESOURCES LLC,129,Roger Mills,,35.777492,-99.545023,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2022,7 +2023,7 @@ OK,35-129-22007,STATE OF OKLAHOMA #3-32,STATE OF OKLAHOMA,3-32,AUDREY RECOVERY L
 OK,35-129-22008,O'BRIEN #9-2,O'BRIEN,9-2,ADPARO LLC,129,Roger Mills,,35.718877,-99.51542,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22009,ALLEN #4-19,ALLEN,4-19,BCE-MACH III LLC,129,Roger Mills,,35.586163,-99.478701,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22010,MOONEY #2-23,MOONEY,2-23,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.760614,-99.615109,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-22011,FARNI #5-6,FARNI,5-6,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.712922,-99.47322,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-22011,FARNI #5-6,FARNI,5-6,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.713101,-99.473896,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22012,LUCAS #20-1,LUCAS,20-1,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.756381,-99.660824,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22013,ROUNDS #5-3,ROUNDS,5-3,ADPARO LLC,129,Roger Mills,,35.806582,-99.636661,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22014,FLICK #24-5,FLICK,24-5,CHESAPEAKE OPERATING LLC,129,Roger Mills,,35.668754,-99.37715,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2099,7 +2100,7 @@ OK,35-129-22085,BURROWS #28-4,BURROWS,28-4,EL PASO PRODUCTION COMPANY,129,Roger 
 OK,35-129-22086,H.C. #4-36,H.C.,4-36,ADPARO LLC,129,Roger Mills,,35.727913,-99.49265,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22087,YOWELL #2-35,YOWELL,2-35,BURLINGTON RESOURCES OIL & GAS COMPANY LP,129,Roger Mills,,35.642215,-99.931285,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22088,T. BAR RANCH #2-17,T. BAR RANCH,2-17,AVALANCHE OIL & GAS LLC,129,Roger Mills,,35.776516,-99.56651,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-22089,HARDEN #4-25,HARDEN,4-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.661737,-99.48376,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-22089,HARDEN #4-25,HARDEN,4-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.661807,-99.483851,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22091,MERRICK #7D,MERRICK,7D,UNBRIDLED RESOURCES LLC,129,Roger Mills,,35.526294,-99.46533,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22092,SPROWLS #4-4,SPROWLS,4-4,BCE-MACH III LLC,129,Roger Mills,,35.548374,-99.633853,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22093,THURMOND RANCH #30-1,THURMOND RANCH,30-1,EOG RESOURCES INC,129,Roger Mills,,35.575806,-99.679757,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2320,7 +2321,7 @@ OK,35-129-22311,BROADBENT #4-1,BROADBENT,4-1,UNBRIDLED RESOURCES LLC,129,Roger M
 OK,35-129-22312,"H.A. THOMAS ""B"" #3-20","H.A. THOMAS ""B""",3-20,LATIGO PETROLEUM LLC,129,Roger Mills,,35.762315,-99.555374,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22313,TROUT #24-1,TROUT,24-1,TEOCALLI EXPLORATION LLC,129,Roger Mills,,35.679721,-99.377554,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22314,DODSON #9-13,DODSON,9-13,MUSTANG FUEL CORPORATION,129,Roger Mills,,35.602813,-99.49763,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-22315,TRENT #5-25,TRENT,5-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.664457,-99.49264,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-22315,TRENT #5-25,TRENT,5-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.664781,-99.493434,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22316,SCHOU #5-3,SCHOU,5-3,APACHE CORPORATION,129,Roger Mills,,35.546437,-99.616239,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22317,FARNI #3-21,FARNI,3-21,BCE-MACH III LLC,129,Roger Mills,,35.678433,-99.446707,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22318,PENRY #3-3,PENRY,3-3,AVALANCHE OIL & GAS LLC,129,Roger Mills,,35.89547,-99.42439,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2799,7 +2800,7 @@ OK,35-129-22797,CHUCK #1-8,CHUCK,1-8,BCE-MACH III LLC,129,Roger Mills,,35.613662
 OK,35-129-22798,MULBERRY #2-20,MULBERRY,2-20,UNBRIDLED RESOURCES LLC,129,Roger Mills,,35.503063,-99.9806,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22799,"LOVELACE ""31"" #1","LOVELACE ""31""",1,MEWBOURNE OIL COMPANY,129,Roger Mills,,35.651695,-99.474055,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22800,DAVIS #2-30,DAVIS,2-30,CHESAPEAKE OPERATING LLC,129,Roger Mills,,35.488516,-99.98942,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-22802,HARDEN #7-25,HARDEN,7-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.658111,-99.49431,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-22802,HARDEN #7-25,HARDEN,7-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.657861,-99.495066,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22803,BRADSHAW #3-27,BRADSHAW,3-27,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.742021,-99.52597,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22804,HOHBEIN #9-24,HOHBEIN,9-24,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.756627,-99.590356,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22805,BOTTOM #3-26,BOTTOM,3-26,ADPARO LLC,129,Roger Mills,,35.747886,-99.51154,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2898,7 +2899,7 @@ OK,35-129-22900,HART #2-7,HART,2-7,MUSTANG FUEL CORPORATION,129,Roger Mills,,35.
 OK,35-129-22901,ROSEMARY #1-13,ROSEMARY,1-13,JMA ENERGY COMPANY LLC,129,Roger Mills,,35.424525,-99.68423,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22902,LAMB #15-11,LAMB,15-11,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.709844,-99.508811,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22903,MOONEY #6-10,MOONEY,6-10,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.701682,-99.52374,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-22904,FARNI #12-7,FARNI,12-7,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.709296,-99.47155,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-22904,FARNI #12-7,FARNI,12-7,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.709616,-99.472264,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22905,A-CROSS RANCH #3-1,A-CROSS RANCH,3-1,BCE-MACH III LLC,129,Roger Mills,,35.62593,-99.49097,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22906,WILLIAMSON #3-25,WILLIAMSON,3-25,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.658037,-99.384936,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-22907,WHITLEDGE #3-2H,WHITLEDGE,3-2H,UNBRIDLED RESOURCES LLC,129,Roger Mills,,35.45308,-99.71134,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
@@ -2994,7 +2995,7 @@ OK,35-129-22999,BARBARA #3-16,BARBARA,3-16,PRESIDIO PETROLEUM LLC,129,Roger Mill
 OK,35-129-23000,CRANE #7-16,CRANE,7-16,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.604521,-99.43323,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23001,LOVETT #2-29,LOVETT,2-29,APACHE CORPORATION,129,Roger Mills,,35.82872,-99.662,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23002,B&W MORRIS #1-6,B&W MORRIS,1-6,RED ROCKS OIL & GAS OPERATING LLC,129,Roger Mills,,35.539919,-99.78548,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-23003,HARDEN #8-25,HARDEN,8-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.654938,-99.49042,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-23003,HARDEN #8-25,HARDEN,8-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.655297,-99.490746,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23004,SPROWLS #2-21,SPROWLS,2-21,APACHE CORPORATION,129,Roger Mills,,35.582594,-99.649215,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23005,BROWN-RUPEL #9-2,BROWN-RUPEL,9-2,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.724081,-99.621451,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23006,MORNING STAR #5-17,MORNING STAR,5-17,MARTIN'S RESOURCES LLC,129,Roger Mills,,35.684567,-99.77915,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -3098,7 +3099,7 @@ OK,35-129-23109,DAVIS (DAVIS 3-20H) #3-20ST,DAVIS (DAVIS 3-20H),3-20ST,UNBRIDLED
 OK,35-129-23111,WALKER #6-24,WALKER,6-24,MUSTANG FUEL CORPORATION,129,Roger Mills,,35.582633,-99.497232,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23112,HAXTON #1,HAXTON,1,UNIT PETROLEUM COMPANY,129,Roger Mills,,35.929354,-99.44984,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23113,USA WHITE EAGLE #3-14,USA WHITE EAGLE,3-14,AUDREY RECOVERY LIMITED LIABILITY COMPANY,129,Roger Mills,,35.597405,-99.50818,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-23114,DYKES #9-6,DYKES,9-6,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.712922,-99.47989,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-23114,DYKES #9-6,DYKES,9-6,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.713175,-99.480046,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23115,DAVIS #6-19,DAVIS,6-19,AVALANCHE OIL & GAS LLC,129,Roger Mills,,35.50664,-99.99773,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23116,A CROSS RANCH #3-33,A CROSS RANCH,3-33,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.644117,-99.432262,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23117,JULIA #3-3,JULIA,3-3,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.713378,-99.632339,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -3185,13 +3186,13 @@ OK,35-129-23201,HARREL #1,HARREL,1,UNIT PETROLEUM COMPANY,129,Roger Mills,,35.94
 OK,35-129-23202,ALBRIGHT #13-7,ALBRIGHT,13-7,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.709295,-99.48044,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23203,MORTON #7-25,MORTON,7-25,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.577131,-99.492331,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23204,JONI #7-5,JONI,7-5,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.632896,-99.7747,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-23205,HARDEN #9-25,HARDEN,9-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.660831,-99.49042,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-23205,HARDEN #9-25,HARDEN,9-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.661013,-99.490853,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23206,MORTON #8-25,MORTON,8-25,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.568994,-99.495775,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23207,SCHOU #3-11,SCHOU,3-11,MARTIN'S RESOURCES LLC,129,Roger Mills,,35.533733,-99.60853,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23208,ELEVEN BAR #6-5,ELEVEN BAR,6-5,AVALANCHE OIL & GAS LLC,129,Roger Mills,,35.723505,-99.57371,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23209,A CROSS RANCH #7-16,A CROSS RANCH,7-16,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.598628,-99.43489,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23210,BOLD RULER #1-29,BOLD RULER,1-29,4 OF US RESOURCES LLC,129,Roger Mills,,35.664187,-99.66421,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-23211,DYKES #10-6,DYKES,10-6,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.717002,-99.47544,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-23211,DYKES #10-6,DYKES,10-6,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.717559,-99.475611,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23212,FLICK #4-26,FLICK,4-26,BCE-MACH III LLC,129,Roger Mills,,35.658375,-99.39547,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23213,FULTS #10-15,FULTS,10-15,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.688894,-99.62832,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23214,WELTY #7-1,WELTY,7-1,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.799403,-99.593093,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -3240,7 +3241,7 @@ OK,35-129-23259,GATES #11-33,GATES,11-33,DIVERSIFIED PRODUCTION LLC,129,Roger Mi
 OK,35-129-23260,SHOCKEY #6-15,SHOCKEY,6-15,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.690803,-99.52485,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23261,JASON #1-12,JASON,1-12,PARC ENERGY,129,Roger Mills,,35.878393,-99.49546,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23262,DAVIS #4-20H,DAVIS,4-20H,UNBRIDLED RESOURCES LLC,129,Roger Mills,,35.497038,-99.97028,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-23263,HARDEN #10-25,HARDEN,10-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.659923,-99.49709,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-23263,HARDEN #10-25,HARDEN,10-25,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.660277,-99.497111,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23264,COTTON #6-21,COTTON,6-21,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.594109,-99.444315,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23265,ROBERTS #1-12,ROBERTS,1-12,BCE-MACH II LLC,129,Roger Mills,,35.437936,-99.90982,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23266,FISHER #8-18,FISHER,8-18,DIVERSIFIED PRODUCTION LLC,129,Roger Mills,,35.604594,-99.4671,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -3912,7 +3913,7 @@ OK,35-129-23966,JOHN BELL 18-14-24 #1H,JOHN BELL 18-14-24,1H,PRESIDIO PETROLEUM 
 OK,35-129-23967,EARLENE 23-12-23 #1H,EARLENE 23-12-23,1H,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.495233,-99.609719,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23968,MORENA 31-15-24 #1H,MORENA 31-15-24,1H,MARTIN'S RESOURCES LLC,129,Roger Mills,,35.72485,-99.79427,,,unknown,temp_abandoned,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23969,MELVIN 29-12-26 #1H,MELVIN 29-12-26,1H,UNBRIDLED RESOURCES LLC,129,Roger Mills,,35.49538,-99.97897,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
-OK,35-129-23970,S.F. MADDUX 28-14-23 #1H,S.F. MADDUX 28-14-23,1H,UNBRIDLED RESOURCES LLC,129,Roger Mills,,35.667192,-99.656621,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
+OK,35-129-23970,S.F. MADDUX 28-14-23 #1H,S.F. MADDUX 28-14-23,1H,UNBRIDLED RESOURCES LLC,129,Roger Mills,,35.667192,-99.656621,,,gas,plugged,plug,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23971,BIG TREE #2H-11,BIG TREE,2H-11,BCE-MACH II LLC,129,Roger Mills,,35.697827,-99.929755,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23973,TURLEY 10-15-25 #1H,TURLEY 10-15-25,1H,PRESIDIO PETROLEUM LLC,129,Roger Mills,,35.78469,-99.83708,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-129-23974,MEEK 19-16-26 #1H,MEEK 19-16-26,1H,UNBRIDLED RESOURCES LLC,129,Roger Mills,,35.84266,-99.99791,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
