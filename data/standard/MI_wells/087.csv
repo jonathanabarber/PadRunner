@@ -1,6 +1,6 @@
 state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
 MI,21-087-00164,Wilkinson Chemical 2,Wilkinson Chemical,2,WILKINSON SOLUTIONS LLC,087,Lapeer,,43.2738,-83.315284,,,service,active,oth,00164,1974-11-04,,,,,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-087-00517,Thumb O&G Trust 1,Thumb O&G Trust,1,Thumb Oil and Gas Development Trust,087,Lapeer,,43.205621,-83.05485,,,other,dry,plug,517,,,,,2627,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-087-00517,Thumb O&G Trust 1,Thumb O&G Trust,1,THUMB OIL AND GAS DEVELOPMENT TRUST,087,Lapeer,,43.205621,-83.05485,,,other,dry,plug,517,,,,,2627,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-00747,"Peter, William 1","Peter, William",1,PETER WILLIAM,087,Lapeer,,43.15976,-83.409404,,,other,dry,plug,747,,,,,1500,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-01667,BRANICK 1,BRANICK,1,KEHLET AND FLYNN,087,Lapeer,,43.12477,-83.42452,,,other,dry,plug,1667,1933-08-14,,,,2381,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-01904,BREMMER 1,BREMMER,1,FLYNN GEORGE HENRY OIL AND GAS CO,087,Lapeer,,43.12688,-83.4172,,,other,dry,plug,1904,1934-02-15,,,,1455,0,Michigan EGLE Geologic Resources Management Division,0
@@ -30,7 +30,7 @@ MI,21-087-10117,"MYERS, HARRY M. 1","MYERS, HARRY M.",1,CHAPMAN OIL CO,087,Lapee
 MI,21-087-10444,"HARRINGTON, ALVIN 1","HARRINGTON, ALVIN",1,MARATHON OIL COMPANY,087,Lapeer,,43.26843,-83.28357,,,other,dry,plug,10444,1943-10-18,,,,2725,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-10466,"BUTLER, JEROME 1","BUTLER, JEROME",1,WILCOX CLARENCE,087,Lapeer,,43.26018,-83.0441,,,other,dry,plug,10466,1943-10-26,,,,1383,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-10467,"SOHN, GUSTAVE 1","SOHN, GUSTAVE",1,LAPEER COUNTY ROAD COMMISSION,087,Lapeer,,43.18009,-83.0948,,,other,dry,plug,10467,1943-10-26,,,1965-09-10,2500,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-087-10745,"Welke, Harland and Margaret 1","Welke, Harland and Margaret",1,WILKINSON CORPORATION,087,Lapeer,,43.274165,-83.314895,,,service,plugged,plug,10745,1944-05-27,,,2012-03-14,3315,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-087-10745,"Welke, Harland and Margaret 1","Welke, Harland and Margaret",1,WILKINSON CORP,087,Lapeer,,43.274165,-83.314895,,,service,plugged,plug,10745,1944-05-27,,,2012-03-14,3315,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-10936,"MCINTYRE, GEORGE 1","MCINTYRE, GEORGE",1,SINCLAIR WYOMING OIL CO,087,Lapeer,,43.15939,-83.42692,,,other,dry,plug,10936,1944-07-24,,,,2783,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-11286,"WOODWARD, LEE L. 1","WOODWARD, LEE L.",1,DODGE GUY E,087,Lapeer,,43.124436,-83.435127,,,other,dry,plug,11286,1944-12-11,,,1998-12-08,2371,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-11777,"TAYLOR, ROBERT 1","TAYLOR, ROBERT",1,LAPEER COUNTY ROAD COMMISSION,087,Lapeer,,43.18895,-83.32106,,,other,dry,plug,11777,1945-08-21,,,,2460,0,Michigan EGLE Geologic Resources Management Division,0
@@ -67,7 +67,7 @@ MI,21-087-24664,"NOWLIN, HOMER 2","NOWLIN, HOMER",2,TUSCOLA ENERGY INC,087,Lapee
 MI,21-087-24827,"NOWLIN, HOMER 3","NOWLIN, HOMER",3,HYPERION ENERGY LP,087,Lapeer,Rich,43.255345,-83.303463,,,oil,plugged,plug,24827,1963-07-02,,,2006-06-13,3101,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-24829,"MOORE, GLEN H UNIT 1","MOORE, GLEN H UNIT",1,TUSCOLA ENERGY INC,087,Lapeer,Rich,43.255537,-83.293691,,,oil,active,well,24829,1963-07-03,,,,3096,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-24910,"VOLLWEILER, WM UNIT 1","VOLLWEILER, WM UNIT",1,TUSCOLA ENERGY INC,087,Lapeer,Rich,43.259153,-83.299318,,,oil,active,well,24910,1963-08-12,,,,3085,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-087-24989,MATHEWS 1,MATHEWS,1,CHLORIDE HOLDINGS LLC,087,Lapeer,,43.236702,-83.236388,,,service,active,oth,00541,2009-05-08,,,,3289,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-087-24989,"MATHEWS, ANDREW R & ROSELTHA M 1","MATHEWS, ANDREW R & ROSELTHA M",1,CHLORIDE HOLDINGS LLC,087,Lapeer,,43.236702,-83.236388,,,other,dry,plug,24989,2009-05-08,,,,3289,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-25026,"STRICH, GERALD N 1","STRICH, GERALD N",1,TUSCOLA ENERGY INC,087,Lapeer,Rich,43.259203,-83.294407,,,injection,shut_in,swd,25026,1963-10-03,,,,3101,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-25162,"HEBBERD, MAE 1","HEBBERD, MAE",1,TUSCOLA ENERGY INC,087,Lapeer,Rich,43.255686,-83.289327,,,gas,active,well,25162,1963-11-27,,,,3084,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-087-25371,"LYON, THEODORE B & ANN B 1","LYON, THEODORE B & ANN B",1,SIMPSON C J,087,Lapeer,,43.28377,-83.33023,,,other,dry,plug,25371,1964-03-26,,,,3200,0,Michigan EGLE Geologic Resources Management Division,0

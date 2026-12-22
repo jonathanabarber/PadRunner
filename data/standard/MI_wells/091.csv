@@ -1,14 +1,14 @@
 state,api,name,lease,well_no,operator,county_code,county,field,lat,lon,bh_lat,bh_lon,type,status,kind,permit_no,permit_date,spud_date,completion_date,plug_date,td,horizontal,source,recent
 MI,21-091-00130,BORTON 2,BORTON,2,BORTON ALLEN,091,Lenawee,,41.98266,-83.8496,,,other,dry,plug,130,1928-09-11,,,,2830,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-091-00331,Bidwell 1,Bidwell,1,ADRIAN GAS CO,091,Lenawee,,41.909011,-84.040023,,,other,dry,plug,331,,,,,1650,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-091-00333,Blissfield well 1,Blissfield well,1,Blissfield Gas Oil Salt and Mineral Assoc LP,091,Lenawee,,41.841135,-83.875117,,,other,dry,plug,333,,,,,2402,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-091-00335,Snedeker 1,Snedeker,1,Madison Oil and Gas Co,091,Lenawee,,41.871147,-84.047823,,,other,dry,plug,335,,,,,764,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-091-00357,I.W. 1,I.W.,1,LANXESS CORPORATION,091,Lenawee,,41.89358,-84.01626,,,service,temp_abandoned,oth,00357,1977-07-08,,,,4856,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-091-00420,M.W. 2,M.W.,2,LANXESS CORPORATION,091,Lenawee,,41.893608,-84.018906,,,service,temp_abandoned,oth,00420,1996-08-29,,,,4850,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-091-00516,Prospect Hill Development 1,Prospect Hill Development,1,Prospect Hill Development Co,091,Lenawee,,42.037623,-84.296064,,,other,dry,plug,516,,,,,1622,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-091-00524,"Fachett, Ray 1","Fachett, Ray",1,Blissfield and Riga and Ogden Oil and Gas Co,091,Lenawee,,41.749812,-83.838938,,,other,dry,plug,524,,,,,2325,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-091-00548,"Higley, A. 1","Higley, A.",1,Gardner Oil and Gas Co,091,Lenawee,,41.853212,-84.346091,,,other,dry,plug,548,,,,,,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-091-00585,"Weisinger, Guy 1","Weisinger, Guy",1,W and K Development Co,091,Lenawee,,41.920129,-83.813382,,,other,dry,plug,585,,,,,,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-091-00333,Blissfield well 1,Blissfield well,1,BLISSFIELD GAS OIL SALT AND MINERAL ASSOC LP,091,Lenawee,,41.841135,-83.875117,,,other,dry,plug,333,,,,,2402,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-091-00335,Snedeker 1,Snedeker,1,MADISON OIL AND GAS CO,091,Lenawee,,41.871147,-84.047823,,,other,dry,plug,335,,,,,764,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-091-00357,I.W. 1,I.W.,1,LANXESS CORP,091,Lenawee,,41.89358,-84.01626,,,service,temp_abandoned,oth,00357,1977-07-08,,,,4856,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-091-00420,M.W. 2,M.W.,2,LANXESS CORP,091,Lenawee,,41.893608,-84.018906,,,service,temp_abandoned,oth,00420,1996-08-29,,,,4850,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-091-00516,Prospect Hill Development 1,Prospect Hill Development,1,PROSPECT HILL DEVELOPMENT CO,091,Lenawee,,42.037623,-84.296064,,,other,dry,plug,516,,,,,1622,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-091-00524,"Fachett, Ray 1","Fachett, Ray",1,BLISSFIELD AND RIGA AND OGDEN OIL AND GAS CO,091,Lenawee,,41.749812,-83.838938,,,other,dry,plug,524,,,,,2325,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-091-00548,"Higley, A. 1","Higley, A.",1,GARDNER OIL AND GAS CO,091,Lenawee,,41.853212,-84.346091,,,other,dry,plug,548,,,,,,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-091-00585,"Weisinger, Guy 1","Weisinger, Guy",1,W AND K DEVELOPMENT CO,091,Lenawee,,41.920129,-83.813382,,,other,dry,plug,585,,,,,,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-091-00681,"Weisinger, Guy (a.k.a. Spreeman) 1","Weisinger, Guy (a.k.a. Spreeman)",1,WEISINGER KARNER DEVELOPMENT CO,091,Lenawee,,41.917297,-83.815034,,,other,dry,plug,681,,,,,850,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-091-00718,Adrian Water Works 1,Adrian Water Works,1,ADRIAN WATER CO,091,Lenawee,,41.88948,-84.0436,,,other,dry,plug,718,,,,,1200,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-091-00983,LONG 2,LONG,2,LA DU OIL CORP,091,Lenawee,,41.90486,-83.79289,,,other,dry,plug,983,1930-06-03,,,,3328,0,Michigan EGLE Geologic Resources Management Division,0
@@ -200,8 +200,8 @@ MI,21-091-28533,"SEEBURGER, EDWARD M ET UX 1","SEEBURGER, EDWARD M ET UX",1,OCCI
 MI,21-091-28543,"SCHUMACHER, ROY ET UX, & WILCZYNSKI, J & M 1","SCHUMACHER, ROY ET UX, & WILCZYNSKI, J & M",1,OCCIDENTAL PETROLEUM CORP,091,Lenawee,,41.73306,-83.81344,,,other,dry,plug,28543,1971-08-03,,,,2930,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-091-28803,BARROW H R ET UX 1 30,BARROW H R ET UX,1 30,MCCULLOCH OIL CORP,091,Lenawee,,41.91849,-84.11617,,,other,dry,plug,28803,1972-02-28,,,,3700,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-091-28868,"SERVICE, RAY & MARGARET 1","SERVICE, RAY & MARGARET",1,CAMBRIDGE OIL AND GAS CO INC,091,Lenawee,,42.06757,-83.91586,,,other,dry,plug,28868,1972-05-12,,,,4000,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-091-31792,"GORTON, C E ET AL 1-9","GORTON, C E ET AL",1-9,CHEVRON U S A INC,091,Lenawee,,42.05437,-83.83417,,,other,dry,plug,31792,1977-07-27,,,,3800,0,Michigan EGLE Geologic Resources Management Division,0
-MI,21-091-31919,"GILMORE, BEATRICE ET AL 1-15","GILMORE, BEATRICE ET AL",1-15,CHEVRON U S A INC,091,Lenawee,,42.04672,-83.82856,,,other,dry,plug,31919,1977-09-23,,,,3798,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-091-31792,"GORTON, C E ET AL 1-9","GORTON, C E ET AL",1-9,CHEVRON USA INC,091,Lenawee,,42.05437,-83.83417,,,other,dry,plug,31792,1977-07-27,,,,3800,0,Michigan EGLE Geologic Resources Management Division,0
+MI,21-091-31919,"GILMORE, BEATRICE ET AL 1-15","GILMORE, BEATRICE ET AL",1-15,CHEVRON USA INC,091,Lenawee,,42.04672,-83.82856,,,other,dry,plug,31919,1977-09-23,,,,3798,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-091-31972,"VAN VALKENBURG, DEANE A 1-25","VAN VALKENBURG, DEANE A",1-25,REEF PETROLEUM CORP,091,Lenawee,,42.00821,-84.00653,,,other,dry,plug,31972,1977-10-19,,,,4124,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-091-32377,"HOARD, RICHARD L 1","HOARD, RICHARD L",1,MCCONNELL AND SCULLY INC,091,Lenawee,,41.79433,-84.31338,,,other,dry,plug,32377,1978-05-15,,,1981-05-22,3305,0,Michigan EGLE Geologic Resources Management Division,0
 MI,21-091-33417,"BURCH, G 1","BURCH, G",1,BRETT HAROLD B,091,Lenawee,,41.77727,-84.16036,,,other,dry,plug,33417,1979-12-13,,,,992,0,Michigan EGLE Geologic Resources Management Division,0
