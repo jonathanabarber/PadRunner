@@ -3777,7 +3777,7 @@ CA,04-030-04049,Gore B 52-7,Gore B,52-7,,030,Kern,Midway-Sunset,35.210197,-119.6
 CA,04-030-04050,Gore B 61-8,Gore B,61-8,,030,Kern,Midway-Sunset,35.209476,-119.610832,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-04051,Gore C 21-5,Gore C,21-5,,030,Kern,Midway-Sunset,35.212978,-119.614769,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-04052,Gore C 32-4,Gore C,32-4,,030,Kern,Midway-Sunset,35.21299,-119.613655,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-030-04053,Gore C 12-1H,Gore C,12-1H,,030,Kern,Midway-Sunset,35.21661,-119.615417,,,oil_gas,inactive,well,,,1995-08-23,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-030-04053,Gore C 12-1H,Gore C,12-1H,,030,Kern,Midway-Sunset,35.21661,-119.615417,,,oil_gas,plugged,plug,,,1995-08-23,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-04054,Fulton 8-5H,Fulton,8-5H,,030,Kern,Midway-Sunset,35.06538,-119.393349,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-04055,Belridge V 3588-2,Belridge V,3588-2,,030,Kern,"Belridge, South",35.427646,-119.686814,,,oil_gas,plugged,plug,,,1995-06-27,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-04056,Belridge V 3612A-2,Belridge V,3612A-2,,030,Kern,"Belridge, South",35.42667,-119.686134,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -5650,7 +5650,7 @@ CA,04-030-06040,Mocal 114,Mocal,114,,030,Kern,Midway-Sunset,35.197365,-119.58015
 CA,04-030-06041,Finley-Johnson-Fox 473,Finley-Johnson-Fox,473,,030,Kern,Midway-Sunset,35.233429,-119.586128,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-06042,Finley-Johnson-Fox 471,Finley-Johnson-Fox,471,,030,Kern,Midway-Sunset,35.23418,-119.586182,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-06043,Finley-Johnson-Fox 482,Finley-Johnson-Fox,482,,030,Kern,Midway-Sunset,35.233616,-119.58564,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-030-06044,Finley-Hausen-I 333,Finley-Hausen-I,333,,030,Kern,Midway-Sunset,35.236946,-119.587921,,,oil_gas,inactive,well,,,1996-08-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-030-06044,Finley-Hausen-I 333,Finley-Hausen-I,333,,030,Kern,Midway-Sunset,35.236946,-119.587921,,,oil_gas,plugged,plug,,,1996-08-01,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-06045,Unspecified 423,Unspecified,423,,030,Kern,Midway-Sunset,35.149441,-119.530548,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-06046,Unspecified 424,Unspecified,424,,030,Kern,Midway-Sunset,35.149002,-119.530205,,,oil_gas,plugged,plug,,,1996-09-10,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-06047,Unspecified 425,Unspecified,425,,030,Kern,Midway-Sunset,35.148659,-119.529518,,,oil_gas,plugged,plug,,,1996-08-17,,,,0,CalGEM WellSTAR (All Wells),0
@@ -6577,7 +6577,7 @@ CA,04-030-07036,Surprise 113,Surprise,113,,030,Kern,Midway-Sunset,35.099819,-119
 CA,04-030-07037,Surprise 112,Surprise,112,,030,Kern,Midway-Sunset,35.099701,-119.45079,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-07038,Ethel D 83,Ethel D,83,,030,Kern,Midway-Sunset,35.08176,-119.390533,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-07039,Big Ten 94R,Big Ten,94R,,030,Kern,Midway-Sunset,35.09885,-119.451225,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-030-07040,Big Ten 1R,Big Ten,1R,,030,Kern,Midway-Sunset,35.09798,-119.451065,,,oil_gas,inactive,well,,,1997-02-11,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-030-07040,Big Ten 1R,Big Ten,1R,,030,Kern,Midway-Sunset,35.09798,-119.451065,,,oil_gas,plugged,plug,,,1997-02-11,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-07041,Big Ten 182,Big Ten,182,,030,Kern,Midway-Sunset,35.100704,-119.454292,,,test,plugged,plug,,,1997-01-28,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-07042,Berry & Ewing 262R,Berry & Ewing,262R,,030,Kern,Midway-Sunset,35.095318,-119.442093,,,test,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-07043,Berry & Ewing 169R,Berry & Ewing,169R,,030,Kern,Midway-Sunset,35.095497,-119.439888,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -9572,7 +9572,7 @@ CA,04-030-10234,Mitchell 35,Mitchell,35,,030,Kern,Kern River,35.487103,-119.0034
 CA,04-030-10235,Mitchell 36,Mitchell,36,,030,Kern,Kern River,35.486038,-119.003464,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-10236,Mitchell 37,Mitchell,37,,030,Kern,Kern River,35.485226,-119.003426,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-10237,Mitchell 38,Mitchell,38,,030,Kern,Kern River,35.48543,-119.006748,,,oil_gas,plugged,plug,,,1998-01-28,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-030-10238,SEBU T 9007-12,SEBU T,9007-12,,030,Kern,"Belridge, South",35.425762,-119.665504,,,test,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-030-10238,SEBU T 9007-12,SEBU T,9007-12,,030,Kern,"Belridge, South",35.425762,-119.665504,,,test,active,well,,,1998-01-25,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-10239,SEBU T 9037-12,SEBU T,9037-12,,030,Kern,"Belridge, South",35.425892,-119.668152,,,test,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-10240,SEBU T 9511-12,SEBU T,9511-12,,030,Kern,"Belridge, South",35.415113,-119.66799,,,test,plugged,plug,,,1998-04-23,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-10241,SEBU T 9564-1,SEBU T,9564-1,,030,Kern,"Belridge, South",35.427773,-119.670006,,,test,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -19025,7 +19025,7 @@ CA,04-030-20644,Moco 35 WM-396B,Moco 35,WM-396B,,030,Kern,Midway-Sunset,35.07729
 CA,04-030-20645,Moco 35 WM-397B,Moco 35,WM-397B,,030,Kern,Midway-Sunset,35.077335,-119.40564,,,oil_gas,plugged,plug,,,2002-07-23,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-20646,Moco 35 WM-396C,Moco 35,WM-396C,,030,Kern,Midway-Sunset,35.077915,-119.405418,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-20647,Belgian 735,Belgian,735,,030,Kern,Midway-Sunset,35.262424,-119.592201,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-030-20648,Big Ten 87R,Big Ten,87R,,030,Kern,Midway-Sunset,35.098783,-119.45368,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-030-20648,Big Ten 87R,Big Ten,87R,,030,Kern,Midway-Sunset,35.098783,-119.45368,,,oil_gas,plugged,plug,,,2002-07-14,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-20652,Formax West 111R,Formax West,111R,,030,Kern,Midway-Sunset,35.100918,-119.457298,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-20653,Formax West F-25,Formax West,F-25,,030,Kern,Midway-Sunset,35.099846,-119.462631,,,oil_gas,plugged,plug,,,2002-07-11,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-20654,Section 36 420H,Section 36,420H,,030,Kern,Midway-Sunset,35.102093,-119.447418,,,oil_gas,plugged,plug,,,2002-10-01,,,,0,CalGEM WellSTAR (All Wells),0
@@ -22434,7 +22434,7 @@ CA,04-030-24186,Unspecified 1-10JR,Unspecified,1-10JR,,030,Kern,Lost Hills,35.61
 CA,04-030-24187,Unspecified 4-11BR,Unspecified,4-11BR,,030,Kern,Lost Hills,35.616421,-119.718803,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-24195,Unspecified 86-26R,Unspecified,86-26R,,030,Kern,Elk Hills,35.286892,-119.467819,,,oil_gas,plugged,plug,,,2004-02-11,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-24196,"Lease by California Resources Elk Hills, LLC 154G-8D","Lease by California Resources Elk Hills, LLC",154G-8D,,030,Kern,Buena Vista,35.160549,-119.418732,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-030-24198,King LH-3-19,King,LH-3-19,,030,Kern,"Belridge, South",35.471535,-119.747246,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-030-24198,King LH-3-19,King,LH-3-19,,030,Kern,"Belridge, South",35.470813,-119.747283,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-24199,King LH-4-19,King,LH-4-19,,030,Kern,"Belridge, South",35.470142,-119.745483,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-24200,1Y 0322R,1Y,0322R,,030,Kern,Cymric,35.35405,-119.675621,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-24201,McPhee 1322R,McPhee,1322R,,030,Kern,Cymric,35.354771,-119.668083,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -23572,7 +23572,7 @@ CA,04-030-25383,DTR 953L-33,DTR,953L-33,,030,Kern,"Belridge, South",35.450428,-1
 CA,04-030-25384,Queen Esther 37,Queen Esther,37,,030,Kern,Kern River,35.450436,-119.011743,,,oil_gas,plugged,plug,,,2004-07-03,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-25385,Unspecified 1505,Unspecified,1505,,030,Kern,Midway-Sunset,35.149563,-119.522446,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-25386,Unspecified 1509,Unspecified,1509,,030,Kern,Midway-Sunset,35.148254,-119.521683,,,injection,inactive,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-030-25387,Unspecified 1819,Unspecified,1819,,030,Kern,Midway-Sunset,35.147098,-119.521805,,,injection,inactive,swd,,,2004-09-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-030-25387,Unspecified 1819,Unspecified,1819,,030,Kern,Midway-Sunset,35.147098,-119.521805,,,injection,plugged,plug,,,2004-09-26,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-25388,Sauer Dough S5712T,Sauer Dough,S5712T,,030,Kern,Cymric,35.386037,-119.694835,,,injection,plugged,plug,,,2004-08-12,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-25389,Unspecified 1501,Unspecified,1501,,030,Kern,Midway-Sunset,35.150951,-119.522453,,,injection,active,swd,,,2004-07-03,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-25390,Sunbeam 25-1805R,Sunbeam,25-1805R,,030,Kern,Cymric,35.369923,-119.67762,,,oil_gas,plugged,plug,,,2004-07-21,,,,0,CalGEM WellSTAR (All Wells),0
@@ -24915,7 +24915,7 @@ CA,04-030-26770,Belridge III 7035A-3,Belridge III,7035A-3,,030,Kern,"Belridge, S
 CA,04-030-26771,Belridge III 7054C-3,Belridge III,7054C-3,,030,Kern,"Belridge, South",35.439709,-119.698227,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-26772,Belridge III 7178C-3,Belridge III,7178C-3,,030,Kern,"Belridge, South",35.436871,-119.697426,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-26773,Belridge III 7101D-3,Belridge III,7101D-3,,030,Kern,"Belridge, South",35.438705,-119.696754,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-030-26774,Unspecified 21-34R,Unspecified,21-34R,,030,Kern,Elk Hills,35.280907,-119.49807,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-030-26774,Unspecified 21-34R,Unspecified,21-34R,,030,Kern,Elk Hills,35.280907,-119.49807,,,oil_gas,inactive,well,,,2005-02-02,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-26775,Unspecified 524,Unspecified,524,,030,Kern,Midway-Sunset,35.149223,-119.523338,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-26776,Moco 34 MBC-618,Moco 34,MBC-618,,030,Kern,Midway-Sunset,35.083118,-119.421295,,,injection,inactive,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-26777,Moco 34 MBC-629,Moco 34,MBC-629,,030,Kern,Midway-Sunset,35.081944,-119.420097,,,injection,plugged,plug,,,2005-04-09,,,,0,CalGEM WellSTAR (All Wells),0
@@ -56901,7 +56901,7 @@ CA,04-030-63733,McKittrick Fee 4028,McKittrick Fee,4028,,030,Kern,Cymric,35.3299
 CA,04-030-63734,Sea Breeze 3-3E,Sea Breeze,3-3E,,030,Kern,Cymric,35.352314,-119.651848,,,oil_gas,active,well,,,2018-05-05,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-63735,Sea Breeze 3-3F,Sea Breeze,3-3F,,030,Kern,Cymric,35.352459,-119.651649,,,oil_gas,active,well,,,2018-04-30,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-63736,Unspecified 21H17,Unspecified,21H17,,030,Kern,Midway-Sunset,35.144539,-119.51917,,,injection,plugged,plug,,,2018-07-30,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-030-63737,Unspecified 19H17,Unspecified,19H17,,030,Kern,Midway-Sunset,35.144714,-119.519071,,,oil_gas,inactive,well,,,2018-07-26,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-030-63737,Unspecified 19H17,Unspecified,19H17,,030,Kern,Midway-Sunset,35.144714,-119.519071,,,oil_gas,plugged,plug,,,2018-07-26,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-63738,Origami 2,Origami,2,,030,Kern,Midway-Sunset,35.279793,-119.61129,,,oil_gas,active,well,,,2018-05-01,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-63739,Origami 4,Origami,4,,030,Kern,Midway-Sunset,35.277922,-119.606974,,,oil_gas,active,well,,,2018-05-07,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-030-63740,Origami 3,Origami,3,,030,Kern,Midway-Sunset,35.278049,-119.614815,,,oil_gas,inactive,well,,,2018-04-23,,,,0,CalGEM WellSTAR (All Wells),0
@@ -63032,3 +63032,7 @@ CA,04-030-70447,Unspecified 2-8WR,Unspecified,2-8WR,,030,Kern,Lost Hills,35.6352
 CA,04-030-70448,Unspecified 8-12WAR,Unspecified,8-12WAR,,030,Kern,Lost Hills,35.630876,-119.732116,,,injection,permit,swd,,,,,,,0,CalGEM WellSTAR (All Wells),1
 CA,04-030-70449,Unspecified LC4210A-13,Unspecified,LC4210A-13,,030,Kern,Lost Hills,35.668767,-119.766181,,,oil_gas,permit,well,,,,,,,0,CalGEM WellSTAR (All Wells),1
 CA,04-030-70450,Unspecified L2510-13,Unspecified,L2510-13,,030,Kern,Lost Hills,35.661703,-119.768049,,,oil_gas,permit,well,,,,,,,0,CalGEM WellSTAR (All Wells),1
+CA,04-030-70451,Lost Hills C 4211-13,Lost Hills C,4211-13,,030,Kern,Lost Hills,35.668756,-119.766787,,,oil_gas,permit,well,,,,,,,0,CalGEM WellSTAR (All Wells),1
+CA,04-030-70452,Lost Hills C 5186-13,Lost Hills C,5186-13,,030,Kern,Lost Hills,35.669141,-119.767293,,,injection,permit,swd,,,,,,,0,CalGEM WellSTAR (All Wells),1
+CA,04-030-70453,Lost Hills Three 4107-13,Lost Hills Three,4107-13,,030,Kern,Lost Hills,35.67065,-119.764901,,,oil_gas,permit,well,,,,,,,0,CalGEM WellSTAR (All Wells),1
+CA,04-030-70454,Unspecified MD8235-13,Unspecified,MD8235-13,,030,Kern,Lost Hills,35.66778,-119.767017,,,oil_gas,permit,well,,,,,,,0,CalGEM WellSTAR (All Wells),1
