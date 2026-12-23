@@ -23,7 +23,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 93;
+const APP_VER = 94;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 // Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
 async function dfetch(url, opt) {
