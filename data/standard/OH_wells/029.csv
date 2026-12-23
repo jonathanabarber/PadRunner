@@ -656,7 +656,7 @@ OH,34-029-20712,HAWK GEORGE A & TWYLLA M 1,HAWK GEORGE A & TWYLLA M,1,,029,Colum
 OH,34-029-20714,SLANKER 1,SLANKER,1,EASTERN PETROLEUM CO,029,Columbiana,,40.922257,-80.893236,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-20716,SOMMERS JOHN ETAL 1,SOMMERS JOHN ETAL,1,WILLIAM S MILLER INC,029,Columbiana,CLINTON SAND,40.766305,-81.024839,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-20717,DIVTAK N. 1,DIVTAK N.,1,DIVERSIFIED PRODUCTION LLC,029,Columbiana,CLINTON SAND,40.770144,-80.972032,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
-OH,34-029-20718,LIPPINCOTT NEIL 1,LIPPINCOTT NEIL,1,,029,Columbiana,CLINTON SAND,40.765091,-81.059254,,,oil_gas,inactive,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-029-20718,LIPPINCOTT NEIL 1,LIPPINCOTT NEIL,1,,029,Columbiana,CLINTON SAND,40.765091,-81.059254,,,gas,active,orphan,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-20719,R HILL 1,R HILL,1,STURGEON AARON J,029,Columbiana,CLINTON SAND,40.735296,-80.797787,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-20720,REEDER 1,REEDER,1,POMINEX INC,029,Columbiana,,40.746391,-80.628738,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-20721,GUILDFORD-LAKE RUNATAN CLUB 1,GUILDFORD-LAKE RUNATAN CLUB,1,,029,Columbiana,BEREA SANDSTONE,40.795873,-80.88613,,,gas,plugged,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
@@ -1437,7 +1437,7 @@ OH,34-029-21672,SCHWARTZ RALPH UNIT 1,SCHWARTZ RALPH UNIT,1,ENERVEST OPERATING L
 OH,34-029-21675,CITINO UNIT 1,CITINO UNIT,1,DORFMAN PRODUCTION COMPANY,029,Columbiana,CLINTON SAND,40.888378,-80.936908,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-21676,BELL UNIT 2,BELL UNIT,2,DORFMAN PRODUCTION COMPANY,029,Columbiana,CLINTON SAND,40.895204,-80.93615,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-21679,GROVE 1B,GROVE,1B,WILLIAM S MILLER INC,029,Columbiana,BEREA SANDSTONE,40.856999,-80.995447,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
-OH,34-029-21681,KNEPP 2-B,KNEPP,2-B,WILLIAM S MILLER INC,029,Columbiana,BEREA SANDSTONE,40.837174,-80.997858,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-029-21681,KNEPP 2-B,KNEPP,2-B,WILLIAM S MILLER INC,029,Columbiana,BEREA SANDSTONE,40.837154,-80.997868,,,oil_gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-21683,KIKO-BERGER UNIT 1,KIKO-BERGER UNIT,1,"Vanguard Oil & Gas Co., Ltd.",029,Columbiana,Clinton,40.840261,-80.953714,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-21684,KIKO-BERGER UNIT 1A,KIKO-BERGER UNIT,1A,"BOCOR HOLDINGS, LLC",029,Columbiana,CLINTON SAND,40.840316,-80.953713,,,oil,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-21685,STAMP 2,STAMP,2,"BOCOR HOLDINGS, LLC",029,Columbiana,Berea,40.819517,-80.893888,,,gas,active,well,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
@@ -1673,6 +1673,10 @@ OH,34-029-22040,Grove CL KNX 10H,Grove CL KNX,10H,"EOG Ohio, LLC",029,Columbiana
 OH,34-029-22041,Grove CL KNX 210H,Grove CL KNX,210H,"EOG Ohio, LLC",029,Columbiana,POINT PLEASANT FORMATION,40.846854,-81.014505,40.792692,-80.971413,unknown,active,well,,,,,,,1,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-22042,Fairfield Phoenix 4H,Fairfield Phoenix,4H,HILCORP ENERGY COMPANY,029,Columbiana,POINT PLEASANT FORMATION,40.848275,-80.66038,40.805581,-80.636752,gas,active,well,,,,,,,1,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-22043,Fairfield Phoenix 5H,Fairfield Phoenix,5H,HILCORP ENERGY COMPANY,029,Columbiana,POINT PLEASANT FORMATION,40.848206,-80.660382,40.80361,-80.642,gas,active,well,,,,,,,1,Ohio DNR Division of Oil and Gas Resources Management,0
+OH,34-029-22044,Fairfield Pegasus 3H,Fairfield Pegasus,3H,HILCORP ENERGY COMPANY,029,Columbiana,Uticashale,40.81903,-80.731102,40.866234,-80.77373,unknown,permit,well,,,,,,,1,Ohio DNR Division of Oil and Gas Resources Management,1
+OH,34-029-22045,Fairfield Pegasus 4H,Fairfield Pegasus,4H,HILCORP ENERGY COMPANY,029,Columbiana,Uticashale,40.818994,-80.731012,40.867972,-80.770045,unknown,permit,well,,,,,,,1,Ohio DNR Division of Oil and Gas Resources Management,1
+OH,34-029-22046,Fairfield Pegasus 5H,Fairfield Pegasus,5H,HILCORP ENERGY COMPANY,029,Columbiana,Uticashale,40.819062,-80.731011,40.869684,-80.766337,unknown,permit,well,,,,,,,1,Ohio DNR Division of Oil and Gas Resources Management,1
+OH,34-029-22047,Fairfield Pegasus 6H,Fairfield Pegasus,6H,HILCORP ENERGY COMPANY,029,Columbiana,Uticashale,40.819131,-80.731009,40.858268,-80.751884,unknown,permit,well,,,,,,,1,Ohio DNR Division of Oil and Gas Resources Management,1
 OH,34-029-60001,BRIGGS J 1,BRIGGS J,1,,029,Columbiana,,40.892022,-80.896701,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-60002,ROLLER BOSTIC,ROLLER BOSTIC,,,029,Columbiana,,40.892274,-80.912679,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
 OH,34-029-60003,MEISHER ANTHONY,MEISHER ANTHONY,,,029,Columbiana,,40.89304,-80.918058,,,other,dry,plug,,,,,,,0,Ohio DNR Division of Oil and Gas Resources Management,0
