@@ -9,9 +9,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="style.css?v=91">
+<link rel="stylesheet" href="style.css?v=92">
 <script src="config.js"></script>
-<script src="i18n.js?v=91"></script>
+<script src="i18n.js?v=92"></script>
 </head>
 <body>
 <div id="app">
@@ -155,7 +155,8 @@
           <summary><span class="ft">Drive log</span><span class="fs" id="fDriveS"></span></summary>
           <div class="fb">
           <p class="muted">IRS standard business rate is applied by drive date (2026: 72.5¢ Jan–Jun, 76¢ from Jul 1). Set your own rate to override, e.g. your company's reimbursement rate.</p>
-          <div class="row"><label class="grow">Custom rate (¢/mile)<input id="rateOverride" class="text" type="number" inputmode="decimal" step="0.1" placeholder="IRS rate"></label></div>
+          <div class="row"><label class="grow">Custom rate (¢/mile)<input id="rateOverride" class="text" type="text" inputmode="decimal" autocomplete="off" data-mi placeholder="IRS rate"></label></div>
+          <p class="muted rateusing" id="rateUsing"></p>
           <label class="flabel">When I navigate to a well</label>
           <div class="seg" id="driveAuto"><button data-v="round">Round trip</button><button data-v="always">One way</button><button data-v="ask">Ask me</button><button data-v="off">Don't log</button></div>
           <label class="check"><input type="checkbox" id="autoArrive" checked> Log a visit automatically when I arrive at a well</label>
@@ -262,7 +263,7 @@
   </div></div>
   <div id="toast" class="toast"></div>
 </div>
-<script src="app.js?v=91"></script>
-  <script src="team-ui.js?v=91"></script>
+<script src="app.js?v=92"></script>
+  <script src="team-ui.js?v=92"></script>
 </body>
 </html>

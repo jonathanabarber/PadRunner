@@ -23,7 +23,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 91;
+const APP_VER = 92;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 // Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
 async function dfetch(url, opt) {
@@ -376,10 +376,16 @@ function renderHistory() {
   el.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { S.history = S.history.filter(h => h.id !== b.dataset.del); save(); renderHistory(); });
 }
 function renderSaved() {
+  const near = S.savedSort === 'near' && myPos, far = w => { const d = distTo(w); return d == null ? 1e9 : d; };
   const list = Object.keys(S.saved).map(id => byId.get(id) || S.saved[id].snap).filter(Boolean)
-    .sort((a, b) => (S.saved[b.sid]?.at || 0) - (S.saved[a.sid]?.at || 0));
+    .sort(near ? (a, b) => far(a) - far(b) : (a, b) => (S.saved[b.sid]?.at || 0) - (S.saved[a.sid]?.at || 0));
   const el = $('#savedList');
-  el.innerHTML = list.length ? list.map(w => itemHTML(w)).join('') : '<div class="empty">Tap the star on a well to keep it here.</div>';
+  const bar = list.length > 1 ? `<div class="sortbar"><span class="muted">Sort</span><div class="seg sm" id="savedSort"><button data-v="new"${S.savedSort !== 'near' ? ' class="on"' : ''}>Newest</button><button data-v="near"${S.savedSort === 'near' ? ' class="on"' : ''}>Nearest</button></div></div>` : '';
+  el.innerHTML = list.length ? bar + list.map(w => itemHTML(w)).join('') : '<div class="empty">Tap the star on a well to keep it here.</div>';
+  el.querySelectorAll('#savedSort button').forEach(b => b.onclick = async () => {
+    S.savedSort = b.dataset.v; save();
+    if (S.savedSort === 'near' && !myPos) { toast('Finding your location…'); await getOrigin(); }
+    renderSaved(); });
   bindItems(el);
 }
 function renderPins() {
@@ -544,6 +550,7 @@ async function routeTime(o, w, depart) {
 // Alarm hand-off works on Android. Chrome's "Desktop site" hides Android from the user agent, so: any touch device that isn't iOS.
 const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
 const ICO = {
+  copy: '<svg viewBox="0 0 24 24" class="ico"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15.5 8.5V5.5a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></svg>',
   flag: '<svg viewBox="0 0 24 24" class="ico"><path d="M6 21V4M6 4.5h11l-2.5 3.5L17 11.5H6"/></svg>',
   doc: '<svg viewBox="0 0 24 24" class="ico"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h4.5M9 12h6M9 15.5h6M9 9h2.5"/></svg>',
   sheet: '<svg viewBox="0 0 24 24" class="ico"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17M3.5 14.5h17M9.5 4v16"/></svg>',
@@ -646,7 +653,7 @@ function paintLeave(w, arrive, r, loading) {
   const out = $('#arrOut'); if (!out) return;
   const leave = arrive - r.min * 60000, late = leave < Date.now(), soon = leave - Date.now() < 24 * HOUR;
   out.innerHTML = `<div class="lv${late ? ' late' : ''}"><small>${late ? 'Should have left' : 'Leave by'}</small><b>${hm(leave)}</b><small>${dayWord(leave)}</small></div>
-    <div class="lvinfo"><b class="nw">${loading ? '~' : ''}${durTxt(r.min)}</b><small>away</small><span class="muted nw">${Math.round(r.mi) >= 10 ? Math.round(r.mi) : r.mi} mi${r.src === 'google' || loading ? '' : ' · est.'}</span></div>
+    <div class="lvinfo"><b class="nw">${loading ? '~' : ''}${durTxt(r.min)}</b><small>away</small><span class="muted nw">${Math.round(r.mi) >= 10 ? Math.round(r.mi) : r.mi} mi by road${r.src === 'google' || loading ? '' : ' · est.'}</span></div>
     <div class="lvbtns">${!late && (isAndroid || hasNativeAlarm()) && soon ? `<a class="btn sm" id="arrAlarm"${isPro() ? '' : ' data-pro="1"'} href="${alarmURL(leave, 'Leave for ' + title(w))}" title="Set alarm" aria-label="Set alarm">${ICO.alarm}</a>` : ''}
       ${late ? '' : `<a class="btn sm" id="arrCal"${isPro() ? '' : ' data-pro="1"'} href="${calURL(leave, arrive, w)}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${ICO.cal}</a>`}</div>`;
   nativeAlarm();
@@ -816,10 +823,10 @@ function logCard(e) {
         ${P.vehicle ? `<div><span>Vehicle</span><b>${esc(P.vehicle)}</b></div>` : ''}
         <div><span>${S.rateOverride > 0 ? 'Your rate' : 'IRS rate'}</span><b>${(rateFor(e.date) * 100).toFixed(1)}¢/mi</b></div>
       </div>
-      <div class="row"><label class="grow">To wellsite (mi)<input class="text" type="number" inputmode="decimal" step="0.1" min="0" data-f="toMiles" value="${e.toMiles ?? ''}"></label>
-        <label class="grow">Return (mi)<input class="text" type="number" inputmode="decimal" step="0.1" min="0" data-f="backMiles" value="${e.backMiles ?? ''}"></label></div>
+      <div class="row"><label class="grow">To wellsite (mi)<input class="text" type="text" inputmode="decimal" autocomplete="off" data-mi data-f="toMiles" value="${e.toMiles ?? ''}"></label>
+        <label class="grow">Return (mi)<input class="text" type="text" inputmode="decimal" autocomplete="off" data-mi data-f="backMiles" value="${e.backMiles ?? ''}"></label></div>
       ${srcNote ? `<p class="muted" style="margin:2px 0 0;font-size:12px">Miles: ${srcNote}. Edit if your odometer says otherwise.</p>` : ''}
-      <div class="row"><label class="grow">Date<input class="text" type="date" data-f="date" value="${isoDay(e.date)}"></label>
+      <div class="row"><label class="grow">Date<input class="text" type="date" data-f="date" max="${isoDay(Date.now())}" value="${isoDay(e.date)}"></label>
         <label class="grow">Purpose<select class="text" data-f="purpose"><option value="work"${e.purpose === 'work' ? ' selected' : ''}>Work</option><option value="personal"${e.purpose === 'personal' ? ' selected' : ''}>Personal</option></select></label></div>
       <label>Wellsite / destination<input class="text" data-f="well" value="${esc(e.well)}"></label>
       <label>Notes / business purpose<input class="text" data-f="note" value="${esc(e.note)}" placeholder="e.g. Cleanout, ticket #"></label>
@@ -878,8 +885,10 @@ function renderDrives() {
   el.querySelectorAll('.lbody [data-f]').forEach(inp => inp.onchange = () => {
     const e = S.drives.find(x => x.id === inp.closest('[data-log]').dataset.log); if (!e) return;
     const f = inp.dataset.f, v = inp.value;
-    if (f === 'toMiles' || f === 'backMiles') { e[f] = v === '' ? null : Math.max(0, parseFloat(v) || 0); if (e.src !== 'manual') e.src = 'edited'; }
-    else if (f === 'date') { if (v) { const t = new Date(e.date); e.date = new Date(`${v}T${String(t.getHours()).padStart(2, '0')}:${String(t.getMinutes()).padStart(2, '0')}`).getTime(); openMonths.add(mKey(e.date)); } }
+    if (f === 'toMiles' || f === 'backMiles') { const n = v === '' ? null : Math.max(0, parseFloat(v) || 0);
+      if (n > BIG_MI && n !== e[f] && !confirmBig(inp, n)) { inp.value = e[f] ?? ''; return; }
+      e[f] = n; if (e.src !== 'manual') e.src = 'edited'; }
+    else if (f === 'date') { if (v > isoDay(Date.now())) { inp.value = isoDay(e.date); toast("Drives can't be dated in the future"); return; } if (v) { const t = new Date(e.date); e.date = new Date(`${v}T${String(t.getHours()).padStart(2, '0')}:${String(t.getMinutes()).padStart(2, '0')}`).getTime(); openMonths.add(mKey(e.date)); } }
     else e[f] = f === 'purpose' ? v : v.trim();
     save(); renderDrives();
   });
@@ -892,30 +901,45 @@ function renderDrives() {
 // After a receipt amount changes: refresh totals/tags without rebuilding the open editor.
 function renderDrivesSoft() { clearTimeout(renderDrivesSoft.t); renderDrivesSoft.t = setTimeout(() => { if (!document.activeElement || !document.activeElement.closest('.rcpts')) renderDrives(); }, 400); }
 
+// Mile boxes: numbers and one decimal point only (no minus sign).
+document.addEventListener('input', ev => { const i = ev.target; if (!i.matches || !i.matches('[data-mi]')) return;
+  let v = i.value.replace(/[^0-9.]/g, ''); const k = v.indexOf('.'); if (k >= 0) v = v.slice(0, k + 1) + v.slice(k + 1).replace(/\./g, '');
+  if (v !== i.value) i.value = v; }, true);
+// Big number typed into a saved drive: first change asks, typing the same number again keeps it.
+function confirmBig(inp, n) { if (inp._big === n) return true; inp._big = n; toast(`${n.toLocaleString()} miles one way? Type it again to keep it`); return false; }
+const BIG_MI = 500;   // miles one way: above this, ask the user to confirm
 function missedDrive() {
   const known = [...new Map([...S.history.map(h => h.snap), ...Object.values(S.saved).map(s => s.snap)].filter(Boolean).map(w => [title(w), w])).values()];
   const rc = [];
   openForm({title: 'Add missed drive', html: `
-    <div class="row"><label class="grow">Date<input id="mDate" class="text" type="date" value="${isoDay(Date.now())}"></label>
+    <div class="row"><label class="grow">Date<input id="mDate" class="text" type="date" max="${isoDay(Date.now())}" value="${isoDay(Date.now())}"></label>
       <label class="grow">Purpose<select id="mPurpose" class="text"><option value="work">Work</option><option value="personal">Personal</option></select></label></div>
     <label>Wellsite / destination<input id="mWell" class="text" list="mWells" placeholder="Lease and well #, or a place"></label>
     <datalist id="mWells">${known.map(w => `<option value="${esc(title(w))}">`).join('')}</datalist>
     <label>From<input id="mFrom" class="text" placeholder="House, man camp, yard"></label>
-    <div class="row"><label class="grow">To wellsite (mi)<input id="mTo" class="text" type="number" inputmode="decimal" step="0.1" min="0"></label>
-      <label class="grow">Return (mi)<input id="mBack" class="text" type="number" inputmode="decimal" step="0.1" min="0" placeholder="0"></label></div>
+    <div class="row"><label class="grow">To wellsite (mi)<input id="mTo" class="text" type="text" inputmode="decimal" autocomplete="off" data-mi placeholder="0.0"></label>
+      <label class="grow">Return (mi)<input id="mBack" class="text" type="text" inputmode="decimal" autocomplete="off" data-mi placeholder="0.0"></label></div>
     <label class="check" style="margin-top:6px"><input type="checkbox" id="mRound" checked> Return = same as to wellsite</label>
+    <p class="ferr hidden" id="mErr"></p>
     <label>Notes<input id="mNote" class="text" placeholder="e.g. Cleanout, ticket #"></label>
     <label>Fuel receipts</label><div class="rcpts" id="mRc"></div>`,
     onOpen: body => {
       receiptEditor(body.querySelector('#mRc'), rc);
       const to = body.querySelector('#mTo'), back = body.querySelector('#mBack'), rd = body.querySelector('#mRound');
       const sync = () => { if (rd.checked) back.value = to.value; back.disabled = rd.checked; };
-      to.oninput = sync; rd.onchange = sync; sync();
+      to.addEventListener('input', sync); rd.onchange = sync; sync();
+      body.querySelectorAll('[data-mi], #mDate').forEach(i => i.addEventListener('input', () => { body.querySelector('#mErr').classList.add('hidden'); body._big = 0; }));
     },
     onSave: body => {
-      const to = parseFloat(body.querySelector('#mTo').value);
-      if (!(to >= 0)) { toast('Enter the miles to the wellsite'); return false; }
+      const err = m => { const x = body.querySelector('#mErr'); x.innerHTML = m; x.classList.remove('hidden'); x.scrollIntoView({block: 'nearest'}); return false; };
+      const toS = body.querySelector('#mTo').value.trim(), to = parseFloat(toS), day = body.querySelector('#mDate').value;
+      if (toS === '') return err('Enter the miles to the wellsite.');
+      if (!(to > 0)) return err('Miles must be more than 0.');
+      if (!day) return err('Pick the date of the drive.');
+      if (day > isoDay(Date.now())) return err("A missed drive can't be in the future. Pick today or an earlier day.");
       const round = body.querySelector('#mRound').checked, back = round ? to : (parseFloat(body.querySelector('#mBack').value) || 0);
+      if ((to > BIG_MI || back > BIG_MI) && body._big !== to + '/' + back) { body._big = to + '/' + back;
+        return err(`That's <b>${Math.round(to + back).toLocaleString()} miles</b> for one drive (${money((to + back) * rateFor(new Date(day + 'T12:00').getTime()))}). Check the number, or tap Save again to keep it.`); }
       const name = body.querySelector('#mWell').value.trim(), w = known.find(k => title(k) === name);
       S.drives.unshift({id: 'd' + Date.now().toString(36), date: new Date(body.querySelector('#mDate').value + 'T12:00').getTime(), sid: w ? w.sid : null,
         well: name, operator: w ? w.operator || '' : '', api: w ? w.api || '' : '', county: w ? w.county || '' : '', from: body.querySelector('#mFrom').value.trim(),
@@ -1089,8 +1113,8 @@ function selectWell(id, fly) {
   let lateral = '';
   if (w.horiz && w.blat != null) { const ft = miles(w.lat, w.lon, w.blat, w.blon) * 5280; lateral = ` · lateral ~${ft >= 5280 ? (ft / 5280).toFixed(1) + ' mi' : Math.round(ft).toLocaleString() + ' ft'}`; }
   $('#sheetBody').innerHTML = `
-    <p class="wtitle"><span class="sw" style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${colorOf(w)};border:2px solid #0d1b2a;box-shadow:0 0 0 1px #8fa7bd;margin-right:8px;vertical-align:1px"></span>${esc(title(w))}</p>
-    <p class="wsub">${esc(w.operator || '')}${d != null ? ' · ' + fmtMi(d) + ' away' : ''}</p>
+    <p class="wtitle"><span class="sw" style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${colorOf(w)};border:2px solid #0d1b2a;box-shadow:0 0 0 1px #8fa7bd;margin-right:8px;vertical-align:1px"></span><span class="wname">${esc(title(w))}</span><button class="cpy" id="bCopyName" data-copy="${esc(title(w))}" aria-label="Copy well name" title="Copy well name">${ICO.copy}</button></p>
+    <p class="wsub">${esc(w.operator || '')}${d != null ? ' · ' + fmtMi(d) + ' away <small class="dlab">straight line</small>' : ''}</p>
     ${k === 'orphan' ? '<p class="orphannote">Orphan well: operator has been delinquent with the RRC for 12+ months. May be unmaintained; use caution on location.</p>' : ''}
     ${vis.length ? `<p class="visits">Visited ${vis.length}× · last ${dayLabel(vis[0].at).toLowerCase()}</p>` : ''}
     <div class="big">
@@ -2383,7 +2407,8 @@ function wire() {
     openPro('alarm', () => { const x = $('#' + b.id); if (!x) return; if (b.id === 'arrCal') window.open(x.href, '_blank'); else x.click(); });
   }, true);
   $('#rateOverride').value = S.rateOverride || '';
-  $('#rateOverride').oninput = e => { const v = parseFloat(e.target.value); S.rateOverride = v > 0 ? v : null; save(); renderDrives(); };
+  const rateLbl = () => { const x = $('#rateUsing'); if (x) x.textContent = `Using ${(rateFor(Date.now()) * 100).toFixed(1)}¢ per mile${S.rateOverride > 0 ? ' (your rate)' : ' (IRS rate)'}`; };
+  $('#rateOverride').oninput = e => { const v = parseFloat(e.target.value); S.rateOverride = v > 0 ? v : null; save(); renderDrives(); rateLbl(); }; rateLbl();
   ['name', 'company', 'vehicle'].forEach(k => { const x = $('#p_' + k); x.value = (S.profile || {})[k] || ''; x.onchange = () => { S.profile = S.profile || {}; S.profile[k] = x.value.trim(); save(); renderDrives(); }; });
   renderPlaces(); $('#addPlace').onclick = () => addPlaceFlow();
   bindHome(); bindTrip(); $('#onvX').onclick = stopOffNav;
