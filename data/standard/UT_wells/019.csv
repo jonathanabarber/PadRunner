@@ -352,11 +352,11 @@ UT,43-019-15023,Bar X Unit 4,Bar X Unit,4,Utah Gas Op Ltd,019,Grand,Bar X,39.333
 UT,43-019-15024,Bar X Unit 5,Bar X Unit,5,"ARB Energy Utah, LLC",019,Grand,Bar X,39.330159,-109.054221,,,gas,active,well,,,,1956-02-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15025,Bar X 6,Bar X,6,"ARB Energy Utah, LLC",019,Grand,Bar X,39.344533,-109.110158,,,gas,active,well,,,,1956-05-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15026,Bar X 7,Bar X,7,Lone Mtn Production Co,019,Grand,Bar X,39.348322,-109.077483,,,gas,plugged,plug,,,,1958-10-14,1958-10-14,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-15027,Crittenden 1,Crittenden,1,"ARB Energy Utah, LLC",019,Grand,Bar X,39.337385,-109.091763,,,gas,active,well,,,,1948-08-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-15027,Crittenden 1,Crittenden,1,"ARB Energy Utah, LLC",019,Grand,Bar X,39.337385,-109.091763,,,gas,shut_in,well,,,,1948-08-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15028,Govt 2,Govt,2,Amax Petroleum Corp,019,Grand,Stateline,39.308562,-109.101083,,,oil,plugged,plug,,,,1956-12-17,1956-12-17,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15046,Harley Govt 1,Harley Govt,1,"EOG Resources, Inc",019,Grand,Greater Cisco,39.213703,-109.189789,,,gas,plugged,plug,,,,1960-03-15,2005-06-22,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15047,Westbit U 1,Westbit U,1,Northstar Gas Company of Texas,019,Grand,San Arroyo,39.425093,-109.141104,,,gas,plugged,plug,,,,1960-06-20,2024-05-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-15048,Westbit 2,Westbit,2,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.426554,-109.163312,,,gas,shut_in,well,,,,1962-07-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-15048,Westbit 2,Westbit,2,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.426554,-109.163312,,,gas,active,well,,,,1962-07-31,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15092,Hatch 1,Hatch,1,Benson-Montin-Greer Drl,019,Grand,San Arroyo,39.410196,-109.096307,,,gas,active,well,,,,1959-09-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15097,Keas Federal 2,Keas Federal,2,Orphan-No Responsible Operator,019,Grand,Greater Cisco,39.089405,-109.278842,,,other,dry,plug,,,,1966-06-01,2019-12-16,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15098,Keas Federal 3-A,Keas Federal,3-A,Orphan-No Responsible Operator,019,Grand,Greater Cisco,39.090956,-109.280134,,,other,dry,plug,,,,1965-09-04,2014-12-02,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -373,7 +373,7 @@ UT,43-019-15410,Book Cliffs Unit 1,Book Cliffs Unit,1,Orphan-No Responsible Oper
 UT,43-019-15411,Book Cliffs Unit 3,Book Cliffs Unit,3,Orphan-No Responsible Operator,019,Grand,Book Cliffs,39.199895,-109.489686,,,gas,plugged,plug,,,,1962-08-13,2022-04-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15480,Dutch Fed 1-A,Dutch Fed,1-A,H & A Oil Co,019,Grand,Greater Cisco,39.031397,-109.286904,,,oil,plugged,plug,,,,1964-08-18,1964-08-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15481,West Bar-X U 1,West Bar-X U,1,"Hancock, Burton W",019,Grand,Stateline,39.320559,-109.155741,,,gas,plugged,plug,,,,1954-04-25,1954-04-25,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-15482,Federal Govt 1,Federal Govt,1,"ARB Energy Utah, LLC",019,Grand,Bar X,39.351776,-109.129041,,,gas,shut_in,well,,,,1956-08-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-15482,Federal Govt 1,Federal Govt,1,"ARB Energy Utah, LLC",019,Grand,Bar X,39.351776,-109.129041,,,gas,active,well,,,,1956-08-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15483,Hancock Govt 4,Hancock Govt,4,"ARB Energy Utah, LLC",019,Grand,Stateline,39.33806,-109.161106,,,gas,active,well,,,,1960-04-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15484,USA-W A Peterson A-1,USA-W A Peterson,A-1,"Hancock, Burton W",019,Grand,Bar X,39.348337,-109.058811,,,gas,plugged,plug,,,,1958-09-17,1958-09-17,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-15581,Larsen-Murray 3,Larsen-Murray,3,Intermountain Petroleum Co,019,Grand,Greater Cisco,39.045859,-109.286902,,,oil,plugged,plug,,,,1961-05-22,1961-05-22,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -460,7 +460,7 @@ UT,43-019-16206,Horse Point 1-X,Horse Point,1-X,National Fuel Corporation,019,Gr
 UT,43-019-16209,Bryson Canyon 1,Bryson Canyon,1,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.337386,-109.251821,,,gas,active,well,,,,1960-09-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-16210,Bryson Cyn 2,Bryson Cyn,2,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.344664,-109.249261,,,gas,shut_in,well,,,,1960-10-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-16211,Bryson Canyon 3,Bryson Canyon,3,Trend Oil Co,019,Grand,Westwater,39.336827,-109.287548,,,gas,plugged,plug,,,,1962-08-06,2012-08-17,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-16212,Bryson Cyn 6-A,Bryson Cyn,6-A,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.338489,-109.262259,,,gas,shut_in,well,,,,1960-11-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-16212,Bryson Cyn 6-A,Bryson Cyn,6-A,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.338489,-109.262259,,,gas,active,well,,,,1960-11-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-16213,Bryson Canyon 8,Bryson Canyon,8,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.329975,-109.268364,,,gas,shut_in,well,,,,1963-11-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-16214,Bryson Cyn U 9,Bryson Cyn U,9,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.342625,-109.246701,,,gas,active,well,,,,1964-02-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-16215,Castlegate 10,Castlegate,10,Trend Oil Co,019,Grand,Bryson Canyon,39.344641,-109.273015,,,gas,plugged,plug,,,,1966-01-02,2012-08-17,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -761,7 +761,7 @@ UT,43-019-30302,Federal 19-3,Federal,19-3,"Star Oil Operating Company, LLC",019,
 UT,43-019-30304,Federal 29-1,Federal,29-1,United Energy Corp,019,Grand,Greater Cisco,39.043101,-109.515528,,,other,dry,plug,,,,1977-04-30,1977-04-30,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30306,Federal 29-3,Federal,29-3,United Energy Corp,019,Grand,Greater Cisco,39.032246,-109.515755,,,other,dry,plug,,,,1976-11-07,1976-11-07,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30308,Federal 31-1A,Federal,31-1A,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.028574,-109.529637,,,gas,shut_in,well,,,,1977-04-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30310,Hancock State 7,Hancock State,7,"ARB Energy Utah, LLC",019,Grand,Bar X,39.354432,-109.121102,,,gas,active,well,,,,1979-08-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30310,Hancock State 7,Hancock State,7,"ARB Energy Utah, LLC",019,Grand,Bar X,39.354432,-109.121102,,,gas,shut_in,well,,,,1979-08-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30311,State 1,State,1,Orphan-No Responsible Operator,019,Grand,Greater Cisco,38.940811,-109.381978,,,other,dry,plug,,,,1976-07-21,2012-05-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30312,Salt Valley NW U 1,Salt Valley NW U,1,Hamilton Brothers Oil Co,019,Grand,,38.972296,-109.906352,,,other,dry,plug,,,,1976-12-02,1976-12-02,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30313,Jacobs-West 32-50,Jacobs-West,32-50,"West, Robert S",019,Grand,Greater Cisco,39.192424,-109.277894,,,other,dry,plug,,,,1977-01-05,1977-01-05,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -844,7 +844,7 @@ UT,43-019-30412,Lansdale Govt 13-13,Lansdale Govt,13-13,"ARB Energy Utah, LLC",0
 UT,43-019-30413,Federal 1-23,Federal,1-23,"Lansdale, A",019,Grand,,39.222017,-109.110205,,,other,dry,plug,,,,1979-01-17,1979-01-17,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30414,Federal 2-18,Federal,2-18,"Lansdale, A",019,Grand,,39.247034,-109.077529,,,other,dry,plug,,,,1978-11-06,1978-11-06,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30415,Federal 3-31,Federal,3-31,"Lansdale, A",019,Grand,,39.286744,-109.072826,,,other,dry,plug,,,,1978-07-26,1978-07-26,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30416,Federal 33-13,Federal,33-13,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.366752,-109.056618,,,gas,shut_in,well,,,,1978-07-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30416,Federal 33-13,Federal,33-13,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.366752,-109.056618,,,gas,active,well,,,,1978-07-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30417,Bowers Fed 1-7,Bowers Fed,1-7,Bog Inc (Bowers),019,Grand,Greater Cisco,39.082009,-109.299831,,,gas,plugged,plug,,,,1978-07-07,1978-07-07,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30418,Skip Federal 1-7,Skip Federal,1-7,Ari-Mex Oil & Explor Inc,019,Grand,,38.642001,-109.648151,,,other,dry,plug,,,,1978-06-12,1978-06-12,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30420,WK 1-13,WK,1-13,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.004449,-109.325479,,,oil,shut_in,well,,,,1981-12-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -867,7 +867,7 @@ UT,43-019-30442,Buckhorn-Adak 14-1D,Buckhorn-Adak,14-1D,C C Co,019,Grand,Greater
 UT,43-019-30443,State 7265-1,State,7265-1,"Anschutz Corporation, The",019,Grand,Greater Cisco,39.09006,-109.566274,,,other,dry,plug,,,,1978-08-20,1978-08-20,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30447,Federal 2-360,Federal,2-360,"Graham, George W Inc",019,Grand,Greater Cisco,39.071241,-109.284415,,,other,dry,plug,,,,1981-08-14,1981-08-14,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30449,Willow Creek E 4970-1,Willow Creek E,4970-1,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.09006,-109.599678,,,gas,shut_in,well,,,,1979-02-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30451,State 32-1,State,32-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.377526,-109.062472,,,gas,shut_in,well,,,,1978-09-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30451,State 32-1,State,32-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.377526,-109.062472,,,gas,active,well,,,,1978-09-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30452,Federal 1-622,Federal,1-622,"Adams, Frank B",019,Grand,Greater Cisco,39.089505,-109.371058,,,other,dry,plug,,,,1979-04-13,1979-04-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30455,State 12-11,State,12-11,Tiger Oil Co,019,Grand,,38.739517,-109.68816,,,other,dry,plug,,,,1978-12-24,1978-12-24,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30456,Fed Cisco 1,Fed Cisco,1,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.039878,-109.354567,,,gas,shut_in,well,,,,1978-10-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -875,7 +875,7 @@ UT,43-019-30457,Petro-Let 1,Petro-Let,1,Petrovest International,019,Grand,Greate
 UT,43-019-30458,Federal Lansdale 3,Federal Lansdale,3,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.039623,-109.284349,,,oil,shut_in,well,,,,1979-05-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30459,CSV Fed 1-31,CSV Fed,1-31,C.S.V. Oil Exploration Co,019,Grand,San Arroyo,39.370214,-109.08993,,,gas,shut_in,well,,,,1981-02-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30460,Federal 1-20,Federal,1-20,Natural Gas Corp of CA,019,Grand,San Arroyo,39.400225,-109.178612,,,other,dry,plug,,,,1979-07-09,1979-07-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30462,Federal 6-14,Federal,6-14,"ARB Energy Utah, LLC",019,Grand,Bar X,39.352566,-109.193858,,,gas,shut_in,well,,,,1979-05-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30462,Federal 6-14,Federal,6-14,"ARB Energy Utah, LLC",019,Grand,Bar X,39.352566,-109.193858,,,gas,active,well,,,,1979-05-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30463,Federal 3-15,Federal,3-15,Orphan-No Responsible Operator,019,Grand,Bryson Canyon,39.351685,-109.244641,,,gas,plugged,plug,,,,1979-08-04,2023-05-11,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30464,Federal Madman 1,Federal Madman,1,Boardwalk Petroleum Inc,019,Grand,Greater Cisco,39.079279,-109.314717,,,other,dry,plug,,,,1979-02-18,1979-02-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30465,State 2-20-21-1,State,2-20-21-1,Supron Energy Corporation,019,Grand,Greater Cisco,39.098325,-109.562799,,,other,dry,plug,,,,1978-10-16,1978-10-16,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -906,7 +906,7 @@ UT,43-019-30495,Federal 29-1,Federal,29-1,Tenneco Oil Company,019,Grand,,39.3050
 UT,43-019-30497,Federal 5-4,Federal,5-4,Lone Mtn Production Co,019,Grand,Bar X,39.363404,-109.067644,,,gas,plugged,plug,,,,1979-06-03,2013-04-25,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30498,Toledo Fed 2,Toledo Fed,2,Carmack Drilling,019,Grand,,38.916797,-109.586665,,,other,dry,plug,,,,1979-02-28,1979-02-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30499,Federal 8-5,Federal,8-5,Beartooth Oil & Gas Co,019,Grand,Bar X,39.345251,-109.067727,,,gas,active,well,,,,1979-08-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30500,State 32-11,State,32-11,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.370162,-109.069873,,,gas,shut_in,well,,,,1979-06-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30500,State 32-11,State,32-11,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.370162,-109.069873,,,gas,active,well,,,,1979-06-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30501,State 1-16,State,1-16,Carmack Drilling,019,Grand,,38.990498,-109.705593,,,other,dry,plug,,,,1979-05-19,1979-05-19,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30502,Mobil 11-21-22-1,Mobil,11-21-22-1,Supron Energy Corporation,019,Grand,Greater Cisco,38.995775,-109.459776,,,other,dry,plug,,,,1979-08-26,1979-08-26,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30503,Mobil 13-21-22-1,Mobil,13-21-22-1,Supron Energy Corporation,019,Grand,Greater Cisco,38.973833,-109.435999,,,other,dry,plug,,,,1979-09-04,1979-09-04,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -921,7 +921,7 @@ UT,43-019-30511,Vukasovich Nugget 14-3,Vukasovich Nugget,14-3,C C Co,019,Grand,G
 UT,43-019-30513,Tumbleweed 1,Tumbleweed,1,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.043127,-109.576155,,,gas,shut_in,well,,,,1979-12-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30514,St of Ut 2-2,St of Ut,2-2,Suma Oil & Gas LLC,019,Grand,Greater Cisco,39.089529,-109.333909,,,oil,plugged,plug,,,,1979-06-13,2010-10-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30515,Coltharp Fed 15-4,Coltharp Fed,15-4,Boardwalk Petroleum Inc,019,Grand,Greater Cisco,38.979041,-109.354129,,,other,dry,plug,,,,1979-09-03,1979-09-03,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30516,Federal 6-7,Federal,6-7,"ARB Energy Utah, LLC",019,Grand,Bar X,39.359122,-109.188443,,,gas,shut_in,well,,,,1979-10-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30516,Federal 6-7,Federal,6-7,"ARB Energy Utah, LLC",019,Grand,Bar X,39.359122,-109.188443,,,gas,active,well,,,,1979-10-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30517,Federal 7-4,Federal,7-4,"ARB Energy Utah, LLC",019,Grand,Stateline,39.346412,-109.197892,,,gas,shut_in,well,,,,1979-09-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30519,Federal 29-15,Federal,29-15,Tenneco Oil Company,019,Grand,,39.381466,-109.290811,,,other,dry,plug,,,,1979-11-20,1979-11-20,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30520,Wilson 33-15,Wilson,33-15,Orphan-No Responsible Operator,019,Grand,Bryson Canyon,39.368176,-109.272481,,,gas,plugged,plug,,,,1980-09-26,2023-06-30,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -952,7 +952,7 @@ UT,43-019-30547,Buckhorn-Nuggett 14-22B,Buckhorn-Nuggett,14-22B,Orphan-No Respon
 UT,43-019-30549,Federal 10-1,Federal,10-1,Pease Oil & Gas Company,019,Grand,,39.258877,-109.244942,,,other,dry,plug,,,,1981-06-04,1981-06-04,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30550,Federal 13-2,Federal,13-2,Pease Oil & Gas Company,019,Grand,,39.238192,-109.214256,,,other,dry,plug,,,,1980-01-10,1980-01-10,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30551,Federal 24-3,Federal,24-3,Pease Oil & Gas Company,019,Grand,,39.230239,-109.213252,,,other,dry,plug,,,,1980-01-15,1980-01-15,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30552,Arco Federal B-1,Arco Federal,B-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.439558,-109.193402,,,gas,active,well,,,,1979-12-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30552,Arco Federal B-1,Arco Federal,B-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.439558,-109.193402,,,gas,shut_in,well,,,,1979-12-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30554,Federal 12-1,Federal,12-1,"Adams, Frank B",019,Grand,Greater Cisco,39.173132,-109.209085,,,other,dry,plug,,,,1980-04-21,1980-04-21,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30555,Inland Fuels Fed 11-1,Inland Fuels Fed,11-1,Ambra Oil & Gas Company,019,Grand,Greater Cisco,39.087376,-109.334584,,,oil,plugged,plug,,,,1979-12-12,1982-05-20,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30556,State Lansdale 6,State Lansdale,6,"Lansdale, A",019,Grand,Greater Cisco,39.193522,-109.290662,,,other,dry,plug,,,,1980-01-11,1980-01-11,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -967,13 +967,13 @@ UT,43-019-30567,Uton 1,Uton,1,"Cochrane Resources, Inc.",019,Grand,,39.44161,-10
 UT,43-019-30568,Federal 11-2,Federal,11-2,Inland Fuels Corp,019,Grand,Greater Cisco,39.086855,-109.342226,,,other,dry,plug,,,,1979-11-22,1979-11-22,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30570,Arco 27-1,Arco,27-1,Utah Gas Op Ltd,019,Grand,San Arroyo,39.384574,-109.148878,,,gas,active,well,,,,1980-09-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30571,State 2-14,State,2-14,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.353179,-109.230271,,,gas,shut_in,well,,,,1980-07-12,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30572,Arco Federal C-1,Arco Federal,C-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.376125,-109.131572,,,gas,shut_in,well,,,,1980-01-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30572,Arco Federal C-1,Arco Federal,C-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.376125,-109.131572,,,gas,active,well,,,,1980-01-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30573,Bowers Fed 1-34,Bowers Fed,1-34,Bowers Oil And Gas Inc,019,Grand,Greater Cisco,39.106168,-109.357132,,,gas,plugged,plug,,,,1980-02-01,1980-02-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30574,Harvey Federal 1-X,Harvey Federal,1-X,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.440928,-109.179562,,,gas,shut_in,well,,,,1980-03-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30575,Federal 25-3,Federal,25-3,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.033137,-109.539952,,,gas,shut_in,well,,,,1979-12-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30576,Western Federal 5-1,Western Federal,5-1,Starner Drilling,019,Grand,Greater Cisco,39.09824,-109.399951,,,other,dry,plug,,,,1980-01-08,1980-01-08,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30577,Bowers St 4-36,Bowers St,4-36,Bog Inc (Bowers),019,Grand,Greater Cisco,39.109559,-109.316297,,,other,dry,plug,,,,1980-04-10,1980-04-10,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30578,Arco Federal D-1,Arco Federal,D-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.370332,-109.136068,,,gas,shut_in,well,,,,1980-02-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30578,Arco Federal D-1,Arco Federal,D-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.370332,-109.136068,,,gas,active,well,,,,1980-02-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30580,St of Ut 2-5,St of Ut,2-5,Suma Oil & Gas LLC,019,Grand,Greater Cisco,39.08917,-109.33527,,,gas,plugged,plug,,,,1980-03-12,2010-10-20,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30581,Federal 27-2,Federal,27-2,Grand Resources,019,Grand,Greater Cisco,39.035369,-109.576149,,,other,dry,plug,,,,1980-05-14,1980-05-14,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30582,Federal 26-3,Federal,26-3,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.043459,-109.566477,,,gas,shut_in,well,,,,1982-01-01,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1014,7 +1014,7 @@ UT,43-019-30634,Texas Pacific St 1,Texas Pacific St,1,"ARB Energy Utah, LLC",019
 UT,43-019-30636,Federal 15-2,Federal,15-2,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.070431,-109.588148,,,gas,shut_in,well,,,,1981-03-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30637,Federal 15-3,Federal,15-3,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.072528,-109.576778,,,gas,shut_in,well,,,,1980-07-28,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30639,Valentine Fed 1,Valentine Fed,1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.36722,-109.127457,,,gas,active,well,,,,1980-06-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30640,Valentine Federal 2,Valentine Federal,2,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.375117,-109.145727,,,gas,active,well,,,,1980-06-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30640,Valentine Federal 2,Valentine Federal,2,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.375117,-109.145727,,,gas,shut_in,well,,,,1980-06-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30641,Mdle Cyn 4-30-16-24,Mdle Cyn,4-30-16-24,National Fuel Corporation,019,Grand,Middle Canyon (Dkta),39.381707,-109.317891,,,gas,active,well,,,,1980-07-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30642,Txo 15-1-80A,Txo,15-1-80A,Ambra Oil & Gas Company,019,Grand,Greater Cisco,39.072183,-109.366925,,,oil,plugged,plug,,,,1980-12-13,1980-12-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30643,Tumbleweed 27-3,Tumbleweed,27-3,Linn Bros Oil & Gas Inc,019,Grand,Greater Cisco,39.039236,-109.576279,,,gas,plugged,plug,,,,1982-05-04,2014-05-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1030,7 +1030,7 @@ UT,43-019-30653,Cherry Canyon U St 16-1,Cherry Canyon U St,16-1,Beartooth Oil & 
 UT,43-019-30654,State 24-10A,State,24-10A,Beartooth Oil & Gas Co,019,Grand,,39.398166,-109.438526,,,other,dry,plug,,,,1980-11-24,1980-11-24,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30655,State 2-1,State,2-1,Oilman Inc,019,Grand,Greater Cisco,39.098911,-109.569402,,,other,dry,plug,,,,1980-07-12,1980-07-12,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30656,Nicor Federal 1,Nicor Federal,1,Lone Mtn Production Co,019,Grand,San Arroyo,39.392542,-109.159908,,,gas,plugged,plug,,,,1980-09-30,2014-09-29,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30657,Grynberg Federal 1,Grynberg Federal,1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.384632,-109.166815,,,gas,active,well,,,,1983-03-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30657,Grynberg Federal 1,Grynberg Federal,1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.384632,-109.166815,,,gas,shut_in,well,,,,1983-03-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30658,Gorman Fed 1,Gorman Fed,1,S W Energy Corporation,019,Grand,,38.801371,-110.052666,,,swd,plugged,plug,,,,1981-01-10,2010-10-29,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30659,State 16-2,State,16-2,C C Co,019,Grand,Greater Cisco,38.981093,-109.371283,,,gas,plugged,plug,,,,1980-07-02,1980-07-02,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30660,State 16-3,State,16-3,Adak Energy Corporation,019,Grand,Greater Cisco,38.974356,-109.372107,,,other,dry,plug,,,,1980-07-08,1980-07-08,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1067,7 +1067,7 @@ UT,43-019-30697,Reinauer 1-5,Reinauer,1-5,Orphan-No Responsible Operator,019,Gra
 UT,43-019-30698,Moxa Federal 1,Moxa Federal,1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.423165,-109.058409,,,gas,shut_in,well,,,,1981-02-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30699,St of Ut 2-20-21-2,St of Ut,2-20-21-2,"SEP Cisco Dome II, LLC",019,Grand,Greater Cisco,39.094501,-109.558148,,,oil,plugged,plug,,,,1981-07-21,1981-07-21,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30701,Hogle 11-12L 1,Hogle 11-12L,1,Northstar Gas Company of Texas,019,Grand,Bryson Canyon,39.340485,-109.235638,,,gas,shut_in,well,,,,1981-05-05,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30702,Edwards USA 12-2,Edwards USA,12-2,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.346668,-109.206913,,,gas,shut_in,well,,,,1981-02-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30702,Edwards USA 12-2,Edwards USA,12-2,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.346668,-109.206913,,,gas,active,well,,,,1981-02-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30703,Wilson 33-2,Wilson,33-2,Orphan-No Responsible Operator,019,Grand,Bryson Canyon,39.377661,-109.269299,,,gas,plugged,plug,,,,1981-05-06,2023-06-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30704,Calvinco 31-12,Calvinco,31-12,Orphan-No Responsible Operator,019,Grand,San Arroyo,39.370389,-109.206783,,,gas,plugged,plug,,,,1981-01-15,2023-07-25,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30706,Peterson Springs 1,Peterson Springs,1,J C Thompson Operator LLC,019,Grand,Peterson Spring,39.327364,-109.560848,,,gas,plugged,plug,,,,1981-07-16,2009-07-08,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1103,8 +1103,8 @@ UT,43-019-30751,Pioneer 2,Pioneer,2,"Harrison, Thomas D",019,Grand,Greater Cisco
 UT,43-019-30752,Federal 1-15,Federal,1-15,Orphan-No Responsible Operator,019,Grand,Salt Wash,38.808373,-110.039501,,,oil,plugged,plug,,,,1981-05-22,2022-04-05,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30755,Federal 21-7,Federal,21-7,Beartooth Oil & Gas Co,019,Grand,San Arroyo,39.435653,-109.201299,,,gas,active,well,,,,1982-09-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30756,Gilliland-Fixx 31-1,Gilliland-Fixx,31-1,Mutual Oil of America,019,Grand,Greater Cisco,39.1146,-109.306011,,,oil,plugged,plug,,,,1981-09-05,1981-09-05,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30758,Utah State 1,Utah State,1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.366977,-109.185477,,,gas,shut_in,well,,,,1981-04-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30759,Utah State 2,Utah State,2,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.374623,-109.185802,,,gas,shut_in,well,,,,1982-04-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30758,Utah State 1,Utah State,1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.366977,-109.185477,,,gas,active,well,,,,1981-04-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30759,Utah State 2,Utah State,2,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.374623,-109.185802,,,gas,active,well,,,,1982-04-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30760,Federal 23-4,Federal,23-4,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.049037,-109.562089,,,gas,active,well,,,,1981-06-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30761,Bo-Bn St 2-2,Bo-Bn St,2-2,Bog Inc (Bowers),019,Grand,Greater Cisco,39.089799,-109.572188,,,oil,plugged,plug,,,,1981-02-28,1981-02-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30762,Harvey Federal 1,Harvey Federal,1,Texas Oil & Gas,019,Grand,San Arroyo,39.440927,-109.179481,,,other,dry,plug,,,,1980-01-08,1980-01-08,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1155,7 +1155,7 @@ UT,43-019-30823,Matthew Fed 2,Matthew Fed,2,Davis Oil Company,019,Grand,,38.5741
 UT,43-019-30828,State L B 1,State L B,1,"Broadhead, Walter",019,Grand,Greater Cisco,39.022717,-109.284861,,,other,dry,plug,,,,1981-09-09,1981-09-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30829,Federal 27-2,Federal,27-2,S W Energy Corporation,019,Grand,,38.78694,-110.038971,,,gas,plugged,plug,,,,1982-08-10,1982-08-10,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30832,Txo 15-4,Txo,15-4,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.061148,-109.353056,,,oil,shut_in,well,,,,1981-07-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30833,Hancock Federal 2,Hancock Federal,2,"ARB Energy Utah, LLC",019,Grand,Bar X,39.355814,-109.180265,,,gas,active,well,,,,1981-10-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30833,Hancock Federal 2,Hancock Federal,2,"ARB Energy Utah, LLC",019,Grand,Bar X,39.355814,-109.180265,,,gas,shut_in,well,,,,1981-10-07,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30834,Hancock Federal 1-X,Hancock Federal,1-X,TXO Production Corp,019,Grand,Bar X,39.36011,-109.176149,,,gas,plugged,plug,,,,1983-10-20,1983-10-20,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30835,Butler Cyn Unit USA 33-12,Butler Cyn Unit USA,33-12,Tenneco Oil Company,019,Grand,,39.124104,-110.022005,,,other,dry,plug,,,,1981-11-15,1981-11-15,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30836,Cisco Federal 3,Cisco Federal,3,"Woosley, James P",019,Grand,Greater Cisco,39.082872,-109.58568,,,gas,shut_in,well,,,,1981-10-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1197,7 +1197,7 @@ UT,43-019-30888,Bo-Tx St 4-36,Bo-Tx St,4-36,Bog Inc (Bowers),019,Grand,Greater C
 UT,43-019-30889,Federal Bowers 1-A,Federal Bowers,1-A,"Broadhead, Walter",019,Grand,Greater Cisco,39.087018,-109.296658,,,other,dry,plug,,,,1981-12-10,1981-12-10,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30891,Federal D-1,Federal,D-1,J C Thompson Operator LLC,019,Grand,Westwater,39.337104,-109.33452,,,gas,plugged,plug,,,,1982-02-09,2011-05-27,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30892,Westwater Fed B-1,Westwater Fed,B-1,National Fuel Corporation,019,Grand,Westwater,39.326866,-109.290877,,,gas,plugged,plug,,,,1982-10-15,2017-07-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30893,Bennion Fed 1,Bennion Fed,1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.389249,-109.202863,,,gas,active,well,,,,1982-01-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30893,Bennion Fed 1,Bennion Fed,1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.389249,-109.202863,,,gas,shut_in,well,,,,1982-01-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30894,Prospector Capansky 18-2,Prospector Capansky,18-2,Prospector Energy Inc,019,Grand,Greater Cisco,39.061338,-109.306591,,,other,dry,plug,,,,1981-11-27,1981-11-27,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30895,Federal C-1,Federal,C-1,National Fuel Corporation,019,Grand,Westwater,39.348158,-109.325009,,,gas,shut_in,well,,,,1982-02-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30896,Federal 19-1A,Federal,19-1A,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.053877,-109.534001,,,gas,shut_in,well,,,,1981-12-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1228,7 +1228,7 @@ UT,43-019-30925,Federal 11-30-16-24,Federal,11-30-16-24,National Fuel Corporatio
 UT,43-019-30928,Adak Petro X 17-1,Adak Petro X,17-1,C C Co,019,Grand,Greater Cisco,38.981157,-109.390203,,,other,dry,plug,,,,1982-02-28,1982-02-28,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30931,Federal Lansdale 9-1A,Federal Lansdale,9-1A,"Broadhead, Walter",019,Grand,Greater Cisco,39.076215,-109.258933,,,other,dry,plug,,,,1983-01-23,1983-01-23,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30933,Federal 3-341,Federal,3-341,"Adams, Frank B",019,Grand,Greater Cisco,39.074916,-109.543992,,,other,dry,plug,,,,1982-06-12,1982-06-12,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30934,Western Fed 15-5-A,Western Fed,15-5-A,"Negaunee, LLC",019,Grand,Greater Cisco,39.091532,-109.402993,,,oil,active,well,,,,1983-01-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30934,Western Fed 15-5-A,Western Fed,15-5-A,"Negaunee, LLC",019,Grand,Greater Cisco,39.091532,-109.402993,,,oil,shut_in,well,,,,1983-01-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30935,Genie 1,Genie,1,Ari-Mex Oil & Explor Inc,019,Grand,Greater Cisco,39.098321,-109.263951,,,gas,plugged,plug,,,,1982-06-17,1982-06-17,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30936,State 16-1,State,16-1,"Adams, Frank B",019,Grand,Greater Cisco,39.148057,-109.264523,,,other,dry,plug,,,,1982-05-27,1982-05-27,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30937,Onion Creek Fed 1,Onion Creek Fed,1,Exxon Corporation,019,Grand,,38.71901,-109.212576,,,other,dry,plug,,,,1983-01-03,1983-01-03,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1252,7 +1252,7 @@ UT,43-019-30966,Bryson Cyn U 13,Bryson Cyn U,13,Beartooth Oil & Gas Co,019,Grand
 UT,43-019-30986,Cisco Federal 1,Cisco Federal,1,"Woosley, James P",019,Grand,Greater Cisco,39.083147,-109.575732,,,gas,active,well,,,,1983-12-18,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30987,Cimarron Well 1,Cimarron Well,1,Cimarron Petroleum Corp,019,Grand,,38.917551,-109.286993,,,other,dry,plug,,,,1982-08-03,1982-08-03,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30989,Federal Lansdale 15-1A,Federal Lansdale,15-1A,"Broadhead, Walter",019,Grand,Greater Cisco,39.07282,-109.25541,,,other,dry,plug,,,,1982-12-26,1982-12-26,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-30990,Lauck Fed A-1,Lauck Fed,A-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.382404,-109.17406,,,gas,shut_in,well,,,,1983-08-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-30990,Lauck Fed A-1,Lauck Fed,A-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.382404,-109.17406,,,gas,active,well,,,,1983-08-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30991,Federal 43-7,Federal,43-7,Beartooth Oil & Gas Co,019,Grand,San Arroyo,39.42806,-109.197951,,,gas,active,well,,,,1982-10-15,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30992,Federal 3-037,Federal,3-037,"Running Foxes Petroleum, Inc",019,Grand,Greater Cisco,39.090766,-109.360785,,,oil,plugged,plug,,,,1982-10-22,2010-11-11,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30993,Fed Pioneer 2A,Fed Pioneer,2A,"Running Foxes Petroleum, Inc",019,Grand,Greater Cisco,39.061222,-109.325386,,,gas,plugged,plug,,,,1983-10-10,2014-02-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1263,7 +1263,7 @@ UT,43-019-30997,Fed Broadhead 17-1,Fed Broadhead,17-1,Orphan-No Responsible Oper
 UT,43-019-30998,Island Fuel 23-8,Island Fuel,23-8,"Running Foxes Petroleum, Inc",019,Grand,Greater Cisco,39.050342,-109.333825,,,gas,plugged,plug,,,,1983-01-07,2014-12-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-30999,Ambra IF 23-3,Ambra IF,23-3,Ambra Oil & Gas Company,019,Grand,Greater Cisco,39.053736,-109.340586,,,oil,plugged,plug,,,,1983-02-01,1983-02-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31000,Ambra IF 23-7,Ambra IF,23-7,Ambra Oil & Gas Company,019,Grand,Greater Cisco,39.053926,-109.334307,,,other,dry,plug,,,,1983-01-06,1983-01-06,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31002,Arco Federal H-1,Arco Federal,H-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.427795,-109.112534,,,gas,active,well,,,,1982-11-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31002,Arco Federal H-1,Arco Federal,H-1,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.427795,-109.112534,,,gas,shut_in,well,,,,1982-11-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31003,Martha Eppie C 8,Martha Eppie C,8,"Pumpelly, Raphael Sr",019,Grand,Greater Cisco,39.083428,-109.279877,,,other,dry,plug,,,,1982-10-31,1982-10-31,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31004,Levon 2,Levon,2,Ambra Oil & Gas Company,019,Grand,Greater Cisco,39.082957,-109.348237,,,other,dry,plug,,,,1983-01-19,1983-01-19,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31005,Bryson Wash Federal 1,Bryson Wash Federal,1,TXO Production Corp,019,Grand,,39.319348,-109.222076,,,other,dry,plug,,,,1982-11-19,1982-11-19,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1349,7 +1349,7 @@ UT,43-019-31105,Vanover Fee 2,Vanover Fee,2,Orphan-No Responsible Operator,019,G
 UT,43-019-31106,Harley Dome 21-2,Harley Dome,21-2,Ambra Oil & Gas Company,019,Grand,Greater Cisco,39.221464,-109.152106,,,other,dry,plug,,,,1983-12-27,1983-12-27,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31107,Florida Exchange 25-3,Florida Exchange,25-3,"Running Foxes Petroleum, Inc",019,Grand,Greater Cisco,39.043115,-109.315611,,,oil,plugged,plug,,,,1983-12-12,2014-10-24,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31108,Bmg Federal 2,Bmg Federal,2,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.42502,-109.076259,,,gas,active,well,,,,1984-02-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31109,Lauck 2,Lauck,2,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.384887,-109.185931,,,gas,active,well,,,,1983-12-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31109,Lauck 2,Lauck,2,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.384887,-109.185931,,,gas,shut_in,well,,,,1983-12-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31112,Salt Valley 1,Salt Valley,1,Ladd Petroleum Corporation,019,Grand,,38.729037,-109.719896,,,other,dry,plug,,,,1984-04-04,1984-04-04,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31113,Keas Federal 8,Keas Federal,8,Orphan-No Responsible Operator,019,Grand,Greater Cisco,39.092061,-109.27991,,,gas,plugged,plug,,,,1984-01-10,2014-12-05,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31114,Bmg Federal 3,Bmg Federal,3,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.424726,-109.075872,,,gas,shut_in,well,,,,1984-02-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1390,7 +1390,7 @@ UT,43-019-31162,Arco State 36-7,Arco State,36-7,Utah Gas Op Ltd,019,Grand,East C
 UT,43-019-31164,State 2-8,State,2-8,"Adams, Frank B",019,Grand,Greater Cisco,39.101815,-109.348768,,,other,dry,plug,,,,1984-07-11,1984-07-11,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31165,Tumbleweed 27-8,Tumbleweed,27-8,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.043196,-109.581076,,,gas,shut_in,well,,,,1984-10-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31167,Sage Federal 31-31,Sage Federal,31-31,Sage Energy Company,019,Grand,San Arroyo,39.377318,-109.19748,,,gas,plugged,plug,,,,1984-09-18,1984-09-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31168,Calf Cyn 7,Calf Cyn,7,"SEP Cisco Dome II, LLC",019,Grand,Greater Cisco,39.089721,-109.585012,,,injection,active,swd,,,,1984-11-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31168,Calf Cyn 7,Calf Cyn,7,"SEP Cisco Dome II, LLC",019,Grand,Greater Cisco,39.089721,-109.585012,,,injection,inactive,swd,,,,1984-11-09,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31169,Bryson Cyn U 18,Bryson Cyn U,18,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.346853,-109.260044,,,gas,shut_in,well,,,,1984-09-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31170,North Bar X Fed 2,North Bar X Fed,2,Beartooth Oil & Gas Co,019,Grand,Bar X,39.360696,-109.0842,,,gas,active,well,,,,1984-09-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31171,N Credo Fed 1,N Credo Fed,1,TXO Production Corp,019,Grand,San Arroyo,39.448509,-109.061121,,,other,dry,plug,,,,1984-12-13,1984-12-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1414,7 +1414,7 @@ UT,43-019-31190,Coors USA 1-10LC,Coors USA,1-10LC,Coors Energy,019,Grand,,38.551
 UT,43-019-31192,Arco State 36-8,Arco State,36-8,Utah Gas Op Ltd,019,Grand,East Canyon,39.454657,-109.224287,,,gas,active,well,,,,1985-09-27,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31193,N Bar X Fed 3,N Bar X Fed,3,Beartooth Oil & Gas Co,019,Grand,Bar X,39.356392,-109.095355,,,gas,active,well,,,,1985-11-22,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31194,N Bar X Fed 4,N Bar X Fed,4,Beartooth Oil & Gas Co,019,Grand,Bar X,39.355633,-109.077712,,,gas,active,well,,,,1985-11-26,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31195,Federal 3-4,Federal,3-4,"ARB Energy Utah, LLC",019,Grand,Bar X,39.362223,-109.140578,,,gas,active,well,,,,1985-11-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31195,Federal 3-4,Federal,3-4,"ARB Energy Utah, LLC",019,Grand,Bar X,39.362223,-109.140578,,,gas,shut_in,well,,,,1985-11-13,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31196,Federal Quinoco 18-4,Federal Quinoco,18-4,"ARB Energy Utah, LLC",019,Grand,Stateline,39.333192,-109.199508,,,gas,shut_in,well,,,,1985-10-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31197,Calf Canyon 8,Calf Canyon,8,"SEP Cisco Dome II, LLC",019,Grand,Greater Cisco,39.090329,-109.586815,,,gas,shut_in,well,,,,1985-09-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31199,Federal 675 5,Federal 675,5,"SEP Cisco Dome II, LLC",019,Grand,Greater Cisco,39.086461,-109.588118,,,oil,active,well,,,,1985-09-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1443,7 +1443,7 @@ UT,43-019-31227,EPR Sego Canyon 1,EPR Sego Canyon,1,Exxon Mobil Corporation,019,
 UT,43-019-31228,EPR Blaze Canyon 1,EPR Blaze Canyon,1,Exxon Corporation,019,Grand,,38.99794,-109.752617,,,test,plugged,plug,,,,1986-12-17,1986-12-17,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31229,Hancock Federal 17-1,Hancock Federal,17-1,Lone Mtn Production Co,019,Grand,Stateline,39.33283,-109.166545,,,gas,plugged,plug,,,,1986-10-04,2006-04-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31230,Hancock State 2-16,Hancock State,2-16,"ARB Energy Utah, LLC",019,Grand,Bar X,39.351366,-109.109846,,,gas,shut_in,well,,,,1986-09-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31231,Hancock Fed 8-10,Hancock Fed,8-10,"ARB Energy Utah, LLC",019,Grand,Stateline,39.340709,-109.169634,,,gas,shut_in,well,,,,1986-10-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31231,Hancock Fed 8-10,Hancock Fed,8-10,"ARB Energy Utah, LLC",019,Grand,Stateline,39.340709,-109.169634,,,gas,active,well,,,,1986-10-10,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31232,EPR Sego Canyon 2,EPR Sego Canyon,2,Exxon Mobil Corporation,019,Grand,,39.044236,-109.703665,,,test,plugged,plug,,,,1986-09-21,2006-09-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31234,Levon 3,Levon,3,"Running Foxes Petroleum, Inc",019,Grand,Greater Cisco,39.082524,-109.344998,,,oil,plugged,plug,,,,1988-02-28,2013-05-24,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31235,Hancock Federal 15-3,Hancock Federal,15-3,"ARB Energy Utah, LLC",019,Grand,Stateline,39.334216,-109.13748,,,gas,shut_in,well,,,,1987-01-16,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1453,7 +1453,7 @@ UT,43-019-31239,MPD 10-1A,MPD,10-1A,Master Pet & Devel Co Inc,019,Grand,Greater 
 UT,43-019-31240,Federal 11-3,Federal,11-3,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.347564,-109.230726,,,gas,shut_in,well,,,,1987-06-04,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31241,Federal 11-10,Federal,11-10,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.339022,-109.226544,,,gas,shut_in,well,,,,1987-06-14,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31242,Federal 7-8,Federal,7-8,Lone Mtn Production Co,019,Grand,Stateline,39.343076,-109.183856,,,other,dry,plug,,,,1987-06-13,1987-06-13,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31243,Quinoco State 16-12,Quinoco State,16-12,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.411936,-109.05771,,,gas,shut_in,well,,,,1987-07-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31243,Quinoco State 16-12,Quinoco State,16-12,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.411936,-109.05771,,,gas,active,well,,,,1987-07-08,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31244,Federal 1,Federal,1,Lone Mtn Production Co,019,Grand,Bar X,39.351828,-109.068799,,,other,dry,plug,,,,1987-07-02,1987-07-02,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31245,Chevron Fed 1-14,Chevron Fed,1-14,Chevron USA Inc,019,Grand,,38.988195,-109.89903,,,other,dry,plug,,,,1987-11-14,1987-11-14,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31246,Credo-Samedan Fed 1-13,Credo-Samedan Fed,1-13,"ARB Energy Utah, LLC",019,Grand,Bryson Canyon,39.33329,-109.205852,,,gas,shut_in,well,,,,1987-11-19,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1468,16 +1468,16 @@ UT,43-019-31258,First Zone Fed 9-3,First Zone Fed,9-3,Orphan-No Responsible Oper
 UT,43-019-31260,Ten Mile 1,Ten Mile,1,Benson-Montin-Greer Drl,019,Grand,,38.837077,-109.936791,,,other,dry,plug,,,,1988-02-04,1988-02-04,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31261,Robin G 24-4,Robin G,24-4,"Running Foxes Petroleum, Inc",019,Grand,Greater Cisco,39.053738,-109.325632,,,gas,plugged,plug,,,,1988-04-10,2008-08-18,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31262,FZ 22-1 OS,FZ 22-1 OS,,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,38.967018,-109.360987,,,oil,shut_in,well,,,,1988-06-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31263,Federal 10-4,Federal,10-4,"ARB Energy Utah, LLC",019,Grand,Bar X,39.348589,-109.14217,,,gas,shut_in,well,,,,1989-12-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31263,Federal 10-4,Federal,10-4,"ARB Energy Utah, LLC",019,Grand,Bar X,39.348589,-109.14217,,,gas,active,well,,,,1989-12-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31264,Federal 11-1,Federal,11-1,Lone Mtn Production Co,019,Grand,Bryson Canyon,39.34828,-109.223293,,,other,dry,plug,,,,1988-05-20,1988-05-20,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31265,Federal 1-355A,Federal,1-355A,"Running Foxes Petroleum, Inc",019,Grand,Greater Cisco,39.082625,-109.371355,,,other,dry,plug,,,,1988-07-14,2008-09-10,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31266,State 16-1,State,16-1,"ARB Energy Utah, LLC",019,Grand,Stateline,39.333529,-109.148056,,,gas,shut_in,well,,,,1988-09-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31267,Quinoco Federal 6-5,Quinoco Federal,6-5,"ARB Energy Utah, LLC",019,Grand,Bar X,39.354023,-109.192532,,,gas,shut_in,well,,,,1988-10-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31267,Quinoco Federal 6-5,Quinoco Federal,6-5,"ARB Energy Utah, LLC",019,Grand,Bar X,39.354023,-109.192532,,,gas,active,well,,,,1988-10-29,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31271,FZ 22-20,FZ,22-20,First Zone Production,019,Grand,Greater Cisco,38.962133,-109.359622,,,other,dry,plug,,,,1988-10-03,1988-10-03,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31276,MPD 10-2C,MPD,10-2C,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,38.992155,-109.368466,,,oil,shut_in,well,,,,1988-11-30,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31277,MPD 15-2,MPD,15-2,"Running Foxes Petroleum, Inc",019,Grand,Greater Cisco,38.980318,-109.362908,,,gas,plugged,plug,,,,1989-08-17,1989-08-17,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31281,MPD 9-2B,MPD,9-2B,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,38.992983,-109.37743,,,gas,shut_in,well,,,,1988-11-17,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31282,Quinoco State 32-9,Quinoco State,32-9,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.37099,-109.06278,,,gas,shut_in,well,,,,1988-12-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31282,Quinoco State 32-9,Quinoco State,32-9,"ARB Energy Utah, LLC",019,Grand,San Arroyo,39.37099,-109.06278,,,gas,active,well,,,,1988-12-02,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31284,FZ 22-3,FZ,22-3,Falcon Energy LLC,019,Grand,Greater Cisco,38.966296,-109.363462,,,oil,shut_in,well,,,,1993-02-03,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31285,Federal BPB 6-1,Federal BPB,6-1,"Running Foxes Petroleum, Inc",019,Grand,Greater Cisco,39.009806,-109.310188,,,other,dry,plug,,,,1989-06-24,2008-09-09,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31289,San Arroyo U 41,San Arroyo U,41,Utah Gas Op Ltd,019,Grand,San Arroyo,39.378695,-109.100541,,,gas,plugged,plug,,,,1989-07-05,2023-06-15,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1490,7 +1490,7 @@ UT,43-019-31298,Federal 7-6,Federal,7-6,"Running Foxes Petroleum, Inc",019,Grand
 UT,43-019-31299,San Arroyo 45,San Arroyo,45,Utah Gas Op Ltd,019,Grand,San Arroyo,39.398107,-109.06642,,,gas,active,well,,,,1990-10-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31300,San Arroyo 46,San Arroyo,46,Lone Mtn Production Co,019,Grand,San Arroyo,39.39329,-109.058483,,,other,dry,plug,,,,1990-09-05,1990-09-05,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31301,San Arroyo 44,San Arroyo,44,Utah Gas Op Ltd,019,Grand,San Arroyo,39.39031,-109.080847,,,gas,active,well,,,,1990-10-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31304,Federal 3-14,Federal,3-14,"ARB Energy Utah, LLC",019,Grand,Bar X,39.353246,-109.138124,,,gas,shut_in,well,,,,1990-10-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31304,Federal 3-14,Federal,3-14,"ARB Energy Utah, LLC",019,Grand,Bar X,39.353246,-109.138124,,,gas,active,well,,,,1990-10-24,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31306,Federal 17,Federal,17,"ARB Energy Utah, LLC",019,Grand,Bar X,39.342608,-109.124285,,,gas,active,well,,,,1990-10-25,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31307,Exit Parker ETI 16-5,Exit Parker ETI,16-5,Parker Energy Tech Inc,019,Grand,Greater Cisco,39.090932,-109.401237,,,other,dry,plug,,,,1991-02-14,1991-02-14,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31310,Kane Springs Fed 27-1,Kane Springs Fed,27-1,"Wesco Operating, Inc",019,Grand,Big Flat,38.59833,-109.807105,,,oil,active,well,,,,1991-04-08,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
@@ -1513,7 +1513,7 @@ UT,43-019-31332,Kane Springs Fed 20-1,Kane Springs Fed,20-1,Intrepid Oil & Gas L
 UT,43-019-31333,Federal 9-10,Federal,9-10,Lone Mtn Production Co,019,Grand,Stateline,39.339234,-109.152709,,,gas,plugged,plug,,,,1993-09-19,1993-09-19,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31334,Kane Springs Fed 25-19-34-1,Kane Springs Fed,25-19-34-1,"Wesco Operating, Inc",019,Grand,Big Flat,38.591226,-109.80689,,,oil,active,well,,,,1993-05-21,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31335,Crescent Jct Oil Co 1,Crescent Jct Oil Co,1,Crescent Junction Oil Co,019,Grand,,38.922296,-109.821378,,,other,dry,plug,,,,1949-02-01,1949-02-01,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
-UT,43-019-31337,Federal No 20,Federal No,20,"ARB Energy Utah, LLC",019,Grand,Bar X,39.344572,-109.092113,,,gas,shut_in,well,,,,1993-09-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
+UT,43-019-31337,Federal No 20,Federal No,20,"ARB Energy Utah, LLC",019,Grand,Bar X,39.344572,-109.092113,,,gas,active,well,,,,1993-09-23,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31341,Kane Springs 16-1,Kane Springs,16-1,"Wesco Operating, Inc",019,Grand,,38.625406,-109.941613,,,swd,active,swd,,,,1993-11-01,,,1,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31343,A-29-3,A-29-3,,Orphan-No Responsible Operator,019,Grand,Greater Cisco,39.217931,-109.178955,,,gas,plugged,plug,,,,1994-09-28,2022-03-16,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
 UT,43-019-31346,M6-130,M6-130,,"Star Oil Operating Company, LLC",019,Grand,Greater Cisco,39.055992,-109.324481,,,oil,shut_in,well,,,,2006-04-06,,,0,"Utah Division of Oil, Gas and Mining (UGRC)",0
