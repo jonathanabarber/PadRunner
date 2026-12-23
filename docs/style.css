@@ -461,3 +461,12 @@ body.adlow .adslot{order:99;border-top:0}
 #formBody .strow input{flex:none;width:20px;height:20px;margin:0}
 #formBody .strow small{margin-left:auto}
 .wtitle>.sw{flex:none;margin-top:8px}
+/* lease-road button: soft orange pulse when it's the next thing to do */
+#roadBtn.hint{animation:roadglow 2.4s ease-in-out infinite}
+@keyframes roadglow{0%,100%{box-shadow:0 0 0 0 rgba(255,152,0,0),0 4px 18px rgba(0,0,0,.35)}50%{box-shadow:0 0 12px 3px rgba(255,152,0,.55),0 4px 18px rgba(0,0,0,.35)}}
+@media (prefers-reduced-motion:reduce){#roadBtn.hint{animation:none;box-shadow:0 0 8px 2px rgba(255,152,0,.45)}}
+.enttip{position:fixed;left:50%;top:62%;transform:translate(-50%,-40%);width:min(320px,84vw);background:#0d1b2af2;border:1px solid #ff980088;border-radius:14px;padding:14px 40px 14px 16px;color:#f1f6fb;z-index:80;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;box-shadow:0 8px 30px #0008}
+.enttip.show{opacity:1;pointer-events:auto;transform:translate(-50%,-50%)}
+.enttip b{color:#ffb74d;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.enttip p{margin:6px 0 0;font-size:15px;line-height:1.4}
+.enttip .x{position:absolute;top:8px;right:8px;background:none;border:0;color:#a9bfd3;font-size:18px;padding:4px 8px}

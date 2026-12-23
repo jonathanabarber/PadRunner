@@ -23,7 +23,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 92;
+const APP_VER = 93;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 // Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
 async function dfetch(url, opt) {
@@ -1685,7 +1685,7 @@ const ENT_MSG = ['Move the map so the pin sits at <b>either end</b> of the lease
 function entPaintUI() {
   $('#entMsg').innerHTML = ENT_MSG[entPts.length ? 1 : 0];
   $('#entUndo').disabled = !entPts.length;
-  $('#roadBtn').classList.toggle('on', !!entW);
+  $('#roadBtn').classList.toggle('on', !!entW); roadHint();
   MapView.refresh();
 }
 function mapCenter() { const v = MapView.bounds(); return [+((v.n + v.s) / 2).toFixed(6), +((v.e + v.w) / 2).toFixed(6)]; }
@@ -1697,9 +1697,24 @@ function entranceMode(w) {
   entPaintUI();
   if ((S.entTips || 0) < 3) {   // first few times: either direction works
     S.entTips = (S.entTips || 0) + 1; save();
-    setTimeout(() => toast('Tip: start at the highway and work toward the pad, or start at the pad and work out. Either way works.', 6500), 400);
+    setTimeout(() => entTip('Start at the highway and work toward the pad, or start at the pad and work out. Either way works.'), 400);
   }
 }
+// Tip card in the middle of the screen (clear of the Undo / Set point / Finish buttons). Fades after 4 s, or tap ✕.
+function entTip(html) {
+  let el = $('#entTip');
+  if (!el) { el = document.createElement('div'); el.id = 'entTip'; el.className = 'enttip'; document.body.appendChild(el); }
+  el.innerHTML = `<button class="x" aria-label="Close">✕</button><b>Tip</b><p>${html}</p>`;
+  const hide = () => { el.classList.remove('show'); clearTimeout(el._t); };
+  el.querySelector('.x').onclick = hide; el.onclick = hide;
+  requestAnimationFrame(() => el.classList.add('show')); clearTimeout(el._t); el._t = setTimeout(hide, 4000);
+}
+// Lease-road button glows orange when it's the obvious next step: a well is picked, its card is tucked down, and it has no lease road yet.
+function roadHint() {
+  const w = selectedId && wellById(selectedId);
+  $('#roadBtn').classList.toggle('hint', !!(w && hasGPS(w) && !entW && cardTucked() && !entranceOf(w)));
+}
+new MutationObserver(roadHint).observe($('#sheet'), {attributes: true, attributeFilter: ['class']});
 function entDrop() {
   const c = mapCenter(), last = entPts[entPts.length - 1];
   if (last && miles(last[0], last[1], c[0], c[1]) < 0.005) return toast('Move the map to the next turn first');
@@ -1710,6 +1725,7 @@ function entranceDone(ok) {
   const w = entW;
   if (ok && !entPts.length) { entDrop(); if (!entPts.length) return; }   // single tap: center is the entrance
   entW = null; $('#entMode').classList.add('hidden'); document.body.classList.remove('ent-on'); $('#roadBtn').classList.remove('on');
+  setTimeout(roadHint, 0); const eh = $('#entTip'); if (eh) eh.classList.remove('show');
   if (!w) return;
   if (ok) {
     for (const k in S.entrances) if (S.entrances[k] === entranceOf(w)) delete S.entrances[k];
