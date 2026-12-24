@@ -125,16 +125,16 @@ OK,35-087-00123,LEE ETHRIDGE #1,LEE ETHRIDGE,1,FBF ENERGY LLC,087,McClain,,34.88
 OK,35-087-00124,Rice 0602 3-10-15 #2WH,Rice 0602 3-10-15,2WH,"BLACKJACK OPERATING, LLC",087,McClain,,34.986936,-97.399411,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-00125,Rice 0602 3-10-15 #3WH,Rice 0602 3-10-15,3WH,"BLACKJACK OPERATING, LLC",087,McClain,,34.986881,-97.399411,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-00126,WILKINS #1,WILKINS,1,MID-CONTINENT PRODUCTION CORP,087,McClain,,34.86075,-97.536182,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-087-00127,No More Tears 6-31-7N-4W #1H,No More Tears 6-31-7N-4W,1H,"ECKARD OPERATING, LLC",087,McClain,,35.106586,-97.654334,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-087-00127,No More Tears 6-31-7N-4W #1H,No More Tears 6-31-7N-4W,1H,"ECKARD OPERATING, LLC",087,McClain,,35.106586,-97.654334,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-00128,No More Tears 6-31-7N-4W #2H,No More Tears 6-31-7N-4W,2H,"ECKARD OPERATING, LLC",087,McClain,,35.106641,-97.654342,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
-OK,35-087-00129,Crowley 7-18-7N-4W #1HX,Crowley 7-18-7N-4W,1HX,"ECKARD OPERATING, LLC",087,McClain,,35.106696,-97.65435,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
-OK,35-087-00130,Crowley 7-18-7N-4W #2HX,Crowley 7-18-7N-4W,2HX,"ECKARD OPERATING, LLC",087,McClain,,35.106751,-97.654359,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-087-00129,Crowley 7-18-7N-4W #1HX,Crowley 7-18-7N-4W,1HX,"ECKARD OPERATING, LLC",087,McClain,,35.106696,-97.65435,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
+OK,35-087-00130,Crowley 7-18-7N-4W #2HX,Crowley 7-18-7N-4W,2HX,"ECKARD OPERATING, LLC",087,McClain,,35.106751,-97.654359,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-00131,West Goldsby Osborn Unit #T-7-2 WIW,West Goldsby Osborn Unit,T-7-2 WIW,TWISTED OAK OPERATING LLC,087,McClain,,35.128339,-97.505793,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-00132,West Goldsby Osborn Unit #T-6-3 WIW,West Goldsby Osborn Unit,T-6-3 WIW,TWISTED OAK OPERATING LLC,087,McClain,,35.129809,-97.499302,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-00133,Emerald City 0703-081720 #6HO,Emerald City 0703-081720,6HO,VALIDUS ENERGY II MIDCON LLC,087,McClain,,35.098054,-97.533114,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-087-00134,Emerald City 0703-081720 #5HO,Emerald City 0703-081720,5HO,VALIDUS ENERGY II MIDCON LLC,087,McClain,,35.098054,-97.533225,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-087-00135,Truda #1,Truda,1,TWISTED OAK OPERATING LLC,087,McClain,,35.035836,-97.527031,,,oil_gas,permit,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
-OK,35-087-00136,Crowley 7-18-7N-4W #3HX,Crowley 7-18-7N-4W,3HX,"ECKARD OPERATING, LLC",087,McClain,,35.106706,-97.654251,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-087-00136,Crowley 7-18-7N-4W #3HX,Crowley 7-18-7N-4W,3HX,"ECKARD OPERATING, LLC",087,McClain,,35.106706,-97.654251,,,oil_gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-00137,Wicked Witch 0804-253601 #3HO,Wicked Witch 0804-253601,3HO,VALIDUS ENERGY II MIDCON LLC,087,McClain,,35.144977,-97.572095,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-087-00138,Wicked Witch 0804-253601 #4HO,Wicked Witch 0804-253601,4HO,VALIDUS ENERGY II MIDCON LLC,087,McClain,,35.145068,-97.572095,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-087-00139,DECORDOVA #35-1,DECORDOVA,35-1,GLADIATOR OPERATING LLC,087,McClain,,35.119198,-97.48881,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -958,7 +958,7 @@ OK,35-087-20589,WILLIAMS #1-14,WILLIAMS,1-14,OTC/OCC NOT ASSIGNED,087,McClain,,3
 OK,35-087-20590,MCGREW #B-2,MCGREW,B-2,BLUE CEDAR ENERGY LLC,087,McClain,,35.07133,-97.64647,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-20592,JOHNSON #1,JOHNSON,1,OTC/OCC NOT ASSIGNED,087,McClain,,35.190666,-97.589113,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-20593,DORA #1,DORA,1,"L.E. JONES OPERATING, INC.",087,McClain,,35.016597,-97.597915,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-087-20594,VIERSEN #B-1,VIERSEN,B-1,SINGLE BARREL OIL AND GAS LLC,087,McClain,,35.092641,-97.64201,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-087-20594,VIERSEN #B-1,VIERSEN,B-1,SINGLE BARREL OIL AND GAS LLC,087,McClain,,35.0933,-97.64203,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-20595,RUSSELL #1,RUSSELL,1,OTC/OCC NOT ASSIGNED,087,McClain,,34.8862,-97.483279,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-20596,MORRIS #1-24,MORRIS,1-24,BELCO ENERGY CORPORATION,087,McClain,,34.887122,-97.475546,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-20597,MELVIN HINKLE #1,MELVIN HINKLE,1,KEITH F WALKER OIL & GAS COMPANY LLC,087,McClain,,34.855667,-96.964126,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -3167,7 +3167,7 @@ OK,35-087-35592,MARY MOTTINGER #1,MARY MOTTINGER,1,OTC/OCC NOT ASSIGNED,087,McCl
 OK,35-087-35593,WILLIAMS #1,WILLIAMS,1,GOMACO OPERATING COMPANY,087,McClain,,35.008746,-97.531983,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-35594,HESTER #1,HESTER,1,OTC/OCC NOT ASSIGNED,087,McClain,,35.006714,-97.535091,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-35595,VIERSEN A #1,VIERSEN A,1,FAIN-PORTER PRODUCTION COMPANY,087,McClain,,35.010363,-97.528474,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-087-35596,BESSIE M SPARLIN UN #1,BESSIE M SPARLIN UN,1,TAYLOR JOHN A,087,McClain,,34.994901,-97.55823,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-087-35596,BESSIE M SPARLIN #1,BESSIE M SPARLIN,1,TAYLOR JOHN A,087,McClain,,34.994901,-97.55823,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-35597,HARDAGE #1,HARDAGE,1,OTC/OCC NOT ASSIGNED,087,McClain,,34.991273,-97.56264,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-35599,START UNIT #2,START UNIT,2,TECHNICAL ENERGY SERVICES INC,087,McClain,,34.991361,-97.558556,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-35600,BAXTER-DUDLEY #1,BAXTER-DUDLEY,1,MOTT PETROLEUM CORPORATION,087,McClain,,34.973142,-97.54942,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -3375,7 +3375,7 @@ OK,35-087-35808,JOHNSON #2,JOHNSON,2,OTC/OCC NOT ASSIGNED,087,McClain,,35.15806,
 OK,35-087-35809,MCKINNEY #1,MCKINNEY,1,OTC/OCC NOT ASSIGNED,087,McClain,,35.143555,-97.571474,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-35810,WILBANKS #1,WILBANKS,1,OTC/OCC NOT ASSIGNED,087,McClain,,35.139928,-97.575888,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-35811,DENNIS #1,DENNIS,1,OTC/OCC NOT ASSIGNED,087,McClain,,35.125391,-97.589107,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-087-35812,BOWLING #1,BOWLING,1,"MOGO OPERATING, LLC",087,McClain,,35.089015,-97.6376,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-087-35812,BOWLING #1,BOWLING,1,"MOGO OPERATING, LLC",087,McClain,,35.08967,-97.63773,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-35813,MONTAGUE #1,MONTAGUE,1,OXY USA INC,087,McClain,,35.078212,-97.615561,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-35814,BEAL #1,BEAL,1,BLUE CEDAR ENERGY LLC,087,McClain,,35.082288,-97.628826,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-087-35815,DAVIS #1,DAVIS,1,BLUE CEDAR ENERGY LLC,087,McClain,,35.085427,-97.6332,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
