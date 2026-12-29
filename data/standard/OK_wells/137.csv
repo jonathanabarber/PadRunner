@@ -607,9 +607,9 @@ OK,35-137-00613,BOYLES #1,BOYLES,1,OTC/OCC NOT ASSIGNED,137,Stephens,,34.471629,
 OK,35-137-00614,W J SAIRD #1,W J SAIRD,1,OTC/OCC NOT ASSIGNED,137,Stephens,,34.459067,-97.709965,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-00615,PRITCHARD #1,PRITCHARD,1,OTC/OCC NOT ASSIGNED,137,Stephens,,34.406417,-97.648689,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-00616,KETCHUM #7,KETCHUM,7,JAKECO OPERATING LLC,137,Stephens,,34.534915,-98.100365,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-00617,DARCY TRUST #2-4-29XHW,DARCY TRUST,2-4-29XHW,CONTINENTAL RESOURCES INC,137,Stephens,,34.327498,-97.614309,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-137-00617,DARCY TRUST #2-4-29XHW,DARCY TRUST,2-4-29XHW,CONTINENTAL RESOURCES INC,137,Stephens,,34.327498,-97.614309,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-137-00618,FURST #9,FURST,9,JONES OIL COMPANY LLC (THE),137,Stephens,,34.47331,-98.0448,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-00619,DARCY TRUST #3-4-31XHW,DARCY TRUST,3-4-31XHW,CONTINENTAL RESOURCES INC,137,Stephens,,34.327361,-97.61431,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-137-00619,DARCY TRUST #3-4-31XHW,DARCY TRUST,3-4-31XHW,CONTINENTAL RESOURCES INC,137,Stephens,,34.327361,-97.61431,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-137-00620,TAYLOR #1,TAYLOR,1,OTC/OCC NOT ASSIGNED,137,Stephens,,34.348408,-97.659625,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-00621,MAUERSBERGER #1,MAUERSBERGER,1,HELMERICH & PAYNE INC,137,Stephens,,34.609283,-98.060759,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-00622,BLACKERBY #1,BLACKERBY,1,OTC/OCC NOT ASSIGNED,137,Stephens,,34.344741,-97.628983,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -675,7 +675,7 @@ OK,35-137-00681,BEAVERS #1,BEAVERS,1,L & T OIL COMPANY,137,Stephens,,34.511678,-
 OK,35-137-00682,BEAVERS #2,BEAVERS,2,L & T OIL COMPANY,137,Stephens,,34.511678,-97.739839,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-00683,DILLON #1,DILLON,1,KIRKPATRICK RONALD B,137,Stephens,,34.526159,-97.693839,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-00684,PAYNE #1,PAYNE,1,KIRKPATRICK RONALD B,137,Stephens,,34.546105,-97.702606,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-00685,DARCY TRUST #7-4-32XHM,DARCY TRUST,7-4-32XHM,CONTINENTAL RESOURCES INC,137,Stephens,,34.327429,-97.614309,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-137-00685,DARCY TRUST #7-4-32XHM,DARCY TRUST,7-4-32XHM,CONTINENTAL RESOURCES INC,137,Stephens,,34.327429,-97.614309,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-137-00686,CRUCE UNIT O/A #1,CRUCE UNIT O/A,1,OTC/OCC NOT ASSIGNED,137,Stephens,,34.529817,-97.78146,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-00687,JONES #1,JONES,1,OTC/OCC NOT ASSIGNED,137,Stephens,,34.578275,-98.129757,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-00688,JONES #1,JONES,1,JONES DARRELL W,137,Stephens,,34.572806,-98.141417,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -6585,17 +6585,17 @@ OK,35-137-06808,JOHN R BAKER #1,JOHN R BAKER,1,OTC/OCC NOT ASSIGNED,137,Stephens
 OK,35-137-06809,WINSLETT #363-15,WINSLETT,363-15,THOMAS OIL COMPANY LLC,137,Stephens,,34.333962,-97.775607,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-06810,WINSLETT (BINDER#3) #2,WINSLETT (BINDER#3),2,THOMAS OIL COMPANY LLC,137,Stephens,,34.333962,-97.773421,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-06811,WINSLETT (BINDER 2) #4,WINSLETT (BINDER 2),4,THOMAS OIL COMPANY LLC,137,Stephens,,34.333962,-97.777793,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-06812,N. E. CLARK #2,N. E. CLARK,2,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.335,-97.780528,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-06812,N. E. CLARK #2,N. E. CLARK,2,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.334094,-97.779973,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-06813,CLARK #3,CLARK,3,OTC/OCC NOT ASSIGNED,137,Stephens,,34.335776,-97.779979,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-06814,N. E. CLARK #3,N. E. CLARK,3,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.335776,-97.779979,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-06815,N. E. CLARK #5,N. E. CLARK,5,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.335322,-97.780525,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-06814,N. E. CLARK #3,N. E. CLARK,3,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.334558,-97.779396,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-06815,N. E. CLARK #5,N. E. CLARK,5,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.335698,-97.780586,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-06816,N. E. CLARK #6,N. E. CLARK,6,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.334415,-97.780525,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-06817,N. E. CLARK #7,N. E. CLARK,7,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.333962,-97.779979,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-06818,N. E. CLARK #2,N. E. CLARK,2,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.335776,-97.779979,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-06817,N. E. CLARK #7,N. E. CLARK,7,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.333305,-97.780517,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-06818,N. E. CLARK #2,N. E. CLARK,2,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.335768,-97.779559,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-06819,BAKER #1,BAKER,1,HAMNER PAUL,137,Stephens,,34.339856,-97.782712,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-06820,J R BAKER #3,J R BAKER,3,OTC/OCC NOT ASSIGNED,137,Stephens,,34.337589,-97.782165,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-06821,BAKER #1,BAKER,1,OTC/OCC NOT ASSIGNED,137,Stephens,,34.339402,-97.788723,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-06822,CLARK #4,CLARK,4,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.339402,-97.779979,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-06822,CLARK #4,CLARK,4,FRED MCCORD DBA FRED OIL COMPANY,137,Stephens,,34.335504,-97.779686,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-06823,J R BAKER #1,J R BAKER,1,CALLAHAN DAVID E & V H SIMMONS,137,Stephens,,34.339855,-97.78599,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-06824,BAKER #1-A,BAKER,1-A,OTC/OCC NOT ASSIGNED,137,Stephens,,34.339402,-97.786537,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-06825,CLARK #4,CLARK,4,OTC/OCC NOT ASSIGNED,137,Stephens,,34.333962,-97.782165,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -15695,7 +15695,7 @@ OK,35-137-22441,JERRY BAKER #12,JERRY BAKER,12,SAJAC ENERGY COMPANY LLC,137,Step
 OK,35-137-22442,BURKHART #5,BURKHART,5,SANNER JEFFREY B dba BRYANT LYN PRODUCTION,137,Stephens,,34.43758,-97.71694,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22443,MYERS #15,MYERS,15,WILD OUTDOORS OIL LLC,137,Stephens,,34.431412,-97.718169,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22444,STIEFEL /B/ #1-X,STIEFEL /B/,1-X,C & Y CASING PULLING COMPANY,137,Stephens,,34.429813,-97.692355,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-22445,WINSLETT #1,WINSLETT,1,THOMAS OIL COMPANY LLC,137,Stephens,,34.333962,-97.775607,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-22445,WINSLETT #1,WINSLETT,1,THOMAS OIL COMPANY LLC,137,Stephens,,34.333859,-97.774641,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22446,SOUTH RANGLEY #1A,SOUTH RANGLEY,1A,HAYS PRODUCTION LLC,137,Stephens,,34.470477,-97.720048,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22447,N.A.P.U. (H.E. RUSSEL #9) #126-9,N.A.P.U. (H.E. RUSSEL #9),126-9,MACK ENERGY CO.,137,Stephens,,34.47884,-97.62273,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22448,"VESS UNIT (FRENSLEY ""H"" 1X) #302","VESS UNIT (FRENSLEY ""H"" 1X)",302,STEPHENS & JOHNSON OPERATING CO,137,Stephens,,34.44128,-97.670383,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -15764,7 +15764,7 @@ OK,35-137-22523,HEFNER #18,HEFNER,18,TILLEY OIL INC,137,Stephens,,34.37941,-97.6
 OK,35-137-22524,HEFNER #21,HEFNER,21,TILLEY OIL INC,137,Stephens,,34.381223,-97.690581,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22525,HEFNER #22,HEFNER,22,TILLEY OIL INC,137,Stephens,,34.378503,-97.691649,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22526,HEFNER #19,HEFNER,19,TILLEY OIL INC,137,Stephens,,34.378503,-97.689462,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-22529,WINSLETT #5,WINSLETT,5,THOMAS OIL COMPANY LLC,137,Stephens,,34.333509,-97.772875,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-22529,WINSLETT #5,WINSLETT,5,THOMAS OIL COMPANY LLC,137,Stephens,,34.333207,-97.773945,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22530,OLIVER #2W,OLIVER,2W,WILD OUTDOORS OIL LLC,137,Stephens,,34.410401,-97.692981,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22531,OLIVER #3W,OLIVER,3W,WILD OUTDOORS OIL LLC,137,Stephens,,34.410401,-97.692981,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22532,OLIVER #4W,OLIVER,4W,WILD OUTDOORS OIL LLC,137,Stephens,,34.410529,-97.690754,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -15832,7 +15832,7 @@ OK,35-137-22606,WOODRUFF #2,WOODRUFF,2,NUB'S WELL SERVICING INC,137,Stephens,,34
 OK,35-137-22607,MILLER #1-A,MILLER,1-A,MARLIN OIL CORPORATION,137,Stephens,,34.58964,-97.74022,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22608,WILSON #4,WILSON,4,OTC/OCC NOT ASSIGNED,137,Stephens,,34.376093,-97.691905,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22609,BAKER #2,BAKER,2,OTC/OCC NOT ASSIGNED,137,Stephens,,34.337135,-97.783805,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-137-22610,WINSLETT #9,WINSLETT,9,THOMAS OIL COMPANY LLC,137,Stephens,,34.334869,-97.774514,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-22610,WINSLETT #9,WINSLETT,9,THOMAS OIL COMPANY LLC,137,Stephens,,34.33457,-97.772554,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22613,GREENWOOD #1,GREENWOOD,1,"L.E. JONES OPERATING, INC.",137,Stephens,,34.431734,-97.591797,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22614,DOMA #1,DOMA,1,HAYS PRODUCTION LLC,137,Stephens,,34.473992,-97.711312,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-22615,PECK (LPU TR 25) #1,PECK (LPU TR 25),1,GLADIATOR OPERATING LLC,137,Stephens,,34.332138,-97.836867,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -20029,9 +20029,11 @@ OK,35-137-27413,HATCHETT #1H-33XR,HATCHETT,1H-33XR,"FW MIDCON I, LLC",137,Stephe
 OK,35-137-27414,VIRGINIA (VIRGINIA 1H-9) #1H-4X,VIRGINIA (VIRGINIA 1H-9),1H-4X,"FW MIDCON I, LLC",137,Stephens,,34.65169,-97.61971,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-27415,VANARKEL #6-15-10XH,VANARKEL,6-15-10XH,CONTINENTAL RESOURCES INC,137,Stephens,,34.644478,-97.60392,,,unknown,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-137-27416,VANARKEL #7-15-10XH,VANARKEL,7-15-10XH,CONTINENTAL RESOURCES INC,137,Stephens,,34.644297,-97.603458,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-27417,VANARKEL #3-15-10XH,VANARKEL,3-15-10XH,CONTINENTAL RESOURCES INC,137,Stephens,,34.644353,-97.612476,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-27420,NUGGETT #1-17,NUGGETT,1-17,HMD OIL CO INC,137,Stephens,,34.294241,-97.647842,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-27421,VANARKEL #2-15-10XH,VANARKEL,2-15-10XH,CONTINENTAL RESOURCES INC,137,Stephens,,34.636822,-97.599325,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-27423,GREEN RANCH #2-19,GREEN RANCH,2-19,HOGBACK EXPLORATION INC,137,Stephens,,34.37355,-97.65342,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-137-27424,VANARKEL #5-15-10XH,VANARKEL,5-15-10XH,CONTINENTAL RESOURCES INC,137,Stephens,,34.644189,-97.609119,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-27425,BAXENDALE #3H-1X,BAXENDALE,3H-1X,"FW MIDCON I, LLC",137,Stephens,,34.65111,-97.57362,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-27426,GRANDDAD #1,GRANDDAD,1,WILD OUTDOORS OIL LLC,137,Stephens,,34.396286,-97.642481,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-137-27427,BAXENDALE #2H-1X,BAXENDALE,2H-1X,"FW MIDCON I, LLC",137,Stephens,,34.65102,-97.57353,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0

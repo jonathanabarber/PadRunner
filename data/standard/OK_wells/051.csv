@@ -104,7 +104,7 @@ OK,35-051-00102,HARRISON #1,HARRISON,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.701284
 OK,35-051-00103,WILLIAMS #1,WILLIAMS,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.709262,-97.939463,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00104,JOHNSON HRS #1,JOHNSON HRS,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.947906,-98.011846,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00105,SPIERS #1,SPIERS,1,MAGNOLIA PETROLEUM LTD,051,Grady,,34.8705,-97.843417,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-051-00106,MCCLELLAN #1,MCCLELLAN,1,CARPENTER & ASSOCIATES LTD,051,Grady,,34.905338,-97.954536,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-051-00106,MCCLELLAN #1,MCCLELLAN,1,CARPENTER & ASSOCIATES LTD,051,Grady,,34.905338,-97.954536,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00107,GOODWIN #2,GOODWIN,2,TRILOGY NATURAL RESOURCES LLC,051,Grady,,34.922021,-98.068999,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00108,PFILE #1,PFILE,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.689222,-97.952734,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00109,SINCLAIR GOSMELL #1,SINCLAIR GOSMELL,1,MAGNOLIA PETROLEUM LTD,051,Grady,,34.803221,-97.68318,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -255,7 +255,7 @@ OK,35-051-00255,J H PURSLEY #1,J H PURSLEY,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.
 OK,35-051-00256,J E TUCKER #1,J E TUCKER,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.804086,-97.827318,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00257,PURSLEY #1,PURSLEY,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.804081,-97.835916,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00258,PURSLEY #1,PURSLEY,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.816535,-97.838367,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-051-00259,STEELMAN #1,STEELMAN,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.912327,-97.949087,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-051-00259,STEELMAN #1,STEELMAN,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.912327,-97.949087,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00260,MUTZ #1,MUTZ,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.970633,-97.874071,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00261,J BRAY #1,J BRAY,1,OTC/OCC NOT ASSIGNED,051,Grady,,35.191783,-98.019596,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00262,J WEBB #1,J WEBB,1,OTC/OCC NOT ASSIGNED,051,Grady,,35.155571,-97.938011,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -667,7 +667,7 @@ OK,35-051-00669,PARK J B #1,PARK J B,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.826024
 OK,35-051-00670,Jackpot FIU #3-20-32XHW,Jackpot FIU,3-20-32XHW,CONTINENTAL RESOURCES INC,051,Grady,,34.809303,-97.744884,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-051-00671,PARK #3,PARK,3,OTC/OCC NOT ASSIGNED,051,Grady,,34.822397,-98.000709,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00672,Jackpot FIU #2-20-32XHW,Jackpot FIU,2-20-32XHW,CONTINENTAL RESOURCES INC,051,Grady,,34.809239,-97.75516,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
-OK,35-051-00673,PLATO #2-21-9XHW,PLATO,2-21-9XHW,CONTINENTAL RESOURCES INC,051,Grady,,34.795035,-97.737105,,,oil_gas,permit,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
+OK,35-051-00673,PLATO #2-21-9XHW,PLATO,2-21-9XHW,CONTINENTAL RESOURCES INC,051,Grady,,34.795035,-97.737105,,,oil_gas,drilling,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),1
 OK,35-051-00674,PENDLEY J M #1,PENDLEY J M,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.815128,-98.011693,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00675,PENDLEY #1,PENDLEY,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.818755,-98.013892,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-00676,MILEUR #1,MILEUR,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.826007,-98.018289,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1757,9 +1757,9 @@ OK,35-051-21082,DINSE #1,DINSE,1,OTC/OCC NOT ASSIGNED,051,Grady,,35.112868,-98.0
 OK,35-051-21083,NICHOLS #1,NICHOLS,1,FORD ENERGY CORPORATION,051,Grady,,34.914404,-97.95344,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21084,MOLLETT #1-9,MOLLETT,1-9,CONCHO EXPLORATION INC,051,Grady,,35.011328,-98.044917,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21085,ARCHER #1-23,ARCHER,1-23,INEXCO OIL COMPANY,051,Grady,,34.716787,-97.803474,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-051-21086,ZEISET #1,ZEISET,1,ZARVONA ENERGY LLC,051,Grady,,35.062047,-98.08019,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-051-21086,ZEISET #1,ZEISET,1,ZARVONA ENERGY LLC,051,Grady,,35.061616,-98.079927,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21087,STORY 1-18 #1-18,STORY 1-18,1-18,ABPS ENERGY INC,051,Grady,,34.909376,-97.763302,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-051-21088,LAMAR #1-20,LAMAR,1-20,ZARVONA ENERGY LLC,051,Grady,,35.062073,-98.07138,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-051-21088,LAMAR #1-20,LAMAR,1-20,ZARVONA ENERGY LLC,051,Grady,,35.061534,-98.070017,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21089,CLEARY #1,CLEARY,1,MARSHALL OIL CORPORATION,051,Grady,,34.787945,-97.78755,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21090,MCDONALD #1-26,MCDONALD,1-26,SAMSON RESOURCES COMPANY,051,Grady,,34.787083,-97.907312,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21091,GREEN #1,GREEN,1,OTC/OCC NOT ASSIGNED,051,Grady,,34.863642,-97.948998,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -2132,7 +2132,7 @@ OK,35-051-21510,LAGALY #1-25,LAGALY,1-25,OTC/OCC NOT ASSIGNED,051,Grady,,34.7016
 OK,35-051-21511,LANE #3-24,LANE,3-24,BECK PUMP & SUPPLY INC,051,Grady,,34.88718,-97.779286,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21512,NORGE MARCHAND UNIT #17-2,NORGE MARCHAND UNIT,17-2,TREK RESOURCES INC,051,Grady,,35.090244,-98.00634,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21513,NORGE MARCHAND UNIT #20-3,NORGE MARCHAND UNIT,20-3,TREK RESOURCES INC,051,Grady,,35.08163,-98.01124,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-051-21514,NORGE MARCHAND UNIT #23-2,NORGE MARCHAND UNIT,23-2,TREK RESOURCES INC,051,Grady,,35.08566,-98.03199,,,other,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-051-21514,NORGE MARCHAND UNIT #23-2,NORGE MARCHAND UNIT,23-2,TREK RESOURCES INC,051,Grady,,35.08566,-98.03199,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21515,NORGE MARCHAND UNIT #50-3,NORGE MARCHAND UNIT,50-3,TREK RESOURCES INC,051,Grady,,35.048202,-98.036503,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21516,NORGE MARCHAND UNIT #51-4,NORGE MARCHAND UNIT,51-4,TREK RESOURCES INC,051,Grady,,35.04735,-98.0238,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-21518,JORDAN #1,JORDAN,1,JNC RESOURCES COMPANY,051,Grady,,34.802477,-97.821616,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -4037,7 +4037,7 @@ OK,35-051-23558,MCLEMORE #1-19,MCLEMORE,1-19,BCE-MACH III LLC,051,Grady,,34.8891
 OK,35-051-23559,DENNIS #3-11,DENNIS,3-11,DAYLIGHT PETROLEUM LLC,051,Grady,,34.828133,-97.691053,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-23560,WHEELER #1-1,WHEELER,1-1,HAMIL OIL & GAS LLC,051,Grady,,35.017185,-97.776926,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-23561,IGO #1-27H,IGO,1-27H,CONTINENTAL RESOURCES INC,051,Grady,,35.044717,-97.812211,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
-OK,35-051-23562,MOON #5,MOON,5,THOMAS BLANKENSHIP DBA B S OIL COMPANY,051,Grady,,34.907148,-97.960115,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-051-23562,MOON #5,MOON,5,THOMAS BLANKENSHIP DBA B S OIL COMPANY,051,Grady,,34.906675,-97.957682,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-23564,K. RICHARDS #6-17H,K. RICHARDS,6-17H,TROY ENERGY OPERATING LLC,051,Grady,,34.739027,-97.75326,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-23565,MCELVANY #2-23,MCELVANY,2-23,RED ROCKS OIL & GAS OPERATING LLC,051,Grady,,34.895566,-97.703407,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-051-23566,RYANS #4,RYANS,4,"D.J.F. SERVICES, INC.",051,Grady,,34.843677,-98.018055,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
