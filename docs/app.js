@@ -23,7 +23,7 @@ S.showLateral = false;   // wellbore drawing retired (kept simple)
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 
 // ------------------------------------------------------------ my states (only these load; first-run picks them from GPS)
-const APP_VER = 95;
+const APP_VER = 96;
 let DATA = (window.PR_DATA || '').replace('https://jonathanabarber.github.io/PadRunner/', 'https://padrunner.com/');   // store app: well data comes from the website   // store app: well data comes from the website (keeps the app download small)
 // Store app: load data with the phone's own HTTP (no browser cross-site rules, follows redirects). Website: normal fetch.
 async function dfetch(url, opt) {
@@ -2142,7 +2142,7 @@ const RC_ANDROID_TEST = false;   // RevenueCat closes any release build that use
 const PRO_ENT = 'padrunner_pro';
 const FREE_DRIVES = 10;   // free drive log shows the newest 10; totals count everything
 const AD_LIVE = true;           // real ads (store launch). false = Google test banners for testing.
-const AD_UNIT = AD_LIVE ? {ios: 'ca-app-pub-5808474829522172/7640721134', android: 'ca-app-pub-5808474829522172/7174826434'}
+const AD_UNIT = AD_LIVE ? {ios: 'ca-app-pub-5808474829522172/7640721134', android: 'ca-app-pub-7121557133273943/1670968296'}
                         : {ios: 'ca-app-pub-3940256099942544/2435281174', android: 'ca-app-pub-3940256099942544/9214589741'};
 const PLAT = NATIVE && window.Capacitor.getPlatform ? window.Capacitor.getPlatform() : 'web';
 const STORE = PLAT === 'ios' ? 'App Store' : 'Google Play';
