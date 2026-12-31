@@ -6640,7 +6640,7 @@ CA,04-037-06723,Lincoln 5,Lincoln,5,,037,Los Angeles,Del Valle,34.426601,-118.66
 CA,04-037-06724,Lincoln 6,Lincoln,6,,037,Los Angeles,Del Valle,34.428448,-118.666359,,,oil_gas,plugged,plug,,,1941-06-26,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06725,Lincoln 7,Lincoln,7,,037,Los Angeles,Del Valle,34.428318,-118.659897,,,oil_gas,inactive,well,,,1941-08-04,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06726,Lincoln 8,Lincoln,8,,037,Los Angeles,Del Valle,34.426434,-118.66645,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-06727,Lincoln 9,Lincoln,9,,037,Los Angeles,Del Valle,34.424557,-118.666191,,,gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-06727,Lincoln 9,Lincoln,9,,037,Los Angeles,Del Valle,34.424557,-118.666191,,,gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06728,Lincoln 10,Lincoln,10,,037,Los Angeles,Del Valle,34.430233,-118.664253,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06729,Lincoln 11,Lincoln,11,,037,Los Angeles,Del Valle,34.426323,-118.662178,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06730,Lincoln 12,Lincoln,12,,037,Los Angeles,Del Valle,34.428272,-118.665909,,,oil_gas,inactive,well,,,1944-12-22,,,,0,CalGEM WellSTAR (All Wells),0
@@ -21496,7 +21496,7 @@ CA,04-037-24231,Fernando Fee 38B,Fernando Fee,38B,,037,Los Angeles,Aliso Canyon,
 CA,04-037-24232,Fernando Fee 38C,Fernando Fee,38C,,037,Los Angeles,Aliso Canyon,34.309669,-118.54451,,,storage,active,oth,,,2001-11-19,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-24233,Kennedy 9-50,Kennedy,9-50,,037,Los Angeles,Placerita,34.397789,-118.496529,,,oil_gas,inactive,well,,,2001-11-01,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-24234,Kennedy 10-51,Kennedy,10-51,,037,Los Angeles,Placerita,34.3978,-118.496628,,,oil_gas,inactive,well,,,2001-11-06,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-24236,Porter 69K,Porter,69K,,037,Los Angeles,Aliso Canyon,34.314821,-118.55793,,,storage,inactive,oth,,,2002-01-01,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-24236,Porter 69K,Porter,69K,,037,Los Angeles,Aliso Canyon,34.314821,-118.55793,,,storage,plugged,plug,,,2002-01-01,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-24237,Pryor WD-6,Pryor,WD-6,,037,Los Angeles,Placerita,34.388017,-118.501956,,,swd,active,swd,,,2003-01-02,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-24238,Yule 6,Yule,6,,037,Los Angeles,Tapia,34.480156,-118.605606,,,gas,plugged,plug,,,2002-11-13,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-24239,Yule 7,Yule,7,,037,Los Angeles,Tapia,34.480099,-118.606544,,,oil_gas,inactive,well,,,2005-06-25,,,,0,CalGEM WellSTAR (All Wells),0
@@ -23556,7 +23556,7 @@ CA,04-037-27367,Bell 281,Bell,281,,037,Los Angeles,Santa Fe Springs,33.94294,-11
 CA,04-037-27368,Bell 650,Bell,650,,037,Los Angeles,Santa Fe Springs,33.943298,-118.065628,,,oil_gas,active,well,,,2012-05-27,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-27369,Santa Fe 651,Santa Fe,651,,037,Los Angeles,Santa Fe Springs,33.940865,-118.060738,,,oil_gas,active,well,,,2012-09-12,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-27370,Bell 652,Bell,652,,037,Los Angeles,Santa Fe Springs,33.943298,-118.065712,,,oil_gas,active,well,,,2012-06-08,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-27371,Unspecified S-412,Unspecified,S-412,,037,Los Angeles,Wilmington,33.768379,-118.206589,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-27371,Unspecified S-412,Unspecified,S-412,,037,Los Angeles,Wilmington,33.768379,-118.206589,,,injection,active,swd,,,2012-06-10,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-27372,WTU 2241,WTU,2241,,037,Los Angeles,Wilmington,33.782597,-118.255516,,,oil_gas,active,well,,,2012-04-15,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-27373,Lease by THUMS Long Beach Co. J-426,Lease by THUMS Long Beach Co.,J-426,,037,Los Angeles,Wilmington,33.74469,-118.189646,,,oil_gas,inactive,well,,,2012-09-26,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-27374,OSW 015,OSW,015,,037,Los Angeles,Wilmington,33.758671,-118.235352,,,oil_gas,active,well,,,2012-08-12,,,,0,CalGEM WellSTAR (All Wells),0
