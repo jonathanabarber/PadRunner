@@ -5,7 +5,7 @@ OK,35-081-00003,BIERMAN #1,BIERMAN,1,FALCON SEABOARD INC,081,Lincoln,,35.578083,
 OK,35-081-00004,TORREY #1,TORREY,1,OTC/OCC NOT ASSIGNED,081,Lincoln,,35.491611,-96.709667,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-00005,A HALL #1,A HALL,1,OTC/OCC NOT ASSIGNED,081,Lincoln,,35.879151,-96.974432,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-00006,Great Ape #19-1,Great Ape,19-1,STONE CREEK OPERATING LLC,081,Lincoln,,35.758934,-97.018876,,,oil_gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-081-00007,JAMES #1,JAMES,1,FOUR STATES PETROLEUM INC,081,Lincoln,,35.541389,-96.725278,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-081-00007,JAMES #1,JAMES,1,FOUR STATES PETROLEUM INC,081,Lincoln,,35.541389,-96.725278,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-00008,American Family #1522-1,American Family,1522-1,FREEDOM OPERATING COMPANY LLC,081,Lincoln,,35.781428,-96.874461,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-00009,WATSON #2,WATSON,2,BLUE STEEL INVESTMENTS LLC,081,Lincoln,,35.533231,-96.992694,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-00010,BARTODE J #1,BARTODE J,1,OTC/OCC NOT ASSIGNED,081,Lincoln,,35.465889,-96.796417,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -224,7 +224,7 @@ OK,35-081-00222,DAVENPORT #1,DAVENPORT,1,OTC/OCC NOT ASSIGNED,081,Lincoln,,35.75
 OK,35-081-00223,BLAIR #1,BLAIR,1,OTC/OCC NOT ASSIGNED,081,Lincoln,,35.926706,-96.854892,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-00224,ADDIE BRADEN #1,ADDIE BRADEN,1,MIDSTATES OIL COMPANY,081,Lincoln,,35.802865,-97.06994,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-00225,SAM BRIXEY #1,SAM BRIXEY,1,MID-CONTINENT PRODUCTION CORP,081,Lincoln,,35.795824,-96.876684,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-081-00226,Youngblood #3-15,Youngblood,3-15,REACH OIL AND GAS COMPANY INC,081,Lincoln,,35.517772,-96.768111,,,oil_gas,drilling,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
+OK,35-081-00226,Youngblood #3-15,Youngblood,3-15,REACH OIL AND GAS COMPANY INC,081,Lincoln,,35.51785,-96.76819,,,oil_gas,drilling,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
 OK,35-081-00227,BOYD COWDEN #1,BOYD COWDEN,1,OTC/OCC NOT ASSIGNED,081,Lincoln,,35.4875,-96.901944,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-00228,GILLIAN #1,GILLIAN,1,OTC/OCC NOT ASSIGNED,081,Lincoln,,35.704972,-97.080833,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-00229,M R HALL #1,M R HALL,1,OTC/OCC NOT ASSIGNED,081,Lincoln,,35.513333,-96.902222,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -4468,7 +4468,7 @@ OK,35-081-04746,ANNA SUKOVATY (DAVENPORT UT 41) #6,ANNA SUKOVATY (DAVENPORT UT 4
 OK,35-081-04747,DAVENPORT PRUE SAND UNIT (A.SUKOVATY #7) #W-69,DAVENPORT PRUE SAND UNIT (A.SUKOVATY #7),W-69,SNR OPERATING LLC,081,Lincoln,,35.71409,-96.74599,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-04748,ANNA SUKOVATY (DAVENPORT UT 40) #8,ANNA SUKOVATY (DAVENPORT UT 40),8,OTC/OCC NOT ASSIGNED,081,Lincoln,,35.719656,-96.74566,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-04749,SUKOVATY ANNA #10,SUKOVATY ANNA,10,OTC/OCC NOT ASSIGNED,081,Lincoln,,35.71603,-96.74344,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-081-04750,DAVENPORT PRUE SD U/SUKOVATY11 #53,DAVENPORT PRUE SD U/SUKOVATY11,53,SNR OPERATING LLC,081,Lincoln,,35.717843,-96.74344,,,oil,inactive,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-081-04750,DAVENPORT PRUE SD U/SUKOVATY11 #53,DAVENPORT PRUE SD U/SUKOVATY11,53,SNR OPERATING LLC,081,Lincoln,,35.717843,-96.74344,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-04751,DAVENPORT UNIT #51,DAVENPORT UNIT,51,SNR OPERATING LLC,081,Lincoln,,35.717842,-96.74788,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-04752,DAVENPORT PSU (A. SUKOVATY #13) #W60/60,DAVENPORT PSU (A. SUKOVATY #13),W60/60,SNR OPERATING LLC,081,Lincoln,,35.716029,-96.74788,,,oil,inactive,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-081-04753,ANNA SUKOVATY/DAVENPORT 59 #15,ANNA SUKOVATY/DAVENPORT 59,15,SNR OPERATING LLC,081,Lincoln,,35.71603,-96.746,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0

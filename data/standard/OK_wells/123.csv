@@ -53,7 +53,7 @@ OK,35-123-00051,C P ALLISON #1,C P ALLISON,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,
 OK,35-123-00052,WINGARD #1,WINGARD,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.604517,-96.724011,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-00053,MFU #10-14,MFU,10-14,CITATION OIL & GAS CORP,123,Pontotoc,,34.612915,-96.592491,,,oil_gas,drilling,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
 OK,35-123-00054,SINCLAIR #1,SINCLAIR,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.823031,-96.426332,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-123-00055,MFU #5-19,MFU,5-19,CITATION OIL & GAS CORP,123,Pontotoc,,34.619683,-96.597791,,,oil_gas,drilling,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),1
+OK,35-123-00055,MFU #5-19,MFU,5-19,CITATION OIL & GAS CORP,123,Pontotoc,,34.619683,-96.597791,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-00056,BUSBY 4-B RANCH #1,BUSBY 4-B RANCH,1,COMPRESSORS OF GAS INC,123,Pontotoc,,34.854658,-96.43866,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-00057,ALEXANDER #1,ALEXANDER,1,WEATHERLY NELL M ESTATE,123,Pontotoc,,34.797793,-96.641886,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-00058,WELCH #1-C,WELCH,1-C,AMERICANA PETROLEUM CORP,123,Pontotoc,,34.734306,-96.887778,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1341,7 +1341,7 @@ OK,35-123-02806,MORGAN BOLEN #1,MORGAN BOLEN,1,OTC/OCC NOT ASSIGNED,123,Pontotoc
 OK,35-123-02807,SUDIE BRECO #1,SUDIE BRECO,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.853546,-96.673829,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-02808,RUSH #1,RUSH,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.840391,-96.695239,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-02809,EDNA KING #1,EDNA KING,1,HRC PRODUCTION CO,123,Pontotoc,,34.847643,-96.704036,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-123-02810,RUSH #1,RUSH,1,HRC PRODUCTION CO,123,Pontotoc,,34.846074,-96.703829,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-123-02810,RUSH #1,RUSH,1,HRC PRODUCTION CO,123,Pontotoc,,34.846107,-96.703824,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-02825,SARKEY #1-A,SARKEY,1-A,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.851245,-96.519633,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-02826,SARKEY #2,SARKEY,2,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.843085,-96.516334,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-02827,THARP #2,THARP,2,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.809582,-96.616225,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -4021,7 +4021,7 @@ OK,35-123-05931,MAY HEIRS #1,MAY HEIRS,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.8
 OK,35-123-05932,ETHEL PARKS #1,ETHEL PARKS,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.910843,-96.808206,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-05933,NORMAN-FLEMING #1,NORMAN-FLEMING,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.907216,-96.817009,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-05934,NEWBY C G #1,NEWBY C G,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.898149,-96.823612,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-123-05935,NEWBY #1-B,NEWBY,1-B,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.898997,-96.8218,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-123-05935,NEWBY #B,NEWBY,B,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.898997,-96.8218,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-05936,JONES MAGGIE #2,JONES MAGGIE,2,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.90903,-96.808206,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-05937,NORRIS P A #2,NORRIS P A,2,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.89271,-96.817007,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-05938,NORRIS #3,NORRIS,3,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.893489,-96.819456,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -7686,7 +7686,7 @@ OK,35-123-21823,"WALKER, WYNDELL #1-12","WALKER, WYNDELL",1-12,MATTHEWS OIL & GA
 OK,35-123-21824,HARRIS #B-7,HARRIS,B-7,PRE-MC INC,123,Pontotoc,,34.890967,-96.443067,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-21825,E FITTS UNIT #9-40,E FITTS UNIT,9-40,EXXONMOBIL OIL CORPORATION,123,Pontotoc,,34.623699,-96.553638,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-21826,R W PASSMORE #1,R W PASSMORE,1,TURPIN LEDON PRODUCTION,123,Pontotoc,,34.880966,-96.819148,,,swd,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-123-21827,MORGAN #1-7,MORGAN,1-7,AGAR & AGAR INC,123,Pontotoc,,34.833832,-96.718887,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-123-21827,MORGAN #1-7,MORGAN,1-7,AGAR & AGAR INC,123,Pontotoc,,34.833832,-96.718887,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-21828,CARPENTER GEORGIA #1,CARPENTER GEORGIA,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.811386,-96.570114,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-21830,SCROGGINS #1,SCROGGINS,1,R W PRODUCTION COMPANY INC,123,Pontotoc,,34.868826,-96.575592,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-21831,MELTON #1,MELTON,1,OTC/OCC NOT ASSIGNED,123,Pontotoc,,34.777607,-96.611207,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -7847,7 +7847,7 @@ OK,35-123-22036,KENO #1,KENO,1,FRANK T FLEET INC,123,Pontotoc,,34.773149,-96.616
 OK,35-123-22037,VEGAS #1,VEGAS,1,TANDEM OIL INC,123,Pontotoc,,34.767892,-96.609229,,,gas,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-22038,BIVINS #2,BIVINS,2,CANTRELL ROBERT R,123,Pontotoc,,34.826563,-96.756276,,,other,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-22039,MILLER #5,MILLER,5,PRE-MC INC,123,Pontotoc,,34.909778,-96.458611,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-123-22040,MORGAN #1,MORGAN,1,PALUCA PETROLEUM INC,123,Pontotoc,,34.82811,-96.717087,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-123-22040,MORGAN #1,MORGAN,1,PALUCA PETROLEUM INC,123,Pontotoc,,34.828111,-96.717087,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-22041,CORVIN #1,CORVIN,1,EXPORT PETROLEUM CORPORATION,123,Pontotoc,,34.780105,-96.581647,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-22042,SHERRI #1,SHERRI,1,DYNASTY PETRO-RESOURCES INC,123,Pontotoc,,34.894676,-96.599242,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-22045,BUNYARD #1-A,BUNYARD,1-A,VAUGHAN III BEN F,123,Pontotoc,,34.766517,-96.600288,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -7915,7 +7915,7 @@ OK,35-123-22133,WILLIE #5,WILLIE,5,MATTHEWS OIL & GAS,123,Pontotoc,,34.814239,-9
 OK,35-123-22134,WEZY #1,WEZY,1,DANNY ENGEL OPERATING LLC,123,Pontotoc,,34.893337,-96.576817,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-22135,PATTON #3,PATTON,3,ANDREWS OILFIELD SERVICE DRLG,123,Pontotoc,,34.736727,-96.912543,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-22137,REVELEY #1,REVELEY,1,"T WILLOUGHBY, LLC",123,Pontotoc,,34.911903,-96.809732,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-123-22138,MORGAN #2,MORGAN,2,PALUCA PETROLEUM INC,123,Pontotoc,,34.828442,-96.720253,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-123-22138,MORGAN #2,MORGAN,2,PALUCA PETROLEUM INC,123,Pontotoc,,34.828498,-96.720251,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-22139,BRECO #4,BRECO,4,J & Z INVESTMENTS LLC,123,Pontotoc,,34.804142,-96.61403,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-22140,BUSH #1,BUSH,1,OIL CENTER OPERATING INC,123,Pontotoc,,34.802329,-96.616225,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-22143,MITCHELL THREE #7-1,MITCHELL THREE,7-1,GUSHER EXPLORATION INC,123,Pontotoc,,34.662741,-96.614086,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -8918,13 +8918,13 @@ OK,35-123-23422,REINSCHMIDT #5,REINSCHMIDT,5,RED SAND RESOURCES LLC,123,Pontotoc
 OK,35-123-23423,T.P. OPRHANAGE #2,T.P. OPRHANAGE,2,PALUCA PETROLEUM INC,123,Pontotoc,,34.862166,-96.678592,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23424,CHANDLER #3,CHANDLER,3,"NORTH AMERICAN OPERATING, LLC",123,Pontotoc,,34.861843,-96.539706,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23427,STARRITT #2,STARRITT,2,HRC PRODUCTION CO,123,Pontotoc,,34.873762,-96.747716,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-123-23428,GRIFFITH #2,GRIFFITH,2,PALUCA PETROLEUM INC,123,Pontotoc,,34.85593,-96.71545,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-123-23428,GRIFFITH #2,GRIFFITH,2,PALUCA PETROLEUM INC,123,Pontotoc,,34.855926,-96.715476,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23429,T.P. ORPHANGE #3,T.P. ORPHANGE,3,PALUCA PETROLEUM INC,123,Pontotoc,,34.864301,-96.678631,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23430,N.E. FITTS #4-8,N.E. FITTS,4-8,CITATION OIL & GAS CORP,123,Pontotoc,,34.635551,-96.561533,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23431,N.E. FITTS #23-4,N.E. FITTS,23-4,CITATION OIL & GAS CORP,123,Pontotoc,,34.628905,-96.548371,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23432,NE FITTS UNIT #14-9,NE FITTS UNIT,14-9,CITATION OIL & GAS CORP,123,Pontotoc,,34.630739,-96.557133,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23433,NORTHEAST FITTS UNIT #24-6,NORTHEAST FITTS UNIT,24-6,CITATION OIL & GAS CORP,123,Pontotoc,,34.629748,-96.543996,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-123-23434,GRIFFITH #3,GRIFFITH,3,PALUCA PETROLEUM INC,123,Pontotoc,,34.85763,-96.70987,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-123-23434,GRIFFITH #3,GRIFFITH,3,PALUCA PETROLEUM INC,123,Pontotoc,,34.857604,-96.709821,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23435,NEFU #7-14,NEFU,7-14,CITATION OIL & GAS CORP,123,Pontotoc,,34.635478,-96.54403,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23436,N.E. FITTS #2-8,N.E. FITTS,2-8,OKLAHOMA BASIC ECONOMY CORP,123,Pontotoc,,34.637287,-96.537724,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23437,N.E. FITTS #7-15,N.E. FITTS,7-15,CITATION OIL & GAS CORP,123,Pontotoc,,34.631739,-96.539825,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -8946,7 +8946,7 @@ OK,35-123-23452,NEFU #1-13,NEFU,1-13,CITATION OIL & GAS CORP,123,Pontotoc,,34.63
 OK,35-123-23453,NORTHEAST FITTS UNIT #23-6,NORTHEAST FITTS UNIT,23-6,CITATION OIL & GAS CORP,123,Pontotoc,,34.630075,-96.550661,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23454,NEFU #9-8,NEFU,9-8,CITATION OIL & GAS CORP,123,Pontotoc,,34.633364,-96.53635,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23455,NORTHEAST FITTS UNIT #9-10,NORTHEAST FITTS UNIT,9-10,CITATION OIL & GAS CORP,123,Pontotoc,,34.629985,-96.537263,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-123-23456,KING #3,KING,3,PALUCA PETROLEUM INC,123,Pontotoc,,34.852249,-96.699448,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-123-23456,KING #3,KING,3,PALUCA PETROLEUM INC,123,Pontotoc,,34.852217,-96.699425,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23457,PARIS #14,PARIS,14,HRC PRODUCTION CO,123,Pontotoc,,34.896943,-96.628387,,,swd,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23459,NORTHEAST FITTS UNIT #1-12,NORTHEAST FITTS UNIT,1-12,CITATION OIL & GAS CORP,123,Pontotoc,,34.633852,-96.554774,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-123-23460,NORTHEAST FITTS UNIT #14-24,NORTHEAST FITTS UNIT,14-24,CITATION OIL & GAS CORP,123,Pontotoc,,34.630111,-96.555047,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
