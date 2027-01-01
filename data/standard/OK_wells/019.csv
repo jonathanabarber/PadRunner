@@ -400,7 +400,7 @@ OK,35-019-00416,FEE #20,FEE,20,OTC/OCC NOT ASSIGNED,019,Carter,,34.27899,-97.412
 OK,35-019-00417,FEE #31,FEE,31,OTC/OCC NOT ASSIGNED,019,Carter,,34.288057,-97.40796,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-00418,SMITH #1,SMITH,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.275145,-97.530244,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-00419,COLINE #200,COLINE,200,OTC/OCC NOT ASSIGNED,019,Carter,,34.288007,-97.44071,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-00420,PUGH #4,PUGH,4,MAPCO PRODUCTION CO,019,Carter,,34.202774,-97.455987,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-00420,E B PUGH #4,E B PUGH,4,MAPCO PRODUCTION CO,019,Carter,,34.202774,-97.455987,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-00421,SW HARRELD #1,SW HARRELD,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.20231,-97.45673,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-00422,FEE #12,FEE,12,OTC/OCC NOT ASSIGNED,019,Carter,,34.295287,-97.423241,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-00423,FEE #18,FEE,18,OTC/OCC NOT ASSIGNED,019,Carter,,34.289847,-97.425425,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -3935,7 +3935,7 @@ OK,35-019-04985,S.E. VELMA HUMP(WALLACE 9) #83,S.E. VELMA HUMP(WALLACE 9),83,C E
 OK,35-019-04986,H WALLACE(SEVHU#103) #12,H WALLACE(SEVHU#103),12,PHOENIX PETROCORP INC,019,Carter,,34.385724,-97.545531,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-04987,S.E. VELMA SIMS(HAROLD WALLACE #101,S.E. VELMA SIMS(HAROLD WALLACE,101,C E HARMON OIL INC,019,Carter,,34.385724,-97.54772,,,oil,inactive,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-04988,VCDU (HAROLD WALLACE #8) #102,VCDU (HAROLD WALLACE #8),102,PHOENIX PETROCORP INC,019,Carter,,34.386199,-97.548261,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-04989,VELMA CAMP DEESE UNIT (SE VELMA SIMS) #111,VELMA CAMP DEESE UNIT (SE VELMA SIMS),111,PHOENIX PETROCORP INC,019,Carter,,34.384447,-97.545986,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-04989,VELMA CAMP DEESE UNIT (H WALLACE 11) #111,VELMA CAMP DEESE UNIT (H WALLACE 11),111,PHOENIX PETROCORP INC,019,Carter,,34.384447,-97.545986,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-04990,H WALLACE #17,H WALLACE,17,OTC/OCC NOT ASSIGNED,019,Carter,,34.470956,-97.547721,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-04991,HEFNER #4,HEFNER,4,C E HARMON OIL INC,019,Carter,,34.386433,-97.55262,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-04992,C WILLIAMS #2,C WILLIAMS,2,C E HARMON OIL INC,019,Carter,,34.384424,-97.550431,,,oil,inactive,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -4750,8 +4750,8 @@ OK,35-019-05819,S.G.D.S.U. (FITZGERALD 1) #66-1,S.G.D.S.U. (FITZGERALD 1),66-1,S
 OK,35-019-05820,S.G.D.S.U. (MCGILL 7) #65-7,S.G.D.S.U. (MCGILL 7),65-7,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.307983,-97.423337,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05821,S.G.D.S.U. (MCGILL) #65A-5,S.G.D.S.U. (MCGILL),65A-5,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.308192,-97.423348,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05822,MCGILL #12,MCGILL,12,POWELL OIL LLC,019,Carter,,34.30394,-97.422861,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-05823,S.G.D.S.U. (BONNER 4) #64-4,S.G.D.S.U. (BONNER 4),64-4,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.308107,-97.429887,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-05824,S.G.D.S.U. (BONNER 5) #64-5,S.G.D.S.U. (BONNER 5),64-5,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.309795,-97.42761,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-05823,S.G.D.S.U. (BONNER 4) #64-4,S.G.D.S.U. (BONNER 4),64-4,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.30814,-97.429901,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-05824,S.G.D.S.U. (BONNER 5) #64-5,S.G.D.S.U. (BONNER 5),64-5,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.309957,-97.427517,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05825,BONNER #6,BONNER,6,OTC/OCC NOT ASSIGNED,019,Carter,,34.307686,-97.427124,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05826,BONNER #7,BONNER,7,OTC/OCC NOT ASSIGNED,019,Carter,,34.307794,-97.429306,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05827,BONNER #8,BONNER,8,OTC/OCC NOT ASSIGNED,019,Carter,,34.308435,-97.428157,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -4764,8 +4764,8 @@ OK,35-019-05833,MCGILL #10,MCGILL,10,POWELL OIL LLC,019,Carter,,34.306621,-97.42
 OK,35-019-05834,MCGILL #11,MCGILL,11,POWELL OIL LLC,019,Carter,,34.305715,-97.42597,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05835,S.G.D.S.U. (MCGILL) #70-2,S.G.D.S.U. (MCGILL),70-2,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.306305,-97.429902,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05836,S.G.D.S.U. (MCGILL 3) #70-3,S.G.D.S.U. (MCGILL 3),70-3,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.304756,-97.427788,,,other,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-05837,H W MCGILL #4,H W MCGILL,4,WLH PRODUCTION LLC,019,Carter,,34.306621,-97.42706,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-05838,H W MCGILL #5,H W MCGILL,5,WLH PRODUCTION LLC,019,Carter,,34.305715,-97.42706,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-05837,H W MCGILL #4,H W MCGILL,4,WLH PRODUCTION LLC,019,Carter,,34.306778,-97.427144,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-05838,H W MCGILL #5,H W MCGILL,5,WLH PRODUCTION LLC,019,Carter,,34.30592,-97.427337,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05839,S.G.D.S.U.(MOSS) #68-1,S.G.D.S.U.(MOSS),68-1,ROSEWOOD RESOURCES INC,019,Carter,,34.307981,-97.431982,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05840,S.G.D.S.U.(DAISY MOYER #3) #60-3,S.G.D.S.U.(DAISY MOYER #3),60-3,OTC/OCC NOT ASSIGNED,019,Carter,,34.309986,-97.43436,,,other,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05841,SOUTH GRAHAM DEESE SAND UNIT (MOYER 2) #61A-2,SOUTH GRAHAM DEESE SAND UNIT (MOYER 2),61A-2,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.310033,-97.432071,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -4800,7 +4800,7 @@ OK,35-019-05869,S.G.D.S.U. (BURROWS 2) #79-2,S.G.D.S.U. (BURROWS 2),79-2,SCOUT E
 OK,35-019-05870,S.G.D.S.U. (BURROWS 3) #79-3,S.G.D.S.U. (BURROWS 3),79-3,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.297262,-97.414664,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05871,S.G.D.S.U.(ALLEN) #76-1,S.G.D.S.U.(ALLEN),76-1,ROSEWOOD RESOURCES INC,019,Carter,,34.298937,-97.41888,,,other,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05872,S.G.D.S.U. (LEDBETTER A3) #75-3,S.G.D.S.U. (LEDBETTER A3),75-3,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.298937,-97.42106,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-05873,S.G.D.S.U. (BURROWS 1) #79-1,S.G.D.S.U. (BURROWS 1),79-1,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.297124,-97.41888,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-05873,S.G.D.S.U. (BURROWS 1) #79-1,S.G.D.S.U. (BURROWS 1),79-1,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.297253,-97.418983,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05874,"SGDSU (LEDBETTER ""A"" #4) #75-4","SGDSU (LEDBETTER ""A"" #4)",75-4,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.297226,-97.421156,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05875,ALLEN (SGDSU 76-3D) #3,ALLEN (SGDSU 76-3D),3,TENNECO OIL COMPANY,019,Carter,,34.29939,-97.419426,,,other,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-05876,"LEDBETTER ""A"" #5","LEDBETTER ""A""",5,CHATHAM VICKIE R,019,Carter,,34.297304,-97.42126,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -5495,16 +5495,16 @@ OK,35-019-06597,CHOATE #10,CHOATE,10,OTC/OCC NOT ASSIGNED,019,Carter,,34.206402,
 OK,35-019-06598,WEST HEWITT PENN SAND UNIT (CHOATE) #13,WEST HEWITT PENN SAND UNIT (CHOATE),13,PHOENIX PETROCORP INC,019,Carter,,34.207936,-97.441249,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06599,WHPSU ( CHOATE /160A/ ) #7,WHPSU ( CHOATE /160A/ ),7,PHOENIX PETROCORP INC,019,Carter,,34.206126,-97.441444,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06600,CHOATE /160A/ #8,CHOATE /160A/,8,OTC/OCC NOT ASSIGNED,019,Carter,,34.206402,-97.442892,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-06601,CHOATE /160A/ #9,CHOATE /160A/,9,OTC/OCC NOT ASSIGNED,019,Carter,,34.206402,-97.442892,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-06601,CHOATE 160AC #9,CHOATE 160AC,9,OTC/OCC NOT ASSIGNED,019,Carter,,34.206402,-97.442892,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06602,CHOATE /160A/ #11,CHOATE /160A/,11,OTC/OCC NOT ASSIGNED,019,Carter,,34.208216,-97.442892,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06603,WHPSU (CHOATE /160A/) #12,WHPSU (CHOATE /160A/),12,PHOENIX PETROCORP INC,019,Carter,,34.20705,-97.441246,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06604,WARD #1,WARD,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.205495,-97.443983,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06605,WARD #4,WARD,4,PHOENIX PETROCORP INC,019,Carter,,34.202236,-97.441808,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-06606,WHPSU WARD #5,WHPSU WARD,5,PHOENIX PETROCORP INC,019,Carter,,34.2031,-97.44177,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-06606,W A WARD #5,W A WARD,5,PHOENIX PETROCORP INC,019,Carter,,34.2031,-97.44177,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06607,WHPSU (CHOATE) #1,WHPSU (CHOATE),1,PHOENIX PETROCORP INC,019,Carter,,34.204331,-97.441754,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06608,WHPSU WARD #6,WHPSU WARD,6,PHOENIX PETROCORP INC,019,Carter,,34.202523,-97.440709,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06609,WARD #8,WARD,8,OTC/OCC NOT ASSIGNED,019,Carter,,34.202775,-97.440709,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-06610,WEST HEWITT PENN SAND UNIT (CHOATE) #4,WEST HEWITT PENN SAND UNIT (CHOATE),4,PHOENIX PETROCORP INC,019,Carter,,34.20526,-97.441181,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-06610,WEST HEWITT PENN SU (CHOATE 4) #4,WEST HEWITT PENN SU (CHOATE 4),4,PHOENIX PETROCORP INC,019,Carter,,34.20526,-97.441181,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06611,WARD #7,WARD,7,OTC/OCC NOT ASSIGNED,019,Carter,,34.202775,-97.442892,,,injection,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06612,CHOATE #2,CHOATE,2,OTC/OCC NOT ASSIGNED,019,Carter,,34.204589,-97.440709,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-06613,WHPSU (CHOATE ) #3,WHPSU (CHOATE ),3,PHOENIX PETROCORP INC,019,Carter,,34.205138,-97.440147,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -8278,7 +8278,7 @@ OK,35-019-09830,WILLIS-HARLEY #1,WILLIS-HARLEY,1,OTC/OCC NOT ASSIGNED,019,Carter
 OK,35-019-09831,CARTER-HARLEY #1,CARTER-HARLEY,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.373936,-97.559744,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-09832,HARLEY A N TRACK #2,HARLEY A N TRACK,2,OTC/OCC NOT ASSIGNED,019,Carter,,34.365776,-97.556464,,,gas,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-09833,HARLEY #2,HARLEY,2,O'NEAL OIL & GAS CO,019,Carter,,34.373029,-97.560837,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-09834,KRIMBRELL SOL #1,KRIMBRELL SOL,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.376657,-97.552092,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-09834,SOL KRIMBRELL #1,SOL KRIMBRELL,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.376657,-97.552092,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-09839,JAMES RILEY #2,JAMES RILEY,2,OTC/OCC NOT ASSIGNED,019,Carter,,34.380325,-97.536809,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-09845,THOMAS #2,THOMAS,2,OTC/OCC NOT ASSIGNED,019,Carter,,34.38263,-97.517699,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-09846,HOWARD #1,HOWARD,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.376772,-97.506244,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -8594,7 +8594,7 @@ OK,35-019-10223,TIPTON T H #1,TIPTON T H,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.4
 OK,35-019-10224,POWERS G T #3,POWERS G T,3,OTC/OCC NOT ASSIGNED,019,Carter,,34.416632,-97.52153,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10225,BUMPASS UNIT(POWERS G.T.#2) #103,BUMPASS UNIT(POWERS G.T.#2),103,CITATION OIL & GAS CORP,019,Carter,,34.418865,-97.522018,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10226,BUMPASS UNIT (C JOHNSON 1) #120,BUMPASS UNIT (C JOHNSON 1),120,CITATION OIL & GAS CORP,019,Carter,,34.417131,-97.511001,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-10227,BUMPASS UNIT(H.H.BROWN#5) #151,BUMPASS UNIT(H.H.BROWN#5),151,CITATION OIL & GAS CORP,019,Carter,,34.411227,-97.508436,,,oil,inactive,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-10227,BUMPASS UNIT(H.H.BROWN#5) #151,BUMPASS UNIT(H.H.BROWN#5),151,CITATION OIL & GAS CORP,019,Carter,,34.411227,-97.508469,,,oil,inactive,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10228,PRUITT #1,PRUITT,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.414855,-97.495309,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10229,C.D. SMITH #8,C.D. SMITH,8,FOREST OIL PERMIAN CORP,019,Carter,,34.409415,-97.499685,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10230,C.D. SMITH #7,C.D. SMITH,7,DEXXON INC,019,Carter,,34.411588,-97.500353,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -8611,7 +8611,7 @@ OK,35-019-10242,T.R. PRUITT #4A,T.R. PRUITT,4A,LEWIS OIL OPERATIONS LLC,019,Cart
 OK,35-019-10244,TATE #2,TATE,2,OTC/OCC NOT ASSIGNED,019,Carter,,34.407601,-97.506248,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10245,TATE #1,TATE,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.407601,-97.501873,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10246,BUMPASS UNIT(PICKENS-WILLIAMS3 #162,BUMPASS UNIT(PICKENS-WILLIAMS3,162,CITATION OIL & GAS CORP,019,Carter,,34.407923,-97.508797,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-10247,BUMPASS UNIT(PICKENS-WMS-TATE1 #165,BUMPASS UNIT(PICKENS-WMS-TATE1,165,CITATION OIL & GAS CORP,019,Carter,,34.407601,-97.501873,,,oil,inactive,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-10247,BUMPASS UNIT(PICKENS-WMS-TATE1 #165,BUMPASS UNIT(PICKENS-WMS-TATE1,165,CITATION OIL & GAS CORP,019,Carter,,34.407931,-97.502227,,,oil,inactive,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10248,RICHARDS #8,RICHARDS,8,PRUITT OPERATING COMPANY LLC,019,Carter,,34.406813,-97.498106,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10249,RICHARDS #7,RICHARDS,7,PRUITT OPERATING COMPANY LLC,019,Carter,,34.407437,-97.49741,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10250,RICHARDS #5,RICHARDS,5,PRUITT OPERATING COMPANY LLC,019,Carter,,34.40833,-97.49739,,,oil,temp_abandoned,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -9251,7 +9251,7 @@ OK,35-019-10989,S.G.D.S.U. (MOYER 2) #63-2,S.G.D.S.U. (MOYER 2),63-2,SCOUT ENERG
 OK,35-019-10990,SGDSU (MOYER #6) #6,SGDSU (MOYER #6),6,ROSEWOOD RESOURCES INC,019,Carter,,34.313422,-97.427611,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10991,SGDU(MOYER #7) #7,SGDU(MOYER #7),7,ROSEWOOD RESOURCES INC,019,Carter,,34.313422,-97.425426,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10992,NICHOLAS #1,NICHOLAS,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.315309,-97.425944,,,oil,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-10993,MCGILL #6,MCGILL,6,OTC/OCC NOT ASSIGNED,019,Carter,,34.306848,-97.428332,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-10993,MCGILL #6,MCGILL,6,OTC/OCC NOT ASSIGNED,019,Carter,,34.30678,-97.428255,,,unknown,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10994,MCGILL #7,MCGILL,7,OTC/OCC NOT ASSIGNED,019,Carter,,34.307981,-97.423241,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10996,MCGILL TRUSTEE #2,MCGILL TRUSTEE,2,OTC/OCC NOT ASSIGNED,019,Carter,,34.307981,-97.425426,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-10997,WATKINS #2,WATKINS,2,OTC/OCC NOT ASSIGNED,019,Carter,,34.315235,-97.429796,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -9787,11 +9787,11 @@ OK,35-019-11604,BENNETT #1,BENNETT,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.210054,
 OK,35-019-11605,BENNETT #2,BENNETT,2,OTC/OCC NOT ASSIGNED,019,Carter,,34.210054,-97.436335,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-11606,MARTIN #1,MARTIN,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.211843,-97.440709,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-11607,WARD W A #1,WARD W A,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.202775,-97.440709,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-11608,PUGH E B #2,PUGH E B,2,OTC/OCC NOT ASSIGNED,019,Carter,,34.203227,-97.456533,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-11608,E B PUGH #2,E B PUGH,2,OTC/OCC NOT ASSIGNED,019,Carter,,34.203227,-97.456533,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-11609,WOODRUFF WILLIE #1,WOODRUFF WILLIE,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.21547,-97.442892,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-11610,GULLIOT E E #1,GULLIOT E E,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.202775,-97.445074,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-11611,COOPER #1,COOPER,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.211843,-97.445074,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-11612,WARD W A #1,WARD W A,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.202775,-97.440709,,,unknown,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-11612,W A WARD #1,W A WARD,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.202775,-97.440709,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-11613,NEUSTADT WALTER #6,NEUSTADT WALTER,6,OTC/OCC NOT ASSIGNED,019,Carter,,34.204589,-97.442892,,,oil,unknown,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-11614,HOSTER WYLIE #1,HOSTER WYLIE,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.197334,-97.45162,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-11615,BENCH EMMETT #1,BENCH EMMETT,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.19416,-97.45653,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -13883,12 +13883,12 @@ OK,35-019-21873,STATE PARK #23-A,STATE PARK,23-A,R2Q OPERATING LLC,019,Carter,,3
 OK,35-019-21874,LUSTER #3,LUSTER,3,DUNN'S OIL AND GAS LEASE MANAGEMENT LLC,019,Carter,,34.360396,-97.557699,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21875,LUSTER #4,LUSTER,4,DUNN'S OIL AND GAS LEASE MANAGEMENT LLC,019,Carter,,34.360789,-97.557008,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21876,MCGILL #6,MCGILL,6,WLH PRODUCTION LLC,019,Carter,,34.306621,-97.42816,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-21877,MCGILL #7,MCGILL,7,WLH PRODUCTION LLC,019,Carter,,34.306621,-97.42925,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-21878,MCGILL #8,MCGILL,8,WLH PRODUCTION LLC,019,Carter,,34.306621,-97.43034,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-21877,MCGILL #7,MCGILL,7,WLH PRODUCTION LLC,019,Carter,,34.306775,-97.429361,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-21878,MCGILL #8,MCGILL,8,WLH PRODUCTION LLC,019,Carter,,34.306785,-97.430445,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21879,HRS (C R SMITH ESTATES #7) #1-7,HRS (C R SMITH ESTATES #7),1-7,LTJ ENTERPRISES LLC,019,Carter,,34.142723,-97.318201,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21880,MONSON #35-2,MONSON,35-2,VEENKER RESOURCES INC,019,Carter,,34.076373,-97.38055,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21881,HALL-COLINE #1,HALL-COLINE,1,"L.E. JONES OPERATING, INC.",019,Carter,,34.26649,-97.392667,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-21882,MCGILL #8-A,MCGILL,8-A,WLH PRODUCTION LLC,019,Carter,,34.306693,-97.430362,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-21882,MCGILL #8-A,MCGILL,8-A,WLH PRODUCTION LLC,019,Carter,,34.306761,-97.430436,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21883,JIMY #3,JIMY,3,OTC/OCC NOT ASSIGNED,019,Carter,,34.452937,-97.501878,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21884,DRIVER #1,DRIVER,1,KINGERY DRILLING COMPANY INC,019,Carter,,34.336668,-97.253461,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21885,COSTELLO #1,COSTELLO,1,BLUE STAR ENERGY INC,019,Carter,,34.095327,-97.441571,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -13901,7 +13901,7 @@ OK,35-019-21891,HOOKS #1,HOOKS,1,OTC/OCC NOT ASSIGNED,019,Carter,,34.487513,-97.
 OK,35-019-21892,HOWARD #1-15,HOWARD,1-15,PANTHER OPERATING LLC,019,Carter,,34.119878,-97.402353,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21894,LAURENCE B #1,LAURENCE B,1,L & T DISPOSAL LLC,019,Carter,,34.141641,-97.402355,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21895,MCCRORY #4,MCCRORY,4,OTC/OCC NOT ASSIGNED,019,Carter,,34.275566,-97.397765,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-21896,MCGILL #9-A,MCGILL,9-A,WLH PRODUCTION LLC,019,Carter,,34.306621,-97.42816,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-21896,MCGILL #9-A,MCGILL,9-A,WLH PRODUCTION LLC,019,Carter,,34.305888,-97.428277,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21897,HEFNER #1,HEFNER,1,KINGERY DRILLING COMPANY INC,019,Carter,,34.273629,-97.33371,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21898,COLINE A #11,COLINE A,11,CHATHAM VICKIE R,019,Carter,,34.275908,-97.401395,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-21899,MCCAN #1-8,MCCAN,1-8,SAMEDAN OIL CORPORATION,019,Carter,,34.13797,-97.424139,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -15995,7 +15995,7 @@ OK,35-019-24313,HEWITT UNIT #22-4503,HEWITT UNIT,22-4503,SCOUT ENERGY MANAGEMENT
 OK,35-019-24314,HEWITT #22-2205,HEWITT,22-2205,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.19719,-97.39915,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24315,FEAGIN #1,FEAGIN,1,CITATION OIL & GAS CORP,019,Carter,,34.355799,-97.549956,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24316,FEAGIN #2,FEAGIN,2,CITATION OIL & GAS CORP,019,Carter,,34.354891,-97.549976,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-24317,FEAGIN #4,FEAGIN,4,CITATION OIL & GAS CORP,019,Carter,,34.355789,-97.550987,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-24317,FEAGIN #4,FEAGIN,4,TILLEY OIL INC,019,Carter,,34.355789,-97.550987,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24318,PIERCE #8-7,PIERCE,8-7,JOHNSON OIL COMPANY INC,019,Carter,,34.391716,-97.44993,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24319,PIERCE #9-7,PIERCE,9-7,JOHNSON OIL COMPANY INC,019,Carter,,34.391703,-97.451514,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24320,HEWITT UNIT #16-4903,HEWITT UNIT,16-4903,SCOUT ENERGY MANAGEMENT LLC,019,Carter,,34.20498,-97.40594,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -16323,7 +16323,7 @@ OK,35-019-24665,BRIAN #2,BRIAN,2,NUB'S WELL SERVICING INC,019,Carter,,34.351308,
 OK,35-019-24666,STARKEY #1-20,STARKEY,1-20,RJ WILLIAMS OIL & GAS LLC,019,Carter,,34.367825,-97.434175,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24667,UNIT 1 (LARIAT 1) #A1,UNIT 1 (LARIAT 1),A1,DULWORTH DON,019,Carter,,34.344588,-97.447428,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24668,L.P. GARRETT #1-A,L.P. GARRETT,1-A,NUB'S WELL SERVICING INC,019,Carter,,34.347731,-97.509155,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-24669,PEARCE #8,PEARCE,8,NUB'S WELL SERVICING INC,019,Carter,,34.339108,-97.51223,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-24669,PEARCE #8,PEARCE,8,NUB'S WELL SERVICING INC,019,Carter,,34.339108,-97.512648,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24670,SKELTON #1-2,SKELTON,1-2,BRADY ENERGY INVESTMENTS LLC,019,Carter,,34.323519,-97.27585,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24671,TUSSY DEESE UNIT #RD-4,TUSSY DEESE UNIT,RD-4,STEPHENS & JOHNSON OPERATING CO,019,Carter,,34.504367,-97.53775,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24672,TATUMS FIELD UNIT #44-21,TATUMS FIELD UNIT,44-21,CITATION OIL & GAS CORP,019,Carter,,34.460067,-97.494661,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -16357,8 +16357,8 @@ OK,35-019-24702,WILDCAT JIM UNIT #211,WILDCAT JIM UNIT,211,CITATION OIL & GAS CO
 OK,35-019-24703,WILDCAT JIM UNIT #212,WILDCAT JIM UNIT,212,CITATION OIL & GAS CORP,019,Carter,,34.392568,-97.424367,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24704,MCGUIRE #1-11,MCGUIRE,1-11,CARL E GUNGOLL EXPLORATION INC,019,Carter,,34.39509,-97.383957,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24706,FEAGIN (WIW) #11,FEAGIN (WIW),11,CITATION OIL & GAS CORP,019,Carter,,34.356741,-97.552155,,,oil,inactive,oth,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-24707,FEAGIN #15,FEAGIN,15,CITATION OIL & GAS CORP,019,Carter,,34.354486,-97.552718,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-24708,FEAGIN #14,FEAGIN,14,CITATION OIL & GAS CORP,019,Carter,,34.355341,-97.553814,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-24707,FEAGIN #15,FEAGIN,15,TILLEY OIL INC,019,Carter,,34.354486,-97.552718,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-24708,FEAGIN #14,FEAGIN,14,TILLEY OIL INC,019,Carter,,34.355341,-97.553814,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24709,FEAGIN #13,FEAGIN,13,CITATION OIL & GAS CORP,019,Carter,,34.355803,-97.552101,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24710,Q.L. #7-1,Q.L.,7-1,BILLY JUDD INVESTMENT COMPANY,019,Carter,,34.484312,-97.453304,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24711,HARRISON PITTS #4,HARRISON PITTS,4,BILLY JUDD INVESTMENT COMPANY,019,Carter,,34.317901,-97.436099,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -16393,7 +16393,7 @@ OK,35-019-24741,CHANDLER #2,CHANDLER,2,MACK ENERGY CO.,019,Carter,,34.199108,-97
 OK,35-019-24742,ARGO #6-1,ARGO,6-1,BILLY JUDD INVESTMENT COMPANY,019,Carter,,34.319289,-97.440164,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24744,BADA-BING #1-5,BADA-BING,1-5,POWELL OIL LLC,019,Carter,,34.330091,-97.438671,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24745,NORTH TATUMS SAND UNIT (SEITZ 2) #2,NORTH TATUMS SAND UNIT (SEITZ 2),2,THE DEHART COMPANY LLC,019,Carter,,34.493394,-97.462879,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-24746,LEDBETTER #8-1,LEDBETTER,8-1,AYCOX ROBERT D,019,Carter,,34.30694,-97.427203,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-24746,LEDBETTER #8-1,LEDBETTER,8-1,AYCOX ROBERT D,019,Carter,,34.306858,-97.427175,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24747,KNIGHT #12-1,KNIGHT,12-1,LEWIS OIL OPERATIONS LLC,019,Carter,,34.312142,-97.352815,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24748,BADA-BANG #1-5,BADA-BANG,1-5,POWELL OIL LLC,019,Carter,,34.331612,-97.438628,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-24749,JUDY #1,JUDY,1,NUB'S WELL SERVICING INC,019,Carter,,34.351024,-97.45219,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -17347,15 +17347,15 @@ OK,35-019-25780,BROOKS #22,BROOKS,22,KODIAK OIL & GAS INC,019,Carter,,34.360367,
 OK,35-019-25781,POSTOAK #1-34H35,POSTOAK,1-34H35,XTO ENERGY INC,019,Carter,,34.170405,-96.971611,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25782,KIDD #1-3H,KIDD,1-3H,XTO ENERGY INC,019,Carter,,34.231269,-97.073616,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25783,OTEY #1-34H27,OTEY,1-34H27,XTO ENERGY INC,019,Carter,,34.259082,-97.07764,,,gas,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-25784,FEAGIN #17,FEAGIN,17,CITATION OIL & GAS CORP,019,Carter,,34.354865,-97.551861,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-25785,FEAGIN #19,FEAGIN,19,CITATION OIL & GAS CORP,019,Carter,,34.356282,-97.550041,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-25784,FEAGIN #17,FEAGIN,17,TILLEY OIL INC,019,Carter,,34.354865,-97.551861,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-25785,FEAGIN #19,FEAGIN,19,TILLEY OIL INC,019,Carter,,34.356282,-97.550041,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25786,WHITNEY #29-9,WHITNEY,29-9,BILLY JUDD INVESTMENT COMPANY,019,Carter,,34.446546,-97.439189,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25787,WHITNEY #30-4,WHITNEY,30-4,BILLY JUDD INVESTMENT COMPANY,019,Carter,,34.447405,-97.441385,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25788,WHITNEY #30-3,WHITNEY,30-3,BILLY JUDD INVESTMENT COMPANY,019,Carter,,34.446467,-97.443085,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25789,LUMBERMAN #1-1H2R,LUMBERMAN,1-1H2R,XTO ENERGY INC,019,Carter,,34.318872,-97.054396,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25790,DWIGHT #1-26,DWIGHT,1-26,"L.E. JONES OPERATING, INC.",019,Carter,,34.09914,-97.27051,,,oil,temp_abandoned,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25791,JOHN SCOTT #12,JOHN SCOTT,12,GRAYHORSE OPERATING INC,019,Carter,,34.393154,-97.53911,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-019-25792,FEAGIN #18,FEAGIN,18,CITATION OIL & GAS CORP,019,Carter,,34.356198,-97.551819,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-019-25792,FEAGIN #18,FEAGIN,18,TILLEY OIL INC,019,Carter,,34.356198,-97.551819,,,injection,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25797,HIGGINS #6,HIGGINS,6,LEWIS OIL OPERATIONS LLC,019,Carter,,34.38065,-97.415496,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25798,HIGGINS #5,HIGGINS,5,LEWIS OIL OPERATIONS LLC,019,Carter,,34.379854,-97.414976,,,oil,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-019-25800,MELTON #4-19H18,MELTON,4-19H18,XTO ENERGY INC,019,Carter,,34.287871,-97.033274,,,oil,active,well,,,,,,,1,Oklahoma Corporation Commission (RBDMS),0

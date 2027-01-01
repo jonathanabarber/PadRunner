@@ -1010,7 +1010,7 @@ OK,35-035-21339,SWINSON-HARTLEY #36,SWINSON-HARTLEY,36,OTC/OCC NOT ASSIGNED,035,
 OK,35-035-21340,WALTER E. SPEARS #1,WALTER E. SPEARS,1,TENNECO OIL COMPANY,035,Craig,,36.894189,-95.3046,,,oil,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21341,HEAVEN'S GATE #1,HEAVEN'S GATE,1,L K PETROLEUM CORPORATION,035,Craig,,36.889116,-95.388523,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21342,MORROW #83-7,MORROW,83-7,RIVER ROCK OPERATING LLC,035,Craig,,36.992642,-95.39119,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21344,MORROW #83-11,MORROW,83-11,JUBILEE EXPLORATION LLC,035,Craig,,36.987232,-95.391199,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21344,MORROW #83-11,MORROW,83-11,JUBILEE EXPLORATION LLC,035,Craig,,36.987232,-95.391199,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21345,L. REXWINKLE #4,L. REXWINKLE,4,RIVER ROCK OPERATING LLC,035,Craig,,36.967909,-95.405829,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21346,VERNON ROSSON #2-17,VERNON ROSSON,2-17,RIVER ROCK OPERATING LLC,035,Craig,,36.987979,-95.373927,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21347,RICKY WOOD #1-17,RICKY WOOD,1-17,RIVER ROCK OPERATING LLC,035,Craig,,36.997202,-95.3833,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1032,14 +1032,14 @@ OK,35-035-21371,GROVER #1-31,GROVER,1-31,ASHLOCK RESOURCES LLC,035,Craig,,36.945
 OK,35-035-21372,JONES #1-15,JONES,1-15,RIVER ROCK OPERATING LLC,035,Craig,,36.989095,-95.34829,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21373,HILL #1-20,HILL,1-20,RIVER ROCK OPERATING LLC,035,Craig,,36.984381,-95.382941,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21374,REXWINKLE #1-15,REXWINKLE,1-15,RIVER ROCK OPERATING LLC,035,Craig,,36.995892,-95.34886,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21375,WOOD #1-21,WOOD,1-21,JUBILEE EXPLORATION LLC,035,Craig,,36.985139,-95.36636,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21376,E. HILL #1-16,E. HILL,1-16,JUBILEE EXPLORATION LLC,035,Craig,,36.991647,-95.369395,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21375,WOOD #1-21,WOOD,1-21,JUBILEE EXPLORATION LLC,035,Craig,,36.985139,-95.36636,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21376,E. HILL #1-16,E. HILL,1-16,JUBILEE EXPLORATION LLC,035,Craig,,36.991647,-95.369395,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21377,CARNEY #1-32,CARNEY,1-32,POSTROCK MIDCONTINENT PRODUCTION LLC,035,Craig,,36.945995,-95.3816,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21378,KIRKPATRICK #1-29,KIRKPATRICK,1-29,RIVER ROCK OPERATING LLC,035,Craig,,36.963772,-95.379703,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21379,KIRKPATRICK #1-31,KIRKPATRICK,1-31,JUBILEE EXPLORATION LLC,035,Craig,,36.956582,-95.39023,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21379,KIRKPATRICK #1-31,KIRKPATRICK,1-31,JUBILEE EXPLORATION LLC,035,Craig,,36.956582,-95.39023,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21380,HORSEHEAD RANCH #1-3,HORSEHEAD RANCH,1-3,DAVIS OPERATING COMPANY,035,Craig,,36.934003,-95.37671,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21381,KIRKPATRICK #1-28,KIRKPATRICK,1-28,POSTROCK MIDCONTINENT PRODUCTION LLC,035,Craig,,36.962788,-95.36974,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21382,DEAN COOPER #1-23,DEAN COOPER,1-23,JUBILEE EXPLORATION LLC,035,Craig,,36.978147,-95.334569,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21382,DEAN COOPER #1-23,DEAN COOPER,1-23,JUBILEE EXPLORATION LLC,035,Craig,,36.978147,-95.334569,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21383,D. COOPER #1-22,D. COOPER,1-22,RIVER ROCK OPERATING LLC,035,Craig,,36.982298,-95.34321,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21384,MAXSON #1-26,MAXSON,1-26,RIVER ROCK OPERATING LLC,035,Craig,,36.970614,-95.333753,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21385,EVANS #1-27,EVANS,1-27,RIVER ROCK OPERATING LLC,035,Craig,,36.967559,-95.34264,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1047,9 +1047,9 @@ OK,35-035-21386,H. LAYTON #1-26,H. LAYTON,1-26,STP CHEROKEE INC,035,Craig,,36.96
 OK,35-035-21387,T. LAYTON #1-26,T. LAYTON,1-26,RIVER ROCK OPERATING LLC,035,Craig,,36.960112,-95.33474,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21388,KELLEY #1-33,KELLEY,1-33,Y&K SERVICES LLC,035,Craig,,36.955303,-95.358862,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21389,SEABOLT #1-35,SEABOLT,1-35,STP CHEROKEE INC,035,Craig,,36.955128,-95.330785,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21390,KIRKPATRICK #1-32,KIRKPATRICK,1-32,JUBILEE EXPLORATION LLC,035,Craig,,36.955075,-95.373692,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21391,KIRKPATRICK #1-33,KIRKPATRICK,1-33,JUBILEE EXPLORATION LLC,035,Craig,,36.956357,-95.363879,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21392,AHRING #1-35,AHRING,1-35,JUBILEE EXPLORATION LLC,035,Craig,,36.949648,-95.318362,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21390,KIRKPATRICK #1-32,KIRKPATRICK,1-32,JUBILEE EXPLORATION LLC,035,Craig,,36.955075,-95.373692,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21391,KIRKPATRICK #1-33,KIRKPATRICK,1-33,JUBILEE EXPLORATION LLC,035,Craig,,36.956357,-95.363879,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21392,AHRING #1-35,AHRING,1-35,JUBILEE EXPLORATION LLC,035,Craig,,36.949648,-95.318362,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21393,CASH #1-28,CASH,1-28,RIVER ROCK OPERATING LLC,035,Craig,,36.960755,-95.354254,,,swd,active,swd,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21394,KIRKPATRICK #1-20,KIRKPATRICK,1-20,RIVER ROCK OPERATING LLC,035,Craig,,36.972732,-95.37313,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21395,SWINSON #1-1,SWINSON,1-1,PRAIRIE METHANE GAS PROD LLC,035,Craig,,36.944012,-95.325985,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1059,7 +1059,7 @@ OK,35-035-21398,STANLEY COOPER #1-14,STANLEY COOPER,1-14,STP CHEROKEE INC,035,Cr
 OK,35-035-21399,CARY #1-21,CARY,1-21,RIVER ROCK OPERATING LLC,035,Craig,,36.97729,-95.36071,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21400,CARY #1-28,CARY,1-28,RIVER ROCK OPERATING LLC,035,Craig,,36.970945,-95.3641,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21401,GROSS #1-22,GROSS,1-22,RIVER ROCK OPERATING LLC,035,Craig,,36.976407,-95.34377,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21402,GROSS #2-22,GROSS,2-22,JUBILEE EXPLORATION LLC,035,Craig,,36.976573,-95.353115,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21402,GROSS #2-22,GROSS,2-22,JUBILEE EXPLORATION LLC,035,Craig,,36.976573,-95.353115,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21403,FOISTER #1-22,FOISTER,1-22,POSTROCK MIDCONTINENT PRODUCTION LLC,035,Craig,,36.983656,-95.35281,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21404,GROSS #1-27,GROSS,1-27,RIVER ROCK OPERATING LLC,035,Craig,,36.970515,-95.35224,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21405,WRIGHT #1-16,WRIGHT,1-16,RIVER ROCK OPERATING LLC,035,Craig,,36.99759,-95.355394,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1073,22 +1073,22 @@ OK,35-035-21413,HILL #2-16,HILL,2-16,RIVER ROCK OPERATING LLC,035,Craig,,36.9988
 OK,35-035-21414,HILL #3-16,HILL,3-16,RIVER ROCK OPERATING LLC,035,Craig,,36.994,-95.36354,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21415,CASH #3-28,CASH,3-28,RIVER ROCK OPERATING LLC,035,Craig,,36.958257,-95.35789,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21416,WOOD #1-19,WOOD,1-19,RIVER ROCK OPERATING LLC,035,Craig,,36.983586,-95.391877,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21417,CRUCE #1-20,CRUCE,1-20,JUBILEE EXPLORATION LLC,035,Craig,,36.975467,-95.381151,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21417,CRUCE #1-20,CRUCE,1-20,JUBILEE EXPLORATION LLC,035,Craig,,36.975467,-95.381151,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21418,MAXSON #2-24,MAXSON,2-24,RIVER ROCK OPERATING LLC,035,Craig,,36.972687,-95.309511,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21419,KIRKPATRICK #2-32,KIRKPATRICK,2-32,JUBILEE EXPLORATION LLC,035,Craig,,36.955404,-95.382962,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21419,KIRKPATRICK #2-32,KIRKPATRICK,2-32,JUBILEE EXPLORATION LLC,035,Craig,,36.955404,-95.382962,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21420,MAXSON #1-24,MAXSON,1-24,RIVER ROCK OPERATING LLC,035,Craig,,36.979954,-95.309554,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21421,KIRKPATRICK #2-29,KIRKPATRICK,2-29,RIVER ROCK OPERATING LLC,035,Craig,,36.960496,-95.38386,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21422,MORROW #4-18,MORROW,4-18,JUBILEE EXPLORATION LLC,035,Craig,,36.991296,-95.391703,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21423,WOOD #2-21,WOOD,2-21,JUBILEE EXPLORATION LLC,035,Craig,,36.979451,-95.367283,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21422,MORROW #4-18,MORROW,4-18,JUBILEE EXPLORATION LLC,035,Craig,,36.991296,-95.391703,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21423,WOOD #2-21,WOOD,2-21,JUBILEE EXPLORATION LLC,035,Craig,,36.979451,-95.367283,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21424,WOOD #1-27,WOOD,1-27,RIVER ROCK OPERATING LLC,035,Craig,,36.961905,-95.34829,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21425,STINE #1-13,STINE,1-13,JUBILEE EXPLORATION LLC,035,Craig,,36.988136,-95.306284,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21425,STINE #1-13,STINE,1-13,JUBILEE EXPLORATION LLC,035,Craig,,36.988136,-95.306284,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21426,STINE #1-19,STINE,1-19,QUEST CHEROKEE LLC,035,Craig,,36.980991,-95.297482,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21427,STINE #3-19,STINE,3-19,QUEST CHEROKEE LLC,035,Craig,,36.97374,-95.297482,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21428,STINE #4-19,STINE,4-19,JUBILEE EXPLORATION LLC,035,Craig,,36.988138,-95.306281,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21429,NUNNALLEE #1-30,NUNNALLEE,1-30,JUBILEE EXPLORATION LLC,035,Craig,,36.966415,-95.292928,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21428,STINE #4-19,STINE,4-19,JUBILEE EXPLORATION LLC,035,Craig,,36.988138,-95.306281,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21429,NUNNALLEE #1-30,NUNNALLEE,1-30,JUBILEE EXPLORATION LLC,035,Craig,,36.966415,-95.292928,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21430,NUNNALLEE #3-30,NUNNALLEE,3-30,STP CHEROKEE INC,035,Craig,,36.95924,-95.288445,,,unknown,dry,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21431,CRUCE #2-20,CRUCE,2-20,JUBILEE EXPLORATION LLC,035,Craig,,36.973105,-95.384701,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21432,WOOD #1-20,WOOD,1-20,JUBILEE EXPLORATION LLC,035,Craig,,36.979928,-95.388613,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21431,CRUCE #2-20,CRUCE,2-20,JUBILEE EXPLORATION LLC,035,Craig,,36.973105,-95.384701,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21432,WOOD #1-20,WOOD,1-20,JUBILEE EXPLORATION LLC,035,Craig,,36.979928,-95.388613,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21433,KIMREY #1-27,KIMREY,1-27,Y&K SERVICES LLC,035,Craig,,36.959925,-95.352626,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21434,RHODES #1-21,RHODES,1-21,Y&K SERVICES LLC,035,Craig,,36.984569,-95.3547,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21435,RHODES #2-21,RHODES,2-21,Y&K SERVICES LLC,035,Craig,,36.976174,-95.354749,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1100,12 +1100,12 @@ OK,35-035-21440,GOODWIN (VAN NICE) #1-8,GOODWIN (VAN NICE),1-8,ASHLOCK RESOURCES
 OK,35-035-21441,MCATEE #1-25,MCATEE,1-25,ASHLOCK RESOURCES LLC,035,Craig,,36.958114,-95.300639,,,unknown,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21442,NUNNALEE #1-32,NUNNALEE,1-32,DAVIS OPERATING COMPANY,035,Craig,,36.946537,-95.277089,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21443,OLSON #1-16,OLSON,1-16,FEELEY RANCH LLC,035,Craig,,36.987069,-95.358226,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21444,ROSSON #1-20,ROSSON,1-20,JUBILEE EXPLORATION LLC,035,Craig,,36.980287,-95.374379,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21444,ROSSON #1-20,ROSSON,1-20,JUBILEE EXPLORATION LLC,035,Craig,,36.980287,-95.374379,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21445,OLSON #1-21,OLSON,1-21,POSTROCK MIDCONTINENT PRODUCTION LLC,035,Craig,,36.980009,-95.35958,,,unknown,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21446,CASH #4-28,CASH,4-28,RIVER ROCK OPERATING LLC,035,Craig,,36.966867,-95.35563,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21447,KIRKPATRICK #3-29,KIRKPATRICK,3-29,RIVER ROCK OPERATING LLC,035,Craig,,36.964236,-95.386102,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21448,MAXSON #1-14,MAXSON,1-14,QUEST CHEROKEE LLC,035,Craig,,36.992741,-95.32119,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21449,MAXSON #1-23,MAXSON,1-23,JUBILEE EXPLORATION LLC,035,Craig,,36.982003,-95.321361,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21449,MAXSON #1-23,MAXSON,1-23,JUBILEE EXPLORATION LLC,035,Craig,,36.982003,-95.321361,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21450,BUFORD RANCH #1-3,BUFORD RANCH,1-3,DAVIS OPERATING COMPANY,035,Craig,,36.858406,-95.26065,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21451,BUFORD RANCH #1-33,BUFORD RANCH,1-33,DAVIS OPERATING COMPANY,035,Craig,,36.872901,-95.270214,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21452,BUFORD RANCH #1-34,BUFORD RANCH,1-34,DAVIS OPERATING COMPANY,035,Craig,,36.872908,-95.25219,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
@@ -1125,8 +1125,8 @@ OK,35-035-21466,KELLEY #2-33,KELLEY,2-33,ASHLOCK RESOURCES LLC,035,Craig,,36.950
 OK,35-035-21467,GORDON #1-34,GORDON,1-34,ASHLOCK RESOURCES LLC,035,Craig,,36.956799,-95.345246,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21468,BEST #1-19,BEST,1-19,RIVER ROCK OPERATING LLC,035,Craig,,36.97367,-95.39063,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21469,KIRKPATRICK #3-32,KIRKPATRICK,3-32,RIVER ROCK OPERATING LLC,035,Craig,,36.951434,-95.37256,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21470,KIRKPATRICK #2-33,KIRKPATRICK,2-33,JUBILEE EXPLORATION LLC,035,Craig,,36.953288,-95.366358,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
-OK,35-035-21471,REXWINKLE #2-15,REXWINKLE,2-15,JUBILEE EXPLORATION LLC,035,Craig,,36.992138,-95.343046,,,gas,inactive,orphan,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21470,KIRKPATRICK #2-33,KIRKPATRICK,2-33,JUBILEE EXPLORATION LLC,035,Craig,,36.953288,-95.366358,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
+OK,35-035-21471,REXWINKLE #2-15,REXWINKLE,2-15,JUBILEE EXPLORATION LLC,035,Craig,,36.992138,-95.343046,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21472,OLSON #2-16,OLSON,2-16,FEELEY RANCH LLC,035,Craig,,36.992517,-95.354833,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21473,KIRKPATRICK #4-29,KIRKPATRICK,4-29,RIVER ROCK OPERATING LLC,035,Craig,,36.966841,-95.37539,,,gas,plugged,plug,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
 OK,35-035-21474,MCATEE #2-25,MCATEE,2-25,Y&K SERVICES LLC,035,Craig,,36.969981,-95.309641,,,gas,active,well,,,,,,,0,Oklahoma Corporation Commission (RBDMS),0
