@@ -63,7 +63,7 @@ TX,42-087-00150,SMITH -X- #3,SMITH -X-,3,BCE-MACH III LLC,087,Collingsworth,"PAN
 TX,42-087-00151,SMITH #4,SMITH,4,BCE-MACH III LLC,087,Collingsworth,"PANHANDLE, EAST",35.1288,-100.26057,,,unknown,dry,plug,,,,1958-01,,1903,0,RRC well layers + Statewide API data,0
 TX,42-087-00152,SMITH -B- #4,SMITH -B-,4,BCE-MACH III LLC,087,Collingsworth,"PANHANDLE, EAST",35.12305,-100.26854,,,gas,active,well,,,,1957-11,,1793,0,RRC well layers + Statewide API data,0
 TX,42-087-00158,WATTENBARGER A #3,WATTENBARGER A,3,EL PASO NATURAL GAS COMPANY,087,Collingsworth,"PANHANDLE, EAST",35.14196,-100.15314,,,oil_gas,active,well,,,,1957-11,,1958,0,RRC well layers + Statewide API data,0
-TX,42-087-00160,WATTENBARGER -A- #4,WATTENBARGER -A-,4,BCE-MACH III LLC,087,Collingsworth,"PANHANDLE, EAST",35.1408,-100.16259,,,oil_gas,active,well,,,,1957-02,,2013,0,RRC well layers + Statewide API data,0
+TX,42-087-00160,WATTENBARGER -A- #4,WATTENBARGER -A-,4,GRUY PETROLEUM MANAGEMENT CO.,087,Collingsworth,PANHANDLE COLLINGSWORTH COUNTY,35.1408,-100.16259,,,oil_gas,active,well,,,,1957-02,,2013,0,RRC well layers + Statewide API data,0
 TX,42-087-00162,WILLIAMS -E- #1,WILLIAMS -E-,1,MERIDIAN OIL INC.,087,Collingsworth,"PANHANDLE, EAST",35.14181,-100.34699,,,gas,plugged,plug,,,,1957-11,1995-08,1994,0,RRC well layers + Statewide API data,0
 TX,42-087-00164,ONEIL -B- #1,ONEIL -B-,1,BCE-MACH III LLC,087,Collingsworth,"PANHANDLE, EAST",35.13525,-100.29283,,,gas,active,well,,,,1957-11,,1943,0,RRC well layers + Statewide API data,0
 TX,42-087-00168,ONEIL #3,ONEIL,3,MERIDIAN OIL INC.,087,Collingsworth,"PANHANDLE, EAST",35.14862,-100.29446,,,gas,plugged,plug,,,,1958-05,1994-05,2120,0,RRC well layers + Statewide API data,0
@@ -102,7 +102,7 @@ TX,42-087-00253,BAXTER -A- #2,BAXTER -A-,2,BCE-MACH III LLC,087,Collingsworth,"P
 TX,42-087-00256,BAXTER #4,BAXTER,4,MERIDIAN OIL INC.,087,Collingsworth,"PANHANDLE, EAST",35.12027,-100.30411,,,gas,plugged,plug,,,,1958-02,1989-12,2145,0,RRC well layers + Statewide API data,0
 TX,42-087-00257,BAXTER -A- #4,BAXTER -A-,4,BCE-MACH III LLC,087,Collingsworth,"PANHANDLE, EAST",35.11909,-100.28728,,,gas,active,well,,,,,,2011,0,RRC well layers + Statewide API data,0
 TX,42-087-00277,HENDERSON #1,HENDERSON,1,MERIDIAN OIL INC.,087,Collingsworth,"PANHANDLE, EAST",35.09479,-100.26896,,,gas,plugged,plug,,,,1959-04,1989-12,2072,0,RRC well layers + Statewide API data,0
-TX,42-087-00282,,,H 1A,MERIDIAN OIL INC.,087,Collingsworth,,35.17493,-100.08552,,,gas,plugged,plug,,,,,1969-11,2151,0,RRC well layers + Statewide API data,0
+TX,42-087-00282,BELL #H 1A,BELL,H 1A,EL PASO NATURAL GAS COMPANY,087,Collingsworth,"PANHANDLE, EAST",35.17493,-100.08552,,,gas,plugged,plug,,,,,1969-11,2151,0,RRC well layers + Statewide API data,0
 TX,42-087-00283,,,14,,087,Collingsworth,,35.17029,-100.08559,,,gas,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-087-00284,BELL #1,BELL,1,"HARVARD PETROLEUM COMPANY, LLC",087,Collingsworth,PANHANDLE COLLINGSWORTH COUNTY,35.17458,-100.09408,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-087-00289,BELL #1D,BELL,1D,"HARVARD PETROLEUM COMPANY, LLC",087,Collingsworth,PANHANDLE COLLINGSWORTH COUNTY,35.17759,-100.09326,,,gas,plugged,plug,,,,1963-07,1992-04,490,0,RRC well layers + Statewide API data,0
@@ -205,7 +205,7 @@ TX,42-087-00637,LAYCOCK #A 5,LAYCOCK,A 5,MERIDIAN OIL INC.,087,Collingsworth,"PA
 TX,42-087-00639,SMITH A #1,SMITH A,1,MERIDIAN OIL INC.,087,Collingsworth,"PANHANDLE, EAST",35.12137,-100.27773,,,gas,plugged,plug,,,,1954-04,1987-05,1846,0,RRC well layers + Statewide API data,0
 TX,42-087-00644,BEDNORZ #1,BEDNORZ,1,MERIDIAN OIL INC.,087,Collingsworth,"PANHANDLE, EAST",35.13561,-100.33066,,,gas,plugged,plug,,,,1954-05,1989-12,1975,0,RRC well layers + Statewide API data,0
 TX,42-087-00645,MASSEY #A 1,MASSEY,A 1,MERIDIAN OIL INC.,087,Collingsworth,"PANHANDLE, EAST",35.13561,-100.3125,,,gas,plugged,plug,,,,1954-03,1989-12,1945,0,RRC well layers + Statewide API data,0
-TX,42-087-00646,BELL #D 5,BELL,D 5,EL PASO NATURAL GAS COMPANY,087,Collingsworth,"PANHANDLE, EAST",35.16739,-100.10305,,,oil_gas,plugged,plug,,,,1966-07,1990-12,2231,0,RRC well layers + Statewide API data,0
+TX,42-087-00646,BELL #5D,BELL,5D,GRUY PETROLEUM MANAGEMENT CO.,087,Collingsworth,PANHANDLE COLLINGSWORTH COUNTY,35.16739,-100.10305,,,oil_gas,plugged,plug,,,,1966-07,1990-12,2231,0,RRC well layers + Statewide API data,0
 TX,42-087-00648,NICHOLS #1,NICHOLS,1,MERIDIAN OIL INC.,087,Collingsworth,"PANHANDLE, EAST",35.15743,-100.27712,,,gas,plugged,plug,,,,1954-06,1990-02,1914,0,RRC well layers + Statewide API data,0
 TX,42-087-00649,MCDOWELL #3,MCDOWELL,3,MERIDIAN OIL INC.,087,Collingsworth,"PANHANDLE, EAST",35.13219,-100.38811,,,gas,plugged,plug,,,,1957-12,1990-12,2330,0,RRC well layers + Statewide API data,0
 TX,42-087-00650,NICHOLSON #E 1,NICHOLSON,E 1,MERIDIAN OIL INC.,087,Collingsworth,"PANHANDLE, EAST",35.18004,-100.13209,,,gas,plugged,plug,,,,1951-12,1990-12,2154,0,RRC well layers + Statewide API data,0
@@ -271,7 +271,7 @@ TX,42-087-30132,HILL #1,HILL,1,WHEELER OIL CO. (A),087,Collingsworth,"PANHANDLE,
 TX,42-087-30133,"WISCHKAEMPER, EDGAR #1 E","WISCHKAEMPER, EDGAR",1 E,"WISCHKAEMPER, KENNETH",087,Collingsworth,"PANHANDLE, EAST",35.10891,-100.19218,,,gas,active,well,,,,1979-09,,2200,0,RRC well layers + Statewide API data,0
 TX,42-087-30135,LUTES A #1,LUTES A,1,"HOUTCHENS, D. D.",087,Collingsworth,,35.11675,-100.17478,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
 TX,42-087-30136,"WISCHKAEMPER, EDGAR #1","WISCHKAEMPER, EDGAR",1,"RENEAU, JAMES SEED CO.",087,Collingsworth,"PANHANDLE, EAST",35.1019,-100.18334,,,unknown,plugged,plug,,,,1983-01,2018-03,2268,0,RRC well layers + Statewide API data,0
-TX,42-087-30137,"HAWKINS, WM. G. #1","HAWKINS, WM. G.",1,STINE-HAWKINS,087,Collingsworth,"PANHANDLE, EAST",35.16504,-100.41879,,,unknown,permit,well,,,,1980-08,,2285,0,RRC well layers + Statewide API data,0
+TX,42-087-30137,"HAWKINS, WM. G. #1","HAWKINS, WM. G.",1,"COPET, INC.",087,Collingsworth,"PANHANDLE, EAST",35.16504,-100.41879,,,unknown,permit,well,,,,1980-08,,2285,0,RRC well layers + Statewide API data,0
 TX,42-087-30138,"BREEDING, J. C. #1","BREEDING, J. C.",1,6A PRODUCTION,087,Collingsworth,"PANHANDLE, EAST",35.13337,-100.35959,,,gas,active,well,,,,1980-01,,2306,0,RRC well layers + Statewide API data,0
 TX,42-087-30142,"LUTES ""D"" #1","LUTES ""D""",1,THOMPSON PIPE & SUPPLY,087,Collingsworth,PANHANDLE COLLINGSWORTH COUNTY,35.11697,-100.15692,,,oil,plugged,plug,,,,1980-10,1990-12,2275,0,RRC well layers + Statewide API data,0
 TX,42-087-30143,"LUTES ""C"" #1","LUTES ""C""",1,THOMPSON PIPE & SUPPLY,087,Collingsworth,PANHANDLE COLLINGSWORTH COUNTY,35.11689,-100.16576,,,oil,plugged,plug,,,,1980-05,1988-04,2060,0,RRC well layers + Statewide API data,0

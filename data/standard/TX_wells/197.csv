@@ -4,8 +4,8 @@ TX,42-197-00020,TAYLOR #1,TAYLOR,1,BRIDGER OIL INC.,197,Hardeman,"QUANAH, SW. (C
 TX,42-197-00021,TAYLOR #2,TAYLOR,2,BRIDGER OIL INC.,197,Hardeman,"QUANAH, SW. (CHAPPEL)",34.28096,-99.79844,,,unknown,plugged,plug,,,,,1986-01,2203,0,RRC well layers + Statewide API data,0
 TX,42-197-00022,THRASH #1,THRASH,1,"SUTHERLAND ENERGY CO., LLC",197,Hardeman,THRASH (PALO PINTO),34.37968,-99.57054,,,oil,active,well,,,,2020-01,,9205,0,RRC well layers + Statewide API data,0
 TX,42-197-00031,SELF #1,SELF,1,"FARREX, INC.",197,Hardeman,,34.31226,-99.53267,,,oil,plugged,plug,,,,,,8500,0,RRC well layers + Statewide API data,0
-TX,42-197-00032,SELF #2 U,SELF,2 U,FARRELL OIL COMPANY,197,Hardeman,CHILLICOTHE (MEGARGLE),34.31096,-99.52897,,,oil,plugged,plug,,,,,1996-02,5350,0,RRC well layers + Statewide API data,0
-TX,42-197-00041,"BERRY, M. K. #1 U","BERRY, M. K.",1 U,COBRA OIL & GAS CORPORATION,197,Hardeman,BERRY (PALO PINTO),34.22374,-99.483,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-197-00032,SELF #2 L,SELF,2 L,FARRELL OIL COMPANY,197,Hardeman,CHILLICOTHE (CANYON 5220),34.31096,-99.52897,,,oil,plugged,plug,,,,,1996-02,5350,0,RRC well layers + Statewide API data,0
+TX,42-197-00041,"BERRY, M. K. #1 L","BERRY, M. K.",1 L,COBRA OIL & GAS CORPORATION,197,Hardeman,BERRY (MISS.),34.22374,-99.483,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-00044,,,1,,197,Hardeman,,34.21882,-99.48657,,,unknown,plugged,plug,,,,,1996-10,8594,0,RRC well layers + Statewide API data,0
 TX,42-197-00053,TABOR #1,TABOR,1,KADANE CORPORATION,197,Hardeman,"CHILLICOTHE, N. (MISS.)",34.19597,-99.51422,,,oil,plugged,plug,,,,1965-01,2017-02,8360,0,RRC well layers + Statewide API data,0
 TX,42-197-00081,"MCGOWAN, ELIZABETH ""A"" #1","MCGOWAN, ELIZABETH ""A""",1,AKINS OIL COMPANY,197,Hardeman,QUANAH,34.34635,-99.71261,,,oil,plugged,plug,,,,,1996-03,5876,0,RRC well layers + Statewide API data,0
@@ -14,7 +14,7 @@ TX,42-197-00085,ALLRED-EVANS HEIRS #2076,ALLRED-EVANS HEIRS,2076,"HARCO LAND, IN
 TX,42-197-00090,"HAYNES, M. #1","HAYNES, M.",1,PERKINS-PROTHRO COMPANY,197,Hardeman,"CHILLICOTHE, NE. (CONGL)",34.35315,-99.50783,,,oil,plugged,plug,,,,1978-12,1980-01,8969,0,RRC well layers + Statewide API data,0
 TX,42-197-00097,BROOKS #1,BROOKS,1,ARGONAUT ENERGY CORPORATION,197,Hardeman,BROOKS (CHAPPEL),34.32685,-99.70755,,,oil,active,well,,,,,,8791,0,RRC well layers + Statewide API data,0
 TX,42-197-00102,WEST TEXAS UTILITIES #1,WEST TEXAS UTILITIES,1,ARGONAUT ENERGY CORPORATION,197,Hardeman,CONLEY (MISS.),34.24736,-99.67045,,,oil,plugged,plug,,,,1981-05,1988-06,8300,0,RRC well layers + Statewide API data,0
-TX,42-197-00108,MINSHEW UNIT #1,MINSHEW UNIT,1,"TRIO OPERATING COMPANY, INC.",197,Hardeman,QUANAH (CHAPPEL 8295),34.28228,-99.74585,,,oil,plugged,plug,,,,,2000-01,8857,0,RRC well layers + Statewide API data,0
+TX,42-197-00108,MINSHEW UNIT #1,MINSHEW UNIT,1,CORDA CORPORATION,197,Hardeman,QUANAH (CHAPPEL 8295),34.28228,-99.74585,,,oil,plugged,plug,,,,,2000-01,8857,0,RRC well layers + Statewide API data,0
 TX,42-197-00132,"MCNABB, F.H. #3","MCNABB, F.H.",3,LEWIS OPERATING COMPANY,197,Hardeman,F. H. MCNABB (MISS),34.34537,-99.59937,,,injection,plugged,plug,,,,1991-02,2019-08,3016,0,RRC well layers + Statewide API data,0
 TX,42-197-00133,HURST UNIT #6,HURST UNIT,6,"ASSENT ENERGY PARTNERS, LLC",197,Hardeman,ROCKVIEW (CHAPPEL),34.16833,-99.70416,34.17082,-99.70231,oil,active,well,,,,2003-02,,,1,RRC well layers + Statewide API data,0
 TX,42-197-00157,CONLEY -A- #1,CONLEY -A-,1,ZARVONA ENERGY LLC,197,Hardeman,CONLEY (MISS.),34.2372,-99.63968,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
@@ -22,24 +22,24 @@ TX,42-197-00162,"CONLEY, C. G. #1","CONLEY, C. G.",1,"PWR OPERATING, LLC",197,Ha
 TX,42-197-00164,"CONLEY, C. G. #3","CONLEY, C. G.",3,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24646,-99.6417,,,oil,active,well,,,,2024-06,,8081,0,RRC well layers + Statewide API data,1
 TX,42-197-00165,"CONLEY, C. G. #4","CONLEY, C. G.",4,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24329,-99.64691,,,oil,active,well,,,,1997-01,,8097,0,RRC well layers + Statewide API data,0
 TX,42-197-00166,"CONLEY, C. G. #5 U","CONLEY, C. G.",5 U,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.25233,-99.64476,,,oil,plugged,plug,,,,1982-05,1987-11,9307,0,RRC well layers + Statewide API data,0
-TX,42-197-00167,"CONLEY, C. G. #6 U","CONLEY, C. G.",6 U,"PWR OPERATING, LLC",197,Hardeman,CONLEY (PALO PINTO),34.24237,-99.64056,,,oil,active,well,,,,1984-03,,8222,0,RRC well layers + Statewide API data,0
+TX,42-197-00167,"CONLEY, C. G. #6","CONLEY, C. G.",6,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24237,-99.64056,,,oil,active,well,,,,1984-03,,8222,0,RRC well layers + Statewide API data,0
 TX,42-197-00168,"CONLEY, C. G. #7","CONLEY, C. G.",7,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24821,-99.64097,,,oil,plugged,plug,,,,1976-04,2015-01,8234,0,RRC well layers + Statewide API data,0
-TX,42-197-00169,"CONLEY, C. G. #8 L","CONLEY, C. G.",8 L,"PWR OPERATING, LLC",197,Hardeman,CONLEY (ELLENBURGER),34.25123,-99.63876,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-197-00169,"CONLEY, C. G. #8 U","CONLEY, C. G.",8 U,"PWR OPERATING, LLC",197,Hardeman,CONLEY (PALO PINTO),34.25123,-99.63876,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-00170,"CONLEY, C. G. #9","CONLEY, C. G.",9,"PWR OPERATING, LLC",197,Hardeman,CONLEY (ELLENBURGER),34.24007,-99.63216,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
-TX,42-197-00171,"CONLEY, C. G. #10 L","CONLEY, C. G.",10 L,"ECHO PRODUCTION, INC.",197,Hardeman,CONLEY (OSAGE),34.24469,-99.64577,,,oil,plugged,plug,,,,,1975-04,8226,0,RRC well layers + Statewide API data,0
+TX,42-197-00171,"CONLEY, C. G. #10 U","CONLEY, C. G.",10 U,"PWR OPERATING, LLC",197,Hardeman,CONLEY (PALO PINTO),34.24469,-99.64577,,,oil,plugged,plug,,,,,1975-04,8226,0,RRC well layers + Statewide API data,0
 TX,42-197-00172,"CONLEY, C. G. #11","CONLEY, C. G.",11,"PWR OPERATING, LLC",197,Hardeman,CONLEY (PALO PINTO),34.24363,-99.63608,,,injection,active,swd,,,,2012-02,,8232,0,RRC well layers + Statewide API data,0
 TX,42-197-00173,"CONLEY, C. G. #12","CONLEY, C. G.",12,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.2479,-99.63191,,,oil,active,well,,,,2025-04,,8233,0,RRC well layers + Statewide API data,1
-TX,42-197-00174,"CONLEY, C. G., -A- #1 U","CONLEY, C. G., -A-",1 U,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.25017,-99.64959,,,oil,active,well,,,,,,8230,0,RRC well layers + Statewide API data,0
+TX,42-197-00174,"CONLEY, C. G., -A- #1 L","CONLEY, C. G., -A-",1 L,SHELL WESTERN E&P INC.,197,Hardeman,CONLEY (ELLENBURGER),34.25017,-99.64959,,,oil,active,well,,,,,,8230,0,RRC well layers + Statewide API data,0
 TX,42-197-00175,"CONLEY, C. G., -A- #2","CONLEY, C. G., -A-",2,SHELL WESTERN E&P INC.,197,Hardeman,CONLEY (ELLENBURGER),34.25266,-99.65435,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-00176,CONLEY -B- #1,CONLEY -B-,1,"PWR OPERATING, LLC",197,Hardeman,CONLEY (ELLENBURGER),34.23829,-99.65346,,,unknown,active,well,,,,1961-02,,8823,0,RRC well layers + Statewide API data,0
-TX,42-197-00180,"FLYNN, W. H. #101 U","FLYNN, W. H.",101 U,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.2562,-99.64415,,,oil,plugged,plug,,,,,2025-01,8317,0,RRC well layers + Statewide API data,0
+TX,42-197-00180,"FLYNN, W. H. #101 L","FLYNN, W. H.",101 L,"ECHO PRODUCTION, INC.",197,Hardeman,CONLEY (ELLENBURGER),34.2562,-99.64415,,,oil,plugged,plug,,,,,2025-01,8317,0,RRC well layers + Statewide API data,0
 TX,42-197-00181,"FLYNN, W. H. #201","FLYNN, W. H.",201,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.26443,-99.64604,,,oil,plugged,plug,,,,1984-08,2025-01,8395,0,RRC well layers + Statewide API data,0
 TX,42-197-00182,"LAMBERTON, F. E. #1 U","LAMBERTON, F. E.",1 U,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.26224,-99.64922,,,oil,active,well,,,,1976-03,,8256,0,RRC well layers + Statewide API data,0
 TX,42-197-00184,"MELEAR, W. A. #101","MELEAR, W. A.",101,SHELL WESTERN E&P INC.,197,Hardeman,CONLEY (ELLENBURGER),34.25195,-99.62771,,,oil,plugged,plug,,,,,1984-07,8415,0,RRC well layers + Statewide API data,0
-TX,42-197-00186,,,1 L,SHELL OIL COMPANY,197,Hardeman,CONLEY (ELLENBURGER),34.25542,-99.63868,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-197-00186,"SELF, D. R. #1","SELF, D. R.",1,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.25542,-99.63868,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-00188,"WILSON, P. G. #2","WILSON, P. G.",2,SHELL OIL COMPANY,197,Hardeman,CONLEY (PALO PINTO),34.24158,-99.64974,,,oil,plugged,plug,,,,,1979-06,5700,0,RRC well layers + Statewide API data,0
 TX,42-197-00189,"WILSON, P. G. #3","WILSON, P. G.",3,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24657,-99.65015,,,oil,active,well,,,,2025-04,,8225,0,RRC well layers + Statewide API data,1
-TX,42-197-00190,"WILSON, P. G. #4 U","WILSON, P. G.",4 U,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24654,-99.65468,,,oil,active,well,,,,1983-07,,8240,0,RRC well layers + Statewide API data,0
+TX,42-197-00190,"WILSON, P. G. #4","WILSON, P. G.",4,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24654,-99.65468,,,oil,active,well,,,,1983-07,,8240,0,RRC well layers + Statewide API data,0
 TX,42-197-00193,"MCCLELLAN, JOE D. #1","MCCLELLAN, JOE D.",1,BUFFCO PRODUCTION INC.,197,Hardeman,MEDICINE MOUNDS (CONGL. 7430),34.20037,-99.53873,,,oil,active,well,,,,2016-12,,8257,0,RRC well layers + Statewide API data,0
 TX,42-197-00195,,,1,CITIES SERVICE OIL CO.,197,Hardeman,QUANAH (CHAPPEL),34.3385,-99.72591,,,oil,plugged,plug,,,,,1973-12,8875,0,RRC well layers + Statewide API data,0
 TX,42-197-00196,"SEWALL, J. #1","SEWALL, J.",1,"BIRGE, DONALD",197,Hardeman,,34.33599,-99.70912,,,unknown,dry,plug,,,,,,3100,0,RRC well layers + Statewide API data,0
@@ -54,25 +54,25 @@ TX,42-197-00229,CONLEY -A- #4,CONLEY -A-,4,ZARVONA ENERGY LLC,197,Hardeman,CONLE
 TX,42-197-00230,CONLEY -A- #5,CONLEY -A-,5,ZARVONA ENERGY LLC,197,Hardeman,CONLEY (MISS.),34.23235,-99.63106,,,oil,plugged,plug,,,,1963-04,2015-02,8195,0,RRC well layers + Statewide API data,0
 TX,42-197-00231,CONLEY -A- #6,CONLEY -A-,6,PHILLIPS PETROLEUM COMPANY,197,Hardeman,CONLEY (CHESTER),34.23197,-99.63384,,,gas,plugged,plug,,,,1963-06,1984-01,8212,0,RRC well layers + Statewide API data,0
 TX,42-197-00232,CONLEY -A- #7,CONLEY -A-,7,ZARVONA ENERGY LLC,197,Hardeman,CONLEY (MISS.),34.22652,-99.63153,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
-TX,42-197-00233,,,1,PHILLIPS PETROLEUM COMPANY,197,Hardeman,CONLEY (CHESTER),34.23148,-99.62632,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
+TX,42-197-00233,LOCKHART -A- #1,LOCKHART -A-,1,PHILLIPS PETROLEUM COMPANY,197,Hardeman,CONLEY (CHESTER),34.23148,-99.62632,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-00236,"TABOR, A. W. #1","TABOR, A. W.",1,UNION OIL COMPANY OF CALIFORNIA,197,Hardeman,CONLEY (ELLENBURGER),34.25527,-99.63235,,,oil,plugged,plug,,,,,,8250,0,RRC well layers + Statewide API data,0
 TX,42-197-00239,CASCADE #1,CASCADE,1,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.23636,-99.62643,,,oil,active,well,,,,,,8255,0,RRC well layers + Statewide API data,0
 TX,42-197-00240,"CONLEY, C. G., -B- #2 L","CONLEY, C. G., -B-",2 L,"PWR OPERATING, LLC",197,Hardeman,CONLEY (OSAGE),34.23808,-99.6493,,,oil,active,well,,,,2024-04,,8251,0,RRC well layers + Statewide API data,1
-TX,42-197-00241,"CONLEY, C. G., -D- #1 U","CONLEY, C. G., -D-",1 U,SAGE ENERGY COMPANY,197,Hardeman,CONLEY (MISS.),34.25286,-99.65911,,,oil,plugged,plug,,,,,2019-06,8242,0,RRC well layers + Statewide API data,0
+TX,42-197-00241,"CONLEY, C. G., -D- #1 L","CONLEY, C. G., -D-",1 L,"ECHO PRODUCTION, INC.",197,Hardeman,CONLEY (ELLENBURGER),34.25286,-99.65911,,,oil,plugged,plug,,,,,2019-06,8242,0,RRC well layers + Statewide API data,0
 TX,42-197-00244,"FLYNN, W. H. #3","FLYNN, W. H.",3,"ECHO PRODUCTION, INC.",197,Hardeman,CONLEY (ELLENBURGER),34.25936,-99.64305,,,oil,plugged,plug,,,,,2015-02,8237,0,RRC well layers + Statewide API data,0
 TX,42-197-00249,"IRVIN, H. L. #1 U","IRVIN, H. L.",1 U,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24507,-99.65978,,,oil,active,well,,,,2025-05,,8245,0,RRC well layers + Statewide API data,1
 TX,42-197-00251,"LAMBERTON, F. E. #2","LAMBERTON, F. E.",2,"ECHO PRODUCTION, INC.",197,Hardeman,CONLEY (ELLENBURGER),34.26597,-99.65358,,,oil,plugged,plug,,,,,1979-11,8263,0,RRC well layers + Statewide API data,0
 TX,42-197-00252,"MELEAR, W. A. #102","MELEAR, W. A.",102,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24784,-99.62844,,,oil,shut_in,well,,,,2025-07,,8230,0,RRC well layers + Statewide API data,1
 TX,42-197-00253,"MELEAR, W. A. #201","MELEAR, W. A.",201,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24419,-99.62858,,,oil,active,well,,,,1977-06,,8234,0,RRC well layers + Statewide API data,0
-TX,42-197-00257,MULKEY -A- #1A,MULKEY -A-,1A,"TRIO CONSULTING & MANAGEMENT,LLC",197,Hardeman,THRASH (CHAPPEL),34.37592,-99.56692,,,oil,plugged,plug,,,,1987-02,1997-09,9370,0,RRC well layers + Statewide API data,0
+TX,42-197-00257,MULKEY #1 U,MULKEY,1 U,"TRIO CONSULTING & MANAGEMENT,LLC",197,Hardeman,THRASH (CHAPPEL),34.37592,-99.56692,,,oil,plugged,plug,,,,1987-02,1997-09,9370,0,RRC well layers + Statewide API data,0
 TX,42-197-00259,MULKEY #3,MULKEY,3,"TRIO CONSULTING & MANAGEMENT,LLC",197,Hardeman,THRASH (CHAPPEL),34.3834,-99.57092,,,injection,active,swd,,,,2006-01,,8931,0,RRC well layers + Statewide API data,0
 TX,42-197-00261,"SCHUR, E. B. #1","SCHUR, E. B.",1,"PWR OPERATING, LLC",197,Hardeman,CONLEY (ELLENBURGER),34.26232,-99.65787,,,oil,plugged,plug,,,,,2017-12,8261,0,RRC well layers + Statewide API data,0
 TX,42-197-00262,"SCHUR, E. B. #2","SCHUR, E. B.",2,"PWR OPERATING, LLC",197,Hardeman,CONLEY (ELLENBURGER),34.26694,-99.65788,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-00263,"SELF, D. R. #2","SELF, D. R.",2,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.25892,-99.6382,,,injection,active,swd,,,,2015-04,,8244,0,RRC well layers + Statewide API data,0
 TX,42-197-00268,"THOMPSON, J. A. #1D","THOMPSON, J. A.",1D,"TRIO OPERATING COMPANY, INC.",197,Hardeman,QUANAH (CHAPPEL 8295),34.27934,-99.74977,,,unknown,plugged,plug,,,,1975-09,2000-02,8600,0,RRC well layers + Statewide API data,0
 TX,42-197-00276,"SITTA, R. E., ETAL #1 M","SITTA, R. E., ETAL",1 M,INTERSTATE EXPLORATIONS LLC,197,Hardeman,THRASH (CHAPPEL),34.38313,-99.57526,,,oil,active,well,,,,1966-03,,9000,0,RRC well layers + Statewide API data,0
-TX,42-197-00303,"CONLEY, C. G. #2","CONLEY, C. G.",2,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.2493,-99.64203,,,oil,plugged,plug,,,,,1980-08,8258,0,RRC well layers + Statewide API data,0
-TX,42-197-00307,SITTA #1 M,SITTA,1 M,"HAMON, JAKE L.",197,Hardeman,THRASH (CHAPPEL),34.37987,-99.57527,,,oil,plugged,plug,,,,,1984-09,9188,0,RRC well layers + Statewide API data,0
+TX,42-197-00303,"CONLEY, C. G. #2","CONLEY, C. G.",2,"PWR OPERATING, LLC",197,Hardeman,CONLEY (PALO PINTO),34.2493,-99.64203,,,oil,plugged,plug,,,,,1980-08,8258,0,RRC well layers + Statewide API data,0
+TX,42-197-00307,SITTA #1,SITTA,1,HAMON OIL COMPANY,197,Hardeman,THRASH (PALO PINTO),34.37987,-99.57527,,,oil,plugged,plug,,,,,1984-09,9188,0,RRC well layers + Statewide API data,0
 TX,42-197-00317,THRASH #2SW,THRASH,2SW,"SUTHERLAND ENERGY CO., LLC",197,Hardeman,THRASH (PALO PINTO),34.3799,-99.57201,34.37992,-99.57202,injection,active,swd,,,,2006-11,,5940,0,RRC well layers + Statewide API data,0
 TX,42-197-00318,"CONLEY, C. G. #13","CONLEY, C. G.",13,"PWR OPERATING, LLC",197,Hardeman,CONLEY (PALO PINTO),34.24699,-99.63653,,,oil,active,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-00333,"CONLEY, C. G. #15","CONLEY, C. G.",15,"ECHO PRODUCTION, INC.",197,Hardeman,CONLEY (OSAGE),34.2472,-99.64428,,,oil,plugged,plug,,,,1993-10,2009-06,8223,0,RRC well layers + Statewide API data,0
@@ -94,7 +94,7 @@ TX,42-197-30053,"MARSHALL, H. #1","MARSHALL, H.",1,"LARSON, PERRY E.",197,Hardem
 TX,42-197-30055,LOVELESS #1 A,LOVELESS,1 A,EXPANDO OIL COMPANY,197,Hardeman,KYLE & TAPP(MISSISSIPPIAN),34.30893,-99.6033,,,oil,plugged,plug,,,,1980-03,1981-06,8790,0,RRC well layers + Statewide API data,0
 TX,42-197-30059,CATO #1281,CATO,1281,SAFARI DRILLING COMPANY,197,Hardeman,REDBIRD (ROGERS),34.08509,-99.57368,,,oil,plugged,plug,,,,,1983-06,6750,0,RRC well layers + Statewide API data,0
 TX,42-197-30061,HYSON WELLS #1,HYSON WELLS,1,EP OPERATING COMPANY,197,Hardeman,,34.3345,-99.6594,,,oil,plugged,plug,,,,,,9157,0,RRC well layers + Statewide API data,0
-TX,42-197-30063,,,2281,,197,Hardeman,,34.08616,-99.56704,,,oil,plugged,plug,,,,,1979-02,,0,RRC well layers + Statewide API data,0
+TX,42-197-30063,CATO #2281,CATO,2281,"WILLIAMSON, HARRY W.",197,Hardeman,REDBIRD (MERAMEC),34.08616,-99.56704,,,oil,plugged,plug,,,,,1983-05,,0,RRC well layers + Statewide API data,0
 TX,42-197-30102,BOWES #1SW,BOWES,1SW,BUFFCO PRODUCTION INC.,197,Hardeman,MEDICINE MOUNDS (CONGL. 7430),34.14993,-99.63887,,,injection,active,swd,,,,1983-03,,8126,0,RRC well layers + Statewide API data,0
 TX,42-197-30103,ROGERS #2,ROGERS,2,OLE CHAPARRAL PALO DURO NO2 PD 5,197,Hardeman,"CONLEY, S. (MISS.)",34.14962,-99.63421,,,oil,active,well,,,,,,8125,0,RRC well layers + Statewide API data,0
 TX,42-197-30106,DEVOLL #1,DEVOLL,1,BRIDGER OIL INC.,197,Hardeman,"QUANAH, SW. (CHAPPEL)",34.27566,-99.7889,,,oil,plugged,plug,,,,1985-08,2010-05,2200,0,RRC well layers + Statewide API data,0
@@ -109,14 +109,14 @@ TX,42-197-30274,"GILLIAM, GENE #1","GILLIAM, GENE",1,EP OPERATING COMPANY,197,Ha
 TX,42-197-30275,"MCCLELLAN, JOE D. #1","MCCLELLAN, JOE D.",1,"MILLER, BOB I.",197,Hardeman,,34.20587,-99.54179,,,unknown,plugged,plug,,,,,1978-06,,0,RRC well layers + Statewide API data,0
 TX,42-197-30276,"PHILLIPS, A. D. #1","PHILLIPS, A. D.",1,"ENSERCH EXPLORATION, INC",197,Hardeman,,34.32124,-99.5109,,,unknown,plugged,plug,,,,,1978-04,,0,RRC well layers + Statewide API data,0
 TX,42-197-30277,GEORGIA-PACIFIC #1,GEORGIA-PACIFIC,1,"SUTHERLAND ENERGY CO., LLC",197,Hardeman,QUANAH (CHAPPEL),34.33608,-99.73376,,,oil,active,well,,,,2022-08,,9100,0,RRC well layers + Statewide API data,0
-TX,42-197-30278,"GILLIAM, C. J. #3","GILLIAM, C. J.",3,"ASSENT ENERGY PARTNERS, LLC",197,Hardeman,RED RIVER (ATOKA CONGLOMERATE),34.36763,-99.67056,,,oil,active,well,,,,2010-11,,8981,0,RRC well layers + Statewide API data,0
+TX,42-197-30278,"GILLIAM, C. J. #3","GILLIAM, C. J.",3,EAGLE HYDROCARBONS (TEXAS) INC.,197,Hardeman,WILDCAT,34.36763,-99.67056,,,oil,active,well,,,,2010-11,,8981,0,RRC well layers + Statewide API data,0
 TX,42-197-30279,MOORE #1,MOORE,1,"DECLEVA, PAUL",197,Hardeman,,34.16152,-99.47788,,,unknown,plugged,plug,,,,,1978-06,,0,RRC well layers + Statewide API data,0
 TX,42-197-30280,"BEALL, JOHN UNIT #1","BEALL, JOHN UNIT",1,"TEXAS-PETROTECH, INC.",197,Hardeman,,34.31651,-99.88114,,,unknown,plugged,plug,,,,,1978-07,,0,RRC well layers + Statewide API data,0
 TX,42-197-30281,ANDREW-TABOR UNIT #1,ANDREW-TABOR UNIT,1,"TEXAS-PETROTECH, INC.",197,Hardeman,,34.23259,-99.81014,,,unknown,plugged,plug,,,,,1978-10,,0,RRC well layers + Statewide API data,0
 TX,42-197-30282,MOORE #1 A,MOORE,1 A,"MCCRACKEN, H. L. COMPANY",197,Hardeman,PIARIST (MISS),34.16147,-99.47736,,,oil,active,well,,,,1978-08,,8340,0,RRC well layers + Statewide API data,0
 TX,42-197-30283,"ALLRED, T. #1","ALLRED, T.",1,"LARSON, PERRY E.",197,Hardeman,ALLRED (MISSISSIPPI),34.31555,-99.63702,,,oil,plugged,plug,,,,,1979-12,8480,0,RRC well layers + Statewide API data,0
 TX,42-197-30284,TAYLOR #1,TAYLOR,1,TUTHILL & BARBEE,197,Hardeman,,34.13545,-99.82451,,,unknown,plugged,plug,,,,,1978-09,,0,RRC well layers + Statewide API data,0
-TX,42-197-30286,"O'NEAL, ALBERT #1","O'NEAL, ALBERT",1,FINNELL OIL CO.,197,Hardeman,QUANAH,34.34524,-99.68902,,,oil,plugged,plug,,,,1986-07,1992-05,8785,0,RRC well layers + Statewide API data,0
+TX,42-197-30286,"O'NEAL, ALBERT #1","O'NEAL, ALBERT",1,"BAXTER, KELLY H.",197,Hardeman,SWARTZ (PALO PINTO),34.34524,-99.68902,,,oil,plugged,plug,,,,1986-07,1992-05,8785,0,RRC well layers + Statewide API data,0
 TX,42-197-30287,"BRANDON, LEROY #1","BRANDON, LEROY",1,PEND OREILLE OIL & GAS CO.,197,Hardeman,,34.28294,-99.86479,,,unknown,plugged,plug,,,,,1978-10,,0,RRC well layers + Statewide API data,0
 TX,42-197-30288,WILSON #1074,WILSON,1074,"HARCO LAND, INC.",197,Hardeman,,34.34365,-99.64364,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-30290,CATO #1,CATO,1,"GRIMM, JACK F.",197,Hardeman,,34.08267,-99.57376,,,unknown,plugged,plug,,,,,1978-10,,0,RRC well layers + Statewide API data,0
@@ -129,7 +129,7 @@ TX,42-197-30297,"KENNEDY, E. C. #1","KENNEDY, E. C.",1,"GIBSON, JOE",197,Hardema
 TX,42-197-30298,"GERALD, BOBBIE #1","GERALD, BOBBIE",1,INTERSTATE EXPLORATIONS LLC,197,Hardeman,BOBBIE GERALD (MISS),34.32517,-99.54443,,,oil,active,well,,,,,,8353,0,RRC well layers + Statewide API data,0
 TX,42-197-30299,"KYLE, T. #1","KYLE, T.",1,FOREE OIL COMPANY,197,Hardeman,KYLE & TAPP(MISSISSIPPIAN),34.31958,-99.62068,,,oil,active,well,,,,1979-02,,8640,0,RRC well layers + Statewide API data,0
 TX,42-197-30300,"FLYNN, W. H. #1","FLYNN, W. H.",1,"HAMON, JAKE L.",197,Hardeman,,34.32822,-99.54664,,,unknown,plugged,plug,,,,,1979-03,,0,RRC well layers + Statewide API data,0
-TX,42-197-30301,C. E. PURSLEY UNIT #1,C. E. PURSLEY UNIT,1,"OZARK EXPLORATION, INC.",197,Hardeman,WILDCAT,34.16894,-99.49617,,,unknown,plugged,plug,,,,,1995-05,,0,RRC well layers + Statewide API data,0
+TX,42-197-30301,C. E. PURSLEY UNIT #1,C. E. PURSLEY UNIT,1,"OZARK EXPLORATION, INC.",197,Hardeman,WILDCAT,34.16894,-99.49617,,,unknown,plugged,plug,,,,,1979-04,,0,RRC well layers + Statewide API data,0
 TX,42-197-30302,PARKER -A- #2097,PARKER -A-,2097,PLATEAU EXPLORATION & PROD. CO.,197,Hardeman,GROESBECK CREEK (CHAPPEL),34.34422,-99.66143,,,oil,plugged,plug,,,,1982-12,1985-11,8900,0,RRC well layers + Statewide API data,0
 TX,42-197-30303,MCNABB #1,MCNABB,1,EXPANDO OIL COMPANY,197,Hardeman,,34.34067,-99.59436,,,oil,plugged,plug,,,,,,9192,0,RRC well layers + Statewide API data,0
 TX,42-197-30304,HOLCOMB #1,HOLCOMB,1,"TRIO CONSULTING & MANAGEMENT,LLC",197,Hardeman,ALLRED (MISSISSIPPI),34.31137,-99.63925,,,oil,plugged,plug,,,,1979-10,2022-06,8710,0,RRC well layers + Statewide API data,0
@@ -160,7 +160,7 @@ TX,42-197-30328,TAYLOR-DODGE -B- #B-1,TAYLOR-DODGE -B-,B-1,"PEASE RIVER EXPLORAT
 TX,42-197-30329,TAYLOR-DODGE -A- #A-1,TAYLOR-DODGE -A-,A-1,"PEASE RIVER EXPLORATION, LTD.",197,Hardeman,,34.15752,-99.83745,,,unknown,plugged,plug,,,,,1980-05,,0,RRC well layers + Statewide API data,0
 TX,42-197-30331,DONAGHEY-BELL #1,DONAGHEY-BELL,1,INDEPENDENT EXPLORATION CO.,197,Hardeman,,34.55647,-99.94504,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-30332,"WILLIAMS, ANNIE #1","WILLIAMS, ANNIE",1,ROADRUNNER OIL CO.,197,Hardeman,,34.46379,-99.94163,,,unknown,plugged,plug,,,,,1980-05,,0,RRC well layers + Statewide API data,0
-TX,42-197-30333,"REEVES, P. #1","REEVES, P.",1,"PHILLIPS, JACK L.",197,Hardeman,,34.30402,-99.93905,,,unknown,plugged,plug,,,,,1980-11,,0,RRC well layers + Statewide API data,0
+TX,42-197-30333,"REEVES, P. #1","REEVES, P.",1,"PHILLIPS, JACK L.",197,Hardeman,,34.30402,-99.93905,,,unknown,plugged,plug,,,,,1980-03,,0,RRC well layers + Statewide API data,0
 TX,42-197-30334,DAVIDSON #3,DAVIDSON,3,INDEPENDENT EXPLORATION CO.,197,Hardeman,,34.51957,-99.92218,,,unknown,plugged,plug,,,,,1980-02,,0,RRC well layers + Statewide API data,0
 TX,42-197-30335,MELEAR #1,MELEAR,1,ARGONAUT ENERGY CORPORATION,197,Hardeman,,34.24662,-99.59319,,,oil,plugged,plug,,,,,,8607,0,RRC well layers + Statewide API data,0
 TX,42-197-30336,"EVANS, ALLRED HEIRS #1","EVANS, ALLRED HEIRS",1,BUFFCO PRODUCTION INC.,197,Hardeman,FOX (CHAPPELL DOLO),34.31982,-99.63597,,,oil,plugged,plug,,,,1980-03,1999-06,8500,0,RRC well layers + Statewide API data,0
@@ -181,7 +181,7 @@ TX,42-197-30352,HOLCOMB #2,HOLCOMB,2,"TRIO CONSULTING & MANAGEMENT,LLC",197,Hard
 TX,42-197-30353,ROGERS #1-79,ROGERS,1-79,PAGE PETROLEUM INC.,197,Hardeman,,34.27007,-99.64284,,,unknown,plugged,plug,,,,,1980-11,,0,RRC well layers + Statewide API data,0
 TX,42-197-30354,"WELLS, HYSON #1","WELLS, HYSON",1,TUCKER & BAUMGARDNER,197,Hardeman,,34.33321,-99.66377,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
 TX,42-197-30355,"PHILLIPS, A. W. & IVY #1 U","PHILLIPS, A. W. & IVY",1 U,"FERGUSON, S. M. JR., INC.",197,Hardeman,"PIARIST, SW. (CHAPPEL, UP.)",34.14814,-99.48336,,,oil,plugged,plug,,,,1987-03,2004-12,8549,0,RRC well layers + Statewide API data,0
-TX,42-197-30356,"BLIGH-LOVELESS ""F"" #2","BLIGH-LOVELESS ""F""",2,"TRIO OPERATING COMPANY, INC.",197,Hardeman,DOWN UNDER (CHAPPEL),34.32176,-99.59904,,,unknown,plugged,plug,,,,,1992-02,,0,RRC well layers + Statewide API data,0
+TX,42-197-30356,"BLIGH-LOVELESS ""F"" #2","BLIGH-LOVELESS ""F""",2,"TRIO OPERATING COMPANY, INC.",197,Hardeman,DOWN UNDER (CHAPPEL),34.32176,-99.59904,,,unknown,plugged,plug,,,,,1980-08,,0,RRC well layers + Statewide API data,0
 TX,42-197-30357,"BROWN, R. E. ET AL #1","BROWN, R. E. ET AL",1,CRAWFORD ENERGY,197,Hardeman,,34.16238,-99.64192,,,unknown,plugged,plug,,,,,1980-09,,0,RRC well layers + Statewide API data,0
 TX,42-197-30359,"FAVOR, W. V. #1","FAVOR, W. V.",1,"LARSON, PERRY E.",197,Hardeman,,34.27304,-99.77506,,,unknown,plugged,plug,,,,,1980-09,,0,RRC well layers + Statewide API data,0
 TX,42-197-30360,WILSON #1,WILSON,1,GEN. AMER. OIL CO. OF TEXAS,197,Hardeman,,34.33577,-99.63561,,,unknown,plugged,plug,,,,,1980-11,,0,RRC well layers + Statewide API data,0
@@ -198,7 +198,7 @@ TX,42-197-30370,"EVANS, ET AL #1","EVANS, ET AL",1,EP OPERATING COMPANY,197,Hard
 TX,42-197-30372,MCSPADDEN #1,MCSPADDEN,1,"HIGHLANDS, GOODALL & GREER, INC.",197,Hardeman,,34.25101,-99.82336,,,unknown,plugged,plug,,,,,1980-12,,0,RRC well layers + Statewide API data,0
 TX,42-197-30374,"NEAL, BILL ""322"" #1","NEAL, BILL ""322""",1,"KEY ENERGY OF COLORADO, INC.",197,Hardeman,RAPPS (CONGL),34.12324,-99.62059,,,oil,plugged,plug,,,,1981-01,1999-10,8278,0,RRC well layers + Statewide API data,0
 TX,42-197-30376,REED #1,REED,1,AA ENERGY CORP.,197,Hardeman,,34.10522,-99.49596,,,unknown,plugged,plug,,,,,1981-02,,0,RRC well layers + Statewide API data,0
-TX,42-197-30377,"PHILLIPS, A. W. & IVY TRUST 1-A #2","PHILLIPS, A. W. & IVY TRUST 1-A",2,"TRIO OPERATING COMPANY, INC.",197,Hardeman,"PIARIST, SW. (CHAPPEL, UP.)",34.15173,-99.48135,,,oil,plugged,plug,,,,1981-10,2000-02,8320,0,RRC well layers + Statewide API data,0
+TX,42-197-30377,"PHILLIPS, A. W. & IVY #2","PHILLIPS, A. W. & IVY",2,"FALCON-CHALLENGE O & G CO., INC.",197,Hardeman,"PIARIST, SW (MISS)",34.15173,-99.48135,,,oil,plugged,plug,,,,1981-10,2000-02,8320,0,RRC well layers + Statewide API data,0
 TX,42-197-30378,"ALLRED, T. G. 4 #1","ALLRED, T. G. 4",1,"ENSERCH EXPLORATION, INC",197,Hardeman,,34.36694,-99.65229,,,unknown,plugged,plug,,,,,1981-02,,0,RRC well layers + Statewide API data,0
 TX,42-197-30379,HARDEMAN UNIT #B-1,HARDEMAN UNIT,B-1,EXPANDO OIL COMPANY,197,Hardeman,,34.38805,-99.72606,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
 TX,42-197-30380,MCNABB-LAMBERTON UNIT #1,MCNABB-LAMBERTON UNIT,1,"HIGHLANDS, GOODALL & GREER, INC.",197,Hardeman,,34.28142,-99.6056,,,unknown,plugged,plug,,,,,1981-11,,0,RRC well layers + Statewide API data,0
@@ -234,14 +234,14 @@ TX,42-197-30415,E.J. JOHNSON #1,E.J. JOHNSON,1,EP OPERATING COMPANY,197,Hardeman
 TX,42-197-30416,STEPP #1,STEPP,1,"BORDERS, DELBERT L. INC.",197,Hardeman,WILDCAT,34.22359,-99.76938,,,oil,plugged,plug,,,,1984-06,1990-05,8636,0,RRC well layers + Statewide API data,0
 TX,42-197-30417,SWINDELL #1,SWINDELL,1,"LARSON, PERRY E.",197,Hardeman,,34.31538,-99.71735,,,unknown,plugged,plug,,,,,1981-10,,0,RRC well layers + Statewide API data,0
 TX,42-197-30419,SUMMERS #1,SUMMERS,1,WALTER EXPLORATION INC.,197,Hardeman,,34.22237,-99.93556,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
-TX,42-197-30420,"MCCREARY, EFFIE #1","MCCREARY, EFFIE",1,CHILDRESS OIL PRODUCTION CO.,197,Hardeman,HERG (CANYON REEF),34.35928,-99.95722,,,oil,plugged,plug,,,,1981-10,1991-11,4800,0,RRC well layers + Statewide API data,0
+TX,42-197-30420,"MCCREARY, EFFIE #9","MCCREARY, EFFIE",9,CHILDRESS OIL PRODUCTION CO.,197,Hardeman,HERG (CANYON REEF),34.35928,-99.95722,,,oil,plugged,plug,,,,1981-10,1991-11,4800,0,RRC well layers + Statewide API data,0
 TX,42-197-30420,,,2,,197,Hardeman,,34.08951,-99.68713,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-30422,MABRY-HAMRICK UNIT #2 #1,MABRY-HAMRICK UNIT #2,1,"SUTHERLAND ENERGY CO., LLC",197,Hardeman,QUANAH (CHAPPEL 8295),34.3368,-99.74737,,,oil,active,well,,,,1981-12,,8627,0,RRC well layers + Statewide API data,0
 TX,42-197-30423,MOORE UNIT #3,MOORE UNIT,3,"DECLEVA, PAUL",197,Hardeman,PIARIST (MISS),34.16309,-99.47998,,,oil,plugged,plug,,,,1982-01,1993-03,8341,0,RRC well layers + Statewide API data,0
-TX,42-197-30424,TABOR 300 #1R,TABOR 300,1R,"DRY FORK PRODUCTION, LLC.",197,Hardeman,WILDCAT,34.42432,-99.91291,,,unknown,plugged,plug,,,,,2010-05,,0,RRC well layers + Statewide API data,0
+TX,42-197-30424,TABOR 300 #1R,TABOR 300,1R,"DRY FORK PRODUCTION, LLC.",197,Hardeman,WILDCAT,34.42432,-99.91291,,,unknown,plugged,plug,,,,,1982-03,,0,RRC well layers + Statewide API data,0
 TX,42-197-30425,LOVELESS #1,LOVELESS,1,MASADA OIL & GAS,197,Hardeman,C. E. (MISS.),34.37027,-99.69972,,,unknown,plugged,plug,,,,1981-11,2010-03,8925,0,RRC well layers + Statewide API data,0
 TX,42-197-30426,CATO #3-286,CATO,3-286,RESOURCE OPERATING COMPANY,197,Hardeman,,34.08527,-99.58639,,,unknown,plugged,plug,,,,,1981-10,,0,RRC well layers + Statewide API data,0
-TX,42-197-30428,FORBES #1,FORBES,1,LUKE GRACE OIL CO.,197,Hardeman,WILDCAT,34.27382,-99.52908,,,unknown,plugged,plug,,,,,1996-11,8712,0,RRC well layers + Statewide API data,0
+TX,42-197-30428,FORBES #1,FORBES,1,LUKE GRACE OIL CO.,197,Hardeman,WILDCAT,34.27382,-99.52908,,,unknown,plugged,plug,,,,,1981-12,8712,0,RRC well layers + Statewide API data,0
 TX,42-197-30429,GILLIAM-WELLS UNIT #1,GILLIAM-WELLS UNIT,1,SCARTH OIL & GAS CO.,197,Hardeman,,34.34202,-99.66875,,,oil,plugged,plug,,,,,,9000,0,RRC well layers + Statewide API data,0
 TX,42-197-30431,"SEWALL, J. #1A","SEWALL, J.",1A,AKINS OIL COMPANY,197,Hardeman,QUANAH,34.34182,-99.70911,,,oil,plugged,plug,,,,1983-05,1995-07,5901,0,RRC well layers + Statewide API data,0
 TX,42-197-30432,PAYNE #1,PAYNE,1,UNITED PETROLEUM CORPORATION,197,Hardeman,,34.31817,-99.74946,,,oil,plugged,plug,,,,,,8800,0,RRC well layers + Statewide API data,0
@@ -256,7 +256,7 @@ TX,42-197-30440,TABOR-JACKSON UNIT #1 U,TABOR-JACKSON UNIT,1 U,KADANE CORPORATIO
 TX,42-197-30441,WELLS #1,WELLS,1,SCARTH OIL & GAS CO.,197,Hardeman,WILDCAT,34.3404,-99.67299,,,oil,plugged,plug,,,,1982-04,1983-05,9145,0,RRC well layers + Statewide API data,0
 TX,42-197-30442,SPEARS #1,SPEARS,1,COBRA OIL & GAS CORPORATION,197,Hardeman,BERRY (MISS.),34.22278,-99.49249,,,oil,active,well,,,,1982-02,,8835,0,RRC well layers + Statewide API data,0
 TX,42-197-30443,KING #1,KING,1,"CRAWFORD ENERGY, INC.",197,Hardeman,QUANAH (CHAPPEL),34.31396,-99.72544,,,oil,plugged,plug,,,,1982-06,1983-03,8900,0,RRC well layers + Statewide API data,0
-TX,42-197-30444,"DENISON, D. #1","DENISON, D.",1,"CRAWFORD ENERGY, INC.",197,Hardeman,C. E. (MISS.),34.36216,-99.67648,,,oil,plugged,plug,,,,1982-03,1984-04,8950,0,RRC well layers + Statewide API data,0
+TX,42-197-30444,"DENISON, D. #1","DENISON, D.",1,CRAWFORD ENERGY,197,Hardeman,RED RIVER (MISS),34.36216,-99.67648,,,oil,plugged,plug,,,,1982-03,1984-04,8950,0,RRC well layers + Statewide API data,0
 TX,42-197-30445,MOFFETT UNIT #1,MOFFETT UNIT,1,"SAUDER, A. L., JR.",197,Hardeman,,34.33922,-99.49599,,,unknown,plugged,plug,,,,,1982-04,,0,RRC well layers + Statewide API data,0
 TX,42-197-30446,JOHNSON UNIT #1,JOHNSON UNIT,1,"DECLEVA, PAUL",197,Hardeman,,34.33342,-99.69507,,,unknown,plugged,plug,,,,,1982-03,,0,RRC well layers + Statewide API data,0
 TX,42-197-30447,"HATCHER, RUTH #9504","HATCHER, RUTH",9504,MASADA OIL & GAS,197,Hardeman,WILDCAT,34.32156,-99.65852,,,oil,plugged,plug,,,,1995-02,2024-10,8816,0,RRC well layers + Statewide API data,0
@@ -286,7 +286,7 @@ TX,42-197-30479,CREIGHTON UNIT #1,CREIGHTON UNIT,1,KADANE OIL COMPANY,197,Hardem
 TX,42-197-30480,LINDSEY-SIMS UNIT #1,LINDSEY-SIMS UNIT,1,ARGONAUT ENERGY CORPORATION,197,Hardeman,,34.21347,-99.51135,,,unknown,plugged,plug,,,,,1982-08,,0,RRC well layers + Statewide API data,0
 TX,42-197-30481,"QUANAH COUNTRY CLUB ""G"" #1","QUANAH COUNTRY CLUB ""G""",1,AKINS OIL COMPANY,197,Hardeman,QUANAH,34.33879,-99.71269,,,oil,plugged,plug,,,,1982-11,1996-09,5975,0,RRC well layers + Statewide API data,0
 TX,42-197-30482,KYLE #1A,KYLE,1A,"CRAWFORD ENERGY, INC.",197,Hardeman,KYLE (CANYON CHARGED 4200),34.34313,-99.54308,,,oil,plugged,plug,,,,1982-07,1983-12,5800,0,RRC well layers + Statewide API data,0
-TX,42-197-30485,"KYLE, T. ""A"" #3","KYLE, T. ""A""",3,BUFFCO PRODUCTION INC.,197,Hardeman,KYLE & TAPP(MISSISSIPPIAN),34.31823,-99.62349,,,injection,active,swd,,,,2013-07,,3000,0,RRC well layers + Statewide API data,0
+TX,42-197-30485,"KYLE, T. #3","KYLE, T.",3,FOREE OIL COMPANY,197,Hardeman,KYLE & TAPP(MISSISSIPPIAN),34.31823,-99.62349,,,injection,active,swd,,,,2013-07,,3000,0,RRC well layers + Statewide API data,0
 TX,42-197-30486,HURST #1,HURST,1,"ENSERCH EXPLORATION, INC",197,Hardeman,,34.28442,-99.55403,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-30487,BERNGEN #1,BERNGEN,1,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.25869,-99.65349,,,oil,active,well,,,,1982-10,,8200,0,RRC well layers + Statewide API data,0
 TX,42-197-30488,SCARTH-MCGOWAN #1,SCARTH-MCGOWAN,1,RATLIFF OPERATING CORP.,197,Hardeman,QUANAH,34.34541,-99.70871,,,oil,plugged,plug,,,,1986-05,2009-06,5900,0,RRC well layers + Statewide API data,0
@@ -297,7 +297,7 @@ TX,42-197-30496,JACKSON #1,JACKSON,1,KADANE CORPORATION,197,Hardeman,BERRY (PALO
 TX,42-197-30498,"WALL, LEONARD B. #1","WALL, LEONARD B.",1,"WILSON, WYNANT S. INC.",197,Hardeman,,34.14986,-99.58567,,,unknown,plugged,plug,,,,,1982-10,,0,RRC well layers + Statewide API data,0
 TX,42-197-30499,HAMM #1,HAMM,1,"FRANQUES & MOSES, INC.",197,Hardeman,,34.3464,-99.57553,,,unknown,plugged,plug,,,,,1982-10,,0,RRC well layers + Statewide API data,0
 TX,42-197-30500,WHITFIELD #1,WHITFIELD,1,"FRANQUES & MOSES, INC.",197,Hardeman,,34.20062,-99.55527,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
-TX,42-197-30501,SELF A #2,SELF A,2,FARRELL OIL COMPANY,197,Hardeman,CHILLICOTHE (SWASTIKA),34.30709,-99.55322,,,unknown,plugged,plug,,,,,1997-07,,0,RRC well layers + Statewide API data,0
+TX,42-197-30501,SELF A #A 2,SELF A,A 2,FARRELL OIL COMPANY,197,Hardeman,CHILLICOTHE (SWASTIKA),34.30709,-99.55322,,,unknown,plugged,plug,,,,,1982-10,,0,RRC well layers + Statewide API data,0
 TX,42-197-30502,JENKINS UNIT #1,JENKINS UNIT,1,KADANE OIL COMPANY,197,Hardeman,"BERRY, WEST (CONGL 7400)",34.23244,-99.50901,,,oil,plugged,plug,,,,1983-06,1986-05,8451,0,RRC well layers + Statewide API data,0
 TX,42-197-30503,HENDRIX 19-2 #1,HENDRIX 19-2,1,"KEY ENERGY OF COLORADO, INC.",197,Hardeman,REPRIEVE (CHAPPEL),34.33873,-99.51872,,,oil,plugged,plug,,,,1982-10,2012-03,8671,0,RRC well layers + Statewide API data,0
 TX,42-197-30504,BROWN UNIT #6,BROWN UNIT,6,"CRAWFORD ENERGY, INC.",197,Hardeman,,34.19905,-99.62865,,,unknown,plugged,plug,,,,,1982-09,,0,RRC well layers + Statewide API data,0
@@ -319,7 +319,7 @@ TX,42-197-30521,HENDRIX 19 #3,HENDRIX 19,3,"KEY ENERGY OF COLORADO, INC.",197,Ha
 TX,42-197-30522,"FERGUSON III, SEARCY M. TRUST #2","FERGUSON III, SEARCY M. TRUST",2,PETEX,197,Hardeman,SEARCYS (MISS),34.13751,-99.49102,,,oil,active,well,,,,1983-02,,8190,0,RRC well layers + Statewide API data,0
 TX,42-197-30523,PORTER #1,PORTER,1,"FERGUSON, S. M. JR., INC.",197,Hardeman,,34.10327,-99.52046,,,unknown,plugged,plug,,,,,1982-12,,0,RRC well layers + Statewide API data,0
 TX,42-197-30524,MCNABB #2,MCNABB,2,LEWIS OPERATING COMPANY,197,Hardeman,F. H. MCNABB (MISS),34.33691,-99.59434,,,oil,plugged,plug,,,,1983-02,2020-08,8776,0,RRC well layers + Statewide API data,0
-TX,42-197-30525,"BOYLES,VYNETA ET AL #2","BOYLES,VYNETA ET AL",2,BALTIC ROYALTY CORP.,197,Hardeman,"PIARIST, SW (MISS)",34.1534,-99.49513,,,oil,plugged,plug,,,,1986-03,1996-02,8350,0,RRC well layers + Statewide API data,0
+TX,42-197-30525,BOYLES #2,BOYLES,2,AMPAK OIL COMPANY,197,Hardeman,"PIARIST, SW (MISS)",34.1534,-99.49513,,,oil,plugged,plug,,,,1986-03,1996-02,8350,0,RRC well layers + Statewide API data,0
 TX,42-197-30526,"POTTS, J. L. ""18"" #1","POTTS, J. L. ""18""",1,"ENSERCH EXPLORATION, INC",197,Hardeman,,34.35154,-99.52104,,,unknown,plugged,plug,,,,,1983-01,,0,RRC well layers + Statewide API data,0
 TX,42-197-30527,WATKINS #1,WATKINS,1,H & K PLUGGING AND SALVAGE,197,Hardeman,QUANAH,34.34996,-99.73921,,,oil,plugged,plug,,,,1983-05,1996-10,5983,0,RRC well layers + Statewide API data,0
 TX,42-197-30528,GEORGIA PACIFIC CORP. #1-175,GEORGIA PACIFIC CORP.,1-175,"CRAWFORD ENERGY, INC.",197,Hardeman,,34.33356,-99.77696,,,unknown,plugged,plug,,,,,1983-01,,0,RRC well layers + Statewide API data,0
@@ -357,14 +357,14 @@ TX,42-197-30563,"CRAWFORD, J. I. #2","CRAWFORD, J. I.",2,"THOR,RAYMOND W. & ASSO
 TX,42-197-30564,"GEORGIA-PACIFIC ""B"" #1","GEORGIA-PACIFIC ""B""",1,"MADISON OIL CO.-HALBOUTY, M. T.",197,Hardeman,,34.33284,-99.73457,,,oil,plugged,plug,,,,,,8739,0,RRC well layers + Statewide API data,0
 TX,42-197-30565,PHILLIPS-POTTS UNIT #1,PHILLIPS-POTTS UNIT,1,"TRIO OPERATING COMPANY, INC.",197,Hardeman,,34.31917,-99.52108,,,unknown,plugged,plug,,,,,1983-05,,0,RRC well layers + Statewide API data,0
 TX,42-197-30566,CATO #2,CATO,2,CORDA CORPORATION,197,Hardeman,WEATHERMAN (CHAPPEL),34.12327,-99.56511,,,oil,active,well,,,,2000-12,,8110,0,RRC well layers + Statewide API data,0
-TX,42-197-30567,"LOVE ""20"" ST1 #3","LOVE ""20"" ST1",3,"ASSENT ENERGY PARTNERS, LLC",197,Hardeman,LOVE (MISSISSIPPIAN),34.33742,-99.5463,,,oil,active,well,,,,1996-07,,8807,0,RRC well layers + Statewide API data,0
+TX,42-197-30567,"LOVE ""20"" #3","LOVE ""20""",3,"ENSERCH EXPLORATION, INC",197,Hardeman,LOVE (MISSISSIPPIAN),34.33742,-99.5463,,,oil,active,well,,,,1996-07,,8807,0,RRC well layers + Statewide API data,0
 TX,42-197-30568,BOTTOMS #1,BOTTOMS,1,"WARNER DRILLING, INC.",197,Hardeman,,34.3885,-99.73764,,,unknown,plugged,plug,,,,,1983-06,,0,RRC well layers + Statewide API data,0
 TX,42-197-30569,TABOR ESTATE #1,TABOR ESTATE,1,"BENNETT RESOURCES, INC.",197,Hardeman,,34.19826,-99.82071,,,unknown,plugged,plug,,,,,1983-08,,0,RRC well layers + Statewide API data,0
 TX,42-197-30571,"HAWKINS ""A"" #1","HAWKINS ""A""",1,PHILLIPS OIL COMPANY,197,Hardeman,"CONLEY, S. (MISS-CHAPPEL)",34.19606,-99.6328,,,oil,plugged,plug,,,,,1983-10,8684,0,RRC well layers + Statewide API data,0
 TX,42-197-30572,LOVE-WOMACK #1,LOVE-WOMACK,1,"ENSERCH EXPLORATION, INC",197,Hardeman,,34.34121,-99.51949,,,unknown,plugged,plug,,,,,1983-10,,0,RRC well layers + Statewide API data,0
 TX,42-197-30573,WALSER-MEHARG UNIT #1,WALSER-MEHARG UNIT,1,"LARSON, PERRY L OPERATING CO INC",197,Hardeman,,34.18028,-99.53144,,,unknown,plugged,plug,,,,,1983-06,,0,RRC well layers + Statewide API data,0
 TX,42-197-30574,PURSLEY UNIT #1,PURSLEY UNIT,1,"DECLEVA, PAUL",197,Hardeman,,34.16266,-99.48783,,,unknown,plugged,plug,,,,,1983-06,,0,RRC well layers + Statewide API data,0
-TX,42-197-30575,PECHACEK #1A,PECHACEK,1A,AMPAK OIL COMPANY,197,Hardeman,SEARCYS (MISS),34.14334,-99.50379,34.14342,-99.50245,unknown,plugged,plug,,,,,2006-11,,1,RRC well layers + Statewide API data,0
+TX,42-197-30575,PECHACEK #1A,PECHACEK,1A,AMPAK OIL COMPANY,197,Hardeman,SEARCYS (MISS),34.14334,-99.50379,34.14342,-99.50245,unknown,plugged,plug,,,,,1983-08,,1,RRC well layers + Statewide API data,0
 TX,42-197-30576,GILLIAM #2RE,GILLIAM,2RE,"HOLMES EXPLORATION, LLC",197,Hardeman,WILDCAT,34.35406,-99.67221,,,unknown,plugged,plug,,,,2008-04,2014-10,8476,0,RRC well layers + Statewide API data,0
 TX,42-197-30577,WORLD MAP #1,WORLD MAP,1,CAG PETROLEUM CORP.,197,Hardeman,,34.2441,-99.53805,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-30578,QERU #10,QERU,10,"SUTHERLAND ENERGY CO., LLC",197,Hardeman,QUANAH,34.34644,-99.74256,,,injection,active,swd,,,,2026-07,,5955,0,RRC well layers + Statewide API data,1
@@ -381,11 +381,11 @@ TX,42-197-30589,"LOVE ""20"" UNIT #4","LOVE ""20"" UNIT",4,"ASSENT ENERGY PARTNE
 TX,42-197-30590,BROOKS #1,BROOKS,1,SIMO OIL CORP.,197,Hardeman,,34.32759,-99.70431,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
 TX,42-197-30591,TABOR ESTATE #2,TABOR ESTATE,2,"BENNETT RESOURCES, INC.",197,Hardeman,"HOLMES, E. (7750)",34.202,-99.82918,,,oil,plugged,plug,,,,1983-09,1984-11,8313,0,RRC well layers + Statewide API data,0
 TX,42-197-30592,"GRANGE ""A"" #1","GRANGE ""A""",1,PONY CREEK OPERATING LLC.,197,Hardeman,GRANGE,34.16083,-99.54437,,,oil,active,well,,,,1983-09,,8078,0,RRC well layers + Statewide API data,0
-TX,42-197-30593,CATO #3,CATO,3,CORDA CORPORATION,197,Hardeman,WEATHERMAN (CHAPPEL),34.12467,-99.56297,,,oil,active,well,,,,1983-10,,8075,0,RRC well layers + Statewide API data,0
-TX,42-197-30594,"BOYLES ""B"" #1","BOYLES ""B""",1,"FERGUSON, S. M. JR., INC.",197,Hardeman,"PIARIST, SW (MISS)",34.15788,-99.4923,,,oil,plugged,plug,,,,1983-09,2014-09,8233,0,RRC well layers + Statewide API data,0
+TX,42-197-30593,CATO #3,CATO,3,"DECLEVA, PAUL",197,Hardeman,MONCRIEF-DODSON (MISS. 7785),34.12467,-99.56297,,,oil,active,well,,,,1983-10,,8075,0,RRC well layers + Statewide API data,0
+TX,42-197-30594,BOYLES #3,BOYLES,3,AMPAK OIL COMPANY,197,Hardeman,"PIARIST, SW (MISS)",34.15788,-99.4923,,,oil,plugged,plug,,,,1983-09,2014-09,8233,0,RRC well layers + Statewide API data,0
 TX,42-197-30595,HOOCH #1,HOOCH,1,"TRIO OPERATING COMPANY, INC.",197,Hardeman,RAPPS (CONGL),34.13805,-99.58596,,,oil,plugged,plug,,,,1983-09,1986-10,8302,0,RRC well layers + Statewide API data,0
-TX,42-197-30596,HINES #1,HINES,1,RATLIFF OPERATING CORP.,197,Hardeman,WILDCAT,34.43542,-99.9399,,,unknown,plugged,plug,,,,,1991-01,,0,RRC well layers + Statewide API data,0
-TX,42-197-30597,PARKER-BRANDON UNIT #1,PARKER-BRANDON UNIT,1,FARRELL OIL COMPANY,197,Hardeman,QUANAH,34.34648,-99.69787,,,oil,plugged,plug,,,,1984-12,2000-05,8910,0,RRC well layers + Statewide API data,0
+TX,42-197-30596,HINES #1,HINES,1,RATLIFF OPERATING CORP.,197,Hardeman,WILDCAT,34.43542,-99.9399,,,unknown,plugged,plug,,,,,1983-09,,0,RRC well layers + Statewide API data,0
+TX,42-197-30597,PARKER-BRANDON UNIT #1 #1,PARKER-BRANDON UNIT #1,1,"FARREX, INC.",197,Hardeman,SWARTZ (PALO PINTO),34.34648,-99.69787,,,oil,plugged,plug,,,,1984-12,2000-05,8910,0,RRC well layers + Statewide API data,0
 TX,42-197-30598,PECHACEK #1,PECHACEK,1,"BENNETT & GUINN, INC.",197,Hardeman,WILDCAT,34.23131,-99.47735,,,unknown,plugged,plug,,,,,1983-10,8235,0,RRC well layers + Statewide API data,0
 TX,42-197-30599,"WALDRIP, ROGER #1","WALDRIP, ROGER",1,JONES CO.,197,Hardeman,,34.17481,-99.58826,,,unknown,plugged,plug,,,,,1983-10,,0,RRC well layers + Statewide API data,0
 TX,42-197-30600,"HOLCOMB ""A"" #1","HOLCOMB ""A""",1,PHILLIPS PETROLEUM COMPANY,197,Hardeman,LITTLE HOLMES (MISS.),34.15094,-99.52028,,,oil,plugged,plug,,,,1984-01,1984-10,8730,0,RRC well layers + Statewide API data,0
@@ -433,7 +433,7 @@ TX,42-197-30642,BELL #1,BELL,1,KADANE OIL COMPANY,197,Hardeman,WILDCAT (ABOVE 86
 TX,42-197-30643,MOFFETT #1,MOFFETT,1,BENNETT RESOURCES IN.,197,Hardeman,WILDCAT,34.33781,-99.4998,,,unknown,plugged,plug,,,,,1984-03,7066,0,RRC well layers + Statewide API data,0
 TX,42-197-30644,FERGUSON-ROGERS UNIT #1,FERGUSON-ROGERS UNIT,1,DIMOCK OPERATING COMPANY,197,Hardeman,"PIARIST, SW (MISS)",34.15734,-99.49869,,,oil,active,well,,,,1984-03,,8131,0,RRC well layers + Statewide API data,0
 TX,42-197-30645,"BELL ""A"" #1","BELL ""A""",1,KADANE CORPORATION,197,Hardeman,DING DONG (MISS),34.16011,-99.52058,,,oil,plugged,plug,,,,1984-03,2009-06,8310,0,RRC well layers + Statewide API data,0
-TX,42-197-30646,"LONG, JAMES #1","LONG, JAMES",1,"ASSENT ENERGY PARTNERS, LLC",197,Hardeman,TRAILER (HOLMES),34.12238,-99.69113,,,oil,active,well,,,,1994-12,,8025,0,RRC well layers + Statewide API data,0
+TX,42-197-30646,"LONG, JAMES #1","LONG, JAMES",1,"KEY ENERGY OF COLORADO, INC.",197,Hardeman,"HOLMES, E. (7750)",34.12238,-99.69113,,,oil,active,well,,,,1994-12,,8025,0,RRC well layers + Statewide API data,0
 TX,42-197-30647,"SHIVERS ""8"" #1","SHIVERS ""8""",1,"ENSERCH EXPLORATION, INC.",197,Hardeman,WILDCAT,34.37343,-99.51987,,,unknown,plugged,plug,,,,,1984-03,9261,0,RRC well layers + Statewide API data,0
 TX,42-197-30649,JO BALDON #1,JO BALDON,1,BRIDWELL OIL CO.,197,Hardeman,"QUANAH, SOUTH (CHAPPEL)",34.27819,-99.69685,,,oil,plugged,plug,,,,1984-04,1986-06,8904,0,RRC well layers + Statewide API data,0
 TX,42-197-30650,"HAYNES, G. #1","HAYNES, G.",1,BENNETT RESOURCES,197,Hardeman,WILDCAT,34.34369,-99.50271,,,unknown,plugged,plug,,,,,1984-04,9136,0,RRC well layers + Statewide API data,0
@@ -452,7 +452,7 @@ TX,42-197-30663,ROGERS LEWIS UNIT #1,ROGERS LEWIS UNIT,1,"TRIO OPERATING COMPANY
 TX,42-197-30664,TUCKER #1,TUCKER,1,"DECLEVA, PAUL",197,Hardeman,WILDCAT,34.20635,-99.7092,,,unknown,plugged,plug,,,,,1984-05,8829,0,RRC well layers + Statewide API data,0
 TX,42-197-30665,"BRUNSON ""A"" #1","BRUNSON ""A""",1,PHILLIPS PETROLEUM COMPANY,197,Hardeman,GLACIER (7380 CONGL.),34.1529,-99.61022,,,oil,plugged,plug,,,,1984-07,1987-05,8485,0,RRC well layers + Statewide API data,0
 TX,42-197-30666,WALL #2,WALL,2,PERRY L. LARSON OPERATING CO.,197,Hardeman,WILDCAT,34.1625,-99.62623,,,unknown,plugged,plug,,,,,1984-05,8140,0,RRC well layers + Statewide API data,0
-TX,42-197-30667,PURSLEY-BELL UNIT #1,PURSLEY-BELL UNIT,1,KADANE OIL CO,197,Hardeman,WILDCAT,34.14791,-99.53951,,,unknown,plugged,plug,,,,,2004-04,8316,0,RRC well layers + Statewide API data,0
+TX,42-197-30667,PURSLEY-BELL UNIT #1,PURSLEY-BELL UNIT,1,KADANE OIL CO,197,Hardeman,WILDCAT,34.14791,-99.53951,,,unknown,plugged,plug,,,,,1984-05,8316,0,RRC well layers + Statewide API data,0
 TX,42-197-30668,MATTHEWS EMBRY UNIT #1,MATTHEWS EMBRY UNIT,1,SIMO OIL CORPORATION,197,Hardeman,WILDCAT,34.18625,-99.60267,,,unknown,plugged,plug,,,,,1984-04,8450,0,RRC well layers + Statewide API data,0
 TX,42-197-30669,CUNNINGHAM #2,CUNNINGHAM,2,"GREENWOOD INDUSTIES, INC.",197,Hardeman,WILDCAT,34.36062,-99.68251,,,unknown,plugged,plug,,,,,1984-05,8892,0,RRC well layers + Statewide API data,0
 TX,42-197-30670,THORP #1,THORP,1,JIM BRADFORD,197,Hardeman,WILDCAT,34.33557,-99.52859,,,unknown,plugged,plug,,,,,1984-07,8980,0,RRC well layers + Statewide API data,0
@@ -474,10 +474,10 @@ TX,42-197-30687,CRAWFORD ENERGY-VANTINE #2,CRAWFORD ENERGY-VANTINE,2,"GREENWOOD 
 TX,42-197-30688,ROBINSON #1,ROBINSON,1,"DURHAM,INC.",197,Hardeman,WILDCAT ABOVE 8900,34.45941,-99.87002,,,unknown,plugged,plug,,,,,1984-06,6755,0,RRC well layers + Statewide API data,0
 TX,42-197-30689,"WALSER, C. #2","WALSER, C.",2,"LARSON, PERRY L. OPERATING CO.",197,Hardeman,WILDCAT,34.17753,-99.53746,,,unknown,plugged,plug,,,,,1984-07,8288,0,RRC well layers + Statewide API data,0
 TX,42-197-30690,X #1,X,1,X,197,Hardeman,X,34.17064,-99.53502,,,unknown,dry,plug,,,,,,,0,RRC well layers + Statewide API data,0
-TX,42-197-30691,"TURNER ""434"" #1","TURNER ""434""",1,"ENSERCH EXPLORATION, INC.",197,Hardeman,WILDCAT,34.10072,-99.70105,,,unknown,plugged,plug,,,,,2001-07,7847,0,RRC well layers + Statewide API data,0
-TX,42-197-30692,HURST #1,HURST,1,EAGLE OIL & GAS CO.,197,Hardeman,WILDCAT,34.28986,-99.69234,,,unknown,plugged,plug,,,,,1988-09,9060,0,RRC well layers + Statewide API data,0
+TX,42-197-30691,"TURNER ""434"" #1","TURNER ""434""",1,"ENSERCH EXPLORATION, INC.",197,Hardeman,WILDCAT,34.10072,-99.70105,,,unknown,plugged,plug,,,,,1984-06,7847,0,RRC well layers + Statewide API data,0
+TX,42-197-30692,HURST #1,HURST,1,EAGLE OIL & GAS CO.,197,Hardeman,WILDCAT,34.28986,-99.69234,,,unknown,plugged,plug,,,,,1984-09,9060,0,RRC well layers + Statewide API data,0
 TX,42-197-30694,BROOKS #1,BROOKS,1,MAGNUM PRODUCTION & WELL SERVICE,197,Hardeman,AAA (CHAPEL),34.32232,-99.71042,,,oil,plugged,plug,,,,1984-08,1997-08,8810,0,RRC well layers + Statewide API data,0
-TX,42-197-30695,JOHNSON-WELLS #1,JOHNSON-WELLS,1,EAGLE OIL & GAS CO.,197,Hardeman,WILDCAT,34.33184,-99.68223,,,unknown,plugged,plug,,,,,1988-11,8770,0,RRC well layers + Statewide API data,0
+TX,42-197-30695,JOHNSON-WELLS #1,JOHNSON-WELLS,1,EAGLE OIL & GAS CO.,197,Hardeman,WILDCAT,34.33184,-99.68223,,,unknown,plugged,plug,,,,,1984-06,8770,0,RRC well layers + Statewide API data,0
 TX,42-197-30697,B. J. WILSON #2,B. J. WILSON,2,"TITAN EXPLORATION, INC.",197,Hardeman,PRAIRIE VIEW (CONGL.),34.12102,-99.51971,,,oil,plugged,plug,,,,1984-10,1986-01,8105,0,RRC well layers + Statewide API data,0
 TX,42-197-30698,TURNER 437 #1,TURNER 437,1,"ENSERCH EXPLORATION, INC.",197,Hardeman,WILDCAT,34.10279,-99.72705,,,unknown,plugged,plug,,,,,1984-06,8036,0,RRC well layers + Statewide API data,0
 TX,42-197-30699,HOLCOMB #2,HOLCOMB,2,PHILLIPS OIL CO.,197,Hardeman,WILDCAT,34.15215,-99.52061,,,unknown,plugged,plug,,,,,1984-06,8620,0,RRC well layers + Statewide API data,0
@@ -539,11 +539,11 @@ TX,42-197-30761,EMERSON HUIE #1,EMERSON HUIE,1,PERRY LARSON OPR. CO.,197,Hardema
 TX,42-197-30762,"ANDREWS ""A"" #2","ANDREWS ""A""",2,"WALSH, HOWARD F. JR.",197,Hardeman,QUANAH,34.22242,-99.80421,,,unknown,plugged,plug,,,,,1984-10,8656,0,RRC well layers + Statewide API data,0
 TX,42-197-30763,PECHACEK #4,PECHACEK,4,"S M FERGUSON, JR., INC.",197,Hardeman,WILDCAT,34.14715,-99.50508,,,unknown,plugged,plug,,,,,1984-10,8278,0,RRC well layers + Statewide API data,0
 TX,42-197-30764,"YEAGER ""191"" UNIT #1","YEAGER ""191"" UNIT",1,"ENSERCH EXPLORATION, INC.",197,Hardeman,WILDCAT,34.27064,-99.80377,,,unknown,plugged,plug,,,,,1984-10,8836,0,RRC well layers + Statewide API data,0
-TX,42-197-30765,JUDD #1 A,JUDD,1 A,"ASSENT ENERGY PARTNERS, LLC",197,Hardeman,TRAILER (HOLMES),34.11225,-99.68229,,,oil,active,well,,,,1985-09,,7753,0,RRC well layers + Statewide API data,0
+TX,42-197-30765,JUDD #1 A,JUDD,1 A,CIMAREX ENERGY CO.,197,Hardeman,"HOLMES, E. (7750)",34.11225,-99.68229,,,oil,active,well,,,,1985-09,,7753,0,RRC well layers + Statewide API data,0
 TX,42-197-30766,CRAWFORD ENERGY-GERORGIA PAC. #C1,CRAWFORD ENERGY-GERORGIA PAC.,C1,"GREENWOOD INDUSTRIES, INC.",197,Hardeman,WILDCAT,34.32493,-99.82933,,,unknown,plugged,plug,,,,,1984-10,8609,0,RRC well layers + Statewide API data,0
 TX,42-197-30767,LANDERS UNIT #1,LANDERS UNIT,1,JONES CO.,197,Hardeman,WILDCAT,34.31457,-99.72159,,,unknown,plugged,plug,,,,,1985-04,9000,0,RRC well layers + Statewide API data,0
 TX,42-197-30768,BOBBIE GERALD #1,BOBBIE GERALD,1,KOHLER ENERGY CORPORATION,197,Hardeman,WILDCAT,34.21677,-99.5988,,,unknown,plugged,plug,,,,,1984-10,8448,0,RRC well layers + Statewide API data,0
-TX,42-197-30769,DICKEY #1,DICKEY,1,EAGLE OIL & GAS CO.,197,Hardeman,WILDCAT,34.29383,-99.68043,,,unknown,plugged,plug,,,,,1985-06,9102,0,RRC well layers + Statewide API data,0
+TX,42-197-30769,DICKEY #1,DICKEY,1,EAGLE OIL & GAS CO.,197,Hardeman,WILDCAT,34.29383,-99.68043,,,unknown,plugged,plug,,,,,1984-10,9102,0,RRC well layers + Statewide API data,0
 TX,42-197-30770,KENNEDY UNIT #1,KENNEDY UNIT,1,JONES CO.,197,Hardeman,"CONLEY, S. (PALO PINTO)",34.17143,-99.56273,,,oil,plugged,plug,,,,1984-12,1986-11,8450,0,RRC well layers + Statewide API data,0
 TX,42-197-30771,WELLS-NICHOLS UNIT #2,WELLS-NICHOLS UNIT,2,"KEY ENERGY OF COLORADO, INC.",197,Hardeman,APEX (MISSISSIPPIAN),34.34322,-99.65139,,,oil,plugged,plug,,,,,2010-09,8674,0,RRC well layers + Statewide API data,0
 TX,42-197-30772,"WALSER, C. #3","WALSER, C.",3,COBRA OIL & GAS CORPORATION,197,Hardeman,WALSER (MISS),34.17727,-99.53559,,,oil,active,well,,,,1984-12,,8105,0,RRC well layers + Statewide API data,0
@@ -556,7 +556,7 @@ TX,42-197-30779,"CREIGHTON, MYRTLE #1","CREIGHTON, MYRTLE",1,"TITAN EXPLORATION,
 TX,42-197-30780,TABOR #1,TABOR,1,"WALSH, F. HOWARD, JR.",197,Hardeman,WILDCAT,34.21923,-99.81475,,,unknown,plugged,plug,,,,,1984-11,8585,0,RRC well layers + Statewide API data,0
 TX,42-197-30781,HOPKINS UNIT NO. 1 #1272,HOPKINS UNIT NO. 1,1272,"ENSERCH EXPLORATION, INC.",197,Hardeman,WILDCAT,34.43572,-99.88389,,,unknown,plugged,plug,,,,,1984-12,8188,0,RRC well layers + Statewide API data,0
 TX,42-197-30782,GEORGIA-PACIFIC #2A,GEORGIA-PACIFIC,2A,GIBSON ROYALTY COMPANY,197,Hardeman,QUANAH,34.33689,-99.7268,,,oil,plugged,plug,,,,1984-12,1996-05,5890,0,RRC well layers + Statewide API data,0
-TX,42-197-30783,"JEFFERY, CRAWFORD ENERGY #2","JEFFERY, CRAWFORD ENERGY",2,"GREENWOOD INDUSTRIES, INC.",197,Hardeman,WILDCAT,34.36603,-99.75197,,,unknown,plugged,plug,,,,,1986-03,8950,0,RRC well layers + Statewide API data,0
+TX,42-197-30783,"JEFFERY, CRAWFORD ENERGY #2","JEFFERY, CRAWFORD ENERGY",2,"GREENWOOD INDUSTRIES, INC.",197,Hardeman,WILDCAT,34.36603,-99.75197,,,unknown,plugged,plug,,,,,1984-11,8950,0,RRC well layers + Statewide API data,0
 TX,42-197-30784,GEORGIA-PACIFIC #3 A,GEORGIA-PACIFIC,3 A,GIBSON ROYALTY COMPANY,197,Hardeman,QUANAH,34.34263,-99.72617,,,oil,plugged,plug,,,,1985-07,1996-05,5933,0,RRC well layers + Statewide API data,0
 TX,42-197-30785,"MARSHALL, CRAWFORD ENERGY #1","MARSHALL, CRAWFORD ENERGY",1,"GREENWOOD INDUSTRIES, INC.",197,Hardeman,WILDCAT,34.37321,-99.83473,,,unknown,plugged,plug,,,,,1984-12,8750,0,RRC well layers + Statewide API data,0
 TX,42-197-30786,CARPENTER #1,CARPENTER,1,DETECTOR OIL COMPANY,197,Hardeman,KYLE MISS,34.34919,-99.54265,,,unknown,plugged,plug,,,,,1985-01,9200,0,RRC well layers + Statewide API data,0
@@ -594,7 +594,7 @@ TX,42-197-30820,WALSER #1,WALSER,1,"PRODUCERS OPERATING CO., INC.",197,Hardeman,
 TX,42-197-30821,"MOFFETT ""B"" #1","MOFFETT ""B""",1,PHILLIPS OIL CO.,197,Hardeman,WILDCAT,34.33784,-99.48892,,,unknown,plugged,plug,,,,,1985-02,8750,0,RRC well layers + Statewide API data,0
 TX,42-197-30822,"HOWARD ""C"" #1","HOWARD ""C""",1,PHILLIPS OIL COMPANY,197,Hardeman,WILDCAT,34.37615,-99.77458,,,unknown,plugged,plug,,,,,1985-03,8878,0,RRC well layers + Statewide API data,0
 TX,42-197-30823,SCHOMKER-LAMBERT #1,SCHOMKER-LAMBERT,1,KADANE OIL CO.,197,Hardeman,WILDCAT,34.19388,-99.50172,,,unknown,plugged,plug,,,,,1985-03,8414,0,RRC well layers + Statewide API data,0
-TX,42-197-30824,"WILSON ""39"" #1","WILSON ""39""",1,TXO PRODUCTION CORP.,197,Hardeman,WILDCAT,34.25613,-99.49379,,,unknown,plugged,plug,,,,,1988-10,8866,0,RRC well layers + Statewide API data,0
+TX,42-197-30824,"WILSON ""39"" #1","WILSON ""39""",1,TXO PRODUCTION CORP.,197,Hardeman,WILDCAT,34.25613,-99.49379,,,unknown,plugged,plug,,,,,1986-01,8866,0,RRC well layers + Statewide API data,0
 TX,42-197-30826,GRANGE #1,GRANGE,1,"PRODUCERS OPERATING CO., INC.",197,Hardeman,WILDCAT,34.17884,-99.55204,,,unknown,plugged,plug,,,,,1985-03,8550,0,RRC well layers + Statewide API data,0
 TX,42-197-30827,JOHNSON-WELLS #2,JOHNSON-WELLS,2,SIMO OIL CORP.,197,Hardeman,WILDCAT,34.33225,-99.68134,,,unknown,plugged,plug,,,,,1985-02,8800,0,RRC well layers + Statewide API data,0
 TX,42-197-30828,CRAWFORD ENERGY-BROWN #15,CRAWFORD ENERGY-BROWN,15,"GREENWOOD INDUSTRIES, INC.",197,Hardeman,WILDCAT,34.16375,-99.64387,,,unknown,plugged,plug,,,,,1985-03,8500,0,RRC well layers + Statewide API data,0
@@ -620,7 +620,7 @@ TX,42-197-30850,MELINGA-DAVIS #5001,MELINGA-DAVIS,5001,MELINGA OIL & GAS INC.,19
 TX,42-197-30851,"WILIAMS, JESSIE #1","WILIAMS, JESSIE",1,THE MCBEE COMPANY,197,Hardeman,WILDCAT,34.1589,-99.6664,,,unknown,plugged,plug,,,,,1985-05,8521,0,RRC well layers + Statewide API data,0
 TX,42-197-30852,"BOUCHER, R.R. #2","BOUCHER, R.R.",2,"FERGUSON, S.M. JR. INC.",197,Hardeman,WILDCAT,34.14569,-99.49906,,,unknown,plugged,plug,,,,,1985-05,8188,0,RRC well layers + Statewide API data,0
 TX,42-197-30853,RENEAU #1,RENEAU,1,TEMA OIL AND GAS COMPANY,197,Hardeman,WILDCAT,34.24619,-99.56017,,,unknown,plugged,plug,,,,2007-02,2010-07,8773,0,RRC well layers + Statewide API data,0
-TX,42-197-30854,HOLCOMB #1,HOLCOMB,1,"DECLEVA, PAUL",197,Hardeman,"QUANAH, SOUTH (CHAPPEL)",34.3056,-99.68758,,,unknown,plugged,plug,,,,,2003-12,8837,0,RRC well layers + Statewide API data,0
+TX,42-197-30854,HOLCOMB #1,HOLCOMB,1,"DECLEVA, PAUL",197,Hardeman,"QUANAH, SOUTH (CHAPPEL)",34.3056,-99.68758,,,unknown,plugged,plug,,,,,1985-05,8837,0,RRC well layers + Statewide API data,0
 TX,42-197-30855,"LOVELESS ""E"" UNIT #1","LOVELESS ""E"" UNIT",1,EXPANDO OIL COMPANY,197,Hardeman,,34.3195,-99.59634,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-30856,MELINGA-EMERSON UNIT #5601,MELINGA-EMERSON UNIT,5601,MELINGA OIL & GAS INC.,197,Hardeman,WILDCAT,34.21517,-99.53986,,,unknown,plugged,plug,,,,,1985-06,8600,0,RRC well layers + Statewide API data,0
 TX,42-197-30857,EKERN #1,EKERN,1,BUFFCO PRODUCTION INC.,197,Hardeman,,34.10665,-99.64099,,,oil,plugged,plug,,,,,,8213,0,RRC well layers + Statewide API data,0
@@ -1176,7 +1176,7 @@ TX,42-197-31423,WEST ESTATE #1,WEST ESTATE,1,"ASSENT ENERGY PARTNERS, LLC",197,H
 TX,42-197-31424,C. E. TRUST #1,C. E. TRUST,1,"CRAWFORD ENERGY, INCORPORATED",197,Hardeman,,34.13818,-99.48771,,,oil,plugged,plug,,,,,,8158,0,RRC well layers + Statewide API data,0
 TX,42-197-31425,COBURN #1,COBURN,1,"RIO PETROLEUM, INC.",197,Hardeman,WILDCAT,34.14562,-99.55895,,,unknown,plugged,plug,,,,,1998-02,8272,0,RRC well layers + Statewide API data,0
 TX,42-197-31426,JEFFREY #1A,JEFFREY,1A,CIMAREX ENERGY CO.,197,Hardeman,SHERLOCK (HOLMES),34.17093,-99.75106,,,oil,plugged,plug,,,,2004-10,2012-03,8505,0,RRC well layers + Statewide API data,0
-TX,42-197-31427,LYTLE UNIT #1,LYTLE UNIT,1,CORDA CORPORATION,197,Hardeman,ST. BONIFACE (MISS.),34.42088,-99.79833,,,oil,active,well,,,,1998-04,,8378,0,RRC well layers + Statewide API data,0
+TX,42-197-31427,LYTLE UNIT #1,LYTLE UNIT,1,CORDA CORPORATION,197,Hardeman,ST. BONIFACE (MISS.),34.42088,-99.79833,,,oil,plugged,plug,,,,1998-04,2026-11,8378,0,RRC well layers + Statewide API data,0
 TX,42-197-31428,SCHMOKER LAMBERT TABOR UNIT #2,SCHMOKER LAMBERT TABOR UNIT,2,COBRA OIL & GAS CORPORATION,197,Hardeman,"CHILLICOTHE, S. (MISS. LIME)",34.19095,-99.5132,,,oil,plugged,plug,,,,1998-04,2025-12,8023,0,RRC well layers + Statewide API data,0
 TX,42-197-31429,CATO UNIT #1,CATO UNIT,1,"KEY ENERGY OF COLORADO, INC.",197,Hardeman,WILDCAT,34.12798,-99.55153,,,unknown,plugged,plug,,,,,1998-02,8352,0,RRC well layers + Statewide API data,0
 TX,42-197-31430,NICHOLS UNIT #1,NICHOLS UNIT,1,"KEY ENERGY OF COLORADO, INC.",197,Hardeman,WILDCAT,34.35445,-99.64539,,,unknown,plugged,plug,,,,1998-03,2010-06,8634,0,RRC well layers + Statewide API data,0
@@ -1472,7 +1472,7 @@ TX,42-197-31728,WELLS UNIT #3,WELLS UNIT,3,"ASSENT ENERGY PARTNERS, LLC",197,Har
 TX,42-197-31729,CAPTAIN BILL MCDONALD #1,CAPTAIN BILL MCDONALD,1,BUFFCO PRODUCTION INC.,197,Hardeman,CROSSROADS (STRAWN),34.29517,-99.61037,34.29626,-99.62521,unknown,permit,well,,,,2017-03,,8750,1,RRC well layers + Statewide API data,0
 TX,42-197-31730,THOMAS HARDEMAN #1,THOMAS HARDEMAN,1,BUFFCO PRODUCTION INC.,197,Hardeman,BBBB (CONGL.),34.09816,-99.69537,,,oil,active,well,,,,2017-08,,7859,0,RRC well layers + Statewide API data,0
 TX,42-197-31731,CROCKER UNIT #1,CROCKER UNIT,1,BUFFCO PRODUCTION INC.,197,Hardeman,MARGARET (CANYON REEF),34.31473,-99.72131,,,unknown,plugged,plug,,,,2017-02,2021-12,5850,0,RRC well layers + Statewide API data,0
-TX,42-197-31732,TURNER 'A' #2,TURNER 'A',2,BUFFCO PRODUCTION INC.,197,Hardeman,BBBB (CONGL.),34.10809,-99.70063,,,oil,active,well,,,,2025-12,,7850,0,RRC well layers + Statewide API data,1
+TX,42-197-31732,TURNER 'A' #2,TURNER 'A',2,BUFFCO PRODUCTION INC.,197,Hardeman,BBBB (CONGL.),34.10809,-99.70063,,,oil,active,well,,,,2026-09,,7850,0,RRC well layers + Statewide API data,1
 TX,42-197-31733,CATO #1,CATO,1,"DRY FORK PRODUCTION CO., LLC",197,Hardeman,"HOLMES, E. (7750)",34.11168,-99.57838,,,oil,active,well,,,,2017-04,,7952,0,RRC well layers + Statewide API data,0
 TX,42-197-31734,,,1A,,197,Hardeman,,34.16415,-99.47637,,,oil,plugged,plug,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-31734,PURSLEY #1,PURSLEY,1,"TRIO CONSULTING & MANAGEMENT,LLC",197,Hardeman,"PIARIST, SW (MISS)",34.17339,-99.49387,34.17283,-99.49424,unknown,plugged,plug,,,,,2017-02,8366,1,RRC well layers + Statewide API data,0
@@ -1556,7 +1556,7 @@ TX,42-197-31812,CARDINAL #1,CARDINAL,1,TRIO CONSULTING & MANAGEMENT LLC,197,Hard
 TX,42-197-31813,CARDINAL #2,CARDINAL,2,"TRIO CONSULTING & MANAGEMENT,LLC",197,Hardeman,INDEPENDENCE (MISS),34.33781,-99.59414,,,oil,active,well,,,,2025-01,,8734,0,RRC well layers + Statewide API data,1
 TX,42-197-31814,HOLBROOK #1,HOLBROOK,1,"TRIO CONSULTING & MANAGEMENT,LLC",197,Hardeman,QUANAH (CHAPPEL),34.32945,-99.76706,34.32995,-99.76685,unknown,plugged,plug,,,,,2026-06,8825,1,RRC well layers + Statewide API data,0
 TX,42-197-31815,STEPP 110 #4,STEPP 110,4,"TRIO CONSULTING & MANAGEMENT,LLC",197,Hardeman,,34.19207,-99.70223,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
-TX,42-197-31817,,,1,,197,Hardeman,,34.43102,-99.83014,34.43228,-99.83017,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
+TX,42-197-31818,PARKER #1,PARKER,1,CORLENA OIL COMPANY,197,Hardeman,,34.43102,-99.83014,34.43172,-99.83017,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
 TX,42-197-73456,,,1,,197,Hardeman,,34.08928,-99.53088,,,unknown,permit,well,,,,,,,0,RRC well layers + Statewide API data,0
 TX,42-197-77777,,,1,,197,Hardeman,,34.08928,-99.53088,34.08938,-99.53068,unknown,permit,well,,,,,,,1,RRC well layers + Statewide API data,0
 TX,42-197-80005,"CONLEY, C. G. #16","CONLEY, C. G.",16,"PWR OPERATING, LLC",197,Hardeman,CONLEY (MISS.),34.24527,-99.63743,,,oil,active,well,,,,1982-01,,8222,0,RRC well layers + Statewide API data,0
