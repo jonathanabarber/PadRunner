@@ -1528,7 +1528,7 @@ CA,04-111-01552,Dull 3,Dull,3,,111,Ventura,Ojai,34.432728,-119.115082,,,oil_gas,
 CA,04-111-01553,Dull 4,Dull,4,,111,Ventura,Ojai,34.433018,-119.114464,,,oil_gas,unknown,oth,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-01554,H. & S. 1,H. & S.,1,,111,Ventura,Ojai,34.432728,-119.1148,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-01555,H. & S. 2,H. & S.,2,,111,Ventura,Ojai,34.432686,-119.114372,,,oil_gas,unknown,oth,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-111-01556,Weldon Canyon 1,Weldon Canyon,1,,111,Ventura,Ojai,34.36961,-119.283234,,,oil_gas,inactive,well,,,1951-04-17,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-111-01556,Weldon Canyon 1,Weldon Canyon,1,,111,Ventura,Ojai,34.36961,-119.283234,,,oil_gas,active,well,,,1951-04-17,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-01557,Weldon Canyon 2,Weldon Canyon,2,,111,Ventura,Ojai,34.370384,-119.28054,,,oil_gas,inactive,well,,,1951-05-22,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-01558,Weldon Canyon 3,Weldon Canyon,3,,111,Ventura,Ojai,34.367928,-119.283813,,,other,dry,plug,,,1951-07-19,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-01559,Weldon Canyon 4,Weldon Canyon,4,,111,Ventura,Ojai,34.373428,-119.277527,,,other,dry,plug,,,1951-08-16,,,,0,CalGEM WellSTAR (All Wells),0
@@ -1796,7 +1796,7 @@ CA,04-111-01877,Grubb 418,Grubb,418,,111,Ventura,Rincon,34.332874,-119.345261,,,
 CA,04-111-01878,Grubb 419,Grubb,419,,111,Ventura,Rincon,34.33316,-119.355263,,,injection,plugged,plug,,,1952-02-18,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-01879,Hobson 2,Hobson,2,,111,Ventura,Rincon,34.340045,-119.380796,,,oil_gas,active,well,,,1936-08-21,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-01880,Hobson 3,Hobson,3,,111,Ventura,Rincon,34.34211,-119.377197,,,other,dry,plug,,,1937-02-20,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-111-01881,Hobson 4,Hobson,4,,111,Ventura,Rincon,34.341133,-119.382184,,,oil_gas,inactive,well,,,1937-09-06,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-111-01881,Hobson 4,Hobson,4,,111,Ventura,Rincon,34.341133,-119.382184,,,oil_gas,active,well,,,1937-09-06,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-01882,Hobson 5,Hobson,5,,111,Ventura,Rincon,34.337982,-119.378632,,,oil_gas,active,well,,,1941-08-04,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-01883,Hobson 6,Hobson,6,,111,Ventura,Rincon,34.340332,-119.380699,,,swd,active,swd,,,1955-09-20,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-01884,Well No. 1,Well No.,1,,111,Ventura,Rincon,34.356205,-119.440605,,,other,dry,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -3920,7 +3920,7 @@ CA,04-111-04075,Well No. 1,Well No.,1,,111,Ventura,Temescal,34.465118,-118.77275
 CA,04-111-04076,Hidden 1,Hidden,1,,111,Ventura,Temescal,34.462364,-118.779358,,,oil_gas,inactive,well,,,1936-12-20,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-04077,Hidden 3,Hidden,3,,111,Ventura,Temescal,34.4608,-118.781151,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-04078,Hidden 4,Hidden,4,,111,Ventura,Temescal,34.46096,-118.780807,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-111-04079,Snow 1A,Snow,1A,,111,Ventura,Temescal,34.461922,-118.773354,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-111-04079,Snow 1A,Snow,1A,,111,Ventura,Temescal,34.461922,-118.773354,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-04080,Snow 2,Snow,2,,111,Ventura,Temescal,34.461742,-118.774521,,,swd,inactive,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-04081,Snow 3,Snow,3,,111,Ventura,Temescal,34.461735,-118.775734,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-04082,Snow 4,Snow,4,,111,Ventura,Temescal,34.461708,-118.776924,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -4508,7 +4508,7 @@ CA,04-111-04663,Hartman East 44,Hartman East,44,,111,Ventura,Ventura,34.319656,-
 CA,04-111-04664,Hartman East 45,Hartman East,45,,111,Ventura,Ventura,34.320812,-119.278008,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-04665,Hartman East 46,Hartman East,46,,111,Ventura,Ventura,34.320507,-119.283241,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-04666,Hartman East 47,Hartman East,47,,111,Ventura,Ventura,34.320309,-119.27993,,,oil_gas,active,well,,,1954-03-22,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-111-04667,Hartman East 49,Hartman East,49,,111,Ventura,Ventura,34.320992,-119.275085,,,injection,active,swd,,,1954-10-05,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-111-04667,Hartman East 49,Hartman East,49,,111,Ventura,Ventura,34.320992,-119.275085,,,injection,inactive,swd,,,1954-10-05,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-04668,Hartman East 50,Hartman East,50,,111,Ventura,Ventura,34.321075,-119.271935,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-04669,Hartman East 52,Hartman East,52,,111,Ventura,Ventura,34.322315,-119.269279,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-04670,Hartman East 53,Hartman East,53,,111,Ventura,Ventura,34.320797,-119.278076,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -6006,7 +6006,7 @@ CA,04-111-06190,Hobson B-7,Hobson,B-7,,111,Ventura,Rincon,34.347137,-119.417023,
 CA,04-111-06191,Hobson A-18-W,Hobson,A-18-W,,111,Ventura,Rincon,34.331535,-119.361137,,,injection,inactive,swd,,,1945-11-30,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-06192,Hobson B-22,Hobson,B-22,,111,Ventura,Rincon,34.347996,-119.412315,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-06193,Hobson B-28,Hobson,B-28,,111,Ventura,Rincon,34.345078,-119.40564,,,oil_gas,plugged,plug,,,1939-10-19,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-111-06194,Hobson 1,Hobson,1,,111,Ventura,Rincon,34.338966,-119.378677,,,oil_gas,inactive,well,,,1935-11-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-111-06194,Hobson 1,Hobson,1,,111,Ventura,Rincon,34.338966,-119.378677,,,oil_gas,active,well,,,1935-11-08,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-06195,Frankel 3,Frankel,3,,111,Ventura,Sespe,34.479465,-118.881226,,,swd,inactive,swd,,,1963-10-09,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-06196,Slocum 5,Slocum,5,,111,Ventura,Santa Paula (ABD),34.418083,-119.094444,,,oil_gas,plugged,plug,,,1891-01-01,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-06197,Tapo 29,Tapo,29,,111,Ventura,Simi,34.305695,-118.72718,,,injection,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -7746,8 +7746,8 @@ CA,04-111-21628,Hartman 25,Hartman,25,,111,Ventura,Ventura,34.323769,-119.285812
 CA,04-111-21630,Taylor 747,Taylor,747,,111,Ventura,Ventura,34.320438,-119.323692,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21632,Culbert 38,Culbert,38,,111,Ventura,South Mountain,34.322731,-119.015427,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21633,Oakridge 70-3,Oakridge,70-3,,111,Ventura,Oakridge,34.368523,-118.75724,,,oil_gas,active,well,,,1992-01-08,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-111-21634,Temescal 9-1,Temescal,9-1,,111,Ventura,Temescal,34.450977,-118.763634,,,oil_gas,inactive,well,,,1992-03-12,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-111-21635,Temescal 9-2,Temescal,9-2,,111,Ventura,Temescal,34.450939,-118.763596,,,oil_gas,inactive,well,,,1993-09-02,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-111-21634,Temescal 9-1,Temescal,9-1,,111,Ventura,Temescal,34.450977,-118.763634,,,oil_gas,active,well,,,1992-03-12,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-111-21635,Temescal 9-2,Temescal,9-2,,111,Ventura,Temescal,34.450939,-118.763596,,,oil_gas,active,well,,,1993-09-02,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21636,Atha 1,Atha,1,,111,Ventura,Any Field,34.411655,-118.735191,,,other,dry,plug,,,1992-07-12,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21637,Tapo Canyon 35-1,Tapo Canyon,35-1,,111,Ventura,Simi,34.301311,-118.729332,,,oil_gas,plugged,plug,,,1994-03-19,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21639,Culbert 39,Culbert,39,,111,Ventura,South Mountain,34.321293,-119.017822,,,oil_gas,active,well,,,1992-12-20,,,,0,CalGEM WellSTAR (All Wells),0
@@ -7772,7 +7772,7 @@ CA,04-111-21658,Well No. 2,Well No.,2,,111,Ventura,Any Field,34.452801,-119.4108
 CA,04-111-21659,Coldwater 1,Coldwater,1,,111,Ventura,Sespe,34.471828,-118.930962,,,oil_gas,plugged,plug,,,1964-10-20,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21660,WD 1,WD,1,,111,Ventura,Shiells Canyon,34.368031,-118.862419,,,swd,inactive,swd,,,1995-04-19,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21661,Vaca W.S. 1,Vaca,W.S. 1,,111,Ventura,Oxnard,34.18803,-119.131752,,,water_supply,plugged,plug,,,1982-01-07,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-111-21662,Temescal 9-6,Temescal,9-6,,111,Ventura,Temescal,34.449062,-118.772774,,,oil_gas,inactive,well,,,1995-08-31,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-111-21662,Temescal 9-6,Temescal,9-6,,111,Ventura,Temescal,34.449062,-118.772774,,,oil_gas,active,well,,,1995-08-31,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21663,Equity 1,Equity,1,,111,Ventura,Conejo (ABD),34.203175,-118.98896,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21664,Equity 2,Equity,2,,111,Ventura,Conejo (ABD),34.202663,-118.989098,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21665,Equity 3,Equity,3,,111,Ventura,Conejo (ABD),34.202206,-118.989037,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -8008,7 +8008,7 @@ CA,04-111-21904,Taylor 757,Taylor,757,,111,Ventura,Ventura,34.318199,-119.31723,
 CA,04-111-21905,Unrecorded 1,Unrecorded,1,,111,Ventura,Ojai,34.433472,-119.133827,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21906,Taylor 754,Taylor,754,,111,Ventura,Ventura,34.318169,-119.319481,,,oil_gas,active,well,,,2004-09-16,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21907,Lease by Union Oil Company of California,Lease by Union Oil Company of California,,,111,Ventura,Santa Paula (ABD),34.395863,-119.180901,,,other,dry,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-111-21909,Temescal 9-8,Temescal,9-8,,111,Ventura,Temescal,34.451112,-118.763603,,,oil_gas,inactive,well,,,2005-02-08,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-111-21909,Temescal 9-8,Temescal,9-8,,111,Ventura,Temescal,34.451112,-118.763603,,,oil_gas,active,well,,,2005-02-08,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21910,Taylor 755,Taylor,755,,111,Ventura,Ventura,34.320641,-119.312988,,,oil_gas,active,well,,,2005-08-18,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21911,Taylor 758,Taylor,758,,111,Ventura,Ventura,34.319706,-119.31926,,,oil_gas,active,well,,,2005-09-25,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-111-21912,Vivian Rosenmund 1,Vivian Rosenmund,1,,111,Ventura,Cabrillo,34.171249,-119.134117,,,oil_gas,active,well,,,2006-02-16,,,,0,CalGEM WellSTAR (All Wells),0

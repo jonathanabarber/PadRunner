@@ -1554,7 +1554,7 @@ CA,04-059-01693,De Britton 3,De Britton,3,,059,Orange,Huntington Beach,33.656857
 CA,04-059-01694,Edwards 1,Edwards,1,,059,Orange,Huntington Beach,33.656902,-117.999931,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-01695,Poole 1,Poole,1,,059,Orange,Huntington Beach,33.656853,-117.999916,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-01696,Delroco 1,Delroco,1,,059,Orange,Huntington Beach,33.661358,-118.002129,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-01697,Scoc 21,Scoc,21,,059,Orange,Huntington Beach,33.669006,-118.006943,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-01697,Scoc 21,Scoc,21,,059,Orange,Huntington Beach,33.669006,-118.006943,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-01698,Republic 4,Republic,4,,059,Orange,Huntington Beach,33.686266,-117.998636,,,oil_gas,inactive,well,,,2022-05-29,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-01699,Lease by L. H. Dodge 10,Lease by L. H. Dodge,10,,059,Orange,Huntington Beach,33.66431,-118.008888,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-01700,Dollar 4,Dollar,4,,059,Orange,Huntington Beach,33.664726,-118.009933,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -1822,11 +1822,11 @@ CA,04-059-01972,Opsomer 1,Opsomer,1,,059,Orange,Huntington Beach,33.660599,-118.
 CA,04-059-01973,Pate 1,Pate,1,,059,Orange,Huntington Beach,33.661629,-118.002579,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-01976,Dodge 1,Dodge,1,,059,Orange,Huntington Beach,33.697861,-118.010239,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-01977,Scoc 6,Scoc,6,,059,Orange,Huntington Beach,33.657642,-117.998024,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-01978,Scoc 9A,Scoc,9A,,059,Orange,Huntington Beach,33.656437,-117.999687,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-01979,Scoc 10,Scoc,10,,059,Orange,Huntington Beach,33.656479,-117.999702,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-01980,Scoc 12,Scoc,12,,059,Orange,Huntington Beach,33.65641,-117.999596,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-01981,Scoc 13,Scoc,13,,059,Orange,Huntington Beach,33.656433,-117.99958,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-01982,Scoc 14,Scoc,14,,059,Orange,Huntington Beach,33.656445,-117.999603,,,oil_gas,active,well,,,2018-01-16,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-01978,Scoc 9A,Scoc,9A,,059,Orange,Huntington Beach,33.656437,-117.999687,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-01979,Scoc 10,Scoc,10,,059,Orange,Huntington Beach,33.656479,-117.999702,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-01980,Scoc 12,Scoc,12,,059,Orange,Huntington Beach,33.65641,-117.999596,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-01981,Scoc 13,Scoc,13,,059,Orange,Huntington Beach,33.656433,-117.99958,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-01982,Scoc 14,Scoc,14,,059,Orange,Huntington Beach,33.656445,-117.999603,,,oil_gas,inactive,well,,,2018-01-16,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-01983,Lease by Industrial Development Associates 15,Lease by Industrial Development Associates,15,,059,Orange,Huntington Beach,33.657253,-117.999573,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-01984,Lease by Industrial Development Associates 16,Lease by Industrial Development Associates,16,,059,Orange,Huntington Beach,33.657303,-117.999649,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-01985,Lease by Industrial Development Associates 17,Lease by Industrial Development Associates,17,,059,Orange,Huntington Beach,33.65733,-117.999565,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -1850,11 +1850,11 @@ CA,04-059-02003,Nina Bell BA-15,Nina Bell,BA-15,,059,Orange,Huntington Beach,33.
 CA,04-059-02004,Nina Bell N-4,Nina Bell,N-4,,059,Orange,Huntington Beach,33.660332,-118.001038,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02005,Nina Bell N-5,Nina Bell,N-5,,059,Orange,Huntington Beach,33.660458,-118.000854,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02006,Nina Bell N-6,Nina Bell,N-6,,059,Orange,Huntington Beach,33.660408,-118.000916,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-02007,Scoc 7,Scoc,7,,059,Orange,Huntington Beach,33.657333,-117.998779,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-02008,Scoc 8,Scoc,8,,059,Orange,Huntington Beach,33.657578,-117.999214,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-02009,Scoc 9,Scoc,9,,059,Orange,Huntington Beach,33.657574,-117.999191,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-02007,Scoc 7,Scoc,7,,059,Orange,Huntington Beach,33.657333,-117.998779,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-02008,Scoc 8,Scoc,8,,059,Orange,Huntington Beach,33.657578,-117.999214,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-02009,Scoc 9,Scoc,9,,059,Orange,Huntington Beach,33.657574,-117.999191,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02010,Scoc 5,Scoc,5,,059,Orange,Huntington Beach,33.661137,-118.003868,,,oil_gas,plugged,plug,,,1955-04-02,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-02011,Scoc 11,Scoc,11,,059,Orange,Huntington Beach,33.657585,-117.999199,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-02011,Scoc 11,Scoc,11,,059,Orange,Huntington Beach,33.657585,-117.999199,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02012,Richards 3,Richards,3,,059,Orange,Huntington Beach,33.661987,-118.005608,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02013,H. B. 7,H. B.,7,,059,Orange,Huntington Beach,33.670044,-118.010437,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02014,La Brea 2,La Brea,2,,059,Orange,Huntington Beach,33.672787,-117.996552,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -1881,7 +1881,7 @@ CA,04-059-02035,Colter-Soemo 1,Colter-Soemo,1,,059,Orange,Huntington Beach,33.66
 CA,04-059-02036,Colter-Soemo 2,Colter-Soemo,2,,059,Orange,Huntington Beach,33.668995,-118.00631,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02037,Colter-Soemo 3,Colter-Soemo,3,,059,Orange,Huntington Beach,33.66872,-118.005852,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02038,Concord 2,Concord,2,,059,Orange,Huntington Beach,33.687653,-118.004868,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-02039,Concord 3,Concord,3,,059,Orange,Huntington Beach,33.687553,-118.004364,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-02039,Concord 3,Concord,3,,059,Orange,Huntington Beach,33.687553,-118.004364,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02040,High School 1,High School,1,,059,Orange,Huntington Beach,33.678818,-118.003517,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02041,Jack & Jill 1,Jack & Jill,1,,059,Orange,Huntington Beach,33.668289,-118.012169,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02042,Kibler Hall 1,Kibler Hall,1,,059,Orange,Huntington Beach,33.668869,-118.012787,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -2501,7 +2501,7 @@ CA,04-059-02668,South Bolsa S-64,South Bolsa,S-64,,059,Orange,Huntington Beach,3
 CA,04-059-02670,South Bolsa S-71,South Bolsa,S-71,,059,Orange,Huntington Beach,33.693108,-118.032639,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02671,South Bolsa S-71-A,South Bolsa,S-71-A,,059,Orange,Huntington Beach,33.692619,-118.0326,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02672,South Bolsa S-72,South Bolsa,S-72,,059,Orange,Huntington Beach,33.690918,-118.032883,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-02673,South Bolsa S-72-A,South Bolsa,S-72-A,,059,Orange,Huntington Beach,33.6908,-118.032578,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-02673,South Bolsa S-72-A,South Bolsa,S-72-A,,059,Orange,Huntington Beach,33.6908,-118.032578,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02674,South Bolsa S-73,South Bolsa,S-73,,059,Orange,Huntington Beach,33.689186,-118.03286,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02675,South Bolsa S-73-A,South Bolsa,S-73-A,,059,Orange,Huntington Beach,33.688988,-118.032661,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-02676,South Bolsa S-74,South Bolsa,S-74,,059,Orange,Huntington Beach,33.687187,-118.03244,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -4002,7 +4002,7 @@ CA,04-059-04225,Huntington Holly 6,Huntington Holly,6,,059,Orange,Huntington Bea
 CA,04-059-04248,Lease by United Oil Well Supply Co. 2,Lease by United Oil Well Supply Co.,2,,059,Orange,Huntington Beach,33.661831,-118.007652,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-04249,Lease by United Security Syndicate 1,Lease by United Security Syndicate,1,,059,Orange,Huntington Beach,33.680538,-117.99382,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-04250,Lease by Utacal Oil Trust 1,Lease by Utacal Oil Trust,1,,059,Orange,Huntington Beach,33.67416,-117.994354,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-04251,Lease by Hellman Properties LLC 22,Lease by Hellman Properties LLC,22,,059,Orange,Seal Beach,33.752446,-118.094589,,,oil_gas,inactive,well,,,2019-12-09,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-04251,Lease by Hellman Properties LLC 22,Lease by Hellman Properties LLC,22,,059,Orange,Seal Beach,33.752446,-118.094589,,,oil_gas,active,well,,,2019-12-09,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-04252,Lease by Hellman Properties LLC 2,Lease by Hellman Properties LLC,2,,059,Orange,Seal Beach,33.753239,-118.100716,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-04253,Lease by Hellman Properties LLC 3,Lease by Hellman Properties LLC,3,,059,Orange,Seal Beach,33.753769,-118.099701,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-04254,Lease by Hellman Properties LLC 3A,Lease by Hellman Properties LLC,3A,,059,Orange,Seal Beach,33.753437,-118.100784,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -5580,8 +5580,8 @@ CA,04-059-05853,Vincenti Et Al 83,Vincenti Et Al,83,,059,Orange,"Newport, West",
 CA,04-059-05854,Vincenti Et Al 84,Vincenti Et Al,84,,059,Orange,"Newport, West",33.642578,-117.942543,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-05855,Vincenti Et Al 85,Vincenti Et Al,85,,059,Orange,"Newport, West",33.642342,-117.943733,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-05856,C.H.B. 1,C.H.B.,1,,059,Orange,"Newport, West",33.648113,-117.975906,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-05857,SCOC 40,SCOC,40,,059,Orange,"Newport, West",33.648094,-117.97493,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-05858,SCOC 41,SCOC,41,,059,Orange,"Newport, West",33.64782,-117.974922,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-05857,SCOC 40,SCOC,40,,059,Orange,"Newport, West",33.648094,-117.97493,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-05858,SCOC 41,SCOC,41,,059,Orange,"Newport, West",33.64782,-117.974922,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-05859,Deeble 3,Deeble,3,,059,Orange,"Newport, West",33.645794,-117.973442,,,oil_gas,plugged,plug,,,1955-09-22,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-05860,Deeble 4,Deeble,4,,059,Orange,"Newport, West",33.645781,-117.974258,,,oil_gas,plugged,plug,,,1955-11-03,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-05861,Deeble 5,Deeble,5,,059,Orange,"Newport, West",33.644781,-117.973017,,,oil_gas,plugged,plug,,,1956-05-08,,,,0,CalGEM WellSTAR (All Wells),0
@@ -5788,7 +5788,7 @@ CA,04-059-06064,REDU X5,REDU,X5,,059,Orange,Richfield,33.868549,-117.834465,,,oi
 CA,04-059-06065,REDU XW2,REDU,XW2,,059,Orange,Richfield,33.869007,-117.833809,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-06066,Stern 1,Stern,1,,059,Orange,Richfield,33.867626,-117.83371,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-06067,Stern 2,Stern,2,,059,Orange,Richfield,33.866344,-117.834801,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-059-06068,REDU Z24,REDU,Z24,,059,Orange,Richfield,33.867496,-117.830521,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-059-06068,REDU Z24,REDU,Z24,,059,Orange,Richfield,33.867496,-117.830521,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-06069,REDU Z28,REDU,Z28,,059,Orange,Richfield,33.867386,-117.829613,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-06070,Winnan 3,Winnan,3,,059,Orange,Richfield,33.867058,-117.82872,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-059-06071,REDU Z26,REDU,Z26,,059,Orange,Richfield,33.867462,-117.83017,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0

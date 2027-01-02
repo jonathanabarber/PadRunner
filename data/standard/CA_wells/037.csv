@@ -285,7 +285,7 @@ CA,04-037-00287,Good Shepherd 6A,Good Shepherd,6A,,037,Los Angeles,Las Cienegas,
 CA,04-037-00288,Fourth Avenue 7,Fourth Avenue,7,,037,Los Angeles,Las Cienegas,34.03962,-118.320788,,,oil_gas,plugged,plug,,,1964-05-02,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-00289,Fourth Avenue 12,Fourth Avenue,12,,037,Los Angeles,Las Cienegas,34.039486,-118.320938,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-00290,Fourth Avenue 14,Fourth Avenue,14,,037,Los Angeles,Las Cienegas,34.039623,-118.320778,,,oil_gas,plugged,plug,,,1964-09-09,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-00291,Murphy 10,Murphy,10,,037,Los Angeles,Las Cienegas,34.032261,-118.312729,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-00291,Murphy 10,Murphy,10,,037,Los Angeles,Las Cienegas,34.032261,-118.312729,,,injection,inactive,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-00292,Pacific Electric 8,Pacific Electric,8,,037,Los Angeles,Las Cienegas,34.047741,-118.341431,,,other,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-00293,Pacific Electric 11,Pacific Electric,11,,037,Los Angeles,Las Cienegas,34.047855,-118.341438,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-00294,Jefferson 1,Jefferson,1,,037,Los Angeles,Las Cienegas,34.02631,-118.296181,,,oil_gas,plugged,plug,,,1966-05-05,,,,0,CalGEM WellSTAR (All Wells),0
@@ -1100,7 +1100,7 @@ CA,04-037-01139,A 42,A,42,,037,Los Angeles,Wilmington,33.759956,-118.204536,,,oi
 CA,04-037-01140,Unspecified FRA-43,Unspecified,FRA-43,,037,Los Angeles,Wilmington,33.759933,-118.204514,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-01141,Unspecified FRA-44,Unspecified,FRA-44,,037,Los Angeles,Wilmington,33.759899,-118.204491,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-01142,Unspecified FRA-46,Unspecified,FRA-46,,037,Los Angeles,Wilmington,33.759842,-118.204445,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-01143,A 50,A,50,,037,Los Angeles,Wilmington,33.759617,-118.204262,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-01143,A 50,A,50,,037,Los Angeles,Wilmington,33.759617,-118.204262,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-01144,A 51,A,51,,037,Los Angeles,Wilmington,33.759796,-118.204276,,,oil_gas,plugged,plug,,,1947-12-09,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-01145,A 52,A,52,,037,Los Angeles,Wilmington,33.759502,-118.20417,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-01146,A 53,A,53,,037,Los Angeles,Wilmington,33.759445,-118.204117,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -6562,16 +6562,16 @@ CA,04-037-06645,Vasquez 6-17,Vasquez,6-17,,037,Los Angeles,Del Valle,34.426609,-
 CA,04-037-06646,Vasquez 7-17,Vasquez,7-17,,037,Los Angeles,Del Valle,34.426563,-118.68235,,,gas,inactive,well,,,1944-01-18,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06647,Vasquez 8,Vasquez,8,,037,Los Angeles,Del Valle,34.428699,-118.677422,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06648,Vasquez 9-17,Vasquez,9-17,,037,Los Angeles,Del Valle,34.425331,-118.679726,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-06649,Vasquez 10-17,Vasquez,10-17,,037,Los Angeles,Del Valle,34.425129,-118.682022,,,gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-06650,Vasquez 11-17,Vasquez,11-17,,037,Los Angeles,Del Valle,34.424362,-118.677193,,,gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-06649,Vasquez 10-17,Vasquez,10-17,,037,Los Angeles,Del Valle,34.425129,-118.682022,,,gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-06650,Vasquez 11-17,Vasquez,11-17,,037,Los Angeles,Del Valle,34.424362,-118.677193,,,gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06651,Vasquez 12-17,Vasquez,12-17,,037,Los Angeles,Del Valle,34.425999,-118.688293,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-06652,Vasquez 13-17,Vasquez,13-17,,037,Los Angeles,Del Valle,34.425049,-118.677444,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-06652,Vasquez 13-17,Vasquez,13-17,,037,Los Angeles,Del Valle,34.425049,-118.677444,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06653,Vasquez 14,Vasquez,14,,037,Los Angeles,Del Valle,34.425274,-118.677597,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-06654,Vasquez 15-17,Vasquez,15-17,,037,Los Angeles,Del Valle,34.426693,-118.677277,,,gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-06655,Vasquez 16-17,Vasquez,16-17,,037,Los Angeles,Del Valle,34.424686,-118.677315,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-06654,Vasquez 15-17,Vasquez,15-17,,037,Los Angeles,Del Valle,34.426693,-118.677277,,,gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-06655,Vasquez 16-17,Vasquez,16-17,,037,Los Angeles,Del Valle,34.424686,-118.677315,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06656,Vasquez 17-17,Vasquez,17-17,,037,Los Angeles,Del Valle,34.42672,-118.681343,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06657,Vasquez 18,Vasquez,18,,037,Los Angeles,Del Valle,34.425652,-118.686722,,,other,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-06658,Vasquez 19-17,Vasquez,19-17,,037,Los Angeles,Del Valle,34.426285,-118.679695,,,gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-06658,Vasquez 19-17,Vasquez,19-17,,037,Los Angeles,Del Valle,34.426285,-118.679695,,,gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06659,Vasquez W. D. 1-17,Vasquez W. D.,1-17,,037,Los Angeles,Del Valle,34.426571,-118.685905,,,swd,active,swd,,,1949-10-07,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06660,N. L. & F. 1,N. L. & F.,1,,037,Los Angeles,Del Valle,34.417084,-118.680672,,,other,dry,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06661,N. L. & F. 3,N. L. & F.,3,,037,Los Angeles,Del Valle,34.412426,-118.683289,,,other,dry,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -6592,10 +6592,10 @@ CA,04-037-06675,Newhall Land & Farming 3 3,Newhall Land & Farming 3,3,,037,Los A
 CA,04-037-06676,Newhall Land & Farming 10 1,Newhall Land & Farming 10,1,,037,Los Angeles,Del Valle,34.414036,-118.690559,,,other,dry,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06677,Sepulveda 1,Sepulveda,1,,037,Los Angeles,Del Valle,34.428337,-118.688156,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06678,Sepulveda 2,Sepulveda,2,,037,Los Angeles,Del Valle,34.430321,-118.688431,,,other,dry,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-06679,Sepulveda 3,Sepulveda,3,,037,Los Angeles,Del Valle,34.428532,-118.683945,,,gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-06680,Sepulveda 4,Sepulveda,4,,037,Los Angeles,Del Valle,34.428471,-118.679718,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-06679,Sepulveda 3,Sepulveda,3,,037,Los Angeles,Del Valle,34.428532,-118.683945,,,gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-06680,Sepulveda 4,Sepulveda,4,,037,Los Angeles,Del Valle,34.428471,-118.679718,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06681,Sepulveda 5,Sepulveda,5,,037,Los Angeles,Del Valle,34.430386,-118.677391,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-06682,Sepulveda 6,Sepulveda,6,,037,Los Angeles,Del Valle,34.429111,-118.688751,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-06682,Sepulveda 6,Sepulveda,6,,037,Los Angeles,Del Valle,34.429111,-118.688751,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06683,Sepulveda 7,Sepulveda,7,,037,Los Angeles,Del Valle,34.430153,-118.683235,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06684,Sepulveda 8,Sepulveda,8,,037,Los Angeles,Del Valle,34.428368,-118.677437,,,gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-06685,Sepulveda 9,Sepulveda,9,,037,Los Angeles,Del Valle,34.428788,-118.681719,,,gas,inactive,well,,,1944-12-16,,,,0,CalGEM WellSTAR (All Wells),0
@@ -8460,7 +8460,7 @@ CA,04-037-08562,Lovell 1,Lovell,1,,037,Los Angeles,Seal Beach,33.770447,-118.125
 CA,04-037-08563,Mcmasters 1,Mcmasters,1,,037,Los Angeles,Seal Beach,33.769512,-118.121628,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-08564,Smith 1,Smith,1,,037,Los Angeles,Seal Beach,33.770325,-118.128761,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-08565,Fred Bixby 1,Fred Bixby,1,,037,Los Angeles,Seal Beach,33.752102,-118.104568,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-08566,Bryant 1,Bryant,1,,037,Los Angeles,Seal Beach,33.755043,-118.103401,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-08566,Bryant 1,Bryant,1,,037,Los Angeles,Seal Beach,33.755043,-118.103401,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-08567,Bryant 2,Bryant,2,,037,Los Angeles,Seal Beach,33.755829,-118.103355,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-08568,Bryant 3,Bryant,3,,037,Los Angeles,Seal Beach,33.756592,-118.103386,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-08569,Bryant 4,Bryant,4,,037,Los Angeles,Seal Beach,33.755775,-118.102463,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -16393,7 +16393,7 @@ CA,04-037-16601,Sterling 30,Sterling,30,,037,Los Angeles,Torrance,33.792664,-118
 CA,04-037-16602,Stone 2,Stone,2,,037,Los Angeles,Torrance,33.792488,-118.27816,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-16603,Torrance 1,Torrance,1,,037,Los Angeles,Torrance,33.83651,-118.371559,,,oil_gas,plugged,plug,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-16604,United 1,United,1,,037,Los Angeles,Torrance,33.791725,-118.276871,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-16605,United 2,United,2,,037,Los Angeles,Torrance,33.792095,-118.27549,,,oil_gas,active,well,,,1948-09-18,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-16605,United 2,United,2,,037,Los Angeles,Torrance,33.792095,-118.27549,,,oil_gas,inactive,well,,,1948-09-18,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-16606,Warren 1,Warren,1,,037,Los Angeles,Torrance,33.794765,-118.276985,,,oil_gas,plugged,plug,,,1944-07-21,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-16607,Warren 2,Warren,2,,037,Los Angeles,Torrance,33.795532,-118.276131,,,oil_gas,plugged,plug,,,1945-06-30,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-16608,Whitelaw 1,Whitelaw,1,,037,Los Angeles,Torrance,33.79105,-118.275963,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -21590,7 +21590,7 @@ CA,04-037-24330,GPM 108,GPM,108,,037,Los Angeles,Placerita,34.387253,-118.496407
 CA,04-037-24331,Pryor WD-7,Pryor,WD-7,,037,Los Angeles,Placerita,34.387966,-118.501694,,,swd,active,swd,,,2012-03-31,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-24332,GPM 104,GPM,104,,037,Los Angeles,Placerita,34.387253,-118.495628,,,oil_gas,inactive,well,,,2010-09-02,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-24333,GPM 105,GPM,105,,037,Los Angeles,Placerita,34.387245,-118.495651,,,oil_gas,active,well,,,2010-09-14,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-24334,GPM 106,GPM,106,,037,Los Angeles,Placerita,34.385723,-118.496414,,,oil_gas,active,well,,,2010-10-04,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-24334,GPM 106,GPM,106,,037,Los Angeles,Placerita,34.385723,-118.496414,,,oil_gas,inactive,well,,,2010-10-04,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-24335,GPM 107,GPM,107,,037,Los Angeles,Placerita,34.386097,-118.494675,,,oil_gas,active,well,,,2010-09-29,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-24336,Porter 50B,Porter,50B,,037,Los Angeles,Aliso Canyon,34.314957,-118.547394,,,storage,active,oth,,,2010-07-02,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-24337,Porter 50C,Porter,50C,,037,Los Angeles,Aliso Canyon,34.315048,-118.547279,,,storage,active,oth,,,2014-06-07,,,,0,CalGEM WellSTAR (All Wells),0
@@ -21677,7 +21677,7 @@ CA,04-037-25076,LAI 1 376,LAI 1,376,,037,Los Angeles,Inglewood,34.002205,-118.37
 CA,04-037-25077,LAI 1 377,LAI 1,377,,037,Los Angeles,Inglewood,34.005233,-118.368419,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-25078,TVIC 267,TVIC,267,,037,Los Angeles,Inglewood,34.007908,-118.380814,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-25079,TVIC 268,TVIC,268,,037,Los Angeles,Inglewood,34.012512,-118.383957,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-25080,TVIC 269,TVIC,269,,037,Los Angeles,Inglewood,34.010296,-118.382744,,,injection,inactive,swd,,,1998-07-03,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-25080,TVIC 269,TVIC,269,,037,Los Angeles,Inglewood,34.010296,-118.382744,,,injection,active,swd,,,1998-07-03,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-25081,Vickers 1 130,Vickers 1,130,,037,Los Angeles,Inglewood,34.007755,-118.37738,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-25082,Vickers 1 131,Vickers 1,131,,037,Los Angeles,Inglewood,34.009033,-118.379387,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-25083,VRU 276,VRU,276,,037,Los Angeles,Inglewood,34.010632,-118.376312,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
@@ -21900,7 +21900,7 @@ CA,04-037-25366,Baldwin 232,Baldwin,232,,037,Los Angeles,Montebello,34.027265,-1
 CA,04-037-25367,Baldwin 261,Baldwin,261,,037,Los Angeles,Montebello,34.027423,-118.100227,,,oil_gas,inactive,well,,,2002-04-11,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-25368,Baldwin 211,Baldwin,211,,037,Los Angeles,Montebello,34.028439,-118.100608,,,oil_gas,active,well,,,2002-05-23,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-25369,Baldwin 215,Baldwin,215,,037,Los Angeles,Montebello,34.028395,-118.100629,,,oil_gas,active,well,,,2002-06-02,,,,0,CalGEM WellSTAR (All Wells),0
-CA,04-037-25370,VRU-VIC1-LW 1,VRU-VIC1-LW,1,,037,Los Angeles,Inglewood,34.008999,-118.377388,,,oil_gas,active,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
+CA,04-037-25370,VRU-VIC1-LW 1,VRU-VIC1-LW,1,,037,Los Angeles,Inglewood,34.008999,-118.377388,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-25371,BC-STK-LW 283,BC-STK-LW,283,,037,Los Angeles,Inglewood,33.997269,-118.359528,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-25372,BC-LAI-1-LW 448,BC-LAI-1-LW,448,,037,Los Angeles,Inglewood,34.005302,-118.366264,,,injection,active,swd,,,,,,,0,CalGEM WellSTAR (All Wells),0
 CA,04-037-25373,WRZU 392,WRZU,392,,037,Los Angeles,Inglewood,34.007492,-118.374275,,,oil_gas,inactive,well,,,,,,,0,CalGEM WellSTAR (All Wells),0
